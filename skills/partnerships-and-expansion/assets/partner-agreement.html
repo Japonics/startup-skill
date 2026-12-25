@@ -1,0 +1,109 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="review" content="both">
+<title>Partner agreement</title>
+</head>
+<body>
+<h1 data-if="model=referral" data-label="what the partner does: referral or reseller">Referral partner agreement</h1>
+<h1 data-if="model=reseller">Reseller agreement</h1>
+<p class="meta">Date: {{date|date of the last signature}}</p>
+
+<aside class="note"><strong>The expensive mistake is an agent by accident.</strong> Someone who is self-employed and has continuing authority to negotiate sales for you, or to conclude them in your name, is a commercial agent under Directive 86/653/EEC (Art. 1(2)). When you end that contract, the agent can claim an indemnity of up to one year's average commission or compensation for damage (Art. 17), and has minimum notice of one to three months (Art. 15). You cannot contract out of Art. 17 and 18 to the agent's harm before the contract ends (Art. 19). The directive speaks of the sale of goods. The Court of Justice has held that software supplied for a fee with a perpetual licence can be goods (C-410/19). Whether a subscription service falls under it is open, and some countries protect agents for services as well. Read the last note too.</aside>
+<aside class="note">Which model: a <strong>referral partner</strong> introduces a customer and stops there; you sell, sign and invoice. A <strong>reseller</strong> buys from you and sells in its own name, at its own price and risk. If you need someone who negotiates for you, you need an agency contract, and a lawyer drafts it. For a joint activity without commission use the one-page trial outline of this skill instead.</aside>
+
+<table>
+<thead><tr><th>Party</th><th>Company and register number</th><th>Address and VAT number</th><th>Represented by</th></tr></thead>
+<tbody>
+<tr><td><strong>The Supplier</strong><br>{{ours.short|short name of our company}}</td><td>{{ours.name|full company name}}, {{ours.register|register and number}}</td><td>{{ours.address|registered address and VAT number}}</td><td>{{ours.signatory|name and function}}</td></tr>
+<tr><td><strong>The Partner</strong><br>{{theirs.short|short name of the other company}}</td><td>{{theirs.name|full company name}}, {{theirs.register|register and number}}</td><td>{{theirs.address|registered address and VAT number}}</td><td>{{theirs.signatory|name and function}}</td></tr>
+</tbody>
+</table>
+
+<section class="clause" id="scope">
+<h2>What the parties do together</h2>
+<p data-if="model=referral">The Partner may introduce companies that could need {{product|product or service}} (the <strong>Product</strong>) to the Supplier. The Supplier decides whether, and on which terms, it sells to them.</p>
+<p data-if="model=reseller">The Partner may buy {{product|product or service}} (the <strong>Product</strong>) from the Supplier and sell it to its customers in its own name and for its own account.</p>
+<p>Territory: {{territory|country or countries}}. Customers: {{segment|kind of customers}}.</p>
+<p data-if="!exclusive" data-label="exclusive rights for the partner">Nobody has exclusive rights. The Supplier may sell there itself and appoint others. The Partner may work with other suppliers.</p>
+<p data-if="exclusive">Until {{exclusive_until|date, a few months away}} the Supplier appoints no other partner for {{exclusive_scope|one industry in one region}}. This ends earlier if the Partner has not brought {{exclusive_target|number of paying customers}} by {{exclusive_check|date}}. The Supplier may keep selling there itself.</p>
+<aside class="note">Exclusivity at the start ties you to one company's plans. Refuse it, or keep it as narrow as above. Restrictions on where and to whom a reseller may sell are limited by competition law: Regulation (EU) 2022/720 lists what is never exempt.</aside>
+</section>
+
+<section class="clause" id="independence">
+<h2>The Partner acts for itself</h2>
+<p>The Partner is an independent business. It is not the Supplier's agent, employee or representative.</p>
+<p data-if="model=referral">The Partner does not negotiate prices or terms, makes no offers and signs nothing for the Supplier. It has no duty to be active and no continuing authority to act for the Supplier.</p>
+<p data-if="model=reseller">The Partner concludes contracts only in its own name. It bears the risk that its customer does not pay.</p>
+<p>The Partner says about the Product only what the Supplier's published material says or the Supplier has approved.</p>
+<aside class="note">These sentences help only if they describe what happens. A "referral partner" who sends offers, haggles over the discount and follows up for years is an agent whatever the page says.</aside>
+</section>
+
+<section class="clause" id="referral" data-if="model=referral">
+<h2>Introductions and commission</h2>
+<p>The Partner sends an introduction to {{lead_contact|email or form}} with the company, a contact person who agreed to it, and the need. The Supplier says within {{lead_days|number, for example 5}} working days whether it accepts it. It refuses companies that it already knows or is talking to, and says so.</p>
+<p>The Partner earns a commission if the introduced company concludes a contract with the Supplier within {{lead_validity|for example 6 months}} after the introduction.</p>
+<p>The commission is {{commission|percent or amount}} of {{commission_base|for example the net fees the customer pays}} for {{commission_period|for example the first 12 months}}. It is earned when the customer has paid. If the Supplier has to pay money back to the customer, the commission falls in proportion.</p>
+<p>The Supplier sends a statement every {{statement_period|for example quarter}} and pays within {{payment_days|number}} days after the Partner's invoice. Amounts are without VAT, which is added if the law requires it.</p>
+<p>Commission for contracts concluded before the end of this agreement is still paid. The Partner has no claim to commission for contracts concluded later, except where an accepted introduction is still valid under this clause.</p>
+<p>The Partner tells the people it introduces that it receives a commission.</p>
+<aside class="note">Pay on money received, not on a signature. A commission for the whole life of a customer weighs on every later round and sale. If the partner recommends you to consumers in public, the payment must be visible as advertising.</aside>
+</section>
+
+<section class="clause" id="reselling" data-if="model=reseller">
+<h2>Buying and reselling</h2>
+<p>The Partner orders in writing. An order binds the Supplier once it has confirmed it. The Partner pays {{partner_price|price list minus percent, or the price annex}} within {{payment_days|number}} days after the invoice. Amounts are without VAT, which is added if the law requires it.</p>
+<p>The Partner sets its selling prices freely. The Supplier may recommend prices.</p>
+<p>The Supplier may change its prices with {{price_notice|for example 60 days}} notice. The change does not affect confirmed orders.</p>
+<p>The Partner makes sure that each customer accepts the Supplier's {{end_terms|terms of use, with version and address}} before using the Product. It gives no rights that go further.</p>
+<p>First-line help comes from {{first_support|the Partner or the Supplier}}. The Supplier answers questions from the Partner within {{support_time|time and hours}}.</p>
+<p>When this agreement ends, the Supplier keeps serving the Partner's current customers until the end of the period they have paid for. The parties then offer them {{after_end|for example a direct contract with the Supplier}}.</p>
+<aside class="note">A fixed or minimum resale price is a hardcore restriction (Regulation (EU) 2022/720, Art. 4(a)). Do not write one, and do not press for one by email either. Some countries give a reseller that is tied in closely, like an agent, a claim at the end: ask the lawyer.</aside>
+</section>
+
+<section class="clause" id="data">
+<h2>Personal data</h2>
+<p>Each party decides for itself why and how it uses the personal data it holds, and answers for it. It passes on a person's contact details only if that person has agreed to it or another legal basis exists, and tells them who receives them.</p>
+<p>A party that receives a contact uses it only to talk about the Product and deletes it if nothing comes of it within {{lead_deletion|for example 6 months}}.</p>
+<p data-if="partner_processes" data-label="partner can see data of the supplier's customers">The Partner has access to data that customers keep in the Product only after the parties have signed a data processing agreement or the customer has given the access itself.</p>
+<aside class="note">Check the law on electronic marketing before anyone emails an introduced contact: in several countries even a business needs to have agreed first.</aside>
+</section>
+
+<section class="clause" id="brand">
+<h2>Names and material</h2>
+<p>Each party may use the other's name and logo in these places: {{brand_use|places, for example the partner page and joint material}}. It does so unchanged and follows the owner's rules. All further uses need approval, which is given or refused within {{approval_days|number}} working days.</p>
+<p>No rights in the Product, the names or the material pass to the other party. The Partner registers no domain, trade mark or company name that contains the Supplier's name.</p>
+</section>
+
+<section class="clause" id="secret">
+<h2>Confidentiality</h2>
+<p>Each party keeps the other's prices, customer names, plans and other information that is not public secret, during this agreement and for {{secret_years|number, for example 2}} years after it.</p>
+</section>
+
+<section class="clause" id="liability">
+<h2>Liability</h2>
+<p>Each party answers for its own statements and acts, and for damage it causes by its fault. In each contract year the total liability of a party is limited to {{liability_cap|amount, or the sums paid under this agreement in 12 months}}. The limit does not apply to payment duties, intent, injury to a person, or where the law does not allow it.</p>
+</section>
+
+<section class="clause" id="end">
+<h2>Duration and end</h2>
+<p>This agreement starts on its date and ends on {{end_date|date, for a first agreement 6 to 12 months away}}. It continues only if both parties agree in writing. On {{review_date|date before the end}} the parties compare the result with {{target|one number both would read the same way}}.</p>
+<p>Either party may end it earlier with {{notice|for example 30 days}} notice, and at once if the other seriously breaches it and does not put this right within 14 days after a warning.</p>
+<p>At the end the parties stop using each other's names within {{brand_stop|number}} days, delete each other's confidential information and contacts, and settle what is owed.</p>
+<p>The Partner receives no payment for the end of this agreement as such. Claims that the law gives and that cannot be excluded in advance stay in force.</p>
+<aside class="note">The last sentence does not protect you if the Partner is an agent in fact. National rules on the claim at the end: Poland, Civil Code Art. 764[3] and 764[5]; Germany, HGB § 89b, which cannot be excluded in advance; United Kingdom, Commercial Agents Regulations 1993, reg. 17, compensation unless the contract chooses an indemnity. France, the Netherlands and Estonia have their own: ask there. If the partner's work comes close to negotiation, pay a lawyer for an hour now.</aside>
+</section>
+
+<section class="clause" id="final">
+<h2>Law and form</h2>
+<p>{{governing_law|for example Polish}} law applies. Disputes go to the courts of {{courts|city}}.</p>
+<p>Changes are made in writing, electronic form included. Neither party passes this agreement to someone else without consent, except to the buyer of its whole business.</p>
+</section>
+
+<table class="signatures">
+<tr><td><strong>{{ours.short|short name of our company}}</strong></td><td><strong>{{theirs.short|short name of the other company}}</strong></td></tr>
+<tr><td>{{ours.signatory|name and function}}<br><br><span class="blank"></span></td><td>{{theirs.signatory|name and function}}<br><br><span class="blank"></span></td></tr>
+</table>
+</body>
+</html>

@@ -1,0 +1,148 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="review" content="both">
+<title>Contractor agreement</title>
+</head>
+<body>
+<h1>Contractor agreement</h1>
+<p class="meta">Date: {{date|date of the last signature}}</p>
+
+<aside class="note"><strong>Stop first.</strong> If the company will set the hours and the place, hand out daily tasks and approve holidays, this is a job and this document does not change that. The authorities and the courts look at the ordinary week, not at the title. The company then owes contributions, tax and employee rights for the past. Run the scorecard of this skill, both sides separately, before you fill anything in. An employment lawyer of the country where the person works checks the status and the text; an accountant checks tax and contributions.</aside>
+
+<table>
+<thead><tr><th>Party</th><th>Name and register number</th><th>Address</th><th>Signs</th></tr></thead>
+<tbody>
+<tr><td><strong>The Client</strong></td><td>{{ours.name|full company name}}, {{ours.register|register and number}}</td><td>{{ours.address|registered address}}</td><td>{{ours.signatory|name and function}}</td></tr>
+<tr><td><strong>The Contractor</strong></td><td>{{theirs.name|full name of the person or company}}, {{theirs.register|business register and tax number}}</td><td>{{theirs.address|business address}}</td><td>{{theirs.signatory|name}}</td></tr>
+</tbody>
+</table>
+
+<section class="clause" id="work">
+<h2>The work</h2>
+<p>The Contractor delivers to the Client the results described in Annex <a data-ref="statement"></a> (the <strong>Results</strong>) by the dates stated there.</p>
+<p>A further piece of work starts when both parties have agreed a new Annex <a data-ref="statement"></a> in writing. The Client need not offer one and the Contractor need not accept one.</p>
+<p>The Client gives the Contractor the information, access and decisions that Annex <a data-ref="statement"></a> names. If they come late, the dates move by the time lost.</p>
+<aside class="note">Describe results with a test for "done", not "development services, 160 hours a month". Open-ended hours at a monthly rate are the first thing an inspector reads.</aside>
+</section>
+
+<section class="clause" id="independence">
+<h2>How the Contractor works</h2>
+<p>The Contractor decides how, when and where to work, and uses their own equipment and tools. Where a task can only be done in the Client's systems or premises, the Contractor follows the security and safety rules that apply there.</p>
+<p>The Contractor may work for others at the same time, and tells the Client before working for {{conflicts|direct competitors, named or described narrowly}} during this agreement.</p>
+<p data-if="substitute" data-label="contractor may send someone else">The Contractor may have the work done by a qualified person of their choice. The Contractor tells the Client beforehand, answers for that person and pays them. That person first accepts in writing the duties in clauses <a data-ref="rights"></a> to <a data-ref="data"></a>.</p>
+<p data-if="!substitute">The Contractor uses others for the work only with the Client's prior consent and answers for them.</p>
+<p>The Contractor pays their own taxes and social contributions, holds the registrations the work needs, and carries the ordinary risk of their business. The Contractor has no claim to paid leave or sick pay under this agreement.</p>
+<p>The parties do not intend employment. If the way they work changes, they talk about it and adapt the contract or the practice. They look at this together on {{status_review|date before the end, at least every six months}}.</p>
+<aside class="note">Every sentence here has to be true. A right to send a substitute that both sides know will never be used does not help. The status review is useful because arrangements drift: a daily meeting, a company title, a request for leave. Where a country offers a check in advance, ask before the start: the status procedure of the Deutsche Rentenversicherung in Germany (SGB IV § 7a), CEST and the off-payroll rules in the United Kingdom, the online assessment tool in the Netherlands.</aside>
+</section>
+
+<section class="clause" id="acceptance">
+<h2>Delivery and acceptance</h2>
+<p>The Client checks a Result within {{acceptance_days|number, for example 10}} working days after delivery against Annex <a data-ref="statement"></a> and either accepts it or lists in writing what does not match.</p>
+<p>The Contractor corrects what does not match, free of charge, within a reasonable time. Then the Client checks again.</p>
+<p>If the Client says nothing within that time, although the Contractor has reminded it once, or if it uses the Result in its live business, the Result counts as accepted.</p>
+<p>The Contractor corrects defects that the Client reports within {{warranty_period|for example 3 months}} after acceptance and that the Contractor caused. Other rights under the law stay in force.</p>
+</section>
+
+<section class="clause" id="fee">
+<h2>Fee</h2>
+<p data-if="pricing=fixed" data-label="how the fee is worked out">The Client pays the fixed fee of {{fee|amount and currency}}, in the instalments of Annex <a data-ref="statement"></a>.</p>
+<p data-if="pricing=time">The Client pays {{rate|amount and currency}} for each {{rate_unit|hour or day}} worked, up to {{budget|amount and currency}} in total. Going beyond that needs the Client's prior written consent. The Contractor lists the time with a short description.</p>
+<p>Amounts are without VAT, which is added if the law requires it. The Client pays within {{payment_days|number, for example 14}} days after receiving a correct invoice. The invoice for a Result follows its acceptance.</p>
+<p>The fee covers all costs, except expenses that the Client approved in writing beforehand.</p>
+<p>The fee includes the rights in clause <a data-ref="rights"></a>, for every use listed there.</p>
+</section>
+
+<section class="clause" id="rights">
+<h2>Rights in the Results</h2>
+<p data-if="law!=de" data-label="country whose copyright law applies to the contractor: pl de fr nl ee uk other">The Contractor hereby transfers to the Client all economic rights in the Results, exclusively, worldwide and for their full legal term, for each way of use in Annex <a data-ref="uses"></a>.</p>
+<p data-if="law=de">The Contractor hereby grants the Client exclusive rights of use in the Results, unlimited in time, territory and content, for each type of use in Annex <a data-ref="uses"></a> and for types of use not yet known. The Client may transfer these rights and grant further rights of use to others.</p>
+<p data-if="law=pl">The Contractor also transfers to the Client the exclusive right to permit others to use and dispose of adaptations of the Results.</p>
+<p data-if="law=nl">This document is the deed of transfer. For Results made later, the Contractor transfers the rights now for then.</p>
+<p data-if="law=uk">The transfer includes future copyright. The Contractor waives all moral rights in the Results in favour of the Client and those who hold the rights after it.</p>
+<p data-if="law!=uk">The Contractor agrees, as far as the law allows, that the Client publishes and changes the Results and uses them without naming the Contractor.</p>
+<p data-if="rights_pass=creation" data-label="when the rights pass">The rights pass when a Result is created.</p>
+<p data-if="rights_pass=payment">The rights in a Result pass when the fee for it is paid. Until then the Client may use the Result, unless the fee stays unpaid for 30 days after a written reminder.</p>
+<p>The Contractor lists earlier material of their own, open-source software and other third-party material in the delivery note of each Result. For their own earlier material the Contractor gives the Client a permanent, worldwide licence, free of further charge, to use and change it as part of the Results and to pass it on with them. Open-source software needs the Client's consent, unless the Client's licence policy allows it.</p>
+<p>The Contractor confirms that they made the Results themselves or hold the rights in them, and that no employer or other client has rights in them.</p>
+<aside class="note">Form decides whether this clause works. Poland: written form or a qualified electronic signature on both sides, otherwise void (Copyright Act Art. 53). France: the annex must state extent, purpose, place and duration for each right (CPI Art. L131-3), so use the fuller table in the transfer template of the <strong>ip-and-open-source</strong> skill. For work already done, or for core code, sign that separate transfer as well.</aside>
+</section>
+
+<section class="clause" id="ai">
+<h2>AI tools</h2>
+<p data-if="ai_use=allowed" data-label="may the contractor use AI tools">The Contractor may use AI tools and tells the Client which ones and for which parts. The Contractor checks the output like their own work and answers for it.</p>
+<p data-if="ai_use=consent">The Contractor uses AI tools for the Results only with the Client's prior written consent.</p>
+<p>The Contractor does not put Confidential Information or personal data into a tool whose provider may use it to train models or for other purposes of its own.</p>
+</section>
+
+<section class="clause" id="confidentiality">
+<h2>Confidentiality</h2>
+<p>Each party keeps secret the information of the other that is marked as confidential or that a reasonable person would understand to be confidential (<strong>Confidential Information</strong>), and uses it only for this agreement. This lasts during the agreement and for {{confidentiality_years|number, for example 3}} years after it, and for a trade secret as long as it remains one.</p>
+<p>This does not cover information that was already public or lawfully known, or that the law requires a party to disclose.</p>
+</section>
+
+<section class="clause" id="data">
+<h2>Personal data and access</h2>
+<p data-if="personal_data=none" data-label="contractor's access to personal data">The Contractor receives no access to personal data of the Client's customers or staff. The Client provides test data.</p>
+<p data-if="personal_data=inside">The Contractor works with personal data only inside the Client's systems, under its instructions, as far as the work needs it, and keeps it secret. The Contractor makes no copies.</p>
+<p data-if="personal_data=processor">The Contractor processes personal data for the Client on their own systems. Work with that data starts only after the parties have signed a data processing agreement.</p>
+<p>The Contractor protects accounts with two-factor login, does not share them, and reports a lost device or a suspected leak to {{security_contact|email or phone}} on the same day.</p>
+</section>
+
+<section class="clause" id="liability">
+<h2>Liability</h2>
+<p>Each party answers for damage it causes by its fault. The total liability of each party is limited to {{liability_cap|amount, for example the fee of the last 12 months}}.</p>
+<p>The limit does not apply to intent, gross negligence, injury to a person, breach of clause <a data-ref="confidentiality"></a> or an untrue confirmation about rights in clause <a data-ref="rights"></a>, nor where the law does not allow a limit.</p>
+<aside class="note">The contractor will ask to delete the exceptions for confidentiality and rights, or for a higher cap instead. Both are usual. Ask whether they have professional insurance.</aside>
+</section>
+
+<section class="clause" id="end">
+<h2>Duration and end</h2>
+<p>This agreement starts on {{start|date}} and ends when the Results are delivered and paid, at the latest on {{end|date}}.</p>
+<p>Either party may end it with {{notice_days|number, for example 14}} days' written notice. The Client then pays for accepted Results and for the work done until that day that it receives.</p>
+<p>Either party may end it at once if the other seriously breaches it and does not put this right within 14 days after a written warning, or for another reason for which the law allows it.</p>
+<p>At the end the Contractor hands over all Results including unfinished ones, source files and documentation, returns equipment, and deletes the Client's data and Confidential Information. The Client removes the Contractor's access on the last day.</p>
+<p>Clauses <a data-ref="rights"></a>, <a data-ref="confidentiality"></a> and <a data-ref="liability"></a> continue after the end.</p>
+</section>
+
+<section class="clause" id="final">
+<h2>Law and form</h2>
+<p>{{governing_law|for example Polish}} law applies. Disputes go to the courts of {{courts|city}}.</p>
+<p>The parties sign {{signature_form|by hand on paper, or with qualified electronic signatures}}. Changes need the same form.</p>
+<aside class="note">If the contractor works in another country than the company, protective rules of that country can apply whatever this clause says.</aside>
+</section>
+
+<table class="signatures">
+<tr><td><strong>The Client</strong></td><td><strong>The Contractor</strong></td></tr>
+<tr><td>{{ours.signatory|name and function}}<br><br><span class="blank"></span></td><td>{{theirs.signatory|name}}<br><br><span class="blank"></span></td></tr>
+</table>
+
+<section class="annex" id="statement">
+<h2>Description of the work</h2>
+<table>
+<thead><tr><th>Result</th><th>It is done when</th><th>By</th><th>Fee</th></tr></thead>
+<tbody>
+<tr data-each="results"><td>{{.result|what is delivered}}</td><td>{{.test|a check both sides can run}}</td><td>{{.due|date}}</td><td>{{.fee|amount, or "by time"}}</td></tr>
+</tbody>
+</table>
+<p>Not included: {{not_included|what the contractor does not do}}.</p>
+<p>The Client provides: {{client_provides|information, access, decisions, with dates}}.</p>
+<p>Contacts: {{contacts|one person on each side}}.</p>
+</section>
+
+<section class="annex" id="uses">
+<h2>Ways of use</h2>
+<ol>
+<li>copying a Result permanently or temporarily, in whole or in part, by any means, including loading, displaying, running, transmitting and storing it;</li>
+<li>translating, adapting and changing it, and using the changed version in all the ways listed here;</li>
+<li>distributing originals and copies, including sale, lending and rental;</li>
+<li>making it available on the internet, in apps and as a service, so that anyone can reach it at a place and time they choose;</li>
+<li>combining it with other software, content or devices;</li>
+<li>showing it in public, also in advertising and presentations.</li>
+</ol>
+<p data-if="law=fr">Each of these rights is transferred in full extent, for making, operating, selling and promoting the Client's products and services, worldwide and for the full legal term of protection.</p>
+</section>
+</body>
+</html>

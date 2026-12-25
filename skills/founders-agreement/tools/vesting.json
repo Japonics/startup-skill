@@ -1,0 +1,238 @@
+{
+  "id": "vesting",
+  "type": "calculator",
+  "title": {
+    "pl": "Ile zostaje po odejściu",
+    "en": "What stays after someone leaves"
+  },
+  "intro": {
+    "pl": "Wpisz dane jednej osoby. Zobaczysz, ile zachowa, a ile wróci do odkupu.",
+    "en": "Enter one person's data. You will see how much they keep and how much is bought back."
+  },
+  "inputs": [
+    {
+      "id": "stake",
+      "label": {
+        "pl": "Udział w spółce",
+        "en": "Stake in the company"
+      },
+      "unit": {
+        "pl": "%",
+        "en": "%"
+      },
+      "value": 40,
+      "min": 1,
+      "max": 100,
+      "step": 1
+    },
+    {
+      "id": "worked",
+      "label": {
+        "pl": "Przepracowane miesiące",
+        "en": "Months worked"
+      },
+      "unit": {
+        "pl": "mies.",
+        "en": "months"
+      },
+      "value": 14,
+      "min": 0,
+      "max": 72,
+      "step": 1
+    },
+    {
+      "id": "period",
+      "label": {
+        "pl": "Okres vestingu",
+        "en": "Vesting period"
+      },
+      "value": 48,
+      "options": [
+        {
+          "label": {
+            "pl": "3 lata",
+            "en": "3 years"
+          },
+          "value": 36
+        },
+        {
+          "label": {
+            "pl": "4 lata",
+            "en": "4 years"
+          },
+          "value": 48
+        },
+        {
+          "label": {
+            "pl": "5 lat",
+            "en": "5 years"
+          },
+          "value": 60
+        }
+      ]
+    },
+    {
+      "id": "cliff",
+      "label": {
+        "pl": "Próg na start (cliff)",
+        "en": "Cliff"
+      },
+      "hint": {
+        "pl": "Kto odejdzie przed progiem, nie zachowuje nic.",
+        "en": "Anyone who leaves before it keeps nothing."
+      },
+      "value": 12,
+      "options": [
+        {
+          "label": {
+            "pl": "brak",
+            "en": "none"
+          },
+          "value": 0
+        },
+        {
+          "label": {
+            "pl": "6 miesięcy",
+            "en": "6 months"
+          },
+          "value": 6
+        },
+        {
+          "label": {
+            "pl": "12 miesięcy",
+            "en": "12 months"
+          },
+          "value": 12
+        }
+      ]
+    },
+    {
+      "id": "exit",
+      "label": {
+        "pl": "Cena sprzedaży firmy w przyszłości",
+        "en": "Future sale price of the company"
+      },
+      "hint": {
+        "pl": "Załóż dowolną kwotę, żeby zobaczyć skalę.",
+        "en": "Assume any amount to see the scale."
+      },
+      "unit": {
+        "pl": "€",
+        "en": "€"
+      },
+      "value": 2000000,
+      "min": 0,
+      "max": 20000000,
+      "step": 100000
+    }
+  ],
+  "outputs": [
+    {
+      "id": "earned",
+      "label": {
+        "pl": "Zarobiona część pakietu",
+        "en": "Part of the stake earned"
+      },
+      "formula": "worked < cliff ? 0 : min(100, 100 * worked / period)",
+      "format": "percent",
+      "digits": 0
+    },
+    {
+      "id": "keeps",
+      "label": {
+        "pl": "Zostaje przy osobie",
+        "en": "The person keeps"
+      },
+      "formula": "stake * earned / 100",
+      "format": "percent",
+      "digits": 1,
+      "primary": true
+    },
+    {
+      "id": "back",
+      "label": {
+        "pl": "Do odkupu",
+        "en": "To buy back"
+      },
+      "formula": "stake - keeps",
+      "format": "percent",
+      "digits": 1
+    },
+    {
+      "id": "worth",
+      "label": {
+        "pl": "Wartość zachowanej części przy sprzedaży",
+        "en": "Value of the kept part at a sale"
+      },
+      "formula": "exit * keeps / 100",
+      "format": "money",
+      "currency": "EUR"
+    },
+    {
+      "id": "without",
+      "label": {
+        "pl": "Tyle byłoby bez vestingu",
+        "en": "What it would be without vesting"
+      },
+      "formula": "exit * stake / 100",
+      "format": "money",
+      "currency": "EUR"
+    }
+  ],
+  "bars": [
+    "keeps",
+    "back"
+  ],
+  "verdicts": [
+    {
+      "when": "worked < cliff",
+      "tone": "warn",
+      "text": {
+        "pl": "Odejście przed progiem: cały pakiet wraca do odkupu. Sprawdźcie, czy to uczciwe przy chorobie lub wspólnej decyzji.",
+        "en": "Leaving before the cliff: the whole stake is bought back. Check whether that is fair in case of illness or a joint decision."
+      }
+    },
+    {
+      "when": "back <= 0",
+      "tone": "good",
+      "text": {
+        "pl": "Cały pakiet jest zarobiony. Odejście nie uruchamia odkupu z vestingu.",
+        "en": "The whole stake is earned. Leaving does not trigger a vesting buyback."
+      }
+    },
+    {
+      "when": "keeps >= 20",
+      "tone": "warn",
+      "text": {
+        "pl": "Osoba poza firmą zachowa duży pakiet. Ustalcie wcześniej, jak głosuje i czy możecie go odkupić po wycenie.",
+        "en": "Someone outside the company keeps a large stake. Agree in advance how they vote and whether you can buy it at a valuation."
+      }
+    },
+    {
+      "when": "true",
+      "tone": "good",
+      "text": {
+        "pl": "Osoba zachowuje to, co zarobiła, a większość udziałów wraca do ludzi, którzy zostają. O to chodzi w vestingu.",
+        "en": "The person keeps what they earned and most of the stake returns to those who stay. That is the point of vesting."
+      }
+    }
+  ],
+  "note": {
+    "pl": "Liczymy przyrost co miesiąc od pierwszego dnia. Przed progiem nic nie zostaje, a w dniu progu zarobiona część pojawia się od razu. Bez podatków i rozwodnienia.",
+    "en": "Equity builds monthly from day one. Nothing is kept before the cliff, and on the cliff date the earned part appears at once. Taxes and dilution are left out."
+  },
+  "article": {
+    "title": {
+      "pl": "Vesting i odejście wspólnika",
+      "en": "Vesting and leaver clauses"
+    },
+    "url": {
+      "en": "https://japonics.io/startups/cookbook/vesting",
+      "pl": "https://japonics.io/startupy/cookbook/vesting"
+    },
+    "chapter": "cofounders",
+    "checkedOn": "2026-12-22",
+    "validUntil": "2027-06-20",
+    "review": "lawyer"
+  }
+}

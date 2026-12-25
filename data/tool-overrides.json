@@ -1,0 +1,2496 @@
+{
+  "eic-pre-accelerator": {
+    "replace": {
+      "type": "calculator",
+      "title": {
+        "en": "Work out the budget and your share",
+        "pl": "Policz budżet i wkład własny"
+      },
+      "intro": {
+        "en": "Take the rate, the limits and the list of countries from the current call on the EIC page. The tool does not know them.",
+        "pl": "Stawkę, limity i listę krajów weź z aktualnego naboru na stronie EIC. Narzędzie ich nie zna."
+      },
+      "inputs": [
+        {
+          "id": "eligible",
+          "label": {
+            "en": "Is your country on the list of the call?",
+            "pl": "Czy Twój kraj jest na liście naboru?"
+          },
+          "hint": {
+            "en": "The programme is open only to selected countries.",
+            "pl": "Program jest otwarty tylko dla wybranych krajów."
+          },
+          "value": 1,
+          "options": [
+            {
+              "label": {
+                "en": "Yes, it is on the list",
+                "pl": "Tak, jest na liście"
+              },
+              "value": 1
+            },
+            {
+              "label": {
+                "en": "No",
+                "pl": "Nie"
+              },
+              "value": 0
+            }
+          ]
+        },
+        {
+          "id": "cost",
+          "label": {
+            "en": "Total project cost",
+            "pl": "Koszt całego projektu"
+          },
+          "unit": {
+            "en": "EUR",
+            "pl": "EUR"
+          },
+          "value": 900000,
+          "min": 0,
+          "max": 10000000,
+          "step": 10000
+        },
+        {
+          "id": "months",
+          "label": {
+            "en": "Project length",
+            "pl": "Długość projektu"
+          },
+          "unit": {
+            "en": "months",
+            "pl": "mies."
+          },
+          "value": 20,
+          "min": 1,
+          "max": 60,
+          "step": 1
+        },
+        {
+          "id": "have",
+          "label": {
+            "en": "Money you already have for the project",
+            "pl": "Pieniądze, które już masz na projekt"
+          },
+          "hint": {
+            "en": "From founders, an investor or sales",
+            "pl": "Od wspólników, inwestora albo ze sprzedaży"
+          },
+          "unit": {
+            "en": "EUR",
+            "pl": "EUR"
+          },
+          "value": 150000,
+          "min": 0,
+          "max": 10000000,
+          "step": 10000
+        },
+        {
+          "id": "rate",
+          "label": {
+            "en": "Share of costs covered by the grant",
+            "pl": "Część kosztów pokrywana przez dotację"
+          },
+          "hint": {
+            "en": "Invented example. Enter the current figure from the official page.",
+            "pl": "Zmyślony przykład. Wpisz aktualną wartość z oficjalnej strony."
+          },
+          "unit": {
+            "en": "%",
+            "pl": "%"
+          },
+          "value": 60,
+          "min": 1,
+          "max": 100,
+          "step": 1
+        },
+        {
+          "id": "cap",
+          "label": {
+            "en": "Highest grant in the call",
+            "pl": "Najwyższa dotacja w naborze"
+          },
+          "hint": {
+            "en": "Invented example. Enter the current figure from the official page.",
+            "pl": "Zmyślony przykład. Wpisz aktualną wartość z oficjalnej strony."
+          },
+          "unit": {
+            "en": "EUR",
+            "pl": "EUR"
+          },
+          "value": 800000,
+          "min": 0,
+          "max": 10000000,
+          "step": 10000
+        },
+        {
+          "id": "floor",
+          "label": {
+            "en": "Lowest grant in the call",
+            "pl": "Najniższa dotacja w naborze"
+          },
+          "hint": {
+            "en": "Invented example. Enter the current figure from the official page.",
+            "pl": "Zmyślony przykład. Wpisz aktualną wartość z oficjalnej strony."
+          },
+          "unit": {
+            "en": "EUR",
+            "pl": "EUR"
+          },
+          "value": 300000,
+          "min": 0,
+          "max": 10000000,
+          "step": 10000
+        },
+        {
+          "id": "advance",
+          "label": {
+            "en": "Part of the grant paid at the start",
+            "pl": "Część dotacji wypłacana na początku"
+          },
+          "hint": {
+            "en": "Invented example. Enter the current figure from the official page.",
+            "pl": "Zmyślony przykład. Wpisz aktualną wartość z oficjalnej strony."
+          },
+          "unit": {
+            "en": "%",
+            "pl": "%"
+          },
+          "value": 50,
+          "min": 0,
+          "max": 100,
+          "step": 1
+        }
+      ],
+      "outputs": [
+        {
+          "id": "grant",
+          "label": {
+            "en": "Grant",
+            "pl": "Dotacja"
+          },
+          "formula": "min(cost * rate / 100, cap)",
+          "format": "money",
+          "currency": "EUR",
+          "primary": true
+        },
+        {
+          "id": "own",
+          "label": {
+            "en": "Your share",
+            "pl": "Twój wkład"
+          },
+          "formula": "cost - grant",
+          "format": "money",
+          "currency": "EUR"
+        },
+        {
+          "id": "missing",
+          "label": {
+            "en": "Still missing",
+            "pl": "Brakuje jeszcze"
+          },
+          "formula": "max(0, own - have)",
+          "format": "money",
+          "currency": "EUR"
+        },
+        {
+          "id": "wait",
+          "label": {
+            "en": "Part of the grant you wait for",
+            "pl": "Część dotacji, na którą czekasz"
+          },
+          "formula": "grant * (100 - advance) / 100",
+          "format": "money",
+          "currency": "EUR"
+        },
+        {
+          "id": "monthly",
+          "label": {
+            "en": "Project cost per month",
+            "pl": "Koszt projektu na miesiąc"
+          },
+          "formula": "cost / months",
+          "format": "money",
+          "currency": "EUR"
+        }
+      ],
+      "verdicts": [
+        {
+          "when": "eligible == 0",
+          "tone": "bad",
+          "text": {
+            "en": "A company in this country cannot apply. Treat the numbers as practice and look at EIC Accelerator and national programmes.",
+            "pl": "Firma z tego kraju nie może złożyć wniosku. Liczby zostaw jako ćwiczenie i sprawdź EIC Accelerator oraz programy krajowe."
+          }
+        },
+        {
+          "when": "grant < floor",
+          "tone": "bad",
+          "text": {
+            "en": "The grant comes out below the lowest amount in the call. The project is too small for this programme, or important work is missing from it.",
+            "pl": "Dotacja wychodzi poniżej minimum naboru. Projekt jest za mały na ten program albo brakuje w nim ważnych prac."
+          }
+        },
+        {
+          "when": "cost * rate / 100 > cap",
+          "tone": "warn",
+          "text": {
+            "en": "The project exceeds the grant's upper limit. You cover every euro above it, so consider a narrower scope.",
+            "pl": "Projekt przekracza górny limit dotacji. Każde euro powyżej płacisz z własnych pieniędzy, więc rozważ węższy zakres."
+          }
+        },
+        {
+          "when": "missing > 0",
+          "tone": "warn",
+          "text": {
+            "en": "The budget fits the programme, but your own share is short. Find its source before you start writing.",
+            "pl": "Budżet pasuje do programu, ale brakuje wkładu własnego. Znajdź jego źródło, zanim zaczniesz pisać wniosek."
+          }
+        },
+        {
+          "when": "true",
+          "tone": "good",
+          "text": {
+            "en": "The budget is within the limits you entered and you can cover your share. What matters most now is evidence that the technology works.",
+            "pl": "Budżet mieści się w podanych limitach i masz na wkład własny. Teraz najważniejsze są dowody, że technologia działa."
+          }
+        }
+      ],
+      "note": {
+        "en": "Your own share and the part of the grant paid later have to come from elsewhere in the meantime. The result is only as current as the terms you entered.",
+        "pl": "Wkład własny i część dotacji wypłacaną później musisz w tym czasie sfinansować z innych źródeł. Wynik jest tak aktualny jak warunki, które wpiszesz."
+      }
+    }
+  },
+  "smart-path": {
+    "replace": {
+      "type": "calculator",
+      "title": {
+        "en": "How much of your own money you need",
+        "pl": "Ile własnych pieniędzy potrzebujesz"
+      },
+      "intro": {
+        "en": "The grant percentage depends on company size, region and type of cost. Take it and the limits from the rules of the current call.",
+        "pl": "Poziom dofinansowania zależy od wielkości firmy, regionu i rodzaju kosztu. Weź go i limity z regulaminu aktualnego naboru."
+      },
+      "inputs": [
+        {
+          "id": "cost",
+          "label": {
+            "en": "Eligible project costs",
+            "pl": "Koszty kwalifikowane projektu"
+          },
+          "unit": {
+            "en": "PLN",
+            "pl": "zł"
+          },
+          "value": 2000000,
+          "min": 0,
+          "max": 200000000,
+          "step": 50000
+        },
+        {
+          "id": "aid",
+          "label": {
+            "en": "Grant percentage",
+            "pl": "Poziom dofinansowania"
+          },
+          "hint": {
+            "en": "Invented example. Enter the current figure from the official page.",
+            "pl": "Zmyślony przykład. Wpisz aktualną wartość z oficjalnej strony."
+          },
+          "unit": {
+            "en": "%",
+            "pl": "%"
+          },
+          "value": 40,
+          "min": 1,
+          "max": 100,
+          "step": 1
+        },
+        {
+          "id": "extra",
+          "label": {
+            "en": "Costs the grant does not cover",
+            "pl": "Koszty, których dotacja nie obejmie"
+          },
+          "hint": {
+            "en": "For example advertising and work on the application",
+            "pl": "Na przykład reklama i praca nad wnioskiem"
+          },
+          "unit": {
+            "en": "PLN",
+            "pl": "zł"
+          },
+          "value": 200000,
+          "min": 0,
+          "max": 50000000,
+          "step": 10000
+        },
+        {
+          "id": "have",
+          "label": {
+            "en": "Money you have for the project",
+            "pl": "Pieniądze, które masz na projekt"
+          },
+          "unit": {
+            "en": "PLN",
+            "pl": "zł"
+          },
+          "value": 500000,
+          "min": 0,
+          "max": 200000000,
+          "step": 10000
+        },
+        {
+          "id": "floor",
+          "label": {
+            "en": "Smallest project the call accepts",
+            "pl": "Najmniejszy projekt w naborze"
+          },
+          "hint": {
+            "en": "Invented example. Enter the current figure from the official page.",
+            "pl": "Zmyślony przykład. Wpisz aktualną wartość z oficjalnej strony."
+          },
+          "unit": {
+            "en": "PLN",
+            "pl": "zł"
+          },
+          "value": 1000000,
+          "min": 0,
+          "max": 200000000,
+          "step": 50000
+        },
+        {
+          "id": "cap",
+          "label": {
+            "en": "Highest grant in the call",
+            "pl": "Najwyższa dotacja w naborze"
+          },
+          "hint": {
+            "en": "Invented example. Enter the current figure from the official page.",
+            "pl": "Zmyślony przykład. Wpisz aktualną wartość z oficjalnej strony."
+          },
+          "unit": {
+            "en": "PLN",
+            "pl": "zł"
+          },
+          "value": 10000000,
+          "min": 0,
+          "max": 500000000,
+          "step": 50000
+        }
+      ],
+      "outputs": [
+        {
+          "id": "grant",
+          "label": {
+            "en": "Grant",
+            "pl": "Dotacja"
+          },
+          "formula": "min(cost * aid / 100, cap)",
+          "format": "money",
+          "currency": "PLN"
+        },
+        {
+          "id": "own",
+          "label": {
+            "en": "Your own money in total",
+            "pl": "Własne pieniądze łącznie"
+          },
+          "formula": "cost - grant + extra",
+          "format": "money",
+          "currency": "PLN",
+          "primary": true
+        },
+        {
+          "id": "missing",
+          "label": {
+            "en": "Missing",
+            "pl": "Brakuje"
+          },
+          "formula": "max(0, own - have)",
+          "format": "money",
+          "currency": "PLN"
+        }
+      ],
+      "verdicts": [
+        {
+          "when": "cost < floor",
+          "tone": "bad",
+          "text": {
+            "en": "The project is below the minimum you entered, so it cannot enter the call. Do not add spending by force, look for a smaller programme.",
+            "pl": "Projekt jest poniżej podanego minimum, więc nie wejdzie do naboru. Nie dokładaj wydatków na siłę, poszukaj mniejszego programu."
+          }
+        },
+        {
+          "when": "missing > 0",
+          "tone": "warn",
+          "text": {
+            "en": "You are short of your own share. Without a confirmed loan or investor the project will stop halfway.",
+            "pl": "Brakuje Ci wkładu własnego. Bez potwierdzonego kredytu lub inwestora projekt stanie w połowie."
+          }
+        },
+        {
+          "when": "true",
+          "tone": "good",
+          "text": {
+            "en": "The sums add up. Now check how you will pay invoices before you are reimbursed.",
+            "pl": "Rachunek się zgadza. Sprawdź jeszcze, z czego zapłacisz faktury, zanim dostaniesz zwrot."
+          }
+        }
+      ],
+      "note": {
+        "en": "The calculator leaves out VAT and interest on a bridging loan.",
+        "pl": "Kalkulator pomija VAT i odsetki od kredytu pomostowego."
+      }
+    }
+  },
+  "france-programmes": {
+    "replace": {
+      "type": "calculator",
+      "title": {
+        "en": "What you add to a Bourse French Tech Emergence",
+        "pl": "Ile dokładasz do Bourse French Tech Emergence"
+      },
+      "intro": {
+        "en": "The grant covers only part of the costs. Take the rate and ceiling from Bpifrance, and the lump-sum share of unemployment benefit (Arce) from Service Public.",
+        "pl": "Dotacja pokrywa tylko część kosztów. Stawkę i limit weź ze strony Bpifrance, a część zasiłku wypłacaną jednorazowo (Arce) ze strony Service Public."
+      },
+      "inputs": [
+        {
+          "id": "costs",
+          "label": {
+            "en": "Project costs",
+            "pl": "Koszty projektu"
+          },
+          "hint": {
+            "en": "Team time, prototype, market research, patents",
+            "pl": "Praca zespołu, prototyp, badanie rynku, patenty"
+          },
+          "unit": {
+            "en": "€",
+            "pl": "€"
+          },
+          "value": 60000,
+          "min": 0,
+          "max": 1000000,
+          "step": 1000
+        },
+        {
+          "id": "cover",
+          "label": {
+            "en": "Share of costs covered by the grant",
+            "pl": "Część kosztów pokrywana przez dotację"
+          },
+          "hint": {
+            "en": "Invented example. Enter the current figure from the official page.",
+            "pl": "Zmyślony przykład. Wpisz aktualną wartość z oficjalnej strony."
+          },
+          "unit": {
+            "en": "%",
+            "pl": "%"
+          },
+          "value": 60,
+          "min": 1,
+          "max": 100,
+          "step": 1
+        },
+        {
+          "id": "cap",
+          "label": {
+            "en": "Highest grant",
+            "pl": "Najwyższa dotacja"
+          },
+          "hint": {
+            "en": "Invented example. Enter the current figure from the official page.",
+            "pl": "Zmyślony przykład. Wpisz aktualną wartość z oficjalnej strony."
+          },
+          "unit": {
+            "en": "€",
+            "pl": "€"
+          },
+          "value": 50000,
+          "min": 0,
+          "max": 1000000,
+          "step": 1000
+        },
+        {
+          "id": "benefit",
+          "label": {
+            "en": "Unemployment benefit (ARE) still due to you",
+            "pl": "Pozostały zasiłek dla bezrobotnych (ARE)"
+          },
+          "hint": {
+            "en": "Enter 0 if you have no French benefit",
+            "pl": "Wpisz 0, jeśli nie masz francuskiego zasiłku"
+          },
+          "unit": {
+            "en": "€",
+            "pl": "€"
+          },
+          "value": 10000,
+          "min": 0,
+          "max": 300000,
+          "step": 500
+        },
+        {
+          "id": "lump",
+          "label": {
+            "en": "Part of the benefit paid as a lump sum",
+            "pl": "Część zasiłku wypłacana jednorazowo"
+          },
+          "hint": {
+            "en": "Invented example. Enter the current figure from the official page.",
+            "pl": "Zmyślony przykład. Wpisz aktualną wartość z oficjalnej strony."
+          },
+          "unit": {
+            "en": "%",
+            "pl": "%"
+          },
+          "value": 50,
+          "min": 0,
+          "max": 100,
+          "step": 1
+        },
+        {
+          "id": "cash",
+          "label": {
+            "en": "Savings for the project",
+            "pl": "Oszczędności na projekt"
+          },
+          "unit": {
+            "en": "€",
+            "pl": "€"
+          },
+          "value": 5000,
+          "min": 0,
+          "max": 1000000,
+          "step": 500
+        }
+      ],
+      "outputs": [
+        {
+          "id": "missing",
+          "label": {
+            "en": "Still missing",
+            "pl": "Brakuje jeszcze"
+          },
+          "formula": "max(0, costs - min(costs * cover / 100, cap) - benefit * lump / 100 - cash)",
+          "format": "money",
+          "currency": "EUR",
+          "primary": true
+        },
+        {
+          "id": "grant",
+          "label": {
+            "en": "Grant",
+            "pl": "Dotacja"
+          },
+          "formula": "min(costs * cover / 100, cap)",
+          "format": "money",
+          "currency": "EUR"
+        },
+        {
+          "id": "own",
+          "label": {
+            "en": "Your own share",
+            "pl": "Twój wkład"
+          },
+          "formula": "costs - grant",
+          "format": "money",
+          "currency": "EUR"
+        },
+        {
+          "id": "arce",
+          "label": {
+            "en": "Arce",
+            "pl": "Arce"
+          },
+          "formula": "benefit * lump / 100",
+          "format": "money",
+          "currency": "EUR"
+        }
+      ],
+      "verdicts": [
+        {
+          "when": "missing > own / 2",
+          "tone": "bad",
+          "text": {
+            "en": "More than half of your own share is missing. Make the project smaller, or find a partner, a customer or a loan first.",
+            "pl": "Brakuje ponad połowy wkładu własnego. Zmniejsz projekt albo najpierw znajdź partnera, klienta lub pożyczkę."
+          }
+        },
+        {
+          "when": "missing > 0",
+          "tone": "warn",
+          "text": {
+            "en": "Only a part is missing. Ask your local Initiative France network about an honour loan (prêt d'honneur).",
+            "pl": "Brakuje tylko części. Zapytaj lokalną sieć Initiative France o pożyczkę honorową (prêt d'honneur)."
+          }
+        },
+        {
+          "when": "true",
+          "tone": "good",
+          "text": {
+            "en": "The budget adds up. Keep a reserve for living costs, because the last part of the grant comes after the work is done.",
+            "pl": "Budżet się zgadza. Zostaw rezerwę na życie, bo ostatnia część dotacji przychodzi po zakończeniu prac."
+          }
+        }
+      ],
+      "note": {
+        "en": "Estimates only. A supplementary pension contribution is deducted from Arce, and Bpifrance sets the final grant rate.",
+        "pl": "Kwoty orientacyjne. Od Arce odliczana jest składka na emerytury dodatkowe, a ostateczną stawkę dotacji ustala Bpifrance."
+      }
+    }
+  },
+  "employment-office-grant": {
+    "replace": {
+      "type": "calculator",
+      "title": {
+        "en": "What you get and what VAT you return",
+        "pl": "Ile dostaniesz i ile VAT oddasz"
+      },
+      "intro": {
+        "en": "Ask the office about its limit and enter it in the second field.",
+        "pl": "Zapytaj urząd o jego limit i wpisz go w drugim polu."
+      },
+      "inputs": [
+        {
+          "id": "plan",
+          "label": {
+            "en": "Purchases in your application, with VAT",
+            "pl": "Zakupy we wniosku, z VAT"
+          },
+          "unit": {
+            "en": "PLN",
+            "pl": "zł"
+          },
+          "value": 30000,
+          "min": 0,
+          "max": 500000,
+          "step": 500
+        },
+        {
+          "id": "limit",
+          "label": {
+            "en": "Your office's limit",
+            "pl": "Limit Twojego urzędu"
+          },
+          "hint": {
+            "en": "Invented example. The office announces its limit with each call.",
+            "pl": "Zmyślony przykład. Urząd podaje limit przy każdym naborze."
+          },
+          "unit": {
+            "en": "PLN",
+            "pl": "zł"
+          },
+          "value": 25000,
+          "min": 0,
+          "max": 500000,
+          "step": 500
+        },
+        {
+          "id": "vat",
+          "label": {
+            "en": "Will you deduct VAT?",
+            "pl": "Czy będziesz odliczać VAT?"
+          },
+          "value": 0,
+          "options": [
+            {
+              "label": {
+                "en": "No, I use the exemption",
+                "pl": "Nie, korzystam ze zwolnienia"
+              },
+              "value": 0
+            },
+            {
+              "label": {
+                "en": "Yes, I register for VAT",
+                "pl": "Tak, rejestruję się do VAT"
+              },
+              "value": 1
+            }
+          ]
+        },
+        {
+          "id": "vatrate",
+          "label": {
+            "en": "VAT rate on the purchases",
+            "pl": "Stawka VAT na zakupach"
+          },
+          "hint": {
+            "en": "Invented example. Read the rate from the quote or invoice.",
+            "pl": "Zmyślony przykład. Odczytaj stawkę z oferty lub faktury."
+          },
+          "unit": {
+            "en": "%",
+            "pl": "%"
+          },
+          "value": 20,
+          "min": 0,
+          "max": 30,
+          "step": 1
+        }
+      ],
+      "outputs": [
+        {
+          "id": "grant",
+          "label": {
+            "en": "Grant",
+            "pl": "Dotacja"
+          },
+          "formula": "min(plan, limit)",
+          "format": "money",
+          "currency": "PLN",
+          "primary": true
+        },
+        {
+          "id": "add",
+          "label": {
+            "en": "You add to the purchases",
+            "pl": "Dokładasz do zakupów"
+          },
+          "formula": "plan - grant",
+          "format": "money",
+          "currency": "PLN"
+        },
+        {
+          "id": "back",
+          "label": {
+            "en": "VAT to return to the office",
+            "pl": "VAT do zwrotu urzędowi"
+          },
+          "formula": "vat == 1 ? grant * vatrate / (100 + vatrate) : 0",
+          "format": "money",
+          "currency": "PLN"
+        },
+        {
+          "id": "stays",
+          "label": {
+            "en": "Stays in the business",
+            "pl": "Zostaje w firmie"
+          },
+          "formula": "grant - back",
+          "format": "money",
+          "currency": "PLN"
+        }
+      ],
+      "verdicts": [
+        {
+          "when": "add > plan * 0.25",
+          "tone": "warn",
+          "text": {
+            "en": "You pay for a large part of the purchases yourself. Choose what you cannot start without and buy the rest from first revenue.",
+            "pl": "Dużą część zakupów opłacasz z własnych pieniędzy. Wybierz to, bez czego nie ruszysz, a resztę kup z pierwszych przychodów."
+          }
+        },
+        {
+          "when": "vat == 1",
+          "tone": "warn",
+          "text": {
+            "en": "Put the VAT in a separate account as soon as you deduct it. The grant contract says by when you return it.",
+            "pl": "Odłóż VAT na osobne konto, gdy tylko go odliczysz. Termin zwrotu podaje umowa o dofinansowanie."
+          }
+        },
+        {
+          "when": "true",
+          "tone": "good",
+          "text": {
+            "en": "The amount fits the limit. Now check what security the office requires.",
+            "pl": "Kwota mieści się w limicie. Sprawdź jeszcze, jakiego zabezpieczenia wymaga urząd."
+          }
+        }
+      ],
+      "note": {
+        "en": "One VAT rate for all purchases. With several rates, work out each group separately.",
+        "pl": "Jedna stawka VAT dla wszystkich zakupów. Przy kilku stawkach policz każdą grupę osobno."
+      }
+    }
+  },
+  "uk-programmes": {
+    "replace": {
+      "type": "calculator",
+      "title": {
+        "en": "What your investors really risk",
+        "pl": "Ile naprawdę ryzykują Twoi inwestorzy"
+      },
+      "intro": {
+        "en": "Work out how much of your round fits into SEIS, how much could go through EIS and how much tax investors get back. Take the company limit and both relief rates from GOV.UK.",
+        "pl": "Policz, jaka część rundy zmieści się w SEIS, ile może wejść przez EIS i ile podatku odzyskają inwestorzy. Limit spółki i obie stawki ulgi weź z GOV.UK."
+      },
+      "inputs": [
+        {
+          "id": "round",
+          "label": {
+            "en": "How much you are raising",
+            "pl": "Ile zbierasz"
+          },
+          "unit": {
+            "en": "£",
+            "pl": "£"
+          },
+          "value": 200000,
+          "min": 0,
+          "max": 10000000,
+          "step": 5000
+        },
+        {
+          "id": "used",
+          "label": {
+            "en": "Aid and earlier SEIS money that count towards the limit",
+            "pl": "Pomoc i wcześniejszy SEIS wliczane do limitu"
+          },
+          "hint": {
+            "en": "GOV.UK says which period to add up",
+            "pl": "Za jaki okres sumować, podaje GOV.UK"
+          },
+          "unit": {
+            "en": "£",
+            "pl": "£"
+          },
+          "value": 10000,
+          "min": 0,
+          "max": 5000000,
+          "step": 1000
+        },
+        {
+          "id": "pre",
+          "label": {
+            "en": "Company valuation before the round",
+            "pl": "Wycena spółki przed rundą"
+          },
+          "unit": {
+            "en": "£",
+            "pl": "£"
+          },
+          "value": 1000000,
+          "min": 0,
+          "max": 100000000,
+          "step": 10000
+        },
+        {
+          "id": "cap",
+          "label": {
+            "en": "SEIS limit for one company",
+            "pl": "Limit SEIS dla jednej spółki"
+          },
+          "hint": {
+            "en": "Invented example. Enter the current figure from the official page.",
+            "pl": "Zmyślony przykład. Wpisz aktualną wartość z oficjalnej strony."
+          },
+          "unit": {
+            "en": "£",
+            "pl": "£"
+          },
+          "value": 150000,
+          "min": 0,
+          "max": 5000000,
+          "step": 1000
+        },
+        {
+          "id": "seisrate",
+          "label": {
+            "en": "SEIS relief rate",
+            "pl": "Stawka ulgi SEIS"
+          },
+          "hint": {
+            "en": "Invented example. Enter the current figure from the official page.",
+            "pl": "Zmyślony przykład. Wpisz aktualną wartość z oficjalnej strony."
+          },
+          "unit": {
+            "en": "%",
+            "pl": "%"
+          },
+          "value": 40,
+          "min": 0,
+          "max": 100,
+          "step": 1
+        },
+        {
+          "id": "eisrate",
+          "label": {
+            "en": "EIS relief rate",
+            "pl": "Stawka ulgi EIS"
+          },
+          "hint": {
+            "en": "Invented example. Enter the current figure from the official page.",
+            "pl": "Zmyślony przykład. Wpisz aktualną wartość z oficjalnej strony."
+          },
+          "unit": {
+            "en": "%",
+            "pl": "%"
+          },
+          "value": 20,
+          "min": 0,
+          "max": 100,
+          "step": 1
+        }
+      ],
+      "outputs": [
+        {
+          "id": "net",
+          "label": {
+            "en": "Investors' cost after relief",
+            "pl": "Koszt inwestorów po uldze"
+          },
+          "formula": "round - min(round, max(0, cap - used)) * seisrate / 100 - max(0, round - max(0, cap - used)) * eisrate / 100",
+          "format": "money",
+          "currency": "GBP",
+          "primary": true
+        },
+        {
+          "id": "seis",
+          "label": {
+            "en": "SEIS part",
+            "pl": "Część w SEIS"
+          },
+          "formula": "min(round, max(0, cap - used))",
+          "format": "money",
+          "currency": "GBP"
+        },
+        {
+          "id": "eis",
+          "label": {
+            "en": "EIS part",
+            "pl": "Część w EIS"
+          },
+          "formula": "round - seis",
+          "format": "money",
+          "currency": "GBP"
+        },
+        {
+          "id": "relief",
+          "label": {
+            "en": "Tax they can get back",
+            "pl": "Podatek do odzyskania"
+          },
+          "formula": "seis * seisrate / 100 + eis * eisrate / 100",
+          "format": "money",
+          "currency": "GBP"
+        },
+        {
+          "id": "given",
+          "label": {
+            "en": "You give up",
+            "pl": "Oddajesz"
+          },
+          "formula": "pre + round > 0 ? round / (pre + round) * 100 : 0",
+          "format": "percent",
+          "digits": 1
+        }
+      ],
+      "verdicts": [
+        {
+          "when": "given > 25",
+          "tone": "warn",
+          "text": {
+            "en": "You are giving up over a quarter of the company in a first round. The tax relief pleases the investor, but the equity is yours to lose.",
+            "pl": "W pierwszej rundzie oddajesz ponad ćwierć firmy. Ulga cieszy inwestora, ale udziały tracisz Ty."
+          }
+        },
+        {
+          "when": "eis > 0",
+          "tone": "warn",
+          "text": {
+            "en": "The round does not fit into SEIS. SEIS shares have to come before EIS shares, so ask an adviser how to order and date the two issues.",
+            "pl": "Runda nie mieści się w SEIS. Udziały SEIS muszą być przed EIS, więc zapytaj doradcę o kolejność i daty obu emisji."
+          }
+        },
+        {
+          "when": "true",
+          "tone": "good",
+          "text": {
+            "en": "The whole round fits the SEIS limit you entered. Ask HMRC for advance assurance before anyone sends money.",
+            "pl": "Cała runda mieści się w podanym limicie SEIS. Wystąp do HMRC o wstępne potwierdzenie, zanim ktoś przeleje pieniądze."
+          }
+        }
+      ],
+      "note": {
+        "en": "Assumes the company and the investors meet the conditions, pay UK income tax and stay within their own limits.",
+        "pl": "Zakłada, że spółka i inwestorzy spełniają warunki, płacą podatek dochodowy w Wielkiej Brytanii i mieszczą się we własnych limitach."
+      }
+    }
+  },
+  "what-you-give-up": {
+    "replace": {
+      "type": "calculator",
+      "title": {
+        "en": "Work out what you give up",
+        "pl": "Policz, co oddajesz"
+      },
+      "intro": {
+        "en": "Copy the terms from the programme's own page or contract. All amounts in one currency. Many programmes have two parts: a fixed share now and money that converts later.",
+        "pl": "Przepisz warunki ze strony lub umowy programu. Wszystkie kwoty w jednej walucie. Wiele programów ma dwie części: stały udział teraz i pieniądze, które zamienią się na udziały później."
+      },
+      "inputs": [
+        {
+          "id": "equity",
+          "label": {
+            "en": "Share given at once",
+            "pl": "Udział oddawany od razu"
+          },
+          "hint": {
+            "en": "Invented example. Enter the current figure from the official page.",
+            "pl": "Zmyślony przykład. Wpisz aktualną wartość z oficjalnej strony."
+          },
+          "unit": {
+            "en": "%",
+            "pl": "%"
+          },
+          "value": 6,
+          "min": 0,
+          "max": 50,
+          "step": 0.1
+        },
+        {
+          "id": "cash",
+          "label": {
+            "en": "Money for that share, in thousands",
+            "pl": "Pieniądze za ten udział, w tysiącach"
+          },
+          "hint": {
+            "en": "Invented example. Enter the current figure from the official page.",
+            "pl": "Zmyślony przykład. Wpisz aktualną wartość z oficjalnej strony."
+          },
+          "unit": {
+            "en": "thousand",
+            "pl": "tys."
+          },
+          "value": 100,
+          "min": 0,
+          "max": 10000,
+          "step": 5
+        },
+        {
+          "id": "safe",
+          "label": {
+            "en": "Money that converts later, in thousands",
+            "pl": "Pieniądze zamieniane na udziały później, w tysiącach"
+          },
+          "hint": {
+            "en": "Invented example. The part paid as a SAFE or convertible loan. Enter 0 if there is none.",
+            "pl": "Zmyślony przykład. Część wypłacana jako SAFE lub pożyczka konwertowana. Wpisz 0, jeśli jej nie ma."
+          },
+          "unit": {
+            "en": "thousand",
+            "pl": "tys."
+          },
+          "value": 200,
+          "min": 0,
+          "max": 10000,
+          "step": 5
+        },
+        {
+          "id": "cap",
+          "label": {
+            "en": "Valuation cap in your next SAFE",
+            "pl": "Limit wyceny w Twoim następnym SAFE"
+          },
+          "hint": {
+            "en": "The lowest valuation the next investor accepts",
+            "pl": "Najniższa wycena, na którą zgodzi się następny inwestor"
+          },
+          "unit": {
+            "en": "m",
+            "pl": "mln"
+          },
+          "value": 10,
+          "min": 0.5,
+          "max": 200,
+          "step": 0.5
+        },
+        {
+          "id": "sold",
+          "label": {
+            "en": "Share bought by investors in the next round",
+            "pl": "Udział sprzedany inwestorom w następnej rundzie"
+          },
+          "unit": {
+            "en": "%",
+            "pl": "%"
+          },
+          "value": 20,
+          "min": 0,
+          "max": 60,
+          "step": 1
+        }
+      ],
+      "outputs": [
+        {
+          "id": "fixed",
+          "label": {
+            "en": "You give up at once",
+            "pl": "Oddajesz od razu"
+          },
+          "formula": "equity",
+          "format": "percent",
+          "digits": 1
+        },
+        {
+          "id": "later",
+          "label": {
+            "en": "You give up later, for the second part",
+            "pl": "Oddajesz później, za drugą część"
+          },
+          "formula": "safe / (cap * 1000) * 100",
+          "format": "percent",
+          "digits": 1
+        },
+        {
+          "id": "total",
+          "label": {
+            "en": "Total for the programme",
+            "pl": "Razem za program"
+          },
+          "formula": "fixed + later",
+          "format": "percent",
+          "digits": 1,
+          "primary": true
+        },
+        {
+          "id": "left",
+          "label": {
+            "en": "Left for the team after the next round",
+            "pl": "Zostaje zespołowi po następnej rundzie"
+          },
+          "formula": "(100 - total) * (1 - sold / 100)",
+          "format": "percent",
+          "digits": 1
+        },
+        {
+          "id": "money",
+          "label": {
+            "en": "Money from both parts, in thousands",
+            "pl": "Pieniądze z obu części, w tysiącach"
+          },
+          "formula": "cash + safe",
+          "format": "number"
+        },
+        {
+          "id": "price",
+          "label": {
+            "en": "Company value implied by the first part, in thousands",
+            "pl": "Wycena firmy wynikająca z pierwszej części, w tysiącach"
+          },
+          "formula": "equity > 0 ? cash / equity * 100 : 0",
+          "format": "number"
+        }
+      ],
+      "verdicts": [
+        {
+          "when": "total > 13",
+          "tone": "bad",
+          "text": {
+            "en": "A lot for a first cheque. At a low valuation the second part gets expensive. Check whether you could do without it.",
+            "pl": "Dużo jak na pierwszy czek. Przy niskiej wycenie druga część robi się droga. Sprawdź, czy dasz radę bez niej."
+          }
+        },
+        {
+          "when": "total > 9",
+          "tone": "warn",
+          "text": {
+            "en": "A noticeable price. The question is whether the programme lifts the company's value by more than it costs.",
+            "pl": "Odczuwalna cena. Pytanie, czy program podniesie wartość firmy bardziej, niż kosztuje."
+          }
+        },
+        {
+          "when": "true",
+          "tone": "good",
+          "text": {
+            "en": "A small share. Now check how much money and how much of people's time you get.",
+            "pl": "Niewielki udział. Sprawdź teraz, ile dostajesz pieniędzy i ile czasu konkretnych ludzi."
+          }
+        }
+      ],
+      "note": {
+        "en": "Simplified: the cap is treated as post-money, and the option pool, fees and further payments are left out. The 9% and 13% thresholds are our rule of thumb.",
+        "pl": "Uproszczenie: limit traktujemy jako wycenę po inwestycji, a pulę opcji, opłaty i dalsze wpłaty pomijamy. Progi 9% i 13% to nasza zasada orientacyjna."
+      }
+    }
+  },
+  "grant-glossary": {
+    "replace": {
+      "type": "calculator",
+      "title": {
+        "en": "How much de minimis limit you have left",
+        "pl": "Ile zostało Ci limitu de minimis"
+      },
+      "intro": {
+        "en": "Add up aid counted together with linked companies. Take the ceiling and the period from the regulation in force or from the call.",
+        "pl": "Zsumuj pomoc razem z firmami powiązanymi. Limit i okres weź z obowiązującego rozporządzenia lub z dokumentów naboru."
+      },
+      "inputs": [
+        {
+          "id": "own",
+          "label": {
+            "en": "Aid your company has received",
+            "pl": "Pomoc, którą dostała Twoja firma"
+          },
+          "hint": {
+            "en": "The euro amounts are in aid decisions or certificates",
+            "pl": "Kwoty w euro są w decyzjach lub zaświadczeniach"
+          },
+          "unit": {
+            "en": "EUR",
+            "pl": "EUR"
+          },
+          "value": 40000,
+          "min": 0,
+          "max": 5000000,
+          "step": 1000
+        },
+        {
+          "id": "linked",
+          "label": {
+            "en": "Aid received by linked companies",
+            "pl": "Pomoc dla firm powiązanych"
+          },
+          "hint": {
+            "en": "For example your other company in the same country",
+            "pl": "Na przykład Twoja druga firma w tym samym kraju"
+          },
+          "unit": {
+            "en": "EUR",
+            "pl": "EUR"
+          },
+          "value": 0,
+          "min": 0,
+          "max": 5000000,
+          "step": 1000
+        },
+        {
+          "id": "plan",
+          "label": {
+            "en": "Aid you want to apply for",
+            "pl": "Pomoc, o którą chcesz wystąpić"
+          },
+          "unit": {
+            "en": "EUR",
+            "pl": "EUR"
+          },
+          "value": 75000,
+          "min": 0,
+          "max": 5000000,
+          "step": 1000
+        },
+        {
+          "id": "limit",
+          "label": {
+            "en": "Current ceiling for one company",
+            "pl": "Aktualny limit dla jednej firmy"
+          },
+          "hint": {
+            "en": "Invented example. Enter the current figure from the official page.",
+            "pl": "Zmyślony przykład. Wpisz aktualną wartość z oficjalnej strony."
+          },
+          "unit": {
+            "en": "EUR",
+            "pl": "EUR"
+          },
+          "value": 150000,
+          "min": 0,
+          "max": 5000000,
+          "step": 1000
+        }
+      ],
+      "outputs": [
+        {
+          "id": "used",
+          "label": {
+            "en": "Used",
+            "pl": "Wykorzystane"
+          },
+          "formula": "own + linked",
+          "format": "money",
+          "currency": "EUR"
+        },
+        {
+          "id": "room",
+          "label": {
+            "en": "Left before the application",
+            "pl": "Zostaje przed wnioskiem"
+          },
+          "formula": "max(0, limit - used)",
+          "format": "money",
+          "currency": "EUR",
+          "primary": true
+        },
+        {
+          "id": "after",
+          "label": {
+            "en": "Left once it is granted",
+            "pl": "Zostaje po przyznaniu"
+          },
+          "formula": "max(0, room - plan)",
+          "format": "money",
+          "currency": "EUR"
+        },
+        {
+          "id": "over",
+          "label": {
+            "en": "Over the limit",
+            "pl": "Ponad limit"
+          },
+          "formula": "max(0, used + plan - limit)",
+          "format": "money",
+          "currency": "EUR"
+        }
+      ],
+      "verdicts": [
+        {
+          "when": "over > 0",
+          "tone": "bad",
+          "text": {
+            "en": "This aid does not fit within the limit you entered. Ask the organiser about a smaller amount, or wait until the oldest aid falls out of the period.",
+            "pl": "Ta pomoc nie mieści się w podanym limicie. Zapytaj organizatora o mniejszą kwotę albo poczekaj, aż najstarsza pomoc wypadnie z okresu."
+          }
+        },
+        {
+          "when": "after < limit * 0.15",
+          "tone": "warn",
+          "text": {
+            "en": "It fits, but there will be little room for later training and services.",
+            "pl": "Mieści się, ale zostanie mało miejsca na późniejsze szkolenia i usługi."
+          }
+        },
+        {
+          "when": "true",
+          "tone": "good",
+          "text": {
+            "en": "You have room. Keep every aid certificate, because the next application will ask for it.",
+            "pl": "Masz miejsce. Zachowaj każde zaświadczenie o pomocy, bo następny wniosek o nie zapyta."
+          }
+        }
+      ],
+      "note": {
+        "en": "The EU ceiling covers aid from one member state over a rolling period of years. The United Kingdom has its own rules and its own limit in pounds.",
+        "pl": "Unijny limit obejmuje pomoc z jednego państwa w kroczącym okresie kilku lat. Wielka Brytania ma własne zasady i limit w funtach."
+      }
+    }
+  },
+  "technology-costs": {
+    "replace": {
+      "type": "calculator",
+      "title": {
+        "en": "Your monthly technology bill",
+        "pl": "Miesięczny rachunek za technologię"
+      },
+      "intro": {
+        "en": "Copy the prices from the providers' pages on the day you count. All defaults are invented examples for two people and a small app. Amounts without VAT.",
+        "pl": "Przepisz ceny ze stron dostawców w dniu liczenia. Wszystkie wartości startowe to zmyślone przykłady dla dwóch osób i małej aplikacji. Kwoty bez VAT."
+      },
+      "inputs": [
+        {
+          "id": "people",
+          "label": {
+            "en": "People in the company",
+            "pl": "Osoby w firmie"
+          },
+          "value": 2,
+          "min": 1,
+          "max": 200,
+          "step": 1
+        },
+        {
+          "id": "mail",
+          "label": {
+            "en": "Email and documents per person",
+            "pl": "Poczta i dokumenty na osobę"
+          },
+          "hint": {
+            "en": "Invented example. Enter the price from the provider's page.",
+            "pl": "Zmyślony przykład. Wpisz cenę ze strony dostawcy."
+          },
+          "unit": {
+            "en": "€ a month",
+            "pl": "€ miesięcznie"
+          },
+          "value": 10,
+          "min": 0,
+          "max": 200,
+          "step": 0.1
+        },
+        {
+          "id": "seats",
+          "label": {
+            "en": "Paid AI assistant accounts",
+            "pl": "Płatne konta asystenta AI"
+          },
+          "value": 1,
+          "min": 0,
+          "max": 200,
+          "step": 1
+        },
+        {
+          "id": "seatprice",
+          "label": {
+            "en": "Price of one AI account",
+            "pl": "Cena jednego konta AI"
+          },
+          "hint": {
+            "en": "Invented example. Enter the price from the provider's page.",
+            "pl": "Zmyślony przykład. Wpisz cenę ze strony dostawcy."
+          },
+          "unit": {
+            "en": "a month",
+            "pl": "miesięcznie"
+          },
+          "value": 30,
+          "min": 0,
+          "max": 500,
+          "step": 1
+        },
+        {
+          "id": "hosting",
+          "label": {
+            "en": "Website and app hosting",
+            "pl": "Hosting strony i aplikacji"
+          },
+          "hint": {
+            "en": "Invented example. Enter the price from the provider's page.",
+            "pl": "Zmyślony przykład. Wpisz cenę ze strony dostawcy."
+          },
+          "unit": {
+            "en": "a month",
+            "pl": "miesięcznie"
+          },
+          "value": 30,
+          "min": 0,
+          "max": 5000,
+          "step": 1
+        },
+        {
+          "id": "db",
+          "label": {
+            "en": "Database with backups",
+            "pl": "Baza danych z kopiami"
+          },
+          "hint": {
+            "en": "Invented example. Enter the price from the provider's page.",
+            "pl": "Zmyślony przykład. Wpisz cenę ze strony dostawcy."
+          },
+          "unit": {
+            "en": "a month",
+            "pl": "miesięcznie"
+          },
+          "value": 30,
+          "min": 0,
+          "max": 5000,
+          "step": 1
+        },
+        {
+          "id": "usage",
+          "label": {
+            "en": "Usage charges: AI API, texts, email",
+            "pl": "Opłaty za użycie: API AI, SMS-y, e-maile"
+          },
+          "hint": {
+            "en": "Multiply the unit price by your expected use",
+            "pl": "Pomnóż cenę jednostkową przez spodziewane użycie"
+          },
+          "unit": {
+            "en": "a month",
+            "pl": "miesięcznie"
+          },
+          "value": 15,
+          "min": 0,
+          "max": 50000,
+          "step": 1
+        },
+        {
+          "id": "small",
+          "label": {
+            "en": "Small tools per person",
+            "pl": "Drobne narzędzia na osobę"
+          },
+          "hint": {
+            "en": "For example a password manager and a code repository.",
+            "pl": "Na przykład menedżer haseł i repozytorium kodu."
+          },
+          "unit": {
+            "en": "a month",
+            "pl": "miesięcznie"
+          },
+          "value": 10,
+          "min": 0,
+          "max": 1000,
+          "step": 1
+        },
+        {
+          "id": "hours",
+          "label": {
+            "en": "Hours of upkeep a month",
+            "pl": "Godziny utrzymania miesięcznie"
+          },
+          "hint": {
+            "en": "Updates, bugs, backups, customer questions.",
+            "pl": "Aktualizacje, błędy, kopie, pytania klientów."
+          },
+          "unit": {
+            "en": "hours",
+            "pl": "godz."
+          },
+          "value": 4,
+          "min": 0,
+          "max": 400,
+          "step": 1
+        },
+        {
+          "id": "rate",
+          "label": {
+            "en": "Hourly rate for upkeep",
+            "pl": "Stawka za godzinę utrzymania"
+          },
+          "hint": {
+            "en": "Use the rate from your quote, or the value of your own time.",
+            "pl": "Weź stawkę z oferty albo wartość własnego czasu."
+          },
+          "unit": {
+            "en": "€",
+            "pl": "€"
+          },
+          "value": 40,
+          "min": 0,
+          "max": 500,
+          "step": 1
+        },
+        {
+          "id": "usd",
+          "label": {
+            "en": "Euros per one unit of the currency of AI, hosting, database, usage and small tools",
+            "pl": "Ile euro za jednostkę waluty: AI, hosting, baza, użycie i drobne narzędzia"
+          },
+          "hint": {
+            "en": "1 means those prices are in euro. For another currency enter today's ECB rate.",
+            "pl": "1 oznacza ceny w euro. Dla innej waluty wpisz dzisiejszy kurs EBC."
+          },
+          "unit": {
+            "en": "€",
+            "pl": "€"
+          },
+          "value": 1,
+          "min": 0.01,
+          "max": 20,
+          "step": 0.001
+        },
+        {
+          "id": "domain",
+          "label": {
+            "en": "Domain, per year",
+            "pl": "Domena, rocznie"
+          },
+          "hint": {
+            "en": "Invented example. Enter the renewal price, not the first year.",
+            "pl": "Zmyślony przykład. Wpisz cenę odnowienia, nie pierwszego roku."
+          },
+          "unit": {
+            "en": "€",
+            "pl": "€"
+          },
+          "value": 15,
+          "min": 0,
+          "max": 1000,
+          "step": 1
+        }
+      ],
+      "outputs": [
+        {
+          "id": "tools",
+          "label": {
+            "en": "Tools and services a month",
+            "pl": "Narzędzia i usługi miesięcznie"
+          },
+          "formula": "people * mail + (seats * seatprice + hosting + db + usage + people * small) * usd + domain / 12",
+          "format": "money",
+          "currency": "EUR"
+        },
+        {
+          "id": "upkeep",
+          "label": {
+            "en": "Upkeep a month",
+            "pl": "Utrzymanie miesięcznie"
+          },
+          "formula": "hours * rate",
+          "format": "money",
+          "currency": "EUR"
+        },
+        {
+          "id": "month",
+          "label": {
+            "en": "Total a month",
+            "pl": "Razem miesięcznie"
+          },
+          "formula": "tools + upkeep",
+          "format": "money",
+          "currency": "EUR",
+          "primary": true
+        },
+        {
+          "id": "year",
+          "label": {
+            "en": "Total a year",
+            "pl": "Razem rocznie"
+          },
+          "formula": "month * 12",
+          "format": "money",
+          "currency": "EUR"
+        }
+      ],
+      "verdicts": [
+        {
+          "when": "hours == 0",
+          "tone": "warn",
+          "text": {
+            "en": "Somebody will have to keep this running, even if you do not know who yet. Enter at least two hours.",
+            "pl": "Ktoś będzie musiał to utrzymywać, nawet jeśli jeszcze nie wiesz kto. Wpisz co najmniej dwie godziny."
+          }
+        },
+        {
+          "when": "tools > people * 150",
+          "tone": "warn",
+          "text": {
+            "en": "That is a lot for a small team. Check which accounts and plans anyone has actually opened in the last month.",
+            "pl": "To dużo jak na mały zespół. Sprawdź, które konta i plany ktoś naprawdę otworzył w ostatnim miesiącu."
+          }
+        },
+        {
+          "when": "true",
+          "tone": "good",
+          "text": {
+            "en": "Put this amount in your runway as a fixed cost and add 20% for surprises.",
+            "pl": "Wpisz tę kwotę do runwayu jako koszt stały i dodaj 20% na niespodzianki."
+          }
+        }
+      ],
+      "note": {
+        "en": "Building the product and payment fees are not included. Check plan limits as well as prices: business use, users, storage, backups. The thresholds are our rule of thumb.",
+        "pl": "Bez kosztu budowy produktu i opłat za płatności. Poza cenami sprawdź limity planów: użytek firmowy, liczbę osób, miejsce i kopie. Progi to nasza zasada orientacyjna."
+      }
+    }
+  },
+  "merchant-of-record": {
+    "replace": {
+      "type": "calculator",
+      "title": {
+        "en": "Does the higher fee pay off",
+        "pl": "Czy wyższa opłata się opłaca"
+      },
+      "intro": {
+        "en": "Compare your own payment provider with up to two merchants of record. Copy the fees from their price lists. All defaults are invented examples.",
+        "pl": "Porównaj własnego operatora płatności z najwyżej dwiema usługami merchant of record. Stawki przepisz z cenników. Wszystkie wartości startowe to zmyślone przykłady."
+      },
+      "inputs": [
+        {
+          "id": "sales",
+          "label": {
+            "en": "Sales a month",
+            "pl": "Sprzedaże miesięcznie"
+          },
+          "unit": {
+            "en": "sales",
+            "pl": "sprzedaży"
+          },
+          "value": 200,
+          "min": 1,
+          "max": 1000000,
+          "step": 1
+        },
+        {
+          "id": "price",
+          "label": {
+            "en": "Average price, tax included",
+            "pl": "Średnia cena, z podatkiem"
+          },
+          "unit": {
+            "en": "€",
+            "pl": "€"
+          },
+          "value": 20,
+          "min": 1,
+          "max": 10000,
+          "step": 1
+        },
+        {
+          "id": "admin",
+          "label": {
+            "en": "Monthly cost of foreign taxes",
+            "pl": "Miesięczny koszt zagranicznych podatków"
+          },
+          "hint": {
+            "en": "The extra your accountant charges plus your own time. Ask your accountant, because everything depends on this number.",
+            "pl": "Dopłata dla księgowości i Twój czas. Zapytaj księgowość, bo od tej liczby zależy cały wynik."
+          },
+          "unit": {
+            "en": "€",
+            "pl": "€"
+          },
+          "value": 150,
+          "min": 0,
+          "max": 20000,
+          "step": 10
+        },
+        {
+          "id": "ownpct",
+          "label": {
+            "en": "Own provider: percentage, with the tax tool",
+            "pl": "Własny operator: procent, razem z narzędziem do podatków"
+          },
+          "hint": {
+            "en": "Invented example. Enter the fee from the provider's price list.",
+            "pl": "Zmyślony przykład. Wpisz stawkę z cennika dostawcy."
+          },
+          "unit": {
+            "en": "%",
+            "pl": "%"
+          },
+          "value": 3,
+          "min": 0,
+          "max": 30,
+          "step": 0.1
+        },
+        {
+          "id": "ownfix",
+          "label": {
+            "en": "Own provider: fixed part",
+            "pl": "Własny operator: część stała"
+          },
+          "hint": {
+            "en": "Invented example. Convert to euro if the price list uses another currency.",
+            "pl": "Zmyślony przykład. Przelicz na euro, jeśli cennik jest w innej walucie."
+          },
+          "unit": {
+            "en": "€",
+            "pl": "€"
+          },
+          "value": 0.3,
+          "min": 0,
+          "max": 10,
+          "step": 0.01
+        },
+        {
+          "id": "apct",
+          "label": {
+            "en": "Merchant of record A: percentage",
+            "pl": "Merchant of record A: procent"
+          },
+          "hint": {
+            "en": "Invented example. Enter the fee from the provider's price list.",
+            "pl": "Zmyślony przykład. Wpisz stawkę z cennika dostawcy."
+          },
+          "unit": {
+            "en": "%",
+            "pl": "%"
+          },
+          "value": 6,
+          "min": 0,
+          "max": 30,
+          "step": 0.1
+        },
+        {
+          "id": "afix",
+          "label": {
+            "en": "Merchant of record A: fixed part",
+            "pl": "Merchant of record A: część stała"
+          },
+          "hint": {
+            "en": "Invented example. Convert to euro if the price list uses another currency.",
+            "pl": "Zmyślony przykład. Przelicz na euro, jeśli cennik jest w innej walucie."
+          },
+          "unit": {
+            "en": "€",
+            "pl": "€"
+          },
+          "value": 0.3,
+          "min": 0,
+          "max": 10,
+          "step": 0.01
+        },
+        {
+          "id": "bpct",
+          "label": {
+            "en": "Merchant of record B: percentage",
+            "pl": "Merchant of record B: procent"
+          },
+          "hint": {
+            "en": "Invented example. Comparing only one? Enter the same fees as for A.",
+            "pl": "Zmyślony przykład. Porównujesz tylko jedną usługę? Wpisz te same stawki co w A."
+          },
+          "unit": {
+            "en": "%",
+            "pl": "%"
+          },
+          "value": 7,
+          "min": 0,
+          "max": 30,
+          "step": 0.1
+        },
+        {
+          "id": "bfix",
+          "label": {
+            "en": "Merchant of record B: fixed part",
+            "pl": "Merchant of record B: część stała"
+          },
+          "hint": {
+            "en": "Invented example. Convert to euro if the price list uses another currency.",
+            "pl": "Zmyślony przykład. Przelicz na euro, jeśli cennik jest w innej walucie."
+          },
+          "unit": {
+            "en": "€",
+            "pl": "€"
+          },
+          "value": 0.4,
+          "min": 0,
+          "max": 10,
+          "step": 0.01
+        }
+      ],
+      "outputs": [
+        {
+          "id": "own",
+          "label": {
+            "en": "Own provider, with taxes on your side",
+            "pl": "Własny operator i podatki po Twojej stronie"
+          },
+          "formula": "sales * (price * ownpct / 100 + ownfix) + admin",
+          "format": "money",
+          "currency": "EUR"
+        },
+        {
+          "id": "first",
+          "label": {
+            "en": "Merchant of record A",
+            "pl": "Merchant of record A"
+          },
+          "formula": "sales * (price * apct / 100 + afix)",
+          "format": "money",
+          "currency": "EUR"
+        },
+        {
+          "id": "second",
+          "label": {
+            "en": "Merchant of record B",
+            "pl": "Merchant of record B"
+          },
+          "formula": "sales * (price * bpct / 100 + bfix)",
+          "format": "money",
+          "currency": "EUR"
+        },
+        {
+          "id": "saving",
+          "label": {
+            "en": "Monthly saving with the cheaper merchant of record",
+            "pl": "Miesięczna oszczędność z tańszą usługą"
+          },
+          "formula": "own - min(first, second)",
+          "format": "money",
+          "currency": "EUR",
+          "primary": true
+        }
+      ],
+      "verdicts": [
+        {
+          "when": "min(first, second) > sales * price * 0.15",
+          "tone": "warn",
+          "text": {
+            "en": "The fee takes more than 15% of the price. With low prices the fixed part weighs most: sell bundles or yearly plans, and ask the provider about pricing for small amounts.",
+            "pl": "Opłata zabiera ponad 15% ceny. Przy niskich cenach najwięcej waży część stała: sprzedawaj pakiety lub plany roczne i zapytaj dostawcę o cennik dla małych kwot."
+          }
+        },
+        {
+          "when": "saving <= 0",
+          "tone": "warn",
+          "text": {
+            "en": "With these numbers a merchant of record costs more than it saves. Come back when taxes take up more time.",
+            "pl": "Przy tych liczbach merchant of record kosztuje więcej, niż oszczędza. Wróć do tego, gdy podatki zaczną zabierać więcej czasu."
+          }
+        },
+        {
+          "when": "true",
+          "tone": "good",
+          "text": {
+            "en": "The fee may pay for itself. Now check whether your product qualifies and who will answer your customers.",
+            "pl": "Opłata może się zwrócić. Sprawdź teraz, czy Twój produkt się kwalifikuje i kto będzie odpowiadał klientom."
+          }
+        }
+      ],
+      "note": {
+        "en": "Subscriptions, business cards, cards from outside the EEA, currency conversion, payouts and disputes usually cost extra. Look for them in the price list.",
+        "pl": "Subskrypcje, karty firmowe, karty spoza EOG, przewalutowanie, wypłaty i spory zwykle kosztują dodatkowo. Poszukaj ich w cenniku."
+      }
+    }
+  },
+  "payments": {
+    "set": {
+      "/intro": {
+        "en": "Enter the fees of two providers, or of two methods at the same one. The defaults are invented examples: a card and a bank debit.",
+        "pl": "Wpisz stawki dwóch operatorów albo dwóch metod u tego samego. Wartości startowe to zmyślone przykłady: karta i polecenie zapłaty."
+      },
+      "/inputs/2": {
+        "id": "apct",
+        "label": {
+          "en": "Fee A: percentage",
+          "pl": "Opłata A: procent"
+        },
+        "hint": {
+          "en": "Invented example. Enter the fee from the provider's price list.",
+          "pl": "Zmyślony przykład. Wpisz stawkę z cennika dostawcy."
+        },
+        "unit": {
+          "en": "%",
+          "pl": "%"
+        },
+        "value": 2,
+        "min": 0,
+        "max": 20,
+        "step": 0.05
+      },
+      "/inputs/3": {
+        "id": "afix",
+        "label": {
+          "en": "Fee A: fixed part",
+          "pl": "Opłata A: część stała"
+        },
+        "hint": {
+          "en": "Invented example. Convert to euro if the price list uses another currency.",
+          "pl": "Zmyślony przykład. Przelicz na euro, jeśli cennik jest w innej walucie."
+        },
+        "unit": {
+          "en": "€",
+          "pl": "€"
+        },
+        "value": 0.3,
+        "min": 0,
+        "max": 5,
+        "step": 0.01
+      },
+      "/inputs/4": {
+        "id": "bpct",
+        "label": {
+          "en": "Fee B: percentage",
+          "pl": "Opłata B: procent"
+        },
+        "hint": {
+          "en": "Zero when the method has a fixed fee only.",
+          "pl": "Zero, gdy metoda ma tylko opłatę stałą."
+        },
+        "unit": {
+          "en": "%",
+          "pl": "%"
+        },
+        "value": 0,
+        "min": 0,
+        "max": 20,
+        "step": 0.05
+      },
+      "/inputs/5": {
+        "id": "bfix",
+        "label": {
+          "en": "Fee B: fixed part",
+          "pl": "Opłata B: część stała"
+        },
+        "hint": {
+          "en": "Invented example. Convert to euro if the price list uses another currency.",
+          "pl": "Zmyślony przykład. Przelicz na euro, jeśli cennik jest w innej walucie."
+        },
+        "unit": {
+          "en": "€",
+          "pl": "€"
+        },
+        "value": 0.5,
+        "min": 0,
+        "max": 5,
+        "step": 0.01
+      },
+      "/note": {
+        "en": "Enter the fees from the current price list or your own contract, without VAT. Subscriptions, disputes, business cards and cards from outside the EEA usually cost extra.",
+        "pl": "Wpisz stawki z aktualnego cennika lub własnej umowy, bez VAT. Subskrypcje, spory, karty firmowe i karty spoza EOG zwykle kosztują dodatkowo."
+      }
+    }
+  },
+  "domain": {
+    "set": {
+      "/intro": {
+        "en": "Enter prices from the registrar's page, with or without VAT, as long as both fields match. The defaults are invented examples.",
+        "pl": "Wpisz ceny ze strony rejestratora, z VAT albo bez, byle w obu polach tak samo. Wartości startowe to zmyślone przykłady."
+      },
+      "/inputs/0": {
+        "id": "first",
+        "label": {
+          "en": "First year of one domain",
+          "pl": "Pierwszy rok jednej domeny"
+        },
+        "hint": {
+          "en": "Invented example. Enter the price from the provider's page.",
+          "pl": "Zmyślony przykład. Wpisz cenę ze strony dostawcy."
+        },
+        "unit": {
+          "en": "€",
+          "pl": "€"
+        },
+        "value": 5,
+        "min": 0,
+        "max": 500,
+        "step": 0.01
+      },
+      "/inputs/1": {
+        "id": "renewal",
+        "label": {
+          "en": "Each following year",
+          "pl": "Każdy kolejny rok"
+        },
+        "hint": {
+          "en": "Invented example. Look for the word “renewal”.",
+          "pl": "Zmyślony przykład. Szukaj słowa „odnowienie”."
+        },
+        "unit": {
+          "en": "€",
+          "pl": "€"
+        },
+        "value": 15,
+        "min": 0,
+        "max": 500,
+        "step": 0.01
+      }
+    }
+  },
+  "email-on-your-domain": {
+    "set": {
+      "/inputs/2": {
+        "id": "price",
+        "label": {
+          "en": "Price per person a month, net",
+          "pl": "Cena za osobę miesięcznie, netto"
+        },
+        "hint": {
+          "en": "Invented example. Compare storage, IMAP access, aliases and backups as well as the price.",
+          "pl": "Zmyślony przykład. Poza ceną porównaj miejsce, dostęp przez IMAP, aliasy i kopie."
+        },
+        "unit": {
+          "en": "€",
+          "pl": "€"
+        },
+        "value": 7,
+        "min": 0,
+        "max": 80,
+        "step": 0.1
+      }
+    }
+  },
+  "ai-starter-toolset": {
+    "set": {
+      "/inputs/1": {
+        "id": "plan",
+        "label": {
+          "en": "Assistant, per person a month",
+          "pl": "Asystent, za osobę miesięcznie"
+        },
+        "hint": {
+          "en": "Invented example. Enter the price from the provider's page.",
+          "pl": "Zmyślony przykład. Wpisz cenę ze strony dostawcy."
+        },
+        "unit": {
+          "en": "€",
+          "pl": "€"
+        },
+        "value": 30,
+        "min": 0,
+        "max": 300,
+        "step": 1
+      },
+      "/inputs/2": {
+        "id": "other",
+        "label": {
+          "en": "Other AI tools in total, a month",
+          "pl": "Inne narzędzia AI łącznie, miesięcznie"
+        },
+        "hint": {
+          "en": "Invented example. Enter the price from the provider's page.",
+          "pl": "Zmyślony przykład. Wpisz cenę ze strony dostawcy."
+        },
+        "unit": {
+          "en": "€",
+          "pl": "€"
+        },
+        "value": 25,
+        "min": 0,
+        "max": 1500,
+        "step": 5
+      }
+    }
+  },
+  "company-taxes": {
+    "historical": true,
+    "set": {
+      "/note": {
+        "en": "Historical rates, December 2026, not current. Poland, Germany, the Netherlands and Estonia as published for 2027, France for 2026, the United Kingdom for the 2026/27 tax year. Germany: corporate tax with surcharge plus trade tax at a 400% municipal multiplier, without church tax. United Kingdom: thresholds converted at €1.196 to the pound and the basic dividend rate; higher earners paid 35.75% or 39.35%. Reliefs, allowances and social contributions are left out. Check every rate with the tax authority or an accountant.",
+        "pl": "Stawki historyczne z grudnia 2026, nieaktualne. Polska, Niemcy, Holandia i Estonia według stawek ogłoszonych na 2027 rok, Francja na 2026, Wielka Brytania na rok podatkowy 2026/27. Niemcy: podatek dochodowy z dodatkiem i podatek gminny przy mnożniku 400%, bez podatku kościelnego. Wielka Brytania: progi przeliczone po 1,196 € za funta i podstawowa stawka od dywidendy, a przy wyższych dochodach było to 35,75% lub 39,35%. Pominięto ulgi, kwoty wolne i składki. Każdą stawkę sprawdź w urzędzie skarbowym lub z księgowością."
+      }
+    }
+  },
+  "founder-social-insurance": {
+    "historical": true,
+    "set": {
+      "/note": {
+        "en": "Historical rates, December 2026, not current. Poland: bases published for 2027 with sickness insurance, the 2026 health contribution for a sole shareholder, PLN 4.43 to the euro. Germany: voluntary public health and care insurance 2027 at one public insurer for a person without children and without sick pay, pension not included. For directors it assumes at least 50% of the shares. France: a services micro-enterprise and the president of an SAS, 2026 rates. Netherlands: 5.02% plus about €169 for the insurer; other contributions sit inside income tax. Estonia: rates for 2027. United Kingdom: 2026/27, €1.196 to the pound. Ask an accountant for the current contributions.",
+        "pl": "Stawki historyczne z grudnia 2026, nieaktualne. Polska: podstawy ogłoszone na 2027 rok ze składką chorobową, dla jedynego wspólnika składka zdrowotna z 2026, kurs 4,43 zł. Niemcy: dobrowolne ubezpieczenie zdrowotne i pielęgnacyjne 2027 w jednej z kas publicznych dla osoby bezdzietnej bez zasiłku chorobowego, bez emerytury. W zarządzie przyjęto co najmniej 50% udziałów. Francja: mikrofirma usługowa i prezes SAS, stawki z 2026 roku. Holandia: 5,02% i ok. 169 € składki do ubezpieczyciela, a reszta składek jest w podatku dochodowym. Estonia: stawki na 2027. Wielka Brytania: rok 2026/27, funt po 1,196 €. O aktualne składki zapytaj księgowość."
+      },
+      "/verdicts/1/text": {
+        "en": "In the Netherlands a shareholder who works in the company is usually expected to take a minimum salary set by the tax authority for each year (gebruikelijk loon). You need good grounds for a lower amount.",
+        "pl": "W Holandii wspólnik pracujący w spółce ma zwykle brać co najmniej wynagrodzenie, które urząd skarbowy ustala na dany rok (gebruikelijk loon). Niższą kwotę trzeba umieć uzasadnić."
+      }
+    }
+  },
+  "uk-estonia-taxes": {
+    "historical": true,
+    "set": {
+      "/note": {
+        "en": "Historical rates, December 2026, not current. Rates of 2026 for a small company that meets the conditions; your personal dividend tax, reliefs and exchange rates are left out. Germany: about 30% including local trade tax. Estonia: 22/78 of the net payout equals 22% of pre-tax profit. Check the current rates in each country with an adviser.",
+        "pl": "Stawki historyczne z grudnia 2026, nieaktualne. Stawki z 2026 roku dla małej spółki, która spełnia warunki; bez Twojego podatku od dywidendy, ulg i kursów walut. Niemcy: około 30% razem z podatkiem lokalnym. Estonia: 22/78 od wypłaty netto to 22% zysku przed podatkiem. Aktualne stawki w każdym kraju sprawdź z doradcą."
+      },
+      "/inputs/1/hint": {
+        "en": "Used only with \"Another country\". The default is an example, enter your own rate.",
+        "pl": "Liczy się tylko przy odpowiedzi „Inny kraj”. Wartość startowa to przykład, wpisz własną stawkę."
+      },
+      "/inputs/2/hint": {
+        "en": "The tool covers small profits only, where the lower UK rate applied.",
+        "pl": "Narzędzie obejmuje tylko małe zyski, dla których działała niższa stawka brytyjska."
+      },
+      "/outputs/1/label": {
+        "en": "United Kingdom, historical rate plus costs",
+        "pl": "Wielka Brytania, stawka historyczna i koszty"
+      },
+      "/outputs/2/label": {
+        "en": "Estonia, historical rate on the payout plus costs",
+        "pl": "Estonia, stawka historyczna od wypłaty i koszty"
+      }
+    }
+  },
+  "selling-a-company": {
+    "historical": true,
+    "set": {
+      "/note": {
+        "en": "Historical rates, December 2026, not current. A simplification for an individual who sells shares in one year, with no other income, holding company or investor preferences. Poland: 19% plus a 4% levy above PLN 1 million, here €225,000. Germany: the top rate on 60% of the gain, no church tax. France: the flat rate plus the high-income contribution for a single person. Netherlands: rates published for 2027. United Kingdom: 24%, without Business Asset Disposal Relief. Adviser costs do not reduce the tax here. Check the current rates and the result with a tax adviser.",
+        "pl": "Stawki historyczne z grudnia 2026, nieaktualne. Uproszczenie dla osoby fizycznej, która sprzedaje udziały w jednym roku, bez innych dochodów, holdingu i preferencji inwestorów. Polska: 19% i 4% daniny powyżej 1 mln zł, tu 225 tys. euro. Niemcy: najwyższa stawka od 60% zysku, bez podatku kościelnego. Francja: ryczałt i danina od wysokich dochodów dla jednej osoby. Holandia: stawki ogłoszone na 2027 rok. Wielka Brytania: 24%, bez ulgi BADR. Koszty doradców nie pomniejszają tu podatku. Aktualne stawki i wynik sprawdź z doradcą podatkowym."
+      }
+    }
+  },
+  "trademarks": {
+    "historical": true,
+    "set": {
+      "/note": {
+        "en": "Historical rates, December 2026, not current. Electronic filing. Złoty and pounds converted at the ECB rate of 22 December 2026. Excludes oppositions, appeals and searches. Read the current fee table of the office before you file.",
+        "pl": "Stawki historyczne z grudnia 2026, nieaktualne. Zgłoszenie elektroniczne. Złoty i funt przeliczone po kursie EBC z 22 grudnia 2026. Bez sprzeciwów, odwołań i badania znaku. Przed zgłoszeniem przeczytaj aktualną tabelę opłat urzędu."
+      },
+      "/verdicts/2/text": {
+        "en": "The gap was moderate at these historical fees. If you plan for even one more EU country, consider the EU mark straight away.",
+        "pl": "Przy tych historycznych opłatach różnica była umiarkowana. Jeśli planujesz choć jeden kolejny kraj Unii, od razu rozważ znak unijny."
+      }
+    }
+  },
+  "analytics": {
+    "set": {
+      "/results/1/body": {
+        "en": "One screen, few settings. Compare the price for your traffic, where the data is stored and whether the tool stores anything on the visitor's device. Set two goals: a click on the main button and a form sent.",
+        "pl": "Jeden ekran i mało ustawień. Porównaj cenę dla Twojego ruchu, miejsce przechowywania danych i to, czy narzędzie zapisuje coś na urządzeniu. Ustaw dwa cele: kliknięcie głównego przycisku i wysłany formularz."
+      },
+      "/results/2/body": {
+        "en": "You need it to judge which ad brings enquiries. Run it only after the visitor agrees, and set the shortest data retention that still answers your question.",
+        "pl": "Potrzebujesz go, żeby ocenić, która reklama daje zapytania. Uruchamiaj go dopiero po zgodzie odwiedzającego i ustaw najkrótsze przechowywanie danych, które odpowiada na Twoje pytanie."
+      },
+      "/results/3/body": {
+        "en": "Read the current limits of the free plan and what happens above them, and set a spending limit. Choose the EU region when you register. Leave screen recordings off until you have checked what they show.",
+        "pl": "Sprawdź aktualne limity darmowego planu i co dzieje się po ich przekroczeniu, ustaw też limit wydatków. Przy rejestracji wybierz region UE. Nagrania ekranu zostaw wyłączone, dopóki nie sprawdzisz, co na nich widać."
+      }
+    }
+  },
+  "hosting": {
+    "set": {
+      "/results/0/body": {
+        "en": "A simple builder for one page. Check on the price page which plan includes your own domain and forms. You can build the page in an evening.",
+        "pl": "Prosty kreator jednej strony. Sprawdź w cenniku, który plan obejmuje własną domenę i formularze. Stronę zbudujesz w jeden wieczór."
+      },
+      "/results/1/body": {
+        "en": "A visual builder for a product site. Work out the price with every person who needs to edit, because editors are often charged separately. Once you have a lot of content, compare Framer with Webflow.",
+        "pl": "Wizualny kreator strony produktu. Policz cenę z każdą osobą, która ma edytować, bo redaktorzy bywają płatni osobno. Gdy treści będzie dużo, porównaj Framera z Webflow."
+      },
+      "/results/2/body": {
+        "en": "Most content people know the editor, and the service handles hosting and updates. Compare plans on three points: your own domain, plug-ins and restoring a backup.",
+        "pl": "Edytor zna większość osób od treści, a hosting i aktualizacje są po stronie usługi. Porównaj plany w trzech punktach: własna domena, wtyczki i przywracanie kopii."
+      },
+      "/results/3/body": {
+        "en": "Works well with a site generator such as Astro, and the code stays with you. Check in the documentation which Cloudflare product is recommended for new projects and what the free plan allows a business.",
+        "pl": "Dobrze działa z generatorem stron takim jak Astro, a kod zostaje u Ciebie. Sprawdź w dokumentacji, który produkt Cloudflare jest zalecany dla nowych projektów i na co darmowy plan pozwala firmie."
+      },
+      "/results/4/body": {
+        "en": "Budget for a paid plan from the start: read whether the free plan allows commercial use. Set a spending limit, because usage above the plan is charged.",
+        "pl": "Od razu wpisz płatny plan w budżet: sprawdź, czy darmowy pozwala na użytek komercyjny. Ustaw limit wydatków, bo użycie ponad plan jest płatne."
+      }
+    }
+  },
+  "first-crm": {
+    "set": {
+      "/results/2/body": {
+        "en": "Start with a free plan. Compare the number of users and contacts it allows, and whether you can export everything. Move only open conversations. Old contacts you have no purpose for are better deleted.",
+        "pl": "Zacznij od darmowego planu. Porównaj dozwoloną liczbę użytkowników i kontaktów oraz to, czy wyeksportujesz wszystkie dane. Przenieś same otwarte rozmowy. Stare kontakty bez celu lepiej usunąć."
+      }
+    }
+  },
+  "cloud-credits": {
+    "set": {
+      "/results/0/title": {
+        "en": "AWS Activate",
+        "pl": "AWS Activate"
+      },
+      "/results/0/body": {
+        "en": "There is a tier for self-funded companies. You need an account on a paid plan. Before you apply, read the size of the tier and when the credits expire.",
+        "pl": "Jest próg dla firm bez inwestora. Potrzebujesz konta na płatnym planie. Przed złożeniem wniosku sprawdź wielkość progu i termin ważności kredytów."
+      },
+      "/results/1/title": {
+        "en": "Google for Startups Cloud, the entry tier",
+        "pl": "Google for Startups Cloud, próg wejściowy"
+      },
+      "/results/1/body": {
+        "en": "The entry tier is for young companies with a working MVP. Google also asks about plans to raise venture capital, so answer honestly. Read the age limit and the amount on the page.",
+        "pl": "Próg wejściowy jest dla młodych firm z działającym MVP. Google pyta też o plan pozyskania funduszu, więc odpowiedz szczerze. Limit wieku i kwotę sprawdź na stronie."
+      },
+      "/results/2/body": {
+        "en": "You start with a small amount and get more after business verification. Each part has its own expiry date and the clock starts quickly, so apply just before you deploy.",
+        "pl": "Zaczynasz od małej kwoty, a po weryfikacji firmy dostajesz więcej. Każda część ma własny termin ważności, a zegar rusza szybko, więc złóż wniosek tuż przed wdrożeniem."
+      },
+      "/results/3/body": {
+        "en": "The lowest tier is open to companies without an investor. A startup can use the programme only once, so apply when you are ready to use the credits.",
+        "pl": "Najniższy próg jest otwarty dla firm bez inwestora. Z programu można skorzystać tylko raz, więc złóż wniosek, gdy naprawdę wykorzystasz kredyty."
+      }
+    }
+  },
+  "eit": {
+    "set": {
+      "/results/0/body": {
+        "en": "Training and mentoring for teams with an idea, with prizes for the best and no equity taken. It runs in yearly editions: check the page for the next call and the citizenship list.",
+        "pl": "Szkolenia i mentoring dla zespołów z pomysłem, z nagrodami dla najlepszych i bez udziałów. Program ma coroczne edycje: na stronie sprawdź kolejny nabór i listę obywatelstw."
+      },
+      "/results/1/body": {
+        "en": "Money without an own contribution, but in exchange for equity. Read the current terms and work out whether that price suits you.",
+        "pl": "Pieniądze bez wkładu własnego, ale w zamian za udziały. Przeczytaj aktualne warunki i policz, czy ta cena Ci odpowiada."
+      },
+      "/results/2/body": {
+        "en": "A consortium project with an industrial partner, a working product and your own share of the costs. Check on the EIT list of calls whether one is open.",
+        "pl": "Projekt w konsorcjum z partnerem przemysłowym, działającym produktem i wkładem własnym. Na liście naborów EIT sprawdź, czy jakiś jest otwarty."
+      },
+      "/results/3/title": {
+        "en": "EIT Health innovation calls",
+        "pl": "EIT Health: nabory na innowacje"
+      },
+      "/results/3/body": {
+        "en": "Money for clinical studies for organisations from different countries, led by a company. The team covers part of the budget and signs an agreement about later contributions. Read both in the current call.",
+        "pl": "Pieniądze na badania kliniczne dla organizacji z różnych krajów, z firmą jako liderem. Zespół pokrywa część budżetu i podpisuje umowę o późniejszych wpłatach. Jedno i drugie sprawdź w aktualnym naborze."
+      },
+      "/results/4/title": {
+        "en": "Rocket Up",
+        "pl": "Rocket Up"
+      },
+      "/results/4/body": {
+        "en": "Online sessions on entering a new EU market for women-led startups, with no equity taken. It runs in editions announced on the EIT list of calls.",
+        "pl": "Zajęcia online o wejściu na nowy rynek w Unii dla startupów prowadzonych przez kobiety, bez udziałów. Edycje ogłasza lista naborów EIT."
+      },
+      "/results/5/title": {
+        "en": "EIT Food open calls",
+        "pl": "EIT Food: otwarte nabory"
+      },
+      "/results/5/body": {
+        "en": "Calls for food and biotech startups, split by technology maturity. Check the route for your level, the amounts and your own share in the guidelines of the current call.",
+        "pl": "Nabory dla startupów spożywczych i biotechnologicznych, podzielone według dojrzałości technologii. W wytycznych aktualnego naboru sprawdź ścieżkę dla swojego poziomu, kwoty i wkład własny."
+      }
+    }
+  },
+  "estonia-and-baltics-programmes": {
+    "set": {
+      "/results/0/body": {
+        "en": "The card lets you run an Estonian company online. It gives you neither residence nor a tax exemption. Before ordering, read the state fee on the e-Residency page and agree with an adviser in which countries the company will pay tax.",
+        "pl": "Karta pozwala prowadzić estońską firmę przez internet. Nie daje prawa pobytu ani zwolnienia z podatku. Zanim ją zamówisz, sprawdź opłatę na stronie e-Residency i ustal z doradcą, w których krajach firma zapłaci podatki."
+      },
+      "/results/5/body": {
+        "en": "A grant for a prototype, tests and protecting your rights. You add your own share. Read the current rate and ceiling on the EIS page before you plan the budget.",
+        "pl": "Dotacja na prototyp, testy i ochronę własności. Dokładasz wkład własny. Przed planowaniem budżetu sprawdź aktualny poziom i limit na stronie EIS."
+      },
+      "/results/6/body": {
+        "en": "Start with free pre-incubation, which gives advice but no cash. Grants come only with full incubation, which runs in calls. Check on the LIAA portal which of the two is open.",
+        "pl": "Zacznij od bezpłatnej preinkubacji, która daje doradztwo, ale nie pieniądze. Dotacje daje dopiero pełna inkubacja, prowadzona w naborach. Na portalu LIAA sprawdź, co jest teraz otwarte."
+      },
+      "/results/7/body": {
+        "en": "Look at the list of open calls on the Startup Lithuania site, and write to the team to ask which one fits your stage.",
+        "pl": "Przejrzyj listę otwartych naborów na stronie Startup Lithuania i zapytaj zespół, który pasuje do Twojego etapu."
+      }
+    }
+  },
+  "germany-programmes": {
+    "set": {
+      "/questions/2/answers/0/text": {
+        "en": "Yes, with enough benefit days left",
+        "pl": "Tak, i mam dość dni zasiłku"
+      },
+      "/results/0/body": {
+        "en": "Write to the university's start-up office before you register a company. The programme pays each team member a monthly living grant; the university applies for you.",
+        "pl": "Napisz do biura startupów na uczelni, zanim zarejestrujesz firmę. Program wypłaca każdej osobie w zespole miesięczne stypendium, a wniosek składa uczelnia."
+      },
+      "/results/1/body": {
+        "en": "Book a meeting at the employment agency before you start trading and ask how many benefit days you must still have. The decision is discretionary, so bring a solid plan and an opinion from a chamber or bank.",
+        "pl": "Umów rozmowę w urzędzie pracy, zanim zaczniesz działalność, i zapytaj, ile dni zasiłku musi Ci zostać. Decyzja jest uznaniowa, więc przygotuj dobry plan i opinię izby lub banku."
+      },
+      "/results/3/body": {
+        "en": "This is a fund, so you give up equity. It invests in young technology companies: check the age limit and the usual first cheque on its page.",
+        "pl": "To fundusz, więc oddajesz udziały. Inwestuje w młode firmy technologiczne: limit wieku i typową pierwszą inwestycję sprawdź na stronie."
+      },
+      "/results/4/body": {
+        "en": "A loan through an ordinary bank, with part of the bank's risk taken over by KfW. It is debt, so work out the instalments first.",
+        "pl": "Pożyczka przez zwykły bank, z częścią ryzyka po stronie KfW. To dług, więc najpierw policz raty."
+      },
+      "/results/5/body": {
+        "en": "The state refunds part of the investor's money if you both apply before signing. Check with BAFA whether the guideline is still in force and at what rate.",
+        "pl": "Państwo zwraca inwestorowi część wpłaty, jeśli oboje złożycie wnioski przed podpisaniem umowy. Sprawdź w BAFA, czy wytyczne nadal obowiązują i jaka jest stawka."
+      }
+    }
+  },
+  "katowice-and-silesia": {
+    "set": {
+      "/results/4/body": {
+        "en": "A local competition for ideas with a cash prize and a desk at Rawa.Ink. Check on the city's or Rawa.Ink's page whether a call is open, and collect customer conversations in the meantime.",
+        "pl": "Lokalny konkurs na pomysły z nagrodą pieniężną i biurkiem w Rawa.Ink. Na stronie miasta lub Rawa.Ink sprawdź, czy trwa nabór, a do tego czasu zbieraj rozmowy z klientami."
+      },
+      "/results/6/body": {
+        "en": "The institute works with companies on AI and cybersecurity. Come with a specific problem and data, then agree the cost and rights to the results.",
+        "pl": "Instytut pracuje z firmami nad AI i cyberbezpieczeństwem. Przyjdź z konkretnym problemem i danymi, a potem ustal koszt i prawa do wyników."
+      }
+    }
+  },
+  "poland-idea-stage": {
+    "set": {
+      "/results/1/body": {
+        "en": "Submit your idea to a platform such as Start in or Unicorn Hub, and ask when the next incubation round opens. After a successful incubation you can apply for a development grant with your own contribution.",
+        "pl": "Zgłoś pomysł do platformy, na przykład Start in lub Unicorn Hub, i zapytaj o najbliższą rundę inkubacji. Po udanej inkubacji możesz wystąpić o dotację na rozwój z wkładem własnym."
+      },
+      "/results/3/title": {
+        "en": "A start-up loan from BGK",
+        "pl": "Pożyczka na samozatrudnienie z BGK"
+      },
+      "/results/3/body": {
+        "en": "A preferential loan through a financing partner in your region (Pożyczka na samozatrudnienie). It is a debt for years. On the BGK page check who qualifies, which partner has an open call and the full cost.",
+        "pl": "Preferencyjna pożyczka przez partnera finansującego w Twoim regionie. To dług na lata. Na stronie BGK sprawdź, kto się kwalifikuje, który partner prowadzi nabór i jaki jest pełny koszt."
+      }
+    }
+  },
+  "us-fellowships": {
+    "set": {
+      "/questions/1/text": {
+        "en": "Are you within the age limit of the Thiel Fellowship and able to leave university?",
+        "pl": "Czy mieścisz się w limicie wieku Thiel Fellowship i możesz zostawić studia?"
+      },
+      "/results/0/body": {
+        "en": "A grant paid over time, no equity. Applications are open all year and you can live in any country. You have to show real progress on your project. Check the age limit on the page.",
+        "pl": "Grant wypłacany w częściach, bez udziałów. Zgłoszenia trwają cały rok, a mieszkać możesz w dowolnym kraju. Trzeba pokazać realny postęp nad projektem. Limit wieku sprawdź na stronie."
+      },
+      "/results/1/body": {
+        "en": "A grant for people anywhere, including teenagers; the page gives the minimum age. Write the short application yourself: the programme rejects AI-written text.",
+        "pl": "Grant dla osób z całego świata, także nastolatków; minimalny wiek podaje strona. Krótki wniosek napisz samodzielnie: program odrzuca teksty stworzone przez AI."
+      },
+      "/results/2/body": {
+        "en": "One week, mostly online. You do not have to leave your job or studies, and the money offered is optional.",
+        "pl": "Tydzień, w większości online. Nie musisz rzucać pracy ani studiów, a proponowane pieniądze są opcjonalne."
+      },
+      "/results/3/body": {
+        "en": "An investment for equity, before you have a company. It runs in cohorts: read the current terms, see whether a call is open and prepare your application.",
+        "pl": "Inwestycja za udziały, jeszcze przed założeniem firmy. Program działa w edycjach: przeczytaj aktualne warunki, sprawdź, czy trwa nabór, i przygotuj zgłoszenie."
+      },
+      "/results/4/body": {
+        "en": "An investment in two parts, the first for a fixed share, the second in your next round. There is also a residency with no cost and no equity. Check the site for the terms and the next call.",
+        "pl": "Inwestycja w dwóch częściach: pierwsza za stały udział, druga w następnej rundzie. Istnieje też rezydencja bez opłat i bez udziałów. Warunki i datę naboru sprawdź na stronie."
+      }
+    }
+  },
+  "netherlands-programmes": {
+    "set": {
+      "/statements/0/text": {
+        "en": "The company is young enough: you checked its date in the Dutch KVK register against the age limit on the RVO page.",
+        "pl": "Firma jest dość młoda: data wpisu do holenderskiego rejestru KVK mieści się w limicie wieku ze strony RVO."
+      },
+      "/statements/3/text": {
+        "en": "The plan fits the time limit and meets the minimum budget given by RVO.",
+        "pl": "Plan mieści się w limicie czasu i spełnia minimalny budżet podany przez RVO."
+      },
+      "/results/2/body": {
+        "en": "Do it early in the year. The national budget is limited, and it can run out before the year ends.",
+        "pl": "Złóż go wcześnie w roku. Budżet krajowy jest ograniczony i może się skończyć przed końcem roku."
+      }
+    }
+  },
+  "programmes-for-women-founders": {
+    "set": {
+      "/intro": {
+        "en": "Open the current guidelines for applicants and tick what is true today. To qualify you need every point.",
+        "pl": "Otwórz aktualne wytyczne dla wnioskodawców i zaznacz to, co jest prawdą dzisiaj. Do kwalifikacji potrzebujesz wszystkich punktów."
+      },
+      "/statements/1/text": {
+        "en": "The company's age is between the minimum and maximum in the guidelines.",
+        "pl": "Wiek spółki mieści się między minimum a maksimum z wytycznych."
+      },
+      "/statements/2/hint": {
+        "en": "She took shares within the time the guidelines set after registration",
+        "pl": "Udziały objęła w czasie, który po rejestracji wyznaczają wytyczne"
+      },
+      "/statements/4/text": {
+        "en": "Women hold at least the share the guidelines require.",
+        "pl": "Kobiety mają łącznie co najmniej tyle udziałów, ile wymagają wytyczne."
+      },
+      "/statements/5/text": {
+        "en": "The company has raised less from investors than the limit in the guidelines.",
+        "pl": "Firma zebrała od inwestorów mniej, niż wynosi limit z wytycznych."
+      },
+      "/statements/6/text": {
+        "en": "The technology is within the readiness range (TRL) of the guidelines.",
+        "pl": "Technologia mieści się w przedziale gotowości (TRL) z wytycznych."
+      },
+      "/results/2/body": {
+        "en": "If you ticked every point, send the form this week. One missing? Clear it up first, because the number of attempts is limited.",
+        "pl": "Jeśli zaznaczasz wszystkie punkty, wyślij formularz w tym tygodniu. Brakuje jednego? Najpierw go wyjaśnij, bo liczba prób jest ograniczona."
+      }
+    }
+  },
+  "eic-accelerator": {
+    "set": {
+      "/statements/0/hint": {
+        "en": "Compare it with the technology readiness level (TRL) in the current work programme",
+        "pl": "Porównaj to z poziomem gotowości technologii (TRL) w aktualnym programie prac"
+      }
+    }
+  },
+  "vat-and-oss": {
+    "set": {
+      "/questions/4/answers/0/text": {
+        "en": "No more than the EU threshold for cross-border sales",
+        "pl": "Nie więcej niż unijny próg sprzedaży transgranicznej"
+      },
+      "/questions/4/hint": {
+        "en": "Count digital products and goods shipped to customers, without VAT, this year and last year. The threshold is in Article 59c of the VAT Directive and on your tax authority's OSS page.",
+        "pl": "Liczą się produkty cyfrowe i towary wysyłane do klientów, bez VAT, w tym i poprzednim roku. Próg podaje art. 59c dyrektywy VAT i strona OSS Twojego urzędu skarbowego."
+      },
+      "/results/5/body": {
+        "en": "Up to the EU threshold you may treat these sales as domestic ones. Keep a running total in a spreadsheet. The sale that crosses the threshold is already taxed at the rate of the customer's country.",
+        "pl": "Do unijnego progu możesz rozliczać taką sprzedaż jak krajową. Ustaw licznik w arkuszu. Sprzedaż, która przekroczy próg, podlega już stawce kraju klienta."
+      }
+    }
+  },
+  "open-source-grants": {
+    "set": {
+      "/intro": {
+        "en": "The NLnet form is in English with short character limits. NLnet's policy bars generative AI from writing proposals: use this tool only to collect your own facts, write the text yourself and read the current policy on nlnet.nl first.",
+        "pl": "Formularz NLnet jest po angielsku i ma krótkie limity znaków. Zasady NLnet zabraniają pisania wniosków przez generatywną AI: użyj tego narzędzia tylko do zebrania własnych faktów, tekst napisz samodzielnie i najpierw przeczytaj aktualne zasady na nlnet.nl."
+      }
+    }
+  }
+}

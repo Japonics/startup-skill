@@ -1,0 +1,102 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="review" content="none">
+<title>Review brief</title>
+</head>
+<body>
+<h1>Review brief: {{subject|what is to be reviewed, in a few words}}</h1>
+<p class="meta">From {{company.name|company or project name}}. To {{to|name of the specialist, or the kind of specialist you are looking for}}. {{date|date}}</p>
+<aside class="note">Aim for two pages. Send the version of section 1 and 8 alone when you ask for a quote. Send the whole pack only after the specialist has checked for a conflict of interest and accepted the work. Write it in a language the specialist works in.</aside>
+
+<section class="clause" id="task">
+<h2>What we ask you to do</h2>
+<p>{{task|one sentence with a verb: check this contract before we sign it}}</p>
+<p>Law to be checked: {{law|country or countries}}. Not needed: {{out_of_scope|what is outside the task}}.</p>
+<p>We need the result by {{deadline|date}}, because {{deadline_reason|what happens on that day}}.</p>
+<p data-if="stage=first" data-label="is this the first review or a check of changes">This is the first review. Nothing has been signed, published or filed.</p>
+<p data-if="stage=changes">You or a colleague reviewed an earlier version on {{earlier_review|date}}. Please look only at the marked changes.</p>
+<p data-if="stage=live">The document is already in use since {{live_since|date}}. We also need to know what to do about the past.</p>
+<aside class="note">If you cannot name the deadline and its reason, there is none. Saying so gets you a better price and a calmer review.</aside>
+</section>
+
+<section class="clause" id="facts">
+<h2>The facts you need</h2>
+<table>
+<tbody>
+<tr><td>Company</td><td>{{company.legal|name, form, register number, country}}</td></tr>
+<tr><td>What it does</td><td>{{company.business|two sentences: product, who pays, how much roughly}}</td></tr>
+<tr><td>Customers</td><td>{{company.customers|businesses or consumers, countries}}</td></tr>
+<tr><td>Other side</td><td>{{other_side|who they are, or "none"}}</td></tr>
+<tr><td>Money at stake</td><td>{{stake|value of the deal, and the worst realistic loss}}</td></tr>
+<tr data-each="facts"><td>{{.name}}</td><td>{{.value}}</td></tr>
+</tbody>
+</table>
+<p class="plain">The full facts sheet is attached. It marks what we know, what we assume and what we do not know.</p>
+</section>
+
+<section class="clause" id="documents">
+<h2>Documents, most important first</h2>
+<table>
+<thead><tr><th>No.</th><th>Document and version</th><th>Pages</th><th>What we need</th></tr></thead>
+<tbody><tr data-each="documents"><td>{{.no}}</td><td>{{.name}}</td><td>{{.pages}}</td><td>{{.need}}</td></tr></tbody>
+</table>
+<p data-if="hashes" data-label="attach the list of file fingerprints">The attached index lists the SHA-256 of each file. Please name the version you checked in your answer.</p>
+<p data-if="word_files" data-label="send editable files with the PDF">Each document comes as PDF for reading and as Word for your changes.</p>
+</section>
+
+<section class="clause" id="decisions">
+<h2>What we have decided, and why</h2>
+<p class="plain">These are business decisions. Tell us if one is unlawful or dangerous. Otherwise please leave them.</p>
+<table>
+<thead><tr><th>Decision</th><th>Reason</th><th>What would change our mind</th></tr></thead>
+<tbody><tr data-each="decisions"><td>{{.decision}}</td><td>{{.reason}}</td><td>{{.change}}</td></tr></tbody>
+</table>
+</section>
+
+<section class="clause" id="questions">
+<h2>Questions, most expensive risk first</h2>
+<table>
+<thead><tr><th>No.</th><th>Question</th><th>Where it arises</th><th>Our working answer</th><th>If the answer is no</th></tr></thead>
+<tbody><tr data-each="questions"><td>{{.no}}</td><td>{{.question}}</td><td>{{.where}}</td><td>{{.position}}</td><td>{{.effect}}</td></tr></tbody>
+</table>
+<p class="plain">If time runs out, stop after question {{must_answer|number}}. The rest can wait.</p>
+<aside class="note">Five to ten questions. "Is this contract OK?" is not a question. "Is clause 9 valid as a standard term towards a business customer in Germany?" is one.</aside>
+</section>
+
+<section class="clause" id="skip">
+<h2>Please do not spend time on</h2>
+<ul><li data-each="skip">{{.item}}</li></ul>
+</section>
+
+<section class="clause" id="origin">
+<h2>How the drafts were made</h2>
+<p data-if="ai_used" data-label="were the drafts prepared with an AI tool">The drafts were prepared with an AI tool from {{origin|templates, sources, earlier contract}}. Nobody with a legal qualification has checked them. References to statutes were opened on the dates given in the documents, but please do not rely on them.</p>
+<p data-if="!ai_used">The drafts are based on {{origin}}.</p>
+<p>Parts of this file are confidential. Please do not enter it into an AI service that keeps or reuses what is entered. If your office uses such tools, tell us which and on what terms.</p>
+<aside class="note">Say openly that AI was used. The reviewer then knows where to look: invented references, rules from another country, clauses that contradict each other.</aside>
+</section>
+
+<section class="clause" id="fee">
+<h2>Scope and fee</h2>
+<p data-if="fee_mode=fixed" data-label="how you want to be charged">Please quote a fixed price for the task in section <a data-ref="task"></a> and say what is included, how many rounds of changes, and what would be extra.</p>
+<p data-if="fee_mode=cap">Please charge by time with an upper limit, and tell us before you exceed it.</p>
+<p data-if="fee_mode=agreed">The fee was agreed on {{fee_agreed_on|date}}.</p>
+<p>Please confirm before you start: that you have no conflict of interest with {{conflict_names|names of the other side, founders and investors}}; who will do the work; that you are insured for it; and the fee in writing.</p>
+</section>
+
+<section class="clause" id="result">
+<h2>What we would like back</h2>
+<ol>
+<li>changes marked in the Word file;</li>
+<li>a short answer to each question, by number;</li>
+<li>a list of what must be changed before use, what should be, and what is a matter of taste;</li>
+<li>the risks that remain even after the changes;</li>
+<li>when, or after which event, the document should be checked again;</li>
+<li>the date, your name and the version you checked, which we will put into our review record.</li>
+</ol>
+<p class="plain">Questions to us: {{contact.name|name and role}}, {{contact.email|email}}, {{contact.phone|phone}}. We answer within {{answer_time|for example one working day}}.</p>
+</section>
+</body>
+</html>

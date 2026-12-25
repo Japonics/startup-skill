@@ -1,0 +1,33 @@
+{
+  "_status": {"reviewed_by": null, "reviewed_on": null},
+  "_note": "Invented companies and incident. Shows a complete data file.",
+  "processor": {"name": "Example Quillmoor OÜ"},
+  "customer": {"name": "Example Bakery Chain GmbH", "contact": "incident@bakery.example"},
+  "sent": "5 March 2027, 19:10 EET",
+  "number": 1,
+  "contract": "the data processing agreement of 12 May 2026",
+  "contract_deadline": true,
+  "contract_clause": "within 24 hours, clause 9.2",
+  "summary": "For 40 minutes our assistant could show parts of support conversations of one customer to users of another. Three conversations of your users may have been shown.",
+  "aware": "5 March 2027, 16:20 EET",
+  "period": "5 March 2027, 15:12 to 15:52",
+  "state": "stopped, the feature is switched off",
+  "next_update": "6 March 2027, 12:00 EET",
+  "facts": {
+    "what": "After an update the search behind the assistant did not filter by customer",
+    "kind": "confidentiality",
+    "data": "names and text of support conversations",
+    "people": "up to 3 of your end customers",
+    "recipient": "users of one other business customer, whom we have asked to delete what they saw",
+    "protection": "the text was shown in readable form",
+    "consequences": "someone outside learns the content of a conversation. We cannot judge how sensitive it is for your customers"
+  },
+  "status": {"what": "certain", "kind": "certain", "data": "certain", "people": "estimated", "recipient": "certain", "protection": "certain", "consequences": "estimated"},
+  "measures": [{"item": "Feature switched off at 15:52"}, {"item": "Logs of all answers in the period saved"}, {"item": "Search for the same pattern in the last 90 days started"}],
+  "requests": [{"item": "Read the three conversations we send you separately and assess what they reveal"}, {"item": "Tell us by 6 March whether you want us to support a notice to your authority"}],
+  "subprocessor": false,
+  "subprocessor_name": "none",
+  "subprocessor_informed": "none",
+  "contact": {"name": "Ada Example", "email": "incident@quillmoor.example", "phone": "+372 000 0001, day and night until 8 March"},
+  "evidence": "a download link sent to your named contact, code by phone"
+}

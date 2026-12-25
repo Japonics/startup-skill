@@ -1,0 +1,114 @@
+{
+  "id": "y-combinator-application",
+  "type": "builder",
+  "title": {
+    "pl": "Ułóż szkic zgłoszenia",
+    "en": "Draft your application"
+  },
+  "intro": {
+    "pl": "Odpowiadaj po angielsku, jeśli chcesz od razu wkleić tekst do formularza.",
+    "en": "Answer in English if you want to paste the text straight into the form."
+  },
+  "fields": [
+    {
+      "id": "company",
+      "label": {
+        "pl": "Nazwa firmy",
+        "en": "Company name"
+      },
+      "placeholder": {
+        "pl": "Slotfill (przykład)",
+        "en": "Slotfill (example)"
+      }
+    },
+    {
+      "id": "does",
+      "label": {
+        "pl": "Co robi produkt, jedno zdanie",
+        "en": "What the product does, one sentence"
+      },
+      "placeholder": {
+        "pl": "system rezerwacji, który sam wypełnia zwolnione wizyty u fizjoterapeutów",
+        "en": "a booking system that fills cancelled physiotherapy slots on its own"
+      }
+    },
+    {
+      "id": "user",
+      "label": {
+        "pl": "Kto tego używa i jak dziś radzi sobie bez Was",
+        "en": "Who uses it and how they cope today without you"
+      },
+      "placeholder": {
+        "pl": "recepcja małego gabinetu, która dzwoni do pacjentów z kartki",
+        "en": "the front desk of a small practice, phoning patients from a paper list"
+      },
+      "multiline": true
+    },
+    {
+      "id": "proof",
+      "label": {
+        "pl": "Co już działa: liczby i daty",
+        "en": "What already works: numbers and dates"
+      },
+      "placeholder": {
+        "pl": "12 gabinetów, 4 płacą, 310 wypełnionych wizyt od września",
+        "en": "12 practices, 4 paying, 310 slots filled since September"
+      },
+      "multiline": true
+    },
+    {
+      "id": "insight",
+      "label": {
+        "pl": "Co rozumiesz, a inni przeoczyli",
+        "en": "What you understand that others miss"
+      },
+      "placeholder": {
+        "pl": "gabinety nie chcą nowego kalendarza, chcą mniej pustych godzin",
+        "en": "practices do not want a new calendar, they want fewer empty hours"
+      },
+      "multiline": true
+    },
+    {
+      "id": "founders",
+      "label": {
+        "pl": "Najmocniejszy konkret o każdym z zespołu",
+        "en": "The strongest specific fact about each founder"
+      },
+      "placeholder": {
+        "pl": "Inês prowadziła recepcję trzech gabinetów; Jonas napisał bibliotekę z 2 tys. gwiazdek",
+        "en": "Inês ran the front desk of three practices; Jonas wrote a library with 2k stars"
+      },
+      "multiline": true
+    },
+    {
+      "id": "risk",
+      "label": {
+        "pl": "Największa przeszkoda i Wasz plan",
+        "en": "The biggest obstacle and your plan"
+      },
+      "placeholder": {
+        "pl": "integracja z systemami medycznymi, zaczynamy od dwóch najpopularniejszych",
+        "en": "integrating with medical systems, we start with the two most popular"
+      },
+      "multiline": true
+    }
+  ],
+  "template": {
+    "pl": "[[company]] to [[does]].\n\nKto tego potrzebuje: [[user]].\n\nCo już działa: [[proof]].\n\nCo zauważyliśmy: [[insight]].\n\nZespół: [[founders]].\n\nNajtrudniejsze przed nami: [[risk]].",
+    "en": "[[company]] is [[does]].\n\nWho needs it: [[user]].\n\nWhat already works: [[proof]].\n\nWhat we have noticed: [[insight]].\n\nTeam: [[founders]].\n\nThe hardest part ahead: [[risk]]."
+  },
+  "article": {
+    "title": {
+      "pl": "USA: jak napisać zgłoszenie do Y Combinator",
+      "en": "US: how to write a Y Combinator application"
+    },
+    "url": {
+      "en": "https://japonics.io/startups/cookbook/y-combinator-application",
+      "pl": "https://japonics.io/startupy/cookbook/zgloszenie-do-y-combinator"
+    },
+    "chapter": "programmes",
+    "checkedOn": "2026-12-22",
+    "validUntil": "2027-02-15",
+    "review": null
+  }
+}

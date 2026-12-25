@@ -1,0 +1,46 @@
+{
+  "_status": {"reviewed_by": null, "reviewed_on": null},
+  "_note": "Invented company, people and incident. Shows a complete data file.",
+  "authority": "Andmekaitse Inspektsioon, Tallinn",
+  "prepared": "8 March 2027, 11:40 EET",
+  "kind": "initial",
+  "next_update": "19 March 2027",
+  "reference": "not applicable",
+  "controller": {"name": "Example Quillmoor OÜ", "register": "Estonian register 000", "address": "Example street 1, Tallinn"},
+  "contact": {"name": "Ada Example, managing director", "email": "privacy@quillmoor.example", "phone": "+372 000 0001"},
+  "processor_involved": false,
+  "processor": {"name": "none", "service": "none", "informed": "none"},
+  "countries": "Estonia, Latvia, Germany",
+  "times": {
+    "began": "3 March 2027, about 09:10 (first unknown access in the log)",
+    "first_sign": "5 March 2027, 15:05, message from a user",
+    "aware": "5 March 2027, 16:20 EET",
+    "aware_reason": "the access log showed downloads of the user table with a key that nobody in the company had used",
+    "ended": "5 March 2027, 16:32, key revoked"
+  },
+  "late": false,
+  "late_reasons": "not applicable",
+  "description": "An access key for our file storage was published by mistake in a public code repository on 3 March. An unknown person used it to download one export file with the account data of our users. A user told us about the repository. We revoked the key and checked the storage logs for the whole period.",
+  "breach_kind": "confidentiality",
+  "cause": "Known: key committed to a public repository. No automatic check for keys was active.",
+  "recipient": "unknown third party, two network addresses",
+  "groups": [
+    {"who": "registered users, adults", "people": "about 1,150", "data": "name, email address, password hash, language, date of registration", "records": "about 1,150"},
+    {"who": "former users", "people": "about 90", "data": "name, email address", "records": "about 90"}
+  ],
+  "special_data": false,
+  "special_detail": "none",
+  "protection": "Passwords were hashed with a current salted method. Names and email addresses in the export were not encrypted.",
+  "consequences": "The data can be used for targeted false emails in our name. Users who chose a weak password and use it elsewhere could lose access to other accounts. We rate the risk as high for them because an unknown person took the data on purpose.",
+  "measures": [
+    {"what": "Key revoked, all storage keys replaced", "why": "stop", "when": "done 5 March 2027"},
+    {"what": "All sessions ended, new password required at next sign-in", "why": "reduce harm", "when": "done 6 March 2027"},
+    {"what": "Automatic check that blocks keys in the repository", "why": "prevent", "when": "planned by 15 March 2027"}
+  ],
+  "people_told": "yes",
+  "people_when": "7 March 2027",
+  "people_how": "individual email",
+  "people_reason": "not applicable",
+  "other_reports": "Police report filed on 6 March 2027. CERT-EE informed.",
+  "open_points": "Whether the same person opened other files in the storage. We expect the complete provider log by 12 March 2027."
+}

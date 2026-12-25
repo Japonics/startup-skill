@@ -1,0 +1,146 @@
+{
+  "id": "email-on-your-domain",
+  "type": "calculator",
+  "title": {
+    "pl": "Policz koszt poczty",
+    "en": "Work out what email costs"
+  },
+  "inputs": [
+    {
+      "id": "people",
+      "label": {
+        "pl": "Ile osób potrzebuje skrzynki",
+        "en": "How many people need a mailbox"
+      },
+      "value": 3,
+      "min": 1,
+      "max": 50,
+      "step": 1
+    },
+    {
+      "id": "roles",
+      "label": {
+        "pl": "Ile adresów wspólnych",
+        "en": "How many shared addresses"
+      },
+      "hint": {
+        "pl": "Np. kontakt@, faktury@, praca@.",
+        "en": "Such as contact@, invoices@, jobs@."
+      },
+      "value": 3,
+      "min": 0,
+      "max": 30,
+      "step": 1
+    },
+    {
+      "id": "price",
+      "label": {
+        "en": "Price per person a month, net",
+        "pl": "Cena za osobę miesięcznie, netto"
+      },
+      "hint": {
+        "en": "Invented example. Compare storage, IMAP access, aliases and backups as well as the price.",
+        "pl": "Zmyślony przykład. Poza ceną porównaj miejsce, dostęp przez IMAP, aliasy i kopie."
+      },
+      "unit": {
+        "en": "€",
+        "pl": "€"
+      },
+      "value": 7,
+      "min": 0,
+      "max": 80,
+      "step": 0.1
+    }
+  ],
+  "outputs": [
+    {
+      "id": "year",
+      "label": {
+        "pl": "Rocznie, gdy wspólne adresy są aliasami",
+        "en": "A year, with shared addresses as aliases"
+      },
+      "formula": "people * price * 12",
+      "format": "money",
+      "currency": "EUR",
+      "primary": true
+    },
+    {
+      "id": "month",
+      "label": {
+        "pl": "Miesięcznie",
+        "en": "A month"
+      },
+      "formula": "people * price",
+      "format": "money",
+      "currency": "EUR"
+    },
+    {
+      "id": "separate",
+      "label": {
+        "pl": "Rocznie, gdy każdy adres jest osobną skrzynką",
+        "en": "A year, with every address as its own mailbox"
+      },
+      "formula": "(people + roles) * price * 12",
+      "format": "money",
+      "currency": "EUR"
+    },
+    {
+      "id": "saved",
+      "label": {
+        "pl": "Różnica w ciągu roku",
+        "en": "Difference over a year"
+      },
+      "formula": "separate - year",
+      "format": "money",
+      "currency": "EUR"
+    }
+  ],
+  "bars": [
+    "year",
+    "separate"
+  ],
+  "verdicts": [
+    {
+      "when": "price == 0",
+      "tone": "good",
+      "text": {
+        "pl": "Nic nie płacisz. Sprawdź jeszcze, czy bez IMAP dasz radę używać poczty tak, jak chcesz.",
+        "en": "Nothing to pay. Check whether you can use email the way you want without IMAP."
+      }
+    },
+    {
+      "when": "roles > 0",
+      "tone": "good",
+      "text": {
+        "pl": "Zrób wspólne adresy jako aliasy. Różnica poniżej zostaje w firmie.",
+        "en": "Make the shared addresses aliases. The difference shown stays in the company."
+      }
+    },
+    {
+      "when": "true",
+      "tone": "warn",
+      "text": {
+        "pl": "Dodaj chociaż kontakt@. Klient nie powinien zależeć od skrzynki jednej osoby.",
+        "en": "Add at least contact@. A customer should not depend on one person's mailbox."
+      }
+    }
+  ],
+  "note": {
+    "pl": "Ceny netto przy rozliczeniu miesięcznym, bez promocji dla nowych klientów.",
+    "en": "Net prices with monthly billing, without promotions for new customers."
+  },
+  "article": {
+    "title": {
+      "pl": "Poczta na własnej domenie",
+      "en": "Email on your own domain"
+    },
+    "url": {
+      "en": "https://japonics.io/startups/cookbook/email-on-your-domain",
+      "pl": "https://japonics.io/startupy/cookbook/poczta-na-wlasnej-domenie"
+    },
+    "chapter": "website",
+    "checkedOn": "2026-12-22",
+    "validUntil": "2027-03-22",
+    "review": null
+  }
+}

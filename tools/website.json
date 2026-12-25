@@ -1,0 +1,138 @@
+{
+  "id": "website",
+  "type": "checklist",
+  "title": {
+    "pl": "Sprawdź swoją stronę",
+    "en": "Check your own site"
+  },
+  "groups": [
+    {
+      "title": {
+        "pl": "Pierwszy ekran",
+        "en": "First screen"
+      },
+      "items": [
+        {
+          "text": {
+            "pl": "Nagłówek mówi, co to jest i dla kogo",
+            "en": "The headline says what this is and who it is for"
+          },
+          "hint": {
+            "pl": "Jeśli pasuje do każdej firmy, napisz go jeszcze raz.",
+            "en": "If it would fit any company, write it again."
+          }
+        },
+        {
+          "text": {
+            "pl": "Jest jeden główny przycisk",
+            "en": "There is one main button"
+          },
+          "hint": {
+            "pl": "Nazwij to, co się stanie po kliknięciu.",
+            "en": "Name what happens after the click."
+          }
+        },
+        {
+          "text": {
+            "pl": "Widać produkt: zrzut ekranu lub krótki film",
+            "en": "The product is visible: a screenshot or a short video"
+          }
+        }
+      ]
+    },
+    {
+      "title": {
+        "pl": "Środek strony",
+        "en": "Middle of the page"
+      },
+      "items": [
+        {
+          "text": {
+            "pl": "Problem jest opisany słowami klienta",
+            "en": "The problem is described in the customer's words"
+          }
+        },
+        {
+          "text": {
+            "pl": "Wiadomo, jak zacząć, w najwyżej trzech krokach",
+            "en": "It is clear how to start, in three steps at most"
+          }
+        },
+        {
+          "text": {
+            "pl": "Jest prawdziwy dowód: wdrożenie, opinia lub wynik pilotażu",
+            "en": "There is real proof: a deployment, a quote or a pilot result"
+          },
+          "hint": {
+            "pl": "Nie masz jeszcze żadnego? Napisz, na jakim jesteś etapie.",
+            "en": "None yet? Say what stage you are at."
+          }
+        },
+        {
+          "text": {
+            "pl": "Podana jest cena albo sposób wyceny",
+            "en": "There is a price, or an explanation of how you quote"
+          }
+        },
+        {
+          "text": {
+            "pl": "FAQ odpowiada na pytania, które ktoś naprawdę zadał",
+            "en": "The FAQ answers questions somebody really asked"
+          }
+        }
+      ]
+    },
+    {
+      "title": {
+        "pl": "Zaufanie i formalności",
+        "en": "Trust and formalities"
+      },
+      "items": [
+        {
+          "text": {
+            "pl": "Widać imiona i nazwiska osób, które za tym stoją",
+            "en": "The people behind it are named"
+          }
+        },
+        {
+          "text": {
+            "pl": "Stopka zawiera dane firmy i dokumenty",
+            "en": "The footer has company details and documents"
+          }
+        },
+        {
+          "text": {
+            "pl": "Formularz wysłany z telefonu dociera na firmową skrzynkę",
+            "en": "A form sent from a phone reaches the company inbox"
+          }
+        },
+        {
+          "text": {
+            "pl": "Strona działa na telefonie: tekst da się czytać, a przyciski trafić kciukiem",
+            "en": "The site works on a phone: text is readable and buttons can be hit with a thumb"
+          }
+        },
+        {
+          "text": {
+            "pl": "Obca osoba po jednym przeczytaniu pierwszego ekranu mówi, co robi firma",
+            "en": "After reading the first screen once, a stranger can say what the company does"
+          }
+        }
+      ]
+    }
+  ],
+  "article": {
+    "title": {
+      "pl": "Co musi być na stronie startupu",
+      "en": "What your startup website needs"
+    },
+    "url": {
+      "en": "https://japonics.io/startups/cookbook/what-your-startup-website-needs",
+      "pl": "https://japonics.io/startupy/cookbook/co-musi-byc-na-stronie-startupu"
+    },
+    "chapter": "website",
+    "checkedOn": "2026-12-22",
+    "validUntil": "2027-06-20",
+    "review": "lawyer"
+  }
+}

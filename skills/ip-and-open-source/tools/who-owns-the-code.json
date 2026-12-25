@@ -1,0 +1,133 @@
+{
+  "id": "who-owns-the-code",
+  "type": "scorecard",
+  "title": {
+    "pl": "Audyt praw do kodu",
+    "en": "Code ownership audit"
+  },
+  "intro": {
+    "pl": "Odpowiadaj na podstawie dokumentów, nie pamięci.",
+    "en": "Answer from documents, not from memory."
+  },
+  "statements": [
+    {
+      "text": {
+        "pl": "Mamy listę wszystkich osób i firm, które napisały kod lub zrobiły grafiki",
+        "en": "We have a list of everyone who wrote code or made graphics"
+      },
+      "hint": {
+        "pl": "Zajrzyj do historii repozytorium. Uwzględnij founderów i znajomych, którzy pomogli.",
+        "en": "Look at the repository history. Include founders and friends who helped."
+      }
+    },
+    {
+      "text": {
+        "pl": "Każda z nich ma umowę z naszą spółką, a nie z founderem prywatnie",
+        "en": "Each of them has a contract with our company and not with a founder personally"
+      }
+    },
+    {
+      "text": {
+        "pl": "Umowy z freelancerami i firmami przenoszą prawa i mają podpis w formie, której wymaga ich prawo",
+        "en": "Contracts with freelancers and agencies transfer the rights and are signed in the form their law requires"
+      },
+      "hint": {
+        "pl": "Najbezpieczniej: podpis odręczny albo kwalifikowany elektroniczny.",
+        "en": "Safest: a handwritten or a qualified electronic signature."
+      }
+    },
+    {
+      "text": {
+        "pl": "Umowy wymieniają, jak firma może używać kodu: kopiować, zmieniać, sprzedawać, udostępniać przez sieć",
+        "en": "The contracts list how the company may use the code: copy, change, sell, make available over a network"
+      },
+      "hint": {
+        "pl": "Ogólne \"wszystkie prawa\" w kilku krajach nie wystarcza.",
+        "en": "A general \"all rights\" is not enough in several countries."
+      }
+    },
+    {
+      "text": {
+        "pl": "Umowy pozwalają nam zmieniać kod i zlecać zmiany innym",
+        "en": "The contracts let us change the code and have others change it"
+      }
+    },
+    {
+      "text": {
+        "pl": "Wiemy, w której chwili prawa przechodzą na firmę",
+        "en": "We know the moment when the rights pass to the company"
+      },
+      "hint": {
+        "pl": "Z dostarczeniem, z odbiorem czy z zapłatą.",
+        "en": "On delivery, on acceptance or on payment."
+      }
+    },
+    {
+      "text": {
+        "pl": "Kod napisany przed założeniem spółki ma osobną umowę przeniesienia",
+        "en": "Code written before the company existed has its own transfer agreement"
+      }
+    },
+    {
+      "text": {
+        "pl": "Podwykonawcy naszych wykonawców też przenieśli prawa",
+        "en": "Our contractors' subcontractors transferred their rights too"
+      }
+    },
+    {
+      "text": {
+        "pl": "Repozytorium należy do konta firmy",
+        "en": "The repository belongs to a company account"
+      }
+    }
+  ],
+  "results": [
+    {
+      "min": 0,
+      "title": {
+        "pl": "Prawa mogą być poza firmą",
+        "en": "The rights may sit outside the company"
+      },
+      "body": {
+        "pl": "Zacznij od osób, które napisały najwięcej, i od tych, które mogą odejść. Dziś zrób listę, w tym tygodniu umów prawnika. Do tego czasu nie obiecuj inwestorowi ani klientowi, że wszystko należy do spółki.",
+        "en": "Start with those who wrote the most and those who may leave. Make the list today and book a lawyer this week. Until then do not promise an investor or a client that the company owns everything."
+      }
+    },
+    {
+      "min": 50,
+      "title": {
+        "pl": "Są luki do uzupełnienia",
+        "en": "There are gaps to fill"
+      },
+      "body": {
+        "pl": "Każde \"nie\" zamień na jedno zadanie z nazwiskiem i datą. Zwykle wystarczy krótka umowa dotycząca już istniejącego kodu.",
+        "en": "Turn each \"no\" into one task with a name and a date. A short agreement covering code that already exists is usually enough."
+      }
+    },
+    {
+      "min": 80,
+      "title": {
+        "pl": "Dobra podstawa",
+        "en": "A good base"
+      },
+      "body": {
+        "pl": "Zbierz podpisane pliki w jednym folderze firmy i wracaj do listy przy każdej nowej osobie. Poproś prawnika o sprawdzenie jednej umowy z każdego typu.",
+        "en": "Keep the signed files in one company folder and return to the list with every new person. Ask a lawyer to check one contract of each type."
+      }
+    }
+  ],
+  "article": {
+    "title": {
+      "pl": "Czy kod należy do firmy",
+      "en": "Does the company own the code"
+    },
+    "url": {
+      "en": "https://japonics.io/startups/cookbook/who-owns-the-code",
+      "pl": "https://japonics.io/startupy/cookbook/czy-kod-nalezy-do-firmy"
+    },
+    "chapter": "product-law",
+    "checkedOn": "2026-12-22",
+    "validUntil": "2027-06-20",
+    "review": "lawyer"
+  }
+}

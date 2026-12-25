@@ -1,0 +1,176 @@
+[
+  {
+    "topic": "Method: Y Combinator, Paul Graham and Startup School talks",
+    "sources": [
+      {
+        "title": "Paul Graham: Do Things that Don't Scale (July 2013)",
+        "url": "https://paulgraham.com/ds.html",
+        "note": "His view that partnerships usually do not work for a young company; narrow start before expansion. Basis for treating a partnership as a small trial.",
+        "opened": "2026-12-24"
+      },
+      {
+        "title": "Y Combinator blog: Going Global with Your Startup, Kwindla Hultman Kramer (19 January 2018)",
+        "url": "https://www.ycombinator.com/blog/going-global-with-your-startup",
+        "note": "Local lawyers and accountants once there are full-time staff, local revenue or a lease; a trusted insider for any new office; travel. A US company's view; the skill says what differs at a European border.",
+        "opened": "2026-12-24"
+      },
+      {
+        "title": "YC Root Access: Max Junestrand, You Need the Willingness (Startup School 2026)",
+        "url": "https://www.ycrootaccess.com/p/max-junestrand-you-need-the-willingness",
+        "note": "A small home market as a reason to leave early; keeping onboarding in one place. One founder's experience.",
+        "opened": "2026-12-24"
+      }
+    ]
+  },
+  {
+    "topic": "VAT across borders",
+    "sources": [
+      {
+        "title": "Your Europe: cross-border VAT (checked 13 July 2026)",
+        "url": "https://europa.eu/youreurope/business/taxation/vat/cross-border-vat/index_en.htm",
+        "note": "Reverse charge for B2B services, VIES check, digital services to consumers taxed in the customer's country, the EU-wide threshold, sales outside the EU.",
+        "opened": "2026-12-24"
+      },
+      {
+        "title": "European Commission: VAT One Stop Shop",
+        "url": "https://vat-one-stop-shop.ec.europa.eu/one-stop-shop_en",
+        "note": "Union, non-Union and import schemes; quarterly returns; the threshold counts digital services and distance sales of goods together; OSS returns do not replace domestic returns.",
+        "opened": "2026-12-24"
+      },
+      {
+        "title": "European Commission: VAT, taxable transactions",
+        "url": "https://taxation-customs.ec.europa.eu/business/vat/eu-vat-rules-topic/taxable-transactions_en",
+        "note": "Supply of services for consideration is taxable (VAT Directive Arts. 2(1), 24); the page does not address barter, which the skill turns into a question for the accountant.",
+        "opened": "2026-12-24"
+      },
+      {
+        "title": "gov.uk: VAT rules for supplies of digital services to consumers (updated 28 March 2022)",
+        "url": "https://www.gov.uk/guidance/the-vat-rules-if-you-supply-digital-services-to-private-consumers",
+        "note": "A business outside the UK supplying digital services to UK consumers must register for UK VAT if the supplies are liable; what counts as a digital service.",
+        "opened": "2026-12-24"
+      }
+    ]
+  },
+  {
+    "topic": "Consumer law, applicable law and geo-blocking",
+    "sources": [
+      {
+        "title": "Directive 2011/83/EU on consumer rights, consolidated version of 28 May 2022",
+        "url": "https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02011L0083-20220528",
+        "note": "Arts. 4, 6(1), 6(7), 8(2), 9, 10, 16(a) and 16(m): what is the same across the EU and what member states may still vary (language).",
+        "opened": "2026-12-24"
+      },
+      {
+        "title": "Regulation (EC) No 593/2008 (Rome I)",
+        "url": "https://eur-lex.europa.eu/eli/reg/2008/593/oj/eng",
+        "note": "Art. 6: the consumer's country's law applies when a trader directs activities there, and a choice of law cannot remove mandatory protection; Arts. 3 and 4(1)(b) for business contracts.",
+        "opened": "2026-12-24"
+      },
+      {
+        "title": "Regulation (EU) 2018/302 (Geo-blocking)",
+        "url": "https://eur-lex.europa.eu/eli/reg/2018/302/oj/eng",
+        "note": "Arts. 3, 4 and 5: no blocking or different conditions because of residence for electronically supplied services; no duty to accept every payment method or to meet foreign non-contractual rules; small-business VAT exemption carve-out.",
+        "opened": "2026-12-24"
+      },
+      {
+        "title": "Your Europe: unfair contract terms (checked 29 April 2026)",
+        "url": "https://europa.eu/youreurope/business/dealing-with-customers/consumer-contracts-guarantees/consumer-contracts/index_en.htm",
+        "note": "EU rules on unfair terms are a minimum that national law can strengthen: a reason to redraft consumer terms per country.",
+        "opened": "2026-12-24"
+      }
+    ]
+  },
+  {
+    "topic": "Legal notice, contacting prospects, labelling",
+    "sources": [
+      {
+        "title": "Digitale-Dienste-Gesetz (DDG) § 5, Allgemeine Informationspflichten",
+        "url": "https://www.gesetze-im-internet.de/ddg/__5.html",
+        "note": "What the German legal notice (Impressum) must contain.",
+        "opened": "2026-12-24"
+      },
+      {
+        "title": "German Act against Unfair Competition (UWG), English translation",
+        "url": "https://www.gesetze-im-internet.de/englisch_uwg/englisch_uwg.html",
+        "note": "Section 7(2) no. 2 and 7(3): email advertising needs prior express consent from any addressee, with the existing-customer exception. Applied to partnership proposals and to outreach in Germany.",
+        "opened": "2026-12-24"
+      },
+      {
+        "title": "CNIL: la prospection commerciale par courrier électronique (10 June 2026)",
+        "url": "https://www.cnil.fr/fr/la-prospection-commerciale-par-courrier-electronique",
+        "note": "France: job-related messages to professionals allowed with information and an opt-out; generic addresses outside the rules.",
+        "opened": "2026-12-24"
+      },
+      {
+        "title": "ePrivacy Directive 2002/58/EC, Article 13",
+        "url": "https://www.legislation.gov.uk/eudr/2002/58/article/13",
+        "note": "Consent for email to natural persons across the EU; legal persons left to each country.",
+        "opened": "2026-12-24"
+      },
+      {
+        "title": "Directive 2005/29/EC on unfair commercial practices",
+        "url": "https://eur-lex.europa.eu/eli/dir/2005/29/oj/eng",
+        "note": "Annex I point 11: a paid recommendation of a sponsor must be recognisable as advertising.",
+        "opened": "2026-12-24"
+      },
+      {
+        "title": "European Commission, Influencer Legal Hub, Legal Brief no. 6 (11 October 2023)",
+        "url": "https://commission.europa.eu/system/files/2023-10/Legal%20brief%206.pdf",
+        "note": "Payment in products or services counts like money for the duty to label.",
+        "opened": "2026-12-24"
+      }
+    ]
+  },
+  {
+    "topic": "Payment habits",
+    "sources": [
+      {
+        "title": "European Central Bank: Study on the payment attitudes of consumers in the euro area (SPACE) 2024",
+        "url": "https://www.ecb.europa.eu/stats/ecb_surveys/space/html/ecb.space2024~19d46f0f17.en.html",
+        "note": "How online payment habits differ between euro area countries, with the Netherlands, Germany and Estonia as the exceptions named. Only the first part of the page was read.",
+        "opened": "2026-12-24"
+      }
+    ]
+  },
+  {
+    "topic": "Commission and resale: agents and prices",
+    "sources": [
+      {
+        "title": "Directive 86/653/EEC on self-employed commercial agents",
+        "url": "https://publications.europa.eu/resource/celex/31986L0653",
+        "note": "Art. 1(2), 13, 15, 17 to 20: who is an agent, notice, indemnity or compensation, no waiver in advance.",
+        "opened": "2026-12-25"
+      },
+      {
+        "title": "Court of Justice, C-410/19, The Software Incubator",
+        "url": "https://publications.europa.eu/resource/celex/62019CJ0410",
+        "note": "Software supplied for a fee with a perpetual licence can be a sale of goods.",
+        "opened": "2026-12-25"
+      },
+      {
+        "title": "Handelsgesetzbuch § 89b",
+        "url": "https://www.gesetze-im-internet.de/hgb/__89b.html",
+        "note": "German claim at the end of an agency contract.",
+        "opened": "2026-12-25"
+      },
+      {
+        "title": "Polish Civil Code, Dz.U. 2026 poz. 795",
+        "url": "https://api.sejm.gov.pl/eli/acts/DU/2026/795/text/O/D20260795.pdf",
+        "note": "Art. 764[1], 764[3], 764[5].",
+        "opened": "2026-12-25"
+      },
+      {
+        "title": "Commercial Agents (Council Directive) Regulations 1993",
+        "url": "https://www.legislation.gov.uk/uksi/1993/3053/contents",
+        "note": "Regs. 2 and 17.",
+        "opened": "2026-12-25"
+      },
+      {
+        "title": "Regulation (EU) 2022/720",
+        "url": "https://publications.europa.eu/resource/celex/32022R0720",
+        "note": "Art. 4(a): resale prices.",
+        "opened": "2026-12-25"
+      }
+    ]
+  }
+]

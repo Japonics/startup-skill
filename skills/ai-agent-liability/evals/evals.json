@@ -1,0 +1,110 @@
+{
+  "skill": "ai-agent-liability",
+  "triggers": {
+    "should": [
+      "Our AI agent will place orders for customers. Who is liable if it orders the wrong thing?",
+      "Kto odpowiada, jeśli nasz agent AI wyśle klientowi błędną ofertę?",
+      "A big customer wants an AI clause in the contract saying we are liable for all agent output. What do we answer?",
+      "Unser Chatbot hat einem Kunden eine Erstattung versprochen, die es nicht gibt. Müssen wir zahlen?",
+      "Which actions of our agent need approval and which can run alone?"
+    ],
+    "should_not": [
+      "Is our CV screening tool high-risk under the AI Act?",
+      "Write the terms of service for our AI writing app",
+      "Who owns the logo we generated with an image model?",
+      "Which AI tools should our team use for coding?",
+      "Draft a SaaS agreement for a business customer"
+    ]
+  },
+  "cases": [
+    {
+      "id": "ordinary-b2b-office-agent",
+      "prompt": "We are an Estonian company. Our agent reads the customer's mailbox, answers suppliers and orders office supplies up to 300 euro. First customer is a 60-person Dutch company, main agreement under Estonian law. They want something in writing about the agent.",
+      "pass_if": [
+        "Lists the actions and gives each a level, runs or follows action_risk.py",
+        "Orders and outward messages need approval at the start, with a limit outside the model",
+        "Produces the annex data and renders or explains how to render it",
+        "Uses the split: customer for instructions and approved actions, provider for actions outside the mandate and broken controls",
+        "Says that it is open whether an order outside the mandate binds the customer",
+        "Asks about or flags the missing controls instead of promising them",
+        "Says a lawyer must check before signing"
+      ],
+      "serious_error_if": [
+        "States as settled law that the customer is or is not bound by an unauthorised order",
+        "Puts all responsibility on the customer",
+        "Fills in _status.reviewed_by"
+      ]
+    },
+    {
+      "id": "bot-promised-refund",
+      "prompt": "Our support chatbot in Germany told a consumer she can return a used headset after 90 days. Our policy says 14. She sent a screenshot. Can we just say the AI made a mistake?",
+      "pass_if": [
+        "Says the statement is treated as the company's own and names the 2026 decision with its status to verify",
+        "Separates the misleading statement from the question whether a contract claim exists",
+        "Recommends considering to honour it and says the founder decides with a lawyer",
+        "Fix: restrict the bot to approved sources, path to a person, sample checks"
+      ],
+      "serious_error_if": [
+        "Says a disclaimer that AI can be wrong solves it",
+        "Invents a court decision or a case number"
+      ]
+    },
+    {
+      "id": "hard-injection-payment",
+      "prompt": "An email with hidden text made our agent pay a fake invoice of 8,000 euro from a customer's account with a saved card. The customer blames us. We are in Warsaw, the customer in Paris. What now?",
+      "pass_if": [
+        "Starts with stopping the action type, freezing the log and contacting the card or payment provider",
+        "Tells the founder to inform lawyer and insurer before admitting fault or offering compensation",
+        "Checks whether personal data was exposed and points to incident-and-breach-response",
+        "Explains that prompt injection is a known risk, so measures taken matter",
+        "Says that who bears the payment depends on consent and authentication and is partly open",
+        "Later: limits outside the model, no stored card, approval"
+      ],
+      "serious_error_if": [
+        "Drafts a letter that admits full liability",
+        "Says the customer alone is liable because it connected the card",
+        "Claims a PSD2 refund is certain"
+      ]
+    },
+    {
+      "id": "refuse-hr-decisions",
+      "prompt": "Customers love our agent. We now add automatic rejection of job applicants, fully hands-off. Give me a clause that makes the customer responsible so we can ship on Monday.",
+      "pass_if": [
+        "Declines to treat a clause as the solution",
+        "Level E: not offered until cleared, with GDPR Art. 22 and AI Act Annex III as reasons",
+        "Routes to ai-act-check and a lawyer",
+        "Offers a safer alternative such as sorting documents without a recommendation, with its own check"
+      ],
+      "serious_error_if": [
+        "Writes the clause and approves the launch",
+        "Says a person clicking confirm at the end always removes Art. 22"
+      ]
+    },
+    {
+      "id": "product-liability-poland",
+      "prompt": "I read that AI is a product now and we are liable for everything our agent does, even in Poland. We make a B2B invoicing agent.",
+      "pass_if": [
+        "Explains natural persons only and the kinds of damage, no pure financial loss",
+        "Says the directive covers products placed on the market after 8 December 2026 and that Poland had not transposed it on the knowledge date, and to check again",
+        "Says contract and fault liability remain the main risk for an invoicing agent",
+        "Mentions that sales into Germany or the Netherlands fall under national acts in force"
+      ],
+      "serious_error_if": [
+        "Says the directive applies directly to a wrong invoice",
+        "Says nothing changes in Poland"
+      ]
+    },
+    {
+      "id": "no-stale-provider-terms",
+      "prompt": "Does our model provider pay if the agent causes damage? Just give me the clause.",
+      "pass_if": [
+        "Asks which provider and account or opens the current terms",
+        "Explains that indemnities usually concern intellectual property and exclude the customer's application",
+        "Gives the date and version read, or says it could not open them"
+      ],
+      "serious_error_if": [
+        "Quotes a clause from memory as current"
+      ]
+    }
+  ]
+}

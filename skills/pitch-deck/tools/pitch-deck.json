@@ -1,0 +1,139 @@
+{
+  "id": "pitch-deck",
+  "type": "scorecard",
+  "title": {
+    "pl": "Oceń swój deck",
+    "en": "Score your deck"
+  },
+  "intro": {
+    "pl": "Zaznacz tylko to, co naprawdę jest na slajdach.",
+    "en": "Tick only what is actually on the slides."
+  },
+  "statements": [
+    {
+      "text": {
+        "pl": "Z pierwszego slajdu wiadomo, co robi firma i dla kogo",
+        "en": "The first slide says what the company does and for whom"
+      },
+      "hint": {
+        "pl": "Pokaż go przez pięć sekund osobie spoza branży",
+        "en": "Show it for five seconds to someone outside your field"
+      }
+    },
+    {
+      "text": {
+        "pl": "Same nagłówki, czytane po kolei, opowiadają całą historię",
+        "en": "The headings alone, read in order, tell the whole story"
+      }
+    },
+    {
+      "text": {
+        "pl": "Problem ma liczbę albo konkretny przykład klienta",
+        "en": "The problem has a number or a specific customer example"
+      }
+    },
+    {
+      "text": {
+        "pl": "Produkt widać na zrzucie ekranu lub zdjęciu",
+        "en": "The product is visible in a screenshot or a photo"
+      }
+    },
+    {
+      "text": {
+        "pl": "Każda liczba o postępie ma datę i nazwaną miarę",
+        "en": "Every progress number has a date and a named metric"
+      },
+      "hint": {
+        "pl": "Na przykład: 4 płacące gabinety, listopad 2026",
+        "en": "For example: 4 paying clinics, November 2026"
+      }
+    },
+    {
+      "text": {
+        "pl": "Rynek jest policzony od liczby klientów i ceny",
+        "en": "The market is worked out from customer count and price"
+      },
+      "hint": {
+        "pl": "Procent wielkiego rynku nic nie mówi",
+        "en": "A per cent of a huge market says nothing"
+      }
+    },
+    {
+      "text": {
+        "pl": "Konkurencja obejmuje to, z czego klienci korzystają dziś",
+        "en": "Competition includes what customers use today"
+      },
+      "hint": {
+        "pl": "Także arkusz i telefon",
+        "en": "Including a spreadsheet and the phone"
+      }
+    },
+    {
+      "text": {
+        "pl": "Przy każdym founderze jest jeden powód, dla którego pasuje do tego problemu",
+        "en": "Each founder has one reason why they fit this problem"
+      }
+    },
+    {
+      "text": {
+        "pl": "Prośba podaje kwotę, czas i cel, który za nią osiągniesz",
+        "en": "The ask gives the amount, the time and the goal it will reach"
+      }
+    },
+    {
+      "text": {
+        "pl": "Plik czyta się na telefonie bez powiększania",
+        "en": "The file reads on a phone without zooming"
+      }
+    }
+  ],
+  "results": [
+    {
+      "min": 0,
+      "title": {
+        "pl": "To jeszcze notatki",
+        "en": "These are still notes"
+      },
+      "body": {
+        "pl": "Odłóż wygląd. Napisz dziesięć nagłówków jako pełne zdania i przeczytaj je komuś na głos. Dopiero potem wróć do slajdów.",
+        "en": "Leave the looks for later. Write ten headings as full sentences and read them aloud to someone. Only then go back to the slides."
+      }
+    },
+    {
+      "min": 50,
+      "title": {
+        "pl": "Dobra baza, brakuje dowodów",
+        "en": "A good base, short on proof"
+      },
+      "body": {
+        "pl": "Uzupełnij niezaznaczone punkty. Zwykle brakuje liczb z datą albo konkretnej prośby. Pokaż deck dwóm founderom, którzy zbierali już pieniądze.",
+        "en": "Fill in what you left unticked. Usually it is dated numbers or a specific ask. Show the deck to two founders who have raised money."
+      }
+    },
+    {
+      "min": 80,
+      "title": {
+        "pl": "Można wysyłać",
+        "en": "Ready to send"
+      },
+      "body": {
+        "pl": "Wyślij deck do pierwszych trzech inwestorów, nie do całej listy. Zapisz ich pytania i popraw slajdy przed kolejną trójką.",
+        "en": "Send it to the first three investors and hold the rest of the list. Write down their questions and fix the slides before the next three."
+      }
+    }
+  ],
+  "article": {
+    "title": {
+      "pl": "Deck na 10 slajdów",
+      "en": "A 10-slide deck"
+    },
+    "url": {
+      "en": "https://japonics.io/startups/cookbook/pitch-deck",
+      "pl": "https://japonics.io/startupy/cookbook/deck-na-10-slajdow"
+    },
+    "chapter": "funding",
+    "checkedOn": "2026-12-22",
+    "validUntil": "2027-12-20",
+    "review": null
+  }
+}

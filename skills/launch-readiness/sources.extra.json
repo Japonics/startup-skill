@@ -1,0 +1,49 @@
+[
+  {
+    "topic": "Frame for the code review",
+    "sources": [
+      { "title": "OWASP Top 10:2025", "url": "https://top10.owasp.org/2025", "note": "the ten categories and their order, used as the review frame", "opened": "2026-12-24" },
+      { "title": "OWASP Top 10:2025, Introduction", "url": "https://top10.owasp.org/2025/0x00_2025-Introduction/", "note": "what changed since 2021: supply chain category widened, exceptional conditions added, SSRF folded into access control", "opened": "2026-12-24" },
+      { "title": "OWASP Application Security Verification Standard", "url": "https://asvs.owasp.org/", "note": "current stable version 5.0.0, published 30 May 2025", "opened": "2026-12-24" },
+      { "title": "OWASP ASVS 5.0.0: What is the ASVS", "url": "https://github.com/OWASP/ASVS/blob/v5.0.0/5.0/en/0x03-What-is-the-ASVS.md", "note": "meaning of Levels 1 to 3, share of requirements per level, how to cite a requirement with its version", "opened": "2026-12-24" },
+      { "title": "OWASP Cheat Sheet Series: Logging", "url": "https://cheatsheetseries.owasp.org/cheatsheets/Logging_Cheat_Sheet.html", "note": "which events to log and which data to keep out of logs", "opened": "2026-12-24" },
+      { "title": "Veracode: 2026 GenAI Code Security Report", "url": "https://www.veracode.com/blog/2026-genai-code-security-report-ai-risk", "note": "which kinds of weakness AI-written code shows most often; the vendor's interest is stated", "opened": "2026-12-24" }
+    ]
+  },
+  {
+    "topic": "Vendors' own security documentation",
+    "sources": [
+      { "title": "Supabase: Row Level Security", "url": "https://supabase.com/docs/guides/database/postgres/row-level-security", "note": "when to enable it, tables without it, empty auth.uid(), user_metadata, views, key roles", "opened": "2026-12-24" },
+      { "title": "Supabase: API keys", "url": "https://supabase.com/docs/guides/api/api-keys", "note": "publishable and secret keys, legacy JWT keys and their planned deprecation, what to do after a leak", "opened": "2026-12-24" },
+      { "title": "Supabase: Database backups", "url": "https://supabase.com/docs/guides/platform/backups", "note": "retention by plan, point-in-time recovery, storage objects not included, deletion of a project deletes backups", "opened": "2026-12-24" },
+      { "title": "Supabase: Production checklist", "url": "https://supabase.com/docs/guides/deployment/going-into-prod", "note": "custom SMTP and the built-in email limit, auth rate limits, CAPTCHA, free projects paused when idle", "opened": "2026-12-24" },
+      { "title": "Firebase: Fix insecure rules", "url": "https://firebase.google.com/docs/rules/insecure-rules", "note": "open rules, rules that only check sign-in, inherited rules in the Realtime Database", "opened": "2026-12-24" },
+      { "title": "Stripe: API keys", "url": "https://docs.stripe.com/keys", "note": "publishable, secret and restricted keys, least privilege, rotation with a grace period, webhook signing secrets", "opened": "2026-12-24" },
+      { "title": "GitHub: Removing sensitive data from a repository", "url": "https://docs.github.com/en/authentication/keeping-your-account-and-data-secure/removing-sensitive-data-from-a-repository", "note": "revoke or rotate first; why rewriting history is not enough; how to avoid the next accident", "opened": "2026-12-24" },
+      { "title": "GitHub: About secret scanning", "url": "https://docs.github.com/en/code-security/secret-scanning/introduction/about-secret-scanning", "note": "free on public repositories, paid for private organisation repositories", "opened": "2026-12-24" },
+      { "title": "Lovable: Security", "url": "https://docs.lovable.dev/features/security", "note": "what the builder's checks cover and the statement that the owner stays responsible", "opened": "2026-12-24" },
+      { "title": "Lovable: Cloud", "url": "https://docs.lovable.dev/features/cloud", "note": "removing a database deletes backups, accounts and files", "opened": "2026-12-24" },
+      { "title": "CISA: Require multifactor authentication", "url": "https://www.cisa.gov/secure-our-world/require-multifactor-authentication", "note": "ranking of second factors and which accounts to protect first", "opened": "2026-12-24" }
+    ]
+  },
+  {
+    "topic": "Law",
+    "sources": [
+      { "title": "GDPR, Art. 32 (security of processing)", "url": "https://gdpr-info.eu/art-32-gdpr/", "note": "the measures named in 32(1) and the risks in 32(2)", "opened": "2026-12-24" },
+      { "title": "GDPR, Art. 33 (notification of a breach)", "url": "https://gdpr-info.eu/art-33-gdpr/", "note": "72 hours, content of the notice, processor's duty, breach register", "opened": "2026-12-24" },
+      { "title": "EDPB: Guidelines 9/2022 on personal data breach notification", "url": "https://www.edpb.europa.eu/our-work-tools/our-documents/guidelines/guidelines-92022-personal-data-breach-notification-under_en", "note": "existence and version (2.0, 2023) of the guidance to read before an incident; the PDF itself was not read", "opened": "2026-12-24" },
+      { "title": "Directive (EU) 2022/2555 (NIS2)", "url": "https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:32022L2555", "note": "Art. 2 scope and size, Art. 21(2) measures, Art. 23(4) reporting stages, Art. 41 dates, annex sectors relevant to software companies", "opened": "2026-12-24" },
+      { "title": "Regulation (EU) 2024/2847 (Cyber Resilience Act)", "url": "https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:32024R2847", "note": "recitals 11, 12, 15, 18 on hosted services and open source, Art. 13(8) support period, Art. 14 reporting, Art. 64 penalties, Art. 69 and 71 dates", "opened": "2026-12-24" },
+      { "title": "European Commission: Cyber Resilience Act", "url": "https://digital-strategy.ec.europa.eu/en/policies/cyber-resilience-act", "note": "status, timetable and guidance for manufacturers", "opened": "2026-12-24" }
+    ]
+  },
+  {
+    "topic": "Dependence on suppliers",
+    "sources": [
+      { "title": "OpenAI: Deprecations", "url": "https://developers.openai.com/api/docs/deprecations", "note": "notice periods for generally available, specialised and preview models", "opened": "2026-12-24" },
+      { "title": "Claude Platform: Model deprecations", "url": "https://platform.claude.com/docs/en/about-claude/model-deprecations", "note": "minimum notice, how customers are told, what happens after retirement", "opened": "2026-12-24" },
+      { "title": "Lemon Squeezy: Saying goodbye", "url": "https://www.lemonsqueezy.com/blog/saying-goodbye-to-lemon-squeezy", "note": "a payment platform that closed and gave its stores months to move", "opened": "2026-12-24" },
+      { "title": "Stripe: giropay (deprecated)", "url": "https://docs.stripe.com/payments/giropay", "note": "an example of a payment method ending", "opened": "2026-12-24" }
+    ]
+  }
+]

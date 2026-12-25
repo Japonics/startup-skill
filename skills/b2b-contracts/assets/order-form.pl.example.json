@@ -1,0 +1,90 @@
+{
+  "_status": {
+    "reviewed_by": null,
+    "reviewed_on": null
+  },
+  "_note": "Zmyślone firmy i liczby. Pokazuje kompletny plik danych, nie jest rekomendacją. Daty bez \"r.\", bo dodaje je wzór.",
+  "discount": true,
+  "renewal": "auto",
+  "purchase_order": true,
+  "data_act": true,
+  "early_exit": "refund",
+  "personal_data": true,
+  "special_terms": false,
+  "order_number": "2027-001",
+  "date": "1 lutego 2027",
+  "ours": {
+    "short": "Zmianownik",
+    "name": "Zmianownik sp. z o.o.",
+    "register": "KRS 0000000000",
+    "vat": "PL0000000000",
+    "address": "ul. Przykładowa 1, 00-000 Warszawa",
+    "email": "umowy@zmianownik.example",
+    "signatory": "Anna Przykładowa, prezeska zarządu"
+  },
+  "theirs": {
+    "short": "Bigco",
+    "name": "Bigco GmbH & Co. KG",
+    "register": "HRB 000, Berlin",
+    "vat": "DE000000000",
+    "address": "Musterweg 2, 10000 Berlin",
+    "email": "zakupy@bigco.example",
+    "signatory": "Bo Example, dyrektor zarządzający"
+  },
+  "service_name": "Zmianownik Grafik",
+  "agreement_name": "Umowa abonamentowa (SaaS)",
+  "agreement_version": "2027-01",
+  "agreement_date": "1 lutego 2027",
+  "contract_total": "48 000 zł",
+  "discount_text": "12 zł za użytkownika i miesiąc",
+  "discount_reason": "Klient bierze udział w opisie wdrożenia",
+  "discount_end": "29 lutego 2028",
+  "list_price": "72 zł za użytkownika i miesiąc",
+  "overage": "nalicza tę samą cenę jednostkową do końca okresu, po zawiadomieniu Klienta",
+  "start_date": "1 marca 2027",
+  "end_date": "29 lutego 2028",
+  "renewal_period": "12 miesięcy",
+  "renewal_notice_days": 60,
+  "reminder_days": 30,
+  "billing": "za cały pierwszy okres w dniu jego rozpoczęcia",
+  "invoice_address": "faktury@bigco.example",
+  "payment_days": 30,
+  "po_number": "PO-000",
+  "vat_treatment": "odwrotne obciążenie, do potwierdzenia przez księgowość",
+  "early_exit_share": "30 procent",
+  "our_contact": "Anna Przykładowa, założycielka, anna@zmianownik.example",
+  "their_contact": "Cem Example, kierownik operacyjny, cem@bigco.example",
+  "special_terms_text": "brak",
+  "contract_documents": [
+    {
+      "name": "Umowa abonamentowa (SaaS)",
+      "version": "2027-01"
+    },
+    {
+      "name": "Umowa o poziomie usług (SLA)",
+      "version": "2027-01"
+    },
+    {
+      "name": "Umowa powierzenia przetwarzania danych",
+      "version": "1 lutego 2027"
+    },
+    {
+      "name": "Środki bezpieczeństwa",
+      "version": "2027-01"
+    }
+  ],
+  "items": [
+    {
+      "item": "Grafik, plan dla zespołów",
+      "quantity": "60 użytkowników",
+      "price": "60 zł za użytkownika i miesiąc",
+      "total": "43 200 zł"
+    },
+    {
+      "item": "Uruchomienie i import danych",
+      "quantity": "jednorazowo",
+      "price": "4 800 zł",
+      "total": "4 800 zł"
+    }
+  ]
+}

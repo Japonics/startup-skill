@@ -1,0 +1,75 @@
+<!doctype html>
+<html lang="pl">
+<head>
+<meta charset="utf-8">
+<meta name="review" content="lawyer">
+<title>Zgoda na publikację opinii</title>
+</head>
+<body>
+<h1 data-if="!image" data-label="czy publikujemy zdjęcie, wideo lub głos">Zgoda na publikację opinii</h1>
+<h1 data-if="image">Zgoda na publikację opinii i wizerunku</h1>
+
+<aside class="note">Wypełnij wszystko przed wysłaniem. Można zgodzić się tylko na tekst, który się widziało. Nigdy nie pisz opinii za kogoś: użyj jego słów i odeślij je do potwierdzenia. Zgoda na wizerunek nie wymaga szczególnej formy, ale musi być wyraźna co do miejsca i sposobu publikacji, i to Ty ją udowadniasz. Zapytaj prawnika, czy w Twoim przypadku wystarczy odpowiedź e-mailem. Zachowaj ją razem z tym dokumentem.</aside>
+
+<p><strong>Firma:</strong> {{ours.name|pełna nazwa}}, {{ours.address|adres}}, {{ours.register|KRS lub CEIDG, NIP}}, kontakt: {{ours.contact|e-mail}}.</p>
+<p><strong>Osoba, która udziela zgody:</strong> {{person.name|imię i nazwisko}}, {{person.role|funkcja i firma albo: osoba prywatna}}.</p>
+
+<section class="clause" id="text">
+<h2>Co zostanie opublikowane</h2>
+<p>Dokładnie ten tekst:</p>
+<blockquote><p>{{quote|opinia słowo w słowo, tak jak się ukaże}}</p></blockquote>
+<p>Źródło opinii: {{source|wiadomość albo rozmowa, z datą}}. Zmiany w stosunku do oryginału: {{changes|brak, skrót albo tłumaczenie i z jakiego języka}}.</p>
+<p>Razem z opinią Firma pokaże: {{shown_with|imię i nazwisko, funkcja, firma, logo; tylko to, co uzgodniono}}.</p>
+<p data-if="image">Wizerunek lub głos: {{image_text|opis zdjęcia lub nagrania, data i autor}}.</p>
+<aside class="note">Zdjęcie ma dwie osoby uprawnione: tę, którą widać (art. 81 prawa autorskiego), i fotografa, który ma prawa autorskie. Zgodę fotografa lub licencję zdobądź osobno.</aside>
+</section>
+
+<section class="clause" id="places">
+<h2>Gdzie i jak długo</h2>
+<p>Miejsca publikacji: {{places|strona internetowa, wskazane profile, reklamy, sklepy z aplikacjami, oferty, materiały dla inwestorów}}.</p>
+<p>Czas publikacji: {{until|na przykład: do 31 grudnia 2027 roku}}. Zgoda wygasa wcześniej, jeżeli zostanie wycofana. Potem Firma usuwa opinię.</p>
+<p>Firma nie używa opinii w innych miejscach ani w innym kontekście. Nie zmienia jej treści bez nowej zgody.</p>
+</section>
+
+<section class="clause" id="relation">
+<h2>Korzyści i relacja z Firmą</h2>
+<p data-if="!reward" data-label="czy osoba coś za to dostaje">Za opinię i zgodę nie przysługuje wynagrodzenie ani inna korzyść.</p>
+<p data-if="reward">Za szczerą opinię przysługuje: {{reward_text|co dokładnie}}. Nie zależy to od jej treści. Firma informuje o tym bezpośrednio przy publikacji.</p>
+<p>Relacja z Firmą, którą Firma ujawnia przy opinii: {{relationship|klient, klient pilotażowy bez opłaty, inwestor, członek rodziny, były współpracownik}}.</p>
+<aside class="note">Ukryta zapłata lub bliska relacja wprowadza czytelnika w błąd. Informacja ma być tam, gdzie opinia, a nie tylko w tym dokumencie.</aside>
+</section>
+
+<section class="clause" id="permission">
+<h2>Oświadczenia i zgody</h2>
+<p>Opinia dotyczy produktu: {{product|nazwa produktu}}. Znam go z własnego używania. Opinia jest moja i prawdziwa.</p>
+<p>Zgadzam się na publikację opinii oraz moich danych wymienionych w pkt <a data-ref="text"></a>, w miejscach i przez czas określony w pkt <a data-ref="places"></a>.</p>
+<p>Jeżeli opinia jest utworem, udzielam Firmie nieodpłatnej, niewyłącznej licencji na ten sam czas, bez ograniczeń terytorialnych. Obejmuje ona zwielokrotnianie opinii w formie cyfrowej i drukowanej oraz jej publiczne udostępnianie i wyświetlanie w miejscach z pkt <a data-ref="places"></a>. Licencja wygasa z wycofaniem zgody.</p>
+<p data-if="image">Osobno zezwalam na rozpowszechnianie mojego wizerunku i głosu opisanych w pkt <a data-ref="text"></a>, w tych samych miejscach i przez ten sam czas. <span class="blank"></span> (podpis przy tej zgodzie)</p>
+<p data-if="company_logo" data-label="czy pokazujemy nazwę lub logo firmy">Mam prawo zezwolić w imieniu firmy {{person.company|nazwa firmy}} na użycie jej nazwy i logo przy opinii i na to zezwalam. Zasady użycia logo: {{logo_rules|adres zasad albo: brak}}.</p>
+<aside class="note">Osobna zgoda na wizerunek jest po to, aby ktoś mógł zgodzić się na sam tekst. Bez osobnego podpisu przy niej nie publikuj zdjęcia ani nagrania. Przy logo sprawdź, czy ta osoba może reprezentować firmę, i przeczytaj umowę z klientem: wiele dużych firm zakazuje dostawcom posługiwania się ich nazwą.</aside>
+</section>
+
+<section class="clause" id="choice">
+<h2>Dobrowolność i wycofanie zgody</h2>
+<p>Zgoda jest dobrowolna. Odmowa nie wpływa na umowę, cenę ani obsługę.</p>
+<p>Zgodę można wycofać w każdej chwili, bez podania przyczyny, wiadomością na adres {{ours.contact|e-mail}}. Wycofanie nie wpływa na zgodność z prawem tego, co Firma zrobiła wcześniej.</p>
+<p>W ciągu {{removal_days|liczba}} dni roboczych od wycofania Firma usuwa opinię z miejsc, nad którymi ma kontrolę, i przestaje jej używać. Materiałów już wydrukowanych i rozdanych oraz kopii zrobionych przez innych może nie dać się wycofać.</p>
+</section>
+
+<section class="clause" id="privacy">
+<h2>Informacja o danych osobowych</h2>
+<p>Administratorem danych jest Firma. Przetwarza je, aby opublikować opinię, na podstawie zgody (art. 6 ust. 1 lit. a RODO). Dowód udzielenia zgody przechowuje, aby wykazać jej udzielenie i bronić się przed roszczeniami, na podstawie prawnie uzasadnionego interesu (art. 6 ust. 1 lit. f RODO).</p>
+<p>Odbiorcami danych są osoby, które zobaczą publikację, oraz dostawcy: {{recipients|na przykład hosting strony, wskazany serwis społecznościowy; jeżeli dane trafiają poza EOG, napisz dokąd i na jakiej podstawie}}.</p>
+<p>Opinia jest widoczna do końca okresu publikacji albo do wycofania zgody. Dowód zgody Firma przechowuje przez: {{retention|na przykład okres przedawnienia roszczeń, z uzasadnieniem}}.</p>
+<p>Każda osoba ma prawo dostępu do swoich danych, ich sprostowania, usunięcia, ograniczenia przetwarzania i przeniesienia. Może sprzeciwić się przetwarzaniu opartemu na prawnie uzasadnionym interesie. Może też złożyć skargę do Prezesa Urzędu Ochrony Danych Osobowych.</p>
+<p>Podanie danych jest dobrowolne, ale bez nich nie można opublikować podpisanej opinii. Firma nie podejmuje na ich podstawie zautomatyzowanych decyzji. Więcej: {{privacy_link|adres polityki prywatności}}.</p>
+<aside class="note">Ten punkt podaje to, czego wymaga art. 13 RODO. Jeżeli macie inspektora ochrony danych, dopisz jego kontakt. Opinia o leczeniu lub zdrowiu zawiera dane wrażliwe (art. 9 RODO). Nie używaj wtedy tego wzoru bez prawnika.</aside>
+</section>
+
+<table class="signatures">
+<tr><td>{{person.name|imię i nazwisko}}<br>{{person.role|funkcja i firma albo: osoba prywatna}}<br><br><span class="blank"></span></td><td>Data<br><br><span class="blank"></span></td></tr>
+</table>
+
+<aside class="note">Do własnych akt, nie wysyłaj. Gdzie jest oryginał wiadomości: {{file.original|miejsce}}. Skąd wiadomo, że osoba używała produktu: {{file.proof|konto, faktura, data}}. Datę publikacji, przeglądu, wycofania i usunięcia wpisz do rejestru twierdzeń.</aside>
+</body>
+</html>

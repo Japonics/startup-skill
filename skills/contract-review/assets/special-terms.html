@@ -1,0 +1,122 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="review" content="lawyer">
+<title>Special terms</title>
+</head>
+<body>
+<h1>Special terms</h1>
+<p class="meta">to {{main_agreement|title of the other side's contract}} dated {{main_date|date or version of that contract}} (the <strong>Main Agreement</strong>)</p>
+
+<aside class="note">Use this page when the other side may not edit its own template. It changes only the points you agreed and leaves the rest alone. Keep it to the few points you need: every clause here is optional except the first and the last. The wording is a proposal. A lawyer in the country of the governing law must check it against the Main Agreement, above all the order of documents, the cap and the form needed for changes.</aside>
+
+<table>
+<thead><tr><th>Party</th><th>Company and register number</th><th>Address</th><th>Represented by</th></tr></thead>
+<tbody>
+<tr><td><strong>Supplier</strong></td><td>{{supplier.name|full company name}}, {{supplier.register|register and number}}</td><td>{{supplier.address|registered address}}</td><td>{{supplier.signatory|name and function}}</td></tr>
+<tr><td><strong>Customer</strong></td><td>{{customer.name|full company name}}, {{customer.register|register and number}}</td><td>{{customer.address|registered address}}</td><td>{{customer.signatory|name and function}}</td></tr>
+</tbody>
+</table>
+
+<section class="clause" id="rank">
+<h2>What applies first</h2>
+<p>These special terms are part of the Main Agreement and change it. If the documents contradict each other, they apply in this order:</p>
+<ol>
+<li>these special terms;</li>
+<li>the data processing agreement, on the processing of personal data only, but not on liability;</li>
+<li>the Main Agreement and its annexes;</li>
+<li>a purchase order, for quantity, price and delivery address only.</li>
+</ol>
+<p>General terms of either party that are printed on, linked in or sent with an order or invoice do not apply, unless both parties have signed them.</p>
+<aside class="note">Check that the Main Agreement does not say "nothing ranks above this agreement" or require a special form for changes. If it does, the change must follow that form. If there is no data processing agreement, the line does no harm.</aside>
+</section>
+
+<section class="clause" id="rights" data-if="rights" data-label="product and data stay with their owners">
+<h2>Product, know-how and data</h2>
+<p>Each party keeps the rights it had before the Main Agreement and the rights in what it develops independently of it.</p>
+<p>{{product|name of the product}} (the <strong>Product</strong>), its later versions, its documentation and the Supplier's general know-how belong to the Supplier. They are not deliverables or work results under the Main Agreement, whatever definition is used there.</p>
+<p>During the term the Customer may use the Product for its own business within the agreed quantities. This right is not exclusive.</p>
+<p>The Customer keeps all rights in the data it puts into the Product and in the reports it creates from that data.</p>
+<p data-if="custom_work" data-label="work made only for this customer changes hands">The Supplier transfers to the Customer the economic rights in the items listed here once they are paid in full: {{custom_items|exact list of the items made only for this customer}}. The Supplier may continue to use the general methods in them.</p>
+<aside class="note">The most important clause for the value of your company. A transfer of copyright needs a certain form and content in many countries, for example the named fields of use in Poland. If custom work changes hands, the lawyer writes that sentence for the governing law. Never list the Product or a part of it here.</aside>
+</section>
+
+<section class="clause" id="liability" data-if="liability" data-label="limit of liability">
+<h2>Limit of liability</h2>
+<p>The total liability of each party under the Main Agreement, its annexes and the data processing agreement, for all claims that arise in one contract year, is limited to {{cap|for example: the fees payable for that contract year}}.</p>
+<p data-if="data_cap" data-label="separate higher limit for data protection and confidentiality">For a breach of data protection duties or confidentiality the limit is {{data_cap_amount|a fixed sum or a multiple of the yearly fees, not above your insurance}} instead.</p>
+<p>Neither party is liable for lost profit or for loss that was not foreseeable when the Main Agreement was concluded.</p>
+<p>The limits also apply to every duty to indemnify or to pay a penalty. They do not apply:</p>
+<ol>
+<li>to damage caused intentionally;</li>
+<li>to injury to life, body or health;</li>
+<li>to the Customer's duty to pay the fees;</li>
+<li>where the law does not allow a limit.</li>
+</ol>
+<aside class="note">A cap below gross negligence, a cap in standard terms and the exclusion of lost profit are treated differently from country to country, most strictly in Germany. Ask the lawyer to adapt the list. Usual opening: the fees of one year. Usual fallback: a multiple for data only. Both are rules of thumb. Before you offer a number, read what your insurance pays.</aside>
+</section>
+
+<section class="clause" id="indemnity" data-if="indemnity" data-label="limit the indemnity in their contract">
+<h2>Claims by third parties</h2>
+<p>The Supplier's duty to indemnify or release the Customer is limited to claims by a third party that the unmodified Product, used as agreed, infringes that party's intellectual property.</p>
+<p>The Customer tells the Supplier about such a claim without delay, does not admit it and lets the Supplier run the defence at the Supplier's cost.</p>
+<p>The Supplier may obtain the missing right, change or replace the Product, or end the contract for the affected part and refund the fees paid in advance.</p>
+<p>The Customer answers in the same way for third-party claims about the data and content it puts into the Product.</p>
+</section>
+
+<section class="clause" id="payment" data-if="payment" data-label="own payment terms">
+<h2>Payment</h2>
+<p>Invoices are payable within {{payment_days|number}} days after the Customer receives them. Acceptance, a missing order number or a step in the Customer's internal process does not stop this period, unless the Supplier caused the delay.</p>
+<p>The Customer raises objections to an invoice within {{objection_days|number}} days, gives reasons and pays the undisputed part on time.</p>
+<p>The Customer deducts only claims that are undisputed or confirmed by a court.</p>
+<p>If an undisputed invoice is overdue, the Supplier may suspend the service after a written notice of {{suspension_days|number}} days.</p>
+<aside class="note">Check the legal maximum between a company of their size and yours. In some countries it is 30 or 60 days whatever the contract says (see references/national-law.md).</aside>
+</section>
+
+<section class="clause" id="acceptance" data-if="acceptance" data-label="acceptance with a deadline">
+<h2>Acceptance</h2>
+<p>The Customer tests a delivery against the agreed criteria within {{acceptance_days|number}} working days and reports defects in writing. If it does not report any in that time, or uses the delivery in its business, the delivery is accepted. Minor defects are corrected but do not prevent acceptance.</p>
+<aside class="note">Leave this out for a ready product sold as a subscription, where there is nothing to accept.</aside>
+</section>
+
+<section class="clause" id="credits" data-if="credits" data-label="ceiling for penalties and service credits">
+<h2>Penalties and service credits</h2>
+<p>Penalties and service credits are due only for a breach the Supplier is responsible for. Together they do not exceed {{credit_ceiling|for example: 10 percent of the monthly fee}}. For the same event they are deducted from any damages.</p>
+</section>
+
+<section class="clause" id="changes" data-if="changes" data-label="changes need both parties">
+<h2>Changes</h2>
+<p>A change to the scope, the price, the dates or a policy that the Supplier must follow takes effect when both parties have agreed to it in text form. The versions of the Customer's policies that apply are: {{policies|name and version of each policy, or "none"}}.</p>
+</section>
+
+<section class="clause" id="audit" data-if="audit" data-label="limits for audits">
+<h2>Audits</h2>
+<p>The Customer may audit the Supplier once a year, and also after a confirmed incident that affected the Customer's data. It gives {{audit_notice|number}} days' notice and first uses documents and existing reports. An inspection on site follows only if these do not answer the question.</p>
+<p>The auditor is bound to confidentiality, does not compete with the Supplier and receives no data of other customers. Each party pays its own costs.</p>
+<p>Rights of an authority under mandatory law are not affected.</p>
+<aside class="note">Do not use this clause as it is for a bank, an insurer or another financial entity: for critical or important functions the law requires wider rights (Regulation (EU) 2022/2554, Art. 30(3)(e)).</aside>
+</section>
+
+<section class="clause" id="ai" data-if="ai" data-label="rule on AI and data">
+<h2>AI and use of data</h2>
+<p>The Supplier does not use the Customer's data to train models for anyone else and does not allow its service providers to do so. The AI functions and providers in use are: {{ai_services|list of functions and providers, or "none"}}. The Supplier announces a new one {{ai_notice|number}} days before it receives the Customer's data.</p>
+<aside class="note">Sign this only after you checked the settings and contracts of each provider. A sentence that is not true today is a breach today.</aside>
+</section>
+
+<section class="clause" id="deleted" data-if="deletions" data-label="clauses of the main agreement that do not apply">
+<h2>Clauses that do not apply</h2>
+<p>The following clauses of the Main Agreement do not apply: {{deleted_clauses|clause numbers and headings, for example exclusivity or best price}}.</p>
+</section>
+
+<section class="clause" id="rest">
+<h2>Everything else</h2>
+<p>All other terms of the Main Agreement stay as they are, including the governing law and the courts. Clause <a data-ref="rank"></a> also applies to later versions of the Main Agreement, until the parties change these special terms by name.</p>
+</section>
+
+<table class="signatures">
+<tr><td><strong>Supplier</strong></td><td><strong>Customer</strong></td></tr>
+<tr><td>{{supplier.signatory|name and function}}<br><br>Date and signature: <span class="blank"></span></td><td>{{customer.signatory|name and function}}<br><br>Date and signature: <span class="blank"></span></td></tr>
+</table>
+</body>
+</html>

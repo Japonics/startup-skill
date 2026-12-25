@@ -1,0 +1,194 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="review" content="both">
+<title>What the co-founders agreed</title>
+</head>
+<body>
+<h1>What the co-founders agreed</h1>
+<p class="meta">Heads of terms for the lawyer. {{company|name, legal form, country, registered or planned}}. Written on {{date|date}}. Present: {{present|names of the founders who took part}}. Lawyer and meeting: {{lawyer|name and date, or not chosen}}.</p>
+
+<p><strong>This is not a contract.</strong> It is a list of decisions for a lawyer to draft from, prepared with an AI skill from general information. No lawyer has reviewed it. Nobody signs it and nobody is bound by it. Nobody transfers shares, pays for them or promises them to a third person because of it, until the lawyer's documents are signed in the form the law requires.</p>
+<p data-if="one_side" data-label="did only one founder take part">Only one founder took part. Every point below is the position of {{present|names of the founders who took part}} and still has to be discussed with the others.</p>
+
+<aside class="note">There is no signature block on purpose. A signed list like this can be void where shares need a notary, and can bind you to more than you meant elsewhere. If somebody wants to sign, book the lawyer.</aside>
+
+<p>Status words: <strong>agreed</strong>, <strong>open</strong> (who resolves it and by when is in the table at the end), <strong>for the lawyer</strong>.</p>
+
+<section class="clause" id="goals">
+<h2>Goals</h2>
+<p>Aim for the next three years: {{goals.aim|one or two sentences}}.</p>
+<p>Profit: {{goals.profit|paid out or reinvested, and the rule}}. Outside investors: {{goals.investors|yes, no, or the event that decides it}}.</p>
+<p class="plain"><strong>Status:</strong> {{status.goals|agreed, open or for the lawyer}}.</p>
+</section>
+
+<section class="clause" id="roles">
+<h2>Roles and areas</h2>
+<table>
+<thead><tr><th>Area</th><th>Owner</th><th>Decides alone</th><th>Needs the others</th></tr></thead>
+<tbody>
+<tr data-each="areas"><td>{{.area|product, sales, money and legal}}</td><td>{{.owner|one name}}</td><td>{{.alone|what}}</td><td>{{.together|what}}</td></tr>
+</tbody>
+</table>
+<p>Board or managing directors: {{roles.board|names}}. Who signs for the company: {{roles.signing|rule}}.</p>
+<p class="plain"><strong>Status:</strong> {{status.roles|agreed, open or for the lawyer}}.</p>
+</section>
+
+<section class="clause" id="time">
+<h2>Time</h2>
+<table>
+<thead><tr><th>Founder</th><th>Hours a week now</th><th>Full time from</th><th>If that date passes</th></tr></thead>
+<tbody>
+<tr data-each="time"><td>{{.founder|name}}</td><td>{{.hours|number}}</td><td>{{.full_time|date or condition}}</td><td>{{.otherwise|what happens}}</td></tr>
+</tbody>
+</table>
+<p class="plain"><strong>Status:</strong> {{status.time|agreed, open or for the lawyer}}.</p>
+</section>
+
+<section class="clause" id="pay">
+<h2>Pay and expenses</h2>
+<p>Pay: {{pay.salary|none until which event, then how much}}. Expenses: {{pay.expenses|limit and who approves}}.</p>
+<p>Founders' loans to the company: {{pay.loans|amount and terms, or none}}.</p>
+<p class="plain"><strong>Status:</strong> {{status.pay|agreed, open or for the lawyer}}.</p>
+</section>
+
+<section class="clause" id="equity">
+<h2>Equity split</h2>
+<table>
+<thead><tr><th>Holder</th><th>Stake in percent</th><th>Pays for the shares</th></tr></thead>
+<tbody>
+<tr data-each="equity"><td>{{.holder|founder, or team pool}}</td><td>{{.stake|number without the sign}}</td><td>{{.price|amount and currency}}</td></tr>
+</tbody>
+</table>
+<p>Reason: {{split.reason|one sentence that both would repeat}}.</p>
+<p>The contribution calculator gives {{split.calculator|percent for each, or not used}}. We talk about the split again when {{split.review|event or date}}.</p>
+<p>Team pool and new founders: {{split.dilution|size or event, and who gives up shares for it}}.</p>
+<p class="plain"><strong>Status:</strong> {{status.equity|agreed, open or for the lawyer}}.</p>
+<aside class="note">Look up the majorities of the country before you settle on 60 to 40 or 70 to 30: the majority needed to change the articles decides who can block what.</aside>
+</section>
+
+<section class="clause" id="vesting">
+<h2>Vesting</h2>
+<p>Period: {{vesting.period|number}} months. Cliff: {{vesting.cliff|number}} months. Start: {{vesting.start|date}}. Steps: {{vesting.steps|monthly or quarterly}}.</p>
+<p>Credit for time already worked: {{vesting.credit|months for each founder, or none}}. Part time: {{vesting.part_time|rule}}.</p>
+<p>If the company is sold before the end: {{vesting.sale|rule}}.</p>
+<p class="plain"><strong>Status:</strong> {{status.vesting|agreed, open or for the lawyer}}.</p>
+<aside class="note">In most European limited companies founders hold their shares from the first day. Vesting works only if there is a valid way to take unearned shares back without the leaver's help. That mechanism is the lawyer's first task.</aside>
+</section>
+
+<section class="clause" id="leaving">
+<h2>Leaving</h2>
+<table>
+<thead><tr><th>Event</th><th>Category</th><th>Unearned shares</th><th>Earned shares</th></tr></thead>
+<tbody>
+<tr data-each="leaver_events"><td>{{.event|a closed list, no "any other harmful act"}}</td><td>{{.kind|good, neutral or bad}}</td><td>{{.unearned|price}}</td><td>{{.earned|kept, or bought at which price}}</td></tr>
+</tbody>
+</table>
+<p>Fair value is worked out by {{leaving.value|method}}. Who may buy: {{leaving.buyer|names or order}}. Payment: {{leaving.payment|at once or instalments}}.</p>
+<p>The right must be used within {{leaving.window|number}} days after the leaving date. Who decides that a bad-leaver event happened: {{leaving.decider|rule}}.</p>
+<p>A leaver who keeps shares: {{leaving.votes|how they vote on a sale of the company}}.</p>
+<p class="plain"><strong>Status:</strong> {{status.leaving|agreed, open or for the lawyer}}.</p>
+</section>
+
+<section class="clause" id="rights">
+<h2>Rights to code, brand and accounts</h2>
+<table>
+<thead><tr><th>Item</th><th>Made by</th><th>Held today by</th><th>Contract</th><th>Action</th></tr></thead>
+<tbody>
+<tr data-each="assets"><td>{{.item|code, domain, logo, data, name}}</td><td>{{.maker|name}}</td><td>{{.holder|account or person}}</td><td>{{.contract|yes or no}}</td><td>{{.action|transfer to the company by when}}</td></tr>
+</tbody>
+</table>
+<p>Each founder transfers to the company all rights in what they made for the business, before and after formation, in a separate document. Every account belongs to the company and has two administrators.</p>
+<p class="plain"><strong>Status:</strong> {{status.rights|agreed, open or for the lawyer}}.</p>
+</section>
+
+<section class="clause" id="decisions">
+<h2>Decisions</h2>
+<p>Need all founders: {{decisions.all|short closed list}}.</p>
+<p>One founder alone may spend up to {{decisions.limit|amount and currency, for each item or month}}. Everything else belongs to the owner of the area.</p>
+<p class="plain"><strong>Status:</strong> {{status.decisions|agreed, open or for the lawyer}}.</p>
+</section>
+
+<section class="clause" id="deadlock">
+<h2>Deadlock</h2>
+<ol>
+<li>{{deadlock.pause|pause of how many days; the company runs on existing rules}}</li>
+<li>{{deadlock.outsider|named person or mediator}}</li>
+<li>{{deadlock.casting|who decides after that, on which matters}}</li>
+<li>{{deadlock.buyout|how one buys the other out, and the price method}}</li>
+</ol>
+<p class="plain"><strong>Status:</strong> {{status.deadlock|agreed, open or for the lawyer}}.</p>
+</section>
+
+<section class="clause" id="competition">
+<h2>Confidentiality, other work, competition</h2>
+<p>Confidential: {{outside.secret|what, and for how long after leaving}}.</p>
+<p>Other work allowed now: {{outside.allowed|for each founder}}. Not allowed during the agreement: {{outside.forbidden|narrow definition}}.</p>
+<p>After leaving: {{outside.after|months, definition, territory, paid or not}}. No approach to customers or staff for {{outside.approach|months}}.</p>
+<p class="plain"><strong>Status:</strong> {{status.outside|agreed, open or for the lawyer}}.</p>
+</section>
+
+<section class="clause" id="sale">
+<h2>Selling shares and selling the company</h2>
+<p>No sale of shares before {{sale.lock|date or event}}. After that: {{sale.first_refusal|consent, or the others may buy first}}.</p>
+<p>Right to join a sale: {{sale.tag|terms}}. Duty to join a sale: {{sale.drag|majority and minimum price}}.</p>
+<p class="plain"><strong>Status:</strong> {{status.sale|agreed, open or for the lawyer}}.</p>
+</section>
+
+<section class="clause" id="life">
+<h2>Death, illness, divorce, debts</h2>
+<p>Death or long illness: {{life.illness|category, right to buy, instalments}}. Spouses and heirs: {{life.family|the question for the lawyer}}.</p>
+<p class="plain"><strong>Status:</strong> {{status.life|agreed, open or for the lawyer}}.</p>
+</section>
+
+<section class="clause" id="review">
+<h2>Review</h2>
+<p>We read this again once a year on {{review.date|day and month}} and after {{review.events|a new role, a new shareholder, a move to full time}}.</p>
+<p class="plain"><strong>Status:</strong> {{status.review|agreed, open or for the lawyer}}.</p>
+</section>
+
+<section class="annex" id="country">
+<h2>How vesting works in {{vesting_country|country}}</h2>
+<table>
+<tbody>
+<tr><th>Form a share transfer needs</th><td>{{country_note.transfer|form and provision}}</td></tr>
+<tr><th>Form the promise or offer needs</th><td>{{country_note.promise|form and provision}}</td></tr>
+<tr><th>Cancellation by the company, minimum price</th><td>{{country_note.cancellation|rule and provision}}</td></tr>
+<tr><th>What courts say about leaver clauses</th><td>{{country_note.courts|summary with source, or unknown: ask}}</td></tr>
+<tr><th>Duty, tax and filings</th><td>{{country_note.tax|the authority's page and the day you read it, or ask the tax adviser}}</td></tr>
+<tr><th>Mechanism to ask about</th><td>{{country_note.mechanism|offer or option, preliminary agreement, redemption}}</td></tr>
+</tbody>
+</table>
+</section>
+
+<section class="annex" id="lawyer">
+<h2>For the lawyer</h2>
+<h3>Open points</h3>
+<table data-if="has_open" data-label="are points still open">
+<thead><tr><th>Point</th><th>What is open</th><th>Who resolves it</th><th>By</th></tr></thead>
+<tbody>
+<tr data-each="open_points"><td>{{.point|number or name}}</td><td>{{.question|the question in one sentence}}</td><td>{{.who|name}}</td><td>{{.by|date}}</td></tr>
+</tbody>
+</table>
+<p data-if="!has_open">None.</p>
+<h3>Questions</h3>
+<ol>
+<li>Which of these points must go into the articles of association to bind the company and new shareholders?</li>
+<li>What form makes the buyback of shares work without the leaver's cooperation?</li>
+<li>Will the price for a bad leaver stand up in court?</li>
+<li>How do we transfer to the company what was made before it existed?</li>
+<li>What happens to shares on death, divorce or a shareholder's debts?</li>
+<li>Which taxes arise at the start and on a buyback? (tax adviser)</li>
+<li data-each="extra_questions">{{.value|a further question}}</li>
+</ol>
+<h3>Documents we bring</h3>
+<ul>
+<li>this document, the equity split with its inputs, and the vesting schedule;</li>
+<li>the articles of association or their draft, and a register extract;</li>
+<li>the list of accounts and domains, and contracts with designers and developers;</li>
+<li>earlier documents between us: trial terms, messages about shares, loans.</li>
+</ul>
+</section>
+</body>
+</html>

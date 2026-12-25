@@ -1,0 +1,234 @@
+{
+  "id": "uk-estonia-taxes",
+  "type": "calculator",
+  "title": {
+    "pl": "Ile zapłaci spółka",
+    "en": "What the company pays"
+  },
+  "intro": {
+    "pl": "Podatek od zysku w Twoim kraju, w Wielkiej Brytanii i w Estonii, z dodatkowym kosztem utrzymania firmy za granicą.",
+    "en": "Tax on profit in your country, the UK and Estonia, plus the extra cost of keeping a company abroad."
+  },
+  "inputs": [
+    {
+      "id": "country",
+      "label": {
+        "pl": "Kraj, w którym mieszkasz i pracujesz",
+        "en": "The country where you live and work"
+      },
+      "value": 2,
+      "options": [
+        {
+          "label": {
+            "pl": "Polska",
+            "en": "Poland"
+          },
+          "value": 1
+        },
+        {
+          "label": {
+            "pl": "Niemcy",
+            "en": "Germany"
+          },
+          "value": 2
+        },
+        {
+          "label": {
+            "pl": "Francja",
+            "en": "France"
+          },
+          "value": 3
+        },
+        {
+          "label": {
+            "pl": "Holandia",
+            "en": "Netherlands"
+          },
+          "value": 4
+        },
+        {
+          "label": {
+            "pl": "Estonia",
+            "en": "Estonia"
+          },
+          "value": 5
+        },
+        {
+          "label": {
+            "pl": "Wielka Brytania",
+            "en": "United Kingdom"
+          },
+          "value": 6
+        },
+        {
+          "label": {
+            "pl": "Inny kraj",
+            "en": "Another country"
+          },
+          "value": 7
+        }
+      ]
+    },
+    {
+      "id": "rate",
+      "label": {
+        "pl": "Stawka podatku spółek, jeśli wybierasz inny kraj",
+        "en": "Company tax rate, if you chose another country"
+      },
+      "hint": {
+        "en": "Used only with \"Another country\". The default is an example, enter your own rate.",
+        "pl": "Liczy się tylko przy odpowiedzi „Inny kraj”. Wartość startowa to przykład, wpisz własną stawkę."
+      },
+      "unit": {
+        "pl": "%",
+        "en": "%"
+      },
+      "value": 22,
+      "min": 0,
+      "max": 40,
+      "step": 1
+    },
+    {
+      "id": "profit",
+      "label": {
+        "pl": "Zysk roczny przed podatkiem",
+        "en": "Annual profit before tax"
+      },
+      "hint": {
+        "en": "The tool covers small profits only, where the lower UK rate applied.",
+        "pl": "Narzędzie obejmuje tylko małe zyski, dla których działała niższa stawka brytyjska."
+      },
+      "unit": {
+        "pl": "€",
+        "en": "€"
+      },
+      "value": 40000,
+      "min": 0,
+      "max": 50000,
+      "step": 1000
+    },
+    {
+      "id": "payout",
+      "label": {
+        "pl": "Część zysku, którą wypłacasz",
+        "en": "Share of profit you pay out"
+      },
+      "hint": {
+        "pl": "Estonia opodatkowuje zysk dopiero przy wypłacie.",
+        "en": "Estonia taxes profit only when it is paid out."
+      },
+      "unit": {
+        "pl": "%",
+        "en": "%"
+      },
+      "value": 60,
+      "min": 0,
+      "max": 100,
+      "step": 5
+    },
+    {
+      "id": "extra",
+      "label": {
+        "pl": "Dodatkowe koszty zagranicznej spółki w roku",
+        "en": "Extra yearly cost of a foreign company"
+      },
+      "hint": {
+        "pl": "Księgowość, adres, osoba kontaktowa, doradca. Wpisz kwoty z ofert.",
+        "en": "Bookkeeping, address, contact person, adviser. Enter figures from quotes."
+      },
+      "unit": {
+        "pl": "€",
+        "en": "€"
+      },
+      "value": 2500,
+      "min": 0,
+      "max": 15000,
+      "step": 250
+    }
+  ],
+  "outputs": [
+    {
+      "id": "home",
+      "label": {
+        "pl": "Spółka w Twoim kraju",
+        "en": "Company in your country"
+      },
+      "formula": "country == 1 ? profit * 0.09 : (country == 2 ? profit * 0.30 : (country == 3 ? min(profit, 42500) * 0.15 + max(0, profit - 42500) * 0.25 : (country == 5 ? profit * payout / 100 * 0.22 : (country == 7 ? profit * rate / 100 : profit * 0.19))))",
+      "format": "money",
+      "currency": "EUR"
+    },
+    {
+      "id": "uk",
+      "label": {
+        "en": "United Kingdom, historical rate plus costs",
+        "pl": "Wielka Brytania, stawka historyczna i koszty"
+      },
+      "formula": "profit * 0.19 + (country == 6 ? 0 : extra)",
+      "format": "money",
+      "currency": "EUR"
+    },
+    {
+      "id": "ee",
+      "label": {
+        "en": "Estonia, historical rate on the payout plus costs",
+        "pl": "Estonia, stawka historyczna od wypłaty i koszty"
+      },
+      "formula": "profit * payout / 100 * 0.22 + (country == 5 ? 0 : extra)",
+      "format": "money",
+      "currency": "EUR"
+    },
+    {
+      "id": "gap",
+      "label": {
+        "pl": "Różnica na papierze: tańsza zagraniczna minus Twój kraj",
+        "en": "Difference on paper: cheaper foreign option minus home"
+      },
+      "formula": "(country == 5 ? uk : (country == 6 ? ee : min(uk, ee))) - home",
+      "format": "money",
+      "currency": "EUR",
+      "primary": true
+    }
+  ],
+  "bars": [
+    "home",
+    "uk",
+    "ee"
+  ],
+  "verdicts": [
+    {
+      "when": "gap >= 0",
+      "tone": "bad",
+      "text": {
+        "pl": "Zagraniczna spółka nie jest tańsza nawet na papierze. Jeśli kierujesz nią z domu, dojdzie jeszcze podatek w Twoim kraju.",
+        "en": "The foreign company is no cheaper even on paper. If you run it from home, tax in your country comes on top."
+      }
+    },
+    {
+      "when": "true",
+      "tone": "warn",
+      "text": {
+        "pl": "Oszczędność istnieje tylko na papierze, dopóki kierujesz firmą z domu. Zyskasz ją dopiero wtedy, gdy spółka jest naprawdę prowadzona za granicą.",
+        "en": "The saving exists only on paper while you run the company from home. You get it only if the company is really run abroad."
+      }
+    }
+  ],
+  "note": {
+    "en": "Historical rates, December 2026, not current. Rates of 2026 for a small company that meets the conditions; your personal dividend tax, reliefs and exchange rates are left out. Germany: about 30% including local trade tax. Estonia: 22/78 of the net payout equals 22% of pre-tax profit. Check the current rates in each country with an adviser.",
+    "pl": "Stawki historyczne z grudnia 2026, nieaktualne. Stawki z 2026 roku dla małej spółki, która spełnia warunki; bez Twojego podatku od dywidendy, ulg i kursów walut. Niemcy: około 30% razem z podatkiem lokalnym. Estonia: 22/78 od wypłaty netto to 22% zysku przed podatkiem. Aktualne stawki w każdym kraju sprawdź z doradcą."
+  },
+  "historical": true,
+  "article": {
+    "title": {
+      "pl": "Wielka Brytania, Estonia i mit niższych podatków",
+      "en": "The UK, Estonia and the lower-tax myth"
+    },
+    "url": {
+      "en": "https://japonics.io/startups/cookbook/uk-estonia-taxes",
+      "pl": "https://japonics.io/startupy/cookbook/wielka-brytania-estonia-podatki"
+    },
+    "chapter": "company",
+    "checkedOn": "2026-12-22",
+    "validUntil": "2027-06-20",
+    "review": "tax"
+  }
+}

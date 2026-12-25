@@ -1,0 +1,275 @@
+{
+  "id": "founder-social-insurance",
+  "type": "calculator",
+  "title": {
+    "pl": "Ile kosztują Twoje składki",
+    "en": "What your contributions cost"
+  },
+  "intro": {
+    "pl": "Szacunek w euro na miesiąc. Obejmuje to, co płacisz Ty, i to, co płaci za Ciebie Twoja spółka.",
+    "en": "An estimate in euro per month. It covers what you pay and what your company pays for you."
+  },
+  "inputs": [
+    {
+      "id": "country",
+      "label": {
+        "pl": "Kraj, w którym pracujesz",
+        "en": "Country where you work"
+      },
+      "value": 2,
+      "options": [
+        {
+          "label": {
+            "pl": "Polska",
+            "en": "Poland"
+          },
+          "value": 1
+        },
+        {
+          "label": {
+            "pl": "Niemcy",
+            "en": "Germany"
+          },
+          "value": 2
+        },
+        {
+          "label": {
+            "pl": "Francja",
+            "en": "France"
+          },
+          "value": 3
+        },
+        {
+          "label": {
+            "pl": "Holandia",
+            "en": "Netherlands"
+          },
+          "value": 4
+        },
+        {
+          "label": {
+            "pl": "Estonia",
+            "en": "Estonia"
+          },
+          "value": 5
+        },
+        {
+          "label": {
+            "pl": "Wielka Brytania",
+            "en": "United Kingdom"
+          },
+          "value": 6
+        },
+        {
+          "label": {
+            "pl": "Inny kraj",
+            "en": "Another country"
+          },
+          "value": 7
+        }
+      ]
+    },
+    {
+      "id": "form",
+      "label": {
+        "pl": "Twoja sytuacja",
+        "en": "Your situation"
+      },
+      "hint": {
+        "pl": "Ulga na start działa tu w Polsce i we Francji.",
+        "en": "Start relief applies here in Poland and France."
+      },
+      "value": 2,
+      "options": [
+        {
+          "label": {
+            "pl": "Samozatrudnienie, pierwsze miesiące z ulgą",
+            "en": "Self-employed, first months with start relief"
+          },
+          "value": 1
+        },
+        {
+          "label": {
+            "pl": "Samozatrudnienie bez ulgi",
+            "en": "Self-employed, no relief"
+          },
+          "value": 2
+        },
+        {
+          "label": {
+            "pl": "Zarząd własnej spółki, za wynagrodzeniem",
+            "en": "Director of your own company, paid"
+          },
+          "value": 3
+        },
+        {
+          "label": {
+            "pl": "Wspólnik lub zarząd bez wynagrodzenia",
+            "en": "Shareholder or director without pay"
+          },
+          "value": 4
+        }
+      ]
+    },
+    {
+      "id": "income",
+      "label": {
+        "pl": "Dochód lub wynagrodzenie brutto",
+        "en": "Income or gross pay"
+      },
+      "hint": {
+        "pl": "Na własny rachunek: przychód minus koszty. Francuska mikrofirma: cały przychód.",
+        "en": "Self-employed: revenue minus costs. French micro-enterprise: all revenue."
+      },
+      "unit": {
+        "pl": "€ miesięcznie",
+        "en": "€ a month"
+      },
+      "value": 2500,
+      "min": 0,
+      "max": 50000,
+      "step": 100
+    },
+    {
+      "id": "sole",
+      "label": {
+        "pl": "Czy masz wszystkie udziały?",
+        "en": "Do you hold all the shares?"
+      },
+      "hint": {
+        "pl": "Zmienia wynik tylko w Polsce.",
+        "en": "Changes the result only in Poland."
+      },
+      "value": 0,
+      "options": [
+        {
+          "label": {
+            "pl": "Nie, wspólników jest kilku",
+            "en": "No, there are several shareholders"
+          },
+          "value": 0
+        },
+        {
+          "label": {
+            "pl": "Tak",
+            "en": "Yes"
+          },
+          "value": 1
+        }
+      ]
+    },
+    {
+      "id": "other",
+      "label": {
+        "pl": "Inny kraj: łączna stawka składek",
+        "en": "Another country: total contribution rate"
+      },
+      "hint": {
+        "pl": "Wypełnij tylko dla innego kraju.",
+        "en": "Fill in only for another country."
+      },
+      "unit": {
+        "pl": "%",
+        "en": "%"
+      },
+      "value": 25,
+      "min": 0,
+      "max": 70,
+      "step": 0.5
+    }
+  ],
+  "outputs": [
+    {
+      "id": "total",
+      "label": {
+        "pl": "Składki miesięcznie",
+        "en": "Contributions a month"
+      },
+      "formula": "country == 1 ? (form >= 3 && sole == 1 ? 650 : form == 1 ? max(100, income * 0.09) : form == 2 ? 463 + max(100, (income - 463) * 0.09) : form == 3 ? income * 0.09 : 0) : country == 2 ? min(max(form == 4 ? 0 : income, 1376.67), 6375) * 0.2119 : country == 3 ? (form == 1 ? income * 0.192 : form == 2 ? income * 0.256 : form == 3 ? income * 0.67 : 0) : country == 4 ? 169 + (form == 4 ? 0 : min(income, 6878) * 0.0502) : country == 5 ? (form <= 2 ? max(312.18, income / 1.33 * 0.33) : form == 3 ? income * 0.33 : 0) : country == 6 ? (form <= 2 ? max(min(income, 5010) - 1253, 0) * 0.06 + max(income - 5010, 0) * 0.02 : form == 3 ? max(min(income, 5010) - 1253, 0) * 0.08 + max(income - 5010, 0) * 0.02 + max(income - 499, 0) * 0.15 : 0) : (form == 4 ? 0 : income * other / 100)",
+      "format": "money",
+      "currency": "EUR",
+      "primary": true
+    },
+    {
+      "id": "year",
+      "label": {
+        "pl": "Składki przez 12 miesięcy",
+        "en": "Contributions over 12 months"
+      },
+      "formula": "total * 12",
+      "format": "money",
+      "currency": "EUR"
+    },
+    {
+      "id": "ratio",
+      "label": {
+        "pl": "W stosunku do dochodu lub wynagrodzenia",
+        "en": "Compared with your income or pay"
+      },
+      "formula": "income > 0 ? total / income * 100 : 0",
+      "format": "percent",
+      "digits": 0
+    }
+  ],
+  "verdicts": [
+    {
+      "when": "country == 1 && form >= 3 && sole == 1",
+      "tone": "bad",
+      "text": {
+        "pl": "Jedyny wspólnik spółki z o.o. płaci tę kwotę także wtedy, gdy spółka nic nie zarabia. Wpisz ją do domowego budżetu.",
+        "en": "The only shareholder of a Polish sp. z o.o. owes this even when the company earns nothing. Put it in your household budget."
+      }
+    },
+    {
+      "when": "country == 4 && form >= 3 && income < 5000",
+      "tone": "bad",
+      "text": {
+        "en": "In the Netherlands a shareholder who works in the company is usually expected to take a minimum salary set by the tax authority for each year (gebruikelijk loon). You need good grounds for a lower amount.",
+        "pl": "W Holandii wspólnik pracujący w spółce ma zwykle brać co najmniej wynagrodzenie, które urząd skarbowy ustala na dany rok (gebruikelijk loon). Niższą kwotę trzeba umieć uzasadnić."
+      }
+    },
+    {
+      "when": "total == 0",
+      "tone": "bad",
+      "text": {
+        "pl": "Nie płacisz składek, więc spółka nie daje Ci ubezpieczenia. Sprawdź, co pokryje chorobę i emeryturę: etat, ubezpieczenie dobrowolne, rodzina albo prawo pobytu.",
+        "en": "You pay no contributions, so the company gives you no insurance. Check what will cover illness and a pension: a job, voluntary insurance, family cover or residence."
+      }
+    },
+    {
+      "when": "total > income",
+      "tone": "bad",
+      "text": {
+        "pl": "Składki są wyższe niż dochód. Zapytaj o ulgę dla początkujących, zawieszenie działalności lub inny tytuł do ubezpieczenia.",
+        "en": "Contributions exceed your income. Ask about start-up relief, suspending the business or another way to be insured."
+      }
+    },
+    {
+      "when": "true",
+      "tone": "good",
+      "text": {
+        "pl": "Odkładaj tę kwotę zaraz po wpływie pieniędzy. Podatek dochodowy policz osobno.",
+        "en": "Set this amount aside as soon as money comes in. Work out income tax separately."
+      }
+    }
+  ],
+  "note": {
+    "en": "Historical rates, December 2026, not current. Poland: bases published for 2027 with sickness insurance, the 2026 health contribution for a sole shareholder, PLN 4.43 to the euro. Germany: voluntary public health and care insurance 2027 at one public insurer for a person without children and without sick pay, pension not included. For directors it assumes at least 50% of the shares. France: a services micro-enterprise and the president of an SAS, 2026 rates. Netherlands: 5.02% plus about €169 for the insurer; other contributions sit inside income tax. Estonia: rates for 2027. United Kingdom: 2026/27, €1.196 to the pound. Ask an accountant for the current contributions.",
+    "pl": "Stawki historyczne z grudnia 2026, nieaktualne. Polska: podstawy ogłoszone na 2027 rok ze składką chorobową, dla jedynego wspólnika składka zdrowotna z 2026, kurs 4,43 zł. Niemcy: dobrowolne ubezpieczenie zdrowotne i pielęgnacyjne 2027 w jednej z kas publicznych dla osoby bezdzietnej bez zasiłku chorobowego, bez emerytury. W zarządzie przyjęto co najmniej 50% udziałów. Francja: mikrofirma usługowa i prezes SAS, stawki z 2026 roku. Holandia: 5,02% i ok. 169 € składki do ubezpieczyciela, a reszta składek jest w podatku dochodowym. Estonia: stawki na 2027. Wielka Brytania: rok 2026/27, funt po 1,196 €. O aktualne składki zapytaj księgowość."
+  },
+  "historical": true,
+  "article": {
+    "title": {
+      "pl": "Składki społeczne foundera",
+      "en": "Social insurance for founders"
+    },
+    "url": {
+      "en": "https://japonics.io/startups/cookbook/founder-social-insurance",
+      "pl": "https://japonics.io/startupy/cookbook/skladki-foundera"
+    },
+    "chapter": "money",
+    "checkedOn": "2026-12-22",
+    "validUntil": "2027-04-05",
+    "review": "tax"
+  }
+}

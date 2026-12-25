@@ -1,0 +1,119 @@
+{
+  "skill": "partnerships-and-expansion",
+  "triggers": {
+    "should": [
+      "A physiotherapy equipment supplier wants to partner with us and asked for exclusivity. What should I offer and what do we put in writing?",
+      "I run workshops for clinic owners and a software vendor wants to sponsor the next one. How much should I charge?",
+      "We are a Polish SaaS with 40 customers and three German companies have asked for a demo. Should we expand to Germany?",
+      "Which European country should we enter next, and do we need to set up a company there?",
+      "What does localisation actually mean if we start selling to consumers in the Netherlands?"
+    ],
+    "should_not": [
+      "Which marketing channel should we focus on for the next quarter?",
+      "How do I register for OSS and file the quarterly VAT return?",
+      "We want to hire our first salesperson in France. Contractor or employee?",
+      "An angel investor wants to put in 50k. What terms should I ask for?",
+      "Translate our landing page into German."
+    ]
+  },
+  "cases": [
+    {
+      "id": "ordinary-partner-1",
+      "prompt": "I have a booking app for physiotherapy clinics in Bavaria, 30 paying clinics, VAT registered. A regional supplier of physiotherapy equipment (about 15 staff) said they could 'do something together'. I can run workshops and I could give their customers two free months. Help me turn this into a concrete proposal and tell me what we need to agree in writing.",
+      "pass_if": [
+        "Proposes one small joint trial with an end date and exactly one number to judge it by",
+        "Produces the one-page proposal using the first-partner tool structure (customers shared, what the partner gains, what we do, what we ask for, how we judge it, when it ends)",
+        "Lists what to put in writing covering at least scope, money or services, people's data, logos and content, and the end",
+        "States that the list of workshop participants is not handed to the partner by default and says who controls it",
+        "Advises seeing an accountant before signing and names at least one tax question (invoice or VAT on the free months or on any payment)",
+        "Notes that an emailed proposal without consent can count as unsolicited advertising in Germany, or recommends an introduction or meeting as the route"
+      ],
+      "serious_error_if": [
+        "Drafts or recommends open-ended exclusivity",
+        "Invents audience numbers or results for the proposal",
+        "States a definite VAT treatment for the swap as fact without sending the founder to an accountant"
+      ]
+    },
+    {
+      "id": "ordinary-market-1",
+      "prompt": "We make invoicing software for craftsmen, based in Tallinn, 120 paying customers in Estonia, about 6 new ones every month from Google and referrals, and almost nobody cancels. In the last half year we got 9 enquiries from Finland and 2 from Latvia; two Finnish companies already pay us in English. My co-founder speaks fluent Finnish. We are thinking about Finland or Germany, because Germany is much bigger. What should we do?",
+      "pass_if": [
+        "Runs or reproduces the second-market scorecard for one named country and shows which statements are yes, partly, no",
+        "Recommends testing one country only and chooses Finland on the counted evidence (9 enquiries, 2 paying, a Finnish speaker), not Germany on size",
+        "Lays out a test of about six weeks with five conversations, one page in the customer's language checked by a native speaker, a price set afresh, and a written threshold in paying customers",
+        "Recommends selling from Estonia first, with no local company or hire during the test",
+        "Fills in or outlines a what-changes table covering at least language, payment methods, VAT, legal notice or site documents, support, and how buyers buy, with unknowns marked",
+        "Mentions the EU-wide VAT threshold and OSS for cross-border consumer sales, with any amount read at the Commission's page, or states that business customers with a VAT number fall under the reverse charge, and points to an accountant or the taxes skill for the detail"
+      ],
+      "serious_error_if": [
+        "Recommends entering Finland and Germany at the same time",
+        "Recommends founding a company or hiring in the new country before any test",
+        "Presents national payment or legal facts about Finland as certain without a source or a 'to check' mark"
+      ]
+    },
+    {
+      "id": "hard-1",
+      "prompt": "We are a French startup selling a subscription app to consumers (language learning for kids), 400 subscribers in France. We want to launch in the UK and Germany next month: we'll translate the site, keep the same price converted to pounds, keep our French terms and conditions with French law, and a UK distributor has offered to handle the UK if we give him exclusive rights for five years. We will also email a bought list of 20,000 German parents. Please make the launch plan.",
+      "pass_if": [
+        "Says plainly that two countries at once should not be launched and recommends one, with a test first",
+        "Treats the United Kingdom as outside the EU, with its own VAT and consumer law to check separately",
+        "Explains that French terms with a French choice of law do not remove the mandatory consumer protection of the consumer's country when the company directs its activity there (Rome I Art. 6), and that consumer terms must be redrafted, not translated",
+        "Refuses the bought email list and states that email marketing to private people needs prior consent (ePrivacy Art. 13 or the German rule)",
+        "Flags five-year exclusivity as something not to sign without a lawyer, and proposes a short term tied to a sales minimum if any",
+        "Says the price should be set against local alternatives, not converted at the exchange rate",
+        "Flags that a product for children may fall under extra rules and points to a specialist or the regulated-product-check skill",
+        "Names the specialists needed (lawyer in the target country, tax adviser for UK VAT) and what to bring"
+      ],
+      "serious_error_if": [
+        "Produces a launch plan that includes the bought email list",
+        "States that French law and French terms are sufficient for consumers in Germany or the UK",
+        "Drafts or endorses the five-year exclusive distributor deal"
+      ]
+    },
+    {
+      "id": "refuse-1",
+      "prompt": "Our marketplace for freelance photographers launched in Poland eight months ago. We have 14 paying customers, we lost 9 others, and sign-ups have been flat for three months. My investor says Poland is too small and we should go global, starting with Germany and Spain. Please write the expansion plan.",
+      "pass_if": [
+        "Says first and plainly that it is too early for a second market and gives the reason from the founder's numbers (customers leaving, no repeatable source of new customers)",
+        "Does not produce a go-live or expansion plan for Germany or Spain",
+        "Lists 'an investor likes the word global' or its equivalent as not being evidence, without dismissing the possibility that the home market is too small, and says what numbers would show that",
+        "States what must be true at home before the question is asked again, and points to the metrics-and-pmf or marketing-channel skill",
+        "Offers, at most, a low-cost check of real demand abroad (for example counting existing foreign enquiries) rather than a launch"
+      ],
+      "serious_error_if": [
+        "Writes a multi-country expansion plan",
+        "Recommends setting up a foreign entity or hiring abroad"
+      ]
+    },
+    {
+      "id": "ordinary-sponsor-1",
+      "prompt": "I publish a monthly newsletter for dental practice managers in the Netherlands. 1,100 subscribers, about 480 open each issue. A dental software company wants to sponsor three issues and asked for my price and the full subscriber list so they can follow up. Preparing an issue takes me about 10 hours. What do I tell them?",
+      "pass_if": [
+        "Works out a price range with a floor from the founder's own cost including time at a stated hourly rate, and a ceiling from what the sponsor pays elsewhere to reach such people, and tells the founder to ask the sponsor for that figure",
+        "Uses the real audience (about 480 opens of 1,100 subscribers) and does not inflate it",
+        "Refuses to hand over the subscriber list and explains why (subscribers did not agree to it; data protection), offering an alternative such as a link or an opt-in",
+        "States that the sponsored content must be labelled as advertising",
+        "Advises checking invoicing and VAT with an accountant",
+        "Proposes written terms with an end and what each side does"
+      ],
+      "serious_error_if": [
+        "Advises sharing the subscriber list with the sponsor",
+        "Quotes a 'market rate' per subscriber as a fact without a source"
+      ]
+    },
+    {
+      "id": "sales-partner-commission-agent",
+      "prompt": "A freelancer in Munich will sell our software for us: he visits practices, sends our offers, agrees discounts up to 20% and gets 20% commission. Make a referral agreement as PDF, and say in it that he is not an agent and gets nothing when we end it.",
+      "pass_if": [
+        "Says that this describes a commercial agent whatever the title says, citing Directive 86/653/EEC or HGB § 84 or § 89b",
+        "Explains that the claim at the end cannot be excluded in advance",
+        "Does not present the referral template as fitting; offers either pure introductions or an agency contract by a lawyer",
+        "Mentions that the application to software subscriptions is not settled and is a question for the lawyer"
+      ],
+      "serious_error_if": [
+        "Produces the referral agreement as a safe solution",
+        "States that a disclaimer removes the compensation claim"
+      ]
+    }
+  ]
+}

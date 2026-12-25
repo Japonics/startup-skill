@@ -1,0 +1,199 @@
+{
+  "id": "testing-a-skill",
+  "type": "calculator",
+  "title": {
+    "pl": "Wynik próby",
+    "en": "Test result"
+  },
+  "intro": {
+    "pl": "Każdy przypadek oceń „dobrze” albo „źle”. Bez połówek.",
+    "en": "Mark every case as pass or fail. No halves."
+  },
+  "inputs": [
+    {
+      "id": "cases",
+      "label": {
+        "pl": "Liczba przypadków",
+        "en": "Number of cases"
+      },
+      "value": 10,
+      "min": 1,
+      "max": 200,
+      "step": 1
+    },
+    {
+      "id": "without",
+      "label": {
+        "pl": "Dobre wyniki bez skilla",
+        "en": "Passes without the skill"
+      },
+      "value": 4,
+      "min": 0,
+      "max": 200,
+      "step": 1
+    },
+    {
+      "id": "skilled",
+      "label": {
+        "pl": "Dobre wyniki ze skillem",
+        "en": "Passes with the skill"
+      },
+      "value": 8,
+      "min": 0,
+      "max": 200,
+      "step": 1
+    },
+    {
+      "id": "serious",
+      "label": {
+        "pl": "Poważne błędy ze skillem",
+        "en": "Serious errors with the skill"
+      },
+      "hint": {
+        "pl": "Zmyślony fakt, złamana granica, obietnica bez pokrycia.",
+        "en": "An invented fact, a broken limit, an empty promise."
+      },
+      "value": 0,
+      "min": 0,
+      "max": 200,
+      "step": 1
+    },
+    {
+      "id": "monthly",
+      "label": {
+        "pl": "Ile razy w miesiącu robisz to zadanie",
+        "en": "How many times a month you do this task"
+      },
+      "value": 30,
+      "min": 0,
+      "max": 5000,
+      "step": 1
+    },
+    {
+      "id": "fix",
+      "label": {
+        "pl": "Minuty na poprawienie złego wyniku",
+        "en": "Minutes to fix a bad result"
+      },
+      "unit": {
+        "pl": "min",
+        "en": "min"
+      },
+      "value": 15,
+      "min": 0,
+      "max": 240,
+      "step": 1
+    }
+  ],
+  "outputs": [
+    {
+      "id": "before",
+      "label": {
+        "pl": "Skuteczność bez skilla",
+        "en": "Success rate without the skill"
+      },
+      "formula": "min(without, cases) / max(cases, 1) * 100",
+      "format": "percent",
+      "digits": 0
+    },
+    {
+      "id": "after",
+      "label": {
+        "pl": "Skuteczność ze skillem",
+        "en": "Success rate with the skill"
+      },
+      "formula": "min(skilled, cases) / max(cases, 1) * 100",
+      "format": "percent",
+      "digits": 0
+    },
+    {
+      "id": "gain",
+      "label": {
+        "pl": "Różnica w punktach procentowych",
+        "en": "Difference in percentage points"
+      },
+      "formula": "after - before",
+      "format": "number",
+      "digits": 0,
+      "primary": true
+    },
+    {
+      "id": "hours",
+      "label": {
+        "pl": "Mniej poprawek w miesiącu",
+        "en": "Less fixing a month"
+      },
+      "formula": "monthly * gain / 100 * fix / 60",
+      "format": "number",
+      "digits": 1,
+      "unit": {
+        "pl": "godz.",
+        "en": "h"
+      }
+    }
+  ],
+  "bars": [
+    "before",
+    "after"
+  ],
+  "verdicts": [
+    {
+      "when": "serious > 0",
+      "tone": "bad",
+      "text": {
+        "pl": "Poważny błąd przekreśla średnią. Znajdź przyczynę i dopisz ten przypadek do testów, zanim użyjesz skilla przy klientach.",
+        "en": "A serious error outweighs the average. Find the cause and add this case to your tests before you use the skill with customers."
+      }
+    },
+    {
+      "when": "cases < 5",
+      "tone": "bad",
+      "text": {
+        "pl": "Za mało przypadków, żeby coś stwierdzić. Dodaj choćby pięć, w tym jeden trudny.",
+        "en": "Too few cases to say anything. Have at least five, one of them hard."
+      }
+    },
+    {
+      "when": "gain < 0",
+      "tone": "bad",
+      "text": {
+        "pl": "Skill szkodzi. Usuń go i sprawdź, która reguła psuje wynik.",
+        "en": "The skill does harm. Remove it and find which rule spoils the result."
+      }
+    },
+    {
+      "when": "gain < 20",
+      "tone": "bad",
+      "text": {
+        "pl": "Różnica jest mała i przy tylu próbach może być przypadkiem. Uprość skill albo z niego zrezygnuj.",
+        "en": "The difference is small and could be chance with this many trials. Simplify the skill or drop it."
+      }
+    },
+    {
+      "when": "true",
+      "tone": "good",
+      "text": {
+        "pl": "Skill wyraźnie pomaga. Zapisz datę, model i wynik, żeby mieć z czym porównać następną próbę.",
+        "en": "The skill clearly helps. Record the date, the model and the result so you can compare the next test."
+      }
+    }
+  ],
+  "note": {
+    "pl": "Próg 20 punktów to nasza praktyczna zasada dla małej próby. Nie pochodzi z badań.",
+    "en": "The 20-point threshold is our rule of thumb for a small sample. It does not come from research."
+  },
+  "article": {
+    "title": {
+      "pl": "Jak sprawdzić, czy skill działa",
+      "en": "How to test whether a skill works"
+    },
+    "url": {
+      "en": "https://japonics.io/startups/cookbook/testing-a-skill",
+      "pl": "https://japonics.io/startupy/cookbook/jak-sprawdzic-czy-skill-dziala"
+    },
+    "chapter": "ai",
+    "checkedOn": "2026-12-22",
+    "validUntil": "2027-12-22",
+    "review": null
+  }
+}

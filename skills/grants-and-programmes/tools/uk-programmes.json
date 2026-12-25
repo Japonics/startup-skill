@@ -1,0 +1,217 @@
+{
+  "id": "uk-programmes",
+  "type": "calculator",
+  "title": {
+    "en": "What your investors really risk",
+    "pl": "Ile naprawdę ryzykują Twoi inwestorzy"
+  },
+  "intro": {
+    "en": "Work out how much of your round fits into SEIS, how much could go through EIS and how much tax investors get back. Take the company limit and both relief rates from GOV.UK.",
+    "pl": "Policz, jaka część rundy zmieści się w SEIS, ile może wejść przez EIS i ile podatku odzyskają inwestorzy. Limit spółki i obie stawki ulgi weź z GOV.UK."
+  },
+  "inputs": [
+    {
+      "id": "round",
+      "label": {
+        "en": "How much you are raising",
+        "pl": "Ile zbierasz"
+      },
+      "unit": {
+        "en": "£",
+        "pl": "£"
+      },
+      "value": 200000,
+      "min": 0,
+      "max": 10000000,
+      "step": 5000
+    },
+    {
+      "id": "used",
+      "label": {
+        "en": "Aid and earlier SEIS money that count towards the limit",
+        "pl": "Pomoc i wcześniejszy SEIS wliczane do limitu"
+      },
+      "hint": {
+        "en": "GOV.UK says which period to add up",
+        "pl": "Za jaki okres sumować, podaje GOV.UK"
+      },
+      "unit": {
+        "en": "£",
+        "pl": "£"
+      },
+      "value": 10000,
+      "min": 0,
+      "max": 5000000,
+      "step": 1000
+    },
+    {
+      "id": "pre",
+      "label": {
+        "en": "Company valuation before the round",
+        "pl": "Wycena spółki przed rundą"
+      },
+      "unit": {
+        "en": "£",
+        "pl": "£"
+      },
+      "value": 1000000,
+      "min": 0,
+      "max": 100000000,
+      "step": 10000
+    },
+    {
+      "id": "cap",
+      "label": {
+        "en": "SEIS limit for one company",
+        "pl": "Limit SEIS dla jednej spółki"
+      },
+      "hint": {
+        "en": "Invented example. Enter the current figure from the official page.",
+        "pl": "Zmyślony przykład. Wpisz aktualną wartość z oficjalnej strony."
+      },
+      "unit": {
+        "en": "£",
+        "pl": "£"
+      },
+      "value": 150000,
+      "min": 0,
+      "max": 5000000,
+      "step": 1000
+    },
+    {
+      "id": "seisrate",
+      "label": {
+        "en": "SEIS relief rate",
+        "pl": "Stawka ulgi SEIS"
+      },
+      "hint": {
+        "en": "Invented example. Enter the current figure from the official page.",
+        "pl": "Zmyślony przykład. Wpisz aktualną wartość z oficjalnej strony."
+      },
+      "unit": {
+        "en": "%",
+        "pl": "%"
+      },
+      "value": 40,
+      "min": 0,
+      "max": 100,
+      "step": 1
+    },
+    {
+      "id": "eisrate",
+      "label": {
+        "en": "EIS relief rate",
+        "pl": "Stawka ulgi EIS"
+      },
+      "hint": {
+        "en": "Invented example. Enter the current figure from the official page.",
+        "pl": "Zmyślony przykład. Wpisz aktualną wartość z oficjalnej strony."
+      },
+      "unit": {
+        "en": "%",
+        "pl": "%"
+      },
+      "value": 20,
+      "min": 0,
+      "max": 100,
+      "step": 1
+    }
+  ],
+  "outputs": [
+    {
+      "id": "net",
+      "label": {
+        "en": "Investors' cost after relief",
+        "pl": "Koszt inwestorów po uldze"
+      },
+      "formula": "round - min(round, max(0, cap - used)) * seisrate / 100 - max(0, round - max(0, cap - used)) * eisrate / 100",
+      "format": "money",
+      "currency": "GBP",
+      "primary": true
+    },
+    {
+      "id": "seis",
+      "label": {
+        "en": "SEIS part",
+        "pl": "Część w SEIS"
+      },
+      "formula": "min(round, max(0, cap - used))",
+      "format": "money",
+      "currency": "GBP"
+    },
+    {
+      "id": "eis",
+      "label": {
+        "en": "EIS part",
+        "pl": "Część w EIS"
+      },
+      "formula": "round - seis",
+      "format": "money",
+      "currency": "GBP"
+    },
+    {
+      "id": "relief",
+      "label": {
+        "en": "Tax they can get back",
+        "pl": "Podatek do odzyskania"
+      },
+      "formula": "seis * seisrate / 100 + eis * eisrate / 100",
+      "format": "money",
+      "currency": "GBP"
+    },
+    {
+      "id": "given",
+      "label": {
+        "en": "You give up",
+        "pl": "Oddajesz"
+      },
+      "formula": "pre + round > 0 ? round / (pre + round) * 100 : 0",
+      "format": "percent",
+      "digits": 1
+    }
+  ],
+  "verdicts": [
+    {
+      "when": "given > 25",
+      "tone": "warn",
+      "text": {
+        "en": "You are giving up over a quarter of the company in a first round. The tax relief pleases the investor, but the equity is yours to lose.",
+        "pl": "W pierwszej rundzie oddajesz ponad ćwierć firmy. Ulga cieszy inwestora, ale udziały tracisz Ty."
+      }
+    },
+    {
+      "when": "eis > 0",
+      "tone": "warn",
+      "text": {
+        "en": "The round does not fit into SEIS. SEIS shares have to come before EIS shares, so ask an adviser how to order and date the two issues.",
+        "pl": "Runda nie mieści się w SEIS. Udziały SEIS muszą być przed EIS, więc zapytaj doradcę o kolejność i daty obu emisji."
+      }
+    },
+    {
+      "when": "true",
+      "tone": "good",
+      "text": {
+        "en": "The whole round fits the SEIS limit you entered. Ask HMRC for advance assurance before anyone sends money.",
+        "pl": "Cała runda mieści się w podanym limicie SEIS. Wystąp do HMRC o wstępne potwierdzenie, zanim ktoś przeleje pieniądze."
+      }
+    }
+  ],
+  "note": {
+    "en": "Assumes the company and the investors meet the conditions, pay UK income tax and stay within their own limits.",
+    "pl": "Zakłada, że spółka i inwestorzy spełniają warunki, płacą podatek dochodowy w Wielkiej Brytanii i mieszczą się we własnych limitach."
+  },
+  "article": {
+    "title": {
+      "pl": "Wielka Brytania: programy i pieniądze na start",
+      "en": "United Kingdom: programmes and early money"
+    },
+    "url": {
+      "en": "https://japonics.io/startups/cookbook/uk-programmes",
+      "pl": "https://japonics.io/startupy/cookbook/wielka-brytania-programy"
+    },
+    "chapter": "programmes",
+    "checkedOn": "2026-12-22",
+    "validUntil": "2027-04-05",
+    "review": "tax"
+  }
+}

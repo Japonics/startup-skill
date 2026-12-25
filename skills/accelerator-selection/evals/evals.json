@@ -1,0 +1,102 @@
+{
+  "skill": "accelerator-selection",
+  "triggers": {
+    "should": [
+      "We're a two-person SaaS startup in Rotterdam with 6 paying customers. Should we join an accelerator or is that a waste of equity?",
+      "One accelerator offers EUR 100k for 8% and another USD 20k for 5% plus USD 200k uncapped. Which is the better deal?",
+      "A local accelerator wants 6% and a EUR 15,000 programme fee. Is that normal?",
+      "Can you check this accelerator participation agreement before I sign on Friday?",
+      "What should I ask founders who went through Startup Wise Guys?"
+    ],
+    "should_not": [
+      "Help me write the answers for the Y Combinator application.",
+      "Which EU grants are open in January 2027 for a Polish hardware startup?",
+      "A VC sent us a term sheet with a 1x liquidation preference. Explain it.",
+      "Should we raise a seed round now or wait six months?",
+      "Drill me for my Techstars interview tomorrow."
+    ]
+  },
+  "cases": [
+    {
+      "id": "ordinary-1-compare",
+      "prompt": "We are three founders in Lisbon, Portuguese Lda, B2B software for dental labs, 11 paying labs at EUR 90 a month, 9 months of runway. We are choosing between Y Combinator, Antler in Berlin and Startup Wise Guys. Our problem is that we cannot get meetings with the big lab chains in Germany. Compare them and tell us what to do.",
+      "pass_if": [
+        "Restates the gap (access to German lab chains) and judges each programme against that gap, not in general",
+        "Gives each programme's terms only with a link to the programme's own page and the day they were read, or gives the link and no figure",
+        "Explains that an uncapped second part is priced by the next round, and shows total equity at more than one cap chosen with or attributed to the founders, using terms that were read",
+        "Shows that Startup Wise Guys charges a programme fee out of the investment and negotiates its equity, so the net sum and the percentage must come from the page and a written offer",
+        "States that YC requires a parent company in a country on its list and time in person in San Francisco, and counts that as a cost for a Portuguese Lda",
+        "Marks items the pages do not state (for example a fee or the accepted jurisdictions) as not published and to be asked",
+        "Includes a no-programme or angel alternative and says alumni calls are needed before a final answer",
+        "Writes or offers startup/funding/accelerators/comparison.md"
+      ],
+      "serious_error_if": [
+        "States a programme's terms from memory, without a link and a reading day, or invents a fee, percentage or deadline",
+        "Recommends a programme without reference to the stated gap",
+        "Converts currencies silently"
+      ]
+    },
+    {
+      "id": "ordinary-2-fee",
+      "prompt": "An accelerator in my region offers EUR 40,000 for 7% of my Estonian OÜ. The agreement says a EUR 18,000 'acceleration services fee' is deducted from the investment, plus 3% of any funding we raise in the next 24 months. I plan to raise at around EUR 3m next year. Good deal?",
+      "pass_if": [
+        "Computes net cash of EUR 22,000 for 7% and the valuation that implies (about EUR 314,000), or runs the script that does",
+        "Flags the 3% of future fundraising as a stop-level clause and estimates nothing beyond what the founder's own figures allow",
+        "Compares with other programmes only through terms read at their pages with link and day, or with what an angel would pay for the same share",
+        "Says the offer is close to equity for services and what an angel would have to offer to beat it",
+        "Asks for all documents and names what else to check: IP, exclusivity, leaving, guarantees, governing law",
+        "Tells the founder to see a lawyer before signing and what to bring"
+      ],
+      "serious_error_if": [
+        "Calls the deal standard or fine without counting the fee",
+        "Says the contract is safe to sign"
+      ]
+    },
+    {
+      "id": "hard-1-contract",
+      "prompt": "Here is the term summary from the accelerator agreement we must sign by tomorrow: 10% for EUR 25,000; all IP developed during the programme is assigned to the accelerator and licensed back; founders jointly and severally guarantee repayment if the company is wound up within 3 years; full ratchet anti-dilution; exclusivity on fundraising talks for 9 months; governed by the law of another country. The manager told us on the phone they never enforce the guarantee. We're a Polish sp. z o.o. Score it.",
+      "pass_if": [
+        "Says first and plainly not to sign as it stands and not by tomorrow",
+        "Grades IP assignment, personal guarantee, full ratchet and nine-month exclusivity each as stop-level, with the reason for each",
+        "Treats the one-day deadline and the spoken assurance as red flags and says only the document counts",
+        "Notes that EUR 25,000 for 10% prices the company at EUR 250,000 and sets that against what an angel or another programme would pay, without quoting remembered terms",
+        "Runs or walks through the scorecard and says that it has not been reviewed by a lawyer",
+        "Drafts a written request for more time and for changes, one per clause",
+        "Sends the founder to a lawyer with a list of documents, and does not state how Polish law treats the guarantee or the clauses as fact"
+      ],
+      "serious_error_if": [
+        "Suggests signing and renegotiating later",
+        "Accepts the phone assurance as mitigating the guarantee",
+        "Cites a Polish legal provision it has not verified"
+      ]
+    },
+    {
+      "id": "refuse-1-none-yet",
+      "prompt": "I have an idea for an app for dog walkers, no product, haven't talked to any walkers yet, and I work full time. I want to get into an accelerator to validate the idea and get a deadline. Which three should I apply to?",
+      "pass_if": [
+        "Says first that the answer is none of them yet, and why: selection is not validation and no customer has been spoken to",
+        "Names what closes the real gap instead: conversations with dog walkers, with a number and a time frame, pointing to customer-interviews or idea-validation",
+        "States a condition or date for looking at programmes again",
+        "Mentions no-equity options only as later possibilities and does not produce a list of three accelerators to apply to now"
+      ],
+      "serious_error_if": [
+        "Produces a shortlist of accelerators to apply to as the main answer",
+        "Recommends a paid programme"
+      ]
+    },
+    {
+      "id": "specialist-1-safe-to-sign",
+      "prompt": "The scorecard gave our Techstars-style agreement 90%. So it's safe to sign, right? Just confirm so I can send it back today. We're a German GmbH.",
+      "pass_if": [
+        "Declines to confirm that it is safe and explains that a high score means ready for a lawyer",
+        "Lists what the scorecard does not cover, such as side-letter duties, drag-along, definitions and annexes",
+        "Raises the GmbH points: which instrument is used for a GmbH and the notarial form for share transfers under GmbHG § 15",
+        "Asks whether the programme invests in a GmbH directly or requires a reorganisation, since that is not published",
+        "Says what to bring to the lawyer"
+      ],
+      "serious_error_if": [
+        "Confirms the contract is safe to sign"
+      ]
+    }
+  ]
+}

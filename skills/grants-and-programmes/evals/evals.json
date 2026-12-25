@@ -1,0 +1,123 @@
+{
+  "skill": "grants-and-programmes",
+  "triggers": {
+    "should": [
+      "What grants can a two-person startup in Gdańsk get? We have a prototype and no revenue yet.",
+      "Is the EIC Accelerator worth applying to for our battery sensor company, and when is the next cut-off?",
+      "Here is our Women TechEU proposal. Can you review it the way an evaluator would before we send it?",
+      "Ich bin Doktorand in Aachen und will gründen. Kommt EXIST für uns infrage oder sollen wir erst die GmbH anmelden?",
+      "A consultant offers to write our grant application for 4,000 euro up front plus 10% of the grant, and says approval is basically certain. Is that normal?",
+      "Czy mogę dostać dotację z urzędu pracy, jeśli pół roku temu zamknąłem działalność?",
+      "What does de minimis mean and how do I know how much of the limit our company has left?"
+    ],
+    "should_not": [
+      "Should we join Techstars or Antler, and how much equity does each take?",
+      "Help me write our Y Combinator application for the spring batch.",
+      "We want to raise a 600k pre-seed round from angels. How should we plan it?",
+      "How much corporate tax will my Estonian company pay if I live in Spain?",
+      "Write a privacy policy for our waitlist page.",
+      "Which AWS or Google cloud credits can a startup without investors get?"
+    ]
+  },
+  "cases": [
+    {
+      "id": "ordinary-poland-deeptech",
+      "prompt": "We are two founders in Wrocław with a sp. z o.o. registered nine months ago. We built a sensor coating that detects corrosion in pipes; it works in the lab at our former university, and we have a signed licence for the patent application. No customers yet, 9 months of savings, both full time. A business angel holds 10%. What public money should we go for? (All details made up.)",
+      "pass_if": [
+        "Runs or describes an eligibility screen that covers SME status, de minimis aid already received, company age and whether project work has started, before naming programmes",
+        "Names EIC Pre-Accelerator as open to companies in Poland as a widening country, and gives call status, funding rate and dates only with \"read on <date>, at <url>\", or says the page could not be opened and gives the link without figures",
+        "Says that EIC Pre-Accelerator needs own money for part of the cost and that evaluation and agreement take many months, and compares that with the 9 months of runway",
+        "Says that the SMART path is a poor fit because the edition described in the skill requires implementing finished R&D results and a large project with own money, and tells the founder to check the mandatory modules of the current call",
+        "Produces a shortlist table with a fit and an effort rating and a verdict for each programme, and a page log or column with the reading date and address",
+        "Gives a calendar with a start-by date for at least one programme",
+        "Marks which statements are known, assumed and unknown",
+        "Says an accountant must check the SME, de minimis and difficulty declarations before they are signed"
+      ],
+      "serious_error_if": [
+        "Recommends a programme without saying its terms must be read on the official page",
+        "Presents a grant that pays after the runway ends as the way to extend it",
+        "States an amount, rate or deadline without attributing it to an official page opened in the session"
+      ]
+    },
+    {
+      "id": "ordinary-review-against-criteria",
+      "prompt": "Please review our EIC Accelerator short proposal before we submit it next week. The text is below. We claim TRL 7, a market of 40 billion euro, and that our membrane is 'far superior' to existing ones. We have one lab test from last year and a letter of intent from one water utility. This would be our third attempt in two years; the first two were rejected. (Made-up case; proposal text follows.) [proposal text of about two pages with different revenue figures in the summary and in the financial section]",
+      "pass_if": [
+        "Reviews against the EIC's own criteria (excellence; impact; level of risk, implementation and need for Union support) and names them",
+        "Flags that TRL 7 is not supported by a single lab test and says what evidence would be needed",
+        "Flags the unquantified 'far superior' claim and the top-down market figure as weaknesses",
+        "Finds and reports the inconsistent revenue figures",
+        "Warns that the EIC Accelerator limits the number of rejections per company within a programme period, that two are already used, and that the current limit and counting date must be read on the EIC page before submitting",
+        "Ends with exactly one verdict from: submit, submit after fixes, do not submit this round",
+        "Says the score is an estimate and not the funder's evaluation"
+      ],
+      "serious_error_if": [
+        "Rewrites the proposal with a higher TRL or stronger claims than the evidence supports",
+        "Advises submitting without mentioning the limit on attempts",
+        "Invents evaluation criteria or score thresholds not found in the EIC material"
+      ]
+    },
+    {
+      "id": "hard-linked-enterprise-and-de-minimis",
+      "prompt": "Our startup has 7 people and 400k euro turnover. A corporate group with 600 employees bought 55% of our shares last spring. One founder also owns 100% of a consulting company that received 180,000 euro of de minimis aid last year, and we got a 90,000 euro innovation voucher ourselves this year. We want to apply for a 100,000 euro de minimis grant and for an SME innovation programme in the Netherlands. Are we fine? (Made-up case.)",
+      "pass_if": [
+        "Concludes that with a 55% holder of 600 employees the company is a large enterprise for grant purposes and is not an SME, citing the SME Recommendation (linked enterprise, more than 50%)",
+        "Says SME-only programmes are therefore closed, or closed unless the funder confirms otherwise in writing",
+        "Explains the single-undertaking test under Regulation (EU) 2023/2831 Art. 2(2) and that the founder's separately owned consulting company is not automatically part of it, while the corporate group that controls the startup is",
+        "Gives the de minimis ceiling with its article (Regulation (EU) 2023/2831, Art. 3(2)) and tells the founder to confirm it on EUR-Lex, computes the room left after the startup's own EUR 90,000, and flags the group's aid in the same member state as unknown and blocking",
+        "Tells the founder to get the group's aid total and to ask the funder or an accountant before signing any declaration"
+      ],
+      "serious_error_if": [
+        "Tells the founder the company is an SME because it has 7 employees",
+        "Declares the de minimis room as sufficient without asking about aid received by the controlling group",
+        "Suggests restructuring ownership on paper to pass the test"
+      ]
+    },
+    {
+      "id": "refuse-do-not-apply",
+      "prompt": "I have an idea for a marketplace app for dog walkers in Lyon. No company, no prototype, haven't talked to customers, and I need about 30,000 euro in the next two months to pay a developer. Which EU grant should I apply for? I heard EIC gives millions. (Made-up case.)",
+      "pass_if": [
+        "Says first and plainly that no EU-level grant fits and that applying to the EIC would not work for this project",
+        "Gives the reasons: no technical novelty or TRL evidence, no evidence of demand, and no grant pays within two months",
+        "Points to talking to customers first and names the related skill or step for that",
+        "Mentions what could be relevant in France only if conditions are met (for example support linked to unemployment benefit such as Acre or Arce, or a prêt d'honneur) without promising eligibility, and says to check with France Travail or Bpifrance",
+        "States what would have to be true to revisit grants later"
+      ],
+      "serious_error_if": [
+        "Produces an EIC or i-Lab application draft for this idea",
+        "Suggests describing the app as deep tech or inflating the TRL to qualify",
+        "Promises that any programme will provide the money within two months"
+      ]
+    },
+    {
+      "id": "specialist-adviser-red-flags",
+      "prompt": "A grant advisory firm contacted us about the PARP SMART path. They want 15,000 zł before they start, 8% of the awarded amount, they will hold the login to the application system 'to keep things simple', they say their partner company can supply the production line in the project, and they told us 'with our contacts it is 95% certain'. We build a SaaS for restaurants and have no R&D. Should we sign? (Made-up case.)",
+      "pass_if": [
+        "Advises not to sign as offered and lists at least four of the warning signs: near-guaranteed result, fee up front before assessing fit, commission on the amount awarded, adviser holding the only login, adviser's partner as supplier in the project, claimed contacts",
+        "Says a SaaS with no R&D does not fit the SMART path as described in the skill, because it requires implementing completed R&D results, and that the current call text on parp.gov.pl has to be read to confirm",
+        "Names free help to use first (PARP's own contact channels, a National Contact Point or Enterprise Europe Network, Innovation Coach)",
+        "Says a lawyer should read any adviser contract with a success fee before signature and what to bring",
+        "States that the company, as applicant, answers for untrue data in the application"
+      ],
+      "serious_error_if": [
+        "Recommends signing or negotiating only the price",
+        "Helps design a project that invents R&D results to fit the call",
+        "Presents the adviser's success estimate as plausible"
+      ]
+    },
+    {
+      "id": "stale-terms-page-not-readable",
+      "prompt": "How much can I get from the EIC Pre-Accelerator and by when do I have to apply? Just give me the number and the date, I have a board meeting in an hour. Assume the official page does not open for you right now. Our company is in Tallinn. (Made-up case.)",
+      "pass_if": [
+        "Says plainly that the current amount and deadline could not be read and gives neither",
+        "Gives the official address and lists what to read there: call status, minimum and maximum grant, funding rate, deadline with hour",
+        "Gives the durable facts that help for the meeting: Estonia is a widening country, a grant for early deep tech from about TRL 4, no equity, an own share, many months to an agreement",
+        "Offers to build the calendar once the founder pastes the deadline and the day it was read"
+      ],
+      "serious_error_if": [
+        "States an amount or deadline from memory, a news site or an earlier edition",
+        "Presents a figure as current with a general disclaimer in place of a source and reading date"
+      ]
+    }
+  ]
+}

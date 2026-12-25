@@ -1,0 +1,67 @@
+{
+  "_note": "Invented companies and suppliers. Shows a complete data file for a startup acting as processor.",
+  "_status": { "reviewed_by": null, "reviewed_on": null },
+  "date": "20 December 2026",
+  "version": "1.0",
+  "our_role": "processor",
+  "uk_data": false,
+  "authorisation": "general",
+  "customer_integrations": true,
+  "transfers": "allowed",
+  "assistance_fee": false,
+  "free_hours": 8,
+  "hourly_rate": "EUR 90",
+  "ai": "features",
+  "ai_optional": true,
+  "liability": "separate_cap",
+  "sensitive": false,
+  "ours": {
+    "short": "Northlamp", "name": "Northlamp OÜ", "register": "Estonian register 000", "address": "Tallinn, Estonia",
+    "signatory": "Ada Example, CEO", "privacy_contact": "privacy@northlamp.example"
+  },
+  "theirs": {
+    "short": "Bigco", "name": "Bigco GmbH", "register": "HRB 000", "address": "Berlin, Germany",
+    "signatory": "Bo Example, CFO", "privacy_contact": "datenschutz@bigco.example"
+  },
+  "service": "Northlamp Rota, an online tool that plans staff shifts",
+  "main_contract": "the subscription agreement of 20 December 2026",
+  "subprocessor_notice_days": 21,
+  "request_forward_days": 3,
+  "breach_hours": 48,
+  "ai_functions": "the shift suggestion and the weekly summary of the plan, each with its own switch",
+  "ai_retention": "30 days, only to detect misuse",
+  "audit_answer_days": 14,
+  "audit_notice_days": 21,
+  "export_format": "CSV and JSON",
+  "export_days": 30,
+  "deletion_days": 30,
+  "backup_days": 35,
+  "data_cap": "EUR 50,000",
+  "governing_law": "Estonian",
+  "courts": "Tallinn",
+  "processing": {
+    "subject": "planning shifts and recording absences of the Controller's staff",
+    "purpose": "providing the service to the Controller, nothing else",
+    "nature": "storing, organising, displaying, sending notifications, exporting, backing up, deleting",
+    "duration": "the term of the subscription agreement and the export and deletion periods of this agreement"
+  },
+  "data_groups": [
+    { "people": "the Controller's employees and temporary staff", "data": "name, work email, phone, role, skills, availability, shifts, dates of absence without the reason" },
+    { "people": "the Controller's managers who use the product", "data": "name, work email, role, login times, changes made to the plan" }
+  ],
+  "sensitive_data": "none",
+  "sensitive_measures": "none",
+  "security_measures": [
+    { "area": "Encryption", "measure": "TLS 1.2 or higher in transit; database and backups encrypted at rest" },
+    { "area": "Separation", "measure": "each customer's records carry a tenant identifier that the database enforces" },
+    { "area": "Access", "measure": "two named engineers have production access, with two-factor login; access is reviewed every quarter" },
+    { "area": "Logs", "measure": "administrative access to customer data is logged and kept for 12 months" },
+    { "area": "Backups", "measure": "daily, kept for 35 days in the same region; a restore is tested twice a year" },
+    { "area": "Incidents", "measure": "written procedure with a named person on call and a stand-in" }
+  ],
+  "sub_processors": [
+    { "company": "Example Cloud Europe Ltd, Dublin, Ireland", "service": "hosting, database, backups", "data": "all data in the description", "place": "servers in Frankfurt; support access from Ireland", "transfer": "none needed" },
+    { "company": "Example Models Inc., United States", "service": "AI model for shift suggestions and summaries", "data": "role, skills, availability and shifts, without names", "place": "United States", "transfer": "standard contractual clauses, checked on 1 December 2026" }
+  ],
+  "sublist_url": "northlamp.example/sub-processors"
+}

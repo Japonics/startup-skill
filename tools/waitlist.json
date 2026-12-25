@@ -1,0 +1,166 @@
+{
+  "id": "waitlist",
+  "type": "calculator",
+  "title": {
+    "pl": "Co naprawdę mówi Twoja lista",
+    "en": "What your list really tells you"
+  },
+  "intro": {
+    "pl": "Wpisz liczby od dnia uruchomienia strony.",
+    "en": "Enter the numbers since the page went live."
+  },
+  "inputs": [
+    {
+      "id": "visits",
+      "label": {
+        "pl": "Osoby, które weszły na stronę",
+        "en": "People who visited the page"
+      },
+      "value": 400,
+      "min": 0,
+      "max": 1000000,
+      "step": 10
+    },
+    {
+      "id": "signups",
+      "label": {
+        "pl": "Zapisy na listę",
+        "en": "Sign-ups"
+      },
+      "value": 48,
+      "min": 0,
+      "max": 100000,
+      "step": 1
+    },
+    {
+      "id": "talks",
+      "label": {
+        "pl": "Umówione rozmowy",
+        "en": "Conversations booked"
+      },
+      "value": 9,
+      "min": 0,
+      "max": 10000,
+      "step": 1
+    },
+    {
+      "id": "paid",
+      "label": {
+        "pl": "Przedpłaty lub podpisane zamówienia",
+        "en": "Pre-payments or signed orders"
+      },
+      "value": 2,
+      "min": 0,
+      "max": 10000,
+      "step": 1
+    }
+  ],
+  "outputs": [
+    {
+      "id": "talkrate",
+      "label": {
+        "pl": "Zapisani, którzy chcą rozmawiać",
+        "en": "Sign-ups willing to talk"
+      },
+      "formula": "signups > 0 ? talks / signups * 100 : 0",
+      "format": "percent",
+      "digits": 0,
+      "primary": true
+    },
+    {
+      "id": "signrate",
+      "label": {
+        "pl": "Odwiedzający, którzy się zapisali",
+        "en": "Visitors who signed up"
+      },
+      "formula": "visits > 0 ? signups / visits * 100 : 0",
+      "format": "percent",
+      "digits": 1
+    },
+    {
+      "id": "paidrate",
+      "label": {
+        "pl": "Zapisani, którzy zapłacili",
+        "en": "Sign-ups who paid"
+      },
+      "formula": "signups > 0 ? paid / signups * 100 : 0",
+      "format": "percent",
+      "digits": 1
+    },
+    {
+      "id": "cost",
+      "label": {
+        "pl": "Wejścia potrzebne na jedną rozmowę",
+        "en": "Visits needed for one conversation"
+      },
+      "formula": "talks > 0 ? visits / talks : 0",
+      "format": "number",
+      "digits": 0
+    }
+  ],
+  "bars": [
+    "signrate",
+    "talkrate",
+    "paidrate"
+  ],
+  "verdicts": [
+    {
+      "when": "signups < 20",
+      "tone": "warn",
+      "text": {
+        "pl": "Zapisów jest za mało, żeby liczyć procenty. Napisz do każdej osoby i umów rozmowy.",
+        "en": "There are too few sign-ups for percentages. Write to every person and book conversations."
+      }
+    },
+    {
+      "when": "paid > 0",
+      "tone": "good",
+      "text": {
+        "pl": "Ktoś zapłacił, zanim produkt powstał. Dowiedz się dokładnie dlaczego i szukaj podobnych osób.",
+        "en": "Someone paid before the product existed. Find out exactly why and look for similar people."
+      }
+    },
+    {
+      "when": "talks == 0",
+      "tone": "bad",
+      "text": {
+        "pl": "Nikt nie chce rozmawiać. Lista na razie nie jest dowodem popytu.",
+        "en": "Nobody wants to talk. For now the list is not evidence of demand."
+      }
+    },
+    {
+      "when": "talkrate < 10",
+      "tone": "warn",
+      "text": {
+        "pl": "Ciekawość jest, potrzeba słaba. Sprawdź, czy strona przyciąga właściwych ludzi.",
+        "en": "There is curiosity but little need. Check whether the page attracts the right people."
+      }
+    },
+    {
+      "when": "true",
+      "tone": "good",
+      "text": {
+        "pl": "Ludzie chcą rozmawiać. Zaproponuj im teraz przedpłatę albo płatny pilotaż.",
+        "en": "People want to talk. Now offer them a pre-payment or a paid pilot."
+      }
+    }
+  ],
+  "note": {
+    "pl": "Progi 20 zapisów i 10% to nasza praktyczna zasada. Nie pochodzą z badań.",
+    "en": "The thresholds of 20 sign-ups and 10% are our rule of thumb, they do not come from research."
+  },
+  "article": {
+    "title": {
+      "pl": "Waitlista, która czegoś uczy",
+      "en": "A waitlist that teaches you something"
+    },
+    "url": {
+      "en": "https://japonics.io/startups/cookbook/waitlist",
+      "pl": "https://japonics.io/startupy/cookbook/waitlista"
+    },
+    "chapter": "website",
+    "checkedOn": "2026-12-22",
+    "validUntil": "2027-06-20",
+    "review": "lawyer"
+  }
+}

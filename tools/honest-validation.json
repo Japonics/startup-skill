@@ -1,0 +1,188 @@
+{
+  "id": "honest-validation",
+  "type": "calculator",
+  "title": {
+    "pl": "Policz próg swojego testu",
+    "en": "Work out your test threshold"
+  },
+  "intro": {
+    "pl": "Wpisz plan na pierwszy rok i wielkość testu. Próg zapisz, zanim zaczniesz.",
+    "en": "Enter your plan for the first year and the size of the test. Write the threshold down before you start."
+  },
+  "inputs": [
+    {
+      "id": "target",
+      "label": {
+        "pl": "Przychód miesięczny, przy którym to ma sens",
+        "en": "Monthly revenue that makes this worthwhile"
+      },
+      "unit": {
+        "pl": "€",
+        "en": "€"
+      },
+      "value": 2500,
+      "min": 0,
+      "max": 100000,
+      "step": 100
+    },
+    {
+      "id": "price",
+      "label": {
+        "pl": "Cena dla jednego klienta miesięcznie",
+        "en": "Price per customer per month"
+      },
+      "unit": {
+        "pl": "€",
+        "en": "€"
+      },
+      "value": 50,
+      "min": 1,
+      "max": 10000,
+      "step": 5
+    },
+    {
+      "id": "reach",
+      "label": {
+        "pl": "Do ilu osób z tej grupy dotrzesz w ciągu roku",
+        "en": "How many people in this group you can reach in a year"
+      },
+      "hint": {
+        "pl": "Licz realnie: osobiste kontakty, polecenia, wydarzenia.",
+        "en": "Be realistic: personal contacts, referrals, events."
+      },
+      "value": 1000,
+      "min": 1,
+      "max": 100000,
+      "step": 10
+    },
+    {
+      "id": "test",
+      "label": {
+        "pl": "Ile osób zobaczy ofertę w teście",
+        "en": "How many people will see the offer in the test"
+      },
+      "value": 40,
+      "min": 1,
+      "max": 5000,
+      "step": 1
+    },
+    {
+      "id": "paid",
+      "label": {
+        "pl": "Ile z nich zapłaciło (po teście)",
+        "en": "How many of them paid (after the test)"
+      },
+      "hint": {
+        "pl": "Przed testem zostaw 0.",
+        "en": "Leave 0 before the test."
+      },
+      "value": 0,
+      "min": 0,
+      "max": 5000,
+      "step": 1
+    }
+  ],
+  "outputs": [
+    {
+      "id": "customers",
+      "label": {
+        "pl": "Potrzebni klienci",
+        "en": "Customers you need"
+      },
+      "formula": "price > 0 ? ceil(target / price) : 0",
+      "format": "number",
+      "digits": 0
+    },
+    {
+      "id": "needed",
+      "label": {
+        "pl": "Jaka część osób musi kupić",
+        "en": "Share of people who must buy"
+      },
+      "formula": "reach > 0 ? customers / reach * 100 : 0",
+      "format": "percent",
+      "digits": 1
+    },
+    {
+      "id": "threshold",
+      "label": {
+        "pl": "Próg: tyle osób musi zapłacić w teście",
+        "en": "Threshold: this many people must pay in the test"
+      },
+      "formula": "max(1, ceil(test * needed / 100))",
+      "format": "number",
+      "digits": 0,
+      "primary": true
+    },
+    {
+      "id": "miss",
+      "label": {
+        "pl": "Szansa, że dobry pomysł da w teście zero",
+        "en": "Chance that a good idea scores zero in the test"
+      },
+      "formula": "pow(max(0, 1 - needed / 100), test) * 100",
+      "format": "percent",
+      "digits": 0
+    }
+  ],
+  "verdicts": [
+    {
+      "when": "needed > 20",
+      "tone": "bad",
+      "text": {
+        "pl": "Plan zakłada, że kupi więcej niż co piąta osoba. Podnieś cenę, poszerz grupę albo zmniejsz cel, zanim zaczniesz test.",
+        "en": "The plan needs more than one person in five to buy. Raise the price, widen the group or lower the goal before you test."
+      }
+    },
+    {
+      "when": "miss > 30",
+      "tone": "bad",
+      "text": {
+        "pl": "Test jest za mały. Nawet dobry pomysł może w nim dać zero. Pokaż ofertę większej liczbie osób.",
+        "en": "The test is too small. Even a good idea may score zero in it. Show the offer to more people."
+      }
+    },
+    {
+      "when": "paid >= threshold",
+      "tone": "good",
+      "text": {
+        "pl": "Wynik osiągnął próg. Możesz planować następny krok, a wpłaty potraktuj jak zobowiązanie.",
+        "en": "The result reached the threshold. You can plan the next step, and treat the payments as a commitment."
+      }
+    },
+    {
+      "when": "paid > 0",
+      "tone": "bad",
+      "text": {
+        "pl": "Ktoś zapłacił, ale wynik jest poniżej progu. Porozmawiaj z tymi, którzy odmówili, zanim zmienisz próg.",
+        "en": "Somebody paid, but the result is below the threshold. Talk to those who said no before you touch the threshold."
+      }
+    },
+    {
+      "when": "true",
+      "tone": "good",
+      "text": {
+        "pl": "Test ma sensowną wielkość. Zapisz próg i datę końca, a potem zacznij.",
+        "en": "The test is a sensible size. Write down the threshold and the end date, then begin."
+      }
+    }
+  ],
+  "note": {
+    "pl": "Szansa na zero zakłada, że osoby w teście są typowe dla całej grupy. Znajomi typowi nie są.",
+    "en": "The chance of zero assumes the people in the test are typical of the whole group. Friends are not."
+  },
+  "article": {
+    "title": {
+      "pl": "Walidacja bez samooszukiwania",
+      "en": "Validation without fooling yourself"
+    },
+    "url": {
+      "en": "https://japonics.io/startups/cookbook/honest-validation",
+      "pl": "https://japonics.io/startupy/cookbook/walidacja-bez-samooszukiwania"
+    },
+    "chapter": "idea",
+    "checkedOn": "2026-12-22",
+    "validUntil": "2027-12-22",
+    "review": null
+  }
+}

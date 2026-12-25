@@ -1,0 +1,36 @@
+{
+  "_status": {
+    "reviewed_by": null,
+    "reviewed_on": null
+  },
+  "_note": "Invented companies and numbers. Shows a complete data file, not a recommendation.",
+  "direction": "mutual",
+  "ai_tools_limited": true,
+  "penalty": false,
+  "date": "20 December 2026",
+  "ours": {
+    "short": "Northlamp",
+    "name": "Northlamp OÜ",
+    "register": "Estonian register 000",
+    "address": "Tallinn, Example Street 1",
+    "email": "contracts@northlamp.example",
+    "signatory": "Ada Example, member of the board"
+  },
+  "theirs": {
+    "short": "Bigco",
+    "name": "Bigco GmbH & Co. KG",
+    "register": "HRB 000, Berlin",
+    "address": "Berlin, Musterweg 2",
+    "email": "purchasing@bigco.example",
+    "signatory": "Bo Example, managing director"
+  },
+  "purpose": "a pilot of Northlamp's shift planning software in the warehouse of Bigco",
+  "discloser": "Northlamp",
+  "sharing_period": "12 months",
+  "end_notice_days": 14,
+  "confidentiality_period": "3 years",
+  "return_days": 14,
+  "penalty_amount": "EUR 5,000",
+  "governing_law": "Estonian",
+  "courts": "Tallinn"
+}

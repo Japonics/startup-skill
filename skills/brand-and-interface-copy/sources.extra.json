@@ -1,0 +1,20 @@
+[
+  { "topic": "Method and canon", "sources": [
+    { "title": "YC Root Access: Susan Kare on designing the original Macintosh (transcript)", "url": "https://www.ycrootaccess.com/p/susan-kare-on-designing-the-original", "note": "The 'Do It' button and the bomb icon; salient details; avoiding specific hardware; the pixel grid as a frame; images instead of words for international use; Paul Rand's advice on symbols; showing several versions. The last part of the transcript was not read.", "opened": "2026-12-24" },
+    { "title": "Paul Graham: Change Your Name", "url": "https://www.paulgraham.com/name.html", "note": "Change a problematic name early; names are replaceable; the method of listing candidates and checking domains. Translated for Europe in name-checks.md.", "opened": "2026-12-24" },
+    { "title": "Nielsen Norman Group: Error-Message Guidelines (Neusesser and Sunwall, 2023)", "url": "https://www.nngroup.com/articles/error-message-guidelines/", "note": "Visibility, communication and efficiency guidelines, retold in interface-copy-rules.md.", "opened": "2026-12-24" },
+    { "title": "Nielsen Norman Group: Designing Empty States in Complex Applications (Kaplan, 2021)", "url": "https://www.nngroup.com/articles/empty-state-interface-design/", "note": "The three jobs of an empty state: status, learning cue, direct pathway.", "opened": "2026-12-24" },
+    { "title": "Nielsen Norman Group: OK-Cancel or Cancel-OK? (Nielsen, 2008)", "url": "https://www.nngroup.com/articles/ok-cancel-or-cancel-ok/", "note": "Name buttons after the action; platform order; do not default to a dangerous action.", "opened": "2026-12-24" }
+  ] },
+  { "topic": "Translation", "sources": [
+    { "title": "W3C Internationalization: Text size in translation", "url": "https://www.w3.org/International/articles/article-text-size", "note": "IBM's table of average growth from English by string length; advice on flexible layout. Also used in copy_lint.py.", "opened": "2026-12-24" },
+    { "title": "Unicode CLDR: Language plural rules", "url": "https://www.unicode.org/cldr/charts/latest/supplemental/language_plural_rules.html", "note": "Cardinal plural categories and example numbers for the languages in writing-for-translation.md.", "opened": "2026-12-24" }
+  ] },
+  { "topic": "Files, fonts and law", "sources": [
+    { "title": "Google: Favicon in search results", "url": "https://developers.google.com/search/docs/appearance/favicon-in-search", "note": "Square, minimum and recommended size, stable address, crawlability, one per hostname.", "opened": "2026-12-24" },
+    { "title": "MDN: Web app manifest, icons member", "url": "https://developer.mozilla.org/en-US/docs/Web/Progressive_web_apps/Manifest/Reference/icons", "note": "src, sizes, type and purpose (any, maskable, monochrome) used by icon_kit.py.", "opened": "2026-12-24" },
+    { "title": "SIL Open Font License: FAQ", "url": "https://openfontlicense.org/ofl-faq/", "note": "OFL fonts in commercial work and logos, artwork not covered by the licence, authorship of the logo stays with its maker.", "opened": "2026-12-24" },
+    { "title": "W3C WAI: Understanding 1.4.3 Contrast (Minimum)", "url": "https://www.w3.org/WAI/WCAG22/Understanding/contrast-minimum.html", "note": "Contrast formula used by icon_kit.py; the logotype exception.", "opened": "2026-12-24" },
+    { "title": "Directive 2011/83/EU on consumer rights, consolidated text, Art. 8", "url": "https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02011L0083-20220528", "note": "Art. 8(2) order button wording and its consequence; Art. 8(3) delivery restrictions and means of payment.", "opened": "2026-12-24" }
+  ] }
+]

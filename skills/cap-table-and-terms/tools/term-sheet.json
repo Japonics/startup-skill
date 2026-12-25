@@ -1,0 +1,208 @@
+{
+  "id": "term-sheet",
+  "type": "calculator",
+  "title": {
+    "pl": "Kto ile dostanie przy sprzedaży firmy",
+    "en": "Who gets what when the company is sold"
+  },
+  "intro": {
+    "pl": "Porównaj dwa rodzaje preferencji likwidacyjnej przy tej samej cenie.",
+    "en": "Compare two kinds of liquidation preference at the same price."
+  },
+  "inputs": [
+    {
+      "id": "price",
+      "label": {
+        "pl": "Cena sprzedaży firmy",
+        "en": "Sale price of the company"
+      },
+      "unit": {
+        "pl": "€",
+        "en": "€"
+      },
+      "value": 3000000,
+      "min": 0,
+      "max": 100000000,
+      "step": 500000
+    },
+    {
+      "id": "inv",
+      "label": {
+        "pl": "Kwota inwestycji",
+        "en": "Amount invested"
+      },
+      "unit": {
+        "pl": "€",
+        "en": "€"
+      },
+      "value": 1000000,
+      "min": 100000,
+      "max": 20000000,
+      "step": 100000
+    },
+    {
+      "id": "share",
+      "label": {
+        "pl": "Udział inwestora",
+        "en": "Investor's share"
+      },
+      "unit": {
+        "pl": "%",
+        "en": "%"
+      },
+      "value": 20,
+      "min": 1,
+      "max": 60,
+      "step": 1
+    },
+    {
+      "id": "mult",
+      "label": {
+        "pl": "Wielokrotność preferencji",
+        "en": "Preference multiple"
+      },
+      "value": 1,
+      "options": [
+        {
+          "label": {
+            "pl": "1x",
+            "en": "1x"
+          },
+          "value": 1
+        },
+        {
+          "label": {
+            "pl": "1,5x",
+            "en": "1.5x"
+          },
+          "value": 1.5
+        },
+        {
+          "label": {
+            "pl": "2x",
+            "en": "2x"
+          },
+          "value": 2
+        },
+        {
+          "label": {
+            "pl": "3x",
+            "en": "3x"
+          },
+          "value": 3
+        }
+      ]
+    }
+  ],
+  "outputs": [
+    {
+      "id": "first",
+      "label": {
+        "pl": "Kwota wypłacana inwestorowi najpierw",
+        "en": "Amount paid to the investor first"
+      },
+      "formula": "min(price, inv * mult)",
+      "format": "money",
+      "currency": "EUR"
+    },
+    {
+      "id": "plain",
+      "label": {
+        "pl": "Inwestor, bez udziału w reszcie",
+        "en": "Investor, non-participating"
+      },
+      "formula": "max(first, price * share / 100)",
+      "format": "money",
+      "currency": "EUR"
+    },
+    {
+      "id": "double",
+      "label": {
+        "pl": "Inwestor, z udziałem w reszcie",
+        "en": "Investor, participating"
+      },
+      "formula": "first + (price - first) * share / 100",
+      "format": "money",
+      "currency": "EUR"
+    },
+    {
+      "id": "restplain",
+      "label": {
+        "pl": "Pozostali, bez udziału inwestora w reszcie",
+        "en": "Everyone else, non-participating"
+      },
+      "formula": "price - plain",
+      "format": "money",
+      "currency": "EUR",
+      "primary": true
+    },
+    {
+      "id": "restdouble",
+      "label": {
+        "pl": "Pozostali, z udziałem inwestora w reszcie",
+        "en": "Everyone else, participating"
+      },
+      "formula": "price - double",
+      "format": "money",
+      "currency": "EUR"
+    },
+    {
+      "id": "switch",
+      "label": {
+        "pl": "Cena, od której preferencja traci znaczenie",
+        "en": "Price above which the preference stops mattering"
+      },
+      "formula": "inv * mult / share * 100",
+      "format": "money",
+      "currency": "EUR"
+    }
+  ],
+  "bars": [
+    "restplain",
+    "restdouble"
+  ],
+  "verdicts": [
+    {
+      "when": "price <= first",
+      "tone": "bad",
+      "text": {
+        "pl": "Cała cena trafia do inwestora. Founderzy i zespół nie dostają nic.",
+        "en": "The whole price goes to the investor. Founders and team get nothing."
+      }
+    },
+    {
+      "when": "price < switch",
+      "tone": "warn",
+      "text": {
+        "pl": "Przy tej cenie preferencja działa: inwestor dostaje więcej, niż wynika z jego udziału.",
+        "en": "At this price the preference bites: the investor gets more than their share alone would give."
+      }
+    },
+    {
+      "when": "true",
+      "tone": "good",
+      "text": {
+        "pl": "W wariancie bez udziału w reszcie inwestor dostaje tyle, ile wynika z jego procentu.",
+        "en": "In the non-participating version the investor gets exactly what their percentage gives."
+      }
+    }
+  ],
+  "note": {
+    "pl": "Jeden inwestor, bez długów, kosztów transakcji, podatków i oprocentowania preferencji. Próg dotyczy wariantu bez udziału w reszcie.",
+    "en": "One investor, no debts, deal costs, taxes or interest on the preference. The threshold applies to the non-participating version."
+  },
+  "article": {
+    "title": {
+      "pl": "Term sheet po ludzku",
+      "en": "The term sheet in plain words"
+    },
+    "url": {
+      "en": "https://japonics.io/startups/cookbook/term-sheet",
+      "pl": "https://japonics.io/startupy/cookbook/term-sheet"
+    },
+    "chapter": "funding",
+    "checkedOn": "2026-12-22",
+    "validUntil": "2027-06-20",
+    "review": "lawyer"
+  }
+}

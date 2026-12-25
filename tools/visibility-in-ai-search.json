@@ -1,0 +1,123 @@
+{
+  "id": "visibility-in-ai-search",
+  "type": "scorecard",
+  "title": {
+    "pl": "Czy AI może Cię zacytować",
+    "en": "Can AI quote you"
+  },
+  "intro": {
+    "pl": "Weź jedną ważną podstronę, najlepiej tę z opisem produktu lub ceną.",
+    "en": "Take one important page, ideally the one with the product description or the price."
+  },
+  "statements": [
+    {
+      "text": {
+        "pl": "Pierwsze dwa zdania odpowiadają na pytanie z tytułu",
+        "en": "The first two sentences answer the question in the title"
+      }
+    },
+    {
+      "text": {
+        "pl": "Jest zdanie „[nazwa] to [kategoria] dla [odbiorca]”",
+        "en": "There is a sentence “[name] is a [category] for [reader]”"
+      },
+      "hint": {
+        "pl": "Model musi mieć z czego złożyć opis Twojej firmy.",
+        "en": "A model needs something to build your description from."
+      }
+    },
+    {
+      "text": {
+        "pl": "Cena, zakres i miejsce działania są podane zwykłym tekstem",
+        "en": "The price, scope and place are given as plain text"
+      },
+      "hint": {
+        "pl": "Cena widoczna tylko na grafice może zostać pominięta.",
+        "en": "A price shown only in an image may be missed."
+      }
+    },
+    {
+      "text": {
+        "pl": "Treść widać bez logowania i przy wyłączonych skryptach",
+        "en": "The content is visible without logging in and with scripts off"
+      }
+    },
+    {
+      "text": {
+        "pl": "Jest coś własnego: dane, test, zdjęcie, przykład",
+        "en": "There is something of your own: data, a test, a photo, an example"
+      }
+    },
+    {
+      "text": {
+        "pl": "Widać autora i prawdziwą datę ostatniej zmiany",
+        "en": "The author and the real date of the last change are shown"
+      }
+    },
+    {
+      "text": {
+        "pl": "Plik robots.txt nie blokuje botów wyszukiwarek AI",
+        "en": "The robots.txt file does not block AI search bots"
+      },
+      "hint": {
+        "pl": "Sprawdź adres twojadomena.com/robots.txt i ustawienia ochrony przed botami u dostawcy.",
+        "en": "Check yourdomain.com/robots.txt and the bot protection settings at your provider."
+      }
+    },
+    {
+      "text": {
+        "pl": "Nazwa i opis firmy są takie same na LinkedInie, w katalogach i na stronie",
+        "en": "The company's name and description match on LinkedIn, in directories and on the site"
+      }
+    }
+  ],
+  "results": [
+    {
+      "min": 0,
+      "title": {
+        "pl": "AI będzie zgadywać",
+        "en": "AI will have to guess"
+      },
+      "body": {
+        "pl": "Zacznij od jednego zdania o tym, czym jest firma, i od dostępu dla botów. Bez tego reszta nie pomoże.",
+        "en": "Start with one sentence on what the company is and with access for bots. Without that the rest will not help."
+      }
+    },
+    {
+      "min": 50,
+      "title": {
+        "pl": "Da się zrozumieć, trudniej zacytować",
+        "en": "Clear, but hard to quote"
+      },
+      "body": {
+        "pl": "Dodaj konkrety: ceny, daty, własne dane. Ogólny tekst model złoży równie dobrze bez Ciebie.",
+        "en": "Add specifics: prices, dates, data of your own. A model can write a general text just as well without you."
+      }
+    },
+    {
+      "min": 80,
+      "title": {
+        "pl": "Podstrona jest gotowa",
+        "en": "The page is ready"
+      },
+      "body": {
+        "pl": "Teraz pracuj nad tym, co mówią o Tobie inni: klienci, media, katalogi. Własna strona to jedno źródło z wielu.",
+        "en": "Now work on what others say about you: customers, the press, directories. Your own site is one source of many."
+      }
+    }
+  ],
+  "article": {
+    "title": {
+      "pl": "Widoczność w wyszukiwarkach AI",
+      "en": "Visibility in AI search"
+    },
+    "url": {
+      "en": "https://japonics.io/startups/cookbook/visibility-in-ai-search",
+      "pl": "https://japonics.io/startupy/cookbook/widocznosc-w-wyszukiwarkach-ai"
+    },
+    "chapter": "website",
+    "checkedOn": "2026-12-22",
+    "validUntil": "2027-03-22",
+    "review": null
+  }
+}

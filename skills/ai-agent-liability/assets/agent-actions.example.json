@@ -1,0 +1,14 @@
+{
+  "product": "Invented example: an office agent for small companies",
+  "actions": [
+    {"name": "Read connected email and draft a reply", "reversible": "yes", "money": "none", "personal_data": "ordinary", "third_parties": "none", "legal_effect": "none", "volume": "single", "reads_untrusted": true},
+    {"name": "Sort and label messages on a schedule", "reversible": "yes", "money": "none", "personal_data": "ordinary", "third_parties": "none", "legal_effect": "none", "volume": "continuous", "reads_untrusted": true},
+    {"name": "Answer visitors' questions from the approved help pages", "reversible": "yes", "money": "none", "personal_data": "none", "third_parties": "one", "legal_effect": "statement", "volume": "continuous", "reads_untrusted": true, "consumer": true, "approved_content": true},
+    {"name": "Send a reply to someone outside the company", "reversible": "no", "money": "none", "personal_data": "ordinary", "third_parties": "one", "legal_effect": "statement", "volume": "single", "reads_untrusted": true},
+    {"name": "Order office supplies", "reversible": "with_effort", "money": "capped", "personal_data": "none", "third_parties": "one", "legal_effect": "commitment", "volume": "single"},
+    {"name": "Send an announcement to all contacts", "reversible": "no", "money": "none", "personal_data": "ordinary", "third_parties": "many", "legal_effect": "statement", "volume": "batch"},
+    {"name": "Delete old files permanently", "reversible": "no", "money": "none", "personal_data": "ordinary", "third_parties": "none", "legal_effect": "none", "volume": "batch"},
+    {"name": "Write and deploy code to production", "reversible": "with_effort", "money": "none", "personal_data": "none", "third_parties": "none", "legal_effect": "none", "volume": "single", "changes_access": true, "reads_untrusted": true, "reads_private": true},
+    {"name": "Reject job applicants", "reversible": "with_effort", "money": "none", "personal_data": "ordinary", "third_parties": "one", "legal_effect": "decision_about_person", "volume": "batch", "note": "Shown here because customers ask for it. Leave it out of the product."}
+  ]
+}

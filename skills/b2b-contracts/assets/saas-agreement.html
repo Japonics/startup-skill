@@ -1,0 +1,210 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="review" content="lawyer">
+<title>Subscription agreement</title>
+</head>
+<body>
+<h1>Subscription agreement</h1>
+<p class="meta">Version {{agreement_version|version or date of this text}}. Agreement date: {{agreement_date|date of the last signature}}</p>
+
+<table>
+<thead><tr><th>Party</th><th>Company and register number</th><th>Address and email for notices</th><th>Represented by</th></tr></thead>
+<tbody>
+<tr><td><strong>{{ours.short|short name of our company}}</strong><br>supplier</td><td>{{ours.name|full company name}}, {{ours.register|register and number}}</td><td>{{ours.address|registered address}}<br>{{ours.email|email that is read every working day}}</td><td>{{ours.signatory|name and function}}</td></tr>
+<tr><td><strong>{{theirs.short|short name of the other company}}</strong><br>customer</td><td>{{theirs.name|full company name}}, {{theirs.register|register and number}}</td><td>{{theirs.address|registered address}}<br>{{theirs.email|email of the other side for notices}}</td><td>{{theirs.signatory|name and function}}</td></tr>
+</tbody>
+</table>
+<aside class="note">Copy the names and numbers from the register, not from an email footer. Check there who may sign and whether one signature is enough: references/form-and-signature.md, section 4.</aside>
+
+<section class="clause" id="documents">
+<h2>What this agreement covers</h2>
+<p>{{ours.short}} provides {{service_name|name of the service}} (the <strong>Service</strong>) to {{theirs.short}} as a subscription. The Service is: {{service_description|one or two sentences on what it does}}.</p>
+<p>Each <strong>Order Form</strong> signed by both parties under this agreement says what is bought, for how long and at what price. The contract consists of the Order Form, this agreement with its annex, and the documents the Order Form lists.</p>
+<p>If these documents contradict each other, this order applies: the data processing agreement for questions of personal data, then the Order Form, then this agreement, then the other documents.</p>
+<p>General terms of either party, for example on a purchase order or in a supplier portal, do not apply, even if nobody objects to them.</p>
+<aside class="note">One agreement, many order forms: the customer's lawyer reads the long text once. Large buyers will send their own purchase conditions and ask you to click them in a portal. Fallback: accept the purchase order as a number for the invoice, and write on the acceptance that this agreement applies. If they insist on their own contract, use the skill contract-review.</aside>
+</section>
+
+<section class="clause" id="service">
+<h2>Using the Service</h2>
+<p>During the term {{theirs.short}} may use the Service for its own business, within the limits in the Order Form. This right is not exclusive and cannot be sold or passed on.</p>
+<p>A <strong>User</strong> is a person whom {{theirs.short}} allows to use the Service, such as an employee or contractor. Accounts are personal. {{theirs.short}} answers for its Users as for itself.</p>
+<p data-if="affiliates" data-label="group companies of the customer may use the service">Companies that control {{theirs.short}}, are controlled by it or are under the same control may also use the Service within the same limits. {{theirs.short}} answers for them and makes any claim on their behalf.</p>
+<p>{{theirs.short}} does not:</p>
+<ol>
+<li>break the law or the rights of others with the Service, or put unlawful content or malware into it;</li>
+<li>bypass its security or its limits, or test its security without written agreement;</li>
+<li>copy it, or decompile it beyond what the law allows in any case;</li>
+<li>resell it, or use it to build a competing copy of it.</li>
+</ol>
+<p>{{ours.short}} may improve and change the Service. If a change would remove or materially weaken a function that {{theirs.short}} pays for, {{ours.short}} gives at least {{change_notice_days|number}} days' notice. {{theirs.short}} may then end the affected Order Form from the day of the change and gets back the fees paid for the time after it.</p>
+<aside class="note">Customers often ask for a fixed list of functions for the whole term. Offer the last paragraph instead: it is what they really need. In copyright law some acts on software cannot be forbidden (Directive 2009/24/EC, Arts 5 and 6), which is why "beyond what the law allows" is there.</aside>
+</section>
+
+<section class="clause" id="quality">
+<h2>Quality, availability and support</h2>
+<p>{{ours.short}} provides the Service with professional care, as described in the Order Form and the documentation at {{docs_url|web address}}.</p>
+<p data-if="sla=yes" data-label="is a measured availability promised in a service level agreement">The service level agreement listed in the Order Form sets the availability, the support times and the service credits.</p>
+<p data-if="sla=no">{{ours.short}} works to keep the Service available at all times, but does not promise a percentage. It announces planned maintenance at least {{maintenance_notice|for example two working days}} ahead. Support is available by {{support_channel|email or chat address}} on working days from {{support_hours|hours and time zone}}.</p>
+<p>If the Service does not work as described, {{ours.short}} repairs it within a reasonable time. If it does not manage to do so although {{theirs.short}} has set a further reasonable period, {{theirs.short}} may reduce the fee for the affected period or end the affected Order Form and get back the fees paid for the time after its end.</p>
+<aside class="note">Do not write a percentage you do not measure. Run scripts/sla_calc.py on your real history first. "No SLA" is an honest answer for a young product, and the third paragraph already gives the customer a remedy. German courts treat paid online software like a rental (BGH, XII ZR 120/04), so the duty to keep it working for the whole term is the core of the contract there and cannot be removed by standard terms.</aside>
+</section>
+
+<section class="clause" id="fees">
+<h2>Fees and payment</h2>
+<p>{{theirs.short}} pays the fees in the Order Form. They are net of VAT and similar taxes, which are added where the law requires it.</p>
+<p>Invoices are due {{payment_days|number}} days after receipt. They may be sent electronically in the format the law requires.</p>
+<p>If a payment is late, {{ours.short}} may claim statutory interest and the statutory compensation for late payment between businesses, without a reminder.</p>
+<p>If {{theirs.short}} disputes part of an invoice in good faith, it says why before the due date and pays the rest.</p>
+<p>During a term the prices stay the same. For a renewal {{ours.short}} may raise them by at most {{price_increase_limit|for example 5 percent, or a named index}} if it says so at least {{price_notice_days|number}} days before the renewal. {{theirs.short}} may then decide not to renew, even if the normal deadline for that has passed, until {{price_exit_days|number}} days after it received this notice.</p>
+<aside class="note">Thirty days is the statutory base line in the EU and sixty the usual ceiling between companies (Directive 2011/7/EU, Art. 3). Large buyers ask for 60 or 90. Trade it: longer payment for an annual invoice in advance. Dutch and Polish law forbid some long periods when a large company buys from a small one: references/late-payment.md. An unlimited right to raise prices is the first thing their lawyer deletes. Your deadline here must be shorter than the time left before renewal, so that you know in time who stays.</aside>
+</section>
+
+<section class="clause" id="data">
+<h2>Customer data</h2>
+<p><strong>Customer Data</strong> is everything {{theirs.short}} and its Users put into the Service, and what the Service produces from it for them. As between the parties it belongs to {{theirs.short}}.</p>
+<p>{{ours.short}} uses Customer Data only to provide, secure and support the Service, on the instructions of {{theirs.short}}, and where the law requires it.</p>
+<p data-if="training=never" data-label="may customer data be used to train AI models">{{ours.short}} does not use Customer Data to train AI models and does not allow its suppliers to do so.</p>
+<p data-if="training=opt-in">{{ours.short}} uses Customer Data to train or improve AI models only if an administrator of {{theirs.short}} switches this on in the settings. It can be switched off at any time for the future.</p>
+<p data-if="usage_statistics" data-label="allow anonymous usage statistics">{{ours.short}} may count how the Service is used and may publish or reuse such figures if neither {{theirs.short}} nor any person can be recognised from them.</p>
+<p>If {{ours.short}} processes personal data for {{theirs.short}}, the data processing agreement listed in the Order Form applies and is signed first.</p>
+<p>{{theirs.short}} makes sure that it may lawfully put the data into the Service. It can download Customer Data at any time while the contract runs.</p>
+<p>If an authority outside the European Union asks {{ours.short}} for Customer Data, {{ours.short}} tells {{theirs.short}} before it answers, unless the law forbids that, and gives only what it must. {{jurisdiction_url|web address}} states which country's jurisdiction the infrastructure is under and how the data is protected against unlawful access by foreign authorities.</p>
+<aside class="note">Say no to a licence for "product improvement" that nobody can explain: buyers read this clause first. The data processing agreement is mandatory when you process personal data for the customer (GDPR Art. 28(3)). The last paragraph follows the Data Act, Regulation (EU) 2023/2854, Arts 28 and 32: the page has to exist and be named in the contract if your service is a data processing service.</aside>
+</section>
+
+<section class="clause" id="ai" data-if="ai_features" data-label="the service has AI features">
+<h2>AI features</h2>
+<p>Some functions use artificial intelligence: {{ai_functions|which functions}}. {{ai_list_url|web address}} lists the model providers and where they process data.</p>
+<p>AI results can be wrong or incomplete even when they sound certain. {{theirs.short}} has a suitable person check them before relying on them for anything that affects people, money or safety.</p>
+<p>As between the parties the results belong to {{theirs.short}}, as far as rights in them exist. {{ours.short}} does not promise that they are protected by copyright or that others do not get similar results.</p>
+<p>{{ours.short}} makes sure that people who talk to an AI system in the Service can see that, and marks generated content as the law requires. {{theirs.short}} does not remove these notices, and gives the notices that the law requires from the company using the system.</p>
+<p>{{theirs.short}} does not use the AI features for a purpose that the AI Act, Regulation (EU) 2024/1689, prohibits or classes as high-risk, such as choosing or evaluating employees or deciding on credit, unless the parties have agreed on it in writing.</p>
+<p data-if="ai_switch" data-label="AI features can be switched off by the customer">{{theirs.short}} can switch the AI features off. The rest of the Service keeps working.</p>
+<aside class="note">Delete the last-but-one paragraph only if your product is made for such a use. Then you have duties as the provider of a high-risk system: use the skill ai-act-check first. If the software acts by itself, for example sends, buys or deletes, this clause is not enough: use the skill ai-agent-liability. The dates from which the AI Act applies were changed in 2026: check the current text.</aside>
+</section>
+
+<section class="clause" id="security">
+<h2>Security</h2>
+<p>{{ours.short}} protects the Service and Customer Data with measures that match the risk and the state of the art. They are described in {{security_document|name and version of the document}} and may be changed as long as the protection does not get weaker.</p>
+<p>If {{ours.short}} learns of a security incident that affects Customer Data, it tells {{theirs.short}} without undue delay and at the latest {{incident_hours|number}} hours later: what happened, what data is affected and what it is doing about it. Shorter deadlines in the data processing agreement come first.</p>
+<p>{{ours.short}} answers reasonable security questions once a year. If this is not enough for a check that the law requires from {{theirs.short}}, the parties agree on a date and scope for an audit, during working hours and without access to other customers' data. Each side pays its own costs, up to {{audit_days|number}} working days of {{ours.short}} a year.</p>
+<aside class="note">List only measures that exist: a false security document is worse than a short one. The customer has to report some personal data breaches within 72 hours (GDPR Art. 33(1)), so they will ask for 24 hours from you. Agree only if somebody is really on call. Unlimited free audits are a common request: the day limit is your answer. Questionnaires: skill security-questionnaire.</aside>
+</section>
+
+<section class="clause" id="confidentiality">
+<h2>Confidentiality</h2>
+<p>Each party keeps confidential what it learns from the other and what is marked as confidential or is clearly meant to be, including prices, security documents and Customer Data. It uses this information only for this contract and shares it only with people and advisers who need it and are bound to secrecy.</p>
+<p>This does not cover information that is or becomes public without a breach, was already lawfully known, came lawfully from someone else, or was developed independently. A party may disclose what a law, a court or an authority requires, and tells the other party first where that is allowed.</p>
+<p>These duties last for {{confidentiality_period|for example 3 years}} after the end of the contract, for trade secrets as long as they remain secret, and for Customer Data until it is deleted.</p>
+</section>
+
+<section class="clause" id="rights">
+<h2>Rights in the Service and feedback</h2>
+<p>The Service, its software, design and documentation belong to {{ours.short}} or its licensors. {{theirs.short}} gets only the rights that this contract gives it.</p>
+<p>{{ours.short}} may use suggestions and feedback freely and without payment. Feedback does not include Customer Data or confidential information.</p>
+<p data-if="reference=yes" data-label="permission to name the customer">{{ours.short}} may name {{theirs.short}} as a customer and show its logo on its website and in presentations, following the brand rules it receives. {{theirs.short}} may withdraw this for the future at any time.</p>
+<p data-if="reference=ask">{{ours.short}} names {{theirs.short}} in public only with its written consent.</p>
+<aside class="note">Some customers want to own what you build for them. A custom extension goes into a statement of work, where ownership is decided for that piece only. Never let the subscription agreement say "all work results belong to the customer".</aside>
+</section>
+
+<section class="clause" id="claims">
+<h2>Claims by third parties</h2>
+<p>If someone claims that the Service itself infringes their copyright, patent, trademark or trade secret, {{ours.short}} defends {{theirs.short}} at its own cost and pays what a court awards or what it agrees in a settlement.</p>
+<p>{{ours.short}} may then obtain the right to go on, change the Service so that it no longer infringes, or, if neither is reasonable, end the affected Order Form and return the fees paid for the time after its end.</p>
+<p>{{ours.short}} is not responsible as far as the claim comes from Customer Data, from a change that {{ours.short}} did not make, or from use against the documentation.</p>
+<p>If someone makes a claim against {{ours.short}} because Customer Data, or use of the Service against this contract by {{theirs.short}}, breaks the law or infringes their rights, {{theirs.short}} defends {{ours.short}} in the same way, unless {{theirs.short}} is not at fault.</p>
+<p>The party that is attacked tells the other without delay, lets it run the defence, helps at the other's cost and does not admit anything without its consent.</p>
+<aside class="note">Before you promise the first paragraph, check that you own your code: skill ip-and-open-source. A promise about patents is a risk you cannot fully check. Fallback: limit patents to those you know of. The amount falls under the raised limit in the liability clause.</aside>
+</section>
+
+<section class="clause" id="liability">
+<h2>Liability</h2>
+<p id="unlimited">Nothing in this contract limits liability for intent or fraud, for injury to life, body or health, or where the law does not allow a limit, for example in mandatory product liability law.<span data-if="law=de" data-label="which country's law applies: pl, de, fr, nl, ee, uk or other"> The same applies to gross negligence.</span><span data-if="law!=de&amp;gross_unlimited" data-label="gross negligence is outside the cap (always so for German law)"> The same applies to gross negligence.</span></p>
+<p id="cap" data-if="law!=de">In all other cases the total liability of each party for everything that happens in one contract year is limited to {{liability_cap|for example 100 percent of the fees for that contract year, and at least EUR 25,000}}.</p>
+<p data-if="law!=de&amp;raised_cap" data-label="a higher limit for data, confidentiality and third-party claims">For breaches of the clauses on customer data, security, confidentiality and third-party claims (clauses <a data-ref="data"></a>, <a data-ref="security"></a>, <a data-ref="confidentiality"></a> and <a data-ref="claims"></a>) and of the data processing agreement, the limit is instead {{raised_cap_text|for example three times that amount, or the sum of our insurance}}. The two limits are not added together.</p>
+<p data-if="law!=de">Within these limits neither party is liable for lost profit, lost revenue or indirect loss. The reasonable cost of restoring data, of informing the people affected and of a necessary replacement service counts as direct loss.</p>
+<p data-if="law=de">For ordinary negligence a party is liable only if it breaches an essential duty. An essential duty is one that makes proper performance of the contract possible in the first place and on which the other party regularly relies and may rely. This liability is limited to the foreseeable damage that is typical for this kind of contract.</p>
+<p data-if="law=de">The parties expect foreseeable, typical damage in one contract year not to exceed {{liability_cap|a sum that is realistic for this customer}}.<span data-if="raised_cap"> For breaches of clauses <a data-ref="data"></a>, <a data-ref="security"></a>, <a data-ref="confidentiality"></a> and <a data-ref="claims"></a> and of the data processing agreement they expect it not to exceed {{raised_cap_text}}.</span></p>
+<p data-if="law=de">Liability without fault for defects that already existed when the contract was signed (§ 536a(1), first alternative, of the German Civil Code) is excluded. Liability under a guarantee expressly given as such and under the Product Liability Act is not affected. These rules also apply to the parties' employees, representatives and helpers.</p>
+<p>The duty of {{theirs.short}} to pay the fees is not limited and does not count towards a limit. Service credits count towards the limit of {{ours.short}}.</p>
+<p>Each party takes reasonable steps to keep damage small. Claims of people whose data is affected, and decisions of authorities, are not touched by this clause.</p>
+<aside class="note">This is the clause that will be negotiated. Decide your numbers before the first call, from your insurance and from the worst case you can picture, not from the other side's template. Usual path as a rule of thumb: they ask for unlimited; you offer one year's fees; you meet at a higher sum for data only. Never accept unlimited liability for ordinary negligence: one claim ends the company. If gross negligence is inside the cap, say so openly. In Germany and Estonia a standard clause like that is presumed invalid, and in France a cap does not protect against gross fault. For German law a sum in a text you use for many customers may not hold, and the clause can then fall away completely (§§ 306, 307 BGB): negotiate the sum with this customer and keep the emails that show it. references/liability-and-caps.md has every country and the calculation.</aside>
+</section>
+
+<section class="clause" id="term">
+<h2>Term, renewal and ending</h2>
+<p>This agreement starts on {{agreement_date}} and applies as long as an Order Form is running. Each Order Form states its own start, term and renewal.</p>
+<p>Either party may end the contract at once for a serious reason, in particular if the other seriously breaches it and does not put this right within {{cure_days|number}} days of a notice that describes the breach. A right to end the contract that the law gives in other cases stays as it is.</p>
+<p>{{ours.short}} may also end it if an undisputed invoice is still unpaid {{unpaid_end_days|number}} days after a reminder that announced this step.</p>
+<p>If {{theirs.short}} ends the contract because {{ours.short}} breached it, {{ours.short}} returns the fees paid for the time after the end.</p>
+<p>A notice that ends the contract is sent by email to the address on page one. {{theirs.short}} may also use the cancel function in the Service, if there is one.</p>
+</section>
+
+<section class="clause" id="suspension">
+<h2>Suspension</h2>
+<p>{{ours.short}} may block access, only as far and as long as necessary, if:</p>
+<ol>
+<li>the use endangers the security of the Service or of other customers;</li>
+<li>the law or an authority requires it;</li>
+<li>an undisputed invoice is unpaid {{suspend_days|number}} days after a reminder that announced the block.</li>
+</ol>
+<p>{{ours.short}} gives notice first, or at once afterwards if there is danger. It states the reason and restores access as soon as the reason is gone. It does not delete Customer Data because of a suspension, and {{theirs.short}} can still get a copy of its data.</p>
+</section>
+
+<section class="clause" id="leaving">
+<h2>Leaving and taking the data along</h2>
+<p data-if="data_act" data-label="the service is a data processing service under the EU Data Act (ordinary SaaS: assume yes)">{{theirs.short}} may at any time, also during a term, tell {{ours.short}} by email that it wants to (a) switch to another provider, whose details it gives, (b) move to its own systems, or (c) have its data erased. The notice period for this is {{switch_notice|at most two months, for example 30 days}}.</p>
+<p data-if="data_act">For (a) and (b) the switch is completed within 30 calendar days after the notice period. During this time the contract continues and {{ours.short}} gives {{theirs.short}} and the helpers it names reasonable support, keeps the Service running with due care, warns of known risks to continuity and keeps the data secure, also while it is transferred and retrieved.</p>
+<p data-if="data_act">If 30 days are technically not feasible, {{ours.short}} says so within 14 working days of the request, gives the reasons and names another period of at most seven months. {{theirs.short}} may extend the transition once, by the time it needs.</p>
+<p data-if="data_act">The contract ends when the switch is successfully completed or, for (c), at the end of the notice period. {{ours.short}} confirms the end to {{theirs.short}}.</p>
+<p data-if="data_act">{{ours.short}} supports the exit plan of {{theirs.short}} with the information it needs. The annex lists what can be exported and what cannot. {{register_url|web address}} shows the current structures and formats and how to switch.</p>
+<p data-if="data_act">{{ours.short}} charges nothing for the switch.<span data-if="early_exit=refund" data-label="what happens to the fees when the customer switches during a fixed term"> It returns the fees paid for the time after the end.</span><span data-if="early_exit=charge"> If the contract ends in this way during a fixed term, {{theirs.short}} pays {{early_exit_share|for example 30 percent}} of the fees for the rest of that term as an early termination charge. {{ours.short}} returns prepaid fees above that amount. The Order Form states this charge before signing.</span></p>
+<p>After the end of the contract, whatever the reason, {{theirs.short}} can retrieve its data for {{retrieval_days|number, at least 30}} calendar days<span data-if="data_act"> after the transition period or, where there was none, after the end</span>. {{ours.short}} then erases it completely and confirms this if asked. Backups are overwritten within {{backup_days|number}} days and stay protected until then. Data that the law obliges {{ours.short}} to keep stays blocked for that time only.</p>
+<aside class="note">Chapter VI of the Data Act, Regulation (EU) 2023/2854, requires these points in the written contract (Art. 25): two months' notice at most, 30 days' transition, at least 30 days to retrieve. Switching charges are banned from 12 January 2027 and before that may not exceed cost (Art. 29), so this text charges nothing. An early termination charge is something else. The Act mentions it (Art. 29(4)) and you must tell the customer before signing. It must not work as an obstacle to switching (Art. 23), so keep it well below the full remainder and ask your lawyer. A proposal to ease these rules, COM(2025) 837, was not adopted when this was written: check EUR-Lex. The rules are EU law: for a UK company with only UK customers choose "no" after your lawyer agrees. This clause also sells: "you can leave with your data" ends many objections.</aside>
+</section>
+
+<section class="clause" id="changes">
+<h2>Changes to this agreement</h2>
+<p>Changes need the agreement of both parties in writing. An electronic signature is enough.</p>
+<p>{{ours.short}} may adapt the annex, the documentation and the security document if the change does not make the position of {{theirs.short}} worse, or if a new law or court decision requires it. It gives {{change_notice_days}} days' notice.</p>
+<aside class="note">"We may change these terms at any time by posting them" does not belong into a signed contract, and in Germany and Estonia it would hardly survive. Online terms for many small customers need a different mechanism: skill terms-of-service.</aside>
+</section>
+
+<section class="clause" id="general">
+<h2>Other rules</h2>
+<p>{{ours.short}} may use subcontractors, for example for hosting, and answers for them as for itself. For subcontractors that process personal data the data processing agreement applies.</p>
+<p>Neither party transfers the contract to someone else without the other's consent, which it does not refuse without a good reason. No consent is needed for a transfer together with the whole business to a company that can perform the contract. The other party is told in advance and may end the contract within {{transfer_exit_days|number}} days if the new party is its competitor.</p>
+<p>A party is not in breach while an event outside its control, which it could not foresee or avoid with reasonable care, stops it from performing. It tells the other party at once. If this lasts longer than {{force_majeure_days|number}} days, either party may end the affected Order Form, and fees paid for the time after its end are returned. A failure of a subcontractor counts only if the subcontractor was itself stopped by such an event.</p>
+<p>If a clause is invalid, the law applies in its place and the rest stays in force.</p>
+<p>The clauses on confidentiality, rights, liability, the return of data and disputes continue after the end.</p>
+<aside class="note">The exception for selling the whole business is for you: without it every customer can block or tax the sale of your company. Buyers check it in due diligence.</aside>
+</section>
+
+<section class="clause" id="law">
+<h2>Law and disputes</h2>
+<p>{{governing_law|for example Polish}} law applies, without its rules that point to the law of another country and without the UN Convention on Contracts for the International Sale of Goods.</p>
+<p>If there is a dispute, the managers in charge first try to solve it within {{talks_days|number}} days. This does not stop anyone from asking a court for an urgent order or from preventing a claim from expiring.</p>
+<p>After that the courts of {{courts|city}} decide and have exclusive jurisdiction.</p>
+<aside class="note">Default: the law and courts of your own country. The customer will want theirs. Think about where you would have to collect the money: a judgment is worth most where the customer has assets. Fallback: the defendant's courts. Changing the law changes the liability clause, so go back to it and set the field "law" again. references/law-and-courts.md.</aside>
+</section>
+
+<table class="signatures">
+<tr><td><strong>{{ours.short}}</strong></td><td><strong>{{theirs.short}}</strong></td></tr>
+<tr><td>{{ours.signatory}}<br><br><span class="blank"></span><br>Date: <span class="blank"></span></td><td>{{theirs.signatory}}<br><br><span class="blank"></span><br>Date: <span class="blank"></span></td></tr>
+</table>
+
+<section class="annex" id="export">
+<h2>Data that can be exported</h2>
+<p>{{theirs.short}} can export all of the following. Other data that comes from its use of the Service is included even if it is missing here.</p>
+<table>
+<thead><tr><th>Data</th><th>Format</th><th>How</th></tr></thead>
+<tbody><tr data-each="export_data"><td>{{.data|category of data}}</td><td>{{.format|open, machine-readable format}}</td><td>{{.how|button, API or on request}}</td></tr></tbody>
+</table>
+<p data-if="export_exempt" data-label="some internal data is excluded from the export because of trade secrets">Not included, because they show how the Service works inside and would reveal trade secrets of {{ours.short}}: {{exempt_data|exact list of categories}}. This does not delay or hinder a switch.</p>
+<aside class="note">The Data Act wants a complete list of both (Art. 25(2)(e) and (f)). Go through your database tables with a developer: files, comments, history and settings are often forgotten. Exclude only what really is internal.</aside>
+</section>
+</body>
+</html>

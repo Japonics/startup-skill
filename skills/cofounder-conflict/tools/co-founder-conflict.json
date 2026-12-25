@@ -1,0 +1,102 @@
+{
+  "id": "co-founder-conflict",
+  "type": "builder",
+  "title": {
+    "pl": "Przygotuj trudną rozmowę",
+    "en": "Prepare the hard conversation"
+  },
+  "intro": {
+    "pl": "Wypełnij spokojnie, najlepiej dzień przed spotkaniem. Pisz o tym, co widać, bez ocen charakteru.",
+    "en": "Fill it in calmly, ideally the day before. Write about what can be seen and leave character out of it."
+  },
+  "fields": [
+    {
+      "id": "name",
+      "label": {
+        "pl": "Imię wspólnika lub wspólniczki",
+        "en": "Your co-founder's name"
+      },
+      "placeholder": {
+        "pl": "Elena",
+        "en": "Elena"
+      }
+    },
+    {
+      "id": "event",
+      "label": {
+        "pl": "Jedno zdarzenie, z datą",
+        "en": "One event, with a date"
+      },
+      "placeholder": {
+        "pl": "W poniedziałek klient dostał ofertę ze zniżką 30%, o której nie rozmawialiśmy",
+        "en": "On Monday the customer got an offer with a 30% discount we had not discussed"
+      },
+      "multiline": true
+    },
+    {
+      "id": "effect",
+      "label": {
+        "pl": "Co to spowodowało",
+        "en": "What it caused"
+      },
+      "placeholder": {
+        "pl": "Nie zarobimy na tym wdrożeniu, a drugi klient chce tej samej ceny",
+        "en": "We will not make money on this project and a second customer wants the same price"
+      },
+      "multiline": true
+    },
+    {
+      "id": "part",
+      "label": {
+        "pl": "Mój udział w tej sytuacji",
+        "en": "My part in it"
+      },
+      "placeholder": {
+        "pl": "Nigdy nie ustaliliśmy, kto decyduje o cenach, a ja o tym wiem od miesiąca",
+        "en": "We never agreed who decides on prices, and I have known that for a month"
+      },
+      "multiline": true
+    },
+    {
+      "id": "question",
+      "label": {
+        "pl": "Czego chcę się dowiedzieć",
+        "en": "What I want to find out"
+      },
+      "placeholder": {
+        "pl": "Co sprawiło, że zniżka była potrzebna",
+        "en": "What made the discount necessary"
+      }
+    },
+    {
+      "id": "proposal",
+      "label": {
+        "pl": "Moja propozycja zasady",
+        "en": "The rule I propose"
+      },
+      "placeholder": {
+        "pl": "Zniżki do 10% decyduje osoba od sprzedaży, większe ustalamy razem tego samego dnia",
+        "en": "The salesperson decides on discounts up to 10%; larger ones we settle together the same day"
+      },
+      "multiline": true
+    }
+  ],
+  "template": {
+    "pl": "WIADOMOŚĆ Z ZAPROSZENIEM\n[[name]], chcę porozmawiać o jednej sprawie, która mi ciąży, i ustalić zasadę na przyszłość. Czy masz godzinę w ciągu najbliższych dni? Bez telefonów, najlepiej poza biurem.\n\nPLAN ROZMOWY\n\n1. Co się wydarzyło\n[[event]]\n\n2. Jaki był skutek\n[[effect]]\n\n3. Mój udział\n[[part]]\n\n4. Pytanie, po którym słucham i nie przerywam\n[[question]]\n\n5. Propozycja\n[[proposal]]\n\n6. Zapis na koniec\nKto decyduje:\nOd kiedy:\nKiedy sprawdzamy, czy to działa:",
+    "en": "THE INVITATION\n[[name]], I want to talk about one thing that has been weighing on me and agree a rule for the future. Do you have an hour in the next few days? No phones, ideally out of the office.\n\nPLAN FOR THE CONVERSATION\n\n1. What happened\n[[event]]\n\n2. What it led to\n[[effect]]\n\n3. My part in it\n[[part]]\n\n4. The question, after which I listen and do not interrupt\n[[question]]\n\n5. My proposal\n[[proposal]]\n\n6. What we write down at the end\nWho decides:\nFrom when:\nWhen we check if it works:"
+  },
+  "article": {
+    "title": {
+      "pl": "Konflikt współzałożycieli",
+      "en": "Co-founder conflict"
+    },
+    "url": {
+      "en": "https://japonics.io/startups/cookbook/co-founder-conflict",
+      "pl": "https://japonics.io/startupy/cookbook/konflikt-wspolnikow"
+    },
+    "chapter": "cofounders",
+    "checkedOn": "2026-12-22",
+    "validUntil": "2027-06-20",
+    "review": "lawyer"
+  }
+}

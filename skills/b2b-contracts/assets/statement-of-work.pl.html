@@ -1,0 +1,113 @@
+<!doctype html>
+<html lang="pl">
+<head>
+<meta charset="utf-8">
+<meta name="review" content="lawyer">
+<title>Zakres prac</title>
+</head>
+<body>
+<h1>Zakres prac</h1>
+<p class="meta">Numer {{sow_number|numer}}. Data zawarcia: {{date|data ostatniego podpisu, na przykład 1 lutego 2027, bez "r."}} r. Dokument główny: {{agreement_name|nazwa umowy głównej}} z dnia {{agreement_date|data}} r. (<strong>Umowa Główna</strong>).</p>
+
+<table>
+<thead><tr><th>Strona</th><th>Firma i numer w rejestrze</th><th>Adres i e-mail do doręczeń</th><th>Reprezentacja</th></tr></thead>
+<tbody>
+<tr><td><strong>{{ours.short|skrócona nazwa naszej firmy}}</strong><br>Dostawca</td><td>{{ours.name|pełna firma z rejestru}}, {{ours.register|rejestr i numer, na przykład KRS albo CEIDG}}</td><td>{{ours.address|adres siedziby}}<br>{{ours.email|e-mail czytany w każdy dzień roboczy}}</td><td>{{ours.signatory|imię, nazwisko i funkcja}}</td></tr>
+<tr><td><strong>{{theirs.short|skrócona nazwa drugiej strony}}</strong><br>Klient</td><td>{{theirs.name|pełna firma z rejestru}}, {{theirs.register|rejestr i numer, na przykład KRS albo CEIDG}}</td><td>{{theirs.address|adres siedziby}}<br>{{theirs.email|e-mail drugiej strony do zawiadomień}}</td><td>{{theirs.signatory|imię, nazwisko i funkcja}}</td></tr>
+</tbody>
+</table>
+<aside class="note">Przepisz nazwy i numery z KRS albo CEIDG, a nie ze stopki e-maila. Sprawdź tam sposób reprezentacji. Jeżeli zarząd jest wieloosobowy, a umowa spółki milczy, potrzeba dwóch członków zarządu albo członka zarządu z prokurentem (KSH art. 205 § 1). Zajrzyj też do umowy spółki, czy wyłącza art. 230 KSH: references/form-and-signature.md, część 4.</aside>
+
+<section class="clause" id="goal">
+<h2>Cel</h2>
+<p>Dostawca wykona dla Klienta następujące prace: {{sow_goal|rezultat w jednym lub dwóch zdaniach}}.</p>
+<p>Do tych prac stosuje się Umowę Główną, w tym jej zasady poufności i odpowiedzialności. Jeżeli ten dokument stanowi inaczej, ma pierwszeństwo, ale tylko dla tych prac.</p>
+<p>Zakres nie obejmuje: {{sow_out|czego klient może oczekiwać, a nie dostanie}}.</p>
+<aside class="note">Używaj tego do uruchomienia, migracji, integracji i funkcji na zamówienie. Jeżeli nic nie powstaje dla tego klienta, wystarczy dodatkowa pozycja w zamówieniu. Lista "nie obejmuje" zapobiega większej liczbie sporów niż każde inne zdanie. Umowa o określony, sprawdzalny rezultat jest zwykle umową o dzieło (KC art. 627), a praca według czasu umową o usługi (KC art. 750). Od tego zależą zasady wad, wypowiedzenia i przedawnienia (przy dziele dwa lata, KC art. 646).</aside>
+</section>
+
+<section class="clause" id="results">
+<h2>Rezultaty</h2>
+<table>
+<thead><tr><th>Rezultat</th><th>Gotowy do</th><th>Jest odebrany, gdy</th></tr></thead>
+<tbody><tr data-each="deliverables"><td>{{.name|co jest przekazywane}}</td><td>{{.due|data}}</td><td>{{.test|test, który może powtórzyć każda ze stron}}</td></tr></tbody>
+</table>
+<p>Klient zapewnia na czas: {{sow_inputs|dane, dostęp, decyzje, wskazana osoba}}. Jeżeli się spóźni, terminy Dostawcy przesuwają się o ten sam czas. Dodatkowe koszty, które z tego wynikną, strony uzgadniają jako zmianę według pkt <a data-ref="changes"></a>.</p>
+<aside class="note">Gdy klient nie współdziała, możesz wyznaczyć mu odpowiedni termin i zagrozić odstąpieniem od umowy (KC art. 640). Przesunięcie terminów jest łagodniejszym krokiem i zwykle wystarcza.</aside>
+</section>
+
+<section class="clause" id="price">
+<h2>Wynagrodzenie</h2>
+<p data-if="pricing=fixed" data-label="cena stała czy według czasu">Wynagrodzenie jest stałe i wynosi {{sow_total|kwota i waluta}} plus należny VAT. Klient płaci je w częściach:</p>
+<table data-if="pricing=fixed">
+<thead><tr><th>Kiedy</th><th>Kwota netto</th></tr></thead>
+<tbody><tr data-each="milestones"><td>{{.when|zdarzenie, na przykład podpisanie umowy albo odbiór rezultatu 1}}</td><td>{{.amount|kwota i waluta}}</td></tr></tbody>
+</table>
+<p data-if="pricing=time">Dostawca nalicza {{day_rate|kwota i waluta}} plus należny VAT za osobę i dzień ośmiu godzin pracy, według rzeczywistego czasu, i przedstawia zestawienie dni i zadań. Szacunek wynosi {{estimate_days|liczba}} dni. Dostawca uprzedza Klienta, gdy wykorzysta 80 procent, i nie przekracza szacunku bez jego zgody.</p>
+<p>Koszty podróży i inne koszty Dostawca nalicza tylko wtedy, gdy Klient wcześniej się na nie zgodził. Termin płatności wynosi {{payment_days|liczba}} dni od doręczenia faktury.</p>
+<aside class="note">Stała cena tylko za pracę, którą już kiedyś wykonałeś. Weź pierwszą część przy podpisaniu, bo startup nie powinien finansować klienta. Fakturę za rezultat wystaw po odbiorze: jeżeli klient dostanie ją przed badaniem albo w jego trakcie, termin zapłaty liczy się dopiero od końca badania (ustawa o przeciwdziałaniu nadmiernym opóźnieniom w transakcjach handlowych, art. 9 ust. 2). Moment powstania obowiązku w VAT ustal z księgowością.</aside>
+</section>
+
+<section class="clause" id="acceptance">
+<h2>Odbiór</h2>
+<p>Dostawca zawiadamia Klienta, że rezultat jest gotowy, i go udostępnia. Klient sprawdza rezultat w ciągu {{acceptance_days|liczba, najwyżej 30}} dni od jego otrzymania. Potem e-mailem potwierdza odbiór albo podaje wady, przez które nie jest spełniony warunek z pkt <a data-ref="results"></a>.</p>
+<p>Drobne wady, które nie przeszkadzają w używaniu, nie wstrzymują odbioru. Dostawca i tak je usuwa.</p>
+<p>Jeżeli Klient nie odpowie w terminie, Dostawca wysyła wezwanie, wyznacza dodatkowe {{reminder_acceptance_days|liczba}} dni i wyjaśnia skutek milczenia. Jeżeli Klient do tego czasu nie poda wady, rezultat uważa się za odebrany. Odbiorem jest też używanie rezultatu w zwykłej działalności dłużej niż przez okres {{use_days|liczba}} dni.</p>
+<p>Zgłoszone wady Dostawca usuwa bezpłatnie i ponownie przedstawia rezultat. Jeżeli warunek nadal nie jest spełniony po drugiej poprawce, Klient może żądać obniżenia wynagrodzenia za ten rezultat albo odstąpić od umowy w tej części. Odstąpienie wymaga oświadczenia w ciągu {{acceptance_days}} dni od otrzymania drugiej poprawki. Dostawca zwraca wtedy to, co Klient za tę część zapłacił.</p>
+<aside class="note">Badanie nie może trwać dłużej niż 30 dni od otrzymania rezultatu (ustawa o przeciwdziałaniu nadmiernym opóźnieniom w transakcjach handlowych, art. 9 ust. 1), wyjątku nie ma. Termin i dodatkowe dni razem powinny się w tym mieścić. Umowne prawo odstąpienia musi mieć oznaczony termin (KC art. 395 § 1), stąd zdanie o oświadczeniu. Jeżeli klient chce protokołu, wystarczy dokument z datą i podpisami osób kontaktowych.</aside>
+</section>
+
+<section class="clause" id="changes">
+<h2>Zmiany zakresu</h2>
+<p>Każda ze stron może e-mailem poprosić o zmianę. Dostawca odpowiada w ciągu {{change_answer_days|liczba}} dni roboczych i podaje wpływ na cenę i terminy. Zmiana obowiązuje dopiero wtedy, gdy obie strony zgodzą się na nią w formie dokumentowej, pod rygorem nieważności. Wystarczy wymiana e-maili. Do tego czasu prace idą według planu.</p>
+<aside class="note">Na każdą prośbę, także małą, odpowiadaj: "chętnie, oto co to zmienia", i prowadź listę. Darmowe zmiany są w porządku, jeżeli zapiszesz, że są darmowe. Wyjątek: gdy zmiana dotyczy przeniesienia praw autorskich, potrzebna jest forma z następnego punktu.</aside>
+</section>
+
+<section class="clause" id="ownership">
+<h2>Prawa do rezultatów</h2>
+<p>Każda ze stron zachowuje to, co miała wcześniej albo co tworzy poza tymi pracami. Dostawca zachowuje swój produkt, narzędzia, biblioteki i know-how, a Klient swoje dane, dokumenty i marki.</p>
+<p data-if="ownership=supplier" data-label="do kogo należy to, co powstanie">Prawa do rezultatów należą do Dostawcy. Klient może ich używać razem z Usługą, bez dodatkowej opłaty i bez ograniczeń terytorialnych, tak długo, jak trwa jego abonament. Obejmuje to uruchamianie, wyświetlanie, stosowanie i potrzebne do tego zwielokrotnianie.</p>
+<p data-if="ownership=licence">Prawa do rezultatów należą do Dostawcy. Z chwilą pełnej zapłaty Dostawca udziela Klientowi licencji niewyłącznej, na czas nieoznaczony i bez ograniczeń terytorialnych, do używania rezultatów we własnej działalności, także po zakończeniu abonamentu. Licencja obejmuje:</p>
+<ol data-if="ownership=licence">
+<li>trwałe i czasowe zwielokrotnianie w całości lub w części, dowolnymi środkami i w dowolnej formie, w tym uruchamianie, wyświetlanie, stosowanie i przechowywanie;</li>
+<li>tłumaczenie, przystosowywanie, zmianę układu i wszelkie inne zmiany oraz korzystanie z rezultatów po zmianach.</li>
+</ol>
+<p data-if="ownership=licence">Klient może zlecić te czynności innym, jeżeli działają tylko na jego rzecz. Wynagrodzenie obejmuje licencję. Dostawca może wypowiedzieć licencję tylko wtedy, gdy Klient istotnie narusza jej granice i nie zaprzestanie tego w odpowiednim terminie wyznaczonym w wezwaniu. Zasada ta obowiązuje także po upływie pięciu lat.</p>
+<p data-if="ownership=customer">Prawa do rezultatów z tej listy przechodzą na Klienta z chwilą pełnej zapłaty: {{transferred_results|dokładna lista rezultatów, które przechodzą na klienta}} (<strong>Przekazane Rezultaty</strong>). Dostawca może nadal używać ogólnego know-how i tworzyć podobne rzeczy dla innych, bez używania informacji poufnych.</p>
+<p data-if="ownership=customer">Z chwilą pełnej zapłaty Dostawca przenosi na Klienta autorskie prawa majątkowe do Przekazanych Rezultatów, bez ograniczeń czasowych i terytorialnych, na następujących polach eksploatacji:</p>
+<ol data-if="ownership=customer">
+<li>trwałe lub czasowe zwielokrotnianie i utrwalanie, w całości lub w części, dowolnymi środkami i w dowolnej formie, w tym techniką cyfrową, a także wprowadzanie, wyświetlanie, stosowanie, przekazywanie i przechowywanie;</li>
+<li>tłumaczenie, przystosowywanie, zmiana układu i wszelkie inne zmiany;</li>
+<li>rozpowszechnianie, w tym wprowadzanie do obrotu, użyczenie i najem oryginału albo egzemplarzy;</li>
+<li>publiczne wykonanie, wystawienie, wyświetlenie, odtworzenie, nadawanie i reemitowanie, a także publiczne udostępnianie w taki sposób, aby każdy mógł mieć dostęp w miejscu i czasie przez siebie wybranym.</li>
+</ol>
+<p data-if="ownership=customer">Razem z tymi prawami Dostawca przenosi wyłączne prawo zezwalania na wykonywanie praw zależnych oraz własność przekazanych egzemplarzy. Wynagrodzenie obejmuje wszystkie pola eksploatacji i prawa zależne. Do chwili zapłaty Klient może używać Przekazanych Rezultatów do ich sprawdzenia.</p>
+<p data-if="ownership=customer">Strony podpisują ten dokument własnoręcznie albo kwalifikowanym podpisem elektronicznym. Jest to warunek ważności przeniesienia praw.</p>
+<p>Jeżeli rezultat zawiera materiały Dostawcy albo oprogramowanie open source, Klient może używać ich jako części rezultatu, w takim zakresie jak samego rezultatu. Oprogramowania open source używa na zasadach jego licencji. Wykaz takich składników: {{components|lista albo miejsce, w którym się znajduje}}.</p>
+<p>Dostawca zapewnia, że osoby, które wykonują prace, przeniosły na niego potrzebne prawa. Zapewnia też, że nie będą wykonywać wobec Klienta autorskich praw osobistych w sposób, który utrudnia uzgodnione korzystanie.</p>
+<aside class="note">Zacznij od "supplier". Typowa reakcja brzmi: "zapłaciliśmy, więc jest nasze". Klient potrzebuje zwykle tylko dalszego używania, a to jest "licence". "Customer" wybierz tylko dla elementu, którego nigdy więcej nie sprzedasz, i za odpowiednią cenę. Przeniesienie praw i licencja wyłączna bez formy pisemnej albo kwalifikowanego podpisu są nieważne (prawo autorskie, art. 53 i 67 ust. 5; KC art. 78[1]). Umowa obejmuje tylko pola wyraźnie wymienione (art. 41 ust. 2), stąd lista zbudowana na art. 50 i 74 ust. 4. Prawo zezwalania na prawa zależne i własność egzemplarza trzeba przenieść osobno (art. 46 i 52 ust. 2), a wynagrodzenie za każde pole należy się osobno, chyba że umowa mówi inaczej (art. 45). Nie można przenieść wszystkich przyszłych utworów danego rodzaju (art. 41 ust. 3), dlatego lista ma być dokładna. Licencja na czas nieoznaczony: bez umownych zasad twórca może ją wypowiedzieć na rok naprzód, a licencja na więcej niż pięć lat staje się po tym czasie bezterminowa (art. 68). Dlatego wariant "licence" ogranicza wypowiedzenie. Czy takie ograniczenie utrzyma się w świetle art. 365[1] KC, oceni prawnik. Sprawdź też umowy z własnymi programistami: program pracownika należy do pracodawcy (art. 74 ust. 3), program współpracownika na B2B dopiero po pisemnym przeniesieniu. Skill ip-and-open-source i references/form-and-signature.md, część 3.</aside>
+</section>
+
+<section class="clause" id="after">
+<h2>Po odbiorze</h2>
+<p>Dostawca bezpłatnie usuwa wady rezultatów, które Klient zgłosi w okresie {{warranty_period|na przykład 6 miesięcy}} od odbioru. Nie dotyczy to wad, które wynikają ze zmian dokonanych przez inne osoby.</p>
+<p>Zasady z tego punktu i z pkt <a data-ref="acceptance"></a> zastępują rękojmię za wady inne niż wady prawne. Wyłączenie nie działa, jeżeli Dostawca podstępnie zataił wadę. Prawo do odszkodowania pozostaje na zasadach i w granicach Umowy Głównej.</p>
+<p data-if="maintenance" data-label="stałe utrzymanie rezultatów jest uzgodnione">Potem Dostawca utrzymuje rezultaty za opłatą: {{maintenance_fee|kwota, waluta, okres}} plus należny VAT. Koniec utrzymania: {{maintenance_end|data albo zdarzenie}}.</p>
+<p data-if="!maintenance">Dalsze utrzymanie nie jest objęte tym dokumentem. Na prośbę Klienta Dostawca przedstawi ofertę.</p>
+<aside class="note">Każdą funkcję na zamówienie trzeba utrzymywać przy każdym nowym wydaniu produktu. Bierz za to opłatę albo napisz, że tego nie robisz. Bez drugiego akapitu do wad dzieła stosuje się rękojmię ze sprzedaży (KC art. 638 § 1), zwykle przez dwa lata (art. 568 § 1). Między przedsiębiorcami można ją ograniczyć albo wyłączyć (art. 558 § 1), ale nie przy podstępnym zatajeniu wady (art. 558 § 2). Klient może chcieć ją zachować. Rozwiązanie: dłuższy okres bezpłatnych napraw zamiast rękojmi.</aside>
+</section>
+
+<section class="clause" id="people">
+<h2>Osoby i zakończenie</h2>
+<p>Kontakt po stronie Dostawcy: {{our_contact|imię, nazwisko, funkcja, e-mail}}. Kontakt po stronie Klienta: {{their_contact|imię, nazwisko, funkcja, e-mail}}. Każda ze stron kieruje pracą własnych ludzi. Nikt, kto pracuje dla jednej strony, nie staje się pracownikiem drugiej.</p>
+<p>Klient może zakończyć prace przed ich ukończeniem wypowiedzeniem z wyprzedzeniem co najmniej {{sow_stop_days|liczba}} dni. Płaci wtedy za prace wykonane do tego czasu i za koszty, których Dostawca nie może już uniknąć. Zasada ta zastępuje prawo odstąpienia z art. 644 Kodeksu cywilnego. Jeżeli jedna ze stron wypowie Umowę Główną z ważnego powodu, może też zakończyć te prace.</p>
+<p>Ten dokument podlega prawu i sądom, które wskazuje Umowa Główna.</p>
+<aside class="note">Bez tego zapisu zamawiający dzieło może odstąpić przed jego ukończeniem, ale płaci umówione wynagrodzenie pomniejszone o to, co oszczędziłeś (KC art. 644). To dla Ciebie korzystniejsze. Wzór wybiera zasadę łagodniejszą dla klienta. Jeżeli rezerwujesz na ten projekt ludzi na miesiące, wydłuż wyprzedzenie albo wróć do art. 644.</aside>
+</section>
+
+<table class="signatures">
+<tr><td><strong>{{ours.short}}</strong></td><td><strong>{{theirs.short}}</strong></td></tr>
+<tr><td>{{ours.signatory}}<br><br><span class="blank"></span><br>Data: <span class="blank"></span></td><td>{{theirs.signatory}}<br><br><span class="blank"></span><br>Data: <span class="blank"></span></td></tr>
+</table>
+</body>
+</html>

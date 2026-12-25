@@ -1,0 +1,26 @@
+[
+  { "topic": "Method", "sources": [
+    { "title": "Paul Graham: Do Things that Don't Scale", "url": "https://www.paulgraham.com/ds.html", "note": "The case for recruiting first users by hand before any scalable channel; used for the verdict in step 1, with what changes in small European language markets.", "opened": "2026-12-24" }
+  ] },
+  { "topic": "Google Search Central", "sources": [
+    { "title": "Google: SEO starter guide", "url": "https://developers.google.com/search/docs/fundamentals/seo-starter-guide", "note": "Timing of changes, the site: check, and the list of things Google says do not matter.", "opened": "2026-12-24" },
+    { "title": "Google: Localized versions of your pages (hreflang)", "url": "https://developers.google.com/search/docs/specialty/international/localized-versions", "note": "The three methods, self-reference, return links, code formats, x-default, en-UK and other invalid codes.", "opened": "2026-12-24" },
+    { "title": "Google: Consolidate duplicate URLs (canonical)", "url": "https://developers.google.com/search/docs/crawling-indexing/consolidate-duplicate-urls", "note": "Strength of redirect, rel=canonical and sitemap signals; dos and don'ts; canonical within hreflang sets.", "opened": "2026-12-24" },
+    { "title": "Google: Build and submit a sitemap", "url": "https://developers.google.com/search/docs/crawling-indexing/sitemaps/build-sitemap", "note": "Limits, ignored tags, lastmod, submission routes.", "opened": "2026-12-24" },
+    { "title": "Google: Block search indexing with noindex", "url": "https://developers.google.com/search/docs/crawling-indexing/block-indexing", "note": "noindex by meta tag or header, and why it fails when robots.txt blocks the page.", "opened": "2026-12-24" },
+    { "title": "Google: Title links", "url": "https://developers.google.com/search/docs/appearance/title-link", "note": "Best practices for titles and the sources Google draws on.", "opened": "2026-12-24" },
+    { "title": "Google: Introduction to structured data", "url": "https://developers.google.com/search/docs/appearance/structured-data/intro-structured-data", "note": "JSON-LD, markup must match visible content, no guarantee, testing.", "opened": "2026-12-24" },
+    { "title": "Google: Core Web Vitals", "url": "https://developers.google.com/search/docs/appearance/core-web-vitals", "note": "The three targets and how Google describes their role.", "opened": "2026-12-24" },
+    { "title": "Google: Spam policies", "url": "https://developers.google.com/search/docs/essentials/spam-policies", "note": "Link spam, scaled content abuse, doorway pages, hidden text, cloaking: the list of what the skill refuses.", "opened": "2026-12-24" },
+    { "title": "Google: Favicon in search results", "url": "https://developers.google.com/search/docs/appearance/favicon-in-search", "note": "Size, shape, stable address.", "opened": "2026-12-24" },
+    { "title": "Google Search Console help: Performance report", "url": "https://support.google.com/webmasters/answer/7576553?hl=en", "note": "Definitions of clicks, impressions, CTR and position used in the monthly review.", "opened": "2026-12-24" }
+  ] },
+  { "topic": "AI search and crawlers", "sources": [
+    { "title": "Google: AI features and your website", "url": "https://developers.google.com/search/docs/appearance/ai-features", "note": "Requirements for AI Overviews and AI Mode, no special files or markup, llms.txt not used, query fan-out, Search Console reporting.", "opened": "2026-12-24" },
+    { "title": "Google: Common crawlers", "url": "https://developers.google.com/crawling/docs/crawlers-fetchers/google-common-crawlers", "note": "Google-Extended as a control token without its own user agent; stated intention to support a shared training preference signal.", "opened": "2026-12-24" },
+    { "title": "OpenAI: Crawlers", "url": "https://developers.openai.com/api/docs/bots", "note": "OAI-SearchBot, GPTBot, ChatGPT-User, OAI-AdsBot, their purposes, independence of settings, the delay after a change.", "opened": "2026-12-24" },
+    { "title": "Anthropic: crawlers and robots.txt", "url": "https://support.claude.com/en/articles/8896518", "note": "ClaudeBot, Claude-User, Claude-SearchBot, Crawl-delay support, advice against IP blocking, the training preference signal.", "opened": "2026-12-24" },
+    { "title": "Perplexity: Crawlers", "url": "https://docs.perplexity.ai/guides/bots", "note": "PerplexityBot and Perplexity-User, robots.txt behaviour, delay after a change, firewall advice.", "opened": "2026-12-24" },
+    { "title": "llms.txt proposal", "url": "https://llmstxt.org/", "note": "What the file is, who proposed it and when, that it presents itself as a proposal and names no vendor committed to reading it.", "opened": "2026-12-24" }
+  ] }
+]

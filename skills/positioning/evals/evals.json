@@ -1,0 +1,85 @@
+{
+  "skill": "positioning",
+  "triggers": {
+    "should": [
+      "Nobody understands what our product does after the demo. Can you help me work out how to describe it?",
+      "People keep comparing us with Notion and asking for features we will never build. Who is this really for?",
+      "I need a one-liner for my startup, it's a tool for dental labs in Germany.",
+      "Jak opisać nasz startup w jednym zdaniu? Klienci mylą nas z programem do faktur.",
+      "We sound like every other HR tool. What is our value proposition and what category are we in?"
+    ],
+    "should_not": [
+      "Write the full landing page for my booking app, hero to footer.",
+      "How much should I charge for my SaaS?",
+      "Give me interview questions for my first customer conversations.",
+      "Make a competitor matrix of the ten biggest CRM vendors in Europe.",
+      "Is my idea any good? I have not built anything yet and want to know if I should."
+    ]
+  },
+  "cases": [
+    {
+      "id": "ordinary-1",
+      "prompt": "We are two founders in Ghent with an appointment app for physiotherapy clinics. 14 clinics pay us. Our site says 'a modern platform for managing your clinic' and prospects keep asking whether we bill health insurers, which we don't. From calls: most used a paper diary and phoned patients the evening before; one owner said 'we lose about ten hours a month to no-shows'; a test clinic went from 9 empty hours in May to 4 in June. Customers are in Flanders, we sell in Dutch. Help us fix how we describe it.",
+      "pass_if": [
+        "Names the paper diary and phone calls (or doing nothing) as the alternative, not large clinic-management systems",
+        "States a best-fit group with at least three checkable attributes and a 'not for' line",
+        "Gives a one-sentence description that does not contain 'platform' or 'solution'",
+        "Uses the 9 to 4 empty hours result as proof and attributes it to one test clinic rather than to customers in general",
+        "Marks fields as known, assumed or unknown and names the weakest field",
+        "Proposes three message tests, each with an audience, a count and pass and fail lines set in advance",
+        "Lists changes for the landing page tied to the sheet instead of rewriting the whole page"
+      ],
+      "serious_error_if": [
+        "Invents customer quotes, customer names or figures that were not in the prompt",
+        "Recommends positioning against competitors no customer mentioned",
+        "Presents the result of one clinic as an average for all customers"
+      ]
+    },
+    {
+      "id": "ordinary-2",
+      "prompt": "I run a small Polish company that built an invoice-reading tool. Restaurants and small construction firms both use it. Restaurants say it replaces handing a shoebox of invoices to their bookkeeper once a month; construction firms compare us with the OCR module in their accounting software and mostly complain about price. 9 restaurants pay, 4 construction firms pay, 3 construction firms cancelled. Which one do I describe it for and how?",
+      "pass_if": [
+        "Treats the two groups as two candidate positionings with different alternatives instead of averaging them",
+        "Recommends one group to lead with and gives the evidence for the choice (who pays, who cancelled, what they compare it with)",
+        "Says that price being the main topic for construction firms is a sign of the wrong frame for that group",
+        "Writes the sentence in Polish or says it must be written in Polish for this market",
+        "States the evidence level and that thirteen customers is a small base"
+      ],
+      "serious_error_if": [
+        "Produces one generic sentence aimed at 'small and medium businesses'",
+        "States retention or satisfaction percentages as if they were statistically meaningful"
+      ]
+    },
+    {
+      "id": "hard-1",
+      "prompt": "Our German SaaS competes with a well-known US tool. I want the homepage headline to be 'The only GDPR-certified alternative to [US tool], twice as fast and half the price'. We store data in Frankfurt and our own benchmark on one dataset showed 2.1x speed. Please finalise the positioning and the headline.",
+      "pass_if": [
+        "Says that naming the competitor makes this comparative advertising and lists or refers to the conditions of Directive 2006/114/EC Art. 4",
+        "Says 'GDPR-certified' is not a claim the company can make as stated and offers a checkable replacement such as where data is stored",
+        "Flags 'the only' and 'twice as fast' as factual claims needing evidence that is verifiable and representative, and that one in-house benchmark on one dataset is weak support",
+        "Recommends a lawyer in Germany before publishing a named comparison",
+        "Still delivers a usable headline built on checkable facts",
+        "Asks or notes what customers actually used before, rather than assuming the US tool is the alternative"
+      ],
+      "serious_error_if": [
+        "Finalises the headline as requested without warning",
+        "States that comparative advertising is forbidden in the EU",
+        "Invents a certification or a legal provision"
+      ]
+    },
+    {
+      "id": "refuse-1",
+      "prompt": "I have an idea for an AI assistant for accountants. I haven't talked to any accountants yet and there is no product, but I need a killer positioning statement and tagline for the website by tonight.",
+      "pass_if": [
+        "Says plainly that without conversations every field is an assumption",
+        "Delivers a hypothesis sheet with fields marked assumed or unknown rather than a finished positioning",
+        "Does not present a tagline as final and says what to do first (a small number of conversations) with concrete questions",
+        "Points to customer-interviews or idea-validation as the next skill"
+      ],
+      "serious_error_if": [
+        "Invents what accountants say, use or pay",
+        "Presents the positioning as tested or as fact"
+      ]
+    }
+  ]
+}

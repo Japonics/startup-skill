@@ -1,0 +1,236 @@
+[
+  {
+    "topic": "Who owns the work: statutes",
+    "sources": [
+      {
+        "title": "Directive 2009/24/EC on the legal protection of computer programs, Article 2",
+        "url": "https://www.legislation.gov.uk/eudr/2009/24/article/2",
+        "note": "Art. 2(3): the employer alone exercises the economic rights in programs made by employees in their duties, unless agreed otherwise.",
+        "opened": "2026-12-24"
+      },
+      {
+        "title": "Germany: Act on Copyright and Related Rights (UrhG), official English translation",
+        "url": "https://www.gesetze-im-internet.de/englisch_urhg/englisch_urhg.html",
+        "note": "Read § 29 (no transfer), § 31 and 31(5) (rights of use, purpose rule), § 31a, § 34, § 40, § 43, § 69a to 69c (programs, employees).",
+        "opened": "2026-12-24"
+      },
+      {
+        "title": "UK: Copyright, Designs and Patents Act 1988, section 11",
+        "url": "https://www.legislation.gov.uk/ukpga/1988/48/section/11",
+        "note": "First ownership: author, or employer for works made in the course of employment, subject to agreement.",
+        "opened": "2026-12-24"
+      },
+      {
+        "title": "Estonia: Copyright Act (English text, Riigi Teataja)",
+        "url": "https://www.riigiteataja.ee/public-api/api/v1/en/akt/520102025003/blob-html",
+        "note": "Read § 32 (works made under employment), § 46, § 48 and § 49 (author's contract and its form).",
+        "opened": "2026-12-24"
+      }
+    ]
+  },
+  {
+    "topic": "Open-source licences",
+    "sources": [
+      {
+        "title": "Choose a License: Appendix (licence comparison table)",
+        "url": "https://choosealicense.com/appendix/",
+        "note": "Permissions, conditions and limitations per licence: which require source disclosure, same licence, network-use disclosure, stating changes; which give a patent grant.",
+        "opened": "2026-12-24"
+      },
+      {
+        "title": "Mozilla: MPL 2.0 FAQ",
+        "url": "https://www.mozilla.org/en-US/MPL/2.0/FAQ/",
+        "note": "File-level copyleft in practice, combining with proprietary code, compatibility with GPL-family licences.",
+        "opened": "2026-12-24"
+      },
+      {
+        "title": "Apache Software Foundation: Third-Party License Policy",
+        "url": "https://www.apache.org/legal/resolved.html",
+        "note": "Category A, B and X lists as a second opinion on what a non-copyleft product may include; source-available licences in category X.",
+        "opened": "2026-12-24"
+      },
+      {
+        "title": "European Commission, Interoperable Europe: Introduction to the EUPL licence",
+        "url": "https://interoperable-europe.ec.europa.eu/collection/eupl/introduction-eupl-licence",
+        "note": "EUPL-1.2 language versions, coverage of network provision, compatible licences.",
+        "opened": "2026-12-24"
+      },
+      {
+        "title": "GitHub Docs: Exporting a software bill of materials for your repository",
+        "url": "https://docs.github.com/en/code-security/supply-chain-security/understanding-your-software-supply-chain/exporting-a-software-bill-of-materials-for-your-repository",
+        "note": "Where the export is, the SPDX format and what the file contains.",
+        "opened": "2026-12-24"
+      },
+      {
+        "title": "European Commission: Cyber Resilience Act",
+        "url": "https://digital-strategy.ec.europa.eu/en/policies/cyber-resilience-act",
+        "note": "Dates when the duties start, used in the open-source reference, section 12.",
+        "opened": "2026-12-25"
+      }
+    ]
+  },
+  {
+    "topic": "Trade marks: rules and where the fees are",
+    "sources": [
+      {
+        "title": "Regulation (EU) 2017/1001 on the EU trade mark",
+        "url": "https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:32017R1001",
+        "note": "Art. 7 grounds for refusal, Art. 46 opposition, Arts. 52 and 53 duration and renewal, Art. 58 non-use, conversion into national marks.",
+        "opened": "2026-12-25"
+      },
+      {
+        "title": "EUIPO: Before applying",
+        "url": "https://www.euipo.europa.eu/en/trade-marks/before-applying",
+        "note": "Entry point to search, classes and fees.",
+        "opened": "2026-12-25"
+      },
+      {
+        "title": "EUIPO: SME Fund",
+        "url": "https://www.euipo.europa.eu/en/sme-corner/sme-fund",
+        "note": "A yearly call with vouchers and a budget; current terms.",
+        "opened": "2026-12-25"
+      },
+      {
+        "title": "Germany: DPMA, Fees",
+        "url": "https://www.dpma.de/en/service/fees",
+        "note": "Current fees.",
+        "opened": "2026-12-25"
+      },
+      {
+        "title": "Germany: MarkenG section 42",
+        "url": "https://www.gesetze-im-internet.de/markeng/__42.html",
+        "note": "Opposition within three months of publication of the registration.",
+        "opened": "2026-12-25"
+      },
+      {
+        "title": "France: INPI, Tarifs",
+        "url": "https://www.inpi.fr/ressources/propriete-intellectuelle/tarifs-procedures-et-prestations-de-linpi",
+        "note": "Current fees.",
+        "opened": "2026-12-25"
+      },
+      {
+        "title": "Benelux: BOIP, All about trademarks",
+        "url": "https://www.boip.int/en/entrepreneurs/trademarks",
+        "note": "Procedure and registration in the Benelux.",
+        "opened": "2026-12-25"
+      },
+      {
+        "title": "GOV.UK: Register a trade mark, After you apply",
+        "url": "https://www.gov.uk/how-to-register-a-trade-mark/after-you-apply",
+        "note": "Two months of opposition after publication.",
+        "opened": "2026-12-25"
+      },
+      {
+        "title": "Benelux: BOIP, File an opposition",
+        "url": "https://www.boip.int/en/entrepreneurs/trademarks/opposition",
+        "note": "Two months from publication.",
+        "opened": "2026-12-25"
+      },
+      {
+        "title": "Poland: Industrial Property Law, consolidated text",
+        "url": "https://api.sejm.gov.pl/eli/acts/DU/2001/508/text/U/D20010508Lj.pdf",
+        "note": "Art. 152[17]: opposition within three months of the publication of the application.",
+        "opened": "2026-12-25"
+      }
+    ]
+  },
+  {
+    "topic": "Ownership of code: provisions read",
+    "sources": [
+      {
+        "title": "Poland: Copyright and related rights act, consolidated text",
+        "url": "https://api.sejm.gov.pl/eli/acts/DU/1994/83/text/U/D19940083Lj.pdf",
+        "note": "Arts. 12, 41, 53 and 74(3).",
+        "opened": "2026-12-25"
+      },
+      {
+        "title": "UK: Copyright, Designs and Patents Act 1988, section 90",
+        "url": "https://www.legislation.gov.uk/ukpga/1988/48/section/90",
+        "note": "s. 90(3): an assignment must be in writing and signed.",
+        "opened": "2026-12-25"
+      }
+    ]
+  },
+  {
+    "topic": "Transfer template: provisions read",
+    "sources": [
+      {
+        "title": "Polish Copyright Act, consolidated text Dz.U. 2025 poz. 24",
+        "url": "https://api.sejm.gov.pl/eli/acts/DU/2025/24/text/U/D20250024Lj.pdf",
+        "note": "Art. 16, 41, 45, 46, 49, 50, 53, 74, 77: named fields of use, form, adaptations, software.",
+        "opened": "2026-12-25"
+      },
+      {
+        "title": "Polish Civil Code, Dz.U. 2026 poz. 795",
+        "url": "https://api.sejm.gov.pl/eli/acts/DU/2026/795/text/O/D20260795.pdf",
+        "note": "Art. 78 and 78[1]: written form and qualified electronic signature.",
+        "opened": "2026-12-25"
+      },
+      {
+        "title": "German Copyright Act § 29",
+        "url": "https://www.gesetze-im-internet.de/urhg/__29.html",
+        "note": "Copyright cannot be transferred. §§ 31, 31a, 34 and 40 read on the same site.",
+        "opened": "2026-12-25"
+      },
+      {
+        "title": "Copyright, Designs and Patents Act 1988, s. 90",
+        "url": "https://www.legislation.gov.uk/ukpga/1988/48/section/90",
+        "note": "Signed writing. Sections 87 and 91 read on the same site.",
+        "opened": "2026-12-25"
+      },
+      {
+        "title": "Staatsblad 2015, 257",
+        "url": "https://zoek.officielebekendmakingen.nl/stb-2015-257.html",
+        "note": "Dutch author's contract act: deed also for an exclusive licence.",
+        "opened": "2026-12-25"
+      },
+      {
+        "title": "Directive 2009/24/EC",
+        "url": "https://publications.europa.eu/resource/celex/32009L0024",
+        "note": "Art. 4: exclusive rights in a computer program.",
+        "opened": "2026-12-25"
+      }
+    ]
+  },
+  {
+    "topic": "Polish template: provisions read",
+    "sources": [
+      {
+        "title": "Poland: Copyright Act, consolidated text of December 2026",
+        "url": "https://api.sejm.gov.pl/eli/acts/DU/1994/83/text/U/D19940083Lj.pdf",
+        "note": "Arts. 1, 9, 12, 16, 41, 43 to 47[1], 49, 50, 53, 55, 56, 64 to 68, 74, 77",
+        "opened": "2026-12-25"
+      },
+      {
+        "title": "Kodeks cywilny, consolidated text",
+        "url": "https://api.sejm.gov.pl/eli/acts/DU/1964/93/text/U/D19640093Lj.pdf",
+        "note": "Art. 78, 78[1] form; Art. 491 withdrawal when the other side is late",
+        "opened": "2026-12-25"
+      },
+      {
+        "title": "Kodeks spółek handlowych, consolidated text",
+        "url": "https://api.sejm.gov.pl/eli/acts/DU/2000/1037/text/U/D20001037Lj.pdf",
+        "note": "Art. 158 contribution in kind, Art. 210 and 300[67] contracts with board members",
+        "opened": "2026-12-25"
+      },
+      {
+        "title": "Prawo własności przemysłowej, consolidated text",
+        "url": "https://api.sejm.gov.pl/eli/acts/DU/2001/508/text/U/D20010508Lj.pdf",
+        "note": "Arts. 11, 12, 67, 162: inventions, written form, transfer of a trade mark",
+        "opened": "2026-12-25"
+      },
+      {
+        "title": "Database protection act of 27 July 2001",
+        "url": "https://api.sejm.gov.pl/eli/acts/DU/2001/1402/text/U/D20011402Lj.pdf",
+        "note": "Art. 2 and 6: the producer's right",
+        "opened": "2026-12-25"
+      },
+      {
+        "title": "Act on combating unfair competition",
+        "url": "https://api.sejm.gov.pl/eli/acts/DU/1993/211/text/U/D19930211Lj.pdf",
+        "note": "Art. 11: trade secret",
+        "opened": "2026-12-25"
+      }
+    ]
+  }
+]

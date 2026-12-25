@@ -1,0 +1,87 @@
+{
+  "id": "spf-dkim-dmarc",
+  "type": "builder",
+  "title": {
+    "pl": "Przygotuj trzy rekordy",
+    "en": "Prepare the three records"
+  },
+  "intro": {
+    "pl": "Wpisz dane, skopiuj wynik i wklej go tam, gdzie prowadzisz DNS. Przed zapisaniem porównaj go z instrukcją dostawcy poczty.",
+    "en": "Fill in the details, copy the result and paste it wherever you run DNS. Compare it with your email provider's instructions before saving."
+  },
+  "fields": [
+    {
+      "id": "domain",
+      "label": {
+        "pl": "Twoja domena",
+        "en": "Your domain"
+      },
+      "placeholder": {
+        "pl": "twojafirma.com",
+        "en": "yourcompany.com"
+      }
+    },
+    {
+      "id": "senders",
+      "label": {
+        "pl": "Kto wysyła pocztę (wpisy include)",
+        "en": "Who sends your email (include entries)"
+      },
+      "placeholder": {
+        "pl": "include:_spf.google.com include:servers.mcsv.net",
+        "en": "include:_spf.google.com include:servers.mcsv.net"
+      }
+    },
+    {
+      "id": "selector",
+      "label": {
+        "pl": "Selektor DKIM od dostawcy",
+        "en": "DKIM selector from the provider"
+      },
+      "placeholder": {
+        "pl": "google",
+        "en": "google"
+      }
+    },
+    {
+      "id": "key",
+      "label": {
+        "pl": "Wartość klucza DKIM z panelu",
+        "en": "DKIM key value from the panel"
+      },
+      "placeholder": {
+        "pl": "v=DKIM1; k=rsa; p=...",
+        "en": "v=DKIM1; k=rsa; p=..."
+      }
+    },
+    {
+      "id": "reports",
+      "label": {
+        "pl": "Adres na raporty DMARC",
+        "en": "Address for DMARC reports"
+      },
+      "placeholder": {
+        "pl": "dmarc@twojafirma.com",
+        "en": "dmarc@yourcompany.com"
+      }
+    }
+  ],
+  "template": {
+    "pl": "Rekordy DNS dla [[domain]]\n\n1. SPF (tylko jeden taki rekord w domenie)\nTyp: TXT\nNazwa: @\nWartość: v=spf1 [[senders]] ~all\n\n2. DKIM (włącz podpisywanie w panelu poczty, gdy rekord już działa)\nTyp: TXT\nNazwa: [[selector]]._domainkey\nWartość: [[key]]\n\n3. DMARC (dodaj 48 godzin po SPF i DKIM)\nTyp: TXT\nNazwa: _dmarc\nWartość: v=DMARC1; p=none; rua=mailto:[[reports]]\n\nDo zrobienia za miesiąc: przejrzeć raporty i zmienić p=none na p=quarantine.",
+    "en": "DNS records for [[domain]]\n\n1. SPF (only one such record per domain)\nType: TXT\nName: @\nValue: v=spf1 [[senders]] ~all\n\n2. DKIM (turn on signing in the email panel once the record works)\nType: TXT\nName: [[selector]]._domainkey\nValue: [[key]]\n\n3. DMARC (add 48 hours after SPF and DKIM)\nType: TXT\nName: _dmarc\nValue: v=DMARC1; p=none; rua=mailto:[[reports]]\n\nTo do in a month: go through the reports and change p=none to p=quarantine."
+  },
+  "article": {
+    "title": {
+      "pl": "SPF, DKIM i DMARC bez żargonu",
+      "en": "SPF, DKIM and DMARC without jargon"
+    },
+    "url": {
+      "en": "https://japonics.io/startups/cookbook/spf-dkim-dmarc",
+      "pl": "https://japonics.io/startupy/cookbook/spf-dkim-dmarc"
+    },
+    "chapter": "website",
+    "checkedOn": "2026-12-22",
+    "validUntil": "2027-06-20",
+    "review": null
+  }
+}

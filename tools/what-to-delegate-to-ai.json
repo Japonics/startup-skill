@@ -1,0 +1,162 @@
+{
+  "id": "what-to-delegate-to-ai",
+  "type": "decision",
+  "title": {
+    "pl": "Czy oddać to zadanie AI",
+    "en": "Should AI do this task"
+  },
+  "intro": {
+    "pl": "Pomyśl o jednym konkretnym zadaniu, na przykład o odpowiedzi na reklamację.",
+    "en": "Think of one specific task, for example replying to a complaint."
+  },
+  "questions": [
+    {
+      "id": "cost",
+      "text": {
+        "pl": "Co się stanie, jeśli wynik będzie błędny?",
+        "en": "What happens if the result is wrong?"
+      },
+      "answers": [
+        {
+          "text": {
+            "pl": "Poprawię i nikt nie zauważy",
+            "en": "I fix it and nobody notices"
+          },
+          "next": "check"
+        },
+        {
+          "text": {
+            "pl": "Zobaczy to klient",
+            "en": "A customer sees it"
+          },
+          "next": "check"
+        },
+        {
+          "text": {
+            "pl": "Pieniądze, zdrowie, prawo lub czyjaś praca",
+            "en": "Money, health, the law or someone's job is affected"
+          },
+          "next": "expert"
+        }
+      ]
+    },
+    {
+      "id": "check",
+      "text": {
+        "pl": "Czy sprawdzisz wynik szybciej, niż zrobisz to samodzielnie?",
+        "en": "Can you check the result faster than doing the task yourself?"
+      },
+      "answers": [
+        {
+          "text": {
+            "pl": "Tak",
+            "en": "Yes"
+          },
+          "next": "repeat"
+        },
+        {
+          "text": {
+            "pl": "Nie wiem, jak go sprawdzić",
+            "en": "I do not know how to check it"
+          },
+          "next": "learn"
+        }
+      ]
+    },
+    {
+      "id": "repeat",
+      "text": {
+        "pl": "Jak często to robisz?",
+        "en": "How often do you do it?"
+      },
+      "answers": [
+        {
+          "text": {
+            "pl": "Co tydzień lub częściej",
+            "en": "Every week or more often"
+          },
+          "next": "skill"
+        },
+        {
+          "text": {
+            "pl": "Od czasu do czasu",
+            "en": "Now and then"
+          },
+          "next": "draft"
+        }
+      ]
+    }
+  ],
+  "results": [
+    {
+      "id": "skill",
+      "title": {
+        "pl": "Oddaj AI i zapisz sposób",
+        "en": "Hand it over and write down the method"
+      },
+      "body": {
+        "pl": "Powtarzalne i łatwe do sprawdzenia. Opisz zadanie raz, żeby nie tłumaczyć go co tydzień od nowa. Wysyłkę i publikację zatwierdzaj samodzielnie.",
+        "en": "Repetitive and easy to check. Describe the task once so you do not explain it again every week. Approve sending and publishing yourself."
+      },
+      "articles": [
+        "agents-and-skills"
+      ]
+    },
+    {
+      "id": "draft",
+      "title": {
+        "pl": "Zleć szkic, dokończ samodzielnie",
+        "en": "Ask for a draft, finish it yourself"
+      },
+      "body": {
+        "pl": "Niech AI przygotuje pierwszą wersję lub kilka wariantów. Ty wybierasz, poprawiasz i bierzesz odpowiedzialność.",
+        "en": "Let AI prepare a first version or a few options. You choose, correct and take responsibility."
+      },
+      "articles": [
+        "checking-ai-answers"
+      ]
+    },
+    {
+      "id": "learn",
+      "title": {
+        "pl": "Najpierw naucz się oceniać wynik",
+        "en": "First learn to judge the result"
+      },
+      "body": {
+        "pl": "Poproś AI o wyjaśnienie i listę pytań, a odpowiedzi sprawdź u źródła. Nie używaj wyniku, którego nie potrafisz ocenić.",
+        "en": "Ask AI for an explanation and a list of questions, then check the answers at the source. Do not use a result you cannot judge."
+      },
+      "articles": [
+        "checking-ai-answers"
+      ]
+    },
+    {
+      "id": "expert",
+      "title": {
+        "pl": "Decyduje człowiek",
+        "en": "A person decides"
+      },
+      "body": {
+        "pl": "AI może zebrać dokumenty i przygotować pytania. Decyzję podejmuje osoba, która zna temat i za nią odpowiada.",
+        "en": "AI can gather documents and prepare questions. The decision is made by a person who knows the subject and answers for it."
+      },
+      "articles": [
+        "regulated-industries"
+      ]
+    }
+  ],
+  "article": {
+    "title": {
+      "pl": "Co zlecić AI, a czego nie",
+      "en": "What to delegate to AI and what to keep"
+    },
+    "url": {
+      "en": "https://japonics.io/startups/cookbook/what-to-delegate-to-ai",
+      "pl": "https://japonics.io/startupy/cookbook/co-zlecic-ai"
+    },
+    "chapter": "ai",
+    "checkedOn": "2026-12-22",
+    "validUntil": "2027-12-22",
+    "review": null
+  }
+}

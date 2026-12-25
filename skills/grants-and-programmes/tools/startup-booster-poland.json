@@ -1,0 +1,110 @@
+{
+  "id": "startup-booster-poland",
+  "type": "builder",
+  "title": {
+    "pl": "Napisz do operatora",
+    "en": "Write to an operator"
+  },
+  "intro": {
+    "pl": "Jeden mail oszczędza tydzień pracy nad zgłoszeniem do zamkniętego naboru.",
+    "en": "One email saves a week of work on an application to a closed call."
+  },
+  "fields": [
+    {
+      "id": "operator",
+      "label": {
+        "pl": "Nazwa akceleratora",
+        "en": "Accelerator name"
+      },
+      "placeholder": {
+        "pl": "StartSmart CEE",
+        "en": "StartSmart CEE"
+      }
+    },
+    {
+      "id": "company",
+      "label": {
+        "pl": "Nazwa firmy",
+        "en": "Company name"
+      },
+      "placeholder": {
+        "pl": "Paletometr (przykład)",
+        "en": "Paletometr (example)"
+      }
+    },
+    {
+      "id": "product",
+      "label": {
+        "pl": "Produkt w jednym zdaniu",
+        "en": "Product in one sentence"
+      },
+      "placeholder": {
+        "pl": "aplikacja, która liczy palety w magazynie ze zdjęcia",
+        "en": "an app that counts pallets in a warehouse from a photo"
+      }
+    },
+    {
+      "id": "since",
+      "label": {
+        "pl": "Data rejestracji spółki",
+        "en": "Company registration date"
+      },
+      "placeholder": {
+        "pl": "marzec 2025",
+        "en": "March 2025"
+      }
+    },
+    {
+      "id": "stage",
+      "label": {
+        "pl": "Etap: wersja, klienci, przychód",
+        "en": "Stage: version, customers, revenue"
+      },
+      "placeholder": {
+        "pl": "działa u dwóch klientów, 6 tys. zł przychodu miesięcznie",
+        "en": "live with two customers, PLN 6k monthly revenue"
+      }
+    },
+    {
+      "id": "aid",
+      "label": {
+        "pl": "Otrzymana pomoc de minimis",
+        "en": "De minimis aid received so far"
+      },
+      "placeholder": {
+        "pl": "około 15 tys. EUR",
+        "en": "about EUR 15k"
+      }
+    },
+    {
+      "id": "goal",
+      "label": {
+        "pl": "Czego chcesz od programu",
+        "en": "What you want from the programme"
+      },
+      "placeholder": {
+        "pl": "pilotaż w dużej firmie logistycznej w Niemczech",
+        "en": "a pilot with a large logistics company in Germany"
+      },
+      "multiline": true
+    }
+  ],
+  "template": {
+    "pl": "Dzień dobry,\n\nprowadzimy [[company]]: [[product]]. Spółka działa od: [[since]]. Etap: [[stage]].\n\nChcemy zgłosić się do programu prowadzonego przez [[operator]]. Nasz cel: [[goal]].\n\nProsimy o odpowiedź na kilka pytań:\n1. Kiedy rusza najbliższy nabór i czy nasza firma spełnia warunki?\n2. Ile wynosi grant, a ile warte są usługi?\n3. Czy obejmujecie udziały lub pobieracie opłaty?\n4. Jaka kwota zostanie zaliczona do pomocy de minimis? Dotąd mamy: [[aid]].\n5. Czy możemy porozmawiać z firmą z poprzedniej edycji?\n\nDziękujemy i pozdrawiamy",
+    "en": "Hello,\n\nwe run [[company]]: [[product]]. The company has existed since [[since]]. Stage: [[stage]].\n\nWe would like to apply to the programme run by [[operator]]. Our goal: [[goal]].\n\nPlease answer a few questions:\n1. When does the next call open, and does our company qualify?\n2. How much is the grant and how much are the services worth?\n3. Do you take equity or charge fees?\n4. What amount will count as de minimis aid? So far we have: [[aid]].\n5. May we talk to a company from the previous edition?\n\nThank you and best regards"
+  },
+  "article": {
+    "title": {
+      "pl": "Polska: Startup Booster Poland",
+      "en": "Poland: Startup Booster Poland"
+    },
+    "url": {
+      "en": "https://japonics.io/startups/cookbook/startup-booster-poland",
+      "pl": "https://japonics.io/startupy/cookbook/startup-booster-poland"
+    },
+    "chapter": "programmes",
+    "checkedOn": "2026-12-22",
+    "validUntil": "2027-01-06",
+    "review": null
+  }
+}

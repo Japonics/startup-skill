@@ -1,0 +1,118 @@
+[
+  {
+    "topic": "EU law: consent and marketing email",
+    "sources": [
+      {
+        "title": "Regulation (EU) 2016/679 (GDPR), official text",
+        "url": "https://eur-lex.europa.eu/eli/reg/2016/679/oj/eng",
+        "note": "Art. 4(11) definition of consent; Art. 5(1)(b), (c), (e) and 5(2); Art. 6(1)(a), (b), (c), (f); Art. 7(1) to (4); Art. 8(1); recitals 32 (no pre-ticked boxes), 42 (demonstrating consent, knowing the controller), 43 (separate consent for separate operations). Read to Art. 9; later articles named in the skill (12, 13, 17, 28, 30) are cited from the same act without having been re-read on that day.",
+        "opened": "2026-12-24"
+      },
+      {
+        "title": "Directive 2002/58/EC (ePrivacy), consolidated 19 December 2009",
+        "url": "https://eur-lex.europa.eu/eli/dir/2002/58/2009-12-19/eng",
+        "note": "Art. 13(1) prior consent for marketing email; 13(2) the existing-customer exception and its conditions; 13(4) sender identity and a valid address to stop; 13(5) legal persons left to member states.",
+        "opened": "2026-12-24"
+      },
+      {
+        "title": "EDPB: Guidelines 05/2020 on consent under Regulation 2016/679 (4 May 2020)",
+        "url": "https://www.edpb.europa.eu/system/files/documents/files/file1/edpb_guidelines_202005_consent_en.pdf",
+        "note": "Paras 42 to 44 (granularity), 64 (minimum information), 98 (two-stage verification), 104 to 108 (burden of proof, what to record, no excessive data, how long proof is kept), 110 to 111 (no fixed duration, refresh at intervals), 113 (withdrawal as easy as giving). The basis of the consent record and the retention pattern.",
+        "opened": "2026-12-24"
+      }
+    ]
+  },
+  {
+    "topic": "National rules on marketing email",
+    "sources": [
+      {
+        "title": "Poland: Prawo komunikacji elektronicznej, Art. 398",
+        "url": "https://api.sejm.gov.pl/eli/acts/DU/2024/1221/text.html/dzial%3DVII/rozdzial%3D5/art%3D398",
+        "note": "Ust. 1 ban without prior consent, ust. 2 consent by providing one's address for that purpose, ust. 3 no cost to the recipient, ust. 4 act of unfair competition. The text addresses 'abonent lub użytkownik końcowy' without limiting it to consumers.",
+        "opened": "2026-12-24"
+      },
+      {
+        "title": "Germany: Gesetz gegen den unlauteren Wettbewerb, § 7",
+        "url": "https://www.gesetze-im-internet.de/uwg_2004/__7.html",
+        "note": "§ 7(2) no. 2: email advertising without prior express consent, for all recipients; § 7(3): the four conditions of the customer exception.",
+        "opened": "2026-12-24"
+      },
+      {
+        "title": "Germany: Bundesgerichtshof, judgment of 10 February 2011, I ZR 164/09 (Double-opt-in-Verfahren), text in WIPO Lex",
+        "url": "https://www.wipo.int/wipolex/en/text/597213",
+        "note": "The advertiser must document each consent; confirmation through a link supports the assumption that the request came from that address; it does not prove consent to phone calls. Why the skill builds double opt-in and collects no phone number.",
+        "opened": "2026-12-24"
+      },
+      {
+        "title": "France, CNIL: La prospection commerciale par courrier électronique",
+        "url": "https://www.cnil.fr/fr/la-prospection-commerciale-par-courrier-electronique",
+        "note": "Prior consent for individuals by a positive act; the customer exception does not apply where no sale took place, even with an account; information and opt-out for professionals when the message relates to their job; generic company addresses; sender identity and simple refusal in each message; Art. L34-5 CPCE.",
+        "opened": "2026-12-24"
+      },
+      {
+        "title": "France, CNIL: Questions-réponses sur les référentiels relatifs à la gestion des activités commerciales",
+        "url": "https://www.cnil.fr/fr/questions-reponses-sur-les-referentiels-relatifs-la-gestion-des-activites-commerciales-et-des",
+        "note": "Prospects' data: three years from collection or from the prospect's last contact, then ask again; the référentiel is not binding but departures must be justified. A reference point for retention.",
+        "opened": "2026-12-24"
+      },
+      {
+        "title": "Netherlands, ACM: Regels voor verzenders van e-mailberichten",
+        "url": "https://www.acm.nl/nl/onderwerpen/telecommunicatie/internet/regels-voor-verzenders-van-e-mailberichten/",
+        "note": "Prior consent as a deliberate choice, proof of consent and the period named for it, sender identity, quick and free unsubscribing, the existing-customer exception, the strict conditions for tell-a-friend, who is responsible. The statute (Telecommunicatiewet Art. 11.7) is linked from the page; its text did not load.",
+        "opened": "2026-12-24"
+      },
+      {
+        "title": "United Kingdom: Privacy and Electronic Communications (EC Directive) Regulations 2003, regulation 22",
+        "url": "https://www.legislation.gov.uk/uksi/2003/2426/regulation/22",
+        "note": "Scope (individual subscribers), consent, the soft opt-in conditions (sale or negotiations for a sale), the amendment of 5 February 2026 by the Data (Use and Access) Act 2025.",
+        "opened": "2026-12-24"
+      }
+    ]
+  },
+  {
+    "topic": "Method: what a waitlist is for",
+    "sources": [
+      {
+        "title": "Buffer: Idea to Paying Customers in 7 Weeks (Joel Gascoigne, 16 February 2011)",
+        "url": "https://buffer.com/resources/idea-to-paying-customers-in-7-weeks-how-we-did-it/",
+        "note": "The two-page test, the pricing page added between, talking to sign-ups by email, first paying customer four days after launch. One founder's own account.",
+        "opened": "2026-12-24"
+      },
+      {
+        "title": "Y Combinator blog: Startup School Week 4 Recap, Kat Mañalac and Gustaf Alströmer (25 September 2019)",
+        "url": "https://ycombinator.com/blog/startup-school-week-4-recap-kat-manalac-and-gustaf-alstromer",
+        "note": "The request-access launch as one of many launches, her examples of viral queues and their limits, building an update list by asking each person. The skill sets these against European consent rules.",
+        "opened": "2026-12-24"
+      },
+      {
+        "title": "Y Combinator blog: Startup School Week 1 Recap, Kevin Hale and Eric Migicovsky (4 September 2019)",
+        "url": "https://www.ycombinator.com/blog/startup-school-week-1-recap-kevin-hale-and-eric-migicovsky/",
+        "note": "Eric Migicovsky on talking to users: three mistakes, five questions about the past, the three numbers for choosing a first customer. Used for the form's one question and the first 20 conversations.",
+        "opened": "2026-12-24"
+      },
+      {
+        "title": "Paul Graham: Do Things that Don't Scale (July 2013)",
+        "url": "https://paulgraham.com/ds.html",
+        "note": "First users are recruited and looked after by hand; a big launch rarely decides anything. Why every person on the list gets a personal email.",
+        "opened": "2026-12-24"
+      }
+    ]
+  },
+  {
+    "topic": "Mechanics",
+    "sources": [
+      {
+        "title": "RFC 8058: Signaling One-Click Functionality for List Email Headers",
+        "url": "https://www.rfc-editor.org/rfc/rfc8058.html",
+        "note": "The two headers, POST with no cookies or login, an opaque token; the reason a GET must not unsubscribe (mail software fetches links). The same reasoning is applied to the confirmation link.",
+        "opened": "2026-12-24"
+      },
+      {
+        "title": "Cloudflare: Turnstile documentation",
+        "url": "https://developers.cloudflare.com/turnstile/",
+        "note": "Read as an example of a challenge that describes itself as working without a visual captcha; the page did not settle what it stores on the device, which is why the skill tells the founder to read a provider's terms and does not recommend one.",
+        "opened": "2026-12-24"
+      }
+    ]
+  }
+]

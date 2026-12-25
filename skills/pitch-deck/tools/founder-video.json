@@ -1,0 +1,87 @@
+{
+  "id": "founder-video",
+  "type": "builder",
+  "title": {
+    "pl": "Punkty do nagrania",
+    "en": "Talking points for the recording"
+  },
+  "intro": {
+    "pl": "Wpisz hasła. Zdania ułożysz na głos, przed kamerą.",
+    "en": "Enter keywords. You will form the sentences out loud, on camera."
+  },
+  "fields": [
+    {
+      "id": "who",
+      "label": {
+        "pl": "Kto mówi i za co odpowiada",
+        "en": "Who speaks and what they are responsible for"
+      },
+      "placeholder": {
+        "pl": "Ines: sprzedaż. Jonas: produkt",
+        "en": "Ines: sales. Jonas: product"
+      }
+    },
+    {
+      "id": "what",
+      "label": {
+        "pl": "Co budujecie, słowami klienta",
+        "en": "What you are building, in the customer's words"
+      },
+      "placeholder": {
+        "pl": "Wypełniamy luki w grafiku gabinetów",
+        "en": "We fill gaps in clinic schedules"
+      }
+    },
+    {
+      "id": "why",
+      "label": {
+        "pl": "Dlaczego akurat ten problem",
+        "en": "Why this problem"
+      },
+      "placeholder": {
+        "pl": "Ines przez 5 lat dzwoniła do pacjentów",
+        "en": "Ines spent 5 years phoning patients"
+      }
+    },
+    {
+      "id": "proof",
+      "label": {
+        "pl": "Jeden dowód, że to działa",
+        "en": "One proof that it works"
+      },
+      "placeholder": {
+        "pl": "4 gabinety płacą, 38 odzyskanych wizyt w listopadzie",
+        "en": "4 clinics pay, 38 visits recovered in November"
+      }
+    },
+    {
+      "id": "extra",
+      "label": {
+        "pl": "Coś o Was, co warto wiedzieć",
+        "en": "Something worth knowing about you"
+      },
+      "placeholder": {
+        "pl": "Znamy się 9 lat, to nasz drugi wspólny projekt",
+        "en": "We have known each other 9 years, this is our second project"
+      }
+    }
+  ],
+  "template": {
+    "pl": "PUNKTY DO WIDEO, 60 SEKUND\n\n0:00 do 0:10  Kim jesteśmy\n[[who]]\n\n0:10 do 0:25  Co budujemy\n[[what]]\n\n0:25 do 0:40  Dlaczego my i dlaczego to\n[[why]]\n\n0:40 do 0:50  Dowód\n[[proof]]\n\n0:50 do 1:00  Na koniec\n[[extra]]\n\nPrzed nagraniem: telefon na wysokości oczu, okno za telefonem, cichy pokój.\nPo nagraniu: puść film osobie spoza branży i zapytaj, co robi firma.",
+    "en": "VIDEO TALKING POINTS, 60 SECONDS\n\n0:00 to 0:10  Who we are\n[[who]]\n\n0:10 to 0:25  What we are building\n[[what]]\n\n0:25 to 0:40  Why us and why this\n[[why]]\n\n0:40 to 0:50  Proof\n[[proof]]\n\n0:50 to 1:00  To close\n[[extra]]\n\nBefore recording: phone at eye level, window behind the phone, quiet room.\nAfter recording: play it to someone outside your field and ask what the company does."
+  },
+  "article": {
+    "title": {
+      "pl": "Minutowe wideo founderów",
+      "en": "The one-minute founder video"
+    },
+    "url": {
+      "en": "https://japonics.io/startups/cookbook/founder-video",
+      "pl": "https://japonics.io/startupy/cookbook/minutowe-wideo-founderow"
+    },
+    "chapter": "funding",
+    "checkedOn": "2026-12-22",
+    "validUntil": "2027-12-20",
+    "review": null
+  }
+}

@@ -1,0 +1,199 @@
+<!doctype html>
+<html lang="pl">
+<head>
+<meta charset="utf-8">
+<meta name="review" content="both">
+<title>Umowa przeniesienia autorskich praw majątkowych</title>
+</head>
+<body>
+<h1>Umowa przeniesienia autorskich praw majątkowych i praw do oprogramowania</h1>
+<p class="meta">Data zawarcia: {{date|data ostatniego podpisu, nigdy wcześniejsza}}</p>
+
+<aside class="note">Jedna umowa dla każdego twórcy. Bez formy pisemnej umowa jest nieważna (art. 53 prawa autorskiego), a nieważna wygląda dokładnie tak samo jak ważna, dopóki ktoś jej nie sprawdzi. Nie antydatuj: umowa podpisana dziś, która obejmuje wcześniejszą pracę, jest uczciwym rozwiązaniem. Prawnik sprawdza całość, a księgowość lub doradca podatkowy podatek od wynagrodzenia i ewentualnego aportu, zanim ktokolwiek podpisze.</aside>
+<aside class="note">Pracownik na umowie o pracę to inny przypadek. Prawa do programu, który stworzył w ramach obowiązków, przysługują pracodawcy, o ile umowa nie stanowi inaczej (art. 74 ust. 3). Do innych utworów, na przykład grafik i tekstów, pracodawca nabywa prawa z chwilą ich przyjęcia i w granicach celu umowy o pracę (art. 12). Ta umowa jest dla założycieli i współpracowników bez umowy o pracę oraz dla utworów, które powstały poza obowiązkami pracownika.</aside>
+
+<table>
+<thead><tr><th>Strona</th><th>Nazwa i numer</th><th>Adres</th><th>Podpisuje</th></tr></thead>
+<tbody>
+<tr><td><strong>Spółka</strong></td><td>{{ours.name|pełna nazwa spółki}}, {{ours.register|KRS, NIP}}</td><td>{{ours.address|adres siedziby}}</td><td>{{ours.signatory|imię, nazwisko i funkcja; nigdy sam Twórca}}</td></tr>
+<tr><td><strong>Twórca</strong></td><td>{{theirs.name|imię i nazwisko osoby, która stworzyła utwory}}, {{theirs.register|PESEL albo data urodzenia; przy działalności także NIP}}</td><td>{{theirs.address|adres}}</td><td>{{theirs.signatory|Twórca osobiście}}</td></tr>
+</tbody>
+</table>
+
+<section class="clause" id="background">
+<h2>Tło umowy</h2>
+<p data-if="author_role=founder" data-label="kim jest twórca: founder (założyciel) albo contractor (współpracownik)">Twórca jest założycielem Spółki. Pracuje nad przedsięwzięciem: {{project|nazwa produktu i jedno zdanie o tym, co robi}} (<strong>Projekt</strong>). Pracował nad nim także przed wpisem Spółki do rejestru, który nastąpił dnia {{company_registered|data}}.</p>
+<p data-if="author_role=contractor">Twórca pracował lub pracuje nad przedsięwzięciem: {{project|nazwa produktu i jedno zdanie o tym, co robi}} (<strong>Projekt</strong>), jako niezależny współpracownik. Podstawa współpracy: {{service_contract|tytuł i data umowy albo: brak odrębnej umowy}}.</p>
+<p data-if="board_member" data-label="twórca jest członkiem zarządu spółki">Twórca jest członkiem zarządu Spółki. Spółkę reprezentuje przy tej umowie {{proxy|imię i nazwisko}}, na podstawie uchwały o powołaniu pełnomocnika z dnia {{proxy_date|data uchwały wspólników}}. Uchwała jest dołączona do umowy.</p>
+<p>Strony chcą, aby wszystkie prawa do tego, co Twórca tworzy dla Projektu, należały do Spółki. Posiadanie udziałów, otrzymanie zapłaty ani dostęp Spółki do repozytorium nie przenoszą tych praw. Przenosi je dopiero ta umowa.</p>
+<aside class="note">W umowie z członkiem zarządu sp. z o.o. spółkę reprezentuje rada nadzorcza albo pełnomocnik powołany uchwałą zgromadzenia wspólników (art. 210 § 1 KSH). W prostej spółce akcyjnej podobnie: pełnomocnik powołany uchwałą akcjonariuszy albo rada nadzorcza (art. 300[67] KSH). Podpis kolegi z zarządu nie wystarcza. Jeżeli Twórca jest jedynym wspólnikiem i jedynym członkiem zarządu, potrzebny jest akt notarialny (art. 210 § 2 KSH). Jeżeli spółkę reprezentuje rada nadzorcza, zmień ten punkt w kopii wzoru.</aside>
+</section>
+
+<section class="clause" id="works">
+<h2>Utwory</h2>
+<p data-if="past_works" data-label="umowa obejmuje istniejące prace"><strong>Istniejące Utwory</strong> to wszystko, co Twórca stworzył dla Projektu do chwili oznaczonej jako: {{cutoff|data i ostatni commit}}, przed powstaniem Spółki i po nim. Wymienia je załącznik nr <a data-ref="existing"></a>.</p>
+<p data-if="future_works" data-label="umowa obejmuje prace, które dopiero powstaną w tym projekcie"><strong>Nowe Utwory</strong> to utwory, które Twórca stworzy dla Projektu później, w następującym zakresie: {{future_scope|zadania lub moduły opisane tak, by obca osoba umiała powiedzieć, co do nich należy}}. Okres powstawania Nowych Utworów kończy się {{future_until|na przykład: 31 grudnia 2027 roku albo z dniem zakończenia współpracy}}.</p>
+<p>Wszystkie prace objęte tym punktem to <strong>Utwory</strong>. Należą do nich w szczególności kod źródłowy i wynikowy, dokumentacja, projekty interfejsu i grafiki, teksty, modele danych i bazy danych, testy, pliki konfiguracyjne oraz wersje robocze i niedokończone.</p>
+<p data-if="future_works">Twórca umieszcza Nowe Utwory w repozytorium: {{repository|adres repozytorium spółki}}. Co najmniej raz na {{record_period|na przykład miesiąc albo kwartał}} strony podpisują listę Nowych Utworów, które powstały w tym czasie, w formie wymaganej dla tej umowy. Lista zawiera oświadczenie Twórcy, że przenosi na Spółkę prawa do wymienionych Utworów na warunkach tej umowy.</p>
+<aside class="note">Umowa o "wszystkie przyszłe utwory" albo "wszystkie przyszłe programy" tego samego twórcy jest w tej części nieważna (art. 41 ust. 3 prawa autorskiego). Dlatego nowe prace są zawężone do jednego projektu i opisanego zakresu. Podpisywana lista jest zabezpieczeniem: nawet gdyby sąd uznał opis za zbyt szeroki, każda lista przenosi prawa do utworów, które już istnieją. Nie pomijaj jej.</aside>
+</section>
+
+<section class="clause" id="grant">
+<h2>Przeniesienie praw</h2>
+<p>Twórca przenosi na Spółkę całość autorskich praw majątkowych do Utworów, bez ograniczeń co do czasu i terytorium, na wszystkich polach eksploatacji wymienionych w załączniku nr <a data-ref="uses"></a>.</p>
+<p>Twórca przenosi na Spółkę wyłączne prawo zezwalania na wykonywanie zależnego prawa autorskiego, to jest na rozporządzanie opracowaniami Utworów i korzystanie z nich. Spółka może sama opracowywać Utwory i zlecać to innym.</p>
+<p>Twórca zgadza się na wprowadzanie przez Spółkę zmian w Utworach, na łączenie ich z innymi materiałami oraz na korzystanie z ich części.</p>
+<p>Jeżeli Utwory obejmują bazy danych, Twórca przenosi na Spółkę także prawa producenta bazy danych, w tym prawo pobierania danych i wtórnego ich wykorzystania, w całości i w istotnej części, o ile mu przysługują.</p>
+<p>Spółka może przenosić nabyte prawa na inne osoby i udzielać licencji, także przy sprzedaży przedsiębiorstwa. Spółka nie ma obowiązku rozpowszechniania Utworów.</p>
+<p>Z chwilą przejścia praw do Utworu na Spółkę przechodzi własność przekazanych jej nośników, na których Utwór utrwalono.</p>
+<aside class="note">Umowa obejmuje tylko pola eksploatacji wyraźnie w niej wymienione (art. 41 ust. 2) i tylko te, które są znane w dniu jej zawarcia (art. 41 ust. 4). Bez osobnego postanowienia Twórca zachowuje prawo zezwalania na opracowania, mimo że przeniósł całość praw (art. 46). Następca prawny nie może zmieniać utworu bez zgody twórcy (art. 49 ust. 2). Ten ostatni przepis nie dotyczy programów (art. 77), ale dotyczy grafik i tekstów. Jeżeli w umowie nie ma wyraźnego przeniesienia, przyjmuje się, że Twórca udzielił tylko licencji (art. 65). Prawa do baz danych: ustawa z 27 lipca 2001 r. o ochronie baz danych, art. 6.</aside>
+</section>
+
+<section class="clause" id="passing">
+<h2>Chwila przejścia praw</h2>
+<p data-if="past_works &amp; passing=signature" data-label="kiedy przechodzą prawa: signature (podpis i powstanie utworu) albo payment (zapłata)">Prawa do Istniejących Utworów przechodzą na Spółkę z chwilą podpisania umowy przez obie strony.</p>
+<p data-if="future_works &amp; passing=signature">Prawa do Nowego Utworu przechodzą na Spółkę z chwilą jego ustalenia, także w postaci nieukończonej, bez potrzeby składania dalszych oświadczeń. Lista z pkt <a data-ref="works"></a> potwierdza przejście praw, a jeżeli wcześniej nie nastąpiło, powoduje je z chwilą jej podpisania.</p>
+<p data-if="passing=payment">Prawa do Utworu przechodzą na Spółkę z chwilą zapłaty należnego za niego wynagrodzenia, bez potrzeby składania dalszych oświadczeń.</p>
+<p data-if="passing=payment">Do chwili zapłaty Twórca udziela Spółce niewyłącznej licencji na korzystanie z Utworu w jej działalności, na polach eksploatacji z załącznika nr <a data-ref="uses"></a>, bez ograniczeń terytorialnych, z prawem udzielania dalszych licencji klientom i dostawcom. Wynagrodzenie obejmuje tę licencję. Twórca może ją wypowiedzieć tylko wtedy, gdy Spółka nie zapłaci w ciągu {{withdraw_after|liczba}} dni od pisemnego wezwania.</p>
+<aside class="note">Inwestor i kupujący wolą przejście praw z chwilą powstania utworu. Przejście po zapłacie jest częste i uczciwe wobec współpracownika, ale wtedy spółka musi umieć udowodnić każdy przelew. Bez wyraźnego postanowienia prawo wyłącznego korzystania przechodzi dopiero z chwilą przyjęcia utworu (art. 64). Jeżeli przeniesienie jest nieodpłatne, wybierz przejście z chwilą podpisu: zapłaty nie będzie, więc prawa nigdy by nie przeszły.</aside>
+</section>
+
+<section class="clause" id="fee">
+<h2>Wynagrodzenie</h2>
+<p data-if="fee_kind=separate" data-label="wynagrodzenie za prawa: separate (osobna kwota), included (w innej umowie), contribution (udziały lub akcje), none (nieodpłatnie)">Za przeniesienie praw i udzielenie zgód z tej umowy Spółka płaci Twórcy {{fee_amount|kwota brutto i waluta; przy fakturze: netto plus VAT}}, w terminie do dnia {{fee_date|data}}.</p>
+<p data-if="fee_kind=included">Wynagrodzenie za przeniesienie praw i udzielenie zgód z tej umowy mieści się w wynagrodzeniu z umowy: {{service_contract|tytuł i data umowy}}.</p>
+<p data-if="fee_kind=contribution">Wynagrodzeniem Twórcy za przeniesienie praw i udzielenie zgód z tej umowy jest: {{contribution|na przykład udziały objęte za wkład niepieniężny, z oznaczeniem uchwały lub umowy spółki}}.</p>
+<p data-if="fee_kind=none">Twórca przenosi prawa i udziela zgód z tej umowy nieodpłatnie.</p>
+<p data-if="fee_kind!=none">Wynagrodzenie obejmuje wszystkie Utwory i wszystkie pola eksploatacji. Twórcy nie przysługuje odrębne wynagrodzenie za korzystanie na każdym polu, za prawa zależne ani za nośniki.</p>
+<p>Umowa nie wyłącza uprawnień, których Twórca nie może się zrzec. Jeżeli do Utworu innego niż program komputerowy stosuje się art. 47[1] prawa autorskiego, Spółka przekazuje Twórcy wymagane informacje o przychodach raz w roku, na jego adres.</p>
+<aside class="note">Jeżeli umowa nie mówi, że przeniesienie jest nieodpłatne, twórcy należy się wynagrodzenie (art. 43 ust. 1). Bez wyraźnego postanowienia należy się ono osobno za każde pole (art. 45). Dla utworów innych niż programy wynagrodzenie ma być godziwe (art. 43 ust. 2), a przy rażącej dysproporcji sąd może je podwyższyć (art. 44). Tych dwóch przepisów i art. 47[1] nie stosuje się do programów (art. 77). Pytania do doradcy podatkowego: podatek i koszty przy wynagrodzeniu autorskim, skutki przeniesienia nieodpłatnego, VAT i aport.</aside>
+<aside class="note">Aport: przedmiot wkładu niepieniężnego, wspólnika oraz liczbę i wartość udziałów trzeba opisać w umowie spółki (art. 158 § 1 KSH). W sp. z o.o. założonej na wzorcu w S24 kapitał na start pokrywa się tylko pieniędzmi (art. 158 § 1[1] KSH). Zwykła sprzedaż praw za kwotę jest prostsza niż aport.</aside>
+</section>
+
+<section class="clause" id="moral">
+<h2>Autorskie prawa osobiste</h2>
+<p>Autorskie prawa osobiste pozostają przy Twórcy. Twórca zobowiązuje się nie wykonywać ich wobec Spółki, jej następców prawnych i licencjobiorców w sposób, który utrudnia korzystanie z Utworów zgodnie z tą umową.</p>
+<p>W granicach, na które pozwala prawo, Twórca zgadza się w szczególności, aby Spółka decydowała o pierwszym udostępnieniu Utworu, udostępniała go bez podania nazwiska Twórcy i wprowadzała w nim zmiany bez nadzoru autorskiego. Twórca upoważnia Spółkę do wykonywania tych praw w jego imieniu.</p>
+<p data-if="credit" data-label="publicznie podajemy autora">Spółka podaje autorstwo Twórcy w następujący sposób: {{credit_text|treść i miejsce}}, dopóki korzysta z Utworu w rozpoznawalnej postaci. Pominięcie poprawia niezwłocznie po zgłoszeniu.</p>
+<aside class="note">Praw osobistych nie można się zrzec ani ich sprzedać (art. 16 prawa autorskiego), więc zdanie "Twórca zrzeka się praw osobistych" nic nie daje. Przy programach zakres jest wąski: autorstwo i oznaczenie nazwiskiem (art. 77 wyłącza art. 16 pkt 3 do 5). Zobowiązanie do niewykonywania praw jest przyjętą praktyką, a o jego granice zapytaj prawnika.</aside>
+</section>
+
+<section class="clause" id="knowhow">
+<h2>Wiedza techniczna i poufność</h2>
+<p>Twórca przekazuje Spółce wiedzę potrzebną do korzystania z Utworów, ich utrzymania i rozwijania, w szczególności opis architektury, algorytmów, danych testowych, procesów i błędów (<strong>Know-how</strong>). Prawo do korzystania z Know-how i do rozporządzania nim przysługuje wyłącznie Spółce.</p>
+<p>Nieujawnione Utwory i Know-how są tajemnicą przedsiębiorstwa Spółki. Twórca zachowuje je w poufności i korzysta z nich tylko na rzecz Spółki, dopóki pozostają tajemnicą, także po zakończeniu współpracy.</p>
+<p>Poufność nie obejmuje informacji publicznie znanych bez winy Twórcy ani ujawnienia, którego wymaga albo na które pozwala prawo. Twórca może korzystać ze swojej ogólnej wiedzy i doświadczenia zawodowego.</p>
+<aside class="note">Prawo autorskie chroni sposób wyrażenia, a nie idee, metody i zasady działania (art. 1 ust. 2[1] i art. 74 ust. 2). Reszta wymaga ochrony jako tajemnica przedsiębiorstwa, a ta istnieje tylko wtedy, gdy spółka rzeczywiście dba o poufność (art. 11 ust. 2 ustawy o zwalczaniu nieuczciwej konkurencji).</aside>
+</section>
+
+<section class="clause" id="thirdparty">
+<h2>Elementy wcześniejsze i cudze</h2>
+<p>Załącznik nr <a data-ref="components"></a> wymienia te części Utworów, które pochodzą skądinąd: wcześniejsze materiały Twórcy, oprogramowanie open source i inne materiały osób trzecich. Na nich umowa nie przenosi praw.</p>
+<p>Na wcześniejsze materiały Twórcy udziela on Spółce niewyłącznej licencji, na czas trwania autorskich praw majątkowych i bez ograniczeń terytorialnych, na polach eksploatacji z załącznika nr <a data-ref="uses"></a>. Licencja obejmuje prawo do zmian, do korzystania z opracowań i rozporządzania nimi oraz do udzielania dalszych licencji. Spółka może ją przenieść razem z Utworami.</p>
+<p>Licencja jest objęta wynagrodzeniem z pkt <a data-ref="fee"></a>, a jeżeli przeniesienie jest nieodpłatne, jest nieodpłatna. Twórca nie może jej wypowiedzieć, chyba że Spółka rażąco naruszy jej warunki i nie usunie naruszenia w ciągu 30 dni od pisemnego wezwania.</p>
+<p>Oprogramowanie open source pozostaje na własnych licencjach. Twórca dodaje je tylko wtedy, gdy pozwala na to polityka licencyjna Spółki albo gdy Spółka zgodziła się na piśmie lub e-mailem.</p>
+<p>To, czego nie ma w załączniku nr <a data-ref="components"></a>, uważa się za stworzone przez Twórcę na nowo.</p>
+<aside class="note">Nieujawniona biblioteka to typowa niespodzianka w badaniu przed inwestycją. Uruchom na repozytorium spis licencji z tej umiejętności i porównaj wynik z załącznikiem. Bez wyraźnego postanowienia licencja wygasa po pięciu latach i działa tylko w państwie siedziby licencjobiorcy (art. 66), a licencję na czas nieoznaczony twórca może wypowiedzieć (art. 68 ust. 1). Po pięciu latach także dłuższa licencja jest traktowana jako udzielona na czas nieoznaczony (art. 68 ust. 2), dlatego umowa ogranicza wypowiedzenie. Jeżeli produkt nie działa bez tych materiałów, lepiej przenieść prawa do nich niż polegać na licencji.</aside>
+</section>
+
+<section class="clause" id="ai">
+<h2>Części powstałe z pomocą AI</h2>
+<p>Załącznik nr <a data-ref="aiparts"></a> podaje, z jakich narzędzi AI korzystał Twórca, w jakim planie i do czego.</p>
+<p>Strony wiedzą, że część wygenerowana przez narzędzie bez twórczego wkładu człowieka może nie być utworem i nie korzystać z ochrony prawa autorskiego. Umowa przenosi wszelkie prawa, które Twórcy do takich części przysługują. Wynagrodzenie i obowiązki Twórcy nie zależą od tego, czy takie prawa istnieją.</p>
+<p>Twórca nie zgłasza własnych roszczeń do takich części. Nieujawnione części traktuje jak Know-how. Nie wprowadza poufnych informacji Spółki do narzędzi, których dostawca może je wykorzystać do własnych celów, w tym do trenowania modeli.</p>
+<aside class="note">Utworem jest przejaw działalności twórczej o indywidualnym charakterze (art. 1 ust. 1). Przepisy nie mówią wprost, ile wkładu człowieka wystarczy przy pracy z AI. Zapisuj więc, co człowiek wybrał, zaprojektował i zmienił.</aside>
+</section>
+
+<section class="clause" id="assurance">
+<h2>Oświadczenia Twórcy</h2>
+<p>Twórca oświadcza, że:</p>
+<ol>
+<li>Utwory stworzył osobiście, sam albo z osobami wymienionymi w załączniku nr <a data-ref="existing"></a>;</li>
+<li>nie przeniósł na nikogo praw do Utworów, nie obciążył ich i nie udzielił na nie licencji, poza przypadkami z załącznika nr <a data-ref="components"></a>;</li>
+<li>nie wykorzystał cudzych materiałów bez zezwolenia i nie narusza Utworami praw innych osób;</li>
+<li>prawa do Utworów nie przysługują jego pracodawcy, zleceniodawcy, uczelni ani instytucji finansującej. Wyjątki: {{third_party_claims|nazwy i zakres albo: brak}}.</li>
+</ol>
+<p>Oświadczenia o Nowych Utworach Twórca składa z chwilą umieszczenia ich w repozytorium. Jeżeli nie może ich złożyć, uprzedza o tym Spółkę wcześniej.</p>
+<p>Jeżeli ktoś zgłosi roszczenie do Utworu, strony niezwłocznie się o tym informują. Twórca przekazuje Spółce posiadane informacje i dokumenty oraz odpowiada za szkodę, którą spowodowało jego nieprawdziwe oświadczenie, chyba że nie ponosi winy.</p>
+<aside class="note">Najczęściej zawodzi punkt o pracodawcy. Kto pisał kod, będąc na etacie, najpierw czyta umowę o pracę i, jeżeli zakresy się pokrywają, prosi pracodawcę o pisemne oświadczenie, że nie rości sobie praw. Współtwórca ma udział w prawie i potrzebna jest jego zgoda (art. 9 ust. 3), więc każdy współtwórca podpisuje własną umowę.</aside>
+</section>
+
+<section class="clause" id="handover">
+<h2>Wydanie materiałów i dalsze prawa</h2>
+<p>W ciągu {{handover_days|liczba}} dni od zawarcia umowy Twórca wydaje Spółce pliki źródłowe Istniejących Utworów, historię zmian, pliki projektowe, klucze i dostęp do kont związanych z Utworami. Nie zatrzymuje kopii poza systemami Spółki, z wyjątkiem tych, których wymaga prawo.</p>
+<p data-if="names" data-label="umowa przenosi też nazwę, domenę lub konta">Umowa obejmuje także: {{names_list|nazwa produktu, znak towarowy lub prawa ze zgłoszenia, domeny, konta w sklepach z aplikacjami i mediach społecznościowych}}. Twórca przenosi na Spółkę wszystkie prawa do tych składników i dokonuje czynności, których wymagają rejestry i dostawcy, w ciągu {{handover_days|liczba}} dni od zawarcia umowy.</p>
+<p>Jeżeli Utwory zawierają wynalazek, wzór użytkowy albo wzór przemysłowy, Twórca przenosi na Spółkę prawo do uzyskania patentu, prawa ochronnego i prawa z rejestracji. Dotyczy to także rozwiązań dokonanych przy tworzeniu Nowych Utworów. Twórca niezwłocznie informuje Spółkę o takim rozwiązaniu i nie ujawnia go przed zgłoszeniem.</p>
+<p>Jeżeli rejestr, urząd, inwestor albo nabywca potrzebuje dodatkowego dokumentu, który potwierdza przejście praw, Twórca podpisuje go niezwłocznie. Koszty ponosi Spółka.</p>
+<aside class="note">Umowa o przeniesienie prawa do uzyskania patentu, prawa ochronnego lub prawa z rejestracji wymaga formy pisemnej pod rygorem nieważności (art. 12 ust. 2 prawa własności przemysłowej). Tak samo jest z prawem ochronnym na znak towarowy (art. 162 ust. 1 w związku z art. 67 ust. 2). Zmianę wpisu zgłoś w Urzędzie Patentowym. Domena zmienia abonenta w procedurze rejestratora: sama umowa nie wystarczy.</aside>
+</section>
+
+<section class="clause" id="final">
+<h2>Postanowienia końcowe</h2>
+<p>Umowa pozostaje w mocy po zakończeniu współpracy i po zbyciu udziałów przez Twórcę. Zakończenie współpracy nie powoduje powrotu praw do Twórcy.</p>
+<p>Jeżeli Spółka spóźnia się z zapłatą, Twórca może żądać zapłaty z odsetkami. Umowne prawo odstąpienia nie przysługuje żadnej ze stron.</p>
+<p>Stosuje się prawo polskie. Spory rozstrzyga {{courts|na przykład: sąd powszechny właściwy dla siedziby Spółki}}.</p>
+<p>Umowę zawarto w formie: {{signature_form|pisemna, podpisy odręczne obu stron; albo elektroniczna, kwalifikowane podpisy elektroniczne obu stron}}. Zmiana umowy i listy z pkt <a data-ref="works"></a> wymagają formy pisemnej albo równoważnej formy elektronicznej, pod rygorem nieważności.</p>
+<aside class="note">Są dwie bezpieczne drogi: podpisy odręczne na papierze albo kwalifikowane podpisy elektroniczne (art. 78 i 78[1] Kodeksu cywilnego). Profil zaufany, skan podpisu, e-mail, kliknięcie i zwykły podpis w serwisie do podpisywania nie spełniają wymogu formy pisemnej, więc umowa byłaby nieważna. Lepiej nie łączyć na jednym dokumencie podpisu odręcznego i elektronicznego. Przy utworach innych niż programy twórca zachowuje ustawowe prawo odstąpienia ze względu na istotne interesy twórcze (art. 56). Przy umowie odpłatnej przepisy pozwalają też odstąpić, gdy druga strona zwleka z zapłatą mimo dodatkowego terminu (art. 491 KC). O to, czy i jak te prawa ograniczyć, zapytaj prawnika. Najlepszą ochroną jest zapłata w terminie i potwierdzenie przelewu w aktach.</aside>
+</section>
+
+<table class="signatures">
+<tr><td><strong>Spółka</strong></td><td><strong>Twórca</strong></td></tr>
+<tr><td>{{ours.signatory|imię, nazwisko i funkcja}}<br><br><span class="blank"></span></td><td>{{theirs.signatory|imię i nazwisko}}<br><br><span class="blank"></span></td></tr>
+</table>
+
+<section class="annex" id="existing">
+<h2>Istniejące Utwory</h2>
+<table>
+<thead><tr><th>Utwór</th><th>Gdzie się znajduje</th><th>Kiedy powstał</th><th>Współtwórcy</th></tr></thead>
+<tbody>
+<tr data-each="existing_works"><td>{{.work|nazwa i rodzaj}}</td><td>{{.place|repozytorium, folder, plik; dla kodu ostatni commit}}</td><td>{{.period|od, do}}</td><td>{{.others|imiona i nazwiska albo: brak}}</td></tr>
+</tbody>
+</table>
+<aside class="note">Każda osoba z ostatniej kolumny potrzebuje własnej umowy.</aside>
+</section>
+
+<section class="annex" id="uses">
+<h2>Pola eksploatacji</h2>
+<h3>A. Programy komputerowe</h3>
+<ol>
+<li>trwałe lub czasowe zwielokrotnianie programu w całości lub w części, jakimikolwiek środkami i w jakiejkolwiek formie, w tym przy wprowadzaniu, wyświetlaniu, stosowaniu, przekazywaniu i przechowywaniu;</li>
+<li>tłumaczenie, przystosowywanie, zmiana układu i wszelkie inne zmiany w programie, w tym rozwijanie, poprawianie błędów, przepisywanie na inne języki i platformy oraz łączenie z innym oprogramowaniem;</li>
+<li>rozpowszechnianie programu lub jego kopii, w tym wprowadzanie do obrotu, użyczenie i najem;</li>
+<li>publiczne udostępnianie programu tak, aby każdy miał do niego dostęp w miejscu i w czasie przez siebie wybranym, w tym w internecie, w sklepach z aplikacjami i w publicznych repozytoriach, także na licencji open source;</li>
+<li>udostępnianie funkcji programu przez sieć jako usługi (SaaS) i przez interfejsy programistyczne (API);</li>
+<li>korzystanie z programu do tworzenia, testowania i trenowania oprogramowania, w tym modeli AI, w zakresie znanym w dniu zawarcia umowy.</li>
+</ol>
+<h3>B. Pozostałe utwory, w tym grafiki, teksty, dokumentacja, nagrania i bazy danych</h3>
+<ol>
+<li>utrwalanie i zwielokrotnianie każdą techniką, w tym drukarską, reprograficzną, zapisu magnetycznego i cyfrową, oraz wprowadzanie do pamięci urządzeń i sieci;</li>
+<li>obrót oryginałem i egzemplarzami: wprowadzanie do obrotu, użyczenie, najem;</li>
+<li>rozpowszechnianie w inny sposób: publiczne wykonanie, wystawienie, wyświetlenie, odtworzenie, nadawanie i reemitowanie oraz publiczne udostępnianie tak, aby każdy miał dostęp w miejscu i w czasie przez siebie wybranym;</li>
+<li>korzystanie w produktach, usługach, interfejsach i dokumentacji Spółki oraz łączenie z innymi utworami i materiałami;</li>
+<li>korzystanie w reklamie, promocji i prezentacjach dla klientów i inwestorów oraz w oznaczeniach Spółki, w tym w zgłoszeniach znaków towarowych i wzorów przemysłowych;</li>
+<li>korzystanie do tworzenia, testowania i trenowania oprogramowania, w tym modeli AI, w zakresie znanym w dniu zawarcia umowy.</li>
+</ol>
+<p data-if="extra_uses" data-label="dodatkowe pola dla tego produktu">Dodatkowe pola eksploatacji: {{extra_uses_text|na przykład urządzenia, gry, druk na towarach, muzyka}}.</p>
+<aside class="note">Część A, pozycje od (a) do (c), odpowiada prawom do programu z art. 74 ust. 4 prawa autorskiego. Pozostałe pozycje części A nazywają wprost dzisiejsze sposoby korzystania, aby nikt nie musiał się spierać, czy się w nich mieszczą. Część B, pozycje od (a) do (c), idzie za art. 50. Przeczytaj listę z myślą o produkcie i skreśl to, co nie ma sensu. Gdy pojawi się nowy sposób korzystania, podpisz aneks.</aside>
+</section>
+
+<section class="annex" id="components">
+<h2>Elementy wcześniejsze i cudze</h2>
+<table>
+<thead><tr><th>Element</th><th>Do kogo należy</th><th>Licencja</th><th>Gdzie użyto</th></tr></thead>
+<tbody>
+<tr data-each="outside_parts"><td>{{.part|nazwa i wersja albo: brak}}</td><td>{{.owner|wcześniejsza praca Twórcy, projekt open source, dostawca}}</td><td>{{.licence|nazwa licencji}}</td><td>{{.used_in|moduł}}</td></tr>
+</tbody>
+</table>
+</section>
+
+<section class="annex" id="aiparts">
+<h2>Użyte narzędzia AI</h2>
+<table>
+<thead><tr><th>Narzędzie i plan</th><th>Do czego użyto</th><th>Co wybrał lub zmienił człowiek</th></tr></thead>
+<tbody>
+<tr data-each="ai_tools"><td>{{.tool|nazwa i plan albo: brak}}</td><td>{{.used_for|które części}}</td><td>{{.human_part|wybór, struktura, przepisanie, testy}}</td></tr>
+</tbody>
+</table>
+</section>
+</body>
+</html>

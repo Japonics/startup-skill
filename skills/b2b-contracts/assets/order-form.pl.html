@@ -1,0 +1,73 @@
+<!doctype html>
+<html lang="pl">
+<head>
+<meta charset="utf-8">
+<meta name="review" content="lawyer">
+<title>Zamówienie</title>
+</head>
+<body>
+<h1>Zamówienie</h1>
+<p class="meta">Zamówienie nr {{order_number|numer}}. Data: {{date|data ostatniego podpisu, na przykład 1 lutego 2027, bez "r."}} r.</p>
+
+<table>
+<thead><tr><th>Strona</th><th>Firma i numer w rejestrze</th><th>Adres i e-mail do doręczeń</th><th>Reprezentacja</th></tr></thead>
+<tbody>
+<tr><td><strong>{{ours.short|skrócona nazwa naszej firmy}}</strong><br>Dostawca</td><td>{{ours.name|pełna firma z rejestru}}, {{ours.register|rejestr i numer, na przykład KRS albo CEIDG}}<br>NIP / VAT UE: {{ours.vat|numer NIP lub VAT UE albo "brak"}}</td><td>{{ours.address|adres siedziby}}<br>{{ours.email|e-mail czytany w każdy dzień roboczy}}</td><td>{{ours.signatory|imię, nazwisko i funkcja}}</td></tr>
+<tr><td><strong>{{theirs.short|skrócona nazwa drugiej strony}}</strong><br>Klient</td><td>{{theirs.name|pełna firma z rejestru}}, {{theirs.register|rejestr i numer, na przykład KRS albo CEIDG}}<br>NIP / VAT UE: {{theirs.vat|numer NIP lub VAT UE albo "brak"}}</td><td>{{theirs.address|adres siedziby}}<br>{{theirs.email|e-mail drugiej strony do zawiadomień}}</td><td>{{theirs.signatory|imię, nazwisko i funkcja}}</td></tr>
+</tbody>
+</table>
+<aside class="note">Przepisz nazwy i numery z KRS albo CEIDG, a nie ze stopki e-maila. Sprawdź tam sposób reprezentacji. Jeżeli zarząd jest wieloosobowy, a umowa spółki milczy, potrzeba dwóch członków zarządu albo członka zarządu z prokurentem (KSH art. 205 § 1). Zajrzyj też do umowy spółki, czy wyłącza art. 230 KSH: references/form-and-signature.md, część 4.</aside>
+
+<section class="clause" id="basis">
+<h2>Podstawa</h2>
+<p>Klient zamawia u Dostawcy usługę {{service_name|nazwa usługi}}. Podstawą zamówienia jest dokument: {{agreement_name|nazwa umowy głównej}}, wersja {{agreement_version|wersja}}, z dnia {{agreement_date|data}} r. (<strong>Umowa Główna</strong>). Klient otrzymał przed podpisaniem dokumenty z tej listy. Są one częścią Umowy:</p>
+<table>
+<thead><tr><th>Dokument</th><th>Wersja albo data</th></tr></thead>
+<tbody><tr data-each="contract_documents"><td>{{.name|nazwa dokumentu}}</td><td>{{.version|wersja albo data}}</td></tr></tbody>
+</table>
+<aside class="note">Wyślij pliki razem z zamówieniem, a nie tylko linki, które mogą się zmienić. Wzorzec umowy wiąże klienta, jeżeli dostał go przed zawarciem umowy (KC art. 384 § 1), a w postaci elektronicznej tak, żeby mógł go zapisać i odtworzyć (art. 384 § 4). Warunki z jego zamówienia zakupu nie obowiązują, bo mówi o tym umowa główna.</aside>
+</section>
+
+<section class="clause" id="items">
+<h2>Co Klient zamawia</h2>
+<table>
+<thead><tr><th>Pozycja</th><th>Ilość i limit</th><th>Cena jednostkowa</th><th>Razem za pierwszy okres</th></tr></thead>
+<tbody><tr data-each="items"><td>{{.item|plan, moduł albo usługa}}</td><td>{{.quantity|liczba i jednostka}}</td><td>{{.price|kwota, waluta, okres}}</td><td>{{.total|kwota i waluta}}</td></tr></tbody>
+</table>
+<p>Razem za pierwszy okres: <strong>{{contract_total|kwota i waluta}}</strong> netto. Dostawca dolicza należny VAT.</p>
+<p data-if="discount" data-label="zamówienie zawiera rabat">Ceny uwzględniają rabat: {{discount_text|procent albo kwota}}. Powód rabatu: {{discount_reason|co klient daje w zamian}}. Rabat obowiązuje do {{discount_end|data}} r. Potem obowiązuje cena z cennika: {{list_price|kwota za jednostkę i okres}}.</p>
+<p>Jeżeli Klient potrzebuje więcej, niż zamówił, Dostawca {{overage|na przykład nalicza tę samą cenę jednostkową do końca okresu, po zawiadomieniu Klienta}}.</p>
+<aside class="note">Zawsze pokaż cenę z cennika i koniec rabatu, inaczej za rok rozmowa zacznie się od ceny po rabacie. Jeżeli użycie może przekroczyć limit, już teraz napisz, co się wtedy stanie. Niespodziewana faktura kosztuje więcej zaufania, niż przynosi pieniędzy.</aside>
+</section>
+
+<section class="clause" id="term">
+<h2>Okres i odnowienie</h2>
+<p>Pierwszy okres trwa od {{start_date|data}} r. do {{end_date|data}} r.</p>
+<p data-if="renewal=auto" data-label="co dzieje się po pierwszym okresie">Zamówienie odnawia się potem na kolejne okresy. Długość każdego z nich: {{renewal_period|na przykład 12 miesięcy}}. Odnowienie nie następuje, jeżeli jedna ze stron zawiadomi drugą e-mailem, że go nie chce, co najmniej {{renewal_notice_days|liczba}} dni przed końcem bieżącego okresu. Dostawca wysyła przypomnienie co najmniej {{reminder_days|liczba}} dni przed tym terminem. Jeżeli go nie wyśle, Klient może wypowiedzieć odnowione Zamówienie z 30-dniowym okresem wypowiedzenia, a Dostawca zwraca opłaty za czas po jego zakończeniu.</p>
+<p data-if="renewal=none">Zamówienie kończy się w tym dniu. Trwa dalej tylko wtedy, gdy obie strony podpiszą nowe zamówienie.</p>
+<aside class="note">Automatyczne odnowienie bez przypomnienia to najmniej lubiany punkt umów na oprogramowanie. Przypomnienie kosztuje jeden wpis w kalendarzu i usuwa ten argument. Jeżeli klient nadal odmawia, wybierz "none" i wpisz rozmowę o przedłużeniu do kalendarza.</aside>
+</section>
+
+<section class="clause" id="payment">
+<h2>Faktury i płatność</h2>
+<p>Sposób fakturowania: {{billing|na przykład za cały pierwszy okres w dniu jego rozpoczęcia albo za każdy kwartał z góry}}. Adres do faktur: {{invoice_address|e-mail albo adres e-faktury}}. Termin płatności wynosi {{payment_days|liczba}} dni od doręczenia faktury. Jeżeli fakturę trzeba wystawić w Krajowym Systemie e-Faktur, o jej doręczeniu decydują przepisy o tym systemie, a kopia na podany adres służy tylko informacji.</p>
+<p data-if="purchase_order" data-label="klient potrzebuje numeru zamówienia zakupu na fakturze">Na fakturze ma być numer zamówienia zakupu Klienta: {{po_number|numer}}. Brak numeru nie przesuwa terminu płatności.</p>
+<p>VAT: {{vat_treatment|zgodnie z informacją od księgowości, na przykład VAT krajowy według aktualnej stawki albo odwrotne obciążenie}}.</p>
+<aside class="note">W dniu podpisu zapytaj, dokąd wysyłać faktury i jakiego systemu używa klient. Wiersz o VAT i pytania o KSeF są dla księgowości. Usługę dla firmy z innego kraju UE rozlicza zwykle nabywca (dyrektywa 2006/112/WE, art. 44 i 196). Sprawdź jego numer w VIES i zachowaj wynik. Jeżeli klient jest dużym przedsiębiorcą, a Ty nie, termin nie może przekroczyć 60 dni (ustawa o przeciwdziałaniu nadmiernym opóźnieniom w transakcjach handlowych, art. 7 ust. 2a). Poproś go o oświadczenie o statusie (art. 4c).</aside>
+</section>
+
+<section class="clause" id="before">
+<h2>Co warto wiedzieć przed podpisaniem</h2>
+<p data-if="data_act" data-label="usługa jest usługą przetwarzania danych według aktu o danych (zwykły SaaS: przyjmij, że tak)">Klient może w każdej chwili przejść do innego dostawcy, przenieść się do własnych systemów albo zażądać usunięcia danych, na zasadach z Umowy Głównej. Zmiana dostawcy nic nie kosztuje. <span data-if="early_exit=refund" data-label="co dzieje się z opłatami, gdy klient odchodzi w trakcie okresu">Dostawca zwraca opłaty za okres po zakończeniu Umowy.</span><span data-if="early_exit=charge">Jeżeli nastąpi to w trakcie okresu Zamówienia, Klient płaci opłatę za wcześniejsze zakończenie. Wynosi ona {{early_exit_share|procent}} opłat za resztę tego okresu.</span></p>
+<p data-if="personal_data" data-label="usługa przetwarza dane osobowe w imieniu klienta">Usługa przetwarza dane osobowe w imieniu Klienta. Klient nie wprowadza ich, zanim strony nie podpiszą umowy powierzenia przetwarzania danych.</p>
+<p>Kontakt po stronie Dostawcy: {{our_contact|imię, nazwisko, funkcja, e-mail}}. Kontakt po stronie Klienta: {{their_contact|imię, nazwisko, funkcja, e-mail}}.</p>
+<p data-if="special_terms" data-label="ustalenia inne niż w umowie głównej">Tylko dla tego Zamówienia strony ustalają inaczej niż w Umowie Głównej: {{special_terms_text|każda zmiana z numerem punktu, który zmienia}}.</p>
+<aside class="note">Akt o danych wymaga jasnej informacji o opłatach i o sankcjach za wcześniejsze zakończenie jeszcze przed umową (rozporządzenie (UE) 2023/2854, art. 29 ust. 4). Ustaleń szczególnych niech będzie mało, bo za rok ktoś musi o każdym pamiętać. Przepisz je do listy zobowiązań, którą tworzy scripts/deal_pack.py.</aside>
+</section>
+
+<table class="signatures">
+<tr><td><strong>{{ours.short}}</strong></td><td><strong>{{theirs.short}}</strong></td></tr>
+<tr><td>{{ours.signatory}}<br><br><span class="blank"></span><br>Data: <span class="blank"></span></td><td>{{theirs.signatory}}<br><br><span class="blank"></span><br>Data: <span class="blank"></span></td></tr>
+</table>
+</body>
+</html>

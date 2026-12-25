@@ -1,0 +1,21 @@
+{
+  "_note": "Invented person and company.",
+  "_status": { "reviewed_by": null, "reviewed_on": null },
+  "reward": false,
+  "company_logo": true,
+  "ours": { "name": "Northlamp OÜ", "address": "Tallinn, Estonia", "register": "Estonian register 000", "contact": "hello@northlamp.example" },
+  "person": { "name": "Fay Example", "role": "practice manager, Example Dental", "company": "Example Dental" },
+  "quote": "We now plan the week in twenty minutes. Before, it took me most of Friday.",
+  "source": "your email of 2 December 2026",
+  "changes": "shortened by one sentence",
+  "shown_with": "your name, your role, the name and logo of Example Dental",
+  "places": "our website and our offers to customers",
+  "until": "31 December 2027",
+  "reward_text": "one month free",
+  "relationship": "paying customer since May 2026",
+  "removal_days": 5,
+  "privacy_link": "northlamp.example/privacy",
+  "product": "Northlamp Rota",
+  "logo_rules": "none",
+  "file": { "original": "support inbox, 2 December 2026", "proof": "active account and invoices since May 2026" }
+}

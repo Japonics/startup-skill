@@ -1,0 +1,238 @@
+[
+  {
+    "topic": "Which data and how long",
+    "sources": [
+      {
+        "title": "GDPR Art. 5: principles",
+        "url": "https://gdpr-info.eu/art-5-gdpr/",
+        "note": "Purpose limitation, minimisation, storage limitation, accountability.",
+        "opened": "2026-12-25"
+      },
+      {
+        "title": "GDPR Art. 8: children's consent",
+        "url": "https://gdpr-info.eu/art-8-gdpr/",
+        "note": "Consent from 16 for online services offered directly to a child; states may lower the age to no less than 13.",
+        "opened": "2026-12-25"
+      },
+      {
+        "title": "GDPR Art. 9: special categories",
+        "url": "https://gdpr-info.eu/art-9-gdpr/",
+        "note": "The list and the exceptions.",
+        "opened": "2026-12-25"
+      },
+      {
+        "title": "GDPR Art. 10: criminal convictions",
+        "url": "https://gdpr-info.eu/art-10-gdpr/",
+        "note": "Only under official control or where law allows it.",
+        "opened": "2026-12-25"
+      },
+      {
+        "title": "GDPR Art. 17: erasure",
+        "url": "https://gdpr-info.eu/art-17-gdpr/",
+        "note": "Grounds and exceptions used in the deletion paths.",
+        "opened": "2026-12-25"
+      },
+      {
+        "title": "GDPR Art. 19: telling recipients",
+        "url": "https://gdpr-info.eu/art-19-gdpr/",
+        "note": "Erasure is passed on to recipients unless impossible or disproportionate.",
+        "opened": "2026-12-25"
+      },
+      {
+        "title": "GDPR Art. 25: data protection by design and by default",
+        "url": "https://gdpr-info.eu/art-25-gdpr/",
+        "note": "Paragraph 2: amount, extent, period and accessibility by default.",
+        "opened": "2026-12-25"
+      },
+      {
+        "title": "GDPR Art. 35: impact assessment",
+        "url": "https://gdpr-info.eu/art-35-gdpr/",
+        "note": "When it is required.",
+        "opened": "2026-12-25"
+      },
+      {
+        "title": "EDPB: Guidelines 4/2019 on Article 25, version 2.0",
+        "url": "https://www.edpb.europa.eu/system/files/documents/files/file1/edpb_guidelines_201904_dataprotection_by_design_and_by_default_v2.0_en.pdf",
+        "note": "Third-party software functions to switch off (44), whether personal data is needed at all (74), identifiability (75), elements of minimisation (76), storage limitation (82).",
+        "opened": "2026-12-25"
+      },
+      {
+        "title": "CNIL: developer's guide, sheet 7, minimise the data collected",
+        "url": "https://www.cnil.fr/en/sheet-ndeg7-minimize-data-collection",
+        "note": "Less precise data, log minimisation, automatic purging, logging of deletions.",
+        "opened": "2026-12-25"
+      }
+    ]
+  },
+  {
+    "topic": "Roles, contracts and transfers",
+    "sources": [
+      {
+        "title": "GDPR Art. 4: definitions",
+        "url": "https://gdpr-info.eu/art-4-gdpr/",
+        "note": "Personal data, pseudonymisation, controller, processor.",
+        "opened": "2026-12-25"
+      },
+      {
+        "title": "GDPR Art. 26: joint controllers",
+        "url": "https://gdpr-info.eu/art-26-gdpr/",
+        "note": "The arrangement and its publication.",
+        "opened": "2026-12-25"
+      },
+      {
+        "title": "GDPR Art. 28: processor",
+        "url": "https://gdpr-info.eu/art-28-gdpr/",
+        "note": "Content of the contract; deletion or return at the end.",
+        "opened": "2026-12-25"
+      },
+      {
+        "title": "GDPR Art. 30: records of processing",
+        "url": "https://gdpr-info.eu/art-30-gdpr/",
+        "note": "Content of the record and the narrow exemption for small companies.",
+        "opened": "2026-12-25"
+      },
+      {
+        "title": "GDPR Art. 44: general principle for transfers",
+        "url": "https://gdpr-info.eu/art-44-gdpr/",
+        "note": "Applies to onward transfers too.",
+        "opened": "2026-12-25"
+      },
+      {
+        "title": "GDPR Art. 45: adequacy",
+        "url": "https://gdpr-info.eu/art-45-gdpr/",
+        "note": "Transfers on the basis of a Commission decision.",
+        "opened": "2026-12-25"
+      },
+      {
+        "title": "GDPR Art. 46: appropriate safeguards",
+        "url": "https://gdpr-info.eu/art-46-gdpr/",
+        "note": "Standard clauses and binding corporate rules.",
+        "opened": "2026-12-25"
+      },
+      {
+        "title": "EDPB: Guidelines 07/2020 on controller and processor",
+        "url": "https://www.edpb.europa.eu/system/files/documents/2023-10/EDPB_guidelines_202007_controllerprocessor_final_en.pdf",
+        "note": "Examples for hosting, payroll, law firm, travel, IT consultant; essential means (40); ready-made services (84).",
+        "opened": "2026-12-25"
+      },
+      {
+        "title": "Court of Justice, C-40/17 Fashion ID",
+        "url": "https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:62017CJ0040",
+        "note": "Joint control of a site embedding a social plug-in, limited to collection and transmission (75-76, 101); consent and information by the site (102-105).",
+        "opened": "2026-12-25"
+      },
+      {
+        "title": "Court of Justice, C-210/16 Wirtschaftsakademie",
+        "url": "https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:62016CJ0210",
+        "note": "The administrator of a fan page is a controller (44).",
+        "opened": "2026-12-25"
+      }
+    ]
+  },
+  {
+    "topic": "Embeds, plug-ins and apps",
+    "sources": [
+      {
+        "title": "Landgericht München I, 20 January 2022, 3 O 17493/20",
+        "url": "https://www.gesetze-bayern.de/Content/Document/Y-300-Z-GRURRS-B-2022-N-612",
+        "note": "Fonts loaded from Google's servers passed on the visitor's IP address without consent; no legitimate interest, since they can be self-hosted.",
+        "opened": "2026-12-25"
+      },
+      {
+        "title": "CNIL: recommendations on mobile applications",
+        "url": "https://www.cnil.fr/en/mobile-applications-cnil-publishes-its-recommendations-better-privacy-protection",
+        "note": "Roles of publisher, developer and kit provider; permissions.",
+        "opened": "2026-12-25"
+      },
+      {
+        "title": "WordPress: plugin privacy handbook",
+        "url": "https://developer.wordpress.org/plugins/privacy/",
+        "note": "Questions for a plug-in's author; exporter and eraser tools.",
+        "opened": "2026-12-25"
+      },
+      {
+        "title": "WordPress: detailed plugin guidelines",
+        "url": "https://developer.wordpress.org/plugins/wordpress-org/detailed-plugin-guidelines/",
+        "note": "Guideline 7: no contact with external servers without consent, with an exception for service plug-ins.",
+        "opened": "2026-12-25"
+      },
+      {
+        "title": "Google Play: Data safety section",
+        "url": "https://support.google.com/googleplay/android-developer/answer/10787469?hl=en",
+        "note": "The declaration covers data collected by third-party kits.",
+        "opened": "2026-12-25"
+      },
+      {
+        "title": "Apple: Sign in with Apple and privacy",
+        "url": "https://www.apple.com/legal/privacy/data/en/sign-in-with-apple/",
+        "note": "What the developer receives; hidden email address.",
+        "opened": "2026-12-25"
+      },
+      {
+        "title": "YouTube Help: embed videos",
+        "url": "https://support.google.com/youtube/answer/171780?hl=en",
+        "note": "What privacy-enhanced mode does and does not do.",
+        "opened": "2026-12-25"
+      },
+      {
+        "title": "Vimeo Help: player parameters",
+        "url": "https://help.vimeo.com/hc/en-us/articles/12426260232977-About-Player-Parameters",
+        "note": "The dnt parameter and its limit.",
+        "opened": "2026-12-25"
+      }
+    ]
+  },
+  {
+    "topic": "Vendor pages: read again before relying on them",
+    "sources": [
+      {
+        "title": "Google Cloud: reCAPTCHA FAQ",
+        "url": "https://docs.cloud.google.com/recaptcha/docs/faq",
+        "note": "Google's role as processor and since when; the cookie.",
+        "opened": "2026-12-25"
+      },
+      {
+        "title": "Cloudflare: Turnstile privacy addendum",
+        "url": "https://www.cloudflare.com/turnstile-privacy-policy/",
+        "note": "Signals collected; both roles.",
+        "opened": "2026-12-25"
+      },
+      {
+        "title": "Google: controller-to-controller terms",
+        "url": "https://business.safety.google/controllerterms/",
+        "note": "Services where both sides are independent controllers.",
+        "opened": "2026-12-25"
+      },
+      {
+        "title": "Google: API Services User Data Policy",
+        "url": "https://developers.google.com/terms/api-services-user-data-policy",
+        "note": "Narrowest scopes, no scopes for future use, disclosure.",
+        "opened": "2026-12-25"
+      },
+      {
+        "title": "Stripe: data processing agreement",
+        "url": "https://stripe.com/en-pl/legal/dpa",
+        "note": "Stripe as processor and as controller.",
+        "opened": "2026-12-25"
+      },
+      {
+        "title": "Sentry: scrubbing sensitive data (JavaScript)",
+        "url": "https://docs.sentry.io/platforms/javascript/data-management/sensitive-data/",
+        "note": "Hooks before sending, default personal data, breadcrumbs.",
+        "opened": "2026-12-25"
+      },
+      {
+        "title": "Sentry: data storage location",
+        "url": "https://docs.sentry.io/organization/data-storage-location/",
+        "note": "Choice of region.",
+        "opened": "2026-12-25"
+      },
+      {
+        "title": "OpenAI: data controls in the API",
+        "url": "https://developers.openai.com/api/docs/guides/your-data",
+        "note": "Storage differs by endpoint and setting; approval needed for zero retention.",
+        "opened": "2026-12-25"
+      }
+    ]
+  }
+]

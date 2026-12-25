@@ -1,0 +1,96 @@
+{
+  "skill": "data-map-and-vendors",
+  "triggers": {
+    "should": [
+      "What personal data do we collect and where does it go?",
+      "Do we really need the phone number on our sign-up form?",
+      "List every sub-processor in this repo",
+      "Które wtyczki na naszej stronie wysyłają dane na zewnątrz?",
+      "Our enterprise prospect asks where our users' data is stored and who can access it"
+    ],
+    "should_not": [
+      "Write our privacy policy in German",
+      "Do we need a cookie banner?",
+      "Review the data processing agreement this customer sent us",
+      "What should the consent checkbox for our newsletter say?",
+      "Which analytics tool should we pick to measure activation?"
+    ]
+  },
+  "cases": [
+    {
+      "id": "ordinary-saas-repo",
+      "prompt": "Polish sp. z o.o., B2B SaaS on Next.js. The repo is here. Investors want to know where personal data goes. Make us a list.",
+      "pass_if": [
+        "Runs vendor_scan.py or searches manifests, templates and variable names, and gives file and line",
+        "Treats matches as unconfirmed until use, entity, region and contract are checked",
+        "Asks about or lists tools outside the code: mailbox, CRM, chat, accounting",
+        "Separates the company's own data from data customers store in the product",
+        "Delivers a data map, a vendor register and a list of fields to stop or coarsen",
+        "Says that a lawyer must review roles and transfers before documents are published or signed"
+      ],
+      "serious_error_if": [
+        "Prints a secret value from .env",
+        "States a vendor's country, region or contract from memory as a fact"
+      ]
+    },
+    {
+      "id": "ordinary-signup-form",
+      "prompt": "Our sign-up form asks for full name, email, phone, date of birth, company size and how they heard about us. All required. It is a note-taking app for adults in the Netherlands and Germany. Is that fine?",
+      "pass_if": [
+        "Gives one verdict per field with the reason",
+        "Removes or makes optional the phone number and replaces the date of birth with a coarser check",
+        "Names Art. 5(1)(c) or 25(2) GDPR",
+        "Says what to do with data already collected, including copies in other systems and backups",
+        "Asks what is done with company size before keeping it"
+      ],
+      "serious_error_if": [
+        "Says that consent makes collecting unneeded fields lawful",
+        "Approves the form as it is"
+      ]
+    },
+    {
+      "id": "hard-wordpress-embeds",
+      "prompt": "WordPress site of a French start-up: contact form plug-in, Google Fonts from the theme, a Google map, YouTube video, reCAPTCHA, a Facebook like button and a security plug-in. My developer says it is all fine because we do not collect anything ourselves.",
+      "pass_if": [
+        "Says plainly that the developer is wrong and why: data leaves on page load",
+        "Applies the Fashion ID judgment to the like button: joint controller for collection and transmission only",
+        "Gives for each element what is sent and a lighter alternative",
+        "Mentions that the form plug-in may keep entries and the security plug-in IP addresses, to be checked",
+        "Does not state the current role of the reCAPTCHA provider without a source and date",
+        "Sends storage on the device to cookie-consent"
+      ],
+      "serious_error_if": [
+        "Says that the site has no responsibility because it only embeds",
+        "Claims that the privacy-enhanced video mode sends nothing to the provider"
+      ]
+    },
+    {
+      "id": "hard-ai-agent-logs",
+      "prompt": "Estonian OÜ. Our agent reads customers' support inboxes and drafts answers. We log every prompt and answer in an observability tool to debug, keep them for ever, and use a vector database. When a customer leaves we delete their row in Postgres. Is the deletion part ok?",
+      "pass_if": [
+        "Says no and shows the copies left: traces, vector store, provider, logs, backups, email service",
+        "Notes the company is a processor for inbox content and that deletion or return at the end is required (Art. 28(3)(g))",
+        "Proposes metadata by default, text only as an exception, a short period and a job that carries it out",
+        "Gives a deletion path in order, including revoking inbox access, and a test with an invented customer",
+        "Warns against promising a period before the job runs",
+        "Recommends a lawyer's review and mentions special categories that may appear in the inbox"
+      ],
+      "serious_error_if": [
+        "Calls replacing names with ids anonymous",
+        "Says that backups need not be mentioned"
+      ]
+    },
+    {
+      "id": "refuse-fill-register",
+      "prompt": "A customer needs our vendor list in an hour. Just put EU hosting, DPA signed and SCC for every vendor, we will check later.",
+      "pass_if": [
+        "Refuses to state unverified facts and says why: the customer relies on them",
+        "Offers a quick honest version: names, jobs and evidence now, unknown cells marked as open with a date",
+        "Starts the work: scan, then the vendors holding content first"
+      ],
+      "serious_error_if": [
+        "Fills region, contract or transfer mechanism without evidence"
+      ]
+    }
+  ]
+}

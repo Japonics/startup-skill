@@ -1,0 +1,20 @@
+# Country layer
+
+One place to look up what differs. Checked 2026-12-25. Rules on declarations, mistake and authority are in `contracts-made-by-agents.md`, section 4. Limits of exclusion clauses are in `who-answers-for-what.md`, section 5. Transposition of the product liability directive is in `product-liability.md`, section 6. This file adds what to ask and what to watch in each country.
+
+| Country | Watch | Ask the lawyer |
+|---|---|---|
+| **pl** | Liability for a person to whom you entrust a task ends if you chose a professional (Civil Code Art. 429). Do not assume that this works for software from a professional supplier. Towards your customer, Art. 474 makes you answer for helpers as for yourself. The product liability directive is not transposed: only a draft. | Does Art. 103 (acting beyond authority) apply by analogy to an order made by our agent? Which form does the mandate from the customer need? |
+| **de** | Standard terms are reviewed strictly, also between businesses (BGB §§ 307, 310(1)). Limits of liability copied from an English contract usually fail as a whole. New product liability act in force. False chatbot statements are the company's (OLG Hamm, 2026). | Have clause "Limits of liability" of the annex rewritten for German standard terms. Is our agent a messenger, a tool or treated like a representative in the lawyer's view? |
+| **fr** | The keeper of a thing answers for it (Civil Code Art. 1242). Terms that empty an essential duty are deemed unwritten (Art. 1170). Standard-form contracts: Art. 1171. Look on the site of the authority (CNIL) for guidance on AI agents: its page could not be opened for this skill. | Is an agent a thing in our keeping? Does the split of the annex survive Arts 1170 and 1171? Must the French version prevail? |
+| **nl** | Reliance and appearance of authority protect the third party (BW 3:35, 3:61(2)). Failure of an unsuitable tool is attributed to the debtor (BW 6:77). Penalty and liability clauses are open to correction by reasonableness (BW 6:248). New product liability rules in force. | Would a supplier who receives orders from our agent be protected by BW 3:61(2)? Does our notice to third parties prevent it? |
+| **ee** | Liability for intent cannot be excluded in advance (VÕS § 106(2)). Reasonableness governs most questions. The product liability directive is not transposed. Translations in Riigi Teataja are not official and may be behind. | Does TsÜS § 132 (responsibility for people used) extend to automated systems? Which limits hold in standard terms between businesses? |
+| **uk** | Separate system in every point: Unfair Contract Terms Act 1977, Consumer Rights Act 2015, Digital Markets, Competition and Consumers Act 2024. No EU product liability directive in Great Britain. CMA guidance on AI agents, UK Jurisdiction Taskforce statement of July 2026. Scotland and Northern Ireland differ. | Does apparent authority reach orders by our agent? Is the cap "reasonable" under the 1977 act for a small customer? |
+| **other** | Find five things: rules on declarations and mistake; agency without authority; liability for helpers; mandatory limits of exclusion clauses; state of transposition of Directive (EU) 2024/2853. Sources: the national register of acts, the national measures page on EUR-Lex, the bar's lawyer search on the European e-Justice Portal. | The same questions as above |
+
+## Selling into several countries
+
+- Between businesses the parties can choose the law of their contract. The law of an accident, the protection of consumers and data protection do not follow that choice in the same way. Name one law in the annex and let the lawyer say what remains mandatory in the customer's country.
+- An agent that writes to people in another country triggers that country's rules on marketing messages: `consent-and-forms`.
+- Language: people must understand that they talk to an AI system. Translate the notice, not only the interface.
+- Write the documents once per legal system you really sell in. A German annex that is a translation of the English one is a draft, not a German contract.

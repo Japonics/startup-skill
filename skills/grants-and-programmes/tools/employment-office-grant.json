@@ -1,0 +1,178 @@
+{
+  "id": "employment-office-grant",
+  "type": "calculator",
+  "title": {
+    "en": "What you get and what VAT you return",
+    "pl": "Ile dostaniesz i ile VAT oddasz"
+  },
+  "intro": {
+    "en": "Ask the office about its limit and enter it in the second field.",
+    "pl": "Zapytaj urząd o jego limit i wpisz go w drugim polu."
+  },
+  "inputs": [
+    {
+      "id": "plan",
+      "label": {
+        "en": "Purchases in your application, with VAT",
+        "pl": "Zakupy we wniosku, z VAT"
+      },
+      "unit": {
+        "en": "PLN",
+        "pl": "zł"
+      },
+      "value": 30000,
+      "min": 0,
+      "max": 500000,
+      "step": 500
+    },
+    {
+      "id": "limit",
+      "label": {
+        "en": "Your office's limit",
+        "pl": "Limit Twojego urzędu"
+      },
+      "hint": {
+        "en": "Invented example. The office announces its limit with each call.",
+        "pl": "Zmyślony przykład. Urząd podaje limit przy każdym naborze."
+      },
+      "unit": {
+        "en": "PLN",
+        "pl": "zł"
+      },
+      "value": 25000,
+      "min": 0,
+      "max": 500000,
+      "step": 500
+    },
+    {
+      "id": "vat",
+      "label": {
+        "en": "Will you deduct VAT?",
+        "pl": "Czy będziesz odliczać VAT?"
+      },
+      "value": 0,
+      "options": [
+        {
+          "label": {
+            "en": "No, I use the exemption",
+            "pl": "Nie, korzystam ze zwolnienia"
+          },
+          "value": 0
+        },
+        {
+          "label": {
+            "en": "Yes, I register for VAT",
+            "pl": "Tak, rejestruję się do VAT"
+          },
+          "value": 1
+        }
+      ]
+    },
+    {
+      "id": "vatrate",
+      "label": {
+        "en": "VAT rate on the purchases",
+        "pl": "Stawka VAT na zakupach"
+      },
+      "hint": {
+        "en": "Invented example. Read the rate from the quote or invoice.",
+        "pl": "Zmyślony przykład. Odczytaj stawkę z oferty lub faktury."
+      },
+      "unit": {
+        "en": "%",
+        "pl": "%"
+      },
+      "value": 20,
+      "min": 0,
+      "max": 30,
+      "step": 1
+    }
+  ],
+  "outputs": [
+    {
+      "id": "grant",
+      "label": {
+        "en": "Grant",
+        "pl": "Dotacja"
+      },
+      "formula": "min(plan, limit)",
+      "format": "money",
+      "currency": "PLN",
+      "primary": true
+    },
+    {
+      "id": "add",
+      "label": {
+        "en": "You add to the purchases",
+        "pl": "Dokładasz do zakupów"
+      },
+      "formula": "plan - grant",
+      "format": "money",
+      "currency": "PLN"
+    },
+    {
+      "id": "back",
+      "label": {
+        "en": "VAT to return to the office",
+        "pl": "VAT do zwrotu urzędowi"
+      },
+      "formula": "vat == 1 ? grant * vatrate / (100 + vatrate) : 0",
+      "format": "money",
+      "currency": "PLN"
+    },
+    {
+      "id": "stays",
+      "label": {
+        "en": "Stays in the business",
+        "pl": "Zostaje w firmie"
+      },
+      "formula": "grant - back",
+      "format": "money",
+      "currency": "PLN"
+    }
+  ],
+  "verdicts": [
+    {
+      "when": "add > plan * 0.25",
+      "tone": "warn",
+      "text": {
+        "en": "You pay for a large part of the purchases yourself. Choose what you cannot start without and buy the rest from first revenue.",
+        "pl": "Dużą część zakupów opłacasz z własnych pieniędzy. Wybierz to, bez czego nie ruszysz, a resztę kup z pierwszych przychodów."
+      }
+    },
+    {
+      "when": "vat == 1",
+      "tone": "warn",
+      "text": {
+        "en": "Put the VAT in a separate account as soon as you deduct it. The grant contract says by when you return it.",
+        "pl": "Odłóż VAT na osobne konto, gdy tylko go odliczysz. Termin zwrotu podaje umowa o dofinansowanie."
+      }
+    },
+    {
+      "when": "true",
+      "tone": "good",
+      "text": {
+        "en": "The amount fits the limit. Now check what security the office requires.",
+        "pl": "Kwota mieści się w limicie. Sprawdź jeszcze, jakiego zabezpieczenia wymaga urząd."
+      }
+    }
+  ],
+  "note": {
+    "en": "One VAT rate for all purchases. With several rates, work out each group separately.",
+    "pl": "Jedna stawka VAT dla wszystkich zakupów. Przy kilku stawkach policz każdą grupę osobno."
+  },
+  "article": {
+    "title": {
+      "pl": "Polska: dotacja z urzędu pracy",
+      "en": "Poland: grants from the employment office"
+    },
+    "url": {
+      "en": "https://japonics.io/startups/cookbook/employment-office-grant",
+      "pl": "https://japonics.io/startupy/cookbook/dotacja-z-urzedu-pracy"
+    },
+    "chapter": "programmes",
+    "checkedOn": "2026-12-22",
+    "validUntil": "2027-02-15",
+    "review": null
+  }
+}

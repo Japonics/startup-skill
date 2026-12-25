@@ -1,0 +1,84 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="review" content="lawyer">
+<title>Confidentiality agreement</title>
+</head>
+<body>
+<h1>Confidentiality agreement</h1>
+<p class="meta">Date: {{date|date of the last signature}}</p>
+
+<table>
+<thead><tr><th>Party</th><th>Company and register number</th><th>Address and email for notices</th><th>Represented by</th></tr></thead>
+<tbody>
+<tr><td><strong>{{ours.short|short name of our company}}</strong></td><td>{{ours.name|full company name}}, {{ours.register|register and number}}</td><td>{{ours.address|registered address}}<br>{{ours.email|email that is read every working day}}</td><td>{{ours.signatory|name and function}}</td></tr>
+<tr><td><strong>{{theirs.short|short name of the other company}}</strong></td><td>{{theirs.name|full company name}}, {{theirs.register|register and number}}</td><td>{{theirs.address|registered address}}<br>{{theirs.email|email of the other side for notices}}</td><td>{{theirs.signatory|name and function}}</td></tr>
+</tbody>
+</table>
+<aside class="note">Copy the names and numbers from the register, not from an email footer. Check there who may sign and whether one signature is enough: references/form-and-signature.md, section 4.</aside>
+
+<section class="clause" id="purpose">
+<h2>Purpose</h2>
+<p>The parties want to talk about {{purpose|the project or possible cooperation, in one sentence}} (the <strong>Purpose</strong>). To do that they need to show each other information that is not public.</p>
+<aside class="note">Keep the purpose narrow. It limits what the other side may do with your information, so "possible cooperation" alone protects very little. First ask whether you need this document at all: a demo and a price list are not secret. If a later contract has its own confidentiality clause, say there which of the two applies.</aside>
+</section>
+
+<section class="clause" id="information">
+<h2>What is confidential</h2>
+<p data-if="direction=mutual" data-label="who discloses information">Confidential Information is any information one party (the <strong>Discloser</strong>) gives the other (the <strong>Recipient</strong>) for the Purpose, in any form, that is marked as confidential or that a reasonable person would understand to be confidential.</p>
+<p data-if="direction=one-way">Confidential Information is any information {{discloser|short name of the party that discloses}} (the <strong>Discloser</strong>) gives the other party (the <strong>Recipient</strong>) for the Purpose, in any form, that is marked as confidential or that a reasonable person would understand to be confidential.</p>
+<p>Information is not confidential if the Recipient can show that it:</p>
+<ol>
+<li>was public, or became public without a breach of this agreement;</li>
+<li>was already lawfully known to the Recipient, or was received from someone who was free to share it;</li>
+<li>was developed by the Recipient without using the Confidential Information.</li>
+</ol>
+<aside class="note">Mutual is the quick choice: the other side signs a text that treats both alike. Large companies often ask you to mark every document as confidential. If you accept that, really do it, or the unmarked file is unprotected. In EU law a trade secret is protected only if its holder took reasonable steps to keep it secret (Directive (EU) 2016/943, Art. 2(1)(c)). This agreement is one such step.</aside>
+</section>
+
+<section class="clause" id="duties">
+<h2>What the Recipient does and does not do</h2>
+<p>The Recipient uses Confidential Information only for the Purpose, protects it at least as carefully as its own confidential information, and shares it only with employees, contractors, group companies and advisers who need it for the Purpose and are bound to keep it confidential.</p>
+<p>The Recipient answers for the people and companies it shares the information with.</p>
+<p data-if="ai_tools_limited" data-label="forbid feeding the information into AI tools that train on it">The Recipient does not enter Confidential Information into an AI service whose provider may use it to train models or for any purpose of its own.</p>
+<p>If a law, a court or an authority requires disclosure, the Recipient discloses only what is required and, where the law allows it, tells the Discloser first.</p>
+<p>If the Recipient learns that Confidential Information was lost, or was seen or used by someone who had no right to it, it tells the Discloser without undue delay and helps to limit the damage.</p>
+<p>Nothing in this agreement stops anyone from reporting a breach of law to an authority or in another way that the law protects.</p>
+<aside class="note">Check that you can keep the AI clause yourself: note takers in meetings and coding assistants count. If a tool on your side may train on what you enter, change the setting or the tool before you sign.</aside>
+</section>
+
+<section class="clause" id="term">
+<h2>How long it lasts</h2>
+<p>This agreement covers information shared within {{sharing_period|for example 12 months}} from its date. Either party may end this period earlier with {{end_notice_days|number}} days' notice.</p>
+<p>The duties in clause <a data-ref="duties"></a> last for {{confidentiality_period|for example 3 years}} from the day the information was shared, and for a trade secret as long as it remains one.</p>
+<p>When the Discloser asks, the Recipient deletes or returns the information within {{return_days|number}} days. It may keep copies that the law requires, and routine backups until they are overwritten, under the same duties.</p>
+<aside class="note">Rule of thumb: two to five years. The other side may ask for "unlimited". Fallback: unlimited for source code and trade secrets, a fixed period for the rest.</aside>
+</section>
+
+<section class="clause" id="rights">
+<h2>What this agreement does not do</h2>
+<p>Nobody transfers or licenses any rights in the information. Nobody is obliged to share anything or to sign a further contract. The information is provided as it is.</p>
+<p>Each party may work with the other's competitors and may develop similar products, as long as it does not use the other's Confidential Information.</p>
+<p>Personal data is not shared under this agreement. If it becomes necessary, the parties first sign the documents data protection law requires.</p>
+<aside class="note">The second paragraph matters to a startup. An NDA that also forbids competing products, or hands over ideas you have during the talks, is a different contract. Refuse those parts.</aside>
+</section>
+
+<section class="clause" id="penalty" data-if="penalty" data-label="contractual penalty for a breach">
+<h2>Contractual penalty</h2>
+<p>For each breach of clause <a data-ref="duties"></a> for which the Recipient is responsible, the Recipient pays {{penalty_amount|amount and currency}}. The Discloser may claim damages above that amount.</p>
+<aside class="note">Common in Poland, Germany and the Netherlands. A founder who mostly receives information should not agree to one lightly: it applies to you as well. The last sentence is needed in Poland, where otherwise the penalty is all you get (Civil Code Art. 484 § 1). Courts can reduce an excessive penalty in Poland (Art. 484 § 2), France (Civil Code Art. 1231-5), the Netherlands (BW 6:94) and Estonia (VÕS § 162). In Germany a merchant cannot ask for that (§ 348 HGB), so the amount you sign is the amount you pay. English law has its own test for penalties: ask an English lawyer or leave this out.</aside>
+</section>
+
+<section class="clause" id="law">
+<h2>Law and disputes</h2>
+<p>{{governing_law|for example Polish}} law applies, without its rules that point to the law of another country. The courts of {{courts|city}} decide disputes. Either party may ask any competent court for an urgent order.</p>
+<p>Changes to this agreement need the form in which it was signed. The parties may sign electronically.</p>
+</section>
+
+<table class="signatures">
+<tr><td><strong>{{ours.short}}</strong></td><td><strong>{{theirs.short}}</strong></td></tr>
+<tr><td>{{ours.signatory}}<br><br><span class="blank"></span><br>Date: <span class="blank"></span></td><td>{{theirs.signatory}}<br><br><span class="blank"></span><br>Date: <span class="blank"></span></td></tr>
+</table>
+</body>
+</html>

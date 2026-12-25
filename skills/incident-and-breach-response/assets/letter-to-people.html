@@ -1,0 +1,38 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="review" content="lawyer">
+<title>Your data: what happened and what you can do</title>
+</head>
+<body>
+<p class="meta">{{company.name|full company name}}, {{company.address|address}}<br>{{date|date}}</p>
+<h1>{{headline|for example: Someone had access to your name and email address}}</h1>
+<aside class="note">One message about this and nothing else (EDPB Guidelines 9/2022, para 89). Write separate versions for groups whose data differs. Do not send it through a channel the attacker may control. No tracking.</aside>
+<p>{{salutation|Dear ...}},</p>
+<p>{{what_happened|two to four sentences: what happened, from when to when, how we found out. No adjectives}}</p>
+
+<h2>Which of your data is affected</h2>
+<ul><li data-each="data">{{.item|one kind of data}}</li></ul>
+<p data-if="not_affected" data-label="something people will worry about is certainly not affected">Not affected: {{not_affected_text|only what you have verified}}.</p>
+
+<h2>What this can mean for you</h2>
+<p>{{consequences|what could realistically happen, in plain words}}</p>
+
+<h2>What you can do now</h2>
+<ol><li data-each="advice">{{.step|one concrete step}}</li></ol>
+
+<h2>What we have done</h2>
+<ul><li data-each="done">{{.item|one measure}}</li></ul>
+<p>{{reported|we have informed the data protection authority (name) and the police, or what is true}}</p>
+
+<h2>What we do not know yet</h2>
+<p>{{unknown|open points and when you will write again, or: we have finished the investigation}}</p>
+
+<h2>Questions</h2>
+<p>Write or call: {{contact.name|name or data protection officer}}, {{contact.email|email}}, {{contact.phone|phone}}, {{contact.hours|when somebody answers}}. You find this message on our own site too: {{page|address you can type yourself}}. We will never ask you for your password or payment details because of this.</p>
+<p>You can also contact the data protection authority: {{authority|name and website}}.</p>
+<p>This should not have happened, and we are sorry.</p>
+<p>{{signed|name and function of a founder}}</p>
+</body>
+</html>

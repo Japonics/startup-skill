@@ -1,0 +1,35 @@
+{
+  "_status": {
+    "reviewed_by": null,
+    "reviewed_on": null
+  },
+  "_note": "Zmyślone firmy i liczby. Pokazuje kompletny plik danych, nie jest rekomendacją. Daty bez \"r.\", bo dodaje je wzór.",
+  "direction": "mutual",
+  "ai_tools_limited": true,
+  "penalty": false,
+  "date": "20 grudnia 2026",
+  "ours": {
+    "short": "Zmianownik",
+    "name": "Zmianownik sp. z o.o.",
+    "register": "KRS 0000000000",
+    "address": "ul. Przykładowa 1, 00-000 Warszawa",
+    "email": "umowy@zmianownik.example",
+    "signatory": "Anna Przykładowa, prezeska zarządu"
+  },
+  "theirs": {
+    "short": "Bigco",
+    "name": "Bigco GmbH & Co. KG",
+    "register": "HRB 000, Berlin",
+    "address": "Musterweg 2, 10000 Berlin",
+    "email": "zakupy@bigco.example",
+    "signatory": "Bo Example, dyrektor zarządzający"
+  },
+  "purpose": "pilotaż programu do układania grafików Zmianownik Grafik w magazynie Bigco",
+  "discloser": "Zmianownik",
+  "sharing_period": "12 miesięcy",
+  "end_notice_days": 14,
+  "confidentiality_period": "3 lata",
+  "return_days": 14,
+  "penalty_amount": "20 000 zł",
+  "courts": "Warszawa"
+}

@@ -1,0 +1,55 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="review" content="lawyer">
+<title>Notice of a personal data breach to a customer</title>
+</head>
+<body>
+<h1>Notice of a personal data breach</h1>
+<p class="meta">From: {{processor.name|our full company name}} (processor). To: {{customer.name|full company name}} (controller), {{customer.contact|incident address named in the contract}}. Sent: {{sent|date, time, time zone}}. Notice no. {{number|1, 2, 3}}.</p>
+<aside class="note">GDPR Art. 33(2): without undue delay, without assessing the risk first. Send the first notice with what you know. One notice for each customer, and never name another customer. Check the contract for hours, address and form. The lawyer checks the template now, in calm times, so that in an incident only facts are new.</aside>
+<p>We process personal data for you under {{contract|name and date of the data processing agreement}}. We inform you under Article 33(2) GDPR.</p>
+<p data-if="contract_deadline" data-label="the contract sets its own deadline for this notice">The contract asks for this notice {{contract_clause|within how many hours, which clause}}.</p>
+
+<h2>In short</h2>
+<p><strong>{{summary|one or two sentences: what happened and that your data is, may be, or is not known to be affected}}</strong></p>
+<table>
+<tbody>
+<tr><th>Aware since</th><td>{{aware|date, time, time zone}}</td></tr>
+<tr><th>Period of the breach</th><td>{{period|from, to, or still going on}}</td></tr>
+<tr><th>State</th><td>{{state|stopped, being contained, unknown}}</td></tr>
+<tr><th>Next message</th><td>{{next_update|date and time}}</td></tr>
+</tbody>
+</table>
+
+<h2>What we know</h2>
+<table>
+<thead><tr><th>Point</th><th>Facts</th><th>Certain, estimated or open</th></tr></thead>
+<tbody>
+<tr><td>What happened</td><td>{{facts.what|short description}}</td><td>{{status.what|certain}}</td></tr>
+<tr><td>Kind of breach</td><td>{{facts.kind|confidentiality, integrity, availability}}</td><td>{{status.kind|certain}}</td></tr>
+<tr><td>Your data concerned</td><td>{{facts.data|categories}}</td><td>{{status.data|estimated}}</td></tr>
+<tr><td>People concerned</td><td>{{facts.people|categories and number, about}}</td><td>{{status.people|estimated}}</td></tr>
+<tr><td>Who had access</td><td>{{facts.recipient|unknown person, another user, nobody according to logs}}</td><td>{{status.recipient|open}}</td></tr>
+<tr><td>Protection of the data</td><td>{{facts.protection|encrypted or not, keys}}</td><td>{{status.protection|certain}}</td></tr>
+<tr><td>Possible consequences</td><td>{{facts.consequences|as far as we can judge without knowing how you use the data}}</td><td>{{status.consequences|estimated}}</td></tr>
+</tbody>
+</table>
+
+<h2>What we did</h2>
+<ul><li data-each="measures">{{.item|measure and time}}</li></ul>
+
+<h2>What we ask you to do</h2>
+<ul><li data-each="requests">{{.item|for example rotate the API key, check accounts}}</li></ul>
+
+<h2>Who decides about further notices</h2>
+<p>As the controller you assess the risk to the people and decide whether to notify your data protection authority and the people. We give you what you need for it. We do not contact your users unless you ask us in writing.</p>
+<p data-if="subprocessor" data-label="the breach happened at our sub-processor">The breach happened at our sub-processor {{subprocessor_name|company}}, which informed us on {{subprocessor_informed|date and time}}.</p>
+
+<h2>Contact</h2>
+<p>{{contact.name|name}}, {{contact.email|email}}, {{contact.phone|phone, reachable from when to when}}. The list of affected records is ready for you through {{evidence|secure channel, or: by date}}.</p>
+<p>This notice reports facts as known at the time of sending. It does not state who is liable.</p>
+<aside class="note">The last sentence is usual and fair. Do not add to it: a page of disclaimers in an incident costs the trust that the quick notice earned.</aside>
+</body>
+</html>

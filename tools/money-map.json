@@ -1,0 +1,225 @@
+{
+  "id": "money-map",
+  "type": "calculator",
+  "title": {
+    "pl": "Ile kosztują te same pieniądze",
+    "en": "What the same money costs"
+  },
+  "intro": {
+    "pl": "Porównaj trzy sposoby na sfinansowanie tego samego projektu.",
+    "en": "Compare three ways to pay for the same project."
+  },
+  "inputs": [
+    {
+      "id": "amount",
+      "label": {
+        "pl": "Koszt projektu",
+        "en": "Project cost"
+      },
+      "unit": {
+        "pl": "€",
+        "en": "€"
+      },
+      "value": 100000,
+      "min": 5000,
+      "max": 1000000,
+      "step": 5000
+    },
+    {
+      "id": "cover",
+      "label": {
+        "pl": "Ile pokrywa dotacja",
+        "en": "Share covered by the grant"
+      },
+      "hint": {
+        "pl": "Sprawdź w regulaminie naboru",
+        "en": "Check the rules of the call"
+      },
+      "unit": {
+        "pl": "%",
+        "en": "%"
+      },
+      "value": 70,
+      "min": 10,
+      "max": 100,
+      "step": 5
+    },
+    {
+      "id": "advance",
+      "label": {
+        "pl": "Zaliczka z dotacji",
+        "en": "Grant paid in advance"
+      },
+      "hint": {
+        "pl": "Część dotacji wypłacana przed wydatkami, 0 przy samej refundacji",
+        "en": "Part of the grant paid before you spend, 0 when it is reimbursement only"
+      },
+      "unit": {
+        "pl": "%",
+        "en": "%"
+      },
+      "value": 0,
+      "min": 0,
+      "max": 100,
+      "step": 5
+    },
+    {
+      "id": "rate",
+      "label": {
+        "pl": "Oprocentowanie pożyczki",
+        "en": "Loan interest rate"
+      },
+      "unit": {
+        "pl": "% rocznie",
+        "en": "% a year"
+      },
+      "value": 8,
+      "min": 0,
+      "max": 30,
+      "step": 0.5
+    },
+    {
+      "id": "months",
+      "label": {
+        "pl": "Okres spłaty",
+        "en": "Repayment period"
+      },
+      "unit": {
+        "pl": "miesięcy",
+        "en": "months"
+      },
+      "value": 24,
+      "min": 6,
+      "max": 84,
+      "step": 6
+    },
+    {
+      "id": "equity",
+      "label": {
+        "pl": "Udział dla inwestora",
+        "en": "Investor's share"
+      },
+      "unit": {
+        "pl": "%",
+        "en": "%"
+      },
+      "value": 15,
+      "min": 1,
+      "max": 50,
+      "step": 1
+    },
+    {
+      "id": "exit",
+      "label": {
+        "pl": "Wartość firmy przy sprzedaży",
+        "en": "Company value at sale"
+      },
+      "hint": {
+        "pl": "Twoje założenie, nie prognoza",
+        "en": "Your assumption, not a forecast"
+      },
+      "unit": {
+        "pl": "€",
+        "en": "€"
+      },
+      "value": 3000000,
+      "min": 0,
+      "max": 50000000,
+      "step": 250000
+    }
+  ],
+  "outputs": [
+    {
+      "id": "front",
+      "label": {
+        "pl": "Gotówka potrzebna na start przy dotacji",
+        "en": "Cash needed up front with the grant"
+      },
+      "formula": "amount - amount * cover / 100 * advance / 100",
+      "format": "money",
+      "currency": "EUR"
+    },
+    {
+      "id": "grantcost",
+      "label": {
+        "pl": "Dotacja: Twój wkład",
+        "en": "Grant: your contribution"
+      },
+      "formula": "amount * (100 - cover) / 100",
+      "format": "money",
+      "currency": "EUR"
+    },
+    {
+      "id": "payment",
+      "label": {
+        "pl": "Miesięczna rata pożyczki",
+        "en": "Monthly loan payment"
+      },
+      "formula": "rate > 0 ? amount * rate / 1200 / (1 - pow(1 + rate / 1200, 0 - months)) : amount / months",
+      "format": "money",
+      "currency": "EUR"
+    },
+    {
+      "id": "loancost",
+      "label": {
+        "pl": "Pożyczka: odsetki",
+        "en": "Loan: interest"
+      },
+      "formula": "payment * months - amount",
+      "format": "money",
+      "currency": "EUR"
+    },
+    {
+      "id": "equitycost",
+      "label": {
+        "pl": "Inwestor: jego część ceny",
+        "en": "Investor: their part of the price"
+      },
+      "formula": "exit * equity / 100",
+      "format": "money",
+      "currency": "EUR",
+      "primary": true
+    }
+  ],
+  "bars": [
+    "grantcost",
+    "loancost",
+    "equitycost"
+  ],
+  "verdicts": [
+    {
+      "when": "equitycost < loancost",
+      "tone": "warn",
+      "text": {
+        "pl": "Przy tej wartości firmy inwestor kosztuje mniej niż odsetki, ale sprzedaż za taką kwotę może go nie interesować.",
+        "en": "At this company value the investor costs less than the interest, but a sale at that price may not interest them."
+      }
+    },
+    {
+      "when": "true",
+      "tone": "good",
+      "text": {
+        "pl": "Przy udanej sprzedaży udziały są droższe niż odsetki. Za to przy porażce inwestorowi zwykle nic nie oddajesz, a pożyczkę dalej spłacasz.",
+        "en": "If the sale succeeds, shares cost more than interest. If the company fails, you usually owe the investor nothing, while the loan still has to be repaid."
+      }
+    }
+  ],
+  "note": {
+    "pl": "Równe raty, bez prowizji i podatków. Kwota dla inwestora nie uwzględnia kolejnych rund ani preferencji przy podziale ceny.",
+    "en": "Equal instalments, no fees or taxes. The investor's amount ignores later rounds and preferences in how the price is split."
+  },
+  "article": {
+    "title": {
+      "pl": "Mapa pieniędzy",
+      "en": "The money map"
+    },
+    "url": {
+      "en": "https://japonics.io/startups/cookbook/money-map",
+      "pl": "https://japonics.io/startupy/cookbook/mapa-pieniedzy"
+    },
+    "chapter": "funding",
+    "checkedOn": "2026-12-22",
+    "validUntil": "2027-06-20",
+    "review": "lawyer"
+  }
+}

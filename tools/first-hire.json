@@ -1,0 +1,123 @@
+{
+  "id": "first-hire",
+  "type": "builder",
+  "title": {
+    "pl": "Ogłoszenie, które opisuje pracę",
+    "en": "A job ad that describes the work"
+  },
+  "intro": {
+    "pl": "Wypełnij pola. Jeśli któregoś nie umiesz wypełnić, na zatrudnienie jest jeszcze za wcześnie.",
+    "en": "Fill in the fields. If you cannot fill one in, it is too early to hire."
+  },
+  "fields": [
+    {
+      "id": "role",
+      "label": {
+        "pl": "Stanowisko, nazwa neutralna płciowo",
+        "en": "Job title"
+      },
+      "placeholder": {
+        "pl": "Osoba do obsługi klienta",
+        "en": "Customer support specialist"
+      }
+    },
+    {
+      "id": "company",
+      "label": {
+        "pl": "Firma w jednym zdaniu",
+        "en": "The company in one sentence"
+      },
+      "placeholder": {
+        "pl": "Robimy aplikację do rezerwacji wizyt dla małych gabinetów",
+        "en": "We make a booking app for small medical practices"
+      }
+    },
+    {
+      "id": "result",
+      "label": {
+        "pl": "Wynik po trzech miesiącach",
+        "en": "Result after three months"
+      },
+      "placeholder": {
+        "pl": "Klienci dostają odpowiedź w ciągu 4 godzin roboczych",
+        "en": "Customers get an answer within 4 working hours"
+      },
+      "multiline": true
+    },
+    {
+      "id": "tasks",
+      "label": {
+        "pl": "Trzy rzeczy, które robi się co tydzień",
+        "en": "Three things done every week"
+      },
+      "placeholder": {
+        "pl": "Odpowiedzi na zgłoszenia, rozmowy wdrożeniowe, poprawianie instrukcji",
+        "en": "Answering tickets, onboarding calls, improving the help pages"
+      },
+      "multiline": true
+    },
+    {
+      "id": "must",
+      "label": {
+        "pl": "Co trzeba umieć pierwszego dnia",
+        "en": "What you need on day one"
+      },
+      "placeholder": {
+        "pl": "Jasno pisać i spokojnie rozmawiać ze zdenerwowanym klientem",
+        "en": "Clear writing and a calm voice with an upset customer"
+      },
+      "multiline": true
+    },
+    {
+      "id": "pay",
+      "label": {
+        "pl": "Widełki i rodzaj umowy",
+        "en": "Pay range and contract"
+      },
+      "placeholder": {
+        "pl": "2800-3400 € brutto miesięcznie, umowa o pracę",
+        "en": "€2,800-3,400 gross a month, employment contract"
+      }
+    },
+    {
+      "id": "place",
+      "label": {
+        "pl": "Miejsce i godziny",
+        "en": "Place and hours"
+      },
+      "placeholder": {
+        "pl": "Zdalnie, wspólne godziny 10-14",
+        "en": "Remote, shared hours 10:00-14:00"
+      }
+    },
+    {
+      "id": "test",
+      "label": {
+        "pl": "Próbka pracy: zadanie, czas i zapłata",
+        "en": "Work sample: task, time and pay"
+      },
+      "placeholder": {
+        "pl": "Odpowiedź na dwa zgłoszenia, 60 minut, 30 €",
+        "en": "Answer two tickets, 60 minutes, €30"
+      }
+    }
+  ],
+  "template": {
+    "pl": "Szukamy: [[role]]\n\n[[company]].\n\nPo trzech miesiącach poznamy, że się udało, po tym:\n[[result]]\n\nCo tydzień:\n[[tasks]]\n\nNa start potrzebne:\n[[must]]\nReszty nauczysz się u nas.\n\nWynagrodzenie i umowa: [[pay]]\nMiejsce i godziny: [[place]]\n\nJak wybieramy:\n1. Krótka rozmowa, 20 minut.\n2. Próbka pracy: [[test]].\n3. Rozmowa o próbce i te same pytania dla każdej osoby.\nOdpowiadamy każdemu, także gdy odmawiamy.",
+    "en": "We are looking for: [[role]]\n\n[[company]].\n\nAfter three months we will know it worked because:\n[[result]]\n\nEvery week:\n[[tasks]]\n\nNeeded from the start:\n[[must]]\nYou will learn the rest with us.\n\nPay and contract: [[pay]]\nPlace and hours: [[place]]\n\nHow we choose:\n1. A short call, 20 minutes.\n2. A work sample: [[test]].\n3. A conversation about the sample, with the same questions for everyone.\nWe reply to every candidate, including those we turn down."
+  },
+  "article": {
+    "title": {
+      "pl": "Pierwsza osoba w zespole",
+      "en": "Your first hire"
+    },
+    "url": {
+      "en": "https://japonics.io/startups/cookbook/first-hire",
+      "pl": "https://japonics.io/startupy/cookbook/pierwsza-osoba-w-zespole"
+    },
+    "chapter": "team",
+    "checkedOn": "2026-12-22",
+    "validUntil": "2027-04-01",
+    "review": "lawyer"
+  }
+}

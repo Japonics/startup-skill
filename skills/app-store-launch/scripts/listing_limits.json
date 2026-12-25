@@ -1,0 +1,80 @@
+{
+ "_about": "Length limits of the store fields as the stores document them. They are constants of the forms, not law, and they change. Open the source again before a submission and update 'checked'. unit: characters or bytes (UTF-8).",
+ "recheck_after_days": 90,
+ "fields": {
+  "apple.name": {
+   "max": 30,
+   "unit": "characters",
+   "source": "https://developer.apple.com/help/app-store-connect/reference/app-information/app-and-compliance-information",
+   "checked": "2026-12-25",
+   "min": 2,
+   "required": true
+  },
+  "apple.subtitle": {
+   "max": 30,
+   "unit": "characters",
+   "source": "https://developer.apple.com/help/app-store-connect/reference/app-information/app-and-compliance-information",
+   "checked": "2026-12-25"
+  },
+  "apple.promotional_text": {
+   "max": 170,
+   "unit": "characters",
+   "source": "https://developer.apple.com/help/app-store-connect/reference/app-information/platform-version-information",
+   "checked": "2026-12-25",
+   "note": "Does not affect search ranking. Can be changed without a new version."
+  },
+  "apple.keywords": {
+   "max": 100,
+   "unit": "bytes",
+   "source": "https://developer.apple.com/help/app-store-connect/reference/app-information/platform-version-information",
+   "checked": "2026-12-25",
+   "note": "The field reference says bytes, Apple's search page says characters. Bytes is the stricter reading: letters such as ł, ö, é take two."
+  },
+  "apple.description": {
+   "max": 4000,
+   "unit": "characters",
+   "source": "https://developer.apple.com/help/app-store-connect/reference/app-information/platform-version-information",
+   "checked": "2026-12-25",
+   "required": true
+  },
+  "apple.whats_new": {
+   "max": 4000,
+   "unit": "characters",
+   "source": "https://developer.apple.com/help/app-store-connect/reference/app-information/platform-version-information",
+   "checked": "2026-12-25"
+  },
+  "apple.review_notes": {
+   "max": 4000,
+   "unit": "bytes",
+   "source": "https://developer.apple.com/help/app-store-connect/reference/app-information/platform-version-information",
+   "checked": "2026-12-25"
+  },
+  "google.title": {
+   "max": 30,
+   "unit": "characters",
+   "source": "https://support.google.com/googleplay/android-developer/answer/9859152",
+   "checked": "2026-12-25",
+   "required": true
+  },
+  "google.short_description": {
+   "max": 80,
+   "unit": "characters",
+   "source": "https://support.google.com/googleplay/android-developer/answer/9859152",
+   "checked": "2026-12-25",
+   "required": true
+  },
+  "google.full_description": {
+   "max": 4000,
+   "unit": "characters",
+   "source": "https://support.google.com/googleplay/android-developer/answer/9859152",
+   "checked": "2026-12-25",
+   "required": true
+  },
+  "google.release_notes": {
+   "max": 500,
+   "unit": "characters",
+   "source": "https://support.google.com/googleplay/android-developer/answer/9859348",
+   "checked": "2026-12-25"
+  }
+ }
+}

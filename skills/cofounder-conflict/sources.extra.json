@@ -1,0 +1,47 @@
+[
+  { "topic": "Method: working together, hard conversations, disputes (practitioners' views, used as opinion)", "sources": [
+    {"title": "Y Combinator: Startup School Week 5 Recap, Kevin Hale, How to Work Together (2 October 2019, with transcript)", "url": "https://www.ycombinator.com/blog/startup-school-week-5-recap-kirsty-nathoo-and-kevin-hale", "note": "the four behaviours from Gottman's research and an antidote for each, dividing areas with signs of success and trouble, a written disagreement process, observation-feeling-need-request, emotional debt, three levels of conversation, check-in topics", "opened": "2026-12-24"},
+    {"title": "Y Combinator: Amy Buechler and Michael Seibel on Founder Coaching and Having Hard Conversations (27 March 2019)", "url": "https://www.ycombinator.com/blog/amy-buechler-and-michael-seibel-on-founder-coaching-and-having-hard-conversations", "note": "schedule the conversation, map roles first, talk about the task and from one's own experience, state role changes plainly, the timer practice, fights about minor matters as a sign of unclear ownership, resentment over equity, peers as coaches, revisiting roles every six to eight months", "opened": "2026-12-24"},
+    {"title": "Y Combinator: Turning a Best Friend into a Co-Founder (Michael Seibel, 1 April 2016)", "url": "https://www.ycombinator.com/blog/ask-yc-best-friends-cofounders", "note": "each founder owns areas with the final say, which makes disagreements manageable", "opened": "2026-12-24"},
+    {"title": "Paul Graham: The 18 Mistakes That Kill Startups (October 2006)", "url": "https://www.paulgraham.com/startupmistakes.html", "note": "about a fifth of YC-funded startups had lost a founder by then; a departure need not kill the company; most disputes come from the people and can be raised before starting", "opened": "2026-12-24"},
+    {"title": "de Wit, Greer, Jehn: The paradox of intragroup conflict: a meta-analysis (Journal of Applied Psychology, 2012)", "url": "https://repub.eur.nl/pub/37902", "note": "116 studies, 8,880 groups: relationship and process conflict harm group outcomes, task conflict has no strong negative link and is less harmful when not mixed with relationship conflict", "opened": "2026-12-24"}
+  ] },
+  { "topic": "Mediation in the European Union", "sources": [
+    {"title": "European Union: Directive 2008/52/EC on certain aspects of mediation in civil and commercial matters", "url": "https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX:32008L0052", "note": "scope (cross-border), definitions in Art. 3, enforceability in Art. 6, confidentiality in Art. 7, limitation periods in Art. 8, Denmark excluded", "opened": "2026-12-24"},
+    {"title": "European e-Justice Portal: Mediation", "url": "https://e-justice.europa.eu/topics/taking-legal-action/mediation_en", "note": "what mediation is, that it is usually quicker and cheaper than court, and that national rules differ", "opened": "2026-12-24"},
+    {"title": "European e-Justice Portal: Mediation in EU countries", "url": "https://e-justice.europa.eu/topics/taking-legal-action/mediation/mediation-eu-countries_en", "note": "the entry point to a national page for each of the 27 member states", "opened": "2026-12-24"}
+  ] },
+  { "topic": "Poland", "sources": [
+    {"title": "Poland: Kodeks spółek handlowych (consolidated text, Dz.U. 2024 poz. 18)", "url": "https://api.sejm.gov.pl/eli/acts/DU/2024/18/text.html", "note": "Art. 180 form of a share transfer, Art. 182 consent, Art. 202 § 4 to § 6 resignation of a board member including the last one; Art. 266 and 271 were outside the part we could read", "opened": "2026-12-24"}
+  ] },
+  { "topic": "Germany", "sources": [
+    {"title": "Germany: GmbHG, official English translation (as amended to 23 October 2024)", "url": "https://www.gesetze-im-internet.de/englisch_gmbhg/englisch_gmbhg.html", "note": "section 15 notarial form, section 39 registration of director changes, section 40 list of shareholders, section 61 dissolution on the suit of holders of one tenth of the capital", "opened": "2026-12-24"},
+    {"title": "Germany: Geldwäschegesetz, section 20", "url": "https://www.gesetze-im-internet.de/gwg_2017/__20.html", "note": "beneficial-owner details reported to the Transparenzregister without undue delay, electronically", "opened": "2026-12-25"}
+  ] },
+  { "topic": "France", "sources": [
+    {"title": "France, Entreprendre Service Public: Changer le dirigeant de la société", "url": "https://entreprendre.service-public.gouv.fr/vosdroits/F36173", "note": "decision, legal notice within a month, filing on the Guichet within a month, documents required", "opened": "2026-12-25"},
+    {"title": "France, Entreprendre Service Public: Déclaration des bénéficiaires effectifs", "url": "https://entreprendre.service-public.gouv.fr/vosdroits/F36703?lang=fr", "note": "who is a beneficial owner, amended declaration within 30 days, fee, sanctions", "opened": "2026-12-25"}
+  ] },
+  { "topic": "Netherlands", "sources": [
+    {"title": "Netherlands, KVK: Report a change", "url": "https://www.kvk.nl/en/report-a-change/", "note": "changes to officials go through My KVK; the page states a one-week period only for address changes", "opened": "2026-12-24"},
+    {"title": "Netherlands, Business.gov.nl: UBO register", "url": "https://business.gov.nl/regulations/ubo-register/", "note": "who is a UBO and the 7-day deadline for changes", "opened": "2026-12-25"},
+    {"title": "Netherlands, Wetboek+: Burgerlijk Wetboek, article 2:196", "url": "https://wetboekplus.nl/burgerlijk-wetboek-boek-2-artikel-196-uitgifte-en-levering/", "note": "shares in a BV pass only by notarial deed; the board then updates the shareholder register", "opened": "2026-12-24"}
+  ] },
+  { "topic": "Estonia", "sources": [
+    {"title": "Estonia: Commercial Code (English translation, Riigi Teataja)", "url": "https://www.riigiteataja.ee/public-api/api/v1/en/akt/527022024004/blob-html", "note": "section 149 transfer of a share, section 174 majorities, section 184 election, removal and resignation of management board members", "opened": "2026-12-24"}
+  ] },
+  { "topic": "United Kingdom", "sources": [
+    {"title": "United Kingdom, GOV.UK: Make changes to your private limited company", "url": "https://www.gov.uk/make-changes-to-your-limited-company", "note": "director changes reported to Companies House within 14 days", "opened": "2026-12-25"},
+    {"title": "United Kingdom, GOV.UK: People with significant control (PSCs)", "url": "https://www.gov.uk/guidance/people-with-significant-control-pscs", "note": "who is a PSC, 14 days to report a change, identity verification", "opened": "2026-12-25"},
+    {"title": "United Kingdom, GOV.UK: Tax when you buy shares", "url": "https://www.gov.uk/tax-buy-shares", "note": "Stamp Duty on stock transfer forms above a limit; current rate and limit", "opened": "2026-12-25"},
+    {"title": "United Kingdom: Companies Act 2006, section 994", "url": "https://www.legislation.gov.uk/ukpga/2006/46/section/994", "note": "the unfair prejudice petition", "opened": "2026-12-24"},
+    {"title": "United Kingdom: Companies Act 2006, section 168", "url": "https://www.legislation.gov.uk/ukpga/2006/46/section/168", "note": "removal of a director by ordinary resolution with special notice", "opened": "2026-12-24"}
+  ] },
+  { "topic": "Filings: provisions read", "sources": [
+    {"title": "Poland: KRS Act, consolidated text", "url": "https://api.sejm.gov.pl/eli/acts/DU/1997/769/text/U/D19970769Lj.pdf", "note": "Art. 22(1): seven days to file", "opened": "2026-12-25"},
+    {"title": "Poland: Commercial Companies Code, consolidated text", "url": "https://api.sejm.gov.pl/eli/acts/DU/2000/1037/text/U/D20001037Lj.pdf", "note": "Art. 188 share register and list of shareholders, Art. 202 resignation, Arts. 266 and 271 exclusion and dissolution by a court", "opened": "2026-12-25"},
+    {"title": "United Kingdom, GOV.UK: Completing a stock transfer form", "url": "https://www.gov.uk/guidance/stamp-duty-on-shares", "note": "30 days from signing to send the form and pay Stamp Duty", "opened": "2026-12-25"},
+    {"title": "Poland: AML act, consolidated text", "url": "https://api.sejm.gov.pl/eli/acts/DU/2018/723/text/U/D20180723Lj.pdf", "note": "Art. 60(1a): 14 days to update beneficial-owner data", "opened": "2026-12-25"},
+    {"title": "Poland: act on tax on civil law transactions (PCC), consolidated text", "url": "https://api.sejm.gov.pl/eli/acts/DU/2000/959/text/U/D20000959Lj.pdf", "note": "Art. 10(1): 14 days to declare and pay", "opened": "2026-12-25"}
+  ] }
+]

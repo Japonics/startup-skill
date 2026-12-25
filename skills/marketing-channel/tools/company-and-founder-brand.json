@@ -1,0 +1,119 @@
+{
+  "id": "company-and-founder-brand",
+  "type": "scorecard",
+  "title": {
+    "pl": "Czy marka firmy przetrwa miesiąc bez Ciebie",
+    "en": "Would the company brand survive a month without you"
+  },
+  "intro": {
+    "pl": "Zaznacz to, co jest prawdą dzisiaj. Plany się nie liczą.",
+    "en": "Tick what is true today. Plans do not count."
+  },
+  "statements": [
+    {
+      "text": {
+        "pl": "Domena, strona i poczta są zarejestrowane na firmę.",
+        "en": "The domain, website and email are registered to the company."
+      }
+    },
+    {
+      "text": {
+        "pl": "Firma ma własny profil tam, gdzie są klienci, a dostęp do niego mają dwie osoby.",
+        "en": "The company has its own profile where customers are, and two people can access it."
+      }
+    },
+    {
+      "text": {
+        "pl": "Lista mailowa i zgody należą do firmy.",
+        "en": "The mailing list and consents belong to the company."
+      },
+      "hint": {
+        "pl": "Kontakty zebrane na prywatnym profilu nie przechodzą na firmę same z siebie.",
+        "en": "Contacts gathered on a private profile do not pass to the company by themselves."
+      }
+    },
+    {
+      "text": {
+        "pl": "Potrafisz w trzech zdaniach napisać, w co firma wierzy i czego odmawia.",
+        "en": "You can write in three sentences what the company believes in and what it refuses."
+      }
+    },
+    {
+      "text": {
+        "pl": "Przynajmniej jeden klient poleca firmę, wymieniając jej nazwę, a nie Twoje nazwisko.",
+        "en": "At least one customer recommends the company by its name, not yours."
+      }
+    },
+    {
+      "text": {
+        "pl": "Ktoś poza Tobą umie opowiedzieć o produkcie i zrobił to już przed klientem.",
+        "en": "Someone besides you can explain the product and has already done so with a customer."
+      }
+    },
+    {
+      "text": {
+        "pl": "Twoje posty o własnym produkcie są jasno oznaczone.",
+        "en": "Your posts about your own product are clearly labelled."
+      }
+    },
+    {
+      "text": {
+        "pl": "Wspólnicy ustalili, kto publikuje w imieniu firmy i na jakie tematy.",
+        "en": "Co-founders have agreed who posts for the company and on which topics."
+      },
+      "hint": {
+        "pl": "Działasz w pojedynkę? Zaznacz, jeśli masz tę zasadę dla siebie.",
+        "en": "On your own? Tick it if you have set this rule for yourself."
+      }
+    }
+  ],
+  "results": [
+    {
+      "min": 0,
+      "title": {
+        "pl": "Firma to na razie Ty",
+        "en": "For now the company is you"
+      },
+      "body": {
+        "pl": "Na samym początku to normalne. Zacznij od domeny, poczty i listy mailowej, bo ich brak najtrudniej naprawić po czasie.",
+        "en": "That is normal at the very beginning. Start with the domain, email and mailing list, because those are the hardest to fix later."
+      }
+    },
+    {
+      "min": 50,
+      "title": {
+        "pl": "Dobra podstawa, jedna słaba strona",
+        "en": "A good base with a weak side"
+      },
+      "body": {
+        "pl": "Wybierz jedno niezaznaczone zdanie i załatw je w tym miesiącu. Najwięcej daje druga osoba, która umie opowiedzieć o produkcie.",
+        "en": "Pick one unticked statement and settle it this month. A second person who can explain the product gives you the most."
+      }
+    },
+    {
+      "min": 80,
+      "title": {
+        "pl": "Marka stoi na własnych nogach",
+        "en": "The brand stands on its own"
+      },
+      "body": {
+        "pl": "Możesz spokojnie rozwijać swój profil, bo firma ma z niego pożytek i od niego nie zależy. Wróć do tej listy przy zmianie w zespole.",
+        "en": "You can grow your own profile safely, because the company benefits from it without depending on it. Return to this list when the team changes."
+      }
+    }
+  ],
+  "article": {
+    "title": {
+      "pl": "Marka firmy a marka foundera",
+      "en": "Company brand and founder brand"
+    },
+    "url": {
+      "en": "https://japonics.io/startups/cookbook/company-and-founder-brand",
+      "pl": "https://japonics.io/startupy/cookbook/marka-firmy-i-foundera"
+    },
+    "chapter": "sales",
+    "checkedOn": "2026-12-22",
+    "validUntil": "2027-06-20",
+    "review": null
+  }
+}

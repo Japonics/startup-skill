@@ -1,0 +1,192 @@
+{
+  "id": "legal-form",
+  "type": "decision",
+  "title": {
+    "pl": "Znajdź formę na start",
+    "en": "Find a form to start with"
+  },
+  "intro": {
+    "pl": "Odpowiadaj o najbliższych 12 miesiącach. Nazwy form w Twoim kraju są pod narzędziem.",
+    "en": "Answer for the next 12 months. The names of the forms in your country are below the tool."
+  },
+  "questions": [
+    {
+      "id": "owners",
+      "text": {
+        "pl": "Kto będzie właścicielem?",
+        "en": "Who will own the business?"
+      },
+      "answers": [
+        {
+          "text": {
+            "pl": "Tylko ja",
+            "en": "Only me"
+          },
+          "next": "solo"
+        },
+        {
+          "text": {
+            "pl": "Ja i wspólnicy",
+            "en": "Me and co-founders"
+          },
+          "next": "work"
+        }
+      ]
+    },
+    {
+      "id": "solo",
+      "text": {
+        "pl": "Co najlepiej opisuje Twoją sytuację?",
+        "en": "What describes your situation best?"
+      },
+      "answers": [
+        {
+          "text": {
+            "pl": "Sprawdzam pomysł, sprzedaż będzie mała",
+            "en": "I am testing an idea and sales will be small"
+          },
+          "next": "small"
+        },
+        {
+          "text": {
+            "pl": "Mam klientów i małe ryzyko",
+            "en": "I have customers and low risk"
+          },
+          "next": "own"
+        },
+        {
+          "text": {
+            "pl": "Błąd mógłby kosztować klienta dużo pieniędzy",
+            "en": "A mistake could cost a customer a lot of money"
+          },
+          "next": "single"
+        },
+        {
+          "text": {
+            "pl": "Szukam wspólników lub inwestora",
+            "en": "I am looking for co-founders or an investor"
+          },
+          "next": "work"
+        }
+      ]
+    },
+    {
+      "id": "work",
+      "text": {
+        "pl": "Czy udziały będą często zmieniać właścicieli?",
+        "en": "Will shares change hands often?"
+      },
+      "hint": {
+        "pl": "Vesting, kilku aniołów, opcje dla zespołu, kolejne rundy.",
+        "en": "Vesting, several angels, options for the team, further rounds."
+      },
+      "answers": [
+        {
+          "text": {
+            "pl": "Tak, to nasz plan",
+            "en": "Yes, that is the plan"
+          },
+          "next": "flexible"
+        },
+        {
+          "text": {
+            "pl": "Raczej nie",
+            "en": "Probably not"
+          },
+          "next": "limited"
+        }
+      ]
+    }
+  ],
+  "results": [
+    {
+      "id": "small",
+      "title": {
+        "pl": "Własne nazwisko, mała skala",
+        "en": "Your own name, small scale"
+      },
+      "body": {
+        "pl": "Sprawdź, czy Twój kraj ma próg, poniżej którego sprzedajesz bez rejestracji albo na uproszczonych zasadach. Zapisuj każdą sprzedaż. Za długi odpowiadasz całym majątkiem.",
+        "en": "Check whether your country has a threshold below which you can sell without registering, or under simplified rules. Record every sale. You are liable for debts with everything you own."
+      },
+      "articles": [
+        "customer-conversations",
+        "first-price"
+      ]
+    },
+    {
+      "id": "own",
+      "title": {
+        "pl": "Działalność pod własnym nazwiskiem, z planem na później",
+        "en": "Sole trader, with a plan for later"
+      },
+      "body": {
+        "pl": "Najprostszy start i zwykle tańsza księgowość. Umowy z klientami i autorami pisz tak, by dało się je przenieść na spółkę.",
+        "en": "The simplest start and usually cheaper bookkeeping. Write contracts with customers and creators so they can move to a company."
+      },
+      "articles": [
+        "founder-social-insurance",
+        "who-owns-the-code"
+      ]
+    },
+    {
+      "id": "single",
+      "title": {
+        "pl": "Jednoosobowa spółka z ograniczoną odpowiedzialnością",
+        "en": "A one-person limited company"
+      },
+      "body": {
+        "pl": "Za długi odpowiada co do zasady spółka. Sprawdź, jakie składki i jaką pensję musi mieć jedyny właściciel. Zapytaj też o ubezpieczenie od odpowiedzialności zawodowej.",
+        "en": "As a rule the company is liable for its debts. Check what social contributions and salary a sole owner has to have. Ask about professional liability insurance too."
+      },
+      "articles": [
+        "first-30-days-of-a-company",
+        "founder-social-insurance"
+      ]
+    },
+    {
+      "id": "limited",
+      "title": {
+        "pl": "Zwykła spółka z ograniczoną odpowiedzialnością",
+        "en": "An ordinary limited company"
+      },
+      "body": {
+        "pl": "Forma znana bankom, klientom i księgowym. Przed podpisaniem ustalcie zasady na wypadek odejścia wspólnika.",
+        "en": "A form that banks, customers and accountants know. Before you sign, agree what happens when a co-founder leaves."
+      },
+      "articles": [
+        "founders-agreement",
+        "first-30-days-of-a-company"
+      ]
+    },
+    {
+      "id": "flexible",
+      "title": {
+        "pl": "Spółka, której udziały łatwo przenieść",
+        "en": "A company whose shares move easily"
+      },
+      "body": {
+        "pl": "Niektóre kraje mają formę pomyślaną o inwestorach, na przykład SAS we Francji i PSA w Polsce. W innych wystarczy zwykła spółka z dobrze napisaną umową. Zapytaj prawnika, ile kosztuje każda zmiana właściciela udziałów.",
+        "en": "Some countries have a form designed with investors in mind, such as the SAS in France and the PSA in Poland. In others an ordinary limited company with well-written articles will do. Ask a lawyer what each change of shareholder costs."
+      },
+      "articles": [
+        "vesting",
+        "stock-options"
+      ]
+    }
+  ],
+  "article": {
+    "title": {
+      "pl": "Działalność czy spółka",
+      "en": "Sole trader or limited company"
+    },
+    "url": {
+      "en": "https://japonics.io/startups/cookbook/legal-form",
+      "pl": "https://japonics.io/startupy/cookbook/forma-prawna-firmy"
+    },
+    "chapter": "company",
+    "checkedOn": "2026-12-22",
+    "validUntil": "2027-06-20",
+    "review": "lawyer"
+  }
+}

@@ -1,0 +1,264 @@
+{
+  "id": "merchant-of-record",
+  "type": "calculator",
+  "title": {
+    "en": "Does the higher fee pay off",
+    "pl": "Czy wyższa opłata się opłaca"
+  },
+  "intro": {
+    "en": "Compare your own payment provider with up to two merchants of record. Copy the fees from their price lists. All defaults are invented examples.",
+    "pl": "Porównaj własnego operatora płatności z najwyżej dwiema usługami merchant of record. Stawki przepisz z cenników. Wszystkie wartości startowe to zmyślone przykłady."
+  },
+  "inputs": [
+    {
+      "id": "sales",
+      "label": {
+        "en": "Sales a month",
+        "pl": "Sprzedaże miesięcznie"
+      },
+      "unit": {
+        "en": "sales",
+        "pl": "sprzedaży"
+      },
+      "value": 200,
+      "min": 1,
+      "max": 1000000,
+      "step": 1
+    },
+    {
+      "id": "price",
+      "label": {
+        "en": "Average price, tax included",
+        "pl": "Średnia cena, z podatkiem"
+      },
+      "unit": {
+        "en": "€",
+        "pl": "€"
+      },
+      "value": 20,
+      "min": 1,
+      "max": 10000,
+      "step": 1
+    },
+    {
+      "id": "admin",
+      "label": {
+        "en": "Monthly cost of foreign taxes",
+        "pl": "Miesięczny koszt zagranicznych podatków"
+      },
+      "hint": {
+        "en": "The extra your accountant charges plus your own time. Ask your accountant, because everything depends on this number.",
+        "pl": "Dopłata dla księgowości i Twój czas. Zapytaj księgowość, bo od tej liczby zależy cały wynik."
+      },
+      "unit": {
+        "en": "€",
+        "pl": "€"
+      },
+      "value": 150,
+      "min": 0,
+      "max": 20000,
+      "step": 10
+    },
+    {
+      "id": "ownpct",
+      "label": {
+        "en": "Own provider: percentage, with the tax tool",
+        "pl": "Własny operator: procent, razem z narzędziem do podatków"
+      },
+      "hint": {
+        "en": "Invented example. Enter the fee from the provider's price list.",
+        "pl": "Zmyślony przykład. Wpisz stawkę z cennika dostawcy."
+      },
+      "unit": {
+        "en": "%",
+        "pl": "%"
+      },
+      "value": 3,
+      "min": 0,
+      "max": 30,
+      "step": 0.1
+    },
+    {
+      "id": "ownfix",
+      "label": {
+        "en": "Own provider: fixed part",
+        "pl": "Własny operator: część stała"
+      },
+      "hint": {
+        "en": "Invented example. Convert to euro if the price list uses another currency.",
+        "pl": "Zmyślony przykład. Przelicz na euro, jeśli cennik jest w innej walucie."
+      },
+      "unit": {
+        "en": "€",
+        "pl": "€"
+      },
+      "value": 0.3,
+      "min": 0,
+      "max": 10,
+      "step": 0.01
+    },
+    {
+      "id": "apct",
+      "label": {
+        "en": "Merchant of record A: percentage",
+        "pl": "Merchant of record A: procent"
+      },
+      "hint": {
+        "en": "Invented example. Enter the fee from the provider's price list.",
+        "pl": "Zmyślony przykład. Wpisz stawkę z cennika dostawcy."
+      },
+      "unit": {
+        "en": "%",
+        "pl": "%"
+      },
+      "value": 6,
+      "min": 0,
+      "max": 30,
+      "step": 0.1
+    },
+    {
+      "id": "afix",
+      "label": {
+        "en": "Merchant of record A: fixed part",
+        "pl": "Merchant of record A: część stała"
+      },
+      "hint": {
+        "en": "Invented example. Convert to euro if the price list uses another currency.",
+        "pl": "Zmyślony przykład. Przelicz na euro, jeśli cennik jest w innej walucie."
+      },
+      "unit": {
+        "en": "€",
+        "pl": "€"
+      },
+      "value": 0.3,
+      "min": 0,
+      "max": 10,
+      "step": 0.01
+    },
+    {
+      "id": "bpct",
+      "label": {
+        "en": "Merchant of record B: percentage",
+        "pl": "Merchant of record B: procent"
+      },
+      "hint": {
+        "en": "Invented example. Comparing only one? Enter the same fees as for A.",
+        "pl": "Zmyślony przykład. Porównujesz tylko jedną usługę? Wpisz te same stawki co w A."
+      },
+      "unit": {
+        "en": "%",
+        "pl": "%"
+      },
+      "value": 7,
+      "min": 0,
+      "max": 30,
+      "step": 0.1
+    },
+    {
+      "id": "bfix",
+      "label": {
+        "en": "Merchant of record B: fixed part",
+        "pl": "Merchant of record B: część stała"
+      },
+      "hint": {
+        "en": "Invented example. Convert to euro if the price list uses another currency.",
+        "pl": "Zmyślony przykład. Przelicz na euro, jeśli cennik jest w innej walucie."
+      },
+      "unit": {
+        "en": "€",
+        "pl": "€"
+      },
+      "value": 0.4,
+      "min": 0,
+      "max": 10,
+      "step": 0.01
+    }
+  ],
+  "outputs": [
+    {
+      "id": "own",
+      "label": {
+        "en": "Own provider, with taxes on your side",
+        "pl": "Własny operator i podatki po Twojej stronie"
+      },
+      "formula": "sales * (price * ownpct / 100 + ownfix) + admin",
+      "format": "money",
+      "currency": "EUR"
+    },
+    {
+      "id": "first",
+      "label": {
+        "en": "Merchant of record A",
+        "pl": "Merchant of record A"
+      },
+      "formula": "sales * (price * apct / 100 + afix)",
+      "format": "money",
+      "currency": "EUR"
+    },
+    {
+      "id": "second",
+      "label": {
+        "en": "Merchant of record B",
+        "pl": "Merchant of record B"
+      },
+      "formula": "sales * (price * bpct / 100 + bfix)",
+      "format": "money",
+      "currency": "EUR"
+    },
+    {
+      "id": "saving",
+      "label": {
+        "en": "Monthly saving with the cheaper merchant of record",
+        "pl": "Miesięczna oszczędność z tańszą usługą"
+      },
+      "formula": "own - min(first, second)",
+      "format": "money",
+      "currency": "EUR",
+      "primary": true
+    }
+  ],
+  "verdicts": [
+    {
+      "when": "min(first, second) > sales * price * 0.15",
+      "tone": "warn",
+      "text": {
+        "en": "The fee takes more than 15% of the price. With low prices the fixed part weighs most: sell bundles or yearly plans, and ask the provider about pricing for small amounts.",
+        "pl": "Opłata zabiera ponad 15% ceny. Przy niskich cenach najwięcej waży część stała: sprzedawaj pakiety lub plany roczne i zapytaj dostawcę o cennik dla małych kwot."
+      }
+    },
+    {
+      "when": "saving <= 0",
+      "tone": "warn",
+      "text": {
+        "en": "With these numbers a merchant of record costs more than it saves. Come back when taxes take up more time.",
+        "pl": "Przy tych liczbach merchant of record kosztuje więcej, niż oszczędza. Wróć do tego, gdy podatki zaczną zabierać więcej czasu."
+      }
+    },
+    {
+      "when": "true",
+      "tone": "good",
+      "text": {
+        "en": "The fee may pay for itself. Now check whether your product qualifies and who will answer your customers.",
+        "pl": "Opłata może się zwrócić. Sprawdź teraz, czy Twój produkt się kwalifikuje i kto będzie odpowiadał klientom."
+      }
+    }
+  ],
+  "note": {
+    "en": "Subscriptions, business cards, cards from outside the EEA, currency conversion, payouts and disputes usually cost extra. Look for them in the price list.",
+    "pl": "Subskrypcje, karty firmowe, karty spoza EOG, przewalutowanie, wypłaty i spory zwykle kosztują dodatkowo. Poszukaj ich w cenniku."
+  },
+  "article": {
+    "title": {
+      "pl": "Merchant of record: kto rozliczy VAT za Ciebie",
+      "en": "Merchant of record: who settles the VAT for you"
+    },
+    "url": {
+      "en": "https://japonics.io/startups/cookbook/merchant-of-record",
+      "pl": "https://japonics.io/startupy/cookbook/merchant-of-record"
+    },
+    "chapter": "product",
+    "checkedOn": "2026-12-22",
+    "validUntil": "2027-03-22",
+    "review": "tax"
+  }
+}

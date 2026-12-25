@@ -1,0 +1,125 @@
+[
+  {
+    "topic": "Programme terms (each programme's own page)",
+    "sources": [
+      {
+        "title": "Y Combinator: The Y Combinator deal",
+        "url": "https://www.ycombinator.com/deal",
+        "note": "The model of a fixed part plus an uncapped MFN SAFE, the order of conversion, no fees and the advice to subtract other accelerators' fees, a list of accepted countries. Yardstick for the cost method.",
+        "opened": "2026-12-25"
+      },
+      {
+        "title": "Techstars: Investment terms",
+        "url": "https://www.techstars.com/newsroom/investment-terms",
+        "note": "A fixed part in common stock through a convertible equity agreement plus an uncapped MFN SAFE, a side letter with pro rata, drag-along and reporting, no cash fee, reorganisation required for non-approved countries.",
+        "opened": "2026-12-25"
+      },
+      {
+        "title": "a16z speedrun: FAQ",
+        "url": "https://speedrun.a16z.com/faq",
+        "note": "A fixed part for equity and a second cheque tied to the size and timing of the next round, pro rata, an option pool, no board seat, in person in San Francisco; accepted jurisdictions not stated.",
+        "opened": "2026-12-25"
+      },
+      {
+        "title": "Entrepreneurs First: London FAQs",
+        "url": "https://www.joinef.com/faqs/london/",
+        "note": "A payment at the start that carries no obligation, a SAFE for a fixed percentage, an optional uncapped MFN SAFE tied to moving to San Francisco with a Delaware company, local instruments for France, the UK and India.",
+        "opened": "2026-12-25"
+      },
+      {
+        "title": "Antler: Continental Europe",
+        "url": "https://eu.antler.co/",
+        "note": "A convertible for a fixed percentage, an uncapped MFN note and further money in the next round; fees and jurisdiction not stated.",
+        "opened": "2026-12-25"
+      },
+      {
+        "title": "Startup Wise Guys: Investment deal",
+        "url": "https://www.startupwiseguys.com/investment-deal/",
+        "note": "Negotiated equity, a programme fee invoiced after the investment, pro rata, accepted jurisdictions. The case of a fee stated openly.",
+        "opened": "2026-12-25"
+      },
+      {
+        "title": "Seedcamp: FAQs",
+        "url": "https://seedcamp.com/faqs/",
+        "note": "That Seedcamp is a fund, Seedsummit-based documents and a pre-seed advance subscription agreement.",
+        "opened": "2026-12-24"
+      },
+      {
+        "title": "EWOR: FAQ",
+        "url": "https://www.ewor.com/faq",
+        "note": "A capped part plus an uncapped MFN part; one track adds an equity tuition fee; no change of incorporation required.",
+        "opened": "2026-12-25"
+      },
+      {
+        "title": "Norrsken Evolve",
+        "url": "https://www.norrskenevolve.vc/",
+        "note": "An equity investment by a fund with a programme, pro rata on follow-ons, European priority.",
+        "opened": "2026-12-25"
+      },
+      {
+        "title": "ReaktorX",
+        "url": "https://reaktorx.com/",
+        "note": "A small cheque for a fixed percentage on a SAFE, for young first-time founders in Central and Eastern Europe.",
+        "opened": "2026-12-25"
+      },
+      {
+        "title": "Founder Institute: FAQ",
+        "url": "https://fi.co/faq",
+        "note": "An entrance fee with a refund rule, a warrant and its trigger. The example of a paid programme with published terms.",
+        "opened": "2026-12-25"
+      }
+    ]
+  },
+  {
+    "topic": "Method (Y Combinator's own people; one investor's view)",
+    "sources": [
+      {
+        "title": "Sam Altman: Getting into Y Combinator",
+        "url": "https://www.ycombinator.com/blog/getting-into-y-combinator/",
+        "note": "Join an accelerator only for money needed to survive or resources that make the company more successful; four ways to judge one (alumni, real track record, alumni network, behaviour before admission, including exploding offers); doing several accelerators raises expectations.",
+        "opened": "2026-12-24"
+      },
+      {
+        "title": "Y Combinator: Frequently asked questions",
+        "url": "https://www.ycombinator.com/faq",
+        "note": "The test of whether a programme improves the outcome by more than its share; parent-company requirement; expectations after a prior accelerator.",
+        "opened": "2026-12-24"
+      },
+      {
+        "title": "Y Combinator: Safe financing documents",
+        "url": "https://www.ycombinator.com/documents",
+        "note": "What cap-only, discount-only and uncapped MFN SAFEs and the pro rata side letter are; that non-US versions exist for three jurisdictions only; YC's advice to use a lawyer licensed where the company was formed.",
+        "opened": "2026-12-24"
+      },
+      {
+        "title": "Dalton Caldwell: How to apply and succeed at Y Combinator (Startup School, 2018)",
+        "url": "https://www.ycombinator.com/library/6t-how-to-apply-and-succeed-at-y-combinator",
+        "note": "Transcript read in full. The warning about advisers who ask for cash or equity against claims of access; the two real reasons a venture programme does not fit.",
+        "opened": "2026-12-24"
+      }
+    ]
+  },
+  {
+    "topic": "European law (primary sources)",
+    "sources": [
+      {
+        "title": "EUR-Lex: Commission Regulation (EU) 2023/2831 (de minimis aid)",
+        "url": "https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:32023R2831",
+        "note": "Art. 3(2): the ceiling per undertaking per Member State over any three years; Art. 3(5): non-grant aid counted at gross grant equivalent; Art. 6: central register. Why publicly funded programmes have a price.",
+        "opened": "2026-12-25"
+      },
+      {
+        "title": "EUR-Lex: Council Directive 2009/133/EC",
+        "url": "https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:32009L0133",
+        "note": "Art. 1, 3 and 8: tax protection for share exchanges covers companies from Member States only, so a programme-required move under a US parent is decided by national law.",
+        "opened": "2026-12-24"
+      },
+      {
+        "title": "Gesetze im Internet: GmbHG § 15",
+        "url": "https://www.gesetze-im-internet.de/gmbhg/__15.html",
+        "note": "Paragraphs 3 and 4: notarial form for transfers of GmbH shares and agreements to transfer. Example of a local formality that foreign programme documents ignore.",
+        "opened": "2026-12-24"
+      }
+    ]
+  }
+]

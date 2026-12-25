@@ -1,0 +1,168 @@
+<!doctype html>
+<html lang="pl">
+<head>
+<meta charset="utf-8">
+<meta name="review" content="both">
+<title>Umowa o współpracy</title>
+</head>
+<body>
+<h1 data-if="contract_type=dzielo" data-label="rodzaj umowy: dzielo (konkretny rezultat) albo uslugi (staranne działanie)">Umowa o współpracy (umowa o dzieło)</h1>
+<h1 data-if="contract_type=uslugi">Umowa o współpracy (umowa o świadczenie usług)</h1>
+<p class="meta">Data zawarcia: {{date|data ostatniego podpisu}}</p>
+
+<aside class="note"><strong>Najpierw się zatrzymaj.</strong> Praca określonego rodzaju pod kierownictwem firmy oraz w miejscu i czasie, które ona wyznacza, za wynagrodzeniem, to stosunek pracy, bez względu na nazwę umowy (art. 22 § 1 i § 1[1] Kodeksu pracy). Umowy o pracę nie wolno zastąpić cywilną, gdy te warunki się nie zmieniają (art. 22 § 1[2]). Liczy się zwykły tydzień, a nie dokument. Zanim wypełnisz wzór, uruchom ocenę z tej umiejętności osobno dla obu stron. Status i treść sprawdza prawnik od prawa pracy, a ZUS i podatki księgowość.</aside>
+<aside class="note"><strong>Kontrola Państwowej Inspekcji Pracy.</strong> Od 8 lipca 2026 r. obowiązuje ustawa z 11 marca 2026 r. (Dz.U. 2026 poz. 473). Inspektor może polecić usunięcie naruszeń, a gdy firma tego nie zrobi, okręgowy inspektor może w decyzji stwierdzić istnienie stosunku pracy (art. 11 ust. 1 pkt 7a i ust. 2 ustawy o PIP). Dotyczy to także osób na własnej działalności i umów zawartych wcześniej, które nadal trwały. Umowa o pracę powstaje wtedy co do zasady z datą decyzji, a skutki obejmują także podatki i składki (art. 34 ust. 2f i 2j). Wypowiedzenie współpracy w trakcie kontroli nie pomaga (art. 34 ust. 2g). Odwołanie do sądu wnosi się w ciągu miesiąca (art. 477[7b] KPC). O ustalenie stosunku pracy za wcześniejszy okres może wystąpić do sądu inspektor (art. 33a ust. 3 i 6), a niezależnie od niego sam Wykonawca.</aside>
+<aside class="note"><strong>Co można zrobić wcześniej.</strong> Główny Inspektor Pracy na wniosek firmy wydaje interpretację, czy opisana współpraca jest stosunkiem pracy (art. 14b ustawy o PIP). Chroni ona tylko wtedy, gdy rzeczywistość zgadza się z opisem. Kto miał już przed 8 lipca 2026 r. umowę cywilną, która w praktyce spełnia wszystkie cechy stosunku pracy, i w ciągu 12 miesięcy od tej daty sam zawrze umowę o pracę, nie odpowiada za wykroczenie z art. 281 § 1 pkt 1 Kodeksu pracy (art. 16 ustawy zmieniającej). Nie dotyczy to nowych umów.</aside>
+<aside class="note"><strong>Dzieło czy usługi.</strong> Dzieło to oznaczony, sprawdzalny rezultat: projekt, moduł, raport (art. 627 KC). Usługi to staranne działanie, na przykład utrzymanie systemu, konsultacje albo bieżący rozwój (art. 750 KC, przepisy o zleceniu). O rodzaju decyduje treść, a nie tytuł, a od rodzaju zależą składki i zasady rozliczeń. Stałe godziny co miesiąc bez określonego rezultatu to nie dzieło. Pytania do księgowości: składki przy obu rodzajach, zasady dla byłych pracowników firmy, forma opodatkowania Wykonawcy, VAT.</aside>
+
+<table>
+<thead><tr><th>Strona</th><th>Nazwa i numer</th><th>Adres</th><th>Podpisuje</th></tr></thead>
+<tbody>
+<tr><td><strong>Zamawiający</strong></td><td>{{ours.name|pełna nazwa spółki}}, {{ours.register|KRS, NIP}}</td><td>{{ours.address|adres siedziby}}</td><td>{{ours.signatory|imię, nazwisko i funkcja}}</td></tr>
+<tr><td><strong>Wykonawca</strong></td><td>{{theirs.name|imię, nazwisko i firma z CEIDG}}, {{theirs.register|NIP, REGON}}</td><td>{{theirs.address|adres działalności}}</td><td>{{theirs.signatory|imię i nazwisko}}</td></tr>
+</tbody>
+</table>
+
+<section class="clause" id="work">
+<h2>Przedmiot umowy</h2>
+<p>Wykonawca oświadcza, że prowadzi działalność gospodarczą wpisaną do CEIDG i zawiera tę umowę w jej ramach, w zakresie, którym zajmuje się zawodowo.</p>
+<p data-if="contract_type=dzielo">Wykonawca zobowiązuje się wykonać i wydać Zamawiającemu dzieła opisane w załączniku nr <a data-ref="statement"></a> (<strong>Rezultaty</strong>), w terminach tam podanych. Zamawiający zobowiązuje się je odebrać i zapłacić wynagrodzenie.</p>
+<p data-if="contract_type=uslugi">Wykonawca zobowiązuje się świadczyć z należytą starannością usługi opisane w załączniku nr <a data-ref="statement"></a>. Wszystko, co przy tym powstanie i zostanie przekazane Zamawiającemu, to <strong>Rezultaty</strong>. Za działania osób, którym powierzył pracę, Wykonawca odpowiada jak za własne.</p>
+<p>Kolejne zadania strony uzgadniają w nowym załączniku, zawartym w formie wymaganej dla tej umowy. Zamawiający nie musi ich proponować, a Wykonawca nie musi ich przyjmować.</p>
+<p>Zamawiający dostarcza informacje, dostępy i decyzje wymienione w załączniku nr <a data-ref="statement"></a>. Jeżeli się spóźni, terminy Wykonawcy przesuwają się o czas opóźnienia.</p>
+<aside class="note">Opisz rezultat i sposób sprawdzenia, że jest gotowy, a nie "usługi programistyczne, 160 godzin miesięcznie". Jeżeli Wykonawca jest członkiem zarządu spółki z o.o., spółkę reprezentuje rada nadzorcza albo pełnomocnik powołany uchwałą wspólników (art. 210 § 1 KSH).</aside>
+</section>
+
+<section class="clause" id="independence">
+<h2>Samodzielność Wykonawcy</h2>
+<p>Wykonawca sam decyduje, jak, kiedy i gdzie pracuje, i używa własnego sprzętu i narzędzi. Zamawiający określa oczekiwany efekt, a nie sposób i godziny pracy. Gdy zadanie można wykonać tylko w systemach albo w siedzibie Zamawiającego, Wykonawca przestrzega obowiązujących tam zasad bezpieczeństwa.</p>
+<p>Wykonawca może w tym samym czasie pracować dla innych. W czasie trwania umowy uprzedza Zamawiającego, zanim podejmie pracę dla podmiotu z tej grupy: {{conflicts|konkurenci wymienieni z nazwy albo opisani wąsko}}.</p>
+<p data-if="substitute" data-label="wykonawca może powierzyć pracę innej osobie">Wykonawca może powierzyć pracę wybranej przez siebie osobie o odpowiednich kwalifikacjach. Uprzedza o tym Zamawiającego, sam ją wynagradza i odpowiada za nią jak za siebie. Osoba ta wcześniej zobowiązuje się na piśmie do przestrzegania pkt od <a data-ref="ai"></a> do <a data-ref="data"></a>, a Wykonawca nabywa od niej prawa do Rezultatów w zakresie potrzebnym do wykonania pkt <a data-ref="rights"></a>.</p>
+<p data-if="!substitute">Wykonawca powierza pracę innym osobom tylko po uprzedniej zgodzie Zamawiającego, udzielonej na piśmie albo e-mailem, i odpowiada za nie jak za siebie.</p>
+<p>Wykonawca sam rozlicza swoje podatki i składki, utrzymuje wymagane wpisy i uprawnienia oraz ponosi zwykłe ryzyko swojej działalności.</p>
+<p>Strony nie zawierają umowy o pracę i nie zamierzają współpracować na jej warunkach. Jeżeli sposób współpracy zacznie przypominać zatrudnienie, zmieniają go albo zawierają umowę o pracę. Wspólnie sprawdzają to najpóźniej dnia {{status_review|data przed końcem umowy, nie rzadziej niż co sześć miesięcy}}.</p>
+<aside class="note">Każde zdanie w tym punkcie musi być prawdą. Prawo do zastępstwa, z którego nikt nigdy nie skorzysta, nie pomaga. Współpraca z czasem się zmienia: pojawia się codzienne spotkanie, stanowisko w firmowej stopce, prośba o urlop. Zapis, że Wykonawca zrzeka się roszczeń ze stosunku pracy, nie chroni firmy, więc go tu nie ma.</aside>
+</section>
+
+<section class="clause" id="acceptance">
+<h2>Wydanie i odbiór</h2>
+<p>W ciągu {{acceptance_days|liczba, na przykład 10}} dni roboczych od wydania Zamawiający sprawdza Rezultat z załącznikiem nr <a data-ref="statement"></a> i przyjmuje go albo podaje na piśmie lub e-mailem, co się z nim nie zgadza.</p>
+<p data-if="contract_type=dzielo">Wykonawca bezpłatnie usuwa niezgodności w rozsądnym terminie. Potem Zamawiający sprawdza Rezultat ponownie.</p>
+<p data-if="contract_type=uslugi">Niezgodności, które wynikają z braku należytej staranności Wykonawcy, Wykonawca usuwa bezpłatnie w rozsądnym terminie. Potem Zamawiający sprawdza Rezultat ponownie.</p>
+<p>Rezultat uważa się za przyjęty, jeżeli Zamawiający używa go w bieżącej działalności albo jeżeli nie odpowie ani w powyższym terminie, ani w ciągu 5 dni roboczych od przypomnienia, które Wykonawca wyśle po jego upływie e-mailem.</p>
+<p>Wykonawca bezpłatnie usuwa wady, za które odpowiada, także po przyjęciu Rezultatu. Okres zgłaszania wad, liczony od przyjęcia, wynosi {{warranty_period|na przykład 3 miesiące}}. <span data-if="contract_type=dzielo">Uprawnienia Zamawiającego z rękojmi pozostają bez zmian.</span></p>
+<aside class="note">Bez własnego terminu utwór na zamówienie uważa się za przyjęty dopiero po sześciu miesiącach milczenia, a roszczenia o usterki wygasają z chwilą przyjęcia (art. 55 ust. 3 i 4 prawa autorskiego). Dlatego umowa określa oba te momenty sama. Za wady dzieła Wykonawca odpowiada jak sprzedawca z rękojmi (art. 638 § 1 KC). Wykonawca może chcieć rękojmię wyłączyć albo skrócić. To zwykły temat negocjacji między przedsiębiorcami.</aside>
+</section>
+
+<section class="clause" id="fee">
+<h2>Wynagrodzenie</h2>
+<p data-if="pricing=fixed" data-label="wynagrodzenie: fixed (ryczałt) albo time (stawka za czas)">Zamawiający płaci wynagrodzenie ryczałtowe w kwocie {{fee|kwota netto i waluta}}, w częściach podanych w załączniku nr <a data-ref="statement"></a>.</p>
+<p data-if="pricing=time">Zamawiający płaci {{rate|kwota netto i waluta}} za każdą jednostkę czasu pracy ({{rate_unit|godzina albo dzień roboczy}}), łącznie nie więcej niż {{budget|kwota netto i waluta}}. Przekroczenie tej kwoty wymaga uprzedniej zgody Zamawiającego, udzielonej na piśmie albo e-mailem.</p>
+<p data-if="contract_type=uslugi">Wykonawca rozlicza usługi co miesiąc. Do faktury dołącza zestawienie liczby godzin z krótkim opisem. Zestawienie przesłane e-mailem potwierdza liczbę godzin, jeżeli Zamawiający nie zgłosi uwag w ciągu 5 dni roboczych.</p>
+<p data-if="contract_type=uslugi">Jeżeli do Wykonawcy stosują się przepisy o minimalnej stawce godzinowej, wynagrodzenie za każdą godzinę nie jest niższe od tej stawki, a jej równowartość jest wypłacana co najmniej raz w miesiącu.</p>
+<p data-if="contract_type=dzielo">Wykonawca wystawia fakturę za Rezultat po jego przyjęciu.<span data-if="pricing=time"> Dołącza do niej zestawienie czasu pracy z krótkim opisem.</span></p>
+<p>Kwoty są podane netto. Jeżeli wymagają tego przepisy, dolicza się do nich VAT. Zamawiający płaci na rachunek wskazany na fakturze w ciągu {{payment_days|liczba, na przykład 14}} dni od otrzymania prawidłowej faktury. Jeżeli przepisy tego wymagają, Wykonawca wystawia ją w Krajowym Systemie e-Faktur.</p>
+<p>Wynagrodzenie pokrywa wszystkie koszty Wykonawcy, poza wydatkami, na które Zamawiający zgodził się wcześniej na piśmie albo e-mailem. Obejmuje też przeniesienie praw i zgody z pkt <a data-ref="rights"></a>, na wszystkich polach eksploatacji.</p>
+<aside class="note">Minimalna stawka godzinowa dotyczy umów zlecenia i o świadczenie usług także z osobą na własnej działalności, która nie zatrudnia pracowników albo nie zawiera umów ze zleceniobiorcami. Umowa musi wtedy określać sposób potwierdzania godzin, a firma przechowuje te dokumenty przez 3 lata (art. 1 pkt 1b i art. 8a do 8c ustawy o minimalnym wynagrodzeniu za pracę). Wypłata następuje co najmniej raz w miesiącu, więc w umowie o usługi termin płatności nie powinien przekraczać miesiąca. Wysokość stawki sprawdź na dzień umowy. Termin zapłaty między przedsiębiorcami co do zasady nie przekracza 60 dni, a za opóźnienie należą się odsetki bez wezwania (art. 7 ustawy o przeciwdziałaniu nadmiernym opóźnieniom w transakcjach handlowych).</aside>
+</section>
+
+<section class="clause" id="rights">
+<h2>Prawa do Rezultatów</h2>
+<p>Wykonawca przenosi na Zamawiającego całość autorskich praw majątkowych do Rezultatów, które są utworami. Przeniesienie nie jest ograniczone co do czasu ani terytorium i obejmuje wszystkie pola eksploatacji z załącznika nr <a data-ref="uses"></a>.</p>
+<p>Wykonawca przenosi na Zamawiającego także wyłączne prawo zezwalania na wykonywanie zależnego prawa autorskiego oraz zgadza się na zmiany w Rezultatach. Zamawiający może nabyte prawa przenosić na innych i udzielać licencji.</p>
+<p data-if="rights_pass=creation" data-label="kiedy przechodzą prawa: creation (powstanie) albo payment (zapłata)">Prawa przechodzą na Zamawiającego z chwilą ustalenia Rezultatu, także niedokończonego, bez dalszych oświadczeń.</p>
+<p data-if="rights_pass=payment">Prawa do Rezultatu przechodzą na Zamawiającego z chwilą zapłaty wynagrodzenia za ten Rezultat, bez dalszych oświadczeń. Do tego czasu Wykonawca udziela Zamawiającemu niewyłącznej licencji na korzystanie z Rezultatu na tych samych polach, z prawem udzielania dalszych licencji klientom i dostawcom. Może ją wypowiedzieć, jeżeli Zamawiający nie zapłaci w ciągu 30 dni od pisemnego wezwania.</p>
+<p>Wykonawca zobowiązuje się nie wykonywać autorskich praw osobistych wobec Zamawiającego i jego następców w sposób, który utrudnia korzystanie z Rezultatów. W granicach prawa zgadza się na ich udostępnianie bez podania nazwiska i upoważnia Zamawiającego do wykonywania tych praw w jego imieniu.</p>
+<p>Przy każdym wydaniu Wykonawca podaje listę własnych wcześniejszych materiałów, oprogramowania open source i innych materiałów cudzych. Open source dodaje tylko za zgodą Zamawiającego albo zgodnie z jego polityką licencyjną.</p>
+<p>Na własne wcześniejsze materiały zawarte w Rezultatach Wykonawca udziela Zamawiającemu niewyłącznej licencji na czas trwania autorskich praw majątkowych, bez ograniczeń terytorialnych, na polach z załącznika nr <a data-ref="uses"></a>, z prawem do zmian i do dalszych licencji. Licencja jest objęta wynagrodzeniem. Wykonawca nie może jej wypowiedzieć, chyba że Zamawiający rażąco narusza jej warunki mimo pisemnego wezwania.</p>
+<p>Wykonawca oświadcza, że Rezultaty tworzy sam albo nabył do nich prawa i że nie przysługują one jego pracodawcy ani innemu klientowi.</p>
+<p>Jeżeli przy pracy powstanie wynalazek, wzór użytkowy albo wzór przemysłowy, prawo do uzyskania patentu, prawa ochronnego i prawa z rejestracji przysługuje Zamawiającemu.</p>
+<aside class="note">Przeniesienie praw bez formy pisemnej jest nieważne (art. 53 prawa autorskiego). Obie strony podpisują umowę odręcznie albo kwalifikowanym podpisem elektronicznym. Profil zaufany i kliknięcie nie wystarczą. Umowa nie może obejmować wszystkich przyszłych utworów twórcy (art. 41 ust. 3), dlatego Rezultaty wynikają z opisu w załączniku. Przy usługach opisz moduł lub produkt i podpisuj okresowo listę utworów. Do prac już wykonanych i do rdzenia produktu podpisz osobną umowę przeniesienia praw: wzór <strong>ip-assignment.pl.html</strong> w umiejętności <strong>ip-and-open-source</strong>.</aside>
+</section>
+
+<section class="clause" id="ai">
+<h2>Narzędzia AI</h2>
+<p data-if="ai_use=allowed" data-label="czy wykonawca może używać AI: allowed (tak) albo consent (za zgodą)">Wykonawca może korzystać z narzędzi AI. Informuje Zamawiającego, z jakich i przy których częściach. Wynik sprawdza jak własną pracę i tak samo za niego odpowiada.</p>
+<p data-if="ai_use=consent">Wykonawca używa narzędzi AI przy Rezultatach tylko po uprzedniej zgodzie Zamawiającego, udzielonej na piśmie albo e-mailem.</p>
+<p>Wykonawca nie wprowadza Informacji Poufnych ani danych osobowych do narzędzi, których dostawca może je wykorzystać do trenowania modeli albo do innych własnych celów.</p>
+</section>
+
+<section class="clause" id="confidentiality">
+<h2>Poufność</h2>
+<p>Każda strona zachowuje w tajemnicy informacje drugiej strony, które oznaczono jako poufne albo które rozsądna osoba uznałaby za poufne (<strong>Informacje Poufne</strong>). Używa ich tylko do wykonania umowy. Obowiązek trwa w czasie umowy i {{confidentiality_years|liczba lat słownie z rzeczownikiem, na przykład: 3 lata}} po jej zakończeniu, a wobec tajemnicy przedsiębiorstwa tak długo, jak pozostaje ona tajemnicą.</p>
+<p>Obowiązek nie dotyczy informacji, które były już jawne, które strona znała zgodnie z prawem albo których ujawnienia prawo wymaga lub na które pozwala.</p>
+</section>
+
+<section class="clause" id="data">
+<h2>Dane osobowe i dostęp</h2>
+<p data-if="personal_data=none" data-label="dostęp do danych osobowych: none (brak), inside (tylko w naszych systemach), processor (we własnych systemach)">Wykonawca nie otrzymuje dostępu do danych osobowych klientów ani personelu Zamawiającego. Zamawiający zapewnia dane testowe.</p>
+<p data-if="personal_data=inside">Wykonawca przetwarza dane osobowe tylko w systemach Zamawiającego, na jego polecenie i z jego upoważnienia, w zakresie potrzebnym do pracy. Zachowuje je w tajemnicy i nie tworzy kopii.</p>
+<p data-if="personal_data=processor">Wykonawca przetwarza dane osobowe w imieniu Zamawiającego we własnych systemach. Zaczyna pracę z danymi dopiero po zawarciu umowy powierzenia przetwarzania danych osobowych (art. 28 RODO).</p>
+<p>Wykonawca chroni konta logowaniem dwuskładnikowym i nikomu ich nie udostępnia. Utratę urządzenia i podejrzenie wycieku zgłasza tego samego dnia na adres: {{security_contact|e-mail lub telefon}}.</p>
+</section>
+
+<section class="clause" id="liability">
+<h2>Odpowiedzialność</h2>
+<p>Każda strona odpowiada za szkodę, którą wyrządziła drugiej z własnej winy. Limit łącznej odpowiedzialności każdej strony wynosi: {{liability_cap|kwota albo sposób jej obliczenia}}.</p>
+<p>Ograniczenie nie obejmuje szkody wyrządzonej umyślnie lub przez rażące niedbalstwo, szkody na osobie, naruszenia pkt <a data-ref="confidentiality"></a>, nieprawdziwego oświadczenia o prawach z pkt <a data-ref="rights"></a> ani obowiązku zapłaty wynagrodzenia.</p>
+<aside class="note">Odpowiedzialności za szkodę umyślną nie można wyłączyć z góry (art. 473 § 2 KC). Wykonawca zwykle prosi o skreślenie wyjątków dla poufności i praw albo o wyższy limit w ich miejsce. Zapytaj go o ubezpieczenie zawodowe. Nie dodawaj kar umownych za spóźnienie bez prawnika.</aside>
+</section>
+
+<section class="clause" id="end">
+<h2>Czas trwania i zakończenie</h2>
+<p data-if="contract_type=dzielo">Umowa obowiązuje od dnia {{start|data}} do wykonania i opłacenia Rezultatów, nie dłużej niż do dnia {{end|data}}.</p>
+<p data-if="contract_type=uslugi">Umowa obowiązuje od dnia {{start|data}} do dnia {{end|data}}.</p>
+<p>Każda strona może wypowiedzieć umowę bez podania przyczyny z zachowaniem terminu {{notice_days|liczba, na przykład 14}} dni.</p>
+<p>Po wypowiedzeniu Zamawiający płaci za przyjęte Rezultaty oraz za pracę wykonaną do dnia rozwiązania umowy, której efekty Wykonawca mu wydał. Przy ryczałcie płaci część odpowiadającą stopniowi wykonania.<span data-if="contract_type=dzielo"> To rozliczenie zastępuje zasady z art. 644 Kodeksu cywilnego.</span></p>
+<p>Każda strona może wypowiedzieć umowę ze skutkiem natychmiastowym z ważnego powodu. Jest nim w szczególności poważne naruszenie umowy, którego druga strona nie usunęła w ciągu 14 dni od wezwania.</p>
+<p>Wypowiedzenie wymaga formy dokumentowej, wystarczy e-mail na adres osoby do kontaktu z załącznika nr <a data-ref="statement"></a>.</p>
+<p>Na koniec Wykonawca wydaje wszystkie Rezultaty, także niedokończone, pliki źródłowe i dokumentację, zwraca sprzęt oraz usuwa dane i Informacje Poufne Zamawiającego. Zamawiający odbiera dostępy ostatniego dnia.</p>
+<p>Punkty <a data-ref="rights"></a>, <a data-ref="confidentiality"></a> i <a data-ref="liability"></a> obowiązują także po zakończeniu umowy.</p>
+<aside class="note">Bez tego punktu zamawiający może odstąpić od niedokończonego dzieła tylko za zapłatą całego wynagrodzenia, pomniejszonego o to, co wykonawca zaoszczędził (art. 644 KC). Przy usługach prawa do wypowiedzenia z ważnych powodów nie można się z góry zrzec (art. 746 § 3 KC). Długi okres wypowiedzenia i zakaz pracy dla innych upodabniają współpracę do zatrudnienia.</aside>
+</section>
+
+<section class="clause" id="final">
+<h2>Postanowienia końcowe</h2>
+<p>Stosuje się prawo polskie. Spory rozstrzyga {{courts|na przykład: sąd powszechny właściwy dla siedziby Zamawiającego}}. Nie wyłącza to właściwości sądu, której według przepisów nie można zmienić.</p>
+<p>Umowę zawarto w formie: {{signature_form|pisemna, podpisy odręczne obu stron; albo elektroniczna, kwalifikowane podpisy elektroniczne obu stron}}. Zmiany umowy i nowe załączniki wymagają formy pisemnej albo równoważnej formy elektronicznej, pod rygorem nieważności.</p>
+<aside class="note">Jeżeli Wykonawca mieszka lub pracuje w innym państwie, mogą obowiązywać przepisy ochronne tego państwa. Wtedy użyj wzoru angielskiego i zapytaj tamtejszego prawnika.</aside>
+</section>
+
+<table class="signatures">
+<tr><td><strong>Zamawiający</strong></td><td><strong>Wykonawca</strong></td></tr>
+<tr><td>{{ours.signatory|imię, nazwisko i funkcja}}<br><br><span class="blank"></span></td><td>{{theirs.signatory|imię i nazwisko}}<br><br><span class="blank"></span></td></tr>
+</table>
+
+<section class="annex" id="statement">
+<h2>Opis prac</h2>
+<table>
+<thead><tr><th>Rezultat lub usługa</th><th>Po czym poznamy, że gotowe</th><th>Termin</th><th>Wynagrodzenie netto</th></tr></thead>
+<tbody>
+<tr data-each="results"><td>{{.result|co powstaje albo co jest robione}}</td><td>{{.test|sprawdzian, który obie strony mogą wykonać}}</td><td>{{.due|data}}</td><td>{{.fee|kwota albo: według czasu}}</td></tr>
+</tbody>
+</table>
+<p>Nie wchodzi w zakres: {{not_included|czego wykonawca nie robi}}.</p>
+<p>Zamawiający zapewnia: {{client_provides|informacje, dostępy, decyzje, z datami}}.</p>
+<p>Osoby do kontaktu: {{contacts|jedna osoba z każdej strony, z adresem e-mail}}.</p>
+</section>
+
+<section class="annex" id="uses">
+<h2>Pola eksploatacji</h2>
+<h3>A. Programy komputerowe</h3>
+<ol>
+<li>trwałe lub czasowe zwielokrotnianie w całości lub w części, jakimikolwiek środkami i w jakiejkolwiek formie, w tym przy wprowadzaniu, wyświetlaniu, stosowaniu, przekazywaniu i przechowywaniu;</li>
+<li>tłumaczenie, przystosowywanie, zmiana układu i wszelkie inne zmiany, w tym rozwijanie i łączenie z innym oprogramowaniem;</li>
+<li>rozpowszechnianie programu lub jego kopii, w tym wprowadzanie do obrotu, użyczenie i najem;</li>
+<li>publiczne udostępnianie w internecie i w sklepach z aplikacjami tak, aby każdy miał dostęp w miejscu i w czasie przez siebie wybranym, oraz udostępnianie funkcji programu przez sieć jako usługi i przez interfejsy programistyczne.</li>
+</ol>
+<h3>B. Pozostałe utwory, w tym grafiki, teksty i dokumentacja</h3>
+<ol>
+<li>utrwalanie i zwielokrotnianie każdą techniką, w tym drukarską, reprograficzną, zapisu magnetycznego i cyfrową;</li>
+<li>wprowadzanie do obrotu, użyczenie i najem oryginału lub egzemplarzy;</li>
+<li>publiczne wykonanie, wystawienie, wyświetlenie, odtworzenie, nadawanie i reemitowanie oraz publiczne udostępnianie tak, aby każdy miał dostęp w miejscu i w czasie przez siebie wybranym;</li>
+<li>korzystanie w produktach i usługach Zamawiającego, w reklamie, prezentacjach i oznaczeniach oraz łączenie z innymi utworami.</li>
+</ol>
+<aside class="note">Lista opiera się na art. 74 ust. 4 (programy) i art. 50 (inne utwory) prawa autorskiego. Umowa obejmuje tylko pola w niej wymienione (art. 41 ust. 2). Jeżeli Rezultaty mają służyć do trenowania modeli AI, dopisz to pole wprost.</aside>
+</section>
+</body>
+</html>

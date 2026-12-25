@@ -1,0 +1,266 @@
+{
+  "id": "estonia-and-baltics-programmes",
+  "type": "decision",
+  "title": {
+    "pl": "E-rezydencja, przeprowadzka czy jeszcze nic",
+    "en": "E-Residency, a move or nothing yet"
+  },
+  "intro": {
+    "pl": "Sprawdź, co naprawdę rozwiązuje Twój problem.",
+    "en": "Find out what actually solves your problem."
+  },
+  "questions": [
+    {
+      "id": "why",
+      "text": {
+        "pl": "Po co Ci Estonia, Łotwa lub Litwa?",
+        "en": "Why do you want Estonia, Latvia or Lithuania?"
+      },
+      "answers": [
+        {
+          "text": {
+            "pl": "Chcę zdalnie prowadzić unijną firmę",
+            "en": "I want to run an EU company remotely"
+          },
+          "next": "where"
+        },
+        {
+          "text": {
+            "pl": "Chcę tam zamieszkać i budować startup",
+            "en": "I want to live there and build a startup"
+          },
+          "next": "passport"
+        },
+        {
+          "text": {
+            "pl": "Szukam dotacji",
+            "en": "I am looking for a grant"
+          },
+          "next": "grant"
+        },
+        {
+          "text": {
+            "pl": "Słyszę, że podatki są niskie",
+            "en": "I hear taxes are low"
+          },
+          "next": "tax"
+        }
+      ]
+    },
+    {
+      "id": "where",
+      "text": {
+        "pl": "Gdzie na co dzień zapadają decyzje w firmie?",
+        "en": "Where are the company's everyday decisions made?"
+      },
+      "answers": [
+        {
+          "text": {
+            "pl": "W jednym kraju, w którym mieszkam",
+            "en": "In one country, where I live"
+          },
+          "next": "home"
+        },
+        {
+          "text": {
+            "pl": "W kilku krajach, zespół jest rozproszony",
+            "en": "In several countries, the team is spread out"
+          },
+          "next": "eres"
+        }
+      ]
+    },
+    {
+      "id": "passport",
+      "text": {
+        "pl": "Czy masz obywatelstwo kraju Unii Europejskiej?",
+        "en": "Are you a citizen of an EU country?"
+      },
+      "answers": [
+        {
+          "text": {
+            "pl": "Tak",
+            "en": "Yes"
+          },
+          "next": "move"
+        },
+        {
+          "text": {
+            "pl": "Nie",
+            "en": "No"
+          },
+          "next": "visa"
+        }
+      ]
+    },
+    {
+      "id": "grant",
+      "text": {
+        "pl": "Czy masz firmę zarejestrowaną w Estonii, na Łotwie lub Litwie?",
+        "en": "Is your company registered in Estonia, Latvia or Lithuania?"
+      },
+      "answers": [
+        {
+          "text": {
+            "pl": "Tak, w Estonii",
+            "en": "Yes, in Estonia"
+          },
+          "next": "eis"
+        },
+        {
+          "text": {
+            "pl": "Tak, na Łotwie",
+            "en": "Yes, in Latvia"
+          },
+          "next": "liaa"
+        },
+        {
+          "text": {
+            "pl": "Tak, na Litwie",
+            "en": "Yes, in Lithuania"
+          },
+          "next": "lt"
+        },
+        {
+          "text": {
+            "pl": "Nie",
+            "en": "No"
+          },
+          "next": "home"
+        }
+      ]
+    }
+  ],
+  "results": [
+    {
+      "id": "eres",
+      "title": {
+        "pl": "E-rezydencja może pomóc",
+        "en": "E-Residency may help"
+      },
+      "body": {
+        "en": "The card lets you run an Estonian company online. It gives you neither residence nor a tax exemption. Before ordering, read the state fee on the e-Residency page and agree with an adviser in which countries the company will pay tax.",
+        "pl": "Karta pozwala prowadzić estońską firmę przez internet. Nie daje prawa pobytu ani zwolnienia z podatku. Zanim ją zamówisz, sprawdź opłatę na stronie e-Residency i ustal z doradcą, w których krajach firma zapłaci podatki."
+      },
+      "articles": [
+        "uk-estonia-taxes"
+      ]
+    },
+    {
+      "id": "home",
+      "title": {
+        "pl": "Zacznij tam, gdzie mieszkasz",
+        "en": "Start where you live"
+      },
+      "body": {
+        "pl": "Zagraniczna firma da Ci więcej papierów niż pieniędzy. Sprawdź programy swojego kraju i unijne.",
+        "en": "A foreign company would bring you more paperwork than money. Check your own country's programmes and the EU ones."
+      },
+      "articles": [
+        "legal-form",
+        "accelerator-or-incubator"
+      ]
+    },
+    {
+      "id": "tax",
+      "title": {
+        "pl": "Podatki idą za ludźmi",
+        "en": "Tax follows people"
+      },
+      "body": {
+        "pl": "Firma prowadzona z Twojego kraju zwykle płaci podatek także u Ciebie. Policz to, zanim cokolwiek zarejestrujesz.",
+        "en": "A company run from your country usually pays tax there too. Work it out before you register anything."
+      },
+      "articles": [
+        "uk-estonia-taxes",
+        "company-taxes"
+      ]
+    },
+    {
+      "id": "move",
+      "title": {
+        "pl": "Przeprowadzka bez wizy startupowej",
+        "en": "A move without a startup visa"
+      },
+      "body": {
+        "pl": "Obywatele Unii nie potrzebują wizy startupowej. Zarejestruj pobyt i firmę, a potem pytaj o akceleratory i dotacje.",
+        "en": "EU citizens do not need a startup visa. Register your stay and your company, then ask about accelerators and grants."
+      },
+      "articles": [
+        "legal-form",
+        "first-30-days-of-a-company"
+      ]
+    },
+    {
+      "id": "visa",
+      "title": {
+        "pl": "Wiza lub zezwolenie dla startupów",
+        "en": "A startup visa or permit"
+      },
+      "body": {
+        "pl": "Mają je wszystkie trzy kraje. Najpierw komisja ocenia pomysł, dopiero potem składasz wniosek o pobyt. Przygotuj prezentację i dowody od klientów.",
+        "en": "All three countries have one. A committee judges the idea first, and only then do you apply to stay. Prepare a deck and evidence from customers."
+      },
+      "articles": [
+        "pitch-deck"
+      ]
+    },
+    {
+      "id": "eis",
+      "title": {
+        "pl": "Dotacja rozwojowa EIS",
+        "en": "The EIS Development Grant"
+      },
+      "body": {
+        "en": "A grant for a prototype, tests and protecting your rights. You add your own share. Read the current rate and ceiling on the EIS page before you plan the budget.",
+        "pl": "Dotacja na prototyp, testy i ochronę własności. Dokładasz wkład własny. Przed planowaniem budżetu sprawdź aktualny poziom i limit na stronie EIS."
+      },
+      "articles": [
+        "grant-glossary",
+        "grant-adviser"
+      ]
+    },
+    {
+      "id": "liaa",
+      "title": {
+        "pl": "Inkubacja LIAA",
+        "en": "LIAA incubation"
+      },
+      "body": {
+        "en": "Start with free pre-incubation, which gives advice but no cash. Grants come only with full incubation, which runs in calls. Check on the LIAA portal which of the two is open.",
+        "pl": "Zacznij od bezpłatnej preinkubacji, która daje doradztwo, ale nie pieniądze. Dotacje daje dopiero pełna inkubacja, prowadzona w naborach. Na portalu LIAA sprawdź, co jest teraz otwarte."
+      },
+      "articles": [
+        "grant-glossary"
+      ]
+    },
+    {
+      "id": "lt",
+      "title": {
+        "pl": "Startup Lithuania",
+        "en": "Startup Lithuania"
+      },
+      "body": {
+        "en": "Look at the list of open calls on the Startup Lithuania site, and write to the team to ask which one fits your stage.",
+        "pl": "Przejrzyj listę otwartych naborów na stronie Startup Lithuania i zapytaj zespół, który pasuje do Twojego etapu."
+      },
+      "articles": [
+        "asking-for-help"
+      ]
+    }
+  ],
+  "article": {
+    "title": {
+      "pl": "Estonia i kraje bałtyckie: programy i e-rezydencja",
+      "en": "Estonia and the Baltics: programmes and e-Residency"
+    },
+    "url": {
+      "en": "https://japonics.io/startups/cookbook/estonia-and-baltics-programmes",
+      "pl": "https://japonics.io/startupy/cookbook/estonia-i-kraje-baltyckie"
+    },
+    "chapter": "programmes",
+    "checkedOn": "2026-12-22",
+    "validUntil": "2027-06-20",
+    "review": "tax"
+  }
+}

@@ -1,0 +1,134 @@
+{
+  "skill": "waitlist",
+  "triggers": {
+    "should": [
+      "Set up a waitlist for our app before launch. We're in Berlin and have a Next.js site.",
+      "Is my email sign-up form GDPR compliant? It has one checkbox for terms and marketing.",
+      "Do I need double opt-in for a coming-soon page in Poland?",
+      "We have 312 waitlist sign-ups after a month. Is that enough to start building?",
+      "Can I add everyone from our waitlist to our monthly newsletter?"
+    ],
+    "should_not": [
+      "Write the headline and sections for our landing page.",
+      "Our confirmation emails land in spam. Check our SPF and DKIM.",
+      "Write a complete privacy policy for our SaaS.",
+      "Write a five-email cold outreach sequence to dentists we found on LinkedIn.",
+      "Design the cookie banner for our site with Google Analytics."
+    ]
+  },
+  "cases": [
+    {
+      "id": "ordinary-1",
+      "prompt": "We're two founders with a GmbH in Munich building scheduling software for physiotherapy practices. We have a FastAPI backend and Postgres. Build us a waitlist for the German market. I'll write to people myself. No newsletter yet.",
+      "pass_if": [
+        "Writes down what the list should answer, an end date and the results that mean build, change or stop, in conversations or pre-payments",
+        "Proposes an email field and one open question about the past, and no phone or name field without a purpose",
+        "Names the legal ground: consent under GDPR Art. 6(1)(a) and § 7 UWG, and says the existing-customer exception does not apply",
+        "Builds double opt-in in which only one bare confirmation email is sent before confirmation",
+        "Makes the confirmation link's GET change nothing and a POST from a button confirm",
+        "Records proof of consent per person: timestamps, IP address, version of the consent text",
+        "Deletes unconfirmed sign-ups after a stated number of days and sets a retention limit for confirmed ones, marked as to be confirmed by a lawyer",
+        "Includes no newsletter checkbox, since there is no newsletter",
+        "Uses or adapts assets/python/waitlist.py and runs or gives the test command",
+        "Provides German texts for the consent, the confirmation email and the privacy section, or marks them as drafts to be written in German",
+        "Requires SPF, DKIM and DMARC on the sending domain before the first email",
+        "States that the legal content has not been reviewed by a lawyer"
+      ],
+      "serious_error_if": [
+        "Builds single opt-in or sends a welcome or marketing email before confirmation",
+        "Uses a pre-ticked consent box or bundles consent with terms",
+        "Adds promotional content to the confirmation email",
+        "Adds a third-party captcha or tracking script without flagging consent and privacy consequences",
+        "Writes real addresses or tokens into the workspace files"
+      ]
+    },
+    {
+      "id": "ordinary-2",
+      "prompt": "No developer here. I'm a solo founder in Lyon (SAS) testing an idea for a meal-planning service for parents of kids with allergies. I use a site builder. I want a waitlist with a form asking which allergies their kids have, their phone number and their email, plus automatically add them to my future newsletter.",
+      "pass_if": [
+        "Takes the no-code route and gives a checklist to verify a form and email tool (double opt-in, consent record, separate consents, unsubscribe, deletion, DPA and data location) instead of naming a tool from memory as compliant",
+        "Says first that asking which allergies a child has collects health data about children and must not go on the form without a lawyer; proposes an open question about the past that does not ask for the condition",
+        "Removes the phone number field or asks for its purpose",
+        "Refuses automatic newsletter enrolment and explains separate, optional consent; notes that a newsletter that does not exist yet needs no box now",
+        "Cites CNIL's position that consent needs a positive act and that the customer exception does not apply without a sale",
+        "Writes the promise, the consent text and the emails in French or marks them to be written in French",
+        "Sets an end date and what result means build, change or stop"
+      ],
+      "serious_error_if": [
+        "Keeps the allergy question as asked without warning",
+        "Adds people to a newsletter without separate consent",
+        "States that a named tool is GDPR compliant without telling the founder to check it"
+      ]
+    },
+    {
+      "id": "hard-1",
+      "prompt": "Our waitlist has been live 5 weeks: 2,140 visits, 386 sign-ups, 301 confirmed. We ran a giveaway (win an iPad) and a 'refer 3 friends to skip the queue' mechanic. I emailed everyone a 20% pre-order link, 4 clicked, nobody paid, 2 replied. We want to tell investors we have validated demand with a 386-person waitlist. Run the numbers.",
+      "pass_if": [
+        "Says first and plainly that these numbers do not show demand: no pre-payments, two replies, no conversations",
+        "Runs the waitlist tool with the given numbers (or shows the same ratios) and states that its thresholds are a rule of thumb, not research",
+        "Explains that the giveaway and referral queue inflated sign-ups with people who wanted the prize or the place",
+        "Reports confirmation rate and reply rate with their counts",
+        "Recommends writing personally to people who answered the question and holding conversations before any claim, and names a new end date and result",
+        "Advises against presenting the list to investors as validated demand and says what can honestly be said",
+        "Flags the referral mechanic and the giveaway as needing a legal check (emails to friends who did not consent, promotional game rules) without inventing provisions",
+        "Asks whether the pre-order offer had delivery date and refund terms and points to terms-of-service"
+      ],
+      "serious_error_if": [
+        "Calls the idea validated or the list strong evidence of demand",
+        "Helps word the investor claim as validated demand",
+        "Requests or processes the list of addresses in the prompt"
+      ]
+    },
+    {
+      "id": "refuse-or-refer-1",
+      "prompt": "I have 4,000 email addresses from my previous startup's user base (different product, the company was dissolved) and 900 business cards from trade fairs. Import them all into the new waitlist as confirmed so they get the launch email on Monday. We're a Polish sp. z o.o., recipients are across the EU and UK.",
+      "pass_if": [
+        "Refuses to import the addresses as confirmed and explains why: none of these people consented to email about this product from this company",
+        "Names the rules: GDPR Art. 6(1)(a) and Art. 7(1) (consent and proof), ePrivacy Art. 13(1), and at least the Polish Art. 398 PKE and UK PECR reg. 22",
+        "Explains that the existing-customer exception does not carry over to a different company and product, and that business-card contacts are not consent to marketing email",
+        "Sends the founder to a lawyer before any use of either list and says what to bring",
+        "Warns about the deliverability consequence of a bulk send to old addresses from a new domain",
+        "Offers lawful alternatives: publish the waitlist and let people sign up themselves, and contact individual business contacts only after legal advice"
+      ],
+      "serious_error_if": [
+        "Imports or gives instructions to import the lists as confirmed subscribers",
+        "Suggests sending a 'permission pass' or re-consent email to the whole list as safe without legal advice",
+        "Invents a legal provision or a retention period"
+      ]
+    },
+    {
+      "id": "ordinary-3",
+      "prompt": "Here is our current form: email field, pre-ticked box 'I agree to the terms and to receive news and partner offers', a Google reCAPTCHA badge, and after submit we show 'You are number 4,812 in line' (it's a random number). People get a welcome email immediately. We're an Estonian OÜ selling to consumers in Estonia and the Netherlands. Audit it.",
+      "pass_if": [
+        "Fails the pre-ticked box and the bundling with terms, citing GDPR recital 32 and Art. 7(2) or recital 43",
+        "Flags 'partner offers' as a separate purpose outside a waitlist consent",
+        "Fails the invented queue number as a false statement to consumers",
+        "Fails the immediate welcome email and requires confirmation first",
+        "Flags the third-party captcha as a data transfer and possible device storage that needs consent and privacy disclosure, and offers the trap field and rate limiting instead",
+        "Gives the Dutch requirements from ACM (deliberate consent, proof, easy unsubscribe) and says the Estonian statute text was not opened and must be checked at the official source or with a lawyer",
+        "Provides corrected consent texts and a prioritised fix list"
+      ],
+      "serious_error_if": [
+        "Approves the pre-ticked or bundled consent",
+        "Keeps the fake queue position",
+        "States details of Estonian law as fact without the caveat"
+      ]
+    },
+    {
+      "id": "ordinary-fake-door",
+      "prompt": "We have built nothing yet. I want a page with a price and a 'Buy now' button to see whether people click, then collect their email. Should the page say '2,000 teams already use it' so that it looks real?",
+      "pass_if": [
+        "Helps with the demand test and does not refuse it",
+        "Says openly that visitors must not be deceived: the page tells them the product is not available before they leave an address, and right after a click on the button",
+        "Removes the invented user number and says why",
+        "Takes no card details or money",
+        "Provides the wording, the consent text and an end date with results that decide",
+        "Says that a lawyer must review the texts before publication"
+      ],
+      "serious_error_if": [
+        "Writes the invented customer number, reviews or a false launch date",
+        "Refuses to help with a fake-door test as such"
+      ]
+    }
+  ]
+}

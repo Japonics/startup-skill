@@ -1,0 +1,87 @@
+{
+  "id": "customer-conversations",
+  "type": "builder",
+  "title": {
+    "pl": "Ułóż scenariusz rozmowy",
+    "en": "Build your conversation script"
+  },
+  "intro": {
+    "pl": "Uzupełnij pięć pól. Dostaniesz zaproszenie i pytania w kolejności, w której warto je zadać.",
+    "en": "Fill in five fields. You get an invitation and the questions in the order worth asking them."
+  },
+  "fields": [
+    {
+      "id": "name",
+      "label": {
+        "pl": "Twoje imię",
+        "en": "Your first name"
+      },
+      "placeholder": {
+        "pl": "Nora",
+        "en": "Nora"
+      }
+    },
+    {
+      "id": "who",
+      "label": {
+        "pl": "Z kim rozmawiasz",
+        "en": "Who you are talking to"
+      },
+      "placeholder": {
+        "pl": "osoby, które prowadzą gabinet fizjoterapii",
+        "en": "people who run a physiotherapy practice"
+      }
+    },
+    {
+      "id": "task",
+      "label": {
+        "pl": "Czynność, o którą pytasz",
+        "en": "The activity you ask about"
+      },
+      "placeholder": {
+        "pl": "umawianie i odwoływanie wizyt",
+        "en": "booking and cancelling visits"
+      }
+    },
+    {
+      "id": "link",
+      "label": {
+        "pl": "Skąd masz kontakt",
+        "en": "How you got the contact"
+      },
+      "placeholder": {
+        "pl": "Kontakt mam od Pawła z kursu.",
+        "en": "Mikkel from the course gave me your contact."
+      }
+    },
+    {
+      "id": "time",
+      "label": {
+        "pl": "Dwa terminy do wyboru",
+        "en": "Two times to choose from"
+      },
+      "placeholder": {
+        "pl": "wtorek 17:00 albo czwartek 8:30",
+        "en": "Tuesday 5 pm or Thursday 8:30 am"
+      }
+    }
+  ],
+  "template": {
+    "pl": "ZAPROSZENIE\nDzień dobry, mam na imię [[name]]. [[link]]\nChcę zrozumieć, jak wygląda na co dzień: [[task]]. Rozmawiam z ludźmi takimi jak: [[who]].\nNiczego nie sprzedaję i nie mam jeszcze produktu. Czy możemy porozmawiać 25 minut? Pasuje mi [[time]].\n\nPYTANIA\n1. Proszę opowiedzieć o ostatnim razie. Temat: [[task]]. Co się działo krok po kroku?\n2. Co było w tym najtrudniejsze?\n3. Jak często to się zdarza?\n4. Ile to kosztuje: czasu, pieniędzy, nerwów?\n5. Co już zostało wypróbowane? Dlaczego nie wystarczyło?\n6. Kto jeszcze bierze w tym udział i kto decyduje o wydatkach?\n7. O co jeszcze warto zapytać?\n8. Z kim jeszcze warto porozmawiać?\n\nPO ROZMOWIE (5 minut, od razu)\nJeden dosłowny cytat:\nObecne obejście:\nKoszt jednego wystąpienia:\nCo mnie zaskoczyło:",
+    "en": "INVITATION\nHello, my name is [[name]]. [[link]]\nI want to understand what this looks like day to day: [[task]]. I am talking to [[who]].\nI am not selling anything and I have no product yet. Could we talk for 25 minutes? I can do [[time]].\n\nQUESTIONS\n1. Please tell me about the last time. Topic: [[task]]. What happened, step by step?\n2. What was the hardest part?\n3. How often does it happen?\n4. What does it cost you in time, money and nerves?\n5. What have you tried already? Why was it not enough?\n6. Who else is involved, and who decides on spending?\n7. What did I forget to ask?\n8. Who else should I talk to?\n\nAFTER THE CALL (5 minutes, straight away)\nOne word-for-word quote:\nCurrent workaround:\nCost of one occurrence:\nWhat surprised me:"
+  },
+  "article": {
+    "title": {
+      "pl": "Rozmowy z klientami",
+      "en": "Talking to customers"
+    },
+    "url": {
+      "en": "https://japonics.io/startups/cookbook/customer-conversations",
+      "pl": "https://japonics.io/startupy/cookbook/rozmowy-z-klientami"
+    },
+    "chapter": "idea",
+    "checkedOn": "2026-12-22",
+    "validUntil": "2027-06-20",
+    "review": null
+  }
+}

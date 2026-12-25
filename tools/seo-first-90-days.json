@@ -1,0 +1,136 @@
+{
+  "id": "seo-first-90-days",
+  "type": "checklist",
+  "title": {
+    "pl": "Plan na 90 dni",
+    "en": "The 90-day plan"
+  },
+  "groups": [
+    {
+      "title": {
+        "pl": "Tydzień 1: Google Cię widzi",
+        "en": "Week 1: Google can see you"
+      },
+      "items": [
+        {
+          "text": {
+            "pl": "Strona jest potwierdzona w Google Search Console",
+            "en": "The site is confirmed in Google Search Console"
+          },
+          "hint": {
+            "pl": "To bezpłatny panel Google. Załóż go na adres firmowy.",
+            "en": "It is Google's free panel. Open it with a company address."
+          }
+        },
+        {
+          "text": {
+            "pl": "Zapytanie site:twojadomena.com pokazuje Twoje podstrony",
+            "en": "Searching site:yourdomain.com shows your pages"
+          },
+          "hint": {
+            "pl": "Nic nie widać po dwóch tygodniach? Sprawdź, czy strona nie ma włączonego ukrywania przed wyszukiwarkami.",
+            "en": "Nothing after two weeks? Check whether the site is set to hide from search engines."
+          }
+        },
+        {
+          "text": {
+            "pl": "Mapa strony jest dodana w Search Console i w Bing Webmaster Tools",
+            "en": "The sitemap is added in Search Console and in Bing Webmaster Tools"
+          }
+        },
+        {
+          "text": {
+            "pl": "Każda podstrona ma własny tytuł i opis",
+            "en": "Every page has its own title and description"
+          }
+        }
+      ]
+    },
+    {
+      "title": {
+        "pl": "Tygodnie 2-6: pięć podstron",
+        "en": "Weeks 2-6: five pages"
+      },
+      "items": [
+        {
+          "text": {
+            "pl": "Lista 20 pytań, które naprawdę zadali klienci",
+            "en": "A list of 20 questions customers really asked"
+          },
+          "hint": {
+            "pl": "Szukaj w mailach, notatkach z rozmów i na grupach branżowych.",
+            "en": "Look in emails, conversation notes and industry groups."
+          }
+        },
+        {
+          "text": {
+            "pl": "Podstrona „co to jest i dla kogo” zwykłym językiem",
+            "en": "A page on what it is and who it is for, in ordinary words"
+          }
+        },
+        {
+          "text": {
+            "pl": "Podstrona z ceną albo zasadą wyceny",
+            "en": "A page with the price or how you quote"
+          }
+        },
+        {
+          "text": {
+            "pl": "Trzy odpowiedzi na najczęstsze pytania, każda na osobnej podstronie",
+            "en": "Three answers to the most common questions, each on its own page"
+          }
+        }
+      ]
+    },
+    {
+      "title": {
+        "pl": "Tygodnie 7-13: linki i poprawki",
+        "en": "Weeks 7-13: links and corrections"
+      },
+      "items": [
+        {
+          "text": {
+            "pl": "Pięć prawdziwych miejsc prowadzi do strony",
+            "en": "Five real places link to the site"
+          },
+          "hint": {
+            "pl": "Partner, izba, program startupowy, klient, katalog branżowy.",
+            "en": "A partner, a chamber, a startup programme, a customer, an industry directory."
+          }
+        },
+        {
+          "text": {
+            "pl": "Podstrony łączą się ze sobą linkami, których tekst mówi, dokąd prowadzą",
+            "en": "Pages link to each other, and the link text says where it leads"
+          }
+        },
+        {
+          "text": {
+            "pl": "Raport zapytań z Search Console przejrzany, dwie podstrony poprawione",
+            "en": "The query report in Search Console reviewed, two pages improved"
+          }
+        },
+        {
+          "text": {
+            "pl": "Zapisana decyzja: czy SEO będzie głównym kanałem na kolejny kwartał",
+            "en": "A written decision: will SEO be the main channel next quarter"
+          }
+        }
+      ]
+    }
+  ],
+  "article": {
+    "title": {
+      "pl": "SEO na pierwsze 90 dni",
+      "en": "SEO for the first 90 days"
+    },
+    "url": {
+      "en": "https://japonics.io/startups/cookbook/seo-first-90-days",
+      "pl": "https://japonics.io/startupy/cookbook/seo-na-pierwsze-90-dni"
+    },
+    "chapter": "website",
+    "checkedOn": "2026-12-22",
+    "validUntil": "2027-06-20",
+    "review": null
+  }
+}

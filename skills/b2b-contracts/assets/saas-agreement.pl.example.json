@@ -1,0 +1,87 @@
+{
+  "_status": {
+    "reviewed_by": null,
+    "reviewed_on": null
+  },
+  "_note": "Zmyślone firmy i liczby. Pokazuje kompletny plik danych, nie jest rekomendacją. Daty bez \"r.\", bo dodaje je wzór.",
+  "affiliates": false,
+  "sla": "yes",
+  "training": "never",
+  "usage_statistics": true,
+  "ai_features": true,
+  "ai_switch": true,
+  "reference": "ask",
+  "gross_unlimited": true,
+  "raised_cap": true,
+  "data_act": true,
+  "early_exit": "refund",
+  "export_exempt": true,
+  "agreement_version": "2027-01",
+  "agreement_date": "1 lutego 2027",
+  "ours": {
+    "short": "Zmianownik",
+    "name": "Zmianownik sp. z o.o.",
+    "register": "KRS 0000000000",
+    "address": "ul. Przykładowa 1, 00-000 Warszawa",
+    "email": "umowy@zmianownik.example",
+    "signatory": "Anna Przykładowa, prezeska zarządu"
+  },
+  "theirs": {
+    "short": "Bigco",
+    "name": "Bigco GmbH & Co. KG",
+    "register": "HRB 000, Berlin",
+    "address": "Musterweg 2, 10000 Berlin",
+    "email": "zakupy@bigco.example",
+    "signatory": "Bo Example, dyrektor zarządzający"
+  },
+  "service_name": "Zmianownik Grafik",
+  "service_description": "narzędzie online, które układa grafiki zmian w magazynach i wysyła je pracownikom",
+  "change_notice_days": 60,
+  "docs_url": "https://docs.zmianownik.example",
+  "maintenance_notice": "2 dni robocze",
+  "support_channel": "pomoc@zmianownik.example",
+  "support_hours": "od 9:00 do 17:00 czasu warszawskiego, od poniedziałku do piątku",
+  "payment_days": 30,
+  "price_increase_limit": "5 procent",
+  "price_notice_days": 90,
+  "price_exit_days": 30,
+  "jurisdiction_url": "https://zmianownik.example/lokalizacja-danych",
+  "ai_functions": "projekt grafiku i odpowiedzi na czacie pomocy",
+  "ai_list_url": "https://zmianownik.example/ai",
+  "security_document": "Środki bezpieczeństwa, wersja 2027-01",
+  "incident_hours": 48,
+  "audit_days": 2,
+  "confidentiality_period": "3 lata",
+  "liability_cap": "100 procent opłat za ten rok Umowy, nie mniej niż 100 000 zł",
+  "raised_cap_text": "400 000 zł",
+  "cure_days": 30,
+  "unpaid_end_days": 60,
+  "suspend_days": 30,
+  "switch_notice": "30 dni",
+  "register_url": "https://zmianownik.example/eksport",
+  "early_exit_share": "30 procent",
+  "retrieval_days": 30,
+  "backup_days": 35,
+  "transfer_exit_days": 30,
+  "force_majeure_days": 30,
+  "talks_days": 30,
+  "courts": "Warszawa",
+  "exempt_data": "wewnętrzne oceny silnika planowania",
+  "export_data": [
+    {
+      "data": "Grafiki zmian, zespoły i czas pracy",
+      "format": "CSV i JSON",
+      "how": "przycisk w ustawieniach albo API"
+    },
+    {
+      "data": "Użytkownicy, role i ustawienia",
+      "format": "JSON",
+      "how": "przycisk w ustawieniach albo API"
+    },
+    {
+      "data": "Komentarze i historia zmian",
+      "format": "JSON",
+      "how": "API"
+    }
+  ]
+}

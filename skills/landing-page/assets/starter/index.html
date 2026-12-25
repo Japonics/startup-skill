@@ -1,0 +1,180 @@
+<!doctype html>
+<!--
+  Landing page starter. One HTML file, one CSS file, no JavaScript, no external requests.
+  Replace every [[placeholder]]. Delete the sections the stage does not need yet
+  (see references/page-structure.md). Run scripts/page_check.py before publishing:
+  it fails while any [[placeholder]] is left.
+  Set lang to the language of the page: one page, one language.
+-->
+<html lang="[[en]]">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>[[Product name]]: [[category]] for [[reader]]</title>
+  <meta name="description" content="[[One or two plain sentences: what it is, who it is for, what changes. About 150 characters.]]">
+  <link rel="canonical" href="[[https://yourcompany.eu/]]">
+  <meta name="color-scheme" content="light dark">
+
+  <meta property="og:type" content="website">
+  <meta property="og:title" content="[[Same promise as the headline]]">
+  <meta property="og:description" content="[[Same as the meta description]]">
+  <meta property="og:url" content="[[https://yourcompany.eu/]]">
+  <meta property="og:image" content="[[https://yourcompany.eu/og.png]]">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta property="og:image:alt" content="[[What the image shows, in words]]">
+  <meta property="og:site_name" content="[[Product name]]">
+  <meta property="og:locale" content="[[en_GB]]">
+
+  <link rel="icon" href="favicon.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <a class="skip" href="#main">Skip to content</a>
+
+  <header class="site-header">
+    <a class="wordmark" href="/" aria-label="[[Product name]], home">[[Product name]]</a>
+    <nav aria-label="Main">
+      <ul>
+        <li><a href="#how">How it works</a></li>
+        <li><a href="#about">Who we are</a></li>
+        <li><a href="#start">[[Name of the action]]</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <main id="main">
+
+    <!-- 1. First screen: what it is, for whom, what to do next. -->
+    <section class="hero" aria-labelledby="headline">
+      <p class="eyebrow">[[Category, in its ordinary name]]</p>
+      <h1 id="headline">[[What it is, for whom, or what changes for them]]</h1>
+      <p class="lead">[[One concrete thing the headline left out: how it works, how long it takes, or what it costs.]]</p>
+
+      <p class="actions">
+        <a class="button" href="[[#start or a booking link]]">[[Name the result of the click: Book a 15-minute call]]</a>
+      </p>
+      <p class="note">[[What happens after the click, in one sentence. Example: I will reply within two working days.]]</p>
+
+      <!-- The product, not an illustration. Real screen, sample data labelled as such. -->
+      <figure class="shot">
+        <img src="[[screenshot.webp]]" width="1200" height="750"
+             alt="[[What the screen shows and what the reader should notice]]"
+             fetchpriority="high" decoding="async">
+        <figcaption>[[What we are looking at. Sample data.]]</figcaption>
+      </figure>
+    </section>
+
+    <!-- 2. The problem, in the customer's own words. -->
+    <section class="band" aria-labelledby="problem-title">
+      <p class="num" aria-hidden="true">01</p>
+      <div>
+        <h2 id="problem-title">[[The problem as the customer would say it]]</h2>
+        <p>[[Two or three sentences copied from what customers said in conversations. A situation, a day of the week, a cost.]]</p>
+        <ul class="plain">
+          <li>[[A concrete symptom]]</li>
+          <li>[[A second one]]</li>
+          <li>[[A third one]]</li>
+        </ul>
+      </div>
+    </section>
+
+    <!-- 3. How it works: three steps at most. -->
+    <section class="band" id="how" aria-labelledby="how-title">
+      <p class="num" aria-hidden="true">02</p>
+      <div>
+        <h2 id="how-title">How it works</h2>
+        <ol class="steps">
+          <li><strong>[[Step one, a verb.]]</strong> [[What the customer does and how long it takes.]]</li>
+          <li><strong>[[Step two.]]</strong> [[What happens next.]]</li>
+          <li><strong>[[Step three.]]</strong> [[What they have at the end.]]</li>
+        </ol>
+      </div>
+    </section>
+
+    <!-- 4. Proof. Only what is true today. No quote, logo or number that cannot be shown to be real. -->
+    <section class="band" aria-labelledby="proof-title">
+      <p class="num" aria-hidden="true">03</p>
+      <div>
+        <h2 id="proof-title">[[Where we are]]</h2>
+        <p>[[The honest stage: We are looking for the first five practices for a pilot starting in March.]]</p>
+        <!-- Keep this block only for a real quote, used with the person's written permission.
+        <figure class="quote">
+          <blockquote><p>[[Their words, unedited.]]</p></blockquote>
+          <figcaption>[[First name and surname, role, company, town]]</figcaption>
+        </figure>
+        -->
+      </div>
+    </section>
+
+    <!-- 5. Price, once there is one. Delete this section until then. -->
+    <section class="band" aria-labelledby="price-title">
+      <p class="num" aria-hidden="true">04</p>
+      <div>
+        <h2 id="price-title">Price</h2>
+        <p class="price"><strong>[[€49]]</strong> [[a month per practice, excluding VAT]]</p>
+        <p>[[What is included, and what a customer pays if they stop. If you quote individually, say how and how fast.]]</p>
+      </div>
+    </section>
+
+    <!-- 6. Questions somebody really asked. -->
+    <section class="band" aria-labelledby="faq-title">
+      <p class="num" aria-hidden="true">05</p>
+      <div>
+        <h2 id="faq-title">Questions we have been asked</h2>
+        <details>
+          <summary>[[A real question]]</summary>
+          <p>[[A short, direct answer.]]</p>
+        </details>
+        <details>
+          <summary>[[A second real question]]</summary>
+          <p>[[Answer.]]</p>
+        </details>
+        <details>
+          <summary>[[Where is my data kept?]]</summary>
+          <p>[[Answer, with a link to the privacy policy.]]</p>
+        </details>
+      </div>
+    </section>
+
+    <!-- 7. Who is behind it: names, not "our team". -->
+    <section class="band" id="about" aria-labelledby="about-title">
+      <p class="num" aria-hidden="true">06</p>
+      <div>
+        <h2 id="about-title">Who is behind this</h2>
+        <p>[[Name and surname]] and [[name and surname]]. [[One sentence each: what you did before that makes you the people to build this.]]</p>
+        <p>Write to us: <a href="mailto:[[contact@yourcompany.eu]]">[[contact@yourcompany.eu]]</a>. [[A person answers within two working days.]]</p>
+      </div>
+    </section>
+
+    <!-- 8. The same single action again. For a sign-up form, paste the form from the waitlist skill here. -->
+    <section class="closing" id="start" aria-labelledby="start-title">
+      <h2 id="start-title">[[The action, as an invitation]]</h2>
+      <p>[[One sentence on what the person gets and what you ask of them.]]</p>
+      <p class="actions">
+        <a class="button" href="[[booking link or mailto]]">[[Same label as the first button]]</a>
+      </p>
+    </section>
+
+  </main>
+
+  <!-- Company details are a legal duty across the EU and in the UK. See references/legal-footer.md. -->
+  <footer class="site-footer">
+    <address>
+      <strong>[[Full company name and legal form]]</strong><br>
+      [[Street and number, postcode, city, country]]<br>
+      [[Register and number]]<br>
+      [[VAT number, if you have one]]<br>
+      <a href="mailto:[[contact@yourcompany.eu]]">[[contact@yourcompany.eu]]</a>[[, phone if your country requires a second contact]]
+    </address>
+    <nav aria-label="Legal">
+      <ul>
+        <li><a href="legal-notice.html">[[Legal notice]]</a></li>
+        <li><a href="[[privacy.html]]">[[Privacy policy]]</a></li>
+        <li><a href="[[terms.html]]">[[Terms]]</a></li>
+      </ul>
+    </nav>
+    <p class="small">[[This site sets no cookies and uses no tracking. Change this sentence the day that stops being true.]]</p>
+  </footer>
+</body>
+</html>

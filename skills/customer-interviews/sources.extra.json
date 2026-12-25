@@ -1,0 +1,23 @@
+[
+  { "topic": "Method: talking to users", "sources": [
+    { "title": "Y Combinator Library: How to talk to users (Gustaf Alströmer)", "url": "https://www.ycombinator.com/library/Iq-how-to-talk-to-users", "note": "who to talk to and where founders found early users, the shape of an outreach message, keeping the idea out of the call, six questions to ask and five kinds to avoid, why users have good problems and poor solutions, what to do after five or ten conversations, prototype walk-throughs; transcript read in full", "opened": "2026-12-24" },
+    { "title": "Y Combinator blog: Startup School week 1 recap (Eric Migicovsky, How to Talk to Users)", "url": "https://www.ycombinator.com/blog/startup-school-week-1-recap-kevin-hale-and-eric-migicovsky/", "note": "three interview mistakes credited to The Mom Test, five questions, starting with one to five conversations of 10 to 15 minutes, the three numbers (cost, frequency, budget and authority), compliments and fluff as data to discard", "opened": "2026-12-24" },
+    { "title": "Rob Fitzpatrick: The Mom Test (book site)", "url": "https://www.momtestbook.com/", "note": "the book's premise and themes, credited as the origin of asking about people's lives and past behaviour; no text taken from the book", "opened": "2026-12-24" },
+    { "title": "Y Combinator Library: How to build an MVP (Michael Seibel)", "url": "https://www.ycombinator.com/library/Io-how-to-build-an-mvp", "note": "the counterweight: endless interviews and surveys can replace learning from a product in front of a customer", "opened": "2026-12-24" },
+    { "title": "YC Root Access: Max Junestrand (Legora)", "url": "https://www.ycrootaccess.com/p/max-junestrand-you-need-the-willingness", "note": "asking lawyers to lunch, offering to pay their hourly rate, and working from a law firm's office to see the work", "opened": "2026-12-24" },
+    { "title": "Paul Graham: Do Things that Don't Scale", "url": "https://www.paulgraham.com/ds.html", "note": "recruiting the first users one by one and in person", "opened": "2026-12-24" }
+  ] },
+  { "topic": "Why a model cannot stand in for the customer", "sources": [
+    { "title": "Pew Research Center: Can AI stand in for human survey takers? Not really (30 September 2026)", "url": "https://www.pewresearch.org/data-labs/2026/09/30/can-ai-stand-in-for-human-survey-takers-not-really/", "note": "average gap of about 12 points across nearly 300 questions, answer options never chosen by the model, common views exaggerated", "opened": "2026-12-24" }
+  ] },
+  { "topic": "Law: data protection", "sources": [
+    { "title": "Regulation (EU) 2016/679 (GDPR), EUR-Lex", "url": "https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:32016R0679", "note": "Art. 2(2)(c), 4(1), 4(11), 5(1)(b), (c), (e), (f), 6(1)(a), (b), (f), 7, 9(1), 12(3), 13, 14(3) and (5), 17(1), recital 47: the duties behind the privacy notice, consent to record, minimisation, retention and deletion", "opened": "2026-12-24" }
+  ] },
+  { "topic": "Law: unsolicited messages and recording", "sources": [
+    { "title": "Directive 2002/58/EC (ePrivacy), consolidated, Article 13 (EUR-Lex)", "url": "https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02002L0058-20091219", "note": "prior consent for marketing email, the existing-customer exception, and paragraph 5 leaving the protection of legal persons to each state", "opened": "2026-12-24" },
+    { "title": "Germany: UWG § 7", "url": "https://www.gesetze-im-internet.de/uwg_2004/__7.html", "note": "prior express consent for email advertising to any addressee, presumed consent for calls to businesses, the existing-customer exception", "opened": "2026-12-24" },
+    { "title": "Germany: StGB § 201", "url": "https://www.gesetze-im-internet.de/stgb/__201.html", "note": "recording another person's non-public spoken words without authorisation is a criminal offence", "opened": "2026-12-24" },
+    { "title": "France: CNIL, La prospection commerciale par courrier électronique (10 June 2026)", "url": "https://www.cnil.fr/fr/la-prospection-commerciale-par-courrier-electronique", "note": "consent for consumers, information and opt-out for professionals when the message relates to their work, generic addresses outside the rules", "opened": "2026-12-24" },
+    { "title": "United Kingdom: Privacy and Electronic Communications Regulations 2003, regulation 22", "url": "https://www.legislation.gov.uk/uksi/2003/2426/regulation/22", "note": "the consent rule covers individual subscribers; the soft opt-in conditions", "opened": "2026-12-24" }
+  ] }
+]

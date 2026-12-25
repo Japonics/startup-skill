@@ -1,0 +1,42 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="review" content="none">
+<title>First hour card</title>
+</head>
+<body>
+<h1>First hour: {{company|company name}}</h1>
+<p class="meta">Print it. Keep one copy at home and one on the phone. Checked on {{checked|date}}.</p>
+
+<table>
+<thead><tr><th>Decides</th><th>Contains</th><th>Writes the log and messages</th></tr></thead>
+<tbody><tr><td>{{decides|name, phone, stand-in}}</td><td>{{contains|name, phone, stand-in}}</td><td>{{writes|name, phone, stand-in}}</td></tr></tbody>
+</table>
+
+<h2>In this order</h2>
+<ol class="plain">
+<li><strong>Decide who decides.</strong> Talk by phone or in {{safe_channel|the second channel}}. Not in the mail or chat that may be read.</li>
+<li><strong>Stop it, do not destroy it.</strong> End sessions, revoke the key, switch the feature off, take the machine off the network. Data flowing out right now comes before everything else.</li>
+<li><strong>Save what disappears.</strong> Logs, screenshots with the clock, the message, the list of who has access. Delete nothing. Reinstall nothing. Leave infected machines on, unless files are being encrypted before your eyes.</li>
+<li><strong>Start the log.</strong> Time, what, who. First sign: <span class="blank"></span> Reasonably sure: <span class="blank"></span></li>
+<li><strong>Call:</strong> lawyer {{lawyer|name, phone, weekend phone}}; insurer {{insurer|hotline and policy number, or none}}; provider {{provider|security contact of the host}}.</li>
+<li><strong>Find out:</strong> which data, whose, how many people, since when, is it over.</li>
+</ol>
+
+<h2>Clocks that start now</h2>
+<table>
+<thead><tr><th>Who</th><th>Limit</th><th>Where</th></tr></thead>
+<tbody>
+<tr><td>Business customers whose data we hold</td><td>without undue delay, shortest contract: {{contract_hours|hours, customer}}</td><td>{{customer_list|where the list is}}</td></tr>
+<tr><td>Data protection authority: {{authority|name}}</td><td>72 hours from being aware, unless a risk to people is unlikely. Weekends count</td><td>{{authority_form|address of the form}}</td></tr>
+<tr><td>People affected</td><td>without undue delay if the risk to them is high</td><td>{{people_channel|how we reach them}}</td></tr>
+<tr data-if="other_clock" data-label="another regime applies: NIS2, Cyber Resilience Act, regulated customer"><td>{{other_name|which regime, which recipient}}</td><td>{{other_limit|first limit}}</td><td>{{other_where|portal}}</td></tr>
+</tbody>
+</table>
+
+<h2>Do not</h2>
+<p>Pay or answer the attacker. Say "your data is safe" before you know. Restore over the damaged system. Look for someone to blame.</p>
+<p>Switch the product off: {{off_switch|how, and who may do it}}. Backups: {{backups|where, who can restore}}. Full plan: {{plan_place|where}}.</p>
+</body>
+</html>

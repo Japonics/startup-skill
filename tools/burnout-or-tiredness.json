@@ -1,0 +1,112 @@
+{
+  "id": "burnout-or-tiredness",
+  "type": "builder",
+  "title": {
+    "pl": "Notatka na wizytę",
+    "en": "A note for your appointment"
+  },
+  "intro": {
+    "pl": "Lekarz ma mało czasu, a w gabinecie łatwo powiedzieć „w sumie jest w porządku”. Wypełnij i przeczytaj na głos. Nie zapisujemy tego, co wpisujesz, więc skopiuj tekst.",
+    "en": "Doctors have little time, and in the room it is easy to say \"it is fine, really\". Fill this in and read it aloud. We do not save what you type, so copy the text."
+  },
+  "fields": [
+    {
+      "id": "since",
+      "label": {
+        "pl": "Od kiedy",
+        "en": "Since when"
+      },
+      "placeholder": {
+        "pl": "od połowy października",
+        "en": "since the middle of October"
+      }
+    },
+    {
+      "id": "what",
+      "label": {
+        "pl": "Co się zmieniło",
+        "en": "What has changed"
+      },
+      "placeholder": {
+        "pl": "budzę się o 4, nie mogę się skupić, nie cieszą mnie rzeczy, które lubię",
+        "en": "I wake at 4, I cannot focus, I no longer enjoy things I like"
+      },
+      "multiline": true
+    },
+    {
+      "id": "day",
+      "label": {
+        "pl": "Czego nie robisz tak jak dawniej",
+        "en": "What you no longer do as before"
+      },
+      "placeholder": {
+        "pl": "nie odbieram telefonów, nie gotuję",
+        "en": "I do not answer the phone, I do not cook"
+      },
+      "multiline": true
+    },
+    {
+      "id": "rest",
+      "label": {
+        "pl": "Co się dzieje po wolnym dniu",
+        "en": "What happens after a day off"
+      },
+      "placeholder": {
+        "pl": "po weekendzie jest tak samo",
+        "en": "after a weekend it is the same"
+      }
+    },
+    {
+      "id": "take",
+      "label": {
+        "pl": "Leki, alkohol, kofeina i inne środki",
+        "en": "Medicines, alcohol, caffeine and other substances"
+      },
+      "placeholder": {
+        "pl": "cztery kawy, wino prawie co wieczór",
+        "en": "four coffees, wine almost every evening"
+      }
+    },
+    {
+      "id": "health",
+      "label": {
+        "pl": "Choroby i ostatnie badania",
+        "en": "Illnesses and recent tests"
+      },
+      "placeholder": {
+        "pl": "tarczyca, badania dwa lata temu",
+        "en": "thyroid, tests two years ago"
+      }
+    },
+    {
+      "id": "ask",
+      "label": {
+        "pl": "O co chcesz zapytać",
+        "en": "What you want to ask"
+      },
+      "placeholder": {
+        "pl": "czy potrzebuję badań, zwolnienia, psychiatry",
+        "en": "if I need tests, sick leave, a psychiatrist"
+      },
+      "multiline": true
+    }
+  ],
+  "template": {
+    "pl": "NOTATKA NA WIZYTĘ\n\nProwadzę firmę. Przychodzę, bo coś się zmieniło i trwa: [[since]].\n\nCo się dzieje: [[what]]\n\nW codziennym życiu: [[day]]\n\nPo odpoczynku: [[rest]]\n\nCo przyjmuję: [[take]]\n\nMoje zdrowie: [[health]]\n\nChcę zapytać: [[ask]]\n\nPowiem też wprost, czy mam myśli o śmierci albo o zrobieniu sobie krzywdy.",
+    "en": "NOTE FOR THE APPOINTMENT\n\nI run a company. I am here because something has changed and it has lasted: [[since]].\n\nWhat is happening: [[what]]\n\nIn daily life: [[day]]\n\nAfter rest: [[rest]]\n\nWhat I take: [[take]]\n\nMy health: [[health]]\n\nI want to ask: [[ask]]\n\nI will also say directly if I have thoughts of dying or of hurting myself."
+  },
+  "article": {
+    "title": {
+      "pl": "Wypalenie, zmęczenie czy coś więcej",
+      "en": "Burnout, tiredness or something more"
+    },
+    "url": {
+      "en": "https://japonics.io/startups/cookbook/burnout-or-tiredness",
+      "pl": "https://japonics.io/startupy/cookbook/wypalenie-czy-zmeczenie"
+    },
+    "chapter": "founder",
+    "checkedOn": "2026-12-22",
+    "validUntil": "2027-12-22",
+    "review": "psychologist"
+  }
+}

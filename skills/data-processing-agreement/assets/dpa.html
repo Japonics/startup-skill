@@ -1,0 +1,197 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="review" content="lawyer">
+<title>Data processing agreement</title>
+</head>
+<body>
+<h1>Data processing agreement</h1>
+<p class="meta">Date: {{date|date of the last signature}}. Version: {{version|number, for example 1.0}}</p>
+
+<aside class="note">First decide whether you need this document at all. The European Commission has published its own clauses for controllers and processors (Implementing Decision (EU) 2021/915). They are deemed to meet GDPR Art. 28(3) and (4) and exist in every EU language, but their text may not be changed. Use them when you sell to many customers on one standard text, when customers' lawyers want something they already know, or when you have no reason to deviate. Use this agreement when the customer wants negotiated terms, a clause on AI, or one document with everything in it. Never mix the two: a changed copy of the Commission's clauses loses the benefit of the Decision.</aside>
+
+<table>
+<thead><tr><th>Role</th><th>Company and register number</th><th>Address</th><th>Represented by</th><th>Contact for data matters</th></tr></thead>
+<tbody>
+<tr data-if="our_role=processor" data-label="our company's role in this processing"><td><strong>Controller</strong><br>{{theirs.short|short name of the other company}}</td><td>{{theirs.name|full company name}}, {{theirs.register|register and number}}</td><td>{{theirs.address|registered address}}</td><td>{{theirs.signatory|name and function}}</td><td>{{theirs.privacy_contact|email that is read every day}}</td></tr>
+<tr data-if="our_role=processor"><td><strong>Processor</strong><br>{{ours.short|short name of our company}}</td><td>{{ours.name|full company name}}, {{ours.register|register and number}}</td><td>{{ours.address|registered address}}</td><td>{{ours.signatory|name and function}}</td><td>{{ours.privacy_contact|email that is read every day}}</td></tr>
+<tr data-if="our_role=controller"><td><strong>Controller</strong><br>{{ours.short|short name of our company}}</td><td>{{ours.name|full company name}}, {{ours.register|register and number}}</td><td>{{ours.address|registered address}}</td><td>{{ours.signatory|name and function}}</td><td>{{ours.privacy_contact|email that is read every day}}</td></tr>
+<tr data-if="our_role=controller"><td><strong>Processor</strong><br>{{theirs.short|short name of the other company}}</td><td>{{theirs.name|full company name}}, {{theirs.register|register and number}}</td><td>{{theirs.address|registered address}}</td><td>{{theirs.signatory|name and function}}</td><td>{{theirs.privacy_contact|email that is read every day}}</td></tr>
+</tbody>
+</table>
+
+<section class="clause" id="scope">
+<h2>What this agreement covers</h2>
+<p>The Processor provides {{service|name of the service and what it does, in one sentence}} to the Controller under {{main_contract|title and date of the main contract}} (the <strong>Main Contract</strong>). While doing so it handles personal data for the Controller. This agreement sets the rules for that data (the <strong>Data</strong>).</p>
+<p>The Controller decides why and how the Data is processed. The Processor acts for the Controller. Annex <a data-ref="processing"></a> describes the processing: subject, duration, nature, purpose, kinds of data and groups of people.</p>
+<p>Words such as controller, processor, personal data and personal data breach have the meaning they have in Regulation (EU) 2016/679 (the <strong>GDPR</strong>).</p>
+<p data-if="uk_data" data-label="UK GDPR applies to part of the data">Where the data protection law of the United Kingdom applies to the Data, a reference to the GDPR also means the UK GDPR and the Data Protection Act 2018, and a reference to EU or member state law also means the law of the United Kingdom.</p>
+<p>If this agreement and the Main Contract say different things about the Data, this agreement decides.</p>
+<aside class="note">The roles follow the facts, not the label. If the Processor wants to use the Data for a purpose of its own, it is a controller for that purpose (GDPR Art. 28(10)) and this document does not cover it.</aside>
+</section>
+
+<section class="clause" id="instructions">
+<h2>Instructions</h2>
+<p>The Processor processes the Data only on documented instructions from the Controller. The Main Contract, this agreement, the settings of the Controller's account and what its users do in the service are such instructions. Further instructions are sent in writing, email included, to the Processor's contact for data matters.</p>
+<p>The Processor may process the Data without an instruction only if EU law or the law of a member state that applies to it requires this. It tells the Controller about that requirement before it starts, unless the law forbids it on important grounds of public interest.</p>
+<p>The Processor tells the Controller at once if it believes that an instruction breaches data protection law. It may wait with that instruction until the Controller has confirmed or changed it.</p>
+<p>The Controller makes sure that it has a legal basis for the processing, that the people concerned are informed, and that it does not put kinds of data into the service that Annex <a data-ref="processing"></a> excludes.</p>
+<aside class="note">"Unless required by applicable law" is too wide. GDPR Art. 28(3)(a) speaks of EU and member state law only, and the European Data Protection Board says so in Opinion 22/2024.</aside>
+</section>
+
+<section class="clause" id="people">
+<h2>People with access</h2>
+<p>The Processor gives access to the Data only to people who need it for the service and who are bound to confidentiality by contract or by law. That duty continues after they stop working for the Processor.</p>
+</section>
+
+<section class="clause" id="security">
+<h2>Security</h2>
+<p>The Processor applies the measures in Annex <a data-ref="measures"></a> and any further measures that GDPR Art. 32 requires for this processing.</p>
+<p>The Processor may replace a measure with one that protects the Data at least as well. It updates Annex <a data-ref="measures"></a> and tells the Controller about a change that matters.</p>
+<aside class="note">Write into the annex only what works today. A measure you plan to introduce is a breach of contract from the day of signature.</aside>
+</section>
+
+<section class="clause" id="subprocessors">
+<h2>Sub-processors</h2>
+<p data-if="authorisation=general" data-label="how the Controller approves sub-processors">The Controller allows the Processor to use sub-processors. Those used on the date of this agreement are listed in Annex <a data-ref="sublist"></a>.</p>
+<p data-if="authorisation=general">The Processor tells the Controller about a new or replaced sub-processor at least {{subprocessor_notice_days|number, often 14 to 30}} days before it receives any Data. Within that time the Controller may object for a reason connected with data protection.</p>
+<p data-if="authorisation=general">After an objection the parties look for a solution, for example another supplier or a setting without the new sub-processor. If they find none before the notice period ends, the Controller may end the affected part of the Main Contract from the day of the change, and the Processor refunds fees paid in advance for the time after that day.</p>
+<p data-if="authorisation=specific">The Processor uses only the sub-processors listed in Annex <a data-ref="sublist"></a>. To add or replace one, it asks at least {{subprocessor_notice_days|number, often 14 to 30}} days before the planned change and waits for the Controller's written consent. Silence is not consent.</p>
+<p>The Processor signs a contract with each sub-processor that contains the same data protection duties as this agreement. On request it shows the Controller that contract; it may cover prices and trade secrets.</p>
+<p>If a sub-processor fails to meet its duties, the Processor answers to the Controller as if it had failed itself.</p>
+<p data-if="customer_integrations" data-label="the customer can connect its own third-party accounts">A service that the Controller connects to the product through its own account and its own contract is not a sub-processor of the Processor. The Processor sends Data there because the Controller has instructed it to.</p>
+<aside class="note">For one product and many customers choose general authorisation: with specific authorisation a single customer can stop you from changing your email provider. Customers in banking, health and the public sector often insist on specific authorisation. Silence counts as consent only under general authorisation.</aside>
+</section>
+
+<section class="clause" id="transfers">
+<h2>Where the Data is processed</h2>
+<p data-if="transfers=eea_only" data-label="is data processed outside the EEA">The Processor and its sub-processors store the Data in the European Economic Area and do not access it from outside. A change needs the Controller's prior written consent.</p>
+<p data-if="transfers=allowed">The Processor lets the Data leave the European Economic Area, or be accessed from outside it, only on the Controller's instruction and only when the conditions of GDPR Chapter V are met: an adequacy decision covers the recipient, or suitable safeguards such as the Commission's standard contractual clauses for transfers are in place and have been checked for the country concerned.</p>
+<p data-if="transfers=allowed">Annex <a data-ref="sublist"></a> names the country and the transfer tool for each sub-processor. The transfers listed there are instructed. If a tool stops being valid, the Processor stops the transfer or puts another valid tool in its place, and tells the Controller.</p>
+<aside class="note">Remote support access from another continent is a transfer too. Promise "EEA only" only after you have asked every supplier where its support staff sit.</aside>
+</section>
+
+<section class="clause" id="requests">
+<h2>Requests from people</h2>
+<p>If a person asks the Processor for access, correction, deletion or another right about the Data, the Processor passes the request to the Controller within {{request_forward_days|number, for example 3}} working days and does not answer it itself, except to say that it has passed it on.</p>
+<p>The Processor helps the Controller to answer such requests. It does so first through functions of the service with which the Controller can find, correct, export and delete the Data.</p>
+</section>
+
+<section class="clause" id="assistance">
+<h2>Help with other duties</h2>
+<p>The Processor gives the Controller the information it has and the Controller needs for the security of the processing, for a data protection impact assessment and for a consultation with the supervisory authority.</p>
+<p>If an authority or a court asks the Processor for Data, the Processor tells the Controller first, unless the law forbids it, and hands over no more than the law requires.</p>
+<p data-if="assistance_fee" data-label="charge for help beyond the usual">Help that goes beyond the functions of the service and more than {{free_hours|number}} hours a year is charged at {{hourly_rate|amount and currency}} an hour, after the Processor has given an estimate. Help after a breach of the Processor's own duties is free.</p>
+</section>
+
+<section class="clause" id="breach">
+<h2>Personal data breaches</h2>
+<p>If the Processor learns of a personal data breach that affects the Data, it tells the Controller without undue delay and at the latest {{breach_hours|number, often 24 to 48}} hours after becoming aware of it. It writes to the Controller's contact for data matters.</p>
+<p>The notice says, as far as known:</p>
+<ol>
+<li>what happened, when, and whether it is still going on;</li>
+<li>which groups of people and which kinds of data are affected, and roughly how many;</li>
+<li>what the likely consequences are;</li>
+<li>what the Processor has done and proposes to do;</li>
+<li>who can answer questions.</li>
+</ol>
+<p>Missing details follow in stages, as soon as they are known. The Processor acts at once to stop the breach and limit the harm, keeps a record of it and helps the Controller to inform the authority and the people concerned.</p>
+<p>The Controller decides whether to inform the authority and the people. The Processor does not name the Controller in public without its consent, unless the law requires it.</p>
+<aside class="note">The GDPR sets no number of hours for a processor, only "without undue delay" (Art. 33(2)). The customer has 72 hours of its own (Art. 33(1)), so it will ask for a short period. Agree to a number that you can keep on a Sunday night.</aside>
+</section>
+
+<section class="clause" id="ai">
+<h2>Artificial intelligence</h2>
+<p>The Processor does not use the Data to train, test or improve an AI model, neither its own nor someone else's, and does not let a sub-processor do so.</p>
+<p data-if="ai=features" data-label="does the service process the data with AI">These functions of the service send Data to an AI model: {{ai_functions|the functions, and whether they can be switched off}}. The provider of the model is a sub-processor and is listed in Annex <a data-ref="sublist"></a>.</p>
+<p data-if="ai=features">The Processor uses the model only under terms that forbid the provider to use the Data for its own purposes and that limit how long it keeps inputs and outputs. The limit is {{ai_retention|for example 30 days, or no storage}}.</p>
+<p data-if="ai=features &amp; ai_optional" data-label="the customer switches AI functions on itself">The AI functions are off until the Controller switches them on in its account. Switching them on is an instruction.</p>
+<p data-if="ai=none">The Processor does not send Data to an AI model. If it wants to add a function that does so, clause <a data-ref="subprocessors"></a> applies to the provider of the model.</p>
+<aside class="note">Read the model provider's current business terms and settings before you sign this: consumer plans often allow training. If you want to use customers' data to improve your own models, you need a separate legal basis as a controller, and most customers will say no.</aside>
+</section>
+
+<section class="clause" id="audits">
+<h2>Proof and audits</h2>
+<p>The Processor gives the Controller all information needed to show that the duties of GDPR Art. 28 are met. It answers written questions within {{audit_answer_days|number, for example 14}} days and shares existing reports and certificates.</p>
+<p>If that is not enough, the Controller may audit the Processor, on site or remotely, itself or through an auditor who is bound to confidentiality. The Controller gives {{audit_notice_days|number, for example 21}} days' notice and the audit takes place during working hours, without access to other customers' data.</p>
+<p>The Controller audits at most once in 12 months. This limit and the notice period do not apply after a personal data breach, when there is a concrete sign that the Processor breaches this agreement, or when an authority demands the audit.</p>
+<p>Each party bears its own costs of an audit. If the audit finds a serious breach by the Processor, the Processor bears the reasonable costs of both.</p>
+<aside class="note">You can organise the audit right, you cannot remove it (GDPR Art. 28(3)(h)). A sentence such as "our certificate replaces every audit" makes the agreement incomplete.</aside>
+</section>
+
+<section class="clause" id="end">
+<h2>End of the processing</h2>
+<p>When the Main Contract ends, the Controller chooses whether the Processor returns or deletes the Data. The Controller can export the Data in {{export_format|for example CSV and JSON}} for {{export_days|number, for example 30}} days after the end. If it makes no other choice in that time, the Processor deletes the Data.</p>
+<p>The Processor deletes the Data from its live systems within {{deletion_days|number}} days after the export period and from its backups within a further {{backup_days|number, the real life of a backup}} days. Until then it protects the Data under this agreement and uses it for nothing else.</p>
+<p>The Processor may keep Data that EU law or the law of a member state requires it to keep, only for that purpose. On request it confirms the deletion in writing.</p>
+</section>
+
+<section class="clause" id="liability">
+<h2>Liability</h2>
+<p data-if="liability=main_contract" data-label="limits of liability">Between the parties, the limits of liability of the Main Contract also apply to this agreement.</p>
+<p data-if="liability=separate_cap">Between the parties, liability for breach of this agreement is limited to {{data_cap|amount and currency, or a multiple of the yearly fee}} for each contract year. This limit stands beside the limits of the Main Contract.</p>
+<p data-if="liability=statutory">Each party is liable to the other for breach of this agreement as the law provides.</p>
+<p>No limit applies to intent, or where the law does not allow one. Nothing here reduces what a person can claim from either party under GDPR Art. 82.</p>
+<aside class="note">Large customers ask for a separate, higher cap for data. Check what your insurance covers before you agree. Unlimited liability for a small startup protects nobody: the money is not there. What a cap may exclude differs by country (Germany is strict on standard terms). Lawyer.</aside>
+</section>
+
+<section class="clause" id="final">
+<h2>Duration, changes and law</h2>
+<p>This agreement starts on its date and lasts as long as the Processor holds Data. It cannot be ended on its own while the processing goes on.</p>
+<p>The Controller may stop the processing or end the Main Contract if the Processor seriously or repeatedly breaches this agreement and does not put it right within a reasonable time.</p>
+<p>Changes are made in writing, electronic form included. The parties keep the annexes up to date.</p>
+<p>{{governing_law|the law of an EU member state, for example Polish}} law applies. Disputes go to the courts of {{courts|city}}.</p>
+<aside class="note">GDPR Art. 28(9) accepts electronic form, so a click or an ordinary electronic signature is enough for this agreement. Keep proof of who accepted which version and when.</aside>
+</section>
+
+<table class="signatures">
+<tr><td><strong>{{ours.short|short name of our company}}</strong></td><td><strong>{{theirs.short|short name of the other company}}</strong></td></tr>
+<tr><td>{{ours.signatory|name and function}}<br><br><span class="blank"></span></td><td>{{theirs.signatory|name and function}}<br><br><span class="blank"></span></td></tr>
+</table>
+
+<section class="annex" id="processing">
+<h2>Description of the processing</h2>
+<table>
+<tbody>
+<tr><th>Subject</th><td>{{processing.subject|what the service does with the data}}</td></tr>
+<tr><th>Purpose</th><td>{{processing.purpose|why the Controller has it processed}}</td></tr>
+<tr><th>Nature</th><td>{{processing.nature|storing, displaying, sending, backing up, deleting and so on}}</td></tr>
+<tr><th>Duration</th><td>{{processing.duration|for example the term of the Main Contract and the periods in the clause on the end}}</td></tr>
+</tbody>
+</table>
+<h3>People and data</h3>
+<table>
+<thead><tr><th>Group of people</th><th>Personal data</th></tr></thead>
+<tbody>
+<tr data-each="data_groups"><td>{{.people|for example the Controller's clients}}</td><td>{{.data|the fields the product really has}}</td></tr>
+</tbody>
+</table>
+<p data-if="sensitive" data-label="the product is meant to hold health or other sensitive data">Sensitive data (GDPR Art. 9 and 10): {{sensitive_data|which data and in which fields}}. Extra protection: {{sensitive_measures|for example restricted roles, access log, not used in AI functions}}.</p>
+<p data-if="!sensitive">Sensitive data (GDPR Art. 9 and 10) is not meant to be processed. The Controller does not enter it, not even in free text fields.</p>
+<aside class="note">"Contact and usage data" says nothing. List the fields. If the product has a notes field in a clinic or a school, sensitive data will be in it: say so and protect it.</aside>
+</section>
+
+<section class="annex" id="measures">
+<h2>Security measures</h2>
+<table>
+<thead><tr><th>Area</th><th>Measure in place</th></tr></thead>
+<tbody>
+<tr data-each="security_measures"><td>{{.area|for example access control}}</td><td>{{.measure|what is done, how often, by whom}}</td></tr>
+</tbody>
+</table>
+<aside class="note">Cover at least: encryption in transit and at rest, separation of customers, access control and two-factor login, logs, backups and the last restore test, updates, people joining and leaving, incidents, suppliers. The security pages of the product and the answers in security questionnaires must say the same.</aside>
+</section>
+
+<section class="annex" id="sublist">
+<h2>Sub-processors</h2>
+<table>
+<thead><tr><th>Company and country</th><th>Service</th><th>Data received</th><th>Place of processing and access</th><th>Transfer tool outside the EEA</th></tr></thead>
+<tbody>
+<tr data-each="sub_processors"><td>{{.company|legal name, address, country}}</td><td>{{.service|what it does}}</td><td>{{.data|which data from the description}}</td><td>{{.place|servers in, support access from}}</td><td>{{.transfer|none needed, adequacy decision, or standard contractual clauses}}</td></tr>
+</tbody>
+</table>
+<p data-if="authorisation=general">The current list is at {{sublist_url|address of the public list}}. The notice of clause <a data-ref="subprocessors"></a> is sent to the Controller's contact for data matters.</p>
+</section>
+</body>
+</html>

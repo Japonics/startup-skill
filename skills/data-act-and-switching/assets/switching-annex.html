@@ -1,0 +1,140 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="review" content="lawyer">
+<title>Annex: switching and exit</title>
+</head>
+<body>
+<h1>Annex: switching and exit</h1>
+<p class="meta">To the agreement {{agreement|title, number and date of the main contract}} on {{service|name of the service}} (the <strong>Service</strong>)</p>
+
+<table>
+<thead><tr><th>Party</th><th>Company and register number</th><th>Contact for a switch</th></tr></thead>
+<tbody>
+<tr><td><strong>Provider</strong></td><td>{{provider.name|full company name}}, {{provider.register|register and number}}</td><td>{{provider.contact|address that is read every working day}}</td></tr>
+<tr><td><strong>Customer</strong></td><td>{{customer.name|full company name}}, {{customer.register|register and number}}</td><td>{{customer.contact|address for notices}}</td></tr>
+</tbody>
+</table>
+<aside class="note">Chapter VI of the Data Act, Regulation (EU) 2023/2854, wants these points in a written contract that the customer can store before signing (Art. 25(1)). It has no exemption for small providers. The annex works from both sides: as a provider you attach it, as a customer you propose it to a vendor. Is there a clause on leaving in the main contract already? Then delete one of the two, so that there is only one set of periods. The Commission has its own model clauses for larger deals: references/unfair-terms-and-model-clauses.md.</aside>
+
+<section class="clause" id="scope">
+<h2>What this annex does</h2>
+<p>This annex sets out how the Customer moves from the Service to another provider or to its own systems. On this subject the annex comes before the rest of the agreement.</p>
+<p data-if="custom_built" data-label="most main features were built for this one customer and the service is not in the catalogue (Art. 31(1))">Most main features of the Service were built for the Customer, and the Provider does not offer the Service at broad scale. Therefore Art. 23(d), Art. 29 and Art. 30(1) and (3) of Regulation (EU) 2023/2854 do not apply to it. The Provider told the Customer this before the contract. The other rights in this annex remain.</p>
+<aside class="note">Say yes to "custom-built" only with facts. A configured standard product is not custom-built. Even then the clauses of Art. 25 stay. A pure test version for a limited time is outside the whole chapter (Art. 31(2)) and needs a different sentence: skill b2b-contracts, pilot agreement.</aside>
+</section>
+
+<section class="clause" id="start">
+<h2>Starting a switch</h2>
+<p>The Customer may at any time, also during a fixed term, tell the Provider by email to its contact for a switch that it wants to:</p>
+<ol>
+<li>switch to another provider, whose details it gives;</li>
+<li>move to its own systems; or</li>
+<li>have its exportable data and digital assets erased without a switch.</li>
+</ol>
+<p id="notice">The notice period is {{notice_period|at most two months, for example 30 days}}. It starts when the notice arrives.</p>
+<p>The Provider confirms the notice, the calendar and its contact person within {{confirm_days|for example 2}} working days.</p>
+<aside class="note">Two months are the maximum (Art. 25(2)(d)). Shorter is a selling point. scripts/switch_dates.py calculates the calendar.</aside>
+</section>
+
+<section class="clause" id="transition">
+<h2>The transition</h2>
+<p>The Provider completes the switch without undue delay and at the latest within {{transition_days|30 or fewer}} calendar days after the end of the notice period (the <strong>Transition</strong>). The agreement continues to apply during this time.</p>
+<p>During the Transition the Provider:</p>
+<ol>
+<li>gives reasonable help to the Customer and to third parties the Customer has authorised;</li>
+<li>keeps the Service running with due care;</li>
+<li>tells the Customer clearly about risks to the continuity of the Service that it knows of;</li>
+<li>keeps a high level of security, also while data is transferred and until the end of the retrieval period.</li>
+</ol>
+<p>If this period is technically not feasible, the Provider says so within 14 working days after the notice arrived, gives the reasons and names another period of at most seven months. The Service continues during that time.</p>
+<p>The Customer may extend the Transition once, by the time it considers right for its purposes.</p>
+<p>Both parties, and the new provider, cooperate in good faith.</p>
+<aside class="note">The extension by the customer is a right without an upper limit in the text (Art. 25(5)). Normal fees continue, so it does not work against you. Providers often want a cap: the Act gives no basis for one.</aside>
+</section>
+
+<section class="clause" id="data">
+<h2>What the Customer takes along</h2>
+<p>The Customer can export all of the following. The list is complete and contains at least all exportable data within the meaning of Art. 2(38) of Regulation (EU) 2023/2854.</p>
+<table>
+<thead><tr><th>Category of data or digital asset</th><th>Format</th><th>How</th></tr></thead>
+<tbody>
+<tr data-each="portable"><td>{{.category}}</td><td>{{.format}}</td><td>{{.how}}</td></tr>
+</tbody>
+</table>
+<p data-if="has_excluded" data-label="some data about the inner working of the service is not exported because of trade secrets">The following categories are specific to the internal functioning of the Service and are not exported, because their export could reveal trade secrets of the Provider. This list is complete too. It does not hinder or delay a switch.</p>
+<table data-if="has_excluded">
+<thead><tr><th>Category not exported</th><th>Reason</th></tr></thead>
+<tbody>
+<tr data-each="excluded"><td>{{.category}}</td><td>{{.reason}}</td></tr>
+</tbody>
+</table>
+<p data-if="!has_excluded">No category of data is excluded from the export.</p>
+<p>The Provider delivers the data in a structured, commonly used and machine-readable format. Interfaces for the switch are open to the Customer and to the new provider free of charge, with their documentation.</p>
+<p>The procedure, known limits and the current register of data structures, formats and standards are at {{register_url|web address of the register}}.</p>
+<aside class="note">Fill the table from assets/export-specification.md, after a developer went through the database. "All customer data" is not a specification (Art. 25(2)(e)). For an exclusion you need a trade secret at risk, not only work that you would like to avoid (Art. 25(2)(f)). Test the export before you sign: scripts/export_check.py.</aside>
+</section>
+
+<section class="clause" id="plan">
+<h2>Exit plan</h2>
+<p>The Provider supports the Customer's exit strategy for the Service and gives it the information it needs, also before a notice.</p>
+<p data-if="has_plan" data-label="attach an exit plan with steps and people">The exit plan below describes the steps, the responsible people and the test of success. The parties review it {{plan_review|for example once a year}}.</p>
+<aside class="note">For a small self-service plan the information page is enough. For a customer whose business depends on you, attach the plan and rehearse once.</aside>
+</section>
+
+<section class="clause" id="end">
+<h2>End of the agreement, retrieval, erasure</h2>
+<p>The agreement on the Service ends when the switch is successfully completed or, if the Customer asked for erasure only, at the end of the notice period. No separate termination is needed. The Provider tells the Customer that the agreement has ended.</p>
+<p>The switch is successful when the Customer confirms that the data arrived complete and usable. The Customer does not withhold the confirmation without a reason. If something is missing or faulty, the Provider corrects it without delay.</p>
+<p>After the Transition the Customer can retrieve its data for another {{retrieval_days|30 or more}} calendar days.</p>
+<p>After that, and once the switch has succeeded, the Provider fully erases all exportable data and digital assets that the Customer created or that concern it, and confirms this. Backups are overwritten within {{backup_days|number}} days and stay protected until then. Data that a law obliges the Provider to keep is blocked and kept for that purpose only.</p>
+<aside class="note">The law ties the end of the contract to success without defining it. The confirmation makes it provable. Personal data: Art. 28(3)(g) GDPR and your processing agreement must say the same. The longer backup time should match what your systems really do.</aside>
+</section>
+
+<section class="clause" id="money">
+<h2>Money</h2>
+<p>The Provider charges nothing for the switch, transfer of the data out of the Service included.</p>
+<p>The agreed fees for the Service are due until the agreement ends.</p>
+<p data-if="early_exit=none" data-label="what happens to the fees when the customer leaves during a fixed term: none, refund, charge">There is no fixed term, so no early termination penalty is due.</p>
+<p data-if="early_exit=refund">If the agreement ends through a switch during a fixed term, the Provider returns the fees paid for the time after the end within {{refund_days|for example 14}} days.</p>
+<p data-if="early_exit=charge">If the agreement ends through a switch during a fixed term, the Customer pays an early termination penalty of {{exit_charge|share or formula, for example 25 percent of the fees for the rest of the term}}. It covers {{exit_reason|what the provider loses, for example the discount for the long term}}. The Provider returns prepaid fees above that amount within {{refund_days}} days. The Provider told the Customer about this penalty before the contract (see {{exit_disclosed|place: order form, price page}}).</p>
+<p>Work beyond these duties, such as advice on the new system or conversion for it, is done only if the Customer orders it separately. The switch does not depend on it.</p>
+<aside class="note">Switching charges are forbidden from 12 January 2027; before that direct cost is the limit (Art. 29). This text charges nothing, so it needs no change. A proportionate early termination penalty is mentioned in Art. 29(4) and recital 89, but it may not become an obstacle (Art. 23). The full remaining fee is hard to defend. The amount is a point for the lawyer in the country of the contract.</aside>
+</section>
+
+<section class="clause" id="parallel">
+<h2>Using several providers at once</h2>
+<p>The Customer may use the Service next to services of others. The Provider supports this through the same interfaces.<span data-if="egress_cost" data-label="charge data egress at cost during parallel use (allowed by Art. 34(2))"> For the transfer of data out of the Service in this case the Provider may charge its own transfer cost, without a margin, as shown at {{egress_url|web address}}.</span></p>
+</section>
+
+<section class="clause" id="jurisdiction">
+<h2>Place, law and foreign authorities</h2>
+<p>The Provider publishes, and keeps current, to which jurisdiction the infrastructure of each service is subject and which measures it takes against access to non-personal data in the Union by authorities of other countries where that would conflict with Union law or the law of a member state. The pages are: {{jurisdiction_url|web addresses}}.</p>
+<p>If such an authority asks for data of the Customer, the Provider informs the Customer before it complies, unless the request serves law enforcement and must stay secret for that purpose. It hands over no more than the law requires.</p>
+<aside class="note">Art. 28(2) wants the addresses in the contract, Art. 32(4) and (5) the rest. The page must be true: list the seat of your hosting company too.</aside>
+</section>
+
+<section class="clause" id="rights">
+<h2>Rights that stay</h2>
+<p>Nothing in this annex limits rights that the Customer has by law, among them data protection rights, rights on defects and the right to end the agreement for a serious reason. Either party may take a dispute about switching to a certified dispute settlement body or to court. The Customer may complain to the competent authority.</p>
+</section>
+
+<table class="signatures">
+<tbody>
+<tr><td>For the Provider<br>{{provider.signatory|name and function}}<br><span class="blank"></span><br>Date: <span class="blank"></span></td><td>For the Customer<br>{{customer.signatory|name and function}}<br><span class="blank"></span><br>Date: <span class="blank"></span></td></tr>
+</tbody>
+</table>
+
+<section class="annex" id="exitplan" data-if="has_plan">
+<h2>Exit plan</h2>
+<table>
+<thead><tr><th>Step</th><th>Who</th><th>When</th><th>Done when</th></tr></thead>
+<tbody>
+<tr data-each="plan"><td>{{.step}}</td><td>{{.who}}</td><td>{{.when}}</td><td>{{.proof}}</td></tr>
+</tbody>
+</table>
+<p class="plain">Known limits and risks: {{plan_limits|what does not move by itself, what can interrupt the service}}</p>
+</section>
+</body>
+</html>

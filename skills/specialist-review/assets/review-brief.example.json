@@ -1,0 +1,58 @@
+{
+  "_status": {"reviewed_by": null, "reviewed_on": null},
+  "_note": "Invented company and facts. Shows a complete data file.",
+  "subject": "subscription agreement and AI annex",
+  "to": "the contract lawyer in Tallinn",
+  "date": "4 January 2027",
+  "task": "Check our standard agreement and the AI agent annex before the first Dutch customer signs them.",
+  "law": "Estonia for the contract, the Netherlands for mandatory rules",
+  "out_of_scope": "tax, trade marks, the privacy notice",
+  "deadline": "22 January 2027",
+  "deadline_reason": "the customer wants to sign on 25 January",
+  "stage": "first",
+  "earlier_review": "not applicable",
+  "live_since": "not applicable",
+  "company": {
+    "name": "Deskling",
+    "legal": "Deskling OÜ, Estonian register 000",
+    "business": "An office agent that sorts mail and orders supplies. Small companies pay a monthly fee per user.",
+    "customers": "businesses only, in Estonia and the Netherlands"
+  },
+  "other_side": "Bigco B.V., 60 employees, has its own legal department",
+  "stake": "about one year of revenue from our largest customer; worst realistic loss: one wrong bulk order",
+  "facts": [
+    {"name": "Personal data", "value": "names and messages of the customer's staff and suppliers; processing agreement attached"},
+    {"name": "Insurance", "value": "professional indemnity exists; the insurer has not yet confirmed cover for the agent"},
+    {"name": "Already promised", "value": "a stop button and a 12-month log, on our website"}
+  ],
+  "documents": [
+    {"no": "1", "name": "AI agent annex, version 3", "pages": "6", "need": "full check"},
+    {"no": "2", "name": "Subscription agreement, version 5", "pages": "9", "need": "liability, term, law; the rest quickly"},
+    {"no": "3", "name": "Action map", "pages": "2", "need": "background"}
+  ],
+  "hashes": true,
+  "word_files": true,
+  "decisions": [
+    {"decision": "Orders need approval at the start", "reason": "one wrong order would cost more than a year of fees", "change": "nothing before the insurer answers"},
+    {"decision": "Higher liability limit for errors of the agent", "reason": "the buyer asked for unlimited liability", "change": "if the limit is void in the Netherlands"}
+  ],
+  "questions": [
+    {"no": "1", "question": "Is the limit of liability valid between these two companies, and what must be excluded from it?", "where": "annex, clause 14", "position": "valid, except intent and injury", "effect": "we need insurance first"},
+    {"no": "2", "question": "Can a supplier hold the customer to an order the agent made above the limit?", "where": "annex, clauses 2 and 6", "position": "open; the notice to suppliers should help", "effect": "approval for every order"},
+    {"no": "3", "question": "Which Dutch rules apply whatever law we choose?", "where": "agreement, clause 15", "position": "few between businesses", "effect": "a Dutch version"},
+    {"no": "4", "question": "Is an electronic signature enough for both documents?", "where": "agreement, signature page", "position": "yes", "effect": "paper copies"}
+  ],
+  "must_answer": "3",
+  "skip": [
+    {"item": "layout, spelling and style"},
+    {"item": "prices and service levels, which are agreed"},
+    {"item": "the technical description, unless it creates a legal risk"}
+  ],
+  "ai_used": true,
+  "origin": "the open template collection we use, adapted to our product",
+  "fee_mode": "fixed",
+  "fee_agreed_on": "not applicable",
+  "conflict_names": "Bigco B.V. and its group, our two founders",
+  "contact": {"name": "Ada Example, CEO", "email": "ada@deskling.example", "phone": "+372 000 0000"},
+  "answer_time": "one working day"
+}

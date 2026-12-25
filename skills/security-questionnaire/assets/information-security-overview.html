@@ -1,0 +1,126 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="review" content="lawyer">
+<title>Information security overview</title>
+</head>
+<body>
+<h1>Information security overview</h1>
+<p class="meta">{{company.name|full company name}} · {{product|name of the product}} · as of {{date|date}} · version {{version|for example 1.0}}</p>
+
+<aside class="note">Send this before or in place of a long questionnaire. The customer relies on it, so every sentence is a statement of fact. Fill it only from the evidence register and the answer bank. Leave out an option that is not true: the document then says nothing about it, and the customer may ask. Never switch an option on to look better. The lawyer checks clause "About this document" against your contract.</aside>
+
+<p>{{company.short|short name}} is a company in {{company.country|country}} with {{team_size|number}} people. We develop and operate {{product|name of the product}}: {{what|what it does, in one sentence}}. This document describes how we protect customers' data today. It also says what we do not have.</p>
+
+<table>
+<thead><tr><th>In short</th><th>Today</th></tr></thead>
+<tbody>
+<tr><td>Data we process for customers</td><td>{{data|kinds of data and of people, for example names, work emails and shifts of employees}}</td></tr>
+<tr><td>Where it is stored</td><td>{{location|region, country and provider}}</td></tr>
+<tr><td>People with access to production data</td><td>{{access_people|number}}</td></tr>
+<tr><td>Last restore test</td><td>{{restore_date|date}}</td></tr>
+<tr><td>Notice of a breach that affects the customer's data</td><td>without undue delay, at most {{notice_hours|number}} hours after we become aware</td></tr>
+<tr><td>Own certificate</td><td>{{certificate|standard, scope and validity, or "none"}}</td></tr>
+<tr><td>Contact for security</td><td>{{contact|address}}</td></tr>
+</tbody>
+</table>
+
+<section class="clause" id="responsibility">
+<h2>Responsibility</h2>
+<p>{{owner|name or role}} is responsible for information security and reports to the management. {{company.short|short name}} has no separate security department.</p>
+<p data-if="policy" data-label="written security rules exist">Written rules cover access, devices, development, backups, incidents and suppliers. They were approved on {{policy_date|date}} and are reviewed once a year.</p>
+<p data-if="training" data-label="training takes place">Everybody receives a security briefing on joining and once a year. The last round took place in {{training_date|month and year}}.</p>
+<p data-if="confidentiality" data-label="everybody with access is bound to confidentiality">Employees and contractors with access to customer data are bound to confidentiality in writing.</p>
+</section>
+
+<section class="clause" id="access">
+<h2>Access</h2>
+<p>Everybody uses a personal account. Access is given only where the work needs it, and it ends on the last working day.</p>
+<p data-if="mfa=all" data-label="second factor: all or some">A second factor is enforced for {{mfa_systems|systems, for example email, hosting, repository, database and admin panel}}.</p>
+<p data-if="mfa=some">A second factor is enforced for {{mfa_systems|systems, for example email, hosting, repository, database and admin panel}}. It is not enforced yet for {{mfa_missing|systems}}. This is planned for {{mfa_date|date}}.</p>
+<p data-if="access_review" data-label="access is reviewed regularly">We review access rights every {{access_review_period|for example three months}}. The last review was on {{access_review_date|date}}.</p>
+<p>We look at customer data only to operate the service, to correct a fault or on the customer's request.</p>
+</section>
+
+<section class="clause" id="data">
+<h2>Data</h2>
+<p>Connections to the product are encrypted with TLS.</p>
+<p data-if="encryption_rest" data-label="stored data is encrypted">Stored data is encrypted by {{encryption_provider|provider}}. This covers {{encryption_scope|for example the database, files and backups}}.</p>
+<p>Customers share one platform. {{separation|how one customer is kept from another's data, in one sentence}}</p>
+<p data-if="separation_test" data-label="separation of customers was tested">We tested this separation with accounts of two customers on {{separation_test_date|date}}.</p>
+<p>At the end of the contract the customer can export its data as {{export_format|format}}. We delete the data within {{deletion_days|number}} days. Backups expire within {{backup_expiry_days|number}} further days.</p>
+<p data-if="test_data" data-label="no customer data in test systems">Test systems contain no customer data.</p>
+</section>
+
+<section class="clause" id="development">
+<h2>Development and operation</h2>
+<p>All changes to the code are recorded in a version control system. {{review_rule|who reviews which changes, in one sentence}}</p>
+<p data-if="dependency_alerts" data-label="automatic alerts for vulnerable components">An automatic service reports known weaknesses in the components we use. We fix critical ones that affect us within {{patch_days|number}} days.</p>
+<p data-if="secret_store" data-label="keys are kept out of the code">Keys and passwords of the systems are stored in a protected service and not in the code.</p>
+<p data-if="devices" data-label="work computers are protected">Computers used for work have disk encryption, automatic updates, a screen lock and malware protection. We check this every {{device_check_period|for example six months}}.</p>
+<p data-if="logs" data-label="sign-ins and admin actions are logged">Sign-ins and administrative actions are recorded and kept for {{log_days|number}} days. Automatic alerts reach {{alert_people|number}} people. Nobody watches the systems around the clock.</p>
+</section>
+
+<section class="clause" id="continuity">
+<h2>Backups and continuity</h2>
+<p>We back up {{backup_scope|for example the database and files}} every {{backup_period|for example day}} and keep the backups for {{backup_days|number}} days in {{backup_place|place, separate from production}}.</p>
+<p>On {{restore_date|date}} we restored a backup. It took {{restore_time|duration}}.</p>
+<p data-if="objectives" data-label="recovery goals are set">Our goal is to be back within {{rto|number}} hours and to lose at most the data of the last {{rpo|number}} hours. These are goals, not guarantees.</p>
+<aside class="note">Set the goals from the last real restore. With a daily backup you cannot promise less than 24 hours of data loss.</aside>
+<p data-if="two_people" data-label="two people can restore the service">At least two people can restore and operate the service.</p>
+</section>
+
+<section class="clause" id="incidents">
+<h2>Incidents</h2>
+<p>We keep an incident log. {{incident_lead|name or role}} leads the response.</p>
+<p>We tell affected customers without undue delay, at most {{notice_hours|number}} hours after we become aware of a breach that affects their data. We say what we know at that time and add the rest later.</p>
+<p data-if="security_contact" data-label="public contact for security reports">Weaknesses can be reported to {{contact|address}}.</p>
+</section>
+
+<section class="clause" id="suppliers">
+<h2>Suppliers with access to customer data</h2>
+<table>
+<thead><tr><th>Supplier</th><th>Service</th><th>Data</th><th>Country</th></tr></thead>
+<tbody>
+<tr data-each="suppliers"><td>{{.name|legal name}}</td><td>{{.service|service}}</td><td>{{.data|data}}</td><td>{{.country|country of storage and access}}</td></tr>
+</tbody>
+</table>
+<p>We announce a new one {{supplier_notice|number}} days before it receives customer data.</p>
+<p>The certificates of a supplier cover its own services. They are not certificates of {{company.short|short name}}.</p>
+</section>
+
+<section class="clause" id="ai">
+<h2>Artificial intelligence</h2>
+<p data-if="ai_in_product=no" data-label="AI in the product: yes or no">The product has no AI function.</p>
+<p data-if="ai_in_product=yes">The product uses AI for {{ai_functions|functions}}. The provider is {{ai_provider|name and country}}. It receives {{ai_data|data}}.</p>
+<p data-if="ai_no_training" data-label="customer data is not used to train models">We do not use customer data to train models. The contracts with our providers exclude it as well (checked on {{ai_checked|date}}).</p>
+<p data-if="ai_in_product=yes">Results can be wrong. {{ai_oversight|who checks the result, and before what, in one sentence}}</p>
+</section>
+
+<section class="clause" id="tests">
+<h2>Checks by others</h2>
+<p data-if="pentest=done" data-label="penetration test: done, planned or none">{{pentest_company|name of the tester}} tested {{pentest_scope|scope}} in {{pentest_date|month and year}}. We share the summary under a confidentiality agreement.</p>
+<p data-if="pentest=planned">No independent penetration test has been done yet. The first one is planned for {{pentest_date|month and year}}.</p>
+<p data-if="pentest=none">No independent penetration test has been done.</p>
+</section>
+
+<section class="clause" id="gaps">
+<h2>What we do not have yet</h2>
+<table>
+<thead><tr><th>Topic</th><th>Today</th><th>Next step</th><th>Date</th></tr></thead>
+<tbody>
+<tr data-each="gaps"><td>{{.topic|topic}}</td><td>{{.today|state today}}</td><td>{{.next|next step, or why we accept it}}</td><td>{{.date|date or "none"}}</td></tr>
+</tbody>
+</table>
+<aside class="note">Keep this section. It makes the rest believable and protects you from the charge of having hidden something. Take only gaps with a decision. Do not describe open weaknesses an attacker could use.</aside>
+</section>
+
+<section class="clause" id="about">
+<h2>About this document</h2>
+<p>This document describes our measures on {{date|date}}. We may develop them further, as long as the level of protection does not fall. It is not a guarantee and does not change the liability agreed in a contract. What we owe the customer is set out in the contract and the data processing agreement.</p>
+<p>It is confidential and meant for customers and people who are considering becoming one.</p>
+<p>Checked and approved by {{approved_by|name and role}} on {{approved_on|date}}.</p>
+</section>
+</body>
+</html>

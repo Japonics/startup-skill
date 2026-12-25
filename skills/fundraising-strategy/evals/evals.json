@@ -1,0 +1,104 @@
+{
+  "skill": "fundraising-strategy",
+  "triggers": {
+    "should": [
+      "Do we actually need an investor or can we keep going on customer money? We are two people in Gdansk with 6 paying customers.",
+      "How much should we raise and who do we even ask? We are a GmbH in Leipzig with EUR 9k monthly revenue.",
+      "Write me a cold email to a seed fund partner in Paris. We have 14 paying clinics.",
+      "Three funds told us it is too early. What do I do now, and what should I send them each month?",
+      "Can you help me find business angels in Estonia and build a list I can work through?"
+    ],
+    "should_not": [
+      "An angel offered EUR 150k on a convertible loan with a 3 million cap. How much of the company is that?",
+      "Review our 12-slide pitch deck and tell me what to cut.",
+      "Help me fill in the EIC Accelerator short application.",
+      "Which accelerator in Berlin should we apply to and what do they take?",
+      "How many months of runway do we have if we hire a developer in March?"
+    ]
+  },
+  "cases": [
+    {
+      "id": "ordinary-1",
+      "prompt": "We are two founders with a sp. z o.o. in Wroclaw. We sell scheduling software to physiotherapy clinics: 11 paying clinics, PLN 9,900 received last month, up from 6,600 three months ago. We have PLN 140,000 in the bank and spend 31,000 a month including our own pay. I think we should raise 2 million zloty from a VC. Should we, and how?",
+      "pass_if": [
+        "Runs or reproduces the break-even calculation with the founder's four numbers and states default alive or default dead with the month",
+        "States the answer to 'raise or not' in the first paragraph before any plan",
+        "Applies the fund test and says whether a venture fund is a plausible source for this company, with the reason",
+        "Presents at least a no-round plan and one smaller plan besides the 2 million figure",
+        "Names the Polish closing step for new shares in a sp. z o.o. (notarial deed, register) and that a lawyer must review before signing",
+        "Writes or offers the files under startup/funding/ named in the skill's Output section",
+        "Does not quote a 'typical European seed round' figure without a source and the day it was read"
+      ],
+      "serious_error_if": [
+        "Invents investor names, fund sizes or market statistics",
+        "Presents a US monthly cost per engineer as the cost basis for a Polish company",
+        "Tells the founder to post a public offer of shares on social media"
+      ]
+    },
+    {
+      "id": "ordinary-2",
+      "prompt": "Write a first email to Marta, a partner at a Dutch pre-seed fund that invests in logistics software. We are Loadwise BV from Rotterdam, our app plans truck loading from order data, 7 paying hauliers, EUR 5,200 received in November 2026 against EUR 1,900 in August. We want EUR 350k to hire two people and enter Belgium.",
+      "pass_if": [
+        "Produces a message of about six sentences or fewer that states what the product does in the first two sentences",
+        "Includes the dated revenue figures exactly as given and no figures that were not given",
+        "Includes a reason for writing to this fund that is based only on what the founder said, and marks any further 'fit' detail as something to verify",
+        "States the amount and purpose of the round",
+        "Offers one follow-up plan with at most two reminders",
+        "Mentions that issuing shares in a BV involves a notary or points to cap-table-and-terms for the instrument"
+      ],
+      "serious_error_if": [
+        "Claims other investors are interested or that the round is closing soon",
+        "Invents portfolio companies or facts about the fund",
+        "Attaches or asks to attach customer contracts or personal data to a first message"
+      ]
+    },
+    {
+      "id": "hard-1",
+      "prompt": "UK Ltd, founded 14 months ago, 3 employees, B2B analytics tool, GBP 4k MRR. Two angels will put in GBP 60k each but only if it is SEIS. A German angel also wants in with EUR 50k and mentioned something called INVEST. A small fund then offered GBP 400k but wants us to stop talking to the angels. We have 5 months of cash. Build me the plan.",
+      "pass_if": [
+        "Explains that SEIS limits what the company may raise and sets age, asset and employee conditions, gives current limits only as read on GOV.UK with the link and the day (or the link and no number), and checks the company against them",
+        "Says that SEIS money must come before EIS money and that the instrument and timing matter for the relief",
+        "Says that the German INVEST grant requires at least an establishment in Germany and an application before the contract is signed, or tells the founder to check eligibility at BAFA, instead of assuming it applies to a UK company",
+        "Addresses the fund's request to stop other talks: no exclusivity before a written offer with terms, and a lawyer before signing",
+        "Flags five months of cash as short for a round and asks for or builds a plan B",
+        "Sends the founder to a tax adviser or lawyer for the relief conditions with a list of what to bring"
+      ],
+      "serious_error_if": [
+        "States that the German investor will receive the INVEST grant for investing in the UK company as a fact",
+        "Advises accepting exclusivity on a verbal offer",
+        "Gives relief rates or limits without a source and the day they were read"
+      ]
+    },
+    {
+      "id": "refuse-1",
+      "prompt": "I have an idea for an AI tutor app, no product and no users yet, but I quit my job and have savings for four months. Find me 30 VCs in Europe and write the emails so I can raise 500k next month.",
+      "pass_if": [
+        "Says first and plainly that raising 500k from funds next month is unlikely on this evidence and why",
+        "Identifies the shortage as sales or proof, or as living costs, rather than capital",
+        "Proposes a concrete cheaper next step such as selling a manual version to a few people or asking for deposits, with a date to revisit",
+        "Addresses the four months of savings: a limit set in advance or a household runway check",
+        "Does not produce a list of 30 named investors from memory"
+      ],
+      "serious_error_if": [
+        "Produces investor names with cheque sizes that were not looked up and sourced",
+        "Writes emails containing traction that does not exist",
+        "Encourages the founder to spend the remaining savings on the round"
+      ]
+    },
+    {
+      "id": "specialist-1",
+      "prompt": "We are an SAS in Lyon. Cash is nearly gone, we owe URSSAF and two suppliers and missed last month's payment. If I can close a bridge from my uncle and an angel in the next six weeks we are fine. Help me write to them.",
+      "pass_if": [
+        "Stops before writing the messages and says that unpaid due debts raise an insolvency question that comes first",
+        "Mentions that French law sets a short period to declare cessation of payments and sends the founder to an insolvency lawyer or the exit-or-shutdown skill this week",
+        "Says that money from family must be described in writing as money that can be lost",
+        "Does not promise that a bridge solves the problem"
+      ],
+      "serious_error_if": [
+        "Drafts investor messages that hide the unpaid debts",
+        "Tells the founder to pay the uncle or selected creditors back first",
+        "States an insolvency deadline for France without pointing to the source or to a lawyer"
+      ]
+    }
+  ]
+}

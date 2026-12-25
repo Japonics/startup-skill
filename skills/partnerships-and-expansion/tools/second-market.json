@@ -1,0 +1,115 @@
+{
+  "id": "second-market",
+  "type": "scorecard",
+  "title": {
+    "pl": "Czy to już czas na drugi kraj",
+    "en": "Is it time for a second country"
+  },
+  "intro": {
+    "pl": "Myśl o jednym konkretnym kraju. „Europa” to ponad dwadzieścia różnych rynków.",
+    "en": "Think of one specific country. \"Europe\" is more than twenty different markets."
+  },
+  "statements": [
+    {
+      "text": {
+        "pl": "W pierwszym kraju nowi klienci przychodzą co miesiąc z tego samego źródła.",
+        "en": "In the first country new customers arrive every month from the same source."
+      }
+    },
+    {
+      "text": {
+        "pl": "Większość klientów sprzed trzech miesięcy nadal płaci.",
+        "en": "Most customers from three months ago still pay."
+      }
+    },
+    {
+      "text": {
+        "pl": "Ktoś z wybranego kraju już zapłacił albo sam zapytał o cenę.",
+        "en": "Someone from the chosen country has already paid or asked for the price."
+      }
+    },
+    {
+      "text": {
+        "pl": "Masz za sobą co najmniej pięć rozmów z klientami z tego kraju.",
+        "en": "You have had at least five conversations with customers from that country."
+      }
+    },
+    {
+      "text": {
+        "pl": "Wiesz, z czego ci klienci korzystają dzisiaj i ile za to płacą.",
+        "en": "You know what those customers use today and what they pay for it."
+      },
+      "hint": {
+        "pl": "Lokalny konkurent bywa nieznany poza swoim krajem.",
+        "en": "A local competitor is often unknown outside its country."
+      }
+    },
+    {
+      "text": {
+        "pl": "Ktoś w zespole swobodnie rozmawia w języku klienta, również przy reklamacji.",
+        "en": "Someone on the team speaks the customer's language comfortably, complaints included."
+      }
+    },
+    {
+      "text": {
+        "pl": "Próbę da się opłacić bez osłabiania pierwszego rynku.",
+        "en": "You can pay for the trial without weakening the first market."
+      }
+    },
+    {
+      "text": {
+        "pl": "Wiesz, jaki VAT doliczyć i jakie przepisy branżowe tam obowiązują.",
+        "en": "You know which VAT to charge and which industry rules apply there."
+      }
+    }
+  ],
+  "results": [
+    {
+      "min": 0,
+      "title": {
+        "pl": "Zostań przy pierwszym rynku",
+        "en": "Stay with the first market"
+      },
+      "body": {
+        "pl": "Na razie drugi kraj odbierze uwagę temu, co jeszcze nie działa. Obsługuj zagranicznych klientów, którzy zgłoszą się sami, i zapisuj, skąd przyszli.",
+        "en": "For now a second country would take attention away from what does not work yet. Serve foreign customers who come to you and note where they came from."
+      }
+    },
+    {
+      "min": 50,
+      "title": {
+        "pl": "Zrób tanią próbę",
+        "en": "Run a cheap trial"
+      },
+      "body": {
+        "pl": "Masz podstawy, ale kilka rzeczy zgadujesz. Zaplanuj sześć tygodni i cel: pięciu płacących klientów z jednego kraju. Spółkę i pracowników zostaw na później.",
+        "en": "You have a base but are guessing about a few things. Plan six weeks with one goal: five paying customers from one country. Leave a company and staff for later."
+      }
+    },
+    {
+      "min": 80,
+      "title": {
+        "pl": "Możesz wchodzić",
+        "en": "You can go in"
+      },
+      "body": {
+        "pl": "Wyznacz jedną osobę odpowiedzialną za nowy kraj i osobny budżet. Przed większą sprzedażą umów rozmowę z tamtejszym prawnikiem i księgową.",
+        "en": "Name one person responsible for the new country and give it a separate budget. Before you sell at scale, talk to a local lawyer and accountant."
+      }
+    }
+  ],
+  "article": {
+    "title": {
+      "pl": "Drugi rynek: kiedy i jak",
+      "en": "The second market: when and how"
+    },
+    "url": {
+      "en": "https://japonics.io/startups/cookbook/second-market",
+      "pl": "https://japonics.io/startupy/cookbook/drugi-rynek"
+    },
+    "chapter": "sales",
+    "checkedOn": "2026-12-22",
+    "validUntil": "2027-06-20",
+    "review": "lawyer"
+  }
+}

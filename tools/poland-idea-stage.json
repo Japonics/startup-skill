@@ -1,0 +1,179 @@
+{
+  "id": "poland-idea-stage",
+  "type": "decision",
+  "title": {
+    "pl": "Od czego zacząć z samym pomysłem",
+    "en": "Where to start with just an idea"
+  },
+  "questions": [
+    {
+      "id": "talked",
+      "text": {
+        "pl": "Czy rozmawiasz już z możliwymi klientami?",
+        "en": "Are you already talking to possible customers?"
+      },
+      "answers": [
+        {
+          "text": {
+            "pl": "Jeszcze nie",
+            "en": "Not yet"
+          },
+          "next": "talk"
+        },
+        {
+          "text": {
+            "pl": "Tak, kilka osób ma ten problem",
+            "en": "Yes, several people have this problem"
+          },
+          "next": "east"
+        }
+      ]
+    },
+    {
+      "id": "east",
+      "text": {
+        "pl": "Czy możesz prowadzić spółkę w Polsce Wschodniej?",
+        "en": "Could you run a company in Eastern Poland?"
+      },
+      "hint": {
+        "pl": "Lubelskie, podkarpackie, podlaskie, świętokrzyskie, warmińsko-mazurskie i Mazowsze bez regionu warszawskiego.",
+        "en": "Lubelskie, podkarpackie, podlaskie, świętokrzyskie, warmińsko-mazurskie and Mazovia without the Warsaw region."
+      },
+      "answers": [
+        {
+          "text": {
+            "pl": "Tak",
+            "en": "Yes"
+          },
+          "next": "platform"
+        },
+        {
+          "text": {
+            "pl": "Nie",
+            "en": "No"
+          },
+          "next": "job"
+        }
+      ]
+    },
+    {
+      "id": "job",
+      "text": {
+        "pl": "Jaka jest dziś Twoja sytuacja zawodowa?",
+        "en": "What is your work situation today?"
+      },
+      "answers": [
+        {
+          "text": {
+            "pl": "Mam rejestrację w urzędzie pracy",
+            "en": "I am registered as unemployed"
+          },
+          "next": "office"
+        },
+        {
+          "text": {
+            "pl": "Ostatni rok studiów lub świeżo po szkole, bez pracy",
+            "en": "Final year of studies or just out of school, not working"
+          },
+          "next": "loan"
+        },
+        {
+          "text": {
+            "pl": "Pracuję na etacie",
+            "en": "I have a job"
+          },
+          "next": "city"
+        }
+      ]
+    }
+  ],
+  "results": [
+    {
+      "id": "talk",
+      "title": {
+        "pl": "Najpierw rozmowy",
+        "en": "Conversations first"
+      },
+      "body": {
+        "pl": "Każdy program zapyta, skąd wiesz, że ktoś tego chce. Dziesięć rozmów zajmie tydzień i nic nie kosztuje.",
+        "en": "Every programme will ask how you know anyone wants this. Ten conversations take a week and cost nothing."
+      },
+      "articles": [
+        "customer-conversations",
+        "honest-validation"
+      ]
+    },
+    {
+      "id": "platform",
+      "title": {
+        "pl": "Platforma startowa",
+        "en": "A Start-up Platform"
+      },
+      "body": {
+        "en": "Submit your idea to a platform such as Start in or Unicorn Hub, and ask when the next incubation round opens. After a successful incubation you can apply for a development grant with your own contribution.",
+        "pl": "Zgłoś pomysł do platformy, na przykład Start in lub Unicorn Hub, i zapytaj o najbliższą rundę inkubacji. Po udanej inkubacji możesz wystąpić o dotację na rozwój z wkładem własnym."
+      },
+      "articles": [
+        "legal-form"
+      ]
+    },
+    {
+      "id": "office",
+      "title": {
+        "pl": "Dotacja z urzędu pracy",
+        "en": "An employment office grant"
+      },
+      "body": {
+        "pl": "Zadzwoń do swojego urzędu i zapytaj o najbliższy nabór oraz limit kwoty. Nie zakładaj firmy przed decyzją.",
+        "en": "Call your office and ask about the next call and its limit. Do not register a business before the decision."
+      },
+      "articles": [
+        "employment-office-grant"
+      ]
+    },
+    {
+      "id": "loan",
+      "title": {
+        "en": "A start-up loan from BGK",
+        "pl": "Pożyczka na samozatrudnienie z BGK"
+      },
+      "body": {
+        "en": "A preferential loan through a financing partner in your region (Pożyczka na samozatrudnienie). It is a debt for years. On the BGK page check who qualifies, which partner has an open call and the full cost.",
+        "pl": "Preferencyjna pożyczka przez partnera finansującego w Twoim regionie. To dług na lata. Na stronie BGK sprawdź, kto się kwalifikuje, który partner prowadzi nabór i jaki jest pełny koszt."
+      },
+      "articles": [
+        "money-map",
+        "runway"
+      ]
+    },
+    {
+      "id": "city",
+      "title": {
+        "pl": "Mentor i miejski inkubator",
+        "en": "A mentor and a city incubator"
+      },
+      "body": {
+        "pl": "Etat daje Ci czas na spokojne sprawdzenie pomysłu. Zapisz się na bezpłatną konsultację w inkubatorze swojego miasta lub uczelni.",
+        "en": "A job gives you time to test the idea calmly. Book a free consultation at your city's or university's incubator."
+      },
+      "articles": [
+        "where-to-get-help",
+        "accelerator-or-incubator"
+      ]
+    }
+  ],
+  "article": {
+    "title": {
+      "pl": "Polska: masz tylko pomysł",
+      "en": "Poland: you only have an idea"
+    },
+    "url": {
+      "en": "https://japonics.io/startups/cookbook/poland-idea-stage",
+      "pl": "https://japonics.io/startupy/cookbook/polska-masz-tylko-pomysl"
+    },
+    "chapter": "programmes",
+    "checkedOn": "2026-12-22",
+    "validUntil": "2027-02-02",
+    "review": null
+  }
+}

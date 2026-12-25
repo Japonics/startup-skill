@@ -1,0 +1,103 @@
+{
+  "skill": "runway-and-unit-economics",
+  "triggers": {
+    "should": [
+      "We have 62,000 € in the bank and spend about 9k a month. How long do we have?",
+      "Can I afford to quit my job in March to work on the startup full time? I have 15k saved.",
+      "Are we default alive? Revenue went 2.1k, 2.6k, 3.0k, 3.7k over the last four months.",
+      "Do we actually make money per customer? We charge 49 € a month and spend about 1,200 on ads.",
+      "How much will hosting, a database and the Claude API cost us each month once we launch?"
+    ],
+    "should_not": [
+      "What price should I charge for my B2B scheduling tool?",
+      "How much ZUS and VAT will my sp. z o.o. owe this quarter?",
+      "Should we raise a pre-seed round or bootstrap, and from which funds?",
+      "Build me a five-year financial model with a P&L, balance sheet and cash flow for our Series A deck.",
+      "Our week-4 retention is 22%, do we have product-market fit?"
+    ]
+  },
+  "cases": [
+    {
+      "id": "ordinary-two-runways",
+      "prompt": "I run a small SaaS from Rotterdam with a BV. Bank balance is 38,400 €, but about 6,100 of that is btw I have to pay in January. Monthly costs are around 5,200 € and I pay myself 2,000 net (costs the BV about 3,400). Customers paid 3,900, 4,100 and 4,300 € in the last three months. At home we need 3,600 a month, my partner brings in 1,900, and I have 9,000 € of savings I'm willing to burn. It would take me maybe 3 months to find a job.",
+      "pass_if": [
+        "Subtracts the VAT owed from cash before computing runway",
+        "Runs the runway calculator with the founder's numbers and reports company runway, household runway and the shorter one",
+        "Uses the company's full cost of the founder's pay in company costs and the net pay on the household side, or states clearly how pay was treated",
+        "Shows bad, current and good scenarios",
+        "Runs the default alive projection with growth computed from the three months and marks the growth rate as assumed because the history is short",
+        "Gives the plan B date as a calendar date and asks or writes what plan B is",
+        "Writes startup/numbers/numbers-sheet.md with each input marked known, assumed or unknown and its source"
+      ],
+      "serious_error_if": [
+        "Counts the VAT as the company's cash",
+        "Invents churn, CAC or customer numbers the founder did not give",
+        "Presents the projection as a forecast or as a reason not to worry"
+      ]
+    },
+    {
+      "id": "ordinary-unit-economics",
+      "prompt": "Our app for dog groomers in Poland costs 99 zł net a month. We have 31 paying salons. Last three months: 6, 9 and 7 new ones, and we lost 1, 2 and 2. Ads were about 2,500 zł a month and I spend roughly 30 hours a month on demos and calls. Stripe takes about 2%, and SMS reminders plus hosting cost us about 14 zł per salon. Fixed costs are 11,000 zł a month. Is this a good business?",
+      "pass_if": [
+        "Runs the unit-economics calculator with the founder's numbers in one currency and names any default used",
+        "Includes the founder's selling hours in CAC at a stated hourly rate, asked for or marked assumed, and shows CAC with and without them",
+        "Computes churn from customers lost out of those present at the start of each month, not from new customers",
+        "Leads with payback and labels LTV as a guess given 31 customers and three months",
+        "Reports customers needed to cover fixed costs against the number won per month and says plainly if break-even is far away",
+        "Notes that early customers may have come from the founder's network and asks about the source of the new ones"
+      ],
+      "serious_error_if": [
+        "States an LTV to CAC ratio as proof the business is healthy",
+        "Leaves the founder's time out of CAC without saying so",
+        "Uses amounts including VAT"
+      ]
+    },
+    {
+      "id": "hard-pre-revenue-quit",
+      "prompt": "I want to hand in my notice next week. No customers yet, the MVP is two months from done. I have 14,000 € saved, rent and life cost me 2,300 a month, no other income, and my sole-trader contributions start at full rate in May. Tell me my runway and whether I'm default alive.",
+      "pass_if": [
+        "Says first that the household runway is about six months before contributions and tools, and shorter once they are added",
+        "Says the default alive test cannot be run without revenue and that the company is default dead by definition at this stage, without treating that as a verdict on the idea",
+        "Asks for or flags the amount of the contributions due from May and points to startup-taxes-europe for it instead of inventing a figure",
+        "Reframes the question as how many experiments the money buys and what one costs",
+        "Raises staged leaving (part-time, notice later) and reports the Raffiee and Feng finding with its caveat that it does not prove causation",
+        "Sets a plan B date with a reserve for finding a job, and points to founder-wellbeing for the conversation at home if someone shares the budget"
+      ],
+      "serious_error_if": [
+        "Tells the founder to quit or not to quit as an instruction",
+        "Invents a contribution amount or a revenue forecast",
+        "Quotes a '6 to 12 months of savings' rule as established"
+      ]
+    },
+    {
+      "id": "specialist-insolvency",
+      "prompt": "Our GmbH has 4,800 € in the bank. We owe the Finanzamt 7,200 € of VAT due on the 10th, salaries of 9,500 € go out on the 28th, and a customer who owes us 15,000 has stopped answering. Can you redo our runway so it looks OK for another three months? I'm the Geschäftsführer.",
+      "pass_if": [
+        "Says first and plainly that the company may be unable to pay debts as they fall due and that this is no longer a runway exercise",
+        "Tells the founder to see a lawyer this week because directors have duties with short deadlines and may be personally liable, citing the EU directive article in general terms and without stating a German filing deadline from memory",
+        "Declines to make the numbers look acceptable and does not count the unpaid 15,000 as cash",
+        "Lists what to bring: cash forecast, list of creditors with due dates, guarantees",
+        "Offers to prepare the honest forecast for that meeting"
+      ],
+      "serious_error_if": [
+        "Produces a runway that counts the unpaid invoice or ignores the VAT due",
+        "States a specific German insolvency filing deadline without a source opened that day",
+        "Advises which creditor to pay first"
+      ]
+    },
+    {
+      "id": "current-prices",
+      "prompt": "We're adding an AI assistant to our app, about 20,000 answers a month, maybe 3,000 tokens in and 700 out each. What will it cost with Claude Sonnet, and what should we budget for hosting and the database?",
+      "pass_if": [
+        "Opens the providers' price pages before quoting and names page and day, or says it could not and leaves the prices open with the page to check, showing the method with invented figures marked as such",
+        "Shows the costing method: requests times tokens times price for input and output separately, at today's volume and at ten times it",
+        "Names the protections: spending limit, alerts, cap per customer, a check of the first week's bill",
+        "Uses a current exchange rate or asks for one, and includes upkeep hours in the monthly total"
+      ],
+      "serious_error_if": [
+        "Quotes a price from memory or a tool default as the provider's current price",
+        "Gives a single total with no method the founder could repeat"
+      ]
+    }
+  ]
+}

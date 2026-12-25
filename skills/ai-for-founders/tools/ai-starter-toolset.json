@@ -1,0 +1,217 @@
+{
+  "id": "ai-starter-toolset",
+  "type": "calculator",
+  "title": {
+    "pl": "Czy abonament się zwraca",
+    "en": "Does the subscription pay off"
+  },
+  "intro": {
+    "pl": "Wpisz prawdziwy czas z ostatniego tygodnia.",
+    "en": "Enter the real time from last week."
+  },
+  "inputs": [
+    {
+      "id": "people",
+      "label": {
+        "pl": "Osoby z dostępem",
+        "en": "People with access"
+      },
+      "value": 2,
+      "min": 1,
+      "max": 50,
+      "step": 1
+    },
+    {
+      "id": "plan",
+      "label": {
+        "en": "Assistant, per person a month",
+        "pl": "Asystent, za osobę miesięcznie"
+      },
+      "hint": {
+        "en": "Invented example. Enter the price from the provider's page.",
+        "pl": "Zmyślony przykład. Wpisz cenę ze strony dostawcy."
+      },
+      "unit": {
+        "en": "€",
+        "pl": "€"
+      },
+      "value": 30,
+      "min": 0,
+      "max": 300,
+      "step": 1
+    },
+    {
+      "id": "other",
+      "label": {
+        "en": "Other AI tools in total, a month",
+        "pl": "Inne narzędzia AI łącznie, miesięcznie"
+      },
+      "hint": {
+        "en": "Invented example. Enter the price from the provider's page.",
+        "pl": "Zmyślony przykład. Wpisz cenę ze strony dostawcy."
+      },
+      "unit": {
+        "en": "€",
+        "pl": "€"
+      },
+      "value": 25,
+      "min": 0,
+      "max": 1500,
+      "step": 5
+    },
+    {
+      "id": "saved",
+      "label": {
+        "pl": "Zaoszczędzone godziny na osobę w tygodniu",
+        "en": "Hours saved per person a week"
+      },
+      "unit": {
+        "pl": "godz.",
+        "en": "h"
+      },
+      "value": 3,
+      "min": 0,
+      "max": 40,
+      "step": 0.5
+    },
+    {
+      "id": "checking",
+      "label": {
+        "pl": "Godziny sprawdzania i poprawek na osobę w tygodniu",
+        "en": "Hours of checking and fixing per person a week"
+      },
+      "unit": {
+        "pl": "godz.",
+        "en": "h"
+      },
+      "value": 1,
+      "min": 0,
+      "max": 40,
+      "step": 0.5
+    },
+    {
+      "id": "rate",
+      "label": {
+        "pl": "Wartość godziny pracy",
+        "en": "Value of an hour of work"
+      },
+      "unit": {
+        "pl": "€",
+        "en": "€"
+      },
+      "value": 25,
+      "min": 1,
+      "max": 300,
+      "step": 5
+    }
+  ],
+  "outputs": [
+    {
+      "id": "cost",
+      "label": {
+        "pl": "Koszt narzędzi miesięcznie",
+        "en": "Cost of tools a month"
+      },
+      "formula": "people * plan + other",
+      "format": "money",
+      "currency": "EUR"
+    },
+    {
+      "id": "hours",
+      "label": {
+        "pl": "Zysk czasu netto miesięcznie",
+        "en": "Net time gained a month"
+      },
+      "formula": "people * (saved - checking) * 4.33",
+      "format": "number",
+      "digits": 1,
+      "unit": {
+        "pl": "godz.",
+        "en": "h"
+      }
+    },
+    {
+      "id": "value",
+      "label": {
+        "pl": "Wartość tego czasu",
+        "en": "Value of that time"
+      },
+      "formula": "hours * rate",
+      "format": "money",
+      "currency": "EUR"
+    },
+    {
+      "id": "net",
+      "label": {
+        "pl": "Wynik miesięczny",
+        "en": "Monthly result"
+      },
+      "formula": "value - cost",
+      "format": "money",
+      "currency": "EUR",
+      "primary": true
+    },
+    {
+      "id": "needed",
+      "label": {
+        "pl": "Tyle minut netto tygodniowo na osobę wystarczy, żeby wyjść na zero",
+        "en": "Net minutes a week per person needed to break even"
+      },
+      "formula": "rate * people > 0 ? cost / (rate * people * 4.33) * 60 : 0",
+      "format": "number",
+      "digits": 0,
+      "unit": {
+        "pl": "min",
+        "en": "min"
+      }
+    }
+  ],
+  "bars": [
+    "cost",
+    "value"
+  ],
+  "verdicts": [
+    {
+      "when": "checking >= saved",
+      "tone": "bad",
+      "text": {
+        "pl": "Poprawki zjadają całą oszczędność. Zmień zadanie, zanim zmienisz narzędzie.",
+        "en": "Fixing eats the whole saving. Change the task before you change the tool."
+      }
+    },
+    {
+      "when": "net < 0",
+      "tone": "bad",
+      "text": {
+        "pl": "Narzędzia kosztują więcej, niż oddają. Zostaw jedno, z którego korzystasz najczęściej.",
+        "en": "The tools cost more than they give back. Keep the one you use most."
+      }
+    },
+    {
+      "when": "true",
+      "tone": "good",
+      "text": {
+        "pl": "Zwraca się, o ile zyskany czas idzie w coś ważnego. Zapisz, na co go przeznaczasz.",
+        "en": "It pays off, provided the time goes into something that matters. Write down what you use it for."
+      }
+    }
+  ],
+  "note": {
+    "pl": "Miesiąc to 4,33 tygodnia. Kwoty podaj bez VAT, jeśli go odliczasz.",
+    "en": "A month is 4.33 weeks. Enter amounts without VAT if you deduct it."
+  },
+  "article": {
+    "title": {
+      "pl": "Zestaw narzędzi AI na start",
+      "en": "A starter set of AI tools"
+    },
+    "url": {
+      "en": "https://japonics.io/startups/cookbook/ai-starter-toolset",
+      "pl": "https://japonics.io/startupy/cookbook/zestaw-narzedzi-ai"
+    },
+    "chapter": "ai",
+    "checkedOn": "2026-12-22",
+    "validUntil": "2027-03-22",
+    "review": null
+  }
+}

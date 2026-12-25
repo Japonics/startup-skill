@@ -1,0 +1,21 @@
+{
+  "_status": {"reviewed_by": null, "reviewed_on": null},
+  "_note": "Zmyślona firma, osoby i zdarzenie. Pokazuje kompletny plik danych.",
+  "company": {"name": "Przykładowa Wrzosownia sp. z o.o.", "address": "ul. Przykładowa 1, 40-000 Katowice"},
+  "date": "7 marca 2027 r.",
+  "headline": "Ktoś pobrał Twoje imię i nazwisko, adres e-mail oraz zabezpieczone hasło",
+  "salutation": "Dzień dobry",
+  "what_happened": "3 marca 2027 r. przez pomyłkę opublikowaliśmy klucz dostępu do naszego magazynu plików. Nieznana osoba pobrała za jego pomocą plik z kontami użytkowników. 5 marca ostrzegł nas jeden z użytkowników i jeszcze tego samego popołudnia zablokowaliśmy klucz.",
+  "data": [{"item": "imię i nazwisko oraz adres e-mail"}, {"item": "hasło w postaci zabezpieczonej (skrót): nie da się go wprost odczytać, ale proste hasło można odgadnąć"}, {"item": "język i data rejestracji"}],
+  "not_affected": true,
+  "not_affected_text": "danych płatniczych. Nie przechowujemy ich, robi to nasz operator płatności",
+  "consequences": "Możesz dostawać fałszywe wiadomości, które zwracają się do Ciebie po imieniu i udają, że są od nas. Jeżeli Twoje hasło było krótkie lub popularne i używasz go też gdzie indziej, ktoś może spróbować się tam zalogować.",
+  "advice": [{"step": "Ustaw nowe hasło przy następnym logowaniu. Poprosimy o to automatycznie."}, {"step": "Jeżeli używasz tego samego hasła w innych miejscach, zmień je tam jeszcze dziś. Zacznij od poczty."}, {"step": "Nie klikaj linków w wiadomościach o tej sprawie. Wpisz nasz adres samodzielnie."}],
+  "done": [{"item": "Zablokowaliśmy klucz i wymieniliśmy wszystkie pozostałe."}, {"item": "Zakończyliśmy wszystkie sesje, więc nikt nie skorzysta ze starego logowania."}, {"item": "Dodajemy kontrolę, która nie pozwoli opublikować klucza."}],
+  "reported": "Zgłosiliśmy sprawę Prezesowi Urzędu Ochrony Danych Osobowych i Policji.",
+  "unknown": "Sprawdzamy jeszcze, czy ktoś otworzył inne pliki. Napiszemy do Ciebie do 19 marca 2027 r., także wtedy, gdy niczego nie znajdziemy.",
+  "contact": {"name": "Anna Przykładowa", "email": "dane@wrzosownia.example", "phone": "+48 000 000 001", "hours": "codziennie od 9 do 18, do 21 marca"},
+  "page": "wrzosownia.example/marzec",
+  "authority": "Prezes Urzędu Ochrony Danych Osobowych, uodo.gov.pl",
+  "signed": "Anna Przykładowa, założycielka"
+}

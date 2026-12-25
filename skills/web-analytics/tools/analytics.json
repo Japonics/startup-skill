@@ -1,0 +1,161 @@
+{
+  "id": "analytics",
+  "type": "decision",
+  "title": {
+    "pl": "Wybierz narzędzie",
+    "en": "Choose a tool"
+  },
+  "questions": [
+    {
+      "id": "stage",
+      "text": {
+        "pl": "Co już działa?",
+        "en": "What is already running?"
+      },
+      "answers": [
+        {
+          "text": {
+            "pl": "Strona, na którą prawie nikt nie wchodzi",
+            "en": "A site hardly anyone visits"
+          },
+          "next": "none"
+        },
+        {
+          "text": {
+            "pl": "Strona, na którą wchodzą ludzie",
+            "en": "A site people visit"
+          },
+          "next": "ads"
+        },
+        {
+          "text": {
+            "pl": "Aplikacja, do której ktoś się loguje",
+            "en": "An app people log in to"
+          },
+          "next": "inside"
+        }
+      ]
+    },
+    {
+      "id": "inside",
+      "text": {
+        "pl": "Czego chcesz się dowiedzieć najpierw?",
+        "en": "What do you want to find out first?"
+      },
+      "answers": [
+        {
+          "text": {
+            "pl": "Gdzie ludzie przestają korzystać z aplikacji",
+            "en": "Where people stop using the app"
+          },
+          "next": "posthog"
+        },
+        {
+          "text": {
+            "pl": "Skąd przychodzą na stronę",
+            "en": "Where they come to the site from"
+          },
+          "next": "ads"
+        }
+      ]
+    },
+    {
+      "id": "ads",
+      "text": {
+        "pl": "Czy w najbliższych trzech miesiącach kupujesz reklamy Google?",
+        "en": "Will you buy Google ads in the next three months?"
+      },
+      "answers": [
+        {
+          "text": {
+            "pl": "Tak",
+            "en": "Yes"
+          },
+          "next": "ga4"
+        },
+        {
+          "text": {
+            "pl": "Nie",
+            "en": "No"
+          },
+          "next": "simple"
+        }
+      ]
+    }
+  ],
+  "results": [
+    {
+      "id": "none",
+      "title": {
+        "pl": "Na razie Search Console i licznik formularzy",
+        "en": "For now, Search Console and a count of forms"
+      },
+      "body": {
+        "pl": "Przy kilku wejściach dziennie wykres niczego nie pokaże. Włącz bezpłatne Google Search Console, licz wysłane formularze i pytaj każdą osobę, skąd o Tobie wie.",
+        "en": "With a few visits a day a chart shows nothing. Turn on the free Google Search Console, count the forms sent and ask every person how they heard about you."
+      },
+      "articles": [
+        "first-10-customers",
+        "seo-first-90-days"
+      ]
+    },
+    {
+      "id": "simple",
+      "title": {
+        "pl": "Plausible lub podobne narzędzie bez cookies",
+        "en": "Plausible or a similar tool without cookies"
+      },
+      "body": {
+        "en": "One screen, few settings. Compare the price for your traffic, where the data is stored and whether the tool stores anything on the visitor's device. Set two goals: a click on the main button and a form sent.",
+        "pl": "Jeden ekran i mało ustawień. Porównaj cenę dla Twojego ruchu, miejsce przechowywania danych i to, czy narzędzie zapisuje coś na urządzeniu. Ustaw dwa cele: kliknięcie głównego przycisku i wysłany formularz."
+      },
+      "articles": [
+        "cookies-and-consent"
+      ]
+    },
+    {
+      "id": "ga4",
+      "title": {
+        "pl": "Google Analytics 4 z banerem zgody",
+        "en": "Google Analytics 4 with a consent banner"
+      },
+      "body": {
+        "en": "You need it to judge which ad brings enquiries. Run it only after the visitor agrees, and set the shortest data retention that still answers your question.",
+        "pl": "Potrzebujesz go, żeby ocenić, która reklama daje zapytania. Uruchamiaj go dopiero po zgodzie odwiedzającego i ustaw najkrótsze przechowywanie danych, które odpowiada na Twoje pytanie."
+      },
+      "articles": [
+        "cookies-and-consent",
+        "one-marketing-channel"
+      ]
+    },
+    {
+      "id": "posthog",
+      "title": {
+        "pl": "PostHog z serwerem w Unii",
+        "en": "PostHog on an EU server"
+      },
+      "body": {
+        "en": "Read the current limits of the free plan and what happens above them, and set a spending limit. Choose the EU region when you register. Leave screen recordings off until you have checked what they show.",
+        "pl": "Sprawdź aktualne limity darmowego planu i co dzieje się po ich przekroczeniu, ustaw też limit wydatków. Przy rejestracji wybierz region UE. Nagrania ekranu zostaw wyłączone, dopóki nie sprawdzisz, co na nich widać."
+      },
+      "articles": [
+        "first-metrics",
+        "privacy-policy"
+      ]
+    }
+  ],
+  "article": {
+    "title": {
+      "pl": "Analityka na start",
+      "en": "Analytics to begin with"
+    },
+    "url": {
+      "en": "https://japonics.io/startups/cookbook/analytics",
+      "pl": "https://japonics.io/startupy/cookbook/analityka-na-start"
+    },
+    "chapter": "website",
+    "checkedOn": "2026-12-22",
+    "validUntil": "2027-03-22",
+    "review": "lawyer"
+  }
+}

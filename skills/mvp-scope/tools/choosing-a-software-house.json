@@ -1,0 +1,127 @@
+{
+  "id": "choosing-a-software-house",
+  "type": "scorecard",
+  "title": {
+    "pl": "Oceń ofertę",
+    "en": "Score an offer"
+  },
+  "intro": {
+    "pl": "Wypełnij osobno dla każdej firmy, także dla nas. Odpowiedź „obiecali przez telefon” oznacza „nie”.",
+    "en": "Fill it in separately for every company, including us. \"They promised on the phone\" means no."
+  },
+  "statements": [
+    {
+      "text": {
+        "pl": "Zapytali o klienta i problem, zanim podali cenę.",
+        "en": "They asked about the customer and the problem before giving a price."
+      }
+    },
+    {
+      "text": {
+        "pl": "Zaproponowali, z czego zrezygnować w pierwszej wersji.",
+        "en": "They suggested what to leave out of the first version."
+      }
+    },
+    {
+      "text": {
+        "pl": "Repozytorium i chmura są na kontach mojej firmy od pierwszego dnia.",
+        "en": "The repository and the cloud are on my company's accounts from day one."
+      }
+    },
+    {
+      "text": {
+        "pl": "Umowa mówi, kiedy i w jakim zakresie prawa do kodu przechodzą na moją firmę.",
+        "en": "The contract says when and to what extent the rights to the code pass to my company."
+      }
+    },
+    {
+      "text": {
+        "pl": "Wiem z imienia i nazwiska, kto będzie pracować.",
+        "en": "I know by name who will do the work."
+      }
+    },
+    {
+      "text": {
+        "pl": "Co najwyżej co dwa tygodnie zobaczę działający fragment.",
+        "en": "I will see something working at least every two weeks."
+      }
+    },
+    {
+      "text": {
+        "pl": "Oferta podaje koszt utrzymania po wdrożeniu.",
+        "en": "The offer states the cost of maintenance after launch."
+      }
+    },
+    {
+      "text": {
+        "pl": "Umowa opisuje odbiór, błędy i zmianę zakresu.",
+        "en": "The contract describes acceptance, bugs and changes of scope."
+      }
+    },
+    {
+      "text": {
+        "pl": "Umowa opisuje rozstanie i przekazanie projektu.",
+        "en": "The contract describes parting ways and handing over the project."
+      },
+      "hint": {
+        "pl": "Kto, co i w ile dni przekazuje.",
+        "en": "Who hands over what, and in how many days."
+      }
+    },
+    {
+      "text": {
+        "pl": "Udało mi się porozmawiać z ich klientem bez udziału handlowca.",
+        "en": "I managed to talk to one of their customers without the salesperson present."
+      }
+    }
+  ],
+  "results": [
+    {
+      "min": 0,
+      "title": {
+        "pl": "Nie podpisuj",
+        "en": "Do not sign"
+      },
+      "body": {
+        "pl": "Brakuje podstaw. Wyślij firmie pytania z tego artykułu i sprawdź, czy odpowie konkretnie.",
+        "en": "The basics are missing. Send the company the questions from this article and see whether the answers are specific."
+      }
+    },
+    {
+      "min": 50,
+      "title": {
+        "pl": "Do uzupełnienia na piśmie",
+        "en": "To be completed in writing"
+      },
+      "body": {
+        "pl": "Oferta ma sens, ale luki trzeba zamknąć w umowie. Zacznij od praw do kodu i rozstania.",
+        "en": "The offer makes sense, but the gaps need closing in the contract. Start with the rights to the code and parting ways."
+      }
+    },
+    {
+      "min": 80,
+      "title": {
+        "pl": "Dobry kandydat na mały etap",
+        "en": "A good candidate for a small stage"
+      },
+      "body": {
+        "pl": "Zamów płatny etap na dwa do czterech tygodni. Dopiero po nim decyduj o całości.",
+        "en": "Order a paid stage of two to four weeks. Decide about the whole only after that."
+      }
+    }
+  ],
+  "article": {
+    "title": {
+      "pl": "Jak wybrać software house",
+      "en": "How to choose a software house"
+    },
+    "url": {
+      "en": "https://japonics.io/startups/cookbook/choosing-a-software-house",
+      "pl": "https://japonics.io/startupy/cookbook/jak-wybrac-software-house"
+    },
+    "chapter": "product",
+    "checkedOn": "2026-12-22",
+    "validUntil": "2027-06-20",
+    "review": "lawyer"
+  }
+}

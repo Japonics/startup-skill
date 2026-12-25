@@ -1,0 +1,73 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="review" content="lawyer">
+<title>Order form</title>
+</head>
+<body>
+<h1>Order form</h1>
+<p class="meta">Order {{order_number|number}}. Date: {{date|date of the last signature}}</p>
+
+<table>
+<thead><tr><th>Party</th><th>Company and register number</th><th>Address and email for notices</th><th>Represented by</th></tr></thead>
+<tbody>
+<tr><td><strong>{{ours.short|short name of our company}}</strong><br>supplier</td><td>{{ours.name|full company name}}, {{ours.register|register and number}}<br>VAT number {{ours.vat|VAT number, or "none"}}</td><td>{{ours.address|registered address}}<br>{{ours.email|email that is read every working day}}</td><td>{{ours.signatory|name and function}}</td></tr>
+<tr><td><strong>{{theirs.short|short name of the other company}}</strong><br>customer</td><td>{{theirs.name|full company name}}, {{theirs.register|register and number}}<br>VAT number {{theirs.vat|VAT number, or "none"}}</td><td>{{theirs.address|registered address}}<br>{{theirs.email|email of the other side for notices}}</td><td>{{theirs.signatory|name and function}}</td></tr>
+</tbody>
+</table>
+<aside class="note">Copy the names and numbers from the register, not from an email footer. Check there who may sign and whether one signature is enough: references/form-and-signature.md, section 4.</aside>
+
+<section class="clause" id="basis">
+<h2>Basis</h2>
+<p>{{theirs.short}} orders {{service_name|name of the service}} from {{ours.short}} under the {{agreement_name|name of the main agreement}} dated {{agreement_date|date}}, version {{agreement_version|version}}. {{theirs.short}} has received the documents in this list, and they are part of the contract:</p>
+<table>
+<thead><tr><th>Document</th><th>Version or date</th></tr></thead>
+<tbody><tr data-each="contract_documents"><td>{{.name|name of the document}}</td><td>{{.version|version or date}}</td></tr></tbody>
+</table>
+<aside class="note">Send the files together with this form, not only links that can change. Standard terms bind the customer only if they were available before the contract was concluded (Poland: Civil Code Art. 384; Netherlands: BW 6:233 and 6:234). Conditions on their purchase order do not apply: the main agreement says so.</aside>
+</section>
+
+<section class="clause" id="items">
+<h2>What is ordered</h2>
+<table>
+<thead><tr><th>Item</th><th>Quantity and limit</th><th>Price per unit</th><th>Total for the first term</th></tr></thead>
+<tbody><tr data-each="items"><td>{{.item|plan, module or service}}</td><td>{{.quantity|number and unit}}</td><td>{{.price|amount, currency, period}}</td><td>{{.total|amount and currency}}</td></tr></tbody>
+</table>
+<p>Total for the first term: <strong>{{contract_total|amount and currency}}</strong>, plus VAT where it applies.</p>
+<p data-if="discount" data-label="a discount is included">This includes a discount of {{discount_text|percentage or amount}} because {{discount_reason|what the customer gives for it}}. It ends on {{discount_end|date}}. The list price then applies: {{list_price|amount per unit and period}}.</p>
+<p>If {{theirs.short}} needs more than the quantity ordered, {{ours.short}} {{overage|for example charges the same unit price for the rest of the term after telling the customer}}.</p>
+<aside class="note">Always show the list price and the end of the discount, or next year's renewal starts from the discount. If use can exceed the limit, say now what happens. A surprise invoice costs more trust than it brings money.</aside>
+</section>
+
+<section class="clause" id="term">
+<h2>Term and renewal</h2>
+<p>The first term runs from {{start_date|date}} to {{end_date|date}}.</p>
+<p data-if="renewal=auto" data-label="what happens at the end of the first term">The order then renews for {{renewal_period|for example 12 months}} at a time, unless one party tells the other by email at least {{renewal_notice_days|number}} days before the end of the current term that it does not want this. {{ours.short}} sends a reminder {{reminder_days|number}} days before that deadline. Without the reminder {{theirs.short}} may end the renewed term with 30 days' notice and gets back the fees for the time after its end.</p>
+<p data-if="renewal=none">The order ends on that day. It continues only if both parties sign a new order.</p>
+<aside class="note">Automatic renewal without a reminder is the most hated clause in software contracts, and in some countries a standard term that renews for long periods can be attacked. The reminder costs you one calendar entry and removes the argument. If they still refuse, choose "none" and put the renewal talk into your calendar.</aside>
+</section>
+
+<section class="clause" id="payment">
+<h2>Invoices and payment</h2>
+<p>{{ours.short}} invoices {{billing|for example the whole first term on the start date, or each quarter in advance}}. Invoices go to {{invoice_address|email or e-invoicing address}} and are due {{payment_days|number}} days after receipt.</p>
+<p data-if="purchase_order" data-label="the customer needs a purchase order number on invoices">{{theirs.short}} uses the purchase order number {{po_number|number}}. A missing number does not move the due date.</p>
+<p>VAT: {{vat_treatment|as confirmed by the accountant, for example domestic VAT at the current rate, or reverse charge}}.</p>
+<aside class="note">Ask on the day of signing where invoices go and which e-invoicing system the customer uses. The VAT line is for the accountant. For services to a business in another EU country the customer usually accounts for the VAT (Directive 2006/112/EC, Arts 44 and 196). Check their VAT number in VIES and keep the result.</aside>
+</section>
+
+<section class="clause" id="before">
+<h2>What you should know before signing</h2>
+<p data-if="data_act" data-label="the service is a data processing service under the EU Data Act (ordinary SaaS: assume yes)">{{theirs.short}} may switch to another provider or to its own systems, or have its data erased, at any time under the main agreement. Switching costs nothing. <span data-if="early_exit=refund" data-label="what happens to the fees when the customer switches during a fixed term">Fees for the time after the end are returned.</span><span data-if="early_exit=charge">If this happens during a fixed term, an early termination charge of {{early_exit_share|percentage}} of the fees for the rest of that term is due.</span></p>
+<p data-if="personal_data" data-label="the service processes personal data for the customer">The service processes personal data for {{theirs.short}}. No such data is entered before the data processing agreement is signed.</p>
+<p>Contact at {{ours.short}}: {{our_contact|name, function, email}}. Contact at {{theirs.short}}: {{their_contact|name, function, email}}.</p>
+<p data-if="special_terms" data-label="terms that differ from the main agreement">Different from the main agreement, for this order only: {{special_terms_text|each change with the number of the clause it changes}}.</p>
+<aside class="note">The Data Act requires clear information on fees and early termination penalties before the contract (Regulation (EU) 2023/2854, Art. 29(4)). Keep special terms short: each one must be remembered by someone in a year. Copy them to the list of promises that scripts/deal_pack.py writes.</aside>
+</section>
+
+<table class="signatures">
+<tr><td><strong>{{ours.short}}</strong></td><td><strong>{{theirs.short}}</strong></td></tr>
+<tr><td>{{ours.signatory}}<br><br><span class="blank"></span><br>Date: <span class="blank"></span></td><td>{{theirs.signatory}}<br><br><span class="blank"></span><br>Date: <span class="blank"></span></td></tr>
+</table>
+</body>
+</html>

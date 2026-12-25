@@ -1,0 +1,197 @@
+{
+  "id": "smart-path",
+  "type": "calculator",
+  "title": {
+    "en": "How much of your own money you need",
+    "pl": "Ile własnych pieniędzy potrzebujesz"
+  },
+  "intro": {
+    "en": "The grant percentage depends on company size, region and type of cost. Take it and the limits from the rules of the current call.",
+    "pl": "Poziom dofinansowania zależy od wielkości firmy, regionu i rodzaju kosztu. Weź go i limity z regulaminu aktualnego naboru."
+  },
+  "inputs": [
+    {
+      "id": "cost",
+      "label": {
+        "en": "Eligible project costs",
+        "pl": "Koszty kwalifikowane projektu"
+      },
+      "unit": {
+        "en": "PLN",
+        "pl": "zł"
+      },
+      "value": 2000000,
+      "min": 0,
+      "max": 200000000,
+      "step": 50000
+    },
+    {
+      "id": "aid",
+      "label": {
+        "en": "Grant percentage",
+        "pl": "Poziom dofinansowania"
+      },
+      "hint": {
+        "en": "Invented example. Enter the current figure from the official page.",
+        "pl": "Zmyślony przykład. Wpisz aktualną wartość z oficjalnej strony."
+      },
+      "unit": {
+        "en": "%",
+        "pl": "%"
+      },
+      "value": 40,
+      "min": 1,
+      "max": 100,
+      "step": 1
+    },
+    {
+      "id": "extra",
+      "label": {
+        "en": "Costs the grant does not cover",
+        "pl": "Koszty, których dotacja nie obejmie"
+      },
+      "hint": {
+        "en": "For example advertising and work on the application",
+        "pl": "Na przykład reklama i praca nad wnioskiem"
+      },
+      "unit": {
+        "en": "PLN",
+        "pl": "zł"
+      },
+      "value": 200000,
+      "min": 0,
+      "max": 50000000,
+      "step": 10000
+    },
+    {
+      "id": "have",
+      "label": {
+        "en": "Money you have for the project",
+        "pl": "Pieniądze, które masz na projekt"
+      },
+      "unit": {
+        "en": "PLN",
+        "pl": "zł"
+      },
+      "value": 500000,
+      "min": 0,
+      "max": 200000000,
+      "step": 10000
+    },
+    {
+      "id": "floor",
+      "label": {
+        "en": "Smallest project the call accepts",
+        "pl": "Najmniejszy projekt w naborze"
+      },
+      "hint": {
+        "en": "Invented example. Enter the current figure from the official page.",
+        "pl": "Zmyślony przykład. Wpisz aktualną wartość z oficjalnej strony."
+      },
+      "unit": {
+        "en": "PLN",
+        "pl": "zł"
+      },
+      "value": 1000000,
+      "min": 0,
+      "max": 200000000,
+      "step": 50000
+    },
+    {
+      "id": "cap",
+      "label": {
+        "en": "Highest grant in the call",
+        "pl": "Najwyższa dotacja w naborze"
+      },
+      "hint": {
+        "en": "Invented example. Enter the current figure from the official page.",
+        "pl": "Zmyślony przykład. Wpisz aktualną wartość z oficjalnej strony."
+      },
+      "unit": {
+        "en": "PLN",
+        "pl": "zł"
+      },
+      "value": 10000000,
+      "min": 0,
+      "max": 500000000,
+      "step": 50000
+    }
+  ],
+  "outputs": [
+    {
+      "id": "grant",
+      "label": {
+        "en": "Grant",
+        "pl": "Dotacja"
+      },
+      "formula": "min(cost * aid / 100, cap)",
+      "format": "money",
+      "currency": "PLN"
+    },
+    {
+      "id": "own",
+      "label": {
+        "en": "Your own money in total",
+        "pl": "Własne pieniądze łącznie"
+      },
+      "formula": "cost - grant + extra",
+      "format": "money",
+      "currency": "PLN",
+      "primary": true
+    },
+    {
+      "id": "missing",
+      "label": {
+        "en": "Missing",
+        "pl": "Brakuje"
+      },
+      "formula": "max(0, own - have)",
+      "format": "money",
+      "currency": "PLN"
+    }
+  ],
+  "verdicts": [
+    {
+      "when": "cost < floor",
+      "tone": "bad",
+      "text": {
+        "en": "The project is below the minimum you entered, so it cannot enter the call. Do not add spending by force, look for a smaller programme.",
+        "pl": "Projekt jest poniżej podanego minimum, więc nie wejdzie do naboru. Nie dokładaj wydatków na siłę, poszukaj mniejszego programu."
+      }
+    },
+    {
+      "when": "missing > 0",
+      "tone": "warn",
+      "text": {
+        "en": "You are short of your own share. Without a confirmed loan or investor the project will stop halfway.",
+        "pl": "Brakuje Ci wkładu własnego. Bez potwierdzonego kredytu lub inwestora projekt stanie w połowie."
+      }
+    },
+    {
+      "when": "true",
+      "tone": "good",
+      "text": {
+        "en": "The sums add up. Now check how you will pay invoices before you are reimbursed.",
+        "pl": "Rachunek się zgadza. Sprawdź jeszcze, z czego zapłacisz faktury, zanim dostaniesz zwrot."
+      }
+    }
+  ],
+  "note": {
+    "en": "The calculator leaves out VAT and interest on a bridging loan.",
+    "pl": "Kalkulator pomija VAT i odsetki od kredytu pomostowego."
+  },
+  "article": {
+    "title": {
+      "pl": "Polska: Ścieżka SMART i dla kogo nie jest",
+      "en": "Poland: the SMART path and who it is not for"
+    },
+    "url": {
+      "en": "https://japonics.io/startups/cookbook/smart-path",
+      "pl": "https://japonics.io/startupy/cookbook/sciezka-smart"
+    },
+    "chapter": "programmes",
+    "checkedOn": "2026-12-22",
+    "validUntil": "2027-03-16",
+    "review": null
+  }
+}

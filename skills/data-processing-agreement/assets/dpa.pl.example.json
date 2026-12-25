@@ -1,0 +1,66 @@
+{
+  "_note": "Zmyślone firmy i dostawcy. Kompletny plik danych dla startupu, który jest procesorem.",
+  "_status": { "reviewed_by": null, "reviewed_on": null },
+  "date": "20 grudnia 2026 roku",
+  "version": "1.0",
+  "our_role": "processor",
+  "authorisation": "general",
+  "customer_integrations": true,
+  "transfers": "allowed",
+  "assistance_fee": false,
+  "free_hours": 8,
+  "hourly_rate": "250 zł netto",
+  "ai": "features",
+  "ai_optional": true,
+  "liability": "separate_cap",
+  "sensitive": false,
+  "ours": {
+    "short": "Wrzosownia", "name": "Przykładowa Wrzosownia sp. z o.o.", "register": "KRS 0000000000, NIP 0000000000", "address": "ul. Przykładowa 1, 30-000 Kraków",
+    "signatory": "Anna Przykładowa, prezes zarządu", "privacy_contact": "dane@wrzosownia.example"
+  },
+  "theirs": {
+    "short": "Jarzębina", "name": "Przychodnia Jarzębina sp. z o.o.", "register": "KRS 0000000000, NIP 0000000000", "address": "ul. Zmyślona 2, 61-000 Poznań",
+    "signatory": "Jan Zmyślony, członek zarządu", "privacy_contact": "iod@jarzebina.example"
+  },
+  "service": "Wrzosownia Grafik, internetowe narzędzie do planowania zmian pracowników",
+  "main_contract": "umowa o korzystanie z usługi Wrzosownia Grafik z dnia 20 grudnia 2026 roku",
+  "subprocessor_notice_days": 21,
+  "request_forward_days": 3,
+  "breach_hours": 48,
+  "ai_functions": "podpowiadanie obsady zmian i tygodniowe podsumowanie grafiku, każda z osobnym wyłącznikiem",
+  "ai_retention": "30 dni, wyłącznie w celu wykrywania nadużyć",
+  "audit_answer_days": 14,
+  "audit_notice_days": 21,
+  "export_format": "CSV i JSON",
+  "export_days": 30,
+  "deletion_days": 30,
+  "backup_days": 35,
+  "data_cap": "200 000 zł",
+  "courts": "sąd powszechny właściwy dla siedziby Administratora",
+  "signature_form": "elektroniczna, kwalifikowane podpisy elektroniczne obu stron",
+  "processing": {
+    "subject": "planowanie zmian i zapisywanie nieobecności personelu Administratora",
+    "purpose": "wyłącznie świadczenie Usługi na rzecz Administratora",
+    "nature": "przechowywanie, porządkowanie, wyświetlanie, wysyłanie powiadomień, eksport, kopie zapasowe, usuwanie",
+    "duration": "czas trwania Umowy Głównej oraz terminy na eksport i usunięcie danych określone w tej umowie"
+  },
+  "data_groups": [
+    { "people": "pracownicy i współpracownicy Administratora", "data": "imię i nazwisko, służbowy e-mail, telefon, stanowisko, umiejętności, dostępność, zmiany, daty nieobecności bez podania przyczyny" },
+    { "people": "kierownicy Administratora, którzy korzystają z Usługi", "data": "imię i nazwisko, służbowy e-mail, rola, czas logowania, zmiany wprowadzone w grafiku" }
+  ],
+  "sensitive_data": "brak",
+  "sensitive_measures": "brak",
+  "security_measures": [
+    { "area": "Szyfrowanie", "measure": "TLS 1.2 lub nowszy w transmisji; baza danych i kopie zapasowe zaszyfrowane w spoczynku" },
+    { "area": "Oddzielenie klientów", "measure": "każdy rekord ma identyfikator klienta, którego przestrzega sama baza danych" },
+    { "area": "Dostęp", "measure": "dostęp do środowiska produkcyjnego mają dwie imiennie wskazane osoby, logowanie dwuskładnikowe, przegląd uprawnień co kwartał" },
+    { "area": "Rejestr zdarzeń", "measure": "dostęp administracyjny do danych klientów jest zapisywany, zapisy przechowywane przez 12 miesięcy" },
+    { "area": "Kopie zapasowe", "measure": "codziennie, przechowywane 35 dni w tym samym regionie; odtworzenie testowane dwa razy w roku" },
+    { "area": "Incydenty", "measure": "pisemna procedura, wskazana osoba dyżurna i jej zastępca" }
+  ],
+  "sub_processors": [
+    { "company": "Example Cloud Europe Ltd, Dublin, Irlandia", "service": "hosting, baza danych, kopie zapasowe", "data": "wszystkie dane z opisu przetwarzania", "place": "serwery we Frankfurcie nad Menem; wsparcie z Irlandii", "transfer": "nie dotyczy" },
+    { "company": "Example Models Inc., Stany Zjednoczone", "service": "model AI do podpowiedzi i podsumowań", "data": "stanowisko, umiejętności, dostępność i zmiany, bez imion i nazwisk", "place": "Stany Zjednoczone", "transfer": "standardowe klauzule umowne, ocena z 1 grudnia 2026 roku" }
+  ],
+  "sublist_url": "wrzosownia.example/podprocesorzy"
+}

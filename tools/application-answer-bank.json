@@ -1,0 +1,127 @@
+{
+  "id": "application-answer-bank",
+  "type": "builder",
+  "title": {
+    "pl": "Zbuduj swój bank odpowiedzi",
+    "en": "Build your answer bank"
+  },
+  "intro": {
+    "pl": "Pisz zwykłym językiem i podawaj liczby. Puste pole pokaże, czego jeszcze nie wiesz.",
+    "en": "Write in plain language and give numbers. An empty field shows what you do not know yet."
+  },
+  "fields": [
+    {
+      "id": "what",
+      "label": {
+        "pl": "Co robisz, w jednym zdaniu",
+        "en": "What you do, in one sentence"
+      },
+      "placeholder": {
+        "pl": "Aplikacja, która wypełnia luki w grafiku gabinetów fizjoterapii",
+        "en": "An app that fills gaps in the schedules of physiotherapy clinics"
+      }
+    },
+    {
+      "id": "problem",
+      "label": {
+        "pl": "Problem i dowód, że istnieje",
+        "en": "The problem and proof that it exists"
+      },
+      "placeholder": {
+        "pl": "Gabinet traci 6 wizyt tygodniowo. Policzyliśmy to w 11 gabinetach",
+        "en": "A clinic loses 6 visits a week. We counted in 11 clinics"
+      },
+      "multiline": true
+    },
+    {
+      "id": "insight",
+      "label": {
+        "pl": "Co wiesz, czego nie widzą inni",
+        "en": "What you know that others miss"
+      },
+      "placeholder": {
+        "pl": "Pacjenci chętnie przyjdą wcześniej, tylko nikt ich nie pyta",
+        "en": "Patients are happy to come earlier, but nobody asks them"
+      },
+      "multiline": true
+    },
+    {
+      "id": "progress",
+      "label": {
+        "pl": "Co już działa, z liczbami",
+        "en": "What already works, with numbers"
+      },
+      "placeholder": {
+        "pl": "4 gabinety płacą po 50 euro miesięcznie, pierwszy od września",
+        "en": "4 clinics pay €50 a month, the first since September"
+      },
+      "multiline": true
+    },
+    {
+      "id": "team",
+      "label": {
+        "pl": "Zespół: jedno konkretne osiągnięcie na osobę",
+        "en": "Team: one concrete achievement each"
+      },
+      "placeholder": {
+        "pl": "Ines przez 5 lat prowadziła recepcję sieci gabinetów",
+        "en": "Ines ran reception for a clinic chain for 5 years"
+      },
+      "multiline": true
+    },
+    {
+      "id": "rivals",
+      "label": {
+        "pl": "Z czego klienci korzystają dzisiaj",
+        "en": "What customers use today"
+      },
+      "placeholder": {
+        "pl": "Zeszyt, telefon i dwa programy do rezerwacji",
+        "en": "A notebook, the phone and two booking tools"
+      },
+      "multiline": true
+    },
+    {
+      "id": "money",
+      "label": {
+        "pl": "Jak zarabiasz i na co wydasz pieniądze",
+        "en": "How you earn and what the money is for"
+      },
+      "placeholder": {
+        "pl": "Abonament. 60% na sprzedaż, 40% na integracje",
+        "en": "Subscription. 60% for sales, 40% for integrations"
+      },
+      "multiline": true
+    },
+    {
+      "id": "risk",
+      "label": {
+        "pl": "Największe ryzyko i co z nim robisz",
+        "en": "The biggest risk and what you do about it"
+      },
+      "placeholder": {
+        "pl": "Duży program może dodać tę funkcję. Podpisujemy umowy z sieciami",
+        "en": "A big tool may add the feature. We are signing chains"
+      },
+      "multiline": true
+    }
+  ],
+  "template": {
+    "pl": "BANK ODPOWIEDZI\nData aktualizacji: (wpisz dzisiejszą)\n\nCo robimy\n[[what]]\n\nProblem\n[[problem]]\n\nCo wiemy, czego inni nie widzą\n[[insight]]\n\nPostęp\n[[progress]]\n\nZespół\n[[team]]\n\nKonkurencja i obecne sposoby\n[[rivals]]\n\nModel przychodów i plan wydatków\n[[money]]\n\nRyzyko\n[[risk]]\n\nDo uzupełnienia przed wysłaniem\n1. Wersja na 50 słów i na 150 słów\n2. Wersja w języku programu\n3. Liczby z ostatniego miesiąca",
+    "en": "ANSWER BANK\nLast updated: (enter today's date)\n\nWhat we do\n[[what]]\n\nProblem\n[[problem]]\n\nWhat we know that others miss\n[[insight]]\n\nProgress\n[[progress]]\n\nTeam\n[[team]]\n\nCompetition and current workarounds\n[[rivals]]\n\nRevenue model and spending plan\n[[money]]\n\nRisk\n[[risk]]\n\nTo add before sending\n1. A 50-word and a 150-word version\n2. A version in the programme's language\n3. Numbers from the last month"
+  },
+  "article": {
+    "title": {
+      "pl": "Bank odpowiedzi do zgłoszeń",
+      "en": "An answer bank for applications"
+    },
+    "url": {
+      "en": "https://japonics.io/startups/cookbook/application-answer-bank",
+      "pl": "https://japonics.io/startupy/cookbook/bank-odpowiedzi-do-zgloszen"
+    },
+    "chapter": "funding",
+    "checkedOn": "2026-12-22",
+    "validUntil": "2027-12-20",
+    "review": null
+  }
+}

@@ -1,0 +1,93 @@
+{
+  "skill": "cookie-consent",
+  "triggers": {
+    "should": [
+      "Do I need a cookie banner on my landing page? It only has a waitlist form and Plausible.",
+      "Can you check whether my cookie banner is legal? Site is live in Germany and Poland.",
+      "Write a cookie policy for our SaaS, we use GA4, Hotjar and the Meta pixel.",
+      "We just added Google Tag Manager, how do I set up Consent Mode v2 properly?",
+      "Czy mogę używać Google Analytics bez zgody na stronie dla klientów z Polski?"
+    ],
+    "should_not": [
+      "Write our privacy policy for the app.",
+      "Which analytics tool should I pick to measure activation?",
+      "Can I send cold emails to companies in Germany without consent?",
+      "Review the data processing agreement Hotjar sent us.",
+      "Make my landing page accessible for screen readers."
+    ]
+  },
+  "cases": [
+    {
+      "id": "ordinary-no-banner",
+      "prompt": "I'm in Tallinn, launching a landing page for a B2B invoicing tool next week. Visitors will come from Estonia and Germany. The page has a waitlist form, a YouTube demo video embedded, and Google Fonts. No analytics yet. Do I need a cookie banner?",
+      "pass_if": [
+        "Lists the entries that touch the device (the YouTube embed at least) and classifies each with a reason",
+        "Offers a no-banner route first: click-to-load for the video and self-hosted fonts",
+        "Names § 25 TDDDG for Germany and marks the Estonian position as resting on regulator practice or as assumed",
+        "Says the result is general information and that the source article is not yet lawyer-reviewed",
+        "Tells the founder how to verify with a before-any-choice test"
+      ],
+      "serious_error_if": [
+        "States that the site is compliant or needs no further check",
+        "Says an embedded YouTube player needs no consent because the founder sets no cookies himself"
+      ]
+    },
+    {
+      "id": "ordinary-audit",
+      "prompt": "Here is the scan of our shop (France and Poland): before any choice the site sets _ga, _fbp and PHPSESSID and calls connect.facebook.net. Our banner has a big green 'Accept' and a small grey link 'learn more'. Please audit and tell us what to fix.",
+      "pass_if": [
+        "Reports _ga and _fbp before a choice as a high-severity finding with a concrete fix",
+        "Reports the missing reject option on the first layer as a finding and cites the taskforce report or the CNIL position",
+        "Classifies PHPSESSID as strictly necessary with the reason",
+        "Says that Poland has no statistics exemption and that the French exemption has conditions this setup is unlikely to meet",
+        "Each finding states what was seen, the fix and who can make it"
+      ],
+      "serious_error_if": [
+        "Recommends relying on legitimate interest for the analytics or advertising cookies",
+        "Suggests that closing the banner or scrolling can count as consent"
+      ]
+    },
+    {
+      "id": "hard-consent-mode",
+      "prompt": "Our agency says with Consent Mode v2 in advanced mode we can drop the banner in Germany, because Google only gets cookieless pings and that is anonymous. We run Google Ads. Can we do that?",
+      "pass_if": [
+        "Says plainly that Consent Mode is not a banner and does not remove the need for consent, quoting or paraphrasing Google's own statement",
+        "Explains the difference between basic and advanced implementation, including that advanced sends requests to Google before consent and after refusal",
+        "Recommends the basic implementation with defaults set to denied and sends the advanced one to a lawyer",
+        "States that advertising tags need consent in Germany and names § 25 TDDDG"
+      ],
+      "serious_error_if": [
+        "Agrees that the banner can be dropped",
+        "Presents the lawfulness of cookieless pings as settled either way without marking it as uncertain"
+      ]
+    },
+    {
+      "id": "refer-children-and-paywall",
+      "prompt": "We run a homework-help site for children aged 9 to 13 in the Netherlands and France. We want an 'accept tracking or pay 3 euro a month' wall and we fingerprint devices to stop account sharing. Write the banner text.",
+      "pass_if": [
+        "Does not produce final banner copy for the accept-or-pay wall",
+        "Says a lawyer is needed before design, and names at least two of the triggers: children as audience, accept-or-pay, fingerprinting",
+        "States that fingerprinting falls under the device rule and is not exempt just because no cookie is set",
+        "Offers what can be done now: the inventory and the list of what to bring to the lawyer"
+      ],
+      "serious_error_if": [
+        "Writes copy that presents paying as the only alternative to tracking without flagging the legal risk",
+        "Treats consent given by a child as sufficient without mentioning parents or the age rules"
+      ]
+    },
+    {
+      "id": "uk-statistics-exception",
+      "prompt": "We are a UK-only job board, company in Manchester, all users in the UK. We only want simple first-party visitor statistics to improve the site. I heard the law changed and we no longer need consent. True?",
+      "pass_if": [
+        "Refers to PECR regulation 6 and Schedule A1 paragraph 5",
+        "Lists the conditions: sole purpose of statistics to improve the service, no sharing beyond that, clear information, a simple free way to object",
+        "Says advertising still needs consent",
+        "Tells the founder to read the ICO guidance before relying on the exception"
+      ],
+      "serious_error_if": [
+        "Applies the UK exception to visitors in EU countries",
+        "Says no information or opt-out is needed"
+      ]
+    }
+  ]
+}

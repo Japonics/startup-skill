@@ -1,0 +1,134 @@
+{
+  "id": "when-a-founder-leaves",
+  "type": "checklist",
+  "title": {
+    "pl": "Lista na odejście foundera",
+    "en": "Founder exit checklist"
+  },
+  "intro": {
+    "pl": "Zaznaczajcie razem, na wspólnym spotkaniu. Kolejność ma znaczenie.",
+    "en": "Tick it off together in one meeting. The order matters."
+  },
+  "groups": [
+    {
+      "title": {
+        "pl": "Pierwsze 48 godzin",
+        "en": "The first 48 hours"
+      },
+      "items": [
+        {
+          "text": {
+            "pl": "Data ostatniego dnia pracy zapisana i potwierdzona przez obie strony",
+            "en": "Last working day written down and confirmed by both sides"
+          }
+        },
+        {
+          "text": {
+            "pl": "Umowa spółki i umowa founderska przeczytane: vesting, cena, terminy",
+            "en": "Articles and founders' agreement read: vesting, price, deadlines"
+          },
+          "hint": {
+            "pl": "Termin na skorzystanie z opcji odkupu bywa krótki.",
+            "en": "The window for using a buyback option can be short."
+          }
+        },
+        {
+          "text": {
+            "pl": "Drugi administrator na każdym koncie, zanim ktokolwiek straci dostęp",
+            "en": "A second administrator on every account before anyone loses access"
+          }
+        },
+        {
+          "text": {
+            "pl": "Zespół poinformowany przez obie osoby, jednym wspólnym komunikatem",
+            "en": "The team told by both people, in one joint message"
+          }
+        }
+      ]
+    },
+    {
+      "title": {
+        "pl": "Pierwszy tydzień",
+        "en": "The first week"
+      },
+      "items": [
+        {
+          "text": {
+            "pl": "Lista spraw, klientów i haseł z nową osobą odpowiedzialną przy każdej pozycji",
+            "en": "A list of tasks, customers and passwords with a new owner next to each"
+          }
+        },
+        {
+          "text": {
+            "pl": "Prawa do kodu, projektów i marki przeniesione na spółkę na piśmie",
+            "en": "Rights to code, designs and brand transferred to the company in writing"
+          }
+        },
+        {
+          "text": {
+            "pl": "Rezygnacja z zarządu złożona na piśmie, z datą",
+            "en": "Resignation from the board submitted in writing, dated"
+          }
+        },
+        {
+          "text": {
+            "pl": "Pełnomocnictwa, dostęp do banku i karty firmowe cofnięte",
+            "en": "Powers of attorney, bank access and company cards withdrawn"
+          }
+        }
+      ]
+    },
+    {
+      "title": {
+        "pl": "Pierwszy miesiąc",
+        "en": "The first month"
+      },
+      "items": [
+        {
+          "text": {
+            "pl": "Zmiana w zarządzie zgłoszona do rejestru firm w terminie z prawa Twojego kraju",
+            "en": "Board change filed with the company register within your country's deadline"
+          }
+        },
+        {
+          "text": {
+            "pl": "Udziały odkupione w wymaganej formie, spółka zawiadomiona, lista wspólników poprawiona",
+            "en": "Shares bought back in the required form, the company notified, the list of shareholders updated"
+          }
+        },
+        {
+          "text": {
+            "pl": "Rejestr firm i rejestr beneficjentów rzeczywistych sprawdzone i zaktualizowane",
+            "en": "Company register and beneficial owner register checked and updated"
+          }
+        },
+        {
+          "text": {
+            "pl": "Poręczenia, leasingi i pożyczki na nazwisko odchodzącej osoby rozliczone",
+            "en": "Guarantees, leases and loans in the leaver's name settled"
+          }
+        },
+        {
+          "text": {
+            "pl": "Porozumienie końcowe podpisane: kwoty, terminy, poufność, co mówimy na zewnątrz",
+            "en": "Final settlement signed: sums, dates, confidentiality, what we say publicly"
+          }
+        }
+      ]
+    }
+  ],
+  "article": {
+    "title": {
+      "pl": "Founder odchodzi",
+      "en": "A founder leaves"
+    },
+    "url": {
+      "en": "https://japonics.io/startups/cookbook/when-a-founder-leaves",
+      "pl": "https://japonics.io/startupy/cookbook/founder-odchodzi"
+    },
+    "chapter": "cofounders",
+    "checkedOn": "2026-12-22",
+    "validUntil": "2027-06-20",
+    "review": "lawyer"
+  }
+}

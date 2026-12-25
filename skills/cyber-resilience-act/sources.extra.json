@@ -1,0 +1,236 @@
+[
+  {
+    "topic": "Cyber Resilience Act: the law",
+    "sources": [
+      {
+        "title": "Regulation (EU) 2024/2847, Cyber Resilience Act",
+        "url": "http://publications.europa.eu/resource/celex/32024R2847",
+        "note": "Read in full: Arts 1 to 33, 52 to 71 and Annexes I to VIII. For reading use https://eur-lex.europa.eu/eli/reg/2024/2847/oj and look for the consolidated version.",
+        "opened": "2026-12-25"
+      },
+      {
+        "title": "Commission Implementing Regulation (EU) 2025/2392: technical descriptions of important and critical products",
+        "url": "http://publications.europa.eu/resource/celex/32025R2392",
+        "note": "Compare the core function with these descriptions before deciding the class.",
+        "opened": "2026-12-25"
+      },
+      {
+        "title": "Commission Delegated Regulation (EU) 2025/1535: exclusion of products under Regulation (EU) 168/2013",
+        "url": "http://publications.europa.eu/resource/celex/32025R1535",
+        "note": "Two- and three-wheelers and quadricycles, except L1e designed to pedal.",
+        "opened": "2026-12-25"
+      },
+      {
+        "title": "Commission Delegated Regulation (EU) 2026/881: delaying the spread of notifications",
+        "url": "http://publications.europa.eu/resource/celex/32026R0881",
+        "note": "When a CSIRT may hold back a notification from other CSIRTs.",
+        "opened": "2026-12-25"
+      },
+      {
+        "title": "Regulation (EU) 2025/327, European Health Data Space",
+        "url": "http://publications.europa.eu/resource/celex/32025R0327",
+        "note": "Changes Arts 13, 31 and 32 of the CRA for electronic health record systems.",
+        "opened": "2026-12-25"
+      },
+      {
+        "title": "Commission notice C/2026/6013: guidance on the Cyber Resilience Act, 17 November 2026",
+        "url": "http://publications.europa.eu/resource/oj/C_202606013",
+        "note": "Not binding. Software scope, open source, remote data processing, substantial modification, support period, reporting.",
+        "opened": "2026-12-25"
+      },
+      {
+        "title": "Council note ST 16354/26 on the state of the Digital Omnibus, 11 December 2026",
+        "url": "https://data.consilium.europa.eu/doc/document/ST-16354-2026-INIT/en/pdf",
+        "note": "The change to incident reporting is a proposal, not law.",
+        "opened": "2026-12-25"
+      }
+    ]
+  },
+  {
+    "topic": "Official help and state of implementation",
+    "sources": [
+      {
+        "title": "European Commission: Cyber Resilience Act",
+        "url": "https://digital-strategy.ec.europa.eu/en/policies/cyber-resilience-act",
+        "note": "Entry page.",
+        "opened": "2026-12-25"
+      },
+      {
+        "title": "European Commission: Cyber Resilience Act implementation, factpage",
+        "url": "https://digital-strategy.ec.europa.eu/en/factpages/cyber-resilience-act-implementation",
+        "note": "Timeline of acts and standards, updated 14 December 2026.",
+        "opened": "2026-12-25"
+      },
+      {
+        "title": "European Commission: CRA reporting obligations",
+        "url": "https://digital-strategy.ec.europa.eu/en/policies/cra-reporting",
+        "note": "Who reports, when, stewards.",
+        "opened": "2026-12-25"
+      },
+      {
+        "title": "European Commission: CRA conformity assessment",
+        "url": "https://digital-strategy.ec.europa.eu/en/policies/cra-conformity-assessment",
+        "note": "Default products, notified bodies, NANDO.",
+        "opened": "2026-12-25"
+      },
+      {
+        "title": "European Commission: CRA and micro, small and medium-sized enterprises",
+        "url": "https://digital-strategy.ec.europa.eu/en/policies/cra-msmes",
+        "note": "Support measures, EU-funded projects, ENISA's playbook for small companies.",
+        "opened": "2026-12-25"
+      },
+      {
+        "title": "European Commission: CRA and member states",
+        "url": "https://digital-strategy.ec.europa.eu/en/policies/cra-member-states",
+        "note": "Links to the official lists of notifying and market surveillance authorities.",
+        "opened": "2026-12-25"
+      },
+      {
+        "title": "European Commission: CRA standardisation",
+        "url": "https://digital-strategy.ec.europa.eu/en/policies/cra-standardisation",
+        "note": "Request M/606 and its amendment of 10 November 2026.",
+        "opened": "2026-12-25"
+      },
+      {
+        "title": "ENISA: single reporting platform",
+        "url": "https://www.enisa.europa.eu/topics/product-security/vulnerability-services/eu-incident-response-and-cyber-crisis-management/single-reporting-platform-srp",
+        "note": "State of the platform, user manual.",
+        "opened": "2026-12-25"
+      },
+      {
+        "title": "ENISA: single reporting platform, questions and answers",
+        "url": "https://www.enisa.europa.eu/topics/product-security/vulnerability-services/eu-incident-response-and-cyber-crisis-management/single-reporting-platform-srp/frequently-asked-questions",
+        "note": "Accounts, representatives, language, counters, what to do if it is down.",
+        "opened": "2026-12-25"
+      },
+      {
+        "title": "ENISA: CSIRTs designated as coordinators",
+        "url": "https://www.enisa.europa.eu/topics/product-security/vulnerability-services/eu-incident-response-and-cyber-crisis-management/single-reporting-platform-srp/list-of-csirts-designated-as-coordinators",
+        "note": "Contacts for each member state.",
+        "opened": "2026-12-25"
+      },
+      {
+        "title": "ENISA: CRA single reporting platform, sign-in",
+        "url": "https://portal.cra-srp.enisa.europa.eu/",
+        "note": "The platform itself.",
+        "opened": "2026-12-25"
+      }
+    ]
+  },
+  {
+    "topic": "National set-up and standards, secondary sources",
+    "sources": [
+      {
+        "title": "Hogan Lovells: Germany adopts CRA implementation act, national regimes take shape",
+        "url": "https://hlc.com/en/publications/eu-cyber-resilience-act-germany-adopts-cra-implementation-act-as-national-enforcement-regimes",
+        "note": "BSI, RDI in the Dutch bill, ANSSI by decree 2026-944. A law firm's summary: check the national act.",
+        "opened": "2026-12-25"
+      },
+      {
+        "title": "Independent guide: standardisation deadlines, November 2026",
+        "url": "https://www.cyberresilienceact.eu/news/commission-extends-cra-standardisation-deadlines-10-november-2026.html",
+        "note": "Not an official source. Says no harmonised standard was cited in the Official Journal.",
+        "opened": "2026-12-25"
+      }
+    ]
+  },
+  {
+    "topic": "Product liability",
+    "sources": [
+      {
+        "title": "Directive (EU) 2024/2853 on liability for defective products",
+        "url": "http://publications.europa.eu/resource/celex/32024L2853",
+        "note": "Read in full. For reading: https://eur-lex.europa.eu/eli/dir/2024/2853/oj",
+        "opened": "2026-12-25"
+      },
+      {
+        "title": "Germany: act modernising product liability law, BGBl. 2026 I Nr. 321",
+        "url": "https://www.recht.bund.de/bgbl/1/2026/321/VO.html",
+        "note": "In force 9 December 2026, transition rule in the last section of the new act.",
+        "opened": "2026-12-25"
+      },
+      {
+        "title": "Netherlands: implementing act, Staatsblad 2026, 422",
+        "url": "https://zoek.officielebekendmakingen.nl/stb-2026-422.html",
+        "note": "Changes the Civil Code.",
+        "opened": "2026-12-25"
+      },
+      {
+        "title": "Netherlands: entry into force, Staatsblad 2026, 423",
+        "url": "https://zoek.officielebekendmakingen.nl/stb-2026-423.html",
+        "note": "9 December 2026.",
+        "opened": "2026-12-25"
+      },
+      {
+        "title": "France: National Assembly, question 11448 on late transposition",
+        "url": "https://questions.assemblee-nationale.fr/dyn/17/questions/QANR5L17QE11448.pdf",
+        "note": "The ministry's answer on the state of work.",
+        "opened": "2026-12-25"
+      },
+      {
+        "title": "Poland: list of prints of the Sejm, 10th term",
+        "url": "https://api.sejm.gov.pl/sejm/term10/prints",
+        "note": "Searched for a transposing bill: none found.",
+        "opened": "2026-12-25"
+      }
+    ]
+  },
+  {
+    "topic": "United Kingdom",
+    "sources": [
+      {
+        "title": "GOV.UK: product security regime for consumer connectable products",
+        "url": "https://www.gov.uk/government/publications/the-uk-product-security-and-telecommunications-infrastructure-product-security-regime",
+        "note": "Overview, duties, enforcement.",
+        "opened": "2026-12-25"
+      },
+      {
+        "title": "SI 2023/1007, Schedule 1: security requirements",
+        "url": "https://www.legislation.gov.uk/uksi/2023/1007/schedule/1/made",
+        "note": "Passwords, reports, support period.",
+        "opened": "2026-12-25"
+      },
+      {
+        "title": "SI 2023/1007, Schedule 2: deemed compliance",
+        "url": "https://www.legislation.gov.uk/uksi/2023/1007/schedule/2/made",
+        "note": "Provisions of ETSI EN 303 645 and ISO/IEC 29147.",
+        "opened": "2026-12-25"
+      },
+      {
+        "title": "SI 2023/1007, Schedule 3: excepted products, current version",
+        "url": "https://www.legislation.gov.uk/uksi/2023/1007/schedule/3",
+        "note": "Includes the later exception for vehicles.",
+        "opened": "2026-12-25"
+      },
+      {
+        "title": "SI 2023/1007, Schedule 4: statement of compliance",
+        "url": "https://www.legislation.gov.uk/uksi/2023/1007/schedule/4/made",
+        "note": "Minimum content.",
+        "opened": "2026-12-25"
+      }
+    ]
+  },
+  {
+    "topic": "Formats used by the scripts",
+    "sources": [
+      {
+        "title": "RFC 9116: security.txt",
+        "url": "https://www.rfc-editor.org/rfc/rfc9116.txt",
+        "note": "Required fields, place, expiry.",
+        "opened": "2026-12-25"
+      },
+      {
+        "title": "CycloneDX 1.6, JSON reference",
+        "url": "https://cyclonedx.org/docs/1.6/json/",
+        "note": "Format of the SBOM.",
+        "opened": "2026-12-25"
+      },
+      {
+        "title": "Package URL specification",
+        "url": "https://github.com/package-url/purl-spec",
+        "note": "How components are named.",
+        "opened": "2026-12-25"
+      }
+    ]
+  }
+]

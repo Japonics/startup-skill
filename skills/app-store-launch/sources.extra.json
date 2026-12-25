@@ -1,0 +1,688 @@
+[
+  {
+    "topic": "Apple: review",
+    "sources": [
+      {
+        "title": "App Review Guidelines",
+        "url": "https://developer.apple.com/app-store/review/guidelines/",
+        "note": "Last updated 16 October 2026 by Apple's note. All rule numbers in this skill.",
+        "opened": "2026-12-25"
+      },
+      {
+        "title": "App Review",
+        "url": "https://developer.apple.com/distribute/app-review/",
+        "note": "Usual problems, appeal, video appointment, share of unresolved issues under 2.1.",
+        "opened": "2026-12-25"
+      },
+      {
+        "title": "Account deletion, guideline reference",
+        "url": "https://developer.apple.com/help/app-review/guideline-reference/5-1-1-account-deletion",
+        "note": "Content shared with others, friction, subscriptions, Sign in with Apple token.",
+        "opened": "2026-12-25"
+      },
+      {
+        "title": "Purpose strings, guideline reference",
+        "url": "https://developer.apple.com/help/app-review/guideline-reference/5-1-1-purpose-strings",
+        "note": "What a good text says.",
+        "opened": "2026-12-25"
+      },
+      {
+        "title": "Overview of submitting for review",
+        "url": "https://developer.apple.com/help/app-store-connect/manage-submissions-to-app-review/overview-of-submitting-for-review",
+        "note": "What is reviewed with a version.",
+        "opened": "2026-12-25"
+      }
+    ]
+  },
+  {
+    "topic": "Apple: accounts and forms",
+    "sources": [
+      {
+        "title": "Enrol in the Developer Program",
+        "url": "https://developer.apple.com/programs/enroll/",
+        "note": "Person or organisation, legal name, website, D-U-N-S.",
+        "opened": "2026-12-25"
+      },
+      {
+        "title": "D-U-N-S number",
+        "url": "https://developer.apple.com/help/account/membership/D-U-N-S/",
+        "note": "How to get it and how long to allow.",
+        "opened": "2026-12-25"
+      },
+      {
+        "title": "EU trader requirements",
+        "url": "https://developer.apple.com/help/app-store-connect/manage-compliance-information/manage-european-union-digital-services-act-trader-requirements",
+        "note": "What is shown, factors, address with proof.",
+        "opened": "2026-12-25"
+      },
+      {
+        "title": "App information fields",
+        "url": "https://developer.apple.com/help/app-store-connect/reference/app-information/app-and-compliance-information",
+        "note": "Name and subtitle limits, Kids category.",
+        "opened": "2026-12-25"
+      },
+      {
+        "title": "Platform version information fields",
+        "url": "https://developer.apple.com/help/app-store-connect/reference/app-information/platform-version-information",
+        "note": "Description, keywords in bytes, promotional text, notes in bytes.",
+        "opened": "2026-12-25"
+      },
+      {
+        "title": "Screenshot specifications",
+        "url": "https://developer.apple.com/help/app-store-connect/reference/app-information/screenshot-specifications/",
+        "note": "Sizes and number.",
+        "opened": "2026-12-25"
+      },
+      {
+        "title": "Age rating values and definitions",
+        "url": "https://developer.apple.com/help/app-store-connect/reference/app-information/age-ratings-values-and-definitions",
+        "note": "Questions and categories.",
+        "opened": "2026-12-25"
+      },
+      {
+        "title": "Overview of export compliance",
+        "url": "https://developer.apple.com/help/app-store-connect/manage-app-information/overview-of-export-compliance/",
+        "note": "When documents are needed. Liability of the developer.",
+        "opened": "2026-12-25"
+      },
+      {
+        "title": "Export compliance documentation",
+        "url": "https://developer.apple.com/help/app-store-connect/reference/app-information/export-compliance-documentation-for-encryption",
+        "note": "Table with the French declaration.",
+        "opened": "2026-12-25"
+      },
+      {
+        "title": "Accessibility Nutrition Labels",
+        "url": "https://developer.apple.com/help/app-store-connect/manage-app-accessibility/overview-of-accessibility-nutrition-labels",
+        "note": "Voluntary on the day read, required over time.",
+        "opened": "2026-12-25"
+      }
+    ]
+  },
+  {
+    "topic": "Apple: privacy and age",
+    "sources": [
+      {
+        "title": "App privacy details",
+        "url": "https://developer.apple.com/app-store/app-privacy-details/",
+        "note": "Meaning of collect, linked, tracking, data types.",
+        "opened": "2026-12-25"
+      },
+      {
+        "title": "User privacy and data use",
+        "url": "https://developer.apple.com/app-store/user-privacy-and-data-use/",
+        "note": "Tracking, prompt, EU alternative form and countries.",
+        "opened": "2026-12-25"
+      },
+      {
+        "title": "Privacy manifest files",
+        "url": "https://developer.apple.com/documentation/bundleresources/privacy-manifest-files",
+        "note": "Keys and place of the file.",
+        "opened": "2026-12-25"
+      },
+      {
+        "title": "Required reason API",
+        "url": "https://developer.apple.com/documentation/bundleresources/describing-use-of-required-reason-api",
+        "note": "Categories and reason codes.",
+        "opened": "2026-12-25"
+      },
+      {
+        "title": "Third-party SDK requirements",
+        "url": "https://developer.apple.com/support/third-party-SDK-requirements/",
+        "note": "List of libraries that need a manifest and signature.",
+        "opened": "2026-12-25"
+      },
+      {
+        "title": "Protected resources",
+        "url": "https://developer.apple.com/documentation/bundleresources/protected-resources",
+        "note": "Names of purpose keys used by the scan.",
+        "opened": "2026-12-25"
+      },
+      {
+        "title": "Age assurance",
+        "url": "https://developer.apple.com/support/age-assurance/",
+        "note": "Signals, countries, responsibility of the developer.",
+        "opened": "2026-12-25"
+      },
+      {
+        "title": "Expo: Apple privacy manifests",
+        "url": "https://docs.expo.dev/guides/apple-privacy/",
+        "note": "Configuration, static libraries.",
+        "opened": "2026-12-25"
+      },
+      {
+        "title": "Capacitor: privacy manifest",
+        "url": "https://capacitorjs.com/docs/ios/privacy-manifest",
+        "note": "Plug-ins that need entries.",
+        "opened": "2026-12-25"
+      },
+      {
+        "title": "Capacitor: configuration",
+        "url": "https://capacitorjs.com/docs/config",
+        "note": "server.url, cleartext and web debugging are not meant for production.",
+        "opened": "2026-12-25"
+      }
+    ]
+  },
+  {
+    "topic": "Apple: payments and distribution in the EU",
+    "sources": [
+      {
+        "title": "Apps in the EU",
+        "url": "https://developer.apple.com/support/apps-in-the-eu",
+        "note": "Terms since 1 October 2026, marketplaces, web distribution, notarisation.",
+        "opened": "2026-12-25"
+      },
+      {
+        "title": "Payment options in the EU",
+        "url": "https://developer.apple.com/support/payment-options-on-the-app-store-in-the-eu/",
+        "note": "Entitlement, notice screen, reports, 12-month choice.",
+        "opened": "2026-12-25"
+      },
+      {
+        "title": "Subscriptions",
+        "url": "https://developer.apple.com/app-store/subscriptions/",
+        "note": "Presentation of plans.",
+        "opened": "2026-12-25"
+      },
+      {
+        "title": "Developer Program License Agreement",
+        "url": "https://developer.apple.com/support/terms/apple-developer-program-license-agreement/",
+        "note": "Schedules: Apple's role, refunds.",
+        "opened": "2026-12-25"
+      },
+      {
+        "title": "Apple Media Services terms, Ireland",
+        "url": "https://www.apple.com/legal/internet-services/itunes/ie/terms.html",
+        "note": "Seller, withdrawal.",
+        "opened": "2026-12-25"
+      },
+      {
+        "title": "Apple Media Services terms, UK",
+        "url": "https://www.apple.com/legal/internet-services/itunes/uk/terms.html",
+        "note": "Withdrawal for UK customers.",
+        "opened": "2026-12-25"
+      }
+    ]
+  },
+  {
+    "topic": "Apple: tests, release, search",
+    "sources": [
+      {
+        "title": "Upcoming requirements",
+        "url": "https://developer.apple.com/support/upcoming-requirements/",
+        "note": "Current minimum tools.",
+        "opened": "2026-12-25"
+      },
+      {
+        "title": "TestFlight overview",
+        "url": "https://developer.apple.com/help/app-store-connect/test-a-beta-version/testflight-overview",
+        "note": "Number of testers, life of a build.",
+        "opened": "2026-12-25"
+      },
+      {
+        "title": "Phased release",
+        "url": "https://developer.apple.com/help/app-store-connect/update-your-app/release-a-version-update-in-phases/",
+        "note": "Seven days, pause, manual download.",
+        "opened": "2026-12-25"
+      },
+      {
+        "title": "Availability of an app",
+        "url": "https://developer.apple.com/help/app-store-connect/manage-your-apps-availability/manage-availability-for-your-app-on-the-app-store",
+        "note": "Removal from sale does not remove installed apps.",
+        "opened": "2026-12-25"
+      },
+      {
+        "title": "App Store search",
+        "url": "https://developer.apple.com/app-store/search/",
+        "note": "What counts, keyword rules.",
+        "opened": "2026-12-25"
+      },
+      {
+        "title": "Ratings and reviews",
+        "url": "https://developer.apple.com/app-store/ratings-and-reviews/",
+        "note": "Three prompts in 365 days.",
+        "opened": "2026-12-25"
+      }
+    ]
+  },
+  {
+    "topic": "Google Play: accounts, tests, release",
+    "sources": [
+      {
+        "title": "Account types",
+        "url": "https://support.google.com/googleplay/android-developer/answer/13634885",
+        "note": "Which apps need an organisation account.",
+        "opened": "2026-12-25"
+      },
+      {
+        "title": "Information shown to users",
+        "url": "https://support.google.com/googleplay/android-developer/answer/13628312",
+        "note": "Public data of the developer.",
+        "opened": "2026-12-25"
+      },
+      {
+        "title": "Verification of accounts",
+        "url": "https://support.google.com/googleplay/android-developer/answer/10841920",
+        "note": "Documents.",
+        "opened": "2026-12-25"
+      },
+      {
+        "title": "Testing for new personal accounts",
+        "url": "https://support.google.com/googleplay/android-developer/answer/14151465",
+        "note": "12 testers, 14 days, questions.",
+        "opened": "2026-12-25"
+      },
+      {
+        "title": "Test tracks",
+        "url": "https://support.google.com/googleplay/android-developer/answer/9845334",
+        "note": "Internal, closed, open.",
+        "opened": "2026-12-25"
+      },
+      {
+        "title": "Android developer verification",
+        "url": "https://developer.android.com/developer-verification",
+        "note": "Start in four countries, worldwide plan.",
+        "opened": "2026-12-25"
+      },
+      {
+        "title": "Target API level",
+        "url": "https://support.google.com/googleplay/android-developer/answer/11926878",
+        "note": "Current minimum for new and existing apps.",
+        "opened": "2026-12-25"
+      },
+      {
+        "title": "Policy deadlines",
+        "url": "https://support.google.com/googleplay/android-developer/table/12921780",
+        "note": "All dates in one table.",
+        "opened": "2026-12-25"
+      },
+      {
+        "title": "Prepare and roll out a release",
+        "url": "https://support.google.com/googleplay/android-developer/answer/9859348",
+        "note": "Release notes limit.",
+        "opened": "2026-12-25"
+      },
+      {
+        "title": "Staged rollouts",
+        "url": "https://support.google.com/googleplay/android-developer/answer/6346149",
+        "note": "Updates only.",
+        "opened": "2026-12-25"
+      },
+      {
+        "title": "Halt a full release",
+        "url": "https://support.google.com/googleplay/android-developer/answer/16285429",
+        "note": "What people get, when it is not possible.",
+        "opened": "2026-12-25"
+      },
+      {
+        "title": "Android vitals",
+        "url": "https://support.google.com/googleplay/android-developer/answer/9844486",
+        "note": "Crash levels and visibility.",
+        "opened": "2026-12-25"
+      },
+      {
+        "title": "Pre-launch report",
+        "url": "https://support.google.com/googleplay/android-developer/answer/9842757",
+        "note": "Automatic tests.",
+        "opened": "2026-12-25"
+      },
+      {
+        "title": "Prepare an app for release",
+        "url": "https://developer.android.com/studio/publish/preparing",
+        "note": "Debuggable flag.",
+        "opened": "2026-12-25"
+      },
+      {
+        "title": "Sign your app",
+        "url": "https://developer.android.com/studio/publish/app-signing",
+        "note": "Debug and upload keys.",
+        "opened": "2026-12-25"
+      },
+      {
+        "title": "Cleartext traffic",
+        "url": "https://developer.android.com/privacy-and-security/risks/cleartext-communications",
+        "note": "Risk and configuration.",
+        "opened": "2026-12-25"
+      }
+    ]
+  },
+  {
+    "topic": "Google Play: data and permissions",
+    "sources": [
+      {
+        "title": "Data safety form",
+        "url": "https://support.google.com/googleplay/android-developer/answer/10787469",
+        "note": "Collected, shared, ephemeral, exceptions.",
+        "opened": "2026-12-25"
+      },
+      {
+        "title": "User Data policy",
+        "url": "https://support.google.com/googleplay/android-developer/answer/10144311",
+        "note": "Prominent disclosure, AI integrations.",
+        "opened": "2026-12-25"
+      },
+      {
+        "title": "Account deletion",
+        "url": "https://support.google.com/googleplay/android-developer/answer/13327111",
+        "note": "In the app and on the web.",
+        "opened": "2026-12-25"
+      },
+      {
+        "title": "Permissions and sensitive APIs",
+        "url": "https://support.google.com/googleplay/android-developer/answer/16558241",
+        "note": "Declarations and allowed uses.",
+        "opened": "2026-12-25"
+      },
+      {
+        "title": "Foreground services and full-screen intent",
+        "url": "https://support.google.com/googleplay/android-developer/answer/13392821",
+        "note": "Declaration with a video.",
+        "opened": "2026-12-25"
+      },
+      {
+        "title": "Using SDKs safely",
+        "url": "https://support.google.com/googleplay/android-developer/answer/13326895",
+        "note": "Responsibility for libraries.",
+        "opened": "2026-12-25"
+      },
+      {
+        "title": "Device and network abuse",
+        "url": "https://support.google.com/googleplay/android-developer/answer/16559646",
+        "note": "Self-updates and interpreted code.",
+        "opened": "2026-12-25"
+      },
+      {
+        "title": "Play Age Signals",
+        "url": "https://developer.android.com/google/play/age-signals/overview",
+        "note": "Permitted use.",
+        "opened": "2026-12-25"
+      }
+    ]
+  },
+  {
+    "topic": "Google Play: content, listing, payments",
+    "sources": [
+      {
+        "title": "Create and set up your app",
+        "url": "https://support.google.com/googleplay/android-developer/answer/9859152",
+        "note": "Title and description limits.",
+        "opened": "2026-12-25"
+      },
+      {
+        "title": "Metadata policy",
+        "url": "https://support.google.com/googleplay/android-developer/answer/9898842",
+        "note": "Emojis, capitals, rankings, prices.",
+        "opened": "2026-12-25"
+      },
+      {
+        "title": "Preview assets",
+        "url": "https://support.google.com/googleplay/android-developer/answer/9866151",
+        "note": "Pictures.",
+        "opened": "2026-12-25"
+      },
+      {
+        "title": "Ratings and reviews policy",
+        "url": "https://support.google.com/googleplay/android-developer/answer/9898684",
+        "note": "No manipulation.",
+        "opened": "2026-12-25"
+      },
+      {
+        "title": "In-app review API",
+        "url": "https://developer.android.com/guide/playcore/in-app-review",
+        "note": "Quota, no question before it.",
+        "opened": "2026-12-25"
+      },
+      {
+        "title": "Minimum functionality",
+        "url": "https://support.google.com/googleplay/android-developer/answer/9898783",
+        "note": "Rules of the policy.",
+        "opened": "2026-12-25"
+      },
+      {
+        "title": "Spam and webviews",
+        "url": "https://support.google.com/googleplay/android-developer/answer/9899034",
+        "note": "Rules of the policy.",
+        "opened": "2026-12-25"
+      },
+      {
+        "title": "User-generated content",
+        "url": "https://support.google.com/googleplay/android-developer/answer/9876937",
+        "note": "Rules of the policy.",
+        "opened": "2026-12-25"
+      },
+      {
+        "title": "AI-generated content",
+        "url": "https://support.google.com/googleplay/android-developer/answer/13985936",
+        "note": "Reporting inside the app.",
+        "opened": "2026-12-25"
+      },
+      {
+        "title": "Health content",
+        "url": "https://support.google.com/googleplay/android-developer/answer/16679511",
+        "note": "Declaration, disclaimer.",
+        "opened": "2026-12-25"
+      },
+      {
+        "title": "Financial services",
+        "url": "https://support.google.com/googleplay/android-developer/answer/9876821",
+        "note": "Rules of the policy.",
+        "opened": "2026-12-25"
+      },
+      {
+        "title": "Gambling",
+        "url": "https://support.google.com/googleplay/android-developer/answer/9877032",
+        "note": "Rules of the policy.",
+        "opened": "2026-12-25"
+      },
+      {
+        "title": "Families policy",
+        "url": "https://support.google.com/googleplay/android-developer/answer/9893335",
+        "note": "Rules of the policy.",
+        "opened": "2026-12-25"
+      },
+      {
+        "title": "Child safety standards",
+        "url": "https://support.google.com/googleplay/android-developer/answer/14747720",
+        "note": "Social and dating apps.",
+        "opened": "2026-12-25"
+      },
+      {
+        "title": "VPN declaration",
+        "url": "https://support.google.com/googleplay/android-developer/answer/12564964",
+        "note": "Rules of the policy.",
+        "opened": "2026-12-25"
+      },
+      {
+        "title": "Content rating",
+        "url": "https://support.google.com/googleplay/android-developer/answer/9859655",
+        "note": "Rules of the policy.",
+        "opened": "2026-12-25"
+      },
+      {
+        "title": "Sign-in details for review",
+        "url": "https://support.google.com/googleplay/android-developer/answer/15748846",
+        "note": "Rules of the policy.",
+        "opened": "2026-12-25"
+      },
+      {
+        "title": "Payments policy",
+        "url": "https://support.google.com/googleplay/android-developer/answer/9858738",
+        "note": "Rules of the policy.",
+        "opened": "2026-12-25"
+      },
+      {
+        "title": "Payments policy, explained",
+        "url": "https://support.google.com/googleplay/android-developer/answer/10281818",
+        "note": "One-to-one services.",
+        "opened": "2026-12-25"
+      },
+      {
+        "title": "Alternative billing in the EEA",
+        "url": "https://support.google.com/googleplay/android-developer/answer/12348241",
+        "note": "Rules of the policy.",
+        "opened": "2026-12-25"
+      },
+      {
+        "title": "External offers in the EEA",
+        "url": "https://support.google.com/googleplay/android-developer/answer/14372887",
+        "note": "Excludes Play billing.",
+        "opened": "2026-12-25"
+      },
+      {
+        "title": "External content links, US",
+        "url": "https://support.google.com/googleplay/android-developer/answer/16470497",
+        "note": "Rules of the policy.",
+        "opened": "2026-12-25"
+      },
+      {
+        "title": "Subscriptions policy",
+        "url": "https://support.google.com/googleplay/android-developer/answer/9900533",
+        "note": "Rules of the policy.",
+        "opened": "2026-12-25"
+      },
+      {
+        "title": "Tax rates and VAT",
+        "url": "https://support.google.com/googleplay/android-developer/answer/138000",
+        "note": "Google charges and pays VAT for EU and UK customers.",
+        "opened": "2026-12-25"
+      },
+      {
+        "title": "Developer Distribution Agreement",
+        "url": "https://play.google/intl/en_us/developer-distribution-agreement.html?hl=en",
+        "note": "Clauses 3.4 and 3.8.",
+        "opened": "2026-12-25"
+      },
+      {
+        "title": "Violations and appeals",
+        "url": "https://support.google.com/googleplay/android-developer/answer/9899142",
+        "note": "Rules of the policy.",
+        "opened": "2026-12-25"
+      }
+    ]
+  },
+  {
+    "topic": "Law and authorities",
+    "sources": [
+      {
+        "title": "Digital Services Act, Regulation (EU) 2022/2065",
+        "url": "https://eur-lex.europa.eu/eli/reg/2022/2065/oj",
+        "note": "Arts 17, 19 to 21, 28, 30, 31. Text read from the Publications Office.",
+        "opened": "2026-12-25"
+      },
+      {
+        "title": "Digital Markets Act, Regulation (EU) 2022/1925",
+        "url": "https://eur-lex.europa.eu/eli/reg/2022/1925/oj",
+        "note": "Arts 5(4), 5(5), 5(7), 6(4). Same way.",
+        "opened": "2026-12-25"
+      },
+      {
+        "title": "Commission: fine for Google, 23 July 2026",
+        "url": "https://digital-markets-act.ec.europa.eu/commission-fines-google-eur890-million-breaches-digital-markets-act-2026-07-23_en",
+        "note": "Limits on steering in Google Play.",
+        "opened": "2026-12-25"
+      },
+      {
+        "title": "Implementing Regulation (EU) 282/2011",
+        "url": "https://eur-lex.europa.eu/eli/reg_impl/2011/282/oj",
+        "note": "Art. 9a, added by Regulation 1042/2013. Same way.",
+        "opened": "2026-12-25"
+      },
+      {
+        "title": "Consumer Rights Directive 2011/83/EU",
+        "url": "https://eur-lex.europa.eu/eli/dir/2011/83/oj",
+        "note": "Arts 11a and 16(m), consolidated text. Same way.",
+        "opened": "2026-12-25"
+      },
+      {
+        "title": "Digital Content Directive (EU) 2019/770",
+        "url": "https://eur-lex.europa.eu/eli/dir/2019/770/oj",
+        "note": "Conformity. Same way.",
+        "opened": "2026-12-25"
+      },
+      {
+        "title": "ePrivacy Directive 2002/58/EC",
+        "url": "https://eur-lex.europa.eu/eli/dir/2002/58/oj",
+        "note": "Art. 5(3), consolidated text of 2009. Same way.",
+        "opened": "2026-12-25"
+      },
+      {
+        "title": "European Accessibility Act, Directive (EU) 2019/882",
+        "url": "https://eur-lex.europa.eu/eli/dir/2019/882/oj",
+        "note": "Arts 2(2)(f), 4(5). Same way.",
+        "opened": "2026-12-25"
+      },
+      {
+        "title": "GDPR, Regulation (EU) 2016/679",
+        "url": "https://eur-lex.europa.eu/eli/reg/2016/679/oj",
+        "note": "Art. 8. Same way.",
+        "opened": "2026-12-25"
+      },
+      {
+        "title": "Cyber Resilience Act, Regulation (EU) 2024/2847",
+        "url": "https://eur-lex.europa.eu/eli/reg/2024/2847/oj",
+        "note": "Art. 3, definition. Same way.",
+        "opened": "2026-12-25"
+      },
+      {
+        "title": "CNIL: recommendations for mobile applications",
+        "url": "https://www.cnil.fr/en/mobile-applications-cnil-publishes-its-recommendations-better-privacy-protection",
+        "note": "Permission of the phone is not consent.",
+        "opened": "2026-12-25"
+      },
+      {
+        "title": "Commission: EU age verification app",
+        "url": "https://digital-strategy.ec.europa.eu/en/news/commission-urges-member-states-rollout-eu-age-verification-app",
+        "note": "Recommendation of April 2026.",
+        "opened": "2026-12-25"
+      },
+      {
+        "title": "CMA: Apple's mobile platform",
+        "url": "https://www.gov.uk/cma-cases/apples-mobile-platform",
+        "note": "Commitments, state of the case.",
+        "opened": "2026-12-25"
+      },
+      {
+        "title": "CMA: Google's mobile platform",
+        "url": "https://www.gov.uk/cma-cases/googles-mobile-platform",
+        "note": "State of the case.",
+        "opened": "2026-12-25"
+      },
+      {
+        "title": "UK: DMCC Act 2024, Part 4, Chapter 2",
+        "url": "https://www.legislation.gov.uk/ukpga/2024/13/part/4/chapter/2",
+        "note": "Subscription contracts, not in force on the day read.",
+        "opened": "2026-12-25"
+      },
+      {
+        "title": "UK: response on subscription contracts",
+        "url": "https://www.gov.uk/government/consultations/consultation-on-the-implementation-of-the-new-subscription-contracts-regime/outcome/government-response-to-consultation-on-the-implementation-of-the-new-subscription-contracts-regime-web-accessible-version",
+        "note": "Expected start named there. Reports of a change could not be confirmed.",
+        "opened": "2026-12-25"
+      },
+      {
+        "title": "UK: DMCC Act 2024 (Commencement No. 4) Regulations 2026, SI 2026/1365",
+        "url": "https://www.legislation.gov.uk/uksi/2026/1365/made",
+        "note": "Reg. 2: the subscription contracts chapter starts on 1 January 2027.",
+        "opened": "2026-12-25"
+      }
+    ]
+  },
+  {
+    "topic": "Staying on the web",
+    "sources": [
+      {
+        "title": "Web Push for web apps on iOS and iPadOS",
+        "url": "https://webkit.org/blog/13878/web-push-for-web-apps-on-ios-and-ipados/",
+        "note": "From 16.4, home screen, after a tap.",
+        "opened": "2026-12-25"
+      },
+      {
+        "title": "Trusted Web Activity",
+        "url": "https://developer.chrome.com/docs/android/trusted-web-activity",
+        "note": "A web app in full screen on Android.",
+        "opened": "2026-12-25"
+      }
+    ]
+  }
+]

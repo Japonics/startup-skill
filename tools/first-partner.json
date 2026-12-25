@@ -1,0 +1,109 @@
+{
+  "id": "first-partner",
+  "type": "builder",
+  "title": {
+    "pl": "Propozycja współpracy na jedną stronę",
+    "en": "A one-page partnership proposal"
+  },
+  "intro": {
+    "pl": "Pokaż ją na spotkaniu albo wyślij po rozmowie, gdy druga strona o nią poprosi.",
+    "en": "Show it at a meeting, or send it after a conversation once the other side asks for it."
+  },
+  "fields": [
+    {
+      "id": "partner",
+      "label": {
+        "pl": "Firma partnera",
+        "en": "The partner's company"
+      },
+      "placeholder": {
+        "pl": "np. hurtownia sprzętu do fizjoterapii",
+        "en": "e.g. a physiotherapy equipment supplier"
+      }
+    },
+    {
+      "id": "shared",
+      "label": {
+        "pl": "Klienci, których macie wspólnych",
+        "en": "The customers you share"
+      },
+      "placeholder": {
+        "pl": "np. gabinety z 2-5 osobami w Bawarii",
+        "en": "e.g. clinics with 2-5 staff in Bavaria"
+      }
+    },
+    {
+      "id": "gain",
+      "label": {
+        "pl": "Co partner z tego ma",
+        "en": "What the partner gets"
+      },
+      "placeholder": {
+        "pl": "np. powód, by zadzwonić do klientów z czymś przydatnym",
+        "en": "e.g. a reason to call customers with something useful"
+      }
+    },
+    {
+      "id": "give",
+      "label": {
+        "pl": "Co robisz Ty",
+        "en": "What you do"
+      },
+      "placeholder": {
+        "pl": "np. prowadzę dwa warsztaty i odpowiadam na pytania",
+        "en": "e.g. I run two workshops and answer questions"
+      }
+    },
+    {
+      "id": "need",
+      "label": {
+        "pl": "O co prosisz",
+        "en": "What you ask for"
+      },
+      "placeholder": {
+        "pl": "np. sala, zaproszenie do własnych klientów, 700 euro netto",
+        "en": "e.g. a room, an invitation to their own customers, €700 net"
+      }
+    },
+    {
+      "id": "measure",
+      "label": {
+        "pl": "Po czym poznacie, że zadziałało",
+        "en": "How you will know it worked"
+      },
+      "placeholder": {
+        "pl": "np. co najmniej 12 gabinetów na warsztacie",
+        "en": "e.g. at least 12 clinics at the workshop"
+      }
+    },
+    {
+      "id": "ends",
+      "label": {
+        "pl": "Data końca próby",
+        "en": "The end date of the trial"
+      },
+      "placeholder": {
+        "pl": "np. 31 marca",
+        "en": "e.g. 31 March"
+      }
+    }
+  ],
+  "template": {
+    "pl": "PROPOZYCJA WSPÓLNEJ PRÓBY\n\nDla: [[partner]]\nKogo łączymy: [[shared]]\n\nCo Państwo zyskują\n[[gain]]\n\nCo robimy my\n[[give]]\n\nO co prosimy\n[[need]]\n\nJak ocenimy wynik\n[[measure]]\n\nKiedy kończymy próbę\n[[ends]]. Tego dnia każda strona może zakończyć współpracę bez podawania powodu.\n\nDo ustalenia przed startem\n1. Kto odpowiada za kontakt po każdej stronie?\n2. Czyje są dane osób, które się zgłoszą, i na co wyrażają zgodę?\n3. Jak wolno używać logo drugiej strony?\n4. Kto wystawia fakturę, za co i na jaką kwotę?",
+    "en": "PROPOSAL FOR A JOINT TRIAL\n\nFor: [[partner]]\nThe customers we share: [[shared]]\n\nWhat you gain\n[[gain]]\n\nWhat we do\n[[give]]\n\nWhat we ask for\n[[need]]\n\nHow we judge the result\n[[measure]]\n\nWhen the trial ends\n[[ends]]. On that day either side can stop without giving a reason.\n\nTo settle before we start\n1. Who is the contact person on each side?\n2. Who holds the data of people who sign up, and what do they consent to?\n3. How may each side use the other's logo?\n4. Who issues an invoice, for what and for how much?"
+  },
+  "article": {
+    "title": {
+      "pl": "Pierwszy sponsor lub partner",
+      "en": "Your first sponsor or partner"
+    },
+    "url": {
+      "en": "https://japonics.io/startups/cookbook/first-partner",
+      "pl": "https://japonics.io/startupy/cookbook/pierwszy-sponsor-lub-partner"
+    },
+    "chapter": "sales",
+    "checkedOn": "2026-12-22",
+    "validUntil": "2027-06-20",
+    "review": "tax"
+  }
+}

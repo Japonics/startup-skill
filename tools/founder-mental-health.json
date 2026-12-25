@@ -1,0 +1,114 @@
+{
+  "id": "founder-mental-health",
+  "type": "checklist",
+  "title": {
+    "pl": "Plan wsparcia, zanim będzie trudno",
+    "en": "A support plan before things get hard"
+  },
+  "intro": {
+    "pl": "Zrób go w spokojnym tygodniu. To plan organizacyjny, bez oceny Twojego zdrowia. Zaznaczenia zostają tylko w tej przeglądarce.",
+    "en": "Do this in a calm week. It is an organisational plan and does not assess your health. Ticks stay in this browser only."
+  },
+  "groups": [
+    {
+      "title": {
+        "pl": "Ludzie",
+        "en": "People"
+      },
+      "items": [
+        {
+          "text": {
+            "pl": "Wybierz jedną osobę spoza firmy i zapytaj, czy możesz do niej dzwonić w gorsze dni.",
+            "en": "Choose one person outside the company and ask if you may call them on bad days."
+          }
+        },
+        {
+          "text": {
+            "pl": "Umów stałą rozmowę z kimś, kto też prowadzi firmę, na przykład co dwa tygodnie.",
+            "en": "Set up a regular talk with someone who also runs a company, every two weeks for example."
+          }
+        },
+        {
+          "text": {
+            "pl": "Ustal ze wspólnikiem hasło, które znaczy „dziś nie daję rady”.",
+            "en": "Agree a phrase with your co-founder that means \"I cannot cope today\"."
+          },
+          "hint": {
+            "pl": "Działasz bez wspólnika? Umów się tak z osobą bliską.",
+            "en": "No co-founder? Agree it with someone close."
+          }
+        }
+      ]
+    },
+    {
+      "title": {
+        "pl": "Firma bez Ciebie przez tydzień",
+        "en": "The company without you for a week"
+      },
+      "items": [
+        {
+          "text": {
+            "pl": "Spisz trzy rzeczy, których nie można odłożyć, i kto je przejmie.",
+            "en": "List three things that cannot wait and who takes them over."
+          }
+        },
+        {
+          "text": {
+            "pl": "Daj drugiej osobie awaryjny dostęp do banku, poczty i serwera zgodnie z zasadami firmy.",
+            "en": "Give a second person emergency access to the bank, email and server, under your company's rules."
+          }
+        },
+        {
+          "text": {
+            "pl": "Przygotuj krótką wiadomość dla klientów o opóźnieniu.",
+            "en": "Prepare a short message to customers about a delay."
+          }
+        }
+      ]
+    },
+    {
+      "title": {
+        "pl": "Pomoc",
+        "en": "Help"
+      },
+      "items": [
+        {
+          "text": {
+            "pl": "Zapisz w telefonie numer linii wsparcia ze swojego kraju.",
+            "en": "Save your country's support line in your phone."
+          },
+          "hint": {
+            "pl": "Numery są w artykule „Gdzie szukać pomocy”.",
+            "en": "The numbers are in \"Where to get help\"."
+          }
+        },
+        {
+          "text": {
+            "pl": "Zapisz adres swojej przychodni i sprawdź, czy do psychiatry lub psychologa potrzebujesz skierowania.",
+            "en": "Write down the address of your clinic and check whether you need a referral to a psychiatrist or psychologist."
+          }
+        },
+        {
+          "text": {
+            "pl": "Sprawdź, czy masz ubezpieczenie na wypadek choroby i od którego dnia płaci.",
+            "en": "Check whether you have sickness insurance and from which day it pays."
+          }
+        }
+      ]
+    }
+  ],
+  "article": {
+    "title": {
+      "pl": "Zdrowie psychiczne founderów: co wiemy",
+      "en": "Founders' mental health: what we know"
+    },
+    "url": {
+      "en": "https://japonics.io/startups/cookbook/founder-mental-health",
+      "pl": "https://japonics.io/startupy/cookbook/zdrowie-psychiczne-founderow"
+    },
+    "chapter": "founder",
+    "checkedOn": "2026-12-22",
+    "validUntil": "2027-12-22",
+    "review": "psychologist"
+  }
+}

@@ -1,0 +1,274 @@
+{
+  "id": "first-10-customers",
+  "type": "decision",
+  "title": {
+    "pl": "Czy mogę się odezwać z ofertą?",
+    "en": "Can I contact this person with an offer?"
+  },
+  "intro": {
+    "pl": "Pomyśl o jednej konkretnej osobie lub firmie. Wynik jest wskazówką i nie zastępuje porady prawnej.",
+    "en": "Think of one specific person or company. The result is guidance and does not replace legal advice."
+  },
+  "questions": [
+    {
+      "id": "channel",
+      "text": {
+        "pl": "Jak chcesz się skontaktować?",
+        "en": "How do you want to make contact?"
+      },
+      "answers": [
+        {
+          "text": {
+            "pl": "Osobiście: spotkanie, targi, wizyta",
+            "en": "In person: a meeting, a trade fair, a visit"
+          },
+          "next": "person"
+        },
+        {
+          "text": {
+            "pl": "Tradycyjnym listem",
+            "en": "By post"
+          },
+          "next": "letter"
+        },
+        {
+          "text": {
+            "pl": "E-mailem, SMS-em, telefonem lub przez komunikator",
+            "en": "By email, text, phone or messaging app"
+          },
+          "next": "asked"
+        }
+      ]
+    },
+    {
+      "id": "asked",
+      "text": {
+        "pl": "Czy ta osoba sama poprosiła o ofertę lub kontakt w tej sprawie?",
+        "en": "Did this person ask you for an offer or for contact about it?"
+      },
+      "hint": {
+        "pl": "Na przykład przez formularz, w rozmowie albo wiadomością do Ciebie.",
+        "en": "For example through a form, in a conversation or in a message to you."
+      },
+      "answers": [
+        {
+          "text": {
+            "pl": "Tak",
+            "en": "Yes"
+          },
+          "next": "reply"
+        },
+        {
+          "text": {
+            "pl": "Nie",
+            "en": "No"
+          },
+          "next": "consent"
+        }
+      ]
+    },
+    {
+      "id": "consent",
+      "text": {
+        "pl": "Czy masz zgodę na informacje handlowe tym kanałem i potrafisz ją pokazać?",
+        "en": "Do you have consent for commercial messages on this channel, and can you show it?"
+      },
+      "answers": [
+        {
+          "text": {
+            "pl": "Tak",
+            "en": "Yes"
+          },
+          "next": "send"
+        },
+        {
+          "text": {
+            "pl": "Nie albo nie wiem",
+            "en": "No, or not sure"
+          },
+          "next": "purpose"
+        }
+      ]
+    },
+    {
+      "id": "purpose",
+      "text": {
+        "pl": "Czy wiadomość ma choćby pośrednio promować Twój produkt lub firmę?",
+        "en": "Does the message promote your product or company, even indirectly?"
+      },
+      "answers": [
+        {
+          "text": {
+            "pl": "Tak",
+            "en": "Yes"
+          },
+          "next": "place"
+        },
+        {
+          "text": {
+            "pl": "Nie, chcę tylko poznać problem",
+            "en": "No, I only want to understand the problem"
+          },
+          "next": "grey"
+        }
+      ]
+    },
+    {
+      "id": "place",
+      "text": {
+        "pl": "Do kogo piszesz i gdzie jest ta osoba?",
+        "en": "Who are you writing to, and where are they?"
+      },
+      "hint": {
+        "pl": "Liczy się kraj odbiorcy. Jednoosobowe firmy bywają traktowane jak osoby prywatne.",
+        "en": "The recipient's country counts. One-person businesses are often treated like private people."
+      },
+      "answers": [
+        {
+          "text": {
+            "pl": "Osoba prywatna, dowolny kraj Unii lub Wielka Brytania",
+            "en": "A private person, anywhere in the EU or UK"
+          },
+          "next": "stop"
+        },
+        {
+          "text": {
+            "pl": "Firma w Polsce, Niemczech lub Holandii",
+            "en": "A company in Poland, Germany or the Netherlands"
+          },
+          "next": "stop"
+        },
+        {
+          "text": {
+            "pl": "Firma we Francji, w Estonii lub spółka w Wielkiej Brytanii",
+            "en": "A company in France or Estonia, or a limited company in the UK"
+          },
+          "next": "optout"
+        },
+        {
+          "text": {
+            "pl": "Firma w innym kraju",
+            "en": "A company in another country"
+          },
+          "next": "check"
+        }
+      ]
+    }
+  ],
+  "results": [
+    {
+      "id": "person",
+      "title": {
+        "pl": "Możesz rozmawiać",
+        "en": "You can talk"
+      },
+      "body": {
+        "pl": "Zasady dotyczące e-maili i telefonów nie obejmują rozmowy twarzą w twarz. Na koniec zapytaj, czy i na jaki adres wysłać ofertę. Zanotuj datę i słowa rozmówcy.",
+        "en": "The rules on email and phone do not cover a face-to-face talk. At the end ask whether you may send an offer and to which address. Note the date and what they said."
+      },
+      "articles": [
+        "selling-when-you-dislike-it"
+      ]
+    },
+    {
+      "id": "letter",
+      "title": {
+        "pl": "List ma zwykle łagodniejsze zasady",
+        "en": "Post usually has lighter rules"
+      },
+      "body": {
+        "pl": "Zakaz niezamówionych ofert dotyczy łączności elektronicznej i telefonu. Przy liście do konkretnej osoby nadal potrzebujesz podstawy przetwarzania danych i informacji, skąd je masz. Sprzeciw szanuj od razu.",
+        "en": "The ban on unsolicited offers concerns electronic messages and calls. For a letter to a named person you still need a legal basis for using the data and must say where you got it. Respect an objection at once."
+      },
+      "articles": [
+        "privacy-policy"
+      ]
+    },
+    {
+      "id": "reply",
+      "title": {
+        "pl": "Odpowiedz na to, o co poproszono",
+        "en": "Answer what was asked"
+      },
+      "body": {
+        "pl": "Wyślij ofertę, o którą chodziło, na podany adres. Zachowaj prośbę. Dopisanie tej osoby do newslettera wymaga osobnej zgody.",
+        "en": "Send the offer they asked for to the address they gave. Keep the request. Adding this person to a newsletter needs separate consent."
+      }
+    },
+    {
+      "id": "send",
+      "title": {
+        "pl": "Możesz wysłać, w granicach zgody",
+        "en": "You can send, within the consent"
+      },
+      "body": {
+        "pl": "Trzymaj się kanału i celu, na który ktoś się zgodził. W każdej wiadomości daj prosty sposób rezygnacji i usuwaj z listy od razu.",
+        "en": "Stay within the channel and purpose the person agreed to. Give a simple way to opt out in every message and remove people at once."
+      }
+    },
+    {
+      "id": "stop",
+      "title": {
+        "pl": "Nie wysyłaj bez zgody",
+        "en": "Do not send without consent"
+      },
+      "body": {
+        "pl": "Tu oferta wymaga co do zasady uprzedniej zgody. Wyjątki są wąskie, na przykład obecny klient i podobny produkt albo adres, który firma w Holandii opublikowała właśnie do ofert. Poszukaj wspólnej znajomej osoby, wydarzenia lub społeczności.",
+        "en": "Here an offer needs prior consent as a rule. Exceptions are narrow, such as a current customer and a similar product, or an address a Dutch company published for receiving offers. Look for a mutual contact, an event or a community."
+      }
+    },
+    {
+      "id": "optout",
+      "title": {
+        "pl": "E-mail jest możliwy, z prawem sprzeciwu",
+        "en": "Email is possible, with a right to object"
+      },
+      "body": {
+        "pl": "Napisz pojedynczo, w sprawie związanej z pracą tej osoby. Podaj, kim jesteś, skąd masz adres i jak jednym kliknięciem zrezygnować. RODO nadal obowiązuje, a telefon ma osobne zasady.",
+        "en": "Write individually, about something related to the person's work. Say who you are, where you got the address and how to opt out in one click. The GDPR still applies, and phone calls have separate rules."
+      },
+      "articles": [
+        "privacy-policy"
+      ]
+    },
+    {
+      "id": "check",
+      "title": {
+        "pl": "Sprawdź kraj, zanim wyślesz",
+        "en": "Check the country before you send"
+      },
+      "body": {
+        "pl": "Zapytaj urząd ochrony danych lub regulatora telekomunikacji w kraju odbiorcy: czy e-mail z ofertą do firmy wymaga zgody i jak traktowane są firmy jednoosobowe. Do tego czasu trzymaj się poleceń i spotkań.",
+        "en": "Ask the data protection authority or telecoms regulator in the recipient's country whether an offer emailed to a company needs consent, and how one-person businesses are treated. Until then stay with referrals and meetings."
+      }
+    },
+    {
+      "id": "grey",
+      "title": {
+        "pl": "Szara strefa: najpierw prawnik lub inna droga",
+        "en": "A grey area: a lawyer first, or another route"
+      },
+      "body": {
+        "pl": "Pytanie badawcze nie jest ofertą, ale za promocję może uchodzić też treść, która zachęca pośrednio. Jasnej granicy nie znaleźliśmy. Bezpieczniej poprosić o przedstawienie przez kogoś znajomego.",
+        "en": "A research question is not an offer, but content that promotes indirectly may count as marketing. We found no clear line. An introduction through someone you both know is safer."
+      },
+      "articles": [
+        "customer-conversations"
+      ]
+    }
+  ],
+  "article": {
+    "title": {
+      "pl": "Pierwszych 10 klientów, legalnie",
+      "en": "Your first 10 customers, legally"
+    },
+    "url": {
+      "en": "https://japonics.io/startups/cookbook/first-10-customers",
+      "pl": "https://japonics.io/startupy/cookbook/pierwszych-10-klientow"
+    },
+    "chapter": "sales",
+    "checkedOn": "2026-12-22",
+    "validUntil": "2027-06-20",
+    "review": "lawyer"
+  }
+}

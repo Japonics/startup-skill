@@ -1,0 +1,71 @@
+<!doctype html>
+<html lang="pl">
+<head>
+<meta charset="utf-8">
+<meta name="review" content="lawyer">
+<title>Umowa o poziomie usług (SLA)</title>
+</head>
+<body>
+<h1>Umowa o poziomie usług (SLA)</h1>
+<p class="meta">Wersja {{sla_version|wersja albo data}}. Dotyczy usługi: {{service_name|nazwa usługi}}. Dokument główny: {{agreement_name|nazwa umowy głównej}} z dnia {{agreement_date|data}} r. (<strong>Umowa Główna</strong>).</p>
+
+<table>
+<thead><tr><th>Strona</th><th>Firma i numer w rejestrze</th><th>Adres i e-mail do doręczeń</th><th>Reprezentacja</th></tr></thead>
+<tbody>
+<tr><td><strong>{{ours.short|skrócona nazwa naszej firmy}}</strong><br>Dostawca</td><td>{{ours.name|pełna firma z rejestru}}, {{ours.register|rejestr i numer, na przykład KRS albo CEIDG}}</td><td>{{ours.address|adres siedziby}}<br>{{ours.email|e-mail czytany w każdy dzień roboczy}}</td><td>{{ours.signatory|imię, nazwisko i funkcja}}</td></tr>
+<tr><td><strong>{{theirs.short|skrócona nazwa drugiej strony}}</strong><br>Klient</td><td>{{theirs.name|pełna firma z rejestru}}, {{theirs.register|rejestr i numer, na przykład KRS albo CEIDG}}</td><td>{{theirs.address|adres siedziby}}<br>{{theirs.email|e-mail drugiej strony do zawiadomień}}</td><td>{{theirs.signatory|imię, nazwisko i funkcja}}</td></tr>
+</tbody>
+</table>
+<aside class="note">Przepisz nazwy i numery z KRS albo CEIDG, a nie ze stopki e-maila. Sprawdź tam sposób reprezentacji. Jeżeli zarząd jest wieloosobowy, a umowa spółki milczy, potrzeba dwóch członków zarządu albo członka zarządu z prokurentem (KSH art. 205 § 1). Zajrzyj też do umowy spółki, czy wyłącza art. 230 KSH: references/form-and-signature.md, część 4.</aside>
+
+<p>Ten dokument jest częścią Umowy, jeżeli wymienia go Zamówienie. Nie wymaga osobnego podpisu. Pojęcia pisane wielką literą mają znaczenie z Umowy Głównej.</p>
+
+<section class="clause" id="availability">
+<h2>Dostępność</h2>
+<p data-if="promise=binding" data-label="czy dostępność jest obietnicą z bonifikatami, czy celem bez nich">Dostawca zapewnia dostępność Usługi przez co najmniej <strong>{{availability|procent, na przykład 99,5}}%</strong> czasu w każdym miesiącu kalendarzowym.</p>
+<p data-if="promise=goal">Celem Dostawcy jest dostępność Usługi przez {{availability|procent, na przykład 99,5}}% czasu w każdym miesiącu kalendarzowym. Jest to cel, a nie zobowiązanie, i nie daje prawa do bonifikat. Dostawca publikuje zmierzony wynik.</p>
+<p>Usługa jest dostępna, gdy {{available_means|jakie funkcje muszą działać, na przykład użytkownicy mogą się zalogować, otworzyć i zapisać grafik}}. Sposób pomiaru: {{measured_by|narzędzie albo metoda, spoza naszej sieci, i jak często}}.</p>
+<p>Dostępność w procentach = (minuty w miesiącu - minuty wyłączone - minuty awarii) / (minuty w miesiącu - minuty wyłączone) x 100. Awaria zaczyna się, gdy {{outage_starts|na przykład dwa kolejne sprawdzenia się nie udadzą albo Klient ją zgłosi, zależnie od tego, co nastąpi wcześniej}}. Kończy się, gdy te funkcje znowu działają.</p>
+<p>Bieżący stan i wcześniejsze awarie pokazuje strona {{status_url|adres strony}}. Dostawca przechowuje te dane przez okres {{keep_months|liczba}} miesięcy.</p>
+<aside class="note">Nigdy nie podpisuj procentu, którego nie zmierzyłeś. Wpisz awarie z ostatnich miesięcy do pliku CSV i uruchom scripts/sla_calc.py history. Bez pomiarów wybierz "goal" i zacznij mierzyć dziś. Obietnica, której nie daje Ci dostawca hostingu, to obietnica na Twój koszt. Jeżeli klient chce 99,9, pokaż mu minuty: 99,9 procent zostawia około 43 minut w miesiącu o 30 dniach, w dzień i w nocy, także w weekendy.</aside>
+</section>
+
+<section class="clause" id="excluded">
+<h2>Czego nie liczymy</h2>
+<p>Z obliczenia wyłączone są minuty, w których trwają:</p>
+<ol>
+<li>planowane prace, zapowiedziane co najmniej {{maintenance_notice|na przykład 2 dni robocze}} wcześniej, w oknie serwisowym ({{maintenance_window|dni, godziny, strefa czasowa}}), w wymiarze do {{maintenance_hours|liczba}} godzin w miesiącu;</li>
+<li>awarie spowodowane przez sprzęt, sieć albo działania Klienta lub jego Użytkowników;</li>
+<li>blokada, na którą pozwala Umowa Główna;</li>
+<li>zdarzenia siły wyższej w rozumieniu Umowy Głównej;</li>
+<li>awarie funkcji oznaczonych jako beta albo testowe.</li>
+</ol>
+<p>Awaria u podwykonawcy wybranego przez Dostawcę, na przykład u firmy hostingowej, nie jest wyłączona tylko z tego powodu.</p>
+<aside class="note">Ostatnie zdanie zdziwi Twojego programistę i ucieszy klienta. Odpowiada też kodeksowi: za podwykonawcę odpowiadasz jak za siebie (KC art. 474). Gdy wyłączysz awarie hostingu, z obietnicy nic nie zostaje. Pilne aktualizacje bezpieczeństwa poza oknem liczą się jako awaria. Rozwiązanie, jeżeli to boli: mały osobny limit na miesiąc.</aside>
+</section>
+
+<section class="clause" id="support">
+<h2>Wsparcie</h2>
+<p>Kontakt do wsparcia: {{support_channel|e-mail, telefon, czat}}. Godziny wsparcia: {{support_hours|dni, godziny, strefa czasowa}}, z wyjątkiem dni ustawowo wolnych od pracy. Kraj, którego dni wolne się liczą: {{support_country|kraj}}. Czasy z tabeli biegną tylko w godzinach wsparcia<span data-if="oncall" data-label="dyżur poza godzinami wsparcia dla najwyższego poziomu">, a dla poziomu 1 przez całą dobę, każdego dnia</span>.</p>
+<table>
+<thead><tr><th>Poziom</th><th>Znaczenie</th><th>Pierwsza odpowiedź</th><th>Kolejne informacje</th><th>Docelowy czas rozwiązania</th></tr></thead>
+<tbody><tr data-each="severities"><td>{{.level|1, 2, 3}}</td><td>{{.meaning|co musi nie działać}}</td><td>{{.response|najpóźniej po jakim czasie}}</td><td>{{.update|jak często}}</td><td>{{.goal|czas}}</td></tr></tbody>
+</table>
+<p>Klient proponuje poziom w zgłoszeniu. Dostawca może go zmienić i podaje powód. Rozwiązaniem może być też obejście problemu. Czas w ostatniej kolumnie jest celem, a nie zobowiązaniem.</p>
+<aside class="note">Obiecuj odpowiedź, a nie naprawę, bo nikt nie wie, ile potrwa nieznany błąd. Policz osoby, które mogą odpowiedzieć o trzeciej w nocy. Jeżeli to jeden założyciel, nie wybieraj dyżuru. Klient poprosi o stałe czasy naprawy. Rozwiązanie: stały czas na obejście, tylko dla poziomu 1.</aside>
+</section>
+
+<section class="clause" id="credits" data-if="promise=binding">
+<h2>Bonifikaty</h2>
+<p>Jeżeli dostępność w miesiącu jest niższa niż obiecana, Klient otrzymuje bonifikatę, liczoną od opłaty za ten miesiąc i za Usługę, której to dotyczy:</p>
+<table>
+<thead><tr><th>Dostępność w miesiącu</th><th>Bonifikata</th></tr></thead>
+<tbody><tr data-each="credits"><td>poniżej {{.below|procent}}%</td><td>{{.credit|procent}}% opłaty miesięcznej</td></tr></tbody>
+</table>
+<p>Liczy się tylko najwyższa bonifikata, którą uzasadnia wynik. Przy opłacie rocznej opłata miesięczna to jedna dwunasta. Klient zgłasza bonifikatę e-mailem w ciągu {{claim_days|liczba}} dni od końca miesiąca. Dostawca odlicza ją od następnej faktury, a jeżeli jej nie ma, wypłaca.</p>
+<p>Jeżeli dostępność jest niższa niż {{exit_below|procent}}% w co najmniej {{exit_months|liczba}} miesiącach z sześciu kolejnych, Klient może wypowiedzieć Zamówienie, którego to dotyczy, z wyprzedzeniem co najmniej {{exit_notice_days|liczba}} dni. Dostawca zwraca opłaty za okres po jego zakończeniu.</p>
+<p>Bonifikata jest obniżeniem opłaty za gorszą Usługę w danym miesiącu, a nie karą umowną. Klient może dochodzić odszkodowania na zasadach i w granicach Umowy Głównej. Wypłaconą albo odliczoną bonifikatę zalicza się na poczet odszkodowania.</p>
+<aside class="note">Ostatni akapit jest w Polsce ważny. Gdyby bonifikata była karą umowną, klient nie mógłby żądać odszkodowania ponad nią, chyba że umowa na to pozwala (KC art. 484 § 1), a sąd mógłby ją zmniejszyć (art. 484 § 2). Górna granica bonifikat to zwykle 10 do 30 procent opłaty miesięcznej, jako praktyczna reguła. Sprawdź w scripts/sla_calc.py, ile kosztuje jeden zły dzień. Termin zgłoszenia porządkuje rozliczenie i nie skraca przedawnienia innych roszczeń, bo terminów przedawnienia nie wolno zmieniać umową (KC art. 119). Zdanie "bonifikaty są jedynym środkiem ochrony" czyta się źle, a szkody umyślnej i tak nie obejmie (KC art. 473 § 2). Prawo odejścia po kilku złych miesiącach jest dla klienta więcej warte niż wyższa bonifikata, a Ciebie nic nie kosztuje, jeżeli usługa działa. Bonifikata zmienia podstawę VAT: sposób korekty ustal z księgowością.</aside>
+</section>
+</body>
+</html>

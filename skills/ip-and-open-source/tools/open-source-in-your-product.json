@@ -1,0 +1,204 @@
+{
+  "id": "open-source-in-your-product",
+  "type": "decision",
+  "title": {
+    "pl": "Czy mogę użyć tej biblioteki",
+    "en": "Can I use this library"
+  },
+  "intro": {
+    "pl": "Znajdź plik LICENSE w repozytorium biblioteki i zacznij.",
+    "en": "Find the LICENSE file in the library's repository and begin."
+  },
+  "questions": [
+    {
+      "id": "which",
+      "text": {
+        "pl": "Jaka to licencja?",
+        "en": "Which licence is it?"
+      },
+      "answers": [
+        {
+          "text": {
+            "pl": "MIT, BSD, ISC lub Apache 2.0",
+            "en": "MIT, BSD, ISC or Apache 2.0"
+          },
+          "next": "free"
+        },
+        {
+          "text": {
+            "pl": "MPL 2.0",
+            "en": "MPL 2.0"
+          },
+          "next": "filelevel"
+        },
+        {
+          "text": {
+            "pl": "GPL",
+            "en": "GPL"
+          },
+          "next": "ship"
+        },
+        {
+          "text": {
+            "pl": "AGPL",
+            "en": "AGPL"
+          },
+          "next": "changed"
+        },
+        {
+          "text": {
+            "pl": "Inna, własna albo jej nie ma",
+            "en": "Something else, a custom one or none"
+          },
+          "next": "unknown"
+        }
+      ]
+    },
+    {
+      "id": "ship",
+      "text": {
+        "pl": "Czy użytkownik dostaje kopię programu?",
+        "en": "Does the user receive a copy of the program?"
+      },
+      "hint": {
+        "pl": "Aplikacja mobilna, program na komputer, instalacja u klienta, skrypt działający w przeglądarce.",
+        "en": "A mobile app, a desktop program, an on-site installation, a script that runs in the browser."
+      },
+      "answers": [
+        {
+          "text": {
+            "pl": "Tak",
+            "en": "Yes"
+          },
+          "next": "gplship"
+        },
+        {
+          "text": {
+            "pl": "Nie, działa tylko na naszym serwerze",
+            "en": "No, it runs only on our server"
+          },
+          "next": "gplserver"
+        }
+      ]
+    },
+    {
+      "id": "changed",
+      "text": {
+        "pl": "Czy zmieniasz ten kod lub łączysz go ze swoim?",
+        "en": "Do you change this code or combine it with your own?"
+      },
+      "answers": [
+        {
+          "text": {
+            "pl": "Tak lub nie wiem",
+            "en": "Yes, or I do not know"
+          },
+          "next": "agplchanged"
+        },
+        {
+          "text": {
+            "pl": "Nie, działa osobno i bez zmian",
+            "en": "No, it runs separately and unchanged"
+          },
+          "next": "agplapart"
+        }
+      ]
+    }
+  ],
+  "results": [
+    {
+      "id": "free",
+      "title": {
+        "pl": "Tak, zachowaj notę",
+        "en": "Yes, keep the notice"
+      },
+      "body": {
+        "pl": "Dodaj ekran lub plik \"Licencje\" z nazwą biblioteki, autorem i treścią licencji. Przy Apache 2.0 zaznacz też swoje zmiany w plikach.",
+        "en": "Add a \"Licences\" screen or file with the library's name, author and licence text. With Apache 2.0 also mark your changes to the files."
+      }
+    },
+    {
+      "id": "filelevel",
+      "title": {
+        "pl": "Tak, ale oddajesz zmienione pliki",
+        "en": "Yes, but changed files are shared"
+      },
+      "body": {
+        "pl": "Swój kod możesz zachować dla siebie. Jeśli zmienisz pliki tej biblioteki i rozpowszechniasz program, udostępnij te pliki na MPL. Najprościej ich nie zmieniać.",
+        "en": "You may keep your own code private. If you change the library's files and distribute the program, make those files available under the MPL. The easiest route is to leave them unchanged."
+      }
+    },
+    {
+      "id": "gplship",
+      "title": {
+        "pl": "Najpierw decyzja, potem kod",
+        "en": "Decide before you code"
+      },
+      "body": {
+        "pl": "Rozpowszechnianie programu z częścią na GPL może oznaczać udostępnienie kodu całości na tej samej licencji. Poszukaj zamiennika na MIT lub Apache albo zapytaj o licencję komercyjną. Jeśli chcesz zostać przy tej bibliotece, idź do prawnika.",
+        "en": "Distributing a program with a GPL part can mean releasing the code of the whole under the same licence. Look for an MIT or Apache replacement, or ask about a commercial licence. If you want to stay with this library, see a lawyer."
+      },
+      "articles": [
+        "who-owns-the-code"
+      ]
+    },
+    {
+      "id": "gplserver",
+      "title": {
+        "pl": "Zwykle możliwe, zapisz to",
+        "en": "Usually possible, write it down"
+      },
+      "body": {
+        "pl": "GPL uruchamia obowiązki przy przekazaniu kopii. Samo działanie na Twoim serwerze nią nie jest. Uwaga na przyszłość: instalacja u klienta lub aplikacja mobilna zmieni tę odpowiedź.",
+        "en": "The GPL's duties start when you hand over a copy. Running it on your server is not that. Mind the future: an on-site installation or a mobile app would change this answer."
+      }
+    },
+    {
+      "id": "agplchanged",
+      "title": {
+        "pl": "Zatrzymaj się",
+        "en": "Stop here"
+      },
+      "body": {
+        "pl": "AGPL wymaga udostępnienia kodu zmienionej wersji także osobom, które używają jej przez sieć. To, gdzie kończy się \"zmieniona wersja\", bywa sporne. Szukaj zamiennika, licencji komercyjnej albo opinii prawnika.",
+        "en": "The AGPL requires the source of a modified version to be offered also to people who use it over a network. Where a \"modified version\" ends can be disputed. Look for a replacement, a commercial licence or a lawyer's opinion."
+      }
+    },
+    {
+      "id": "agplapart",
+      "title": {
+        "pl": "Możliwe, z opisem granicy",
+        "en": "Possible, with the boundary written down"
+      },
+      "body": {
+        "pl": "Uruchamiaj narzędzie jako osobną usługę i nie zmieniaj jego kodu. Opisz w dwóch zdaniach, jak łączy się z Twoim produktem. Inwestor lub klient może o to zapytać.",
+        "en": "Run the tool as a separate service and leave its code unchanged. Describe in two sentences how it connects to your product. An investor or client may ask."
+      }
+    },
+    {
+      "id": "unknown",
+      "title": {
+        "pl": "Nie używaj, dopóki nie wiesz",
+        "en": "Do not use it until you know"
+      },
+      "body": {
+        "pl": "Brak licencji oznacza brak zgody autora. Napisz do niego z prośbą o dodanie licencji. Własne licencje firm często zabraniają konkurencyjnych usług, więc przeczytaj je całe.",
+        "en": "No licence means no permission from the author. Write and ask them to add one. Companies' own licences often forbid competing services, so read them in full."
+      }
+    }
+  ],
+  "article": {
+    "title": {
+      "pl": "Open source w produkcie",
+      "en": "Open source in your product"
+    },
+    "url": {
+      "en": "https://japonics.io/startups/cookbook/open-source-in-your-product",
+      "pl": "https://japonics.io/startupy/cookbook/open-source-w-produkcie"
+    },
+    "chapter": "product-law",
+    "checkedOn": "2026-12-22",
+    "validUntil": "2027-06-20",
+    "review": "lawyer"
+  }
+}

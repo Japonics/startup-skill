@@ -1,0 +1,91 @@
+{
+  "_status": {
+    "reviewed_by": null,
+    "reviewed_on": null
+  },
+  "_note": "Invented companies and numbers. Shows a complete data file, not a recommendation.",
+  "fee_credited": true,
+  "pilot_data": "personal",
+  "test_version": false,
+  "nda_signed": true,
+  "reference": "ask",
+  "law": "ee",
+  "date": "4 January 2027",
+  "ours": {
+    "short": "Northlamp",
+    "name": "Northlamp OÜ",
+    "register": "Estonian register 000",
+    "address": "Tallinn, Example Street 1",
+    "email": "contracts@northlamp.example",
+    "signatory": "Ada Example, member of the board"
+  },
+  "theirs": {
+    "short": "Bigco",
+    "name": "Bigco GmbH & Co. KG",
+    "register": "HRB 000, Berlin",
+    "address": "Berlin, Musterweg 2",
+    "email": "purchasing@bigco.example",
+    "signatory": "Bo Example, managing director"
+  },
+  "service_name": "Northlamp Planner",
+  "pilot_question": "halves the time to plan a week of shifts",
+  "pilot_group": "the warehouse in Potsdam",
+  "scope_in": "planning for one site, up to 15 users, shift data of 2027",
+  "scope_out": "connection to other systems, further sites, payroll",
+  "start_date": "11 January 2027",
+  "end_date": "5 February 2027",
+  "review_date": "3 February 2027",
+  "decision_maker": "Bo Example, managing director",
+  "success_rule": "both targets",
+  "setup_date": "8 January 2027",
+  "reply_time": "one working day",
+  "report_rhythm": "Friday",
+  "pilot_fee": "EUR 900",
+  "invoice_date": "11 January 2027",
+  "payment_days": 14,
+  "decision_date": "12 February 2027",
+  "extension": "two weeks",
+  "extension_fee": "EUR 300",
+  "price_after": "EUR 15 per user and month",
+  "term_after": "12 months",
+  "agreement_name": "Subscription agreement",
+  "dpa_date": "4 January 2027",
+  "data_location": "Finland",
+  "security_measures": "encryption in transit and at rest, individual accounts and two-factor login for staff",
+  "incident_hours": 48,
+  "export_format": "CSV",
+  "retrieval_days": 30,
+  "backup_days": 35,
+  "nda_date": "20 December 2026",
+  "confidentiality_period": "3 years",
+  "not_for": "decisions about pay or dismissal",
+  "liability_cap": "EUR 5,000",
+  "stop_days": 7,
+  "cure_days": 7,
+  "governing_law": "Estonian",
+  "courts": "Tallinn",
+  "criteria": [
+    {
+      "measure": "Hours to plan one week",
+      "today": "6 hours, average of December",
+      "target": "3 hours or less",
+      "method": "shift manager, time log"
+    },
+    {
+      "measure": "Shifts without a person on Friday evening",
+      "today": "4 per week",
+      "target": "1 per week or fewer",
+      "method": "report in the Planner"
+    }
+  ],
+  "inputs": [
+    {
+      "what": "List of shifts and roles as a spreadsheet",
+      "when": "6 January 2027"
+    },
+    {
+      "what": "Shift manager, three hours a week",
+      "when": "during the whole pilot"
+    }
+  ]
+}

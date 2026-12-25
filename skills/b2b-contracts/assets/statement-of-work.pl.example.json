@@ -1,0 +1,75 @@
+{
+  "_status": {
+    "reviewed_by": null,
+    "reviewed_on": null
+  },
+  "_note": "Zmyślone firmy i liczby. Pokazuje kompletny plik danych, nie jest rekomendacją. Daty bez \"r.\", bo dodaje je wzór.",
+  "pricing": "fixed",
+  "ownership": "licence",
+  "maintenance": true,
+  "sow_number": "1",
+  "date": "1 lutego 2027",
+  "agreement_name": "Umowa abonamentowa (SaaS)",
+  "agreement_date": "1 lutego 2027",
+  "ours": {
+    "short": "Zmianownik",
+    "name": "Zmianownik sp. z o.o.",
+    "register": "KRS 0000000000",
+    "address": "ul. Przykładowa 1, 00-000 Warszawa",
+    "email": "umowy@zmianownik.example",
+    "signatory": "Anna Przykładowa, prezeska zarządu"
+  },
+  "theirs": {
+    "short": "Bigco",
+    "name": "Bigco GmbH & Co. KG",
+    "register": "HRB 000, Berlin",
+    "address": "Musterweg 2, 10000 Berlin",
+    "email": "zakupy@bigco.example",
+    "signatory": "Bo Example, dyrektor zarządzający"
+  },
+  "sow_goal": "połączenie Grafiku z systemem rejestracji czasu pracy Klienta, tak żeby przepracowane godziny pojawiały się w grafiku",
+  "sow_out": "zmiany w systemie rejestracji czasu pracy, dane sprzed 2027 roku, kolejne magazyny",
+  "sow_inputs": "konto testowe w systemie rejestracji czasu pracy do 15 marca 2027 r. oraz jedna osoba z IT, do czterech godzin w tygodniu",
+  "sow_total": "24 000 zł",
+  "day_rate": "2 800 zł",
+  "estimate_days": 8,
+  "payment_days": 30,
+  "acceptance_days": 14,
+  "reminder_acceptance_days": 7,
+  "use_days": 14,
+  "change_answer_days": 5,
+  "transferred_results": "interfejs do systemu rejestracji czasu pracy",
+  "components": "w przekazywanym pliku COMPONENTS",
+  "warranty_period": "6 miesięcy",
+  "maintenance_fee": "320 zł za miesiąc",
+  "maintenance_end": "koniec abonamentu",
+  "our_contact": "Anna Przykładowa, założycielka, anna@zmianownik.example",
+  "their_contact": "Cem Example, kierownik operacyjny, cem@bigco.example",
+  "sow_stop_days": 14,
+  "deliverables": [
+    {
+      "name": "Interfejs do systemu rejestracji czasu pracy",
+      "due": "30 kwietnia 2027",
+      "test": "godziny dziesięciu testowych pracowników z jednego tygodnia przechodzą bez różnic"
+    },
+    {
+      "name": "Instrukcja dla administratorów",
+      "due": "7 maja 2027",
+      "test": "administrator Klienta umie z nią ponownie uruchomić import"
+    }
+  ],
+  "milestones": [
+    {
+      "when": "podpisanie tego dokumentu",
+      "amount": "8 000 zł"
+    },
+    {
+      "when": "odbiór interfejsu",
+      "amount": "12 000 zł"
+    },
+    {
+      "when": "odbiór instrukcji",
+      "amount": "4 000 zł"
+    }
+  ]
+}

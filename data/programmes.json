@@ -1,0 +1,3668 @@
+[
+  {
+    "id": "y-combinator",
+    "name": "Y Combinator",
+    "region": "us",
+    "kind": "accelerator",
+    "stages": [
+      "idea",
+      "mvp",
+      "traction"
+    ],
+    "gives": {
+      "en": "Equity investment and an in-person programme in San Francisco with partners and a demo day",
+      "pl": "Inwestycja i stacjonarny program w San Francisco z partnerami i Demo Day"
+    },
+    "takes": {
+      "en": "Equity, plus an additional SAFE that converts later",
+      "pl": "Udziały oraz dodatkowy SAFE, który zamienia się na udziały później"
+    },
+    "who": {
+      "en": "Any team; the parent company has to be in a country YC accepts",
+      "pl": "Każdy zespół; spółka matka musi być w kraju akceptowanym przez YC"
+    },
+    "calls": {
+      "en": "Several batches a year; late applications are read, without a promised answer date",
+      "pl": "Kilka edycji w roku; spóźnione zgłoszenia też są czytane, ale bez terminu odpowiedzi"
+    },
+    "check": {
+      "en": "Current standard deal; accepted countries of incorporation; how the later SAFE converts",
+      "pl": "Aktualne warunki standardowej umowy; akceptowane kraje rejestracji; sposób konwersji drugiego SAFE"
+    },
+    "url": "https://www.ycombinator.com/apply",
+    "article": "y-combinator-application"
+  },
+  {
+    "id": "a16z-speedrun",
+    "name": "a16z speedrun",
+    "region": "us",
+    "kind": "accelerator",
+    "stages": [
+      "idea",
+      "mvp"
+    ],
+    "gives": {
+      "en": "Equity investment, partner credits and an in-person residency in San Francisco",
+      "pl": "Inwestycja, kredyty partnerów i stacjonarna rezydencja w San Francisco"
+    },
+    "takes": {
+      "en": "Equity",
+      "pl": "Udziały"
+    },
+    "who": {
+      "en": "Teams with an idea or an early product, in almost any sector",
+      "pl": "Zespoły z pomysłem lub wczesnym produktem, z prawie każdej branży"
+    },
+    "calls": {
+      "en": "Applications are taken all year and assigned to the next batch",
+      "pl": "Zgłoszenia trwają cały rok i trafiają do najbliższej edycji"
+    },
+    "check": {
+      "en": "Equity taken and on what instrument; programme fee; how much time must be spent on site",
+      "pl": "Oddawane udziały i rodzaj instrumentu; opłata za program; ile czasu trzeba być na miejscu"
+    },
+    "url": "https://speedrun.a16z.com/faq",
+    "article": "what-you-give-up"
+  },
+  {
+    "id": "a16z-alpha",
+    "name": "a16z Alpha Fellowship",
+    "region": "us",
+    "kind": "fellowship",
+    "stages": [
+      "idea"
+    ],
+    "gives": {
+      "en": "Equity investment, credits and small-group sessions with partners",
+      "pl": "Inwestycja, kredyty i spotkania z partnerami w małych grupach"
+    },
+    "takes": {
+      "en": "Equity",
+      "pl": "Udziały"
+    },
+    "who": {
+      "en": "Technical students, recent graduates and dropouts, even before a company or an idea",
+      "pl": "Techniczni studenci, świeży absolwenci i osoby, które przerwały studia, także przed założeniem firmy"
+    },
+    "calls": {
+      "en": "Runs in batches; the next one is announced on the page",
+      "pl": "Program działa w edycjach; kolejną ogłasza strona"
+    },
+    "check": {
+      "en": "Equity taken and on what instrument; programme fee; how much time must be spent on site",
+      "pl": "Oddawane udziały i rodzaj instrumentu; opłata za program; ile czasu trzeba być na miejscu"
+    },
+    "url": "https://speedrun.a16z.com/alpha",
+    "article": "us-fellowships"
+  },
+  {
+    "id": "techstars",
+    "name": "Techstars",
+    "region": "us",
+    "kind": "accelerator",
+    "stages": [
+      "mvp",
+      "traction"
+    ],
+    "gives": {
+      "en": "Investment and a mentor-led programme in one of several cities or industries, some in Europe",
+      "pl": "Inwestycja i program z mentorami w wybranym mieście lub branży, także w Europie"
+    },
+    "takes": {
+      "en": "Equity, plus an additional SAFE that converts later",
+      "pl": "Udziały oraz dodatkowy SAFE, który zamienia się na udziały później"
+    },
+    "who": {
+      "en": "Early startups from anywhere, with a company in an approved country",
+      "pl": "Wczesne startupy z całego świata, ze spółką w akceptowanym kraju"
+    },
+    "calls": {
+      "en": "Each programme has its own intake; see the list of accelerators",
+      "pl": "Każdy program ma własny nabór; sprawdź listę akceleratorów"
+    },
+    "check": {
+      "en": "Equity taken and on what instrument; programme fee; how much time must be spent on site",
+      "pl": "Oddawane udziały i rodzaj instrumentu; opłata za program; ile czasu trzeba być na miejscu"
+    },
+    "url": "https://www.techstars.com/accelerators",
+    "article": "what-you-give-up"
+  },
+  {
+    "id": "500-fellowship",
+    "name": "500 Fellowship",
+    "region": "us",
+    "kind": "accelerator",
+    "stages": [
+      "idea",
+      "mvp",
+      "traction"
+    ],
+    "gives": {
+      "en": "A first investment, possible follow-on money and an in-person programme in San Francisco",
+      "pl": "Pierwsza inwestycja, możliwa dopłata później i stacjonarny program w San Francisco"
+    },
+    "takes": {
+      "en": "Equity; the page does not state how much",
+      "pl": "Udziały; strona nie podaje ile"
+    },
+    "who": {
+      "en": "Founders who can take part in person in San Francisco",
+      "pl": "Osoby, które mogą uczestniczyć na miejscu w San Francisco"
+    },
+    "calls": {
+      "en": "Applications are taken all year and assigned to the next batch",
+      "pl": "Zgłoszenia trwają cały rok i trafiają do najbliższej edycji"
+    },
+    "check": {
+      "en": "Equity taken and on what instrument; programme fee; how much time must be spent on site",
+      "pl": "Oddawane udziały i rodzaj instrumentu; opłata za program; ile czasu trzeba być na miejscu"
+    },
+    "url": "https://500.co/founders/flagship"
+  },
+  {
+    "id": "spc-founder-fellowship",
+    "name": "South Park Commons Founder Fellowship",
+    "region": "us",
+    "kind": "fellowship",
+    "stages": [
+      "idea"
+    ],
+    "gives": {
+      "en": "Investment in two parts, the second in your next round, plus a bootcamp; a separate residency carries no money",
+      "pl": "Inwestycja w dwóch częściach, druga w następnej rundzie, oraz bootcamp; osobna rezydencja jest bez pieniędzy"
+    },
+    "takes": {
+      "en": "Equity for the fellowship; the residency takes none",
+      "pl": "Udziały za fellowship; rezydencja nie bierze udziałów"
+    },
+    "who": {
+      "en": "People who want to start a venture-scale company, even before they know which",
+      "pl": "Osoby, które chcą założyć firmę na skalę funduszy VC, nawet jeśli nie wiedzą jeszcze jaką"
+    },
+    "calls": {
+      "en": "Runs in batches; the next one is announced on the page",
+      "pl": "Program działa w edycjach; kolejną ogłasza strona"
+    },
+    "check": {
+      "en": "Equity taken and on what instrument; programme fee; how much time must be spent on site",
+      "pl": "Oddawane udziały i rodzaj instrumentu; opłata za program; ile czasu trzeba być na miejscu"
+    },
+    "url": "https://www.southparkcommons.com/founder-fellowship",
+    "article": "us-fellowships"
+  },
+  {
+    "id": "thiel-fellowship",
+    "name": "Thiel Fellowship",
+    "region": "us",
+    "kind": "fellowship",
+    "stages": [
+      "idea",
+      "mvp",
+      "traction"
+    ],
+    "gives": {
+      "en": "Non-repayable grant paid in parts",
+      "pl": "Bezzwrotny grant wypłacany w częściach"
+    },
+    "takes": {
+      "en": "No equity; you have to leave university",
+      "pl": "Bez udziałów; trzeba zostawić studia"
+    },
+    "who": {
+      "en": "Young people without a degree, from any country; see the age limit on the page",
+      "pl": "Młode osoby bez dyplomu, z dowolnego kraju; limit wieku podaje strona"
+    },
+    "calls": {
+      "en": "Open all year; apply through the page",
+      "pl": "Nabór ciągły; zgłoszenie przez stronę"
+    },
+    "check": {
+      "en": "Age limit; what counts as progress; payment schedule",
+      "pl": "Limit wieku; co program uznaje za postęp; harmonogram wypłat"
+    },
+    "url": "https://thielfellowship.org/faq",
+    "article": "us-fellowships"
+  },
+  {
+    "id": "z-fellows",
+    "name": "Z Fellows",
+    "region": "us",
+    "kind": "fellowship",
+    "stages": [
+      "idea",
+      "mvp"
+    ],
+    "gives": {
+      "en": "A short, mostly online cohort with seasoned founders; an investment is optional",
+      "pl": "Krótka, głównie zdalna grupa z doświadczonymi założycielami; inwestycja jest opcjonalna"
+    },
+    "takes": {
+      "en": "Nothing, or a future share if you take the money",
+      "pl": "Nic albo przyszły udział, jeśli weźmiesz pieniądze"
+    },
+    "who": {
+      "en": "Technical builders of any age, including people with a job",
+      "pl": "Osoby techniczne w każdym wieku, także pracujące na etacie"
+    },
+    "calls": {
+      "en": "Applications are taken all year and assigned to the next batch",
+      "pl": "Zgłoszenia trwają cały rok i trafiają do najbliższej edycji"
+    },
+    "check": {
+      "en": "Terms of the optional investment; days you have to be there in person; time per day",
+      "pl": "Warunki opcjonalnej inwestycji; dni wymagające obecności na miejscu; czas w ciągu dnia"
+    },
+    "url": "https://www.zfellows.com/",
+    "article": "us-fellowships"
+  },
+  {
+    "id": "emergent-ventures",
+    "name": "Emergent Ventures",
+    "region": "us",
+    "kind": "grant",
+    "stages": [
+      "idea",
+      "mvp"
+    ],
+    "gives": {
+      "en": "Non-repayable grant, amount set case by case",
+      "pl": "Bezzwrotny grant, kwota ustalana indywidualnie"
+    },
+    "takes": {
+      "en": "Nothing",
+      "pl": "Nic"
+    },
+    "who": {
+      "en": "People anywhere with a scalable idea; see the minimum age. Applications written by AI are rejected",
+      "pl": "Osoby z całego świata z pomysłem na dużą skalę; minimalny wiek podaje strona. Wnioski napisane przez AI są odrzucane"
+    },
+    "calls": {
+      "en": "Open all year; apply through the page",
+      "pl": "Nabór ciągły; zgłoszenie przez stronę"
+    },
+    "check": {
+      "en": "Minimum age; rules on using AI in the application; tax on the grant in your country",
+      "pl": "Minimalny wiek; zasady użycia AI we wniosku; podatek od grantu w Twoim kraju"
+    },
+    "url": "https://www.mercatus.org/emergent-ventures",
+    "article": "us-fellowships"
+  },
+  {
+    "id": "creative-destruction-lab",
+    "name": "Creative Destruction Lab",
+    "region": "us",
+    "kind": "accelerator",
+    "stages": [
+      "mvp",
+      "traction"
+    ],
+    "gives": {
+      "en": "Mentoring around goals set at each session; no money from the programme",
+      "pl": "Mentoring wokół celów ustalanych na kolejnych sesjach; program nie daje pieniędzy"
+    },
+    "takes": {
+      "en": "No fee and no equity",
+      "pl": "Bez opłat i bez udziałów"
+    },
+    "who": {
+      "en": "Science and technology startups from anywhere; several sites are in Europe",
+      "pl": "Startupy naukowe i technologiczne z całego świata; część oddziałów działa w Europie"
+    },
+    "calls": {
+      "en": "One main intake a year; some streams close earlier",
+      "pl": "Jeden główny nabór w roku; niektóre ścieżki zamykają się wcześniej"
+    },
+    "check": {
+      "en": "Site and stream that fit; required travel; earlier closing of chosen streams",
+      "pl": "Oddział i ścieżka; wymagane podróże; wcześniejsze zamknięcie wybranych ścieżek"
+    },
+    "url": "https://creativedestructionlab.com/apply/"
+  },
+  {
+    "id": "google-cloud-start",
+    "name": "Google for Startups Cloud Program",
+    "region": "us",
+    "kind": "credits",
+    "stages": [
+      "mvp"
+    ],
+    "gives": {
+      "en": "Google Cloud credits in tiers",
+      "pl": "Kredyty Google Cloud w kilku progach"
+    },
+    "takes": {
+      "en": "Nothing",
+      "pl": "Nic"
+    },
+    "who": {
+      "en": "Young companies with a working product and their own website; no agencies or software houses",
+      "pl": "Młode firmy z działającym produktem i własną stroną; bez agencji i software house'ów"
+    },
+    "calls": {
+      "en": "Open all year; apply through the page",
+      "pl": "Nabór ciągły; zgłoszenie przez stronę"
+    },
+    "check": {
+      "en": "Credit tier for a company without investors; expiry of the credits; what the account pays once they run out",
+      "pl": "Próg kredytów dla firmy bez inwestora; termin ważności; ile płaci konto po ich wykorzystaniu"
+    },
+    "url": "https://cloud.google.com/startup",
+    "article": "cloud-credits"
+  },
+  {
+    "id": "aws-activate",
+    "name": "AWS Activate",
+    "region": "us",
+    "kind": "credits",
+    "stages": [
+      "idea",
+      "mvp"
+    ],
+    "gives": {
+      "en": "AWS credits; the tier depends on funding stage",
+      "pl": "Kredyty AWS; próg zależy od etapu finansowania"
+    },
+    "takes": {
+      "en": "Nothing",
+      "pl": "Nic"
+    },
+    "who": {
+      "en": "Young companies before later funding rounds, with an AWS account on a paid plan",
+      "pl": "Młode firmy przed późniejszymi rundami, z kontem AWS na płatnym planie"
+    },
+    "calls": {
+      "en": "Open all year; apply through the page",
+      "pl": "Nabór ciągły; zgłoszenie przez stronę"
+    },
+    "check": {
+      "en": "Credit tier for a company without investors; expiry of the credits; what the account pays once they run out",
+      "pl": "Próg kredytów dla firmy bez inwestora; termin ważności; ile płaci konto po ich wykorzystaniu"
+    },
+    "url": "https://aws.amazon.com/startups/credits",
+    "article": "cloud-credits"
+  },
+  {
+    "id": "microsoft-for-startups",
+    "name": "Microsoft for Startups",
+    "region": "us",
+    "kind": "credits",
+    "stages": [
+      "idea",
+      "mvp",
+      "traction"
+    ],
+    "gives": {
+      "en": "Azure credits that grow after business verification",
+      "pl": "Kredyty Azure, większe po weryfikacji firmy"
+    },
+    "takes": {
+      "en": "Nothing",
+      "pl": "Nic"
+    },
+    "who": {
+      "en": "Startups at any stage",
+      "pl": "Startupy na każdym etapie"
+    },
+    "calls": {
+      "en": "Open all year; apply through the page",
+      "pl": "Nabór ciągły; zgłoszenie przez stronę"
+    },
+    "check": {
+      "en": "Credit tier for a company without investors; expiry of the credits; what the account pays once they run out",
+      "pl": "Próg kredytów dla firmy bez inwestora; termin ważności; ile płaci konto po ich wykorzystaniu"
+    },
+    "url": "https://www.microsoft.com/en-us/startups",
+    "article": "cloud-credits"
+  },
+  {
+    "id": "cloudflare-startups",
+    "name": "Cloudflare for Startups",
+    "region": "us",
+    "kind": "credits",
+    "stages": [
+      "mvp",
+      "traction"
+    ],
+    "gives": {
+      "en": "Credits for Cloudflare's developer platform and network, in tiers",
+      "pl": "Kredyty na platformę i sieć Cloudflare, w kilku progach"
+    },
+    "takes": {
+      "en": "Nothing",
+      "pl": "Nic"
+    },
+    "who": {
+      "en": "Young product companies; higher tiers need funding",
+      "pl": "Młode firmy produktowe; wyższe progi wymagają finansowania"
+    },
+    "calls": {
+      "en": "Open all year; apply through the page",
+      "pl": "Nabór ciągły; zgłoszenie przez stronę"
+    },
+    "check": {
+      "en": "Credit tier for a company without investors; expiry of the credits; what the account pays once they run out",
+      "pl": "Próg kredytów dla firmy bez inwestora; termin ważności; ile płaci konto po ich wykorzystaniu"
+    },
+    "url": "https://www.cloudflare.com/startups/",
+    "article": "cloud-credits"
+  },
+  {
+    "id": "nvidia-inception",
+    "name": "NVIDIA Inception",
+    "region": "us",
+    "kind": "credits",
+    "stages": [
+      "mvp",
+      "traction"
+    ],
+    "gives": {
+      "en": "Training, hardware discounts and partner offers",
+      "pl": "Szkolenia, zniżki na sprzęt i oferty partnerów"
+    },
+    "takes": {
+      "en": "No fee and no equity",
+      "pl": "Bez opłat i bez udziałów"
+    },
+    "who": {
+      "en": "Young registered companies with a working website and a clear use for NVIDIA technology",
+      "pl": "Młode zarejestrowane firmy z działającą stroną i jasnym zastosowaniem technologii NVIDIA"
+    },
+    "calls": {
+      "en": "Open all year; apply through the page",
+      "pl": "Nabór ciągły; zgłoszenie przez stronę"
+    },
+    "check": {
+      "en": "Company age limit; which partner offers include credits; obligations of a member",
+      "pl": "Limit wieku firmy; które oferty partnerów zawierają kredyty; obowiązki członka"
+    },
+    "url": "https://www.nvidia.com/en-us/startups/",
+    "article": "cloud-credits"
+  },
+  {
+    "id": "google-accelerator",
+    "name": "Google for Startups Accelerator",
+    "region": "us",
+    "kind": "accelerator",
+    "stages": [
+      "traction"
+    ],
+    "gives": {
+      "en": "Work with Google experts on technical goals, training and product credits; some cohorts are for Europe",
+      "pl": "Praca z ekspertami Google nad celami technicznymi, szkolenia i kredyty na produkty; część grup jest dla Europy"
+    },
+    "takes": {
+      "en": "No equity",
+      "pl": "Bez udziałów"
+    },
+    "who": {
+      "en": "Growing startups with a product; each cohort sets its own region and theme",
+      "pl": "Rosnące startupy z produktem; każda grupa ma własny region i temat"
+    },
+    "calls": {
+      "en": "Runs in batches; the next one is announced on the page",
+      "pl": "Program działa w edycjach; kolejną ogłasza strona"
+    },
+    "check": {
+      "en": "Region and theme of the cohort; stage required; time expected from the CEO and CTO",
+      "pl": "Region i temat grupy; wymagany etap; czas oczekiwany od CEO i CTO"
+    },
+    "url": "https://startup.google.com/programs/accelerator/"
+  },
+  {
+    "id": "antler-one",
+    "name": "Antler ONE (Europe)",
+    "region": "eu",
+    "kind": "fund",
+    "stages": [
+      "idea",
+      "mvp"
+    ],
+    "gives": {
+      "en": "Several weeks of work with a cohort, then an investment and a possible follow-on",
+      "pl": "Kilka tygodni pracy w grupie, potem inwestycja i możliwa dopłata"
+    },
+    "takes": {
+      "en": "Equity, plus a part that converts in the next round",
+      "pl": "Udziały oraz część zamieniana na udziały w następnej rundzie"
+    },
+    "who": {
+      "en": "Complete teams and people looking for a co-founder",
+      "pl": "Gotowe zespoły i osoby szukające wspólnika"
+    },
+    "calls": {
+      "en": "Applications are taken all year and assigned to the next batch",
+      "pl": "Zgłoszenia trwają cały rok i trafiają do najbliższej edycji"
+    },
+    "check": {
+      "en": "Size of the first cheque; share or instrument expected in return; investor rights such as pro rata, veto and board seat",
+      "pl": "Wysokość pierwszej inwestycji; oczekiwany udział lub instrument; prawa inwestora, np. pro rata, weto i miejsce w radzie"
+    },
+    "url": "https://eu.antler.co/",
+    "article": "what-you-give-up"
+  },
+  {
+    "id": "ef-london",
+    "name": "Entrepreneurs First, London",
+    "region": "eu",
+    "kind": "fund",
+    "stages": [
+      "idea"
+    ],
+    "gives": {
+      "en": "Money to live on during the first part, then an investment; the programme finishes in San Francisco",
+      "pl": "Pieniądze na życie w pierwszej części, potem inwestycja; program kończy się w San Francisco"
+    },
+    "takes": {
+      "en": "Nothing for the first part; equity if it invests",
+      "pl": "Nic za pierwszą część; udziały, jeśli zainwestuje"
+    },
+    "who": {
+      "en": "People without a team or idea who are ready to relocate",
+      "pl": "Osoby bez zespołu i pomysłu, gotowe na przeprowadzkę"
+    },
+    "calls": {
+      "en": "Applications are taken all year and assigned to the next batch",
+      "pl": "Zgłoszenia trwają cały rok i trafiają do najbliższej edycji"
+    },
+    "check": {
+      "en": "Equity for each part of the investment; relocation and visa; what happens if it does not invest",
+      "pl": "Udziały za każdą część inwestycji; przeprowadzka i wiza; co się dzieje, gdy nie zainwestuje"
+    },
+    "url": "https://www.joinef.com/faqs/london/",
+    "article": "what-you-give-up"
+  },
+  {
+    "id": "ef-europe",
+    "name": "Entrepreneurs First, programme for Europe",
+    "region": "eu",
+    "kind": "fellowship",
+    "stages": [
+      "idea"
+    ],
+    "gives": {
+      "en": "A residency in the San Francisco Bay Area for future founders",
+      "pl": "Rezydencja w rejonie San Francisco dla przyszłych założycieli"
+    },
+    "takes": {
+      "en": "The page does not publish investment terms",
+      "pl": "Strona nie podaje warunków inwestycji"
+    },
+    "who": {
+      "en": "Recent graduates based in Europe, no team or idea needed",
+      "pl": "Świeży absolwenci z Europy, bez wymogu zespołu i pomysłu"
+    },
+    "calls": {
+      "en": "Runs in batches; the next one is announced on the page",
+      "pl": "Program działa w edycjach; kolejną ogłasza strona"
+    },
+    "check": {
+      "en": "Graduation year accepted; investment terms, ask in writing; travel and visa",
+      "pl": "Przyjmowany rok ukończenia studiów; warunki inwestycji, zapytaj na piśmie; podróż i wiza"
+    },
+    "url": "https://www.joinef.com/faqs/europe/",
+    "article": "us-fellowships"
+  },
+  {
+    "id": "reaktorx",
+    "name": "ReaktorX",
+    "region": "eu",
+    "kind": "accelerator",
+    "stages": [
+      "idea",
+      "mvp"
+    ],
+    "gives": {
+      "en": "Investment and a programme in the region and in San Francisco",
+      "pl": "Inwestycja i program w regionie oraz w San Francisco"
+    },
+    "takes": {
+      "en": "Equity",
+      "pl": "Udziały"
+    },
+    "who": {
+      "en": "Young first-time founders from Central and Eastern Europe; see the age limit",
+      "pl": "Młode osoby zakładające pierwszą firmę, z Europy Środkowo-Wschodniej; limit wieku podaje strona"
+    },
+    "calls": {
+      "en": "Runs in batches; the next one is announced on the page",
+      "pl": "Program działa w edycjach; kolejną ogłasza strona"
+    },
+    "check": {
+      "en": "Equity taken and on what instrument; programme fee; how much time must be spent on site",
+      "pl": "Oddawane udziały i rodzaj instrumentu; opłata za program; ile czasu trzeba być na miejscu"
+    },
+    "url": "https://reaktorx.com/",
+    "article": "what-you-give-up"
+  },
+  {
+    "id": "seedcamp",
+    "name": "Seedcamp",
+    "region": "eu",
+    "kind": "fund",
+    "stages": [
+      "idea",
+      "mvp",
+      "traction"
+    ],
+    "gives": {
+      "en": "First equity or convertible investment and a founder network",
+      "pl": "Pierwsza inwestycja w udziały lub w formie konwertowanej oraz sieć założycieli"
+    },
+    "takes": {
+      "en": "Equity",
+      "pl": "Udziały"
+    },
+    "who": {
+      "en": "European founders, from an idea to early revenue",
+      "pl": "Założyciele z Europy, od pomysłu do pierwszych przychodów"
+    },
+    "calls": {
+      "en": "No calls: contact the team all year with a short deck",
+      "pl": "Bez naborów: przez cały rok piszesz do zespołu z krótką prezentacją"
+    },
+    "check": {
+      "en": "Size of the first cheque; share or instrument expected in return; investor rights such as pro rata, veto and board seat",
+      "pl": "Wysokość pierwszej inwestycji; oczekiwany udział lub instrument; prawa inwestora, np. pro rata, weto i miejsce w radzie"
+    },
+    "url": "https://seedcamp.com/faqs/"
+  },
+  {
+    "id": "ewor-ideation",
+    "name": "EWOR Ideation Fellowship",
+    "region": "eu",
+    "kind": "fellowship",
+    "stages": [
+      "idea"
+    ],
+    "gives": {
+      "en": "One-to-one mentoring online; an investment is optional",
+      "pl": "Indywidualny mentoring online; inwestycja jest opcjonalna"
+    },
+    "takes": {
+      "en": "Equity only if it invests",
+      "pl": "Udziały tylko wtedy, gdy zainwestuje"
+    },
+    "who": {
+      "en": "People before revenue or even before an idea, from any country",
+      "pl": "Osoby bez przychodów, a nawet bez pomysłu, z dowolnego kraju"
+    },
+    "calls": {
+      "en": "Applications are taken all year and assigned to the next batch",
+      "pl": "Zgłoszenia trwają cały rok i trafiają do najbliższej edycji"
+    },
+    "check": {
+      "en": "Programme fee in equity; instrument and cap of the investment; weekly time",
+      "pl": "Opłata za program w udziałach; instrument i limit wyceny; czas w tygodniu"
+    },
+    "url": "https://www.ewor.com/faq",
+    "article": "what-you-give-up"
+  },
+  {
+    "id": "ewor-traction",
+    "name": "EWOR Traction Fellowship",
+    "region": "eu",
+    "kind": "fellowship",
+    "stages": [
+      "mvp",
+      "traction"
+    ],
+    "gives": {
+      "en": "Investment on joining and mentoring online",
+      "pl": "Inwestycja przy przyjęciu i mentoring online"
+    },
+    "takes": {
+      "en": "Equity",
+      "pl": "Udziały"
+    },
+    "who": {
+      "en": "Startups with first customers, a pilot or a patent",
+      "pl": "Startupy z pierwszymi klientami, pilotażem lub patentem"
+    },
+    "calls": {
+      "en": "Applications are taken all year and assigned to the next batch",
+      "pl": "Zgłoszenia trwają cały rok i trafiają do najbliższej edycji"
+    },
+    "check": {
+      "en": "Size of the first cheque; share or instrument expected in return; investor rights such as pro rata, veto and board seat",
+      "pl": "Wysokość pierwszej inwestycji; oczekiwany udział lub instrument; prawa inwestora, np. pro rata, weto i miejsce w radzie"
+    },
+    "url": "https://www.ewor.com/fellowship",
+    "article": "what-you-give-up"
+  },
+  {
+    "id": "startup-wise-guys",
+    "name": "Startup Wise Guys: Flagship Accelerator",
+    "region": "eu",
+    "kind": "accelerator",
+    "stages": [
+      "mvp",
+      "traction"
+    ],
+    "gives": {
+      "en": "Convertible investment and a mostly online programme with time on site",
+      "pl": "Inwestycja konwertowana i program głównie online, z pobytem na miejscu"
+    },
+    "takes": {
+      "en": "Future equity and a programme cost",
+      "pl": "Przyszłe udziały i koszt programu"
+    },
+    "who": {
+      "en": "B2B startups with a working product and a team",
+      "pl": "Startupy B2B z działającym produktem i zespołem"
+    },
+    "calls": {
+      "en": "Read in the order they arrive",
+      "pl": "Zgłoszenia czytane w kolejności wpływu"
+    },
+    "check": {
+      "en": "Programme cost and whether it is taken from the investment; terms of the convertible; days on site",
+      "pl": "Koszt programu i to, czy potrąca się go z inwestycji; warunki konwersji; dni na miejscu"
+    },
+    "url": "https://startupwiseguys.com/growing/flagship-accelerator/",
+    "article": "accelerator-red-flags"
+  },
+  {
+    "id": "swg-founders-club",
+    "name": "Startup Wise Guys: The Founders Club",
+    "region": "eu",
+    "kind": "incubator",
+    "stages": [
+      "idea"
+    ],
+    "gives": {
+      "en": "Online programme: co-founder, first version, first customers",
+      "pl": "Program online: wspólnik, pierwsza wersja, pierwsi klienci"
+    },
+    "takes": {
+      "en": "A participation fee; no equity",
+      "pl": "Opłata za udział; bez udziałów"
+    },
+    "who": {
+      "en": "Experienced professionals starting a B2B company",
+      "pl": "Doświadczeni specjaliści zakładający firmę B2B"
+    },
+    "calls": {
+      "en": "Runs in batches; the next one is announced on the page",
+      "pl": "Program działa w edycjach; kolejną ogłasza strona"
+    },
+    "check": {
+      "en": "Fee per person or team with VAT; refund rules; what is left after the programme",
+      "pl": "Opłata za osobę lub zespół z VAT; zasady zwrotu; co zostaje po programie"
+    },
+    "url": "https://startupwiseguys.com/all-programs/the-founders-club/"
+  },
+  {
+    "id": "norrsken-evolve",
+    "name": "Norrsken Evolve",
+    "region": "eu",
+    "kind": "accelerator",
+    "stages": [
+      "idea",
+      "mvp"
+    ],
+    "gives": {
+      "en": "Equity investment and an intensive in-person programme",
+      "pl": "Inwestycja w udziały i intensywny program stacjonarny"
+    },
+    "takes": {
+      "en": "Equity",
+      "pl": "Udziały"
+    },
+    "who": {
+      "en": "Startups in Europe working on energy, industry, health, security and other large problems",
+      "pl": "Startupy z Europy: energia, przemysł, zdrowie, bezpieczeństwo i inne duże problemy"
+    },
+    "calls": {
+      "en": "No calls: contact the team all year with a short deck",
+      "pl": "Bez naborów: przez cały rok piszesz do zespołu z krótką prezentacją"
+    },
+    "check": {
+      "en": "Equity taken and on what instrument; programme fee; how much time must be spent on site",
+      "pl": "Oddawane udziały i rodzaj instrumentu; opłata za program; ile czasu trzeba być na miejscu"
+    },
+    "url": "https://www.norrskenevolve.vc/",
+    "article": "what-you-give-up"
+  },
+  {
+    "id": "kima-ventures",
+    "name": "Kima Ventures",
+    "region": "eu",
+    "kind": "fund",
+    "stages": [
+      "idea",
+      "mvp",
+      "traction"
+    ],
+    "gives": {
+      "en": "One small cheque alongside other investors",
+      "pl": "Jedna niewielka inwestycja obok innych inwestorów"
+    },
+    "takes": {
+      "en": "Equity",
+      "pl": "Udziały"
+    },
+    "who": {
+      "en": "Any sector and stage",
+      "pl": "Każda branża i każdy etap"
+    },
+    "calls": {
+      "en": "No calls: contact the team all year with a short deck",
+      "pl": "Bez naborów: przez cały rok piszesz do zespołu z krótką prezentacją"
+    },
+    "check": {
+      "en": "Size of the first cheque; share or instrument expected in return; investor rights such as pro rata, veto and board seat",
+      "pl": "Wysokość pierwszej inwestycji; oczekiwany udział lub instrument; prawa inwestora, np. pro rata, weto i miejsce w radzie"
+    },
+    "url": "https://www.kimaventures.com/",
+    "article": "european-funds-and-angels"
+  },
+  {
+    "id": "angel-invest",
+    "name": "Angel Invest",
+    "region": "eu",
+    "kind": "fund",
+    "stages": [
+      "idea",
+      "mvp"
+    ],
+    "gives": {
+      "en": "A business-angel-sized cheque and coaching",
+      "pl": "Inwestycja wielkości anioła biznesu i coaching"
+    },
+    "takes": {
+      "en": "Equity",
+      "pl": "Udziały"
+    },
+    "who": {
+      "en": "Technology startups at the very beginning",
+      "pl": "Startupy technologiczne na samym początku"
+    },
+    "calls": {
+      "en": "No calls: contact the team all year with a short deck",
+      "pl": "Bez naborów: przez cały rok piszesz do zespołu z krótką prezentacją"
+    },
+    "check": {
+      "en": "Size of the first cheque; share or instrument expected in return; investor rights such as pro rata, veto and board seat",
+      "pl": "Wysokość pierwszej inwestycji; oczekiwany udział lub instrument; prawa inwestora, np. pro rata, weto i miejsce w radzie"
+    },
+    "url": "https://angelinvest.ventures/",
+    "article": "european-funds-and-angels"
+  },
+  {
+    "id": "first-momentum",
+    "name": "First Momentum",
+    "region": "eu",
+    "kind": "fund",
+    "stages": [
+      "idea",
+      "mvp"
+    ],
+    "gives": {
+      "en": "Pre-seed investment as lead or co-investor",
+      "pl": "Inwestycja pre-seed, samodzielna lub obok innych"
+    },
+    "takes": {
+      "en": "Equity",
+      "pl": "Udziały"
+    },
+    "who": {
+      "en": "Deep tech startups in Europe",
+      "pl": "Startupy deep tech w Europie"
+    },
+    "calls": {
+      "en": "No calls: contact the team all year with a short deck",
+      "pl": "Bez naborów: przez cały rok piszesz do zespołu z krótką prezentacją"
+    },
+    "check": {
+      "en": "Size of the first cheque; share or instrument expected in return; investor rights such as pro rata, veto and board seat",
+      "pl": "Wysokość pierwszej inwestycji; oczekiwany udział lub instrument; prawa inwestora, np. pro rata, weto i miejsce w radzie"
+    },
+    "url": "https://www.firstmomentum.vc/",
+    "article": "european-funds-and-angels"
+  },
+  {
+    "id": "credo-ventures",
+    "name": "Credo Ventures",
+    "region": "eu",
+    "kind": "fund",
+    "stages": [
+      "idea",
+      "mvp"
+    ],
+    "gives": {
+      "en": "Equity investment at the earliest stages",
+      "pl": "Inwestycja w udziały na najwcześniejszym etapie"
+    },
+    "takes": {
+      "en": "Equity",
+      "pl": "Udziały"
+    },
+    "who": {
+      "en": "Founders from Central and Eastern Europe, also those living abroad",
+      "pl": "Założyciele z Europy Środkowo-Wschodniej, także mieszkający za granicą"
+    },
+    "calls": {
+      "en": "No calls: contact the team all year with a short deck",
+      "pl": "Bez naborów: przez cały rok piszesz do zespołu z krótką prezentacją"
+    },
+    "check": {
+      "en": "Size of the first cheque; share or instrument expected in return; investor rights such as pro rata, veto and board seat",
+      "pl": "Wysokość pierwszej inwestycji; oczekiwany udział lub instrument; prawa inwestora, np. pro rata, weto i miejsce w radzie"
+    },
+    "url": "https://www.credoventures.com/",
+    "article": "european-funds-and-angels"
+  },
+  {
+    "id": "inovo",
+    "name": "Inovo",
+    "region": "eu",
+    "kind": "fund",
+    "stages": [
+      "mvp",
+      "traction"
+    ],
+    "gives": {
+      "en": "Seed investment; equity, SAFE or a convertible note",
+      "pl": "Inwestycja seed; udziały, SAFE lub pożyczka konwertowana"
+    },
+    "takes": {
+      "en": "Equity",
+      "pl": "Udziały"
+    },
+    "who": {
+      "en": "Startups in Central and Eastern Europe and founders from the region anywhere",
+      "pl": "Startupy z Europy Środkowo-Wschodniej i założyciele z regionu na całym świecie"
+    },
+    "calls": {
+      "en": "No calls: contact the team all year with a short deck",
+      "pl": "Bez naborów: przez cały rok piszesz do zespołu z krótką prezentacją"
+    },
+    "check": {
+      "en": "Size of the first cheque; share or instrument expected in return; investor rights such as pro rata, veto and board seat",
+      "pl": "Wysokość pierwszej inwestycji; oczekiwany udział lub instrument; prawa inwestora, np. pro rata, weto i miejsce w radzie"
+    },
+    "url": "https://inovo.vc/",
+    "article": "european-funds-and-angels"
+  },
+  {
+    "id": "cherry-ventures",
+    "name": "Cherry Ventures",
+    "region": "eu",
+    "kind": "fund",
+    "stages": [
+      "idea",
+      "mvp",
+      "traction"
+    ],
+    "gives": {
+      "en": "Equity investment, mostly at seed",
+      "pl": "Inwestycja w udziały, głównie seed"
+    },
+    "takes": {
+      "en": "Equity",
+      "pl": "Udziały"
+    },
+    "who": {
+      "en": "All of Europe and every sector",
+      "pl": "Cała Europa i każda branża"
+    },
+    "calls": {
+      "en": "No calls: contact the team all year with a short deck",
+      "pl": "Bez naborów: przez cały rok piszesz do zespołu z krótką prezentacją"
+    },
+    "check": {
+      "en": "Size of the first cheque; share or instrument expected in return; investor rights such as pro rata, veto and board seat",
+      "pl": "Wysokość pierwszej inwestycji; oczekiwany udział lub instrument; prawa inwestora, np. pro rata, weto i miejsce w radzie"
+    },
+    "url": "https://www.cherry.vc/about",
+    "article": "european-funds-and-angels"
+  },
+  {
+    "id": "auxxo",
+    "name": "Auxxo Female Catalyst Fund",
+    "region": "eu",
+    "kind": "fund",
+    "stages": [
+      "idea",
+      "mvp"
+    ],
+    "gives": {
+      "en": "Early equity investment",
+      "pl": "Wczesna inwestycja w udziały"
+    },
+    "takes": {
+      "en": "Equity",
+      "pl": "Udziały"
+    },
+    "who": {
+      "en": "Companies based in Europe with a woman among the founders",
+      "pl": "Firmy z Europy z kobietą wśród założycieli"
+    },
+    "calls": {
+      "en": "A form on the page, open all year",
+      "pl": "Formularz na stronie, czynny przez cały rok"
+    },
+    "check": {
+      "en": "Share women founders must hold; cheque size; whether it leads the round",
+      "pl": "Wymagany udział założycielek; wysokość inwestycji; czy fundusz prowadzi rundę"
+    },
+    "url": "https://auxxo.de/get-funded/",
+    "article": "programmes-for-women-founders"
+  },
+  {
+    "id": "esa-bic",
+    "name": "ESA Business Incubation Centres",
+    "region": "eu",
+    "kind": "incubator",
+    "stages": [
+      "idea",
+      "mvp"
+    ],
+    "gives": {
+      "en": "Non-repayable money for product and patents, plus incubation at a local centre",
+      "pl": "Bezzwrotne pieniądze na produkt i ochronę własności oraz inkubacja w lokalnym centrum"
+    },
+    "takes": {
+      "en": "No equity",
+      "pl": "Bez udziałów"
+    },
+    "who": {
+      "en": "Young companies that use space technology or satellite data",
+      "pl": "Młode firmy, które korzystają z technologii kosmicznych lub danych satelitarnych"
+    },
+    "calls": {
+      "en": "Through a centre in your country; each has its own dates",
+      "pl": "Przez centrum w Twoim kraju; każde ma własne terminy"
+    },
+    "check": {
+      "en": "When the company must exist; local rules of the centre; obligation to be on site",
+      "pl": "Kiedy firma musi istnieć; lokalne zasady centrum; obowiązek obecności na miejscu"
+    },
+    "url": "https://commercialisation.esa.int/esa-business-incubation-centres/"
+  },
+  {
+    "id": "cassini-accelerator",
+    "name": "CASSINI Business Accelerator",
+    "region": "eu",
+    "kind": "accelerator",
+    "stages": [
+      "traction"
+    ],
+    "gives": {
+      "en": "Coaching on sales and investment, investor introductions and a voucher after completion",
+      "pl": "Coaching sprzedażowy i inwestycyjny, kontakty z inwestorami oraz voucher po ukończeniu"
+    },
+    "takes": {
+      "en": "No equity",
+      "pl": "Bez udziałów"
+    },
+    "who": {
+      "en": "Space companies in the EU and associated countries with first sales",
+      "pl": "Firmy kosmiczne z Unii i krajów stowarzyszonych z pierwszą sprzedażą"
+    },
+    "calls": {
+      "en": "Two batches a year",
+      "pl": "Dwie edycje w roku"
+    },
+    "check": {
+      "en": "Eligible countries; travel costs; when and for what money is paid",
+      "pl": "Kraje, które mogą aplikować; koszty podróży; kiedy i za co są pieniądze"
+    },
+    "url": "https://www.cassini.eu/accelerator"
+  },
+  {
+    "id": "eudis-accelerator",
+    "name": "EUDIS Business Accelerator",
+    "region": "eu",
+    "kind": "accelerator",
+    "stages": [
+      "mvp",
+      "traction"
+    ],
+    "gives": {
+      "en": "Voucher and a defence industry programme with boot camps",
+      "pl": "Voucher i program dla branży obronnej z bootcampami"
+    },
+    "takes": {
+      "en": "No equity",
+      "pl": "Bez udziałów"
+    },
+    "who": {
+      "en": "Startups with a defence solution in the EU, a Defence Fund associated country or Ukraine, not controlled from elsewhere",
+      "pl": "Startupy z rozwiązaniem dla obronności z Unii, kraju stowarzyszonego z Funduszem Obronnym lub Ukrainy, niekontrolowane z innych państw"
+    },
+    "calls": {
+      "en": "Runs in batches; the next one is announced on the page",
+      "pl": "Program działa w edycjach; kolejną ogłasza strona"
+    },
+    "check": {
+      "en": "Ownership and control rules; use of the voucher; export control in your country",
+      "pl": "Zasady własności i kontroli; na co wolno wydać voucher; kontrola eksportu w Twoim kraju"
+    },
+    "url": "https://eudis-business-accelerator.eu/"
+  },
+  {
+    "id": "nato-diana",
+    "name": "NATO DIANA challenges",
+    "region": "eu",
+    "kind": "accelerator",
+    "stages": [
+      "mvp",
+      "traction"
+    ],
+    "gives": {
+      "en": "Contractual funding, test centres and mentoring",
+      "pl": "Finansowanie na podstawie umowy, ośrodki testowe i mentoring"
+    },
+    "takes": {
+      "en": "The page does not mention equity; check the terms",
+      "pl": "Strona nie mówi o udziałach; sprawdź warunki"
+    },
+    "who": {
+      "en": "Companies registered in NATO countries with dual-use or defence technology",
+      "pl": "Firmy zarejestrowane w państwach NATO z technologią obronną lub podwójnego zastosowania"
+    },
+    "calls": {
+      "en": "Runs in calls announced on the page; between them you can only prepare",
+      "pl": "Nabory ogłaszane są na stronie; między nimi możesz się tylko przygotować"
+    },
+    "check": {
+      "en": "Ownership and control rules; rights to results; export control",
+      "pl": "Zasady własności i kontroli; prawa do wyników; kontrola eksportu"
+    },
+    "url": "https://www.diana.nato.int/en/challenges"
+  },
+  {
+    "id": "hello-tomorrow",
+    "name": "Hello Tomorrow Challenge",
+    "region": "eu",
+    "kind": "accelerator",
+    "stages": [
+      "idea",
+      "mvp",
+      "traction"
+    ],
+    "gives": {
+      "en": "A deep tech competition: introductions and visibility, an investment for the winner",
+      "pl": "Konkurs deep tech: kontakty i rozgłos, inwestycja dla zwycięzcy"
+    },
+    "takes": {
+      "en": "No fee and no equity to apply",
+      "pl": "Zgłoszenie bez opłat i udziałów"
+    },
+    "who": {
+      "en": "Deep tech teams from anywhere",
+      "pl": "Zespoły deep tech z całego świata"
+    },
+    "calls": {
+      "en": "One edition a year",
+      "pl": "Jedna edycja w roku"
+    },
+    "check": {
+      "en": "Terms of the winner's investment; cost of attending the summit; what the jury sees",
+      "pl": "Warunki inwestycji dla zwycięzcy; koszt udziału w szczycie; co widzi jury"
+    },
+    "url": "https://www.hello-tomorrow.org/challenge/hello-tomorrow-challenge"
+  },
+  {
+    "id": "eurostars",
+    "name": "Eurostars",
+    "region": "eu",
+    "kind": "grant",
+    "stages": [
+      "mvp",
+      "traction"
+    ],
+    "gives": {
+      "en": "Non-repayable grant from your national agency for a joint research project",
+      "pl": "Bezzwrotna dotacja z krajowej agencji na wspólny projekt badawczy"
+    },
+    "takes": {
+      "en": "Own contribution to the costs; no equity",
+      "pl": "Wkład własny w koszty; bez udziałów"
+    },
+    "who": {
+      "en": "An innovative SME as leader and a partner in another participating country; civil applications",
+      "pl": "Innowacyjne MŚP jako lider i partner w innym kraju programu; zastosowania cywilne"
+    },
+    "calls": {
+      "en": "International calls repeated through the year; your national agency pays and sets its own rules",
+      "pl": "Międzynarodowe nabory powtarzane w ciągu roku; płaci krajowa agencja według własnych zasad"
+    },
+    "check": {
+      "en": "Whether your country funds this call; national funding rate; who owns the results",
+      "pl": "Czy Twój kraj finansuje ten nabór; krajowy poziom dofinansowania; kto ma prawa do wyników"
+    },
+    "url": "https://www.eurekanetwork.org/programmes-and-calls/eurostars/",
+    "article": "grant-glossary"
+  },
+  {
+    "id": "innoenergy",
+    "name": "InnoEnergy",
+    "region": "eu",
+    "kind": "fund",
+    "stages": [
+      "mvp"
+    ],
+    "gives": {
+      "en": "Investment, customers and industrial partners in energy",
+      "pl": "Inwestycja, klienci i partnerzy przemysłowi w energetyce"
+    },
+    "takes": {
+      "en": "Equity; terms are not on the page",
+      "pl": "Udziały; warunków nie ma na stronie"
+    },
+    "who": {
+      "en": "Clean energy startups with a prototype or proof of concept",
+      "pl": "Startupy z czystą energią, prototypem lub dowodem działania"
+    },
+    "calls": {
+      "en": "No calls: contact the team all year with a short deck",
+      "pl": "Bez naborów: przez cały rok piszesz do zespołu z krótką prezentacją"
+    },
+    "check": {
+      "en": "Size of the first cheque; share or instrument expected in return; investor rights such as pro rata, veto and board seat",
+      "pl": "Wysokość pierwszej inwestycji; oczekiwany udział lub instrument; prawa inwestora, np. pro rata, weto i miejsce w radzie"
+    },
+    "url": "https://innoenergy.com/startups/",
+    "article": "eit"
+  },
+  {
+    "id": "eit-food-poc",
+    "name": "EIT Food open calls",
+    "region": "eu",
+    "kind": "grant",
+    "stages": [
+      "mvp",
+      "traction"
+    ],
+    "gives": {
+      "en": "Support for testing and demonstrating food and biotech products with partners",
+      "pl": "Wsparcie testów i demonstracji produktów spożywczych i biotechnologicznych z partnerami"
+    },
+    "takes": {
+      "en": "Depends on the call; some need an own contribution",
+      "pl": "Zależy od naboru; część wymaga wkładu własnego"
+    },
+    "who": {
+      "en": "Food and agricultural technology startups",
+      "pl": "Startupy technologii żywności i rolnictwa"
+    },
+    "calls": {
+      "en": "Runs in calls announced on the page; between them you can only prepare",
+      "pl": "Nabory ogłaszane są na stronie; między nimi możesz się tylko przygotować"
+    },
+    "check": {
+      "en": "Share of costs covered; earliest date from which costs count; when the money is paid",
+      "pl": "Jaka część kosztów jest pokrywana; od kiedy koszty się liczą; kiedy wypłacane są pieniądze"
+    },
+    "url": "https://www.eitfood.eu/open-calls-overview",
+    "article": "eit"
+  },
+  {
+    "id": "erasmus-entrepreneurs",
+    "name": "Erasmus for Young Entrepreneurs",
+    "region": "eu",
+    "kind": "fellowship",
+    "stages": [
+      "idea",
+      "mvp"
+    ],
+    "gives": {
+      "en": "Money towards a stay with an experienced entrepreneur in another country",
+      "pl": "Dofinansowanie pobytu u doświadczonego przedsiębiorcy w innym kraju"
+    },
+    "takes": {
+      "en": "Nothing",
+      "pl": "Nic"
+    },
+    "who": {
+      "en": "People planning a business or in its first years",
+      "pl": "Osoby planujące firmę lub prowadzące ją od niedawna"
+    },
+    "calls": {
+      "en": "Through a local contact point, all year",
+      "pl": "Przez lokalny punkt kontaktowy, przez cały rok"
+    },
+    "check": {
+      "en": "How recent the business must be; monthly support for the host country; length of stay",
+      "pl": "Jak młoda musi być firma; miesięczne wsparcie dla kraju pobytu; długość wyjazdu"
+    },
+    "url": "https://www.erasmus-entrepreneurs.eu/"
+  },
+  {
+    "id": "eic-pre-accelerator",
+    "name": "EIC Pre-Accelerator",
+    "region": "eu",
+    "kind": "grant",
+    "stages": [
+      "mvp"
+    ],
+    "gives": {
+      "en": "Non-repayable grant and coaching for early deep tech",
+      "pl": "Bezzwrotna dotacja i coaching dla wczesnego deep tech"
+    },
+    "takes": {
+      "en": "Own contribution to the costs; no equity",
+      "pl": "Wkład własny w koszty; bez udziałów"
+    },
+    "who": {
+      "en": "A single SME in a widening country (mostly Central, Eastern and Southern Europe)",
+      "pl": "Pojedyncze MŚP z kraju objętego programem Widening (głównie Europa Środkowa, Wschodnia i Południowa)"
+    },
+    "calls": {
+      "en": "Runs in calls announced on the page; between them you can only prepare",
+      "pl": "Nabory ogłaszane są na stronie; między nimi możesz się tylko przygotować"
+    },
+    "check": {
+      "en": "List of eligible countries; required technology level; minimum and maximum grant",
+      "pl": "Lista krajów; wymagany poziom technologii; minimalna i maksymalna dotacja"
+    },
+    "url": "https://eic.ec.europa.eu/eic-funding-opportunities/eic-pre-accelerator_en",
+    "article": "eic-pre-accelerator"
+  },
+  {
+    "id": "eic-accelerator",
+    "name": "EIC Accelerator",
+    "region": "eu",
+    "kind": "grant",
+    "stages": [
+      "traction"
+    ],
+    "gives": {
+      "en": "Non-repayable grant, equity investment from the EIC Fund, or both, plus coaching",
+      "pl": "Bezzwrotna dotacja, inwestycja Funduszu EIC albo jedno i drugie, oraz coaching"
+    },
+    "takes": {
+      "en": "Own contribution for the grant; equity for the investment part",
+      "pl": "Wkład własny przy dotacji; udziały za część inwestycyjną"
+    },
+    "who": {
+      "en": "SMEs in the EU and associated countries with technology proven outside the laboratory",
+      "pl": "MŚP z Unii i krajów stowarzyszonych z technologią sprawdzoną poza laboratorium"
+    },
+    "calls": {
+      "en": "Short proposal at any time; full proposals at cut-offs announced on the page",
+      "pl": "Krótki wniosek w dowolnym momencie; pełne w terminach ogłaszanych na stronie"
+    },
+    "check": {
+      "en": "Form of support your country may use; required technology level; how often you may resubmit",
+      "pl": "Forma wsparcia dostępna dla Twojego kraju; wymagany poziom technologii; ile razy można złożyć wniosek"
+    },
+    "url": "https://eic.ec.europa.eu/eic-funding-opportunities/eic-accelerator_en",
+    "article": "eic-accelerator"
+  },
+  {
+    "id": "women-techeu",
+    "name": "Women TechEU",
+    "region": "eu",
+    "kind": "grant",
+    "stages": [
+      "mvp"
+    ],
+    "gives": {
+      "en": "Non-repayable grant, mentoring and training",
+      "pl": "Bezzwrotna dotacja, mentoring i szkolenia"
+    },
+    "takes": {
+      "en": "No equity",
+      "pl": "Bez udziałów"
+    },
+    "who": {
+      "en": "Young deep tech companies in the EU and associated countries led by a woman founder",
+      "pl": "Młode firmy deep tech z Unii i krajów stowarzyszonych prowadzone przez założycielkę"
+    },
+    "calls": {
+      "en": "An eligibility check first, then full proposals at several cut-offs",
+      "pl": "Najpierw sprawdzenie kwalifikowalności, potem pełne wnioski w kilku terminach"
+    },
+    "check": {
+      "en": "Company age; share held by women; investment raised so far",
+      "pl": "Wiek firmy; udziały należące do kobiet; suma dotychczasowych inwestycji"
+    },
+    "url": "https://womentecheurope.eu/",
+    "article": "programmes-for-women-founders"
+  },
+  {
+    "id": "rocket-up",
+    "name": "Rocket Up (EIT Community)",
+    "region": "eu",
+    "kind": "accelerator",
+    "stages": [
+      "traction"
+    ],
+    "gives": {
+      "en": "Online sessions on entering another EU market; no money",
+      "pl": "Zajęcia online o wejściu na kolejny rynek w Unii; bez pieniędzy"
+    },
+    "takes": {
+      "en": "Nothing",
+      "pl": "Nic"
+    },
+    "who": {
+      "en": "Women-led startups ready for a new market",
+      "pl": "Startupy prowadzone przez kobiety, gotowe na nowy rynek"
+    },
+    "calls": {
+      "en": "Runs in batches; the next one is announced on the page",
+      "pl": "Program działa w edycjach; kolejną ogłasza strona"
+    },
+    "check": {
+      "en": "Time expected each week; what is paid for besides training; country list",
+      "pl": "Czas w tygodniu; co jest opłacane poza szkoleniem; lista krajów"
+    },
+    "url": "https://www.eit.europa.eu/our-activities/opportunities",
+    "article": "programmes-for-women-founders"
+  },
+  {
+    "id": "ewa",
+    "name": "EWA: Empowering Women in Agrifood (EIT Food)",
+    "region": "eu",
+    "kind": "incubator",
+    "stages": [
+      "idea",
+      "mvp"
+    ],
+    "gives": {
+      "en": "Training, mentoring and prizes in national groups; a separate track for more advanced companies",
+      "pl": "Szkolenia, mentoring i nagrody w grupach krajowych; osobna ścieżka dla dojrzalszych firm"
+    },
+    "takes": {
+      "en": "Nothing",
+      "pl": "Nic"
+    },
+    "who": {
+      "en": "Women starting or growing a food or farming business in the countries of the current edition",
+      "pl": "Kobiety rozwijające firmę w branży żywności lub rolnictwa w krajach bieżącej edycji"
+    },
+    "calls": {
+      "en": "Runs in batches; the next one is announced on the page",
+      "pl": "Program działa w edycjach; kolejną ogłasza strona"
+    },
+    "check": {
+      "en": "Countries of the edition; language; whether the prize is money",
+      "pl": "Kraje edycji; język; czy nagroda jest pieniężna"
+    },
+    "url": "https://www.eitfood.eu/empowering-women-in-agrifood-ewa",
+    "article": "programmes-for-women-founders"
+  },
+  {
+    "id": "nlnet",
+    "name": "NLnet",
+    "region": "eu",
+    "kind": "grant",
+    "stages": [
+      "idea",
+      "mvp"
+    ],
+    "gives": {
+      "en": "Non-repayable grant paid by milestone, from several themed funds",
+      "pl": "Bezzwrotny grant wypłacany za etapy, z kilku funduszy tematycznych"
+    },
+    "takes": {
+      "en": "Results under an open licence",
+      "pl": "Wyniki na wolnej licencji"
+    },
+    "who": {
+      "en": "People and companies building open software, hardware or content; most funds need a European dimension",
+      "pl": "Osoby i firmy tworzące otwarte oprogramowanie, sprzęt lub treści; większość funduszy wymaga związku z Europą"
+    },
+    "calls": {
+      "en": "Calls repeated through the year; the form lists the funds that are open",
+      "pl": "Nabory powtarzane w ciągu roku; formularz pokazuje otwarte fundusze"
+    },
+    "check": {
+      "en": "Fund that fits your theme; accepted licences; current policy on generative AI (it bars AI-written proposals and results)",
+      "pl": "Fundusz pasujący do tematu; dopuszczalne licencje; aktualne zasady dotyczące generatywnej AI (zakaz wniosków i wyników tworzonych przez AI)"
+    },
+    "url": "https://nlnet.nl/propose/",
+    "article": "open-source-grants"
+  },
+  {
+    "id": "sovereign-tech-fund",
+    "name": "Sovereign Tech Fund",
+    "region": "eu",
+    "kind": "grant",
+    "stages": [
+      "traction"
+    ],
+    "gives": {
+      "en": "Paid commissions for development and upkeep of open source",
+      "pl": "Płatne zlecenia na rozwój i utrzymanie open source"
+    },
+    "takes": {
+      "en": "Results under an open licence",
+      "pl": "Wyniki na wolnej licencji"
+    },
+    "who": {
+      "en": "Widely used open components, from anywhere",
+      "pl": "Szeroko używane otwarte komponenty, z całego świata"
+    },
+    "calls": {
+      "en": "Through the application platform",
+      "pl": "Przez platformę do składania wniosków"
+    },
+    "check": {
+      "en": "Minimum size of a commission; what proves wide use; accepted licences",
+      "pl": "Minimalna wartość zlecenia; dowody szerokiego użycia; dopuszczalne licencje"
+    },
+    "url": "https://www.sovereign.tech/programs/fund",
+    "article": "open-source-grants"
+  },
+  {
+    "id": "eit-jumpstarter",
+    "name": "EIT Jumpstarter",
+    "region": "eu",
+    "kind": "incubator",
+    "stages": [
+      "idea"
+    ],
+    "gives": {
+      "en": "Training, mentoring and prizes",
+      "pl": "Szkolenia, mentoring i nagrody"
+    },
+    "takes": {
+      "en": "Nothing",
+      "pl": "Nic"
+    },
+    "who": {
+      "en": "Teams with an idea and at least one citizen of a listed country, mostly in Central, Eastern and Southern Europe",
+      "pl": "Zespoły z pomysłem i co najmniej jednym obywatelem kraju z listy, głównie z Europy Środkowej, Wschodniej i Południowej"
+    },
+    "calls": {
+      "en": "One edition a year",
+      "pl": "Jedna edycja w roku"
+    },
+    "check": {
+      "en": "Citizenship list; whether a company may already exist; categories of the edition",
+      "pl": "Lista obywatelstw; czy firma może już istnieć; kategorie edycji"
+    },
+    "url": "https://eitjumpstarter.eu/",
+    "article": "eit"
+  },
+  {
+    "id": "28digital-co-creation",
+    "name": "28DIGITAL Co-Creation Accelerator",
+    "region": "eu",
+    "kind": "accelerator",
+    "stages": [
+      "mvp"
+    ],
+    "gives": {
+      "en": "Money and support to build a product with an industry partner",
+      "pl": "Pieniądze i wsparcie na produkt budowany z partnerem z przemysłu"
+    },
+    "takes": {
+      "en": "Equity; no own contribution",
+      "pl": "Udziały; bez wkładu własnego"
+    },
+    "who": {
+      "en": "Young small digital companies with a prototype, in the EU and associated countries",
+      "pl": "Młode, małe firmy cyfrowe z prototypem, z Unii i krajów stowarzyszonych"
+    },
+    "calls": {
+      "en": "Proposals taken continuously, assessed at cut-offs",
+      "pl": "Zgłoszenia ciągłe, oceniane w wyznaczonych terminach"
+    },
+    "check": {
+      "en": "Equity taken; whether you need your own partner; when the money is paid",
+      "pl": "Oddawane udziały; czy potrzebny jest własny partner; kiedy wypłacane są pieniądze"
+    },
+    "url": "https://28digital.eu/co-creation-accelerator-2026-2027/",
+    "article": "eit"
+  },
+  {
+    "id": "factoryx",
+    "name": "FactoryX (EIT AI & Robotics)",
+    "region": "eu",
+    "kind": "grant",
+    "stages": [
+      "traction"
+    ],
+    "gives": {
+      "en": "Co-funding of a consortium project that puts AI or robots to work on a real site",
+      "pl": "Współfinansowanie projektu konsorcjum, który wdraża AI lub roboty w prawdziwym zakładzie"
+    },
+    "takes": {
+      "en": "Own contribution to the costs; no equity",
+      "pl": "Wkład własny w koszty; bez udziałów"
+    },
+    "who": {
+      "en": "A young startup with a working product and an industrial partner",
+      "pl": "Młody startup z działającym produktem i partnerem przemysłowym"
+    },
+    "calls": {
+      "en": "Runs in calls announced on the page; between them you can only prepare",
+      "pl": "Nabory ogłaszane są na stronie; między nimi możesz się tylko przygotować"
+    },
+    "check": {
+      "en": "Share of costs covered; earliest date from which costs count; when the money is paid",
+      "pl": "Jaka część kosztów jest pokrywana; od kiedy koszty się liczą; kiedy wypłacane są pieniądze"
+    },
+    "url": "https://www.eit.europa.eu/our-activities/opportunities",
+    "article": "eit"
+  },
+  {
+    "id": "eit-health-validation",
+    "name": "EIT Health innovation calls",
+    "region": "eu",
+    "kind": "grant",
+    "stages": [
+      "traction"
+    ],
+    "gives": {
+      "en": "Funding for clinical studies and market entry of health technology",
+      "pl": "Pieniądze na badania kliniczne i wejście technologii medycznej na rynek"
+    },
+    "takes": {
+      "en": "Own contribution and an agreement to pay back part of later success",
+      "pl": "Wkład własny i umowa o późniejszym udziale w sukcesie"
+    },
+    "who": {
+      "en": "Consortia from different countries led by a company",
+      "pl": "Konsorcja z różnych krajów prowadzone przez firmę"
+    },
+    "calls": {
+      "en": "Runs in calls announced on the page; between them you can only prepare",
+      "pl": "Nabory ogłaszane są na stronie; między nimi możesz się tylko przygotować"
+    },
+    "check": {
+      "en": "Own share of the budget; text of the contribution agreement; required maturity",
+      "pl": "Udział własny w budżecie; treść umowy o wkładzie; wymagana dojrzałość rozwiązania"
+    },
+    "url": "https://eithealth.eu/get-involved/new-call-opportunities/",
+    "article": "eit"
+  },
+  {
+    "id": "eit-health-catapult",
+    "name": "EIT Health Catapult",
+    "region": "eu",
+    "kind": "accelerator",
+    "stages": [
+      "mvp",
+      "traction"
+    ],
+    "gives": {
+      "en": "Training, investor pitches and prizes",
+      "pl": "Szkolenia, prezentacje przed inwestorami i nagrody"
+    },
+    "takes": {
+      "en": "No equity",
+      "pl": "Bez udziałów"
+    },
+    "who": {
+      "en": "Small life science and health tech companies in the EU and associated countries",
+      "pl": "Małe firmy life science i health tech z Unii i krajów stowarzyszonych"
+    },
+    "calls": {
+      "en": "Runs in batches; the next one is announced on the page",
+      "pl": "Program działa w edycjach; kolejną ogłasza strona"
+    },
+    "check": {
+      "en": "Investment limits for applicants; prize per place; travel",
+      "pl": "Limity dotychczasowych inwestycji; nagrody za miejsca; podróże"
+    },
+    "url": "https://eithealth.eu/programmes/catapult/",
+    "article": "eit"
+  },
+  {
+    "id": "eit-urban-mobility",
+    "name": "EIT Urban Mobility: support to startups",
+    "region": "eu",
+    "kind": "fund",
+    "stages": [
+      "mvp",
+      "traction"
+    ],
+    "gives": {
+      "en": "Grants and equity investments, with access to cities",
+      "pl": "Dotacje i inwestycje w udziały oraz dostęp do miast"
+    },
+    "takes": {
+      "en": "Depends on the call: own contribution or equity",
+      "pl": "Zależy od naboru: wkład własny albo udziały"
+    },
+    "who": {
+      "en": "Startups in transport and city mobility",
+      "pl": "Startupy z transportu i mobilności miejskiej"
+    },
+    "calls": {
+      "en": "Runs in calls announced on the page; between them you can only prepare",
+      "pl": "Nabory ogłaszane są na stronie; między nimi możesz się tylko przygotować"
+    },
+    "check": {
+      "en": "Whether the call takes equity; own share; city or partner required",
+      "pl": "Czy nabór bierze udziały; wkład własny; wymóg miasta lub partnera"
+    },
+    "url": "https://www.eiturbanmobility.eu/what-we-offer/support-to-startups/",
+    "article": "eit"
+  },
+  {
+    "id": "eit-culture-creativity",
+    "name": "EIT Culture & Creativity: calls and funding",
+    "region": "eu",
+    "kind": "grant",
+    "stages": [
+      "mvp",
+      "traction"
+    ],
+    "gives": {
+      "en": "Funding, guidance and networks for creative industries",
+      "pl": "Pieniądze, doradztwo i kontakty dla branż kreatywnych"
+    },
+    "takes": {
+      "en": "Depends on the call; some need an own contribution",
+      "pl": "Zależy od naboru; część wymaga wkładu własnego"
+    },
+    "who": {
+      "en": "Companies in fashion, architecture, heritage, audiovisual media and games",
+      "pl": "Firmy z mody, architektury, dziedzictwa, mediów audiowizualnych i gier"
+    },
+    "calls": {
+      "en": "Runs in calls announced on the page; between them you can only prepare",
+      "pl": "Nabory ogłaszane są na stronie; między nimi możesz się tylko przygotować"
+    },
+    "check": {
+      "en": "Share of costs covered; earliest date from which costs count; when the money is paid",
+      "pl": "Jaka część kosztów jest pokrywana; od kiedy koszty się liczą; kiedy wypłacane są pieniądze"
+    },
+    "url": "https://eit-culture-creativity.eu/your-opportunities/calls-funding",
+    "article": "eit"
+  },
+  {
+    "id": "eit-rib-poland",
+    "name": "EIT Regional Innovation Booster",
+    "region": "eu",
+    "kind": "accelerator",
+    "stages": [
+      "traction"
+    ],
+    "gives": {
+      "en": "Mentoring on entering another market; no direct funding",
+      "pl": "Mentoring o wejściu na kolejny rynek; bez bezpośredniego finansowania"
+    },
+    "takes": {
+      "en": "Nothing",
+      "pl": "Nic"
+    },
+    "who": {
+      "en": "SMEs with a finished product in the countries of the EIT Regional Innovation Scheme, Poland among them",
+      "pl": "MŚP z gotowym produktem z krajów Regionalnego Schematu Innowacji EIT, w tym z Polski"
+    },
+    "calls": {
+      "en": "Separate calls for each country",
+      "pl": "Osobne nabory dla każdego kraju"
+    },
+    "check": {
+      "en": "Private investment required; technology level; target markets",
+      "pl": "Wymagane inwestycje prywatne; poziom technologii; rynki docelowe"
+    },
+    "url": "https://eit-ris.eu/",
+    "article": "eit"
+  },
+  {
+    "id": "start-in",
+    "name": "Platforma startowa Start in",
+    "region": "pl",
+    "kind": "incubator",
+    "stages": [
+      "idea"
+    ],
+    "gives": {
+      "en": "Incubation: office, bookkeeping, business model and a first version",
+      "pl": "Inkubacja: biuro, księgowość, model biznesowy i pierwsza wersja"
+    },
+    "takes": {
+      "en": "No money from you; the company has to operate in Eastern Poland",
+      "pl": "Bez Twoich pieniędzy; firma musi działać w Polsce Wschodniej"
+    },
+    "who": {
+      "en": "People with an innovative idea, ready to set up a company in Eastern Poland",
+      "pl": "Osoby z innowacyjnym pomysłem, gotowe założyć firmę w Polsce Wschodniej"
+    },
+    "calls": {
+      "en": "Incubation rounds; ask whether another is planned",
+      "pl": "Rundy inkubacji; zapytaj, czy planowana jest kolejna"
+    },
+    "check": {
+      "en": "How long the company must stay in the region; de minimis aid counted; path to the follow-on grant",
+      "pl": "Jak długo firma musi zostać w regionie; naliczona pomoc de minimis; droga do dalszej dotacji"
+    },
+    "url": "https://startin.pl/",
+    "article": "poland-idea-stage"
+  },
+  {
+    "id": "unicorn-hub",
+    "name": "Platforma startowa Unicorn Hub",
+    "region": "pl",
+    "kind": "incubator",
+    "stages": [
+      "idea"
+    ],
+    "gives": {
+      "en": "Incubation: services, mentoring and help with a first version",
+      "pl": "Inkubacja: usługi, mentoring i pomoc przy pierwszej wersji"
+    },
+    "takes": {
+      "en": "No money from you; the company has to operate in Eastern Poland",
+      "pl": "Bez Twoich pieniędzy; firma musi działać w Polsce Wschodniej"
+    },
+    "who": {
+      "en": "People with an innovative idea, ready to set up a company in Eastern Poland",
+      "pl": "Osoby z innowacyjnym pomysłem, gotowe założyć firmę w Polsce Wschodniej"
+    },
+    "calls": {
+      "en": "Incubation rounds announced on the page",
+      "pl": "Rundy inkubacji ogłaszane na stronie"
+    },
+    "check": {
+      "en": "How long the company must stay in the region; de minimis aid counted; path to the follow-on grant",
+      "pl": "Jak długo firma musi zostać w regionie; naliczona pomoc de minimis; droga do dalszej dotacji"
+    },
+    "url": "https://unicornhub.pl/",
+    "article": "poland-idea-stage"
+  },
+  {
+    "id": "fepw-iia",
+    "name": "Platformy startowe: komponent IIa",
+    "region": "pl",
+    "kind": "grant",
+    "stages": [
+      "mvp"
+    ],
+    "gives": {
+      "en": "Non-repayable grant to develop the business after incubation",
+      "pl": "Bezzwrotna dotacja na rozwój firmy po inkubacji"
+    },
+    "takes": {
+      "en": "Own contribution to the costs; no equity",
+      "pl": "Wkład własny w koszty; bez udziałów"
+    },
+    "who": {
+      "en": "Companies that finished incubation at a Start-up Platform with its recommendation",
+      "pl": "Firmy po inkubacji w platformie startowej, z jej rekomendacją"
+    },
+    "calls": {
+      "en": "Runs in calls announced on the page; between them you can only prepare",
+      "pl": "Nabory ogłaszane są na stronie; między nimi możesz się tylko przygotować"
+    },
+    "check": {
+      "en": "Share of costs covered; earliest date from which costs count; when the money is paid",
+      "pl": "Jaka część kosztów jest pokrywana; od kiedy koszty się liczą; kiedy wypłacane są pieniądze"
+    },
+    "url": "https://polskawschodnia.gov.pl/nabory-fepw/",
+    "article": "poland-idea-stage"
+  },
+  {
+    "id": "startup-booster-poland",
+    "name": "Startup Booster Poland (operators chosen by PARP)",
+    "region": "pl",
+    "kind": "accelerator",
+    "stages": [
+      "mvp",
+      "traction"
+    ],
+    "gives": {
+      "en": "Non-repayable grant and acceleration services from an operator; the link shows one of them",
+      "pl": "Bezzwrotny grant i usługi akceleracyjne u operatora; link prowadzi do jednego z nich"
+    },
+    "takes": {
+      "en": "No equity; counts as de minimis aid",
+      "pl": "Bez udziałów; liczy się jako pomoc de minimis"
+    },
+    "who": {
+      "en": "Young technology companies registered in Poland",
+      "pl": "Młode spółki technologiczne zarejestrowane w Polsce"
+    },
+    "calls": {
+      "en": "Each operator runs its own rounds; PARP publishes the list of operators",
+      "pl": "Każdy operator prowadzi własne rundy; listę operatorów publikuje PARP"
+    },
+    "check": {
+      "en": "Split between money and services; de minimis aid counted; company age",
+      "pl": "Podział na pieniądze i usługi; naliczona pomoc de minimis; wiek spółki"
+    },
+    "url": "https://booster.unicornhub.pl/",
+    "article": "startup-booster-poland"
+  },
+  {
+    "id": "startups-exchange",
+    "name": "Startups Exchange (StartSmart CEE)",
+    "region": "pl",
+    "kind": "accelerator",
+    "stages": [
+      "traction"
+    ],
+    "gives": {
+      "en": "Grant and services for entering a foreign market, with a stay abroad",
+      "pl": "Grant i usługi na wejście na rynek zagraniczny, z pobytem za granicą"
+    },
+    "takes": {
+      "en": "No equity; counts as de minimis aid",
+      "pl": "Bez udziałów; liczy się jako pomoc de minimis"
+    },
+    "who": {
+      "en": "Young micro and small companies registered in Poland",
+      "pl": "Młode mikro i małe firmy zarejestrowane w Polsce"
+    },
+    "calls": {
+      "en": "Separate cohorts for each market",
+      "pl": "Osobne grupy dla każdego rynku"
+    },
+    "check": {
+      "en": "Split between money and services; de minimis aid counted; market of the cohort",
+      "pl": "Podział na pieniądze i usługi; naliczona pomoc de minimis; rynek danej grupy"
+    },
+    "url": "https://startsmartcee.org/startups/the-startups-exchange-program/",
+    "article": "startup-booster-poland"
+  },
+  {
+    "id": "sciezka-smart",
+    "name": "Ścieżka SMART",
+    "region": "pl",
+    "kind": "grant",
+    "stages": [
+      "traction"
+    ],
+    "gives": {
+      "en": "Partial, non-repayable refund of research and roll-out costs",
+      "pl": "Częściowa, bezzwrotna refundacja kosztów badań i wdrożenia"
+    },
+    "takes": {
+      "en": "Own contribution to the costs; no equity",
+      "pl": "Wkład własny w koszty; bez udziałów"
+    },
+    "who": {
+      "en": "SMEs in Poland with a prepared project; each call says which part is open to whom",
+      "pl": "MŚP w Polsce z przygotowanym projektem; każdy nabór określa, co i dla kogo jest otwarte"
+    },
+    "calls": {
+      "en": "Runs in calls announced on the page; between them you can only prepare",
+      "pl": "Nabory ogłaszane są na stronie; między nimi możesz się tylko przygotować"
+    },
+    "check": {
+      "en": "Minimum project size; rate for your region and company size; cost date",
+      "pl": "Minimalna wartość projektu; poziom dofinansowania dla regionu i wielkości firmy; data kosztów"
+    },
+    "url": "https://nowoczesnagospodarka.gov.pl/",
+    "article": "smart-path"
+  },
+  {
+    "id": "dotacja-pup",
+    "name": "Dotacja z urzędu pracy",
+    "region": "pl",
+    "kind": "grant",
+    "stages": [
+      "idea"
+    ],
+    "gives": {
+      "en": "One-off grant for first purchases",
+      "pl": "Jednorazowa dotacja na pierwsze zakupy"
+    },
+    "takes": {
+      "en": "You keep the business running for a set time and give a security",
+      "pl": "Prowadzisz firmę przez ustalony czas i dajesz zabezpieczenie"
+    },
+    "who": {
+      "en": "Mainly people registered as unemployed",
+      "pl": "Głównie osoby zarejestrowane jako bezrobotne"
+    },
+    "calls": {
+      "en": "Each county office runs its own calls",
+      "pl": "Każdy powiatowy urząd ma własne nabory"
+    },
+    "check": {
+      "en": "The office's limit; accepted security; VAT to return",
+      "pl": "Limit urzędu; akceptowane zabezpieczenia; VAT do zwrotu"
+    },
+    "url": "https://zielonalinia.gov.pl/dotacja-na-otwarcie-dzialalnosci-gospodarczej-z-urzedu-pracy/",
+    "article": "employment-office-grant"
+  },
+  {
+    "id": "bgk-samozatrudnienie",
+    "name": "Pożyczka na samozatrudnienie (BGK)",
+    "region": "pl",
+    "kind": "loan",
+    "stages": [
+      "idea"
+    ],
+    "gives": {
+      "en": "Preferential loan to start a business, with free advice",
+      "pl": "Preferencyjna pożyczka na start firmy, z bezpłatnym doradztwem"
+    },
+    "takes": {
+      "en": "Repayment with interest",
+      "pl": "Spłata z odsetkami"
+    },
+    "who": {
+      "en": "People starting a business in Poland; the page lists who qualifies",
+      "pl": "Osoby zakładające firmę w Polsce; strona podaje, kto się kwalifikuje"
+    },
+    "calls": {
+      "en": "Through a financing partner in your region; each opens its own call",
+      "pl": "Przez partnera finansującego w Twoim regionie; każdy otwiera własny nabór"
+    },
+    "check": {
+      "en": "Total cost with interest and fees; security or personal guarantee; when repayment starts",
+      "pl": "Pełny koszt z odsetkami i opłatami; zabezpieczenie lub poręczenie osobiste; moment rozpoczęcia spłaty"
+    },
+    "url": "https://www.bgk.pl/produkty/pozyczka-na-samozatrudnienie/",
+    "article": "poland-idea-stage"
+  },
+  {
+    "id": "founder-institute-warsaw",
+    "name": "Founder Institute (Warsaw chapter)",
+    "region": "pl",
+    "kind": "accelerator",
+    "stages": [
+      "idea",
+      "mvp"
+    ],
+    "gives": {
+      "en": "Structured sessions with homework, mentors and an investor day",
+      "pl": "Zajęcia z zadaniami, mentorzy i dzień dla inwestorów"
+    },
+    "takes": {
+      "en": "A fee and a small future share through a warrant",
+      "pl": "Opłata i niewielki przyszły udział w formie warrantu"
+    },
+    "who": {
+      "en": "People with an idea, including those with a full-time job",
+      "pl": "Osoby z pomysłem, także pracujące na etacie"
+    },
+    "calls": {
+      "en": "Runs in batches; the next one is announced on the page",
+      "pl": "Program działa w edycjach; kolejną ogłasza strona"
+    },
+    "check": {
+      "en": "Fee and refund rules; terms of the equity agreement; weekly hours",
+      "pl": "Opłata i zasady zwrotu; warunki umowy o udziałach; godziny w tygodniu"
+    },
+    "url": "https://fi.co/",
+    "article": "warsaw"
+  },
+  {
+    "id": "rawa-ink",
+    "name": "Rawa.Ink",
+    "region": "pl",
+    "kind": "incubator",
+    "stages": [
+      "idea",
+      "mvp"
+    ],
+    "gives": {
+      "en": "Desks, offices, free training and mentors in Katowice",
+      "pl": "Biurka, biura, bezpłatne szkolenia i mentorzy w Katowicach"
+    },
+    "takes": {
+      "en": "Rent for a desk or office",
+      "pl": "Czynsz za biurko lub biuro"
+    },
+    "who": {
+      "en": "Startups and small companies in Katowice",
+      "pl": "Startupy i małe firmy w Katowicach"
+    },
+    "calls": {
+      "en": "Open all year; apply through the page",
+      "pl": "Nabór ciągły; zgłoszenie przez stronę"
+    },
+    "check": {
+      "en": "Price list; what is free; contract length",
+      "pl": "Cennik; co jest bezpłatne; długość umowy"
+    },
+    "url": "https://rawaink.katowice.eu/",
+    "article": "katowice-and-silesia"
+  },
+  {
+    "id": "smok-ventures",
+    "name": "SMOK Ventures",
+    "region": "pl",
+    "kind": "fund",
+    "stages": [
+      "idea",
+      "mvp"
+    ],
+    "gives": {
+      "en": "Early equity investment",
+      "pl": "Wczesna inwestycja w udziały"
+    },
+    "takes": {
+      "en": "Equity",
+      "pl": "Udziały"
+    },
+    "who": {
+      "en": "Developer tools, AI and other software from Central and Eastern Europe",
+      "pl": "Narzędzia dla programistów, AI i inne oprogramowanie z Europy Środkowo-Wschodniej"
+    },
+    "calls": {
+      "en": "No calls: contact the team all year with a short deck",
+      "pl": "Bez naborów: przez cały rok piszesz do zespołu z krótką prezentacją"
+    },
+    "check": {
+      "en": "Size of the first cheque; share or instrument expected in return; investor rights such as pro rata, veto and board seat",
+      "pl": "Wysokość pierwszej inwestycji; oczekiwany udział lub instrument; prawa inwestora, np. pro rata, weto i miejsce w radzie"
+    },
+    "url": "https://www.smok.vc/",
+    "article": "european-funds-and-angels"
+  },
+  {
+    "id": "cobin-angels",
+    "name": "COBIN Angels",
+    "region": "pl",
+    "kind": "fund",
+    "stages": [
+      "mvp",
+      "traction"
+    ],
+    "gives": {
+      "en": "Investment from private people through a network",
+      "pl": "Inwestycja osób prywatnych przez sieć"
+    },
+    "takes": {
+      "en": "Equity and a success fee for the network",
+      "pl": "Udziały i prowizja dla sieci"
+    },
+    "who": {
+      "en": "Early startups looking for a business angel",
+      "pl": "Wczesne startupy szukające anioła biznesu"
+    },
+    "calls": {
+      "en": "No calls: contact the team all year with a short deck",
+      "pl": "Bez naborów: przez cały rok piszesz do zespołu z krótką prezentacją"
+    },
+    "check": {
+      "en": "Success fee and what triggers it; exclusivity; who signs as investor",
+      "pl": "Prowizja i kiedy się należy; wyłączność; kto podpisuje się jako inwestor"
+    },
+    "url": "https://www.cobinangels.com/for-startups",
+    "article": "european-funds-and-angels"
+  },
+  {
+    "id": "exist-gruendungsstipendium",
+    "name": "EXIST-Gründungsstipendium",
+    "region": "de",
+    "kind": "grant",
+    "stages": [
+      "idea"
+    ],
+    "gives": {
+      "en": "Monthly living grant for each team member, plus money for materials and coaching",
+      "pl": "Miesięczne stypendium na życie dla każdej osoby oraz środki na materiały i coaching"
+    },
+    "takes": {
+      "en": "Nothing",
+      "pl": "Nic"
+    },
+    "who": {
+      "en": "Students, graduates and researchers with a university or institute in Germany, before the company exists",
+      "pl": "Studenci, absolwenci i naukowcy z uczelnią lub instytutem w Niemczech, przed założeniem firmy"
+    },
+    "calls": {
+      "en": "The university applies for you, at any time",
+      "pl": "Wniosek składa uczelnia, w dowolnym momencie"
+    },
+    "check": {
+      "en": "When you may register the company; other income allowed; university's conditions",
+      "pl": "Kiedy wolno zarejestrować firmę; dozwolone inne dochody; warunki uczelni"
+    },
+    "url": "https://exist.de/programm/gruendungsstipendium/",
+    "article": "germany-programmes"
+  },
+  {
+    "id": "htgf",
+    "name": "High-Tech Gründerfonds",
+    "region": "de",
+    "kind": "fund",
+    "stages": [
+      "idea",
+      "mvp"
+    ],
+    "gives": {
+      "en": "Seed investment and follow-on rounds",
+      "pl": "Inwestycja seed i kolejne rundy"
+    },
+    "takes": {
+      "en": "Equity",
+      "pl": "Udziały"
+    },
+    "who": {
+      "en": "Young technology companies, see the age limit on the page",
+      "pl": "Młode firmy technologiczne; limit wieku podaje strona"
+    },
+    "calls": {
+      "en": "No calls: contact the team all year with a short deck",
+      "pl": "Bez naborów: przez cały rok piszesz do zespołu z krótką prezentacją"
+    },
+    "check": {
+      "en": "Size of the first cheque; share or instrument expected in return; investor rights such as pro rata, veto and board seat",
+      "pl": "Wysokość pierwszej inwestycji; oczekiwany udział lub instrument; prawa inwestora, np. pro rata, weto i miejsce w radzie"
+    },
+    "url": "https://www.htgf.de/en/venture-capital-investor-2/",
+    "article": "germany-programmes"
+  },
+  {
+    "id": "invest-bafa",
+    "name": "INVEST (BAFA)",
+    "region": "de",
+    "kind": "relief",
+    "stages": [
+      "mvp",
+      "traction"
+    ],
+    "gives": {
+      "en": "Grant for the private investor who buys shares in your company",
+      "pl": "Dopłata dla prywatnego inwestora, który obejmuje udziały w Twojej firmie"
+    },
+    "takes": {
+      "en": "Equity for that investor",
+      "pl": "Udziały dla tego inwestora"
+    },
+    "who": {
+      "en": "Young innovative companies with a business angel ready to invest",
+      "pl": "Młode innowacyjne firmy z aniołem biznesu gotowym do inwestycji"
+    },
+    "calls": {
+      "en": "Company and investor both apply before signing",
+      "pl": "Firma i inwestor składają wnioski przed podpisaniem umowy"
+    },
+    "check": {
+      "en": "Whether the guideline is still in force; company age and sector; holding period",
+      "pl": "Czy wytyczne nadal obowiązują; wiek i branża firmy; okres utrzymania udziałów"
+    },
+    "url": "https://www.bafa.de/DE/Wirtschaft/Beratung_Finanzierung/Invest/invest_node.html",
+    "article": "germany-programmes"
+  },
+  {
+    "id": "kfw-startgeld",
+    "name": "KfW ERP-Gründerkredit StartGeld",
+    "region": "de",
+    "kind": "loan",
+    "stages": [
+      "mvp",
+      "traction"
+    ],
+    "gives": {
+      "en": "Loan for investment and running costs; the state takes part of the bank's risk",
+      "pl": "Pożyczka na inwestycje i koszty bieżące; państwo przejmuje część ryzyka banku"
+    },
+    "takes": {
+      "en": "Repayment with interest",
+      "pl": "Spłata z odsetkami"
+    },
+    "who": {
+      "en": "People and young small companies in Germany",
+      "pl": "Osoby i młode, małe firmy w Niemczech"
+    },
+    "calls": {
+      "en": "Through an ordinary bank, before you start",
+      "pl": "Przez zwykły bank, przed rozpoczęciem przedsięwzięcia"
+    },
+    "check": {
+      "en": "Total cost with interest and fees; security or personal guarantee; when repayment starts",
+      "pl": "Pełny koszt z odsetkami i opłatami; zabezpieczenie lub poręczenie osobiste; moment rozpoczęcia spłaty"
+    },
+    "url": "https://www.kfw.de/inlandsfoerderung/Unternehmen/Gr%C3%BCnden-Nachfolgen/F%C3%B6rderprodukte/ERP-Gr%C3%BCnderkredit-Startgeld-(067)/",
+    "article": "germany-programmes"
+  },
+  {
+    "id": "gruendungszuschuss",
+    "name": "Gründungszuschuss",
+    "region": "de",
+    "kind": "grant",
+    "stages": [
+      "idea"
+    ],
+    "gives": {
+      "en": "Monthly support for living costs and social insurance",
+      "pl": "Miesięczne wsparcie na życie i ubezpieczenia społeczne"
+    },
+    "takes": {
+      "en": "Nothing",
+      "pl": "Nic"
+    },
+    "who": {
+      "en": "People on German unemployment benefit who start a full-time business",
+      "pl": "Osoby na niemieckim zasiłku dla bezrobotnych, które zakładają firmę na pełny etat"
+    },
+    "calls": {
+      "en": "All year, before you start; the agency decides at its discretion",
+      "pl": "Przez cały rok, przed startem; decyzja urzędu jest uznaniowa"
+    },
+    "check": {
+      "en": "Remaining benefit days needed; expert opinion on the plan; second phase",
+      "pl": "Wymagana liczba pozostałych dni zasiłku; opinia o planie; druga faza"
+    },
+    "url": "https://www.arbeitsagentur.de/arbeitslos-arbeit-finden/arbeitslosengeld/gruendungszuschuss-beantragen",
+    "article": "germany-programmes"
+  },
+  {
+    "id": "gruendungsbonus-berlin",
+    "name": "GründungsBONUS Plus (Berlin)",
+    "region": "de",
+    "kind": "grant",
+    "stages": [
+      "idea",
+      "mvp"
+    ],
+    "gives": {
+      "en": "Non-repayable grant towards start-up costs",
+      "pl": "Bezzwrotna dotacja do kosztów startu"
+    },
+    "takes": {
+      "en": "Own contribution to the costs; no equity",
+      "pl": "Wkład własny w koszty; bez udziałów"
+    },
+    "who": {
+      "en": "Very young innovative companies based in Berlin, majority-owned by the founders",
+      "pl": "Bardzo młode innowacyjne firmy z Berlina, w większości należące do założycieli"
+    },
+    "calls": {
+      "en": "Runs in calls announced on the page; between them you can only prepare",
+      "pl": "Nabory ogłaszane są na stronie; między nimi możesz się tylko przygotować"
+    },
+    "check": {
+      "en": "Share of costs covered; earliest date from which costs count; when the money is paid",
+      "pl": "Jaka część kosztów jest pokrywana; od kiedy koszty się liczą; kiedy wypłacane są pieniądze"
+    },
+    "url": "https://www.ibb-business-team.de/en/gruendungsbonus-plus/",
+    "article": "germany-programmes"
+  },
+  {
+    "id": "gruendungsstipendium-nrw",
+    "name": "Gründungsstipendium NRW",
+    "region": "de",
+    "kind": "fellowship",
+    "stages": [
+      "idea"
+    ],
+    "gives": {
+      "en": "Monthly living grant and coaching",
+      "pl": "Miesięczne stypendium na życie i coaching"
+    },
+    "takes": {
+      "en": "Nothing",
+      "pl": "Nic"
+    },
+    "who": {
+      "en": "Founders with an innovative idea in North Rhine-Westphalia",
+      "pl": "Osoby z innowacyjnym pomysłem w Nadrenii Północnej-Westfalii"
+    },
+    "calls": {
+      "en": "You pitch to a local start-up network, which recommends you",
+      "pl": "Prezentujesz pomysł lokalnej sieci, która wydaje rekomendację"
+    },
+    "check": {
+      "en": "How old the company may be; residence rules; other jobs allowed",
+      "pl": "Jak stara może być firma; miejsce zamieszkania; dozwolona inna praca"
+    },
+    "url": "https://www.gruendungsstipendium.nrw/",
+    "article": "germany-programmes"
+  },
+  {
+    "id": "bourse-french-tech-emergence",
+    "name": "Bourse French Tech Emergence",
+    "region": "fr",
+    "kind": "grant",
+    "stages": [
+      "idea",
+      "mvp"
+    ],
+    "gives": {
+      "en": "Non-repayable grant for testing a deep tech project, paid in two parts",
+      "pl": "Bezzwrotna dotacja na sprawdzenie projektu deep tech, w dwóch częściach"
+    },
+    "takes": {
+      "en": "Own contribution to the costs; no equity",
+      "pl": "Wkład własny w koszty; bez udziałów"
+    },
+    "who": {
+      "en": "Newly registered small companies in France with difficult technology",
+      "pl": "Świeżo zarejestrowane małe firmy we Francji z trudną technologią"
+    },
+    "calls": {
+      "en": "Through Bpifrance, before you spend anything",
+      "pl": "Przez Bpifrance, zanim poniesiesz koszty"
+    },
+    "check": {
+      "en": "Share of costs covered; earliest date from which costs count; when the money is paid",
+      "pl": "Jaka część kosztów jest pokrywana; od kiedy koszty się liczą; kiedy wypłacane są pieniądze"
+    },
+    "url": "https://www.bpifrance.fr/catalogue-offres/bourse-french-tech-emergence",
+    "article": "france-programmes"
+  },
+  {
+    "id": "i-lab",
+    "name": "Concours d'innovation i-Lab",
+    "region": "fr",
+    "kind": "grant",
+    "stages": [
+      "idea",
+      "mvp"
+    ],
+    "gives": {
+      "en": "Non-repayable grant for research and development",
+      "pl": "Bezzwrotna dotacja na badania i rozwój"
+    },
+    "takes": {
+      "en": "No equity; the grant covers only part of the budget",
+      "pl": "Bez udziałów; dotacja pokrywa tylko część budżetu"
+    },
+    "who": {
+      "en": "People creating a technology company in France and very young companies",
+      "pl": "Osoby zakładające firmę technologiczną we Francji i bardzo młode firmy"
+    },
+    "calls": {
+      "en": "One competition a year",
+      "pl": "Jeden konkurs w roku"
+    },
+    "check": {
+      "en": "Share of costs covered; earliest date from which costs count; when the money is paid",
+      "pl": "Jaka część kosztów jest pokrywana; od kiedy koszty się liczą; kiedy wypłacane są pieniądze"
+    },
+    "url": "https://www.bpifrance.fr/nos-appels-a-projets-concours/concours-dinnovation-i-lab",
+    "article": "france-programmes"
+  },
+  {
+    "id": "jei",
+    "name": "Jeune entreprise innovante (JEI)",
+    "region": "fr",
+    "kind": "relief",
+    "stages": [
+      "mvp",
+      "traction"
+    ],
+    "gives": {
+      "en": "Lower social contributions for people in research and other tax relief",
+      "pl": "Niższe składki za osoby pracujące przy badaniach i inne ulgi podatkowe"
+    },
+    "takes": {
+      "en": "Nothing",
+      "pl": "Nic"
+    },
+    "who": {
+      "en": "Young small companies in France that spend a set share of costs on research",
+      "pl": "Młode, małe firmy we Francji, które przeznaczają określoną część kosztów na badania"
+    },
+    "calls": {
+      "en": "A status you check and claim yourself; you may ask the tax office for a ruling",
+      "pl": "Status, który sprawdzasz i stosujesz samodzielnie; możesz poprosić urząd skarbowy o opinię"
+    },
+    "check": {
+      "en": "Conditions the company must keep and for how long; which costs count; order of filing",
+      "pl": "Warunki, które firma musi utrzymać, i na jak długo; które koszty się liczą; kolejność składania dokumentów"
+    },
+    "url": "https://entreprendre.service-public.gouv.fr/vosdroits/F31188",
+    "article": "france-programmes"
+  },
+  {
+    "id": "arce",
+    "name": "Arce",
+    "region": "fr",
+    "kind": "grant",
+    "stages": [
+      "idea"
+    ],
+    "gives": {
+      "en": "Part of your remaining unemployment benefit as capital",
+      "pl": "Część pozostałego zasiłku dla bezrobotnych jako kapitał"
+    },
+    "takes": {
+      "en": "It replaces the monthly benefit",
+      "pl": "Zastępuje miesięczny zasiłek"
+    },
+    "who": {
+      "en": "People with French ARE benefit rights who have been granted Acre",
+      "pl": "Osoby z prawem do francuskiego zasiłku ARE, którym przyznano Acre"
+    },
+    "calls": {
+      "en": "All year, through France Travail",
+      "pl": "Przez cały rok, przez France Travail"
+    },
+    "check": {
+      "en": "Share of rights paid out; deduction for pension; comparison with keeping the monthly benefit",
+      "pl": "Jaka część praw jest wypłacana; potrącenie na emeryturę; porównanie z miesięcznym zasiłkiem"
+    },
+    "url": "https://entreprendre.service-public.gouv.fr/vosdroits/F15252",
+    "article": "france-programmes"
+  },
+  {
+    "id": "station-f",
+    "name": "Station F: in-house programmes",
+    "region": "fr",
+    "kind": "incubator",
+    "stages": [
+      "idea",
+      "mvp"
+    ],
+    "gives": {
+      "en": "A desk, a community and events in Paris",
+      "pl": "Biurko, społeczność i wydarzenia w Paryżu"
+    },
+    "takes": {
+      "en": "A monthly desk fee; one track is free",
+      "pl": "Miesięczna opłata za biurko; jedna ścieżka jest bezpłatna"
+    },
+    "who": {
+      "en": "Early startups; one track is for founders from harder backgrounds",
+      "pl": "Wczesne startupy; jedna ścieżka jest dla osób z trudniejszym startem"
+    },
+    "calls": {
+      "en": "Runs in batches; the next one is announced on the page",
+      "pl": "Program działa w edycjach; kolejną ogłasza strona"
+    },
+    "check": {
+      "en": "Fee per desk; time on site; length of the programme",
+      "pl": "Opłata za biurko; czas na miejscu; długość programu"
+    },
+    "url": "https://stationf.co/programs/in-house",
+    "article": "france-programmes"
+  },
+  {
+    "id": "initiative-france",
+    "name": "Initiative France",
+    "region": "fr",
+    "kind": "loan",
+    "stages": [
+      "idea",
+      "mvp"
+    ],
+    "gives": {
+      "en": "Personal loan without interest or security, and mentoring",
+      "pl": "Pożyczka osobista bez odsetek i zabezpieczeń oraz mentoring"
+    },
+    "takes": {
+      "en": "Repayment without interest",
+      "pl": "Spłata bez odsetek"
+    },
+    "who": {
+      "en": "People starting or taking over a business in France",
+      "pl": "Osoby zakładające lub przejmujące firmę we Francji"
+    },
+    "calls": {
+      "en": "All year, through a local association",
+      "pl": "Przez cały rok, przez lokalne stowarzyszenie"
+    },
+    "check": {
+      "en": "Whether a bank loan is required alongside; repayment period; that you owe it personally",
+      "pl": "Czy potrzebny jest równoległy kredyt bankowy; okres spłaty; osobista odpowiedzialność za dług"
+    },
+    "url": "https://www.initiative-france.fr/",
+    "article": "france-programmes"
+  },
+  {
+    "id": "wbso",
+    "name": "WBSO",
+    "region": "nl",
+    "kind": "relief",
+    "stages": [
+      "idea",
+      "mvp",
+      "traction"
+    ],
+    "gives": {
+      "en": "Tax credit on research and development work, higher for starters",
+      "pl": "Ulga podatkowa na prace badawczo-rozwojowe, wyższa dla początkujących"
+    },
+    "takes": {
+      "en": "Records of hours and results",
+      "pl": "Ewidencja godzin i wyników"
+    },
+    "who": {
+      "en": "Businesses paying tax in the Netherlands that develop new technology",
+      "pl": "Firmy płacące podatki w Holandii, które tworzą nową technologię"
+    },
+    "calls": {
+      "en": "All year, always before the work starts",
+      "pl": "Przez cały rok, zawsze przed rozpoczęciem prac"
+    },
+    "check": {
+      "en": "Which work counts; rate for starters; period the application covers",
+      "pl": "Które prace się liczą; stawka dla początkujących; okres objęty wnioskiem"
+    },
+    "url": "https://english.rvo.nl/subsidies-financing/wbso",
+    "article": "netherlands-programmes"
+  },
+  {
+    "id": "vff",
+    "name": "Vroegefasefinanciering (VFF)",
+    "region": "nl",
+    "kind": "loan",
+    "stages": [
+      "mvp"
+    ],
+    "gives": {
+      "en": "Loan to test whether the technology and market work",
+      "pl": "Pożyczka na sprawdzenie, czy technologia i rynek mają sens"
+    },
+    "takes": {
+      "en": "Repayment with interest",
+      "pl": "Spłata z odsetkami"
+    },
+    "who": {
+      "en": "Innovative young companies, established small and medium companies and academic starters in the Netherlands; conditions differ per group",
+      "pl": "Innowacyjne młode firmy, działające małe i średnie firmy oraz startujący z uczelni w Holandii; warunki różnią się dla każdej grupy"
+    },
+    "calls": {
+      "en": "National or regional desk; it closes once the yearly budget is used",
+      "pl": "Okienko krajowe lub regionalne; zamyka się po wyczerpaniu rocznego budżetu"
+    },
+    "check": {
+      "en": "Total cost with interest and fees; security or personal guarantee; when repayment starts",
+      "pl": "Pełny koszt z odsetkami i opłatami; zabezpieczenie lub poręczenie osobiste; moment rozpoczęcia spłaty"
+    },
+    "url": "https://www.rvo.nl/subsidies-financiering/vroegefasefinanciering",
+    "article": "netherlands-programmes"
+  },
+  {
+    "id": "uniiq",
+    "name": "UNIIQ",
+    "region": "nl",
+    "kind": "fund",
+    "stages": [
+      "mvp"
+    ],
+    "gives": {
+      "en": "Early convertible loan and guidance",
+      "pl": "Wczesna pożyczka konwertowana i doradztwo"
+    },
+    "takes": {
+      "en": "Interest or future equity",
+      "pl": "Odsetki albo przyszłe udziały"
+    },
+    "who": {
+      "en": "Innovative companies in South Holland",
+      "pl": "Innowacyjne firmy w Holandii Południowej"
+    },
+    "calls": {
+      "en": "No calls: contact the team all year with a short deck",
+      "pl": "Bez naborów: przez cały rok piszesz do zespołu z krótką prezentacją"
+    },
+    "check": {
+      "en": "Conversion terms; interest; what happens without a next round",
+      "pl": "Warunki konwersji; odsetki; co się dzieje bez kolejnej rundy"
+    },
+    "url": "https://www.uniiq.nl/en/",
+    "article": "netherlands-programmes"
+  },
+  {
+    "id": "yes-delft-validation",
+    "name": "YES!Delft Validation Program",
+    "region": "nl",
+    "kind": "incubator",
+    "stages": [
+      "idea"
+    ],
+    "gives": {
+      "en": "A programme for testing the customer and the market",
+      "pl": "Program sprawdzania klienta i rynku"
+    },
+    "takes": {
+      "en": "A participation fee; no equity",
+      "pl": "Opłata za udział; bez udziałów"
+    },
+    "who": {
+      "en": "Technology teams, hardware or digital",
+      "pl": "Zespoły technologiczne, sprzęt lub oprogramowanie"
+    },
+    "calls": {
+      "en": "Applications are taken all year and assigned to the next batch",
+      "pl": "Zgłoszenia trwają cały rok i trafiają do najbliższej edycji"
+    },
+    "check": {
+      "en": "Fee with VAT; days on site; minimum team size",
+      "pl": "Opłata z VAT; dni na miejscu; minimalny zespół"
+    },
+    "url": "https://yesdelft.com/incubator-programs/validation-program/",
+    "article": "netherlands-programmes"
+  },
+  {
+    "id": "yes-delft-accelerator",
+    "name": "YES!Delft Accelerator",
+    "region": "nl",
+    "kind": "accelerator",
+    "stages": [
+      "mvp",
+      "traction"
+    ],
+    "gives": {
+      "en": "A programme with mentors and long-term support",
+      "pl": "Program z mentorami i długim wsparciem"
+    },
+    "takes": {
+      "en": "A participation fee and a success fee on strong growth; no equity",
+      "pl": "Opłata za udział i opłata od sukcesu przy silnym wzroście; bez udziałów"
+    },
+    "who": {
+      "en": "Hardware and digital startups with a committed team",
+      "pl": "Startupy sprzętowe i cyfrowe z zaangażowanym zespołem"
+    },
+    "calls": {
+      "en": "Runs in batches; the next one is announced on the page",
+      "pl": "Program działa w edycjach; kolejną ogłasza strona"
+    },
+    "check": {
+      "en": "Participation fee; trigger and size of the success fee; days on site",
+      "pl": "Opłata za udział; próg i wysokość opłaty od sukcesu; dni na miejscu"
+    },
+    "url": "https://yesdelft.com/incubator-programs/accelerator-program/",
+    "article": "netherlands-programmes"
+  },
+  {
+    "id": "qredits",
+    "name": "Qredits Microkrediet",
+    "region": "nl",
+    "kind": "loan",
+    "stages": [
+      "idea",
+      "mvp",
+      "traction"
+    ],
+    "gives": {
+      "en": "Small business loan and coaching",
+      "pl": "Mała pożyczka dla firmy i coaching"
+    },
+    "takes": {
+      "en": "Repayment with interest",
+      "pl": "Spłata z odsetkami"
+    },
+    "who": {
+      "en": "New and existing small businesses in the Netherlands",
+      "pl": "Nowe i działające małe firmy w Holandii"
+    },
+    "calls": {
+      "en": "Open all year; apply through the page",
+      "pl": "Nabór ciągły; zgłoszenie przez stronę"
+    },
+    "check": {
+      "en": "Total cost with interest and fees; security or personal guarantee; when repayment starts",
+      "pl": "Pełny koszt z odsetkami i opłatami; zabezpieczenie lub poręczenie osobiste; moment rozpoczęcia spłaty"
+    },
+    "url": "https://www.qredits.nl/zakelijk-krediet/microkrediet",
+    "article": "netherlands-programmes"
+  },
+  {
+    "id": "eis-development-grant",
+    "name": "EIS Development Grant",
+    "region": "ee",
+    "kind": "grant",
+    "stages": [
+      "mvp",
+      "traction"
+    ],
+    "gives": {
+      "en": "Non-repayable grant for services and staff in product development",
+      "pl": "Bezzwrotna dotacja na usługi i pracowników przy rozwoju produktu"
+    },
+    "takes": {
+      "en": "Own contribution to the costs; no equity",
+      "pl": "Wkład własny w koszty; bez udziałów"
+    },
+    "who": {
+      "en": "SMEs registered in Estonia with an innovative project",
+      "pl": "MŚP zarejestrowane w Estonii z innowacyjnym projektem"
+    },
+    "calls": {
+      "en": "Open all year; apply through the page",
+      "pl": "Nabór ciągły; zgłoszenie przez stronę"
+    },
+    "check": {
+      "en": "Share of costs covered; earliest date from which costs count; when the money is paid",
+      "pl": "Jaka część kosztów jest pokrywana; od kiedy koszty się liczą; kiedy wypłacane są pieniądze"
+    },
+    "url": "https://eis.ee/en/services/development-grant/",
+    "article": "estonia-and-baltics-programmes"
+  },
+  {
+    "id": "eis-startup-grant",
+    "name": "EIS Start-up Grant",
+    "region": "ee",
+    "kind": "grant",
+    "stages": [
+      "idea",
+      "mvp"
+    ],
+    "gives": {
+      "en": "Small non-repayable grant for a new company",
+      "pl": "Mała bezzwrotna dotacja dla nowej firmy"
+    },
+    "takes": {
+      "en": "Own contribution to the costs; no equity",
+      "pl": "Wkład własny w koszty; bez udziałów"
+    },
+    "who": {
+      "en": "Very young Estonian companies with little revenue",
+      "pl": "Bardzo młode firmy z Estonii z małym przychodem"
+    },
+    "calls": {
+      "en": "Application rounds; a consultation at a county centre comes first",
+      "pl": "Rundy naboru; najpierw konsultacja w powiatowym centrum"
+    },
+    "check": {
+      "en": "Share of costs covered; earliest date from which costs count; when the money is paid",
+      "pl": "Jaka część kosztów jest pokrywana; od kiedy koszty się liczą; kiedy wypłacane są pieniądze"
+    },
+    "url": "https://eis.ee/en/services/start-up-grant/",
+    "article": "estonia-and-baltics-programmes"
+  },
+  {
+    "id": "estonia-startup-visa",
+    "name": "Startup Visa Estonia",
+    "region": "ee",
+    "kind": "visa",
+    "stages": [
+      "mvp"
+    ],
+    "gives": {
+      "en": "The right to stay and build a startup in Estonia",
+      "pl": "Prawo pobytu i budowania startupu w Estonii"
+    },
+    "takes": {
+      "en": "A visa fee",
+      "pl": "Opłata za wizę"
+    },
+    "who": {
+      "en": "Founders from outside the EU with a first version and first traction",
+      "pl": "Założyciele spoza Unii z pierwszą wersją i pierwszymi wynikami"
+    },
+    "calls": {
+      "en": "All year; a committee assesses the startup first",
+      "pl": "Przez cały rok; najpierw startup ocenia komisja"
+    },
+    "check": {
+      "en": "Criteria of the committee; fee and length of stay; rules for family and team",
+      "pl": "Kryteria komisji; opłata i długość pobytu; zasady dla rodziny i zespołu"
+    },
+    "url": "https://startupestonia.ee/startup-visa/",
+    "article": "estonia-and-baltics-programmes"
+  },
+  {
+    "id": "tehnopol",
+    "name": "Tehnopol Accelerator",
+    "region": "ee",
+    "kind": "accelerator",
+    "stages": [
+      "idea",
+      "mvp"
+    ],
+    "gives": {
+      "en": "Programmes for startups, deep tech, AI and space in Tallinn",
+      "pl": "Programy dla startupów, deep tech, AI i kosmosu w Tallinnie"
+    },
+    "takes": {
+      "en": "Depends on the programme",
+      "pl": "Zależy od programu"
+    },
+    "who": {
+      "en": "Technology startups working in Estonia",
+      "pl": "Startupy technologiczne działające w Estonii"
+    },
+    "calls": {
+      "en": "Runs in calls announced on the page; between them you can only prepare",
+      "pl": "Nabory ogłaszane są na stronie; między nimi możesz się tylko przygotować"
+    },
+    "check": {
+      "en": "Equity taken and on what instrument; programme fee; how much time must be spent on site",
+      "pl": "Oddawane udziały i rodzaj instrumentu; opłata za program; ile czasu trzeba być na miejscu"
+    },
+    "url": "https://www.tehnopol.ee/en/",
+    "article": "estonia-and-baltics-programmes"
+  },
+  {
+    "id": "seis",
+    "name": "SEIS",
+    "region": "uk",
+    "kind": "relief",
+    "stages": [
+      "idea",
+      "mvp"
+    ],
+    "gives": {
+      "en": "Income tax relief for people who buy new shares in your company",
+      "pl": "Ulga podatkowa dla osób, które obejmują nowe udziały w Twojej firmie"
+    },
+    "takes": {
+      "en": "Equity for the investors",
+      "pl": "Udziały dla inwestorów"
+    },
+    "who": {
+      "en": "Very young small companies trading in the UK",
+      "pl": "Bardzo młode, małe firmy działające w Wielkiej Brytanii"
+    },
+    "calls": {
+      "en": "All year; ask HMRC for advance assurance before the round",
+      "pl": "Przez cały rok; przed rundą poproś HMRC o wstępne potwierdzenie"
+    },
+    "check": {
+      "en": "Company limit and age; other aid that counts towards it; issue SEIS shares before EIS",
+      "pl": "Limit i wiek firmy; inna pomoc wliczana do limitu; udziały SEIS przed EIS"
+    },
+    "url": "https://www.gov.uk/guidance/venture-capital-schemes-apply-to-use-the-seed-enterprise-investment-scheme",
+    "article": "uk-programmes"
+  },
+  {
+    "id": "uk-eis",
+    "name": "Enterprise Investment Scheme (EIS)",
+    "region": "uk",
+    "kind": "relief",
+    "stages": [
+      "traction"
+    ],
+    "gives": {
+      "en": "Income tax relief for people who buy new shares in your company, for larger rounds",
+      "pl": "Ulga podatkowa dla osób, które obejmują nowe udziały, przy większych rundach"
+    },
+    "takes": {
+      "en": "Equity for the investors",
+      "pl": "Udziały dla inwestorów"
+    },
+    "who": {
+      "en": "Growing companies with a permanent establishment in the UK",
+      "pl": "Rosnące firmy ze stałym zakładem w Wielkiej Brytanii"
+    },
+    "calls": {
+      "en": "All year; ask HMRC for advance assurance before the round",
+      "pl": "Przez cały rok; przed rundą poproś HMRC o wstępne potwierdzenie"
+    },
+    "check": {
+      "en": "Yearly and lifetime limits; time since first sale; rules investors must keep",
+      "pl": "Limity roczne i łączne; czas od pierwszej sprzedaży; zasady dla inwestorów"
+    },
+    "url": "https://www.gov.uk/guidance/venture-capital-schemes-apply-for-the-enterprise-investment-scheme",
+    "article": "uk-programmes"
+  },
+  {
+    "id": "start-up-loan",
+    "name": "Start Up Loan",
+    "region": "uk",
+    "kind": "loan",
+    "stages": [
+      "idea",
+      "mvp"
+    ],
+    "gives": {
+      "en": "Unsecured personal loan and free mentoring",
+      "pl": "Pożyczka osobista bez zabezpieczenia i bezpłatny mentoring"
+    },
+    "takes": {
+      "en": "Repayment with interest; you owe it personally",
+      "pl": "Spłata z odsetkami; odpowiadasz za nią osobiście"
+    },
+    "who": {
+      "en": "Adults living in the UK who start or have recently started a business",
+      "pl": "Dorosłe osoby mieszkające w Wielkiej Brytanii, które zakładają lub niedawno założyły firmę"
+    },
+    "calls": {
+      "en": "Open all year; apply through the page",
+      "pl": "Nabór ciągły; zgłoszenie przez stronę"
+    },
+    "check": {
+      "en": "Total cost with interest and fees; security or personal guarantee; when repayment starts",
+      "pl": "Pełny koszt z odsetkami i opłatami; zabezpieczenie lub poręczenie osobiste; moment rozpoczęcia spłaty"
+    },
+    "url": "https://www.gov.uk/apply-start-up-loan",
+    "article": "uk-programmes"
+  },
+  {
+    "id": "innovate-uk",
+    "name": "Innovate UK competitions",
+    "region": "uk",
+    "kind": "grant",
+    "stages": [
+      "mvp",
+      "traction"
+    ],
+    "gives": {
+      "en": "Non-repayable grants for research and innovation projects",
+      "pl": "Bezzwrotne dotacje na projekty badawcze i innowacyjne"
+    },
+    "takes": {
+      "en": "Usually an own contribution; no equity",
+      "pl": "Zwykle wkład własny; bez udziałów"
+    },
+    "who": {
+      "en": "Usually companies registered in the UK, alone or with partners",
+      "pl": "Zwykle firmy zarejestrowane w Wielkiej Brytanii, same lub z partnerami"
+    },
+    "calls": {
+      "en": "Separate competitions, each with its own rules",
+      "pl": "Osobne konkursy, każdy z własnymi zasadami"
+    },
+    "check": {
+      "en": "Share of costs covered; earliest date from which costs count; when the money is paid",
+      "pl": "Jaka część kosztów jest pokrywana; od kiedy koszty się liczą; kiedy wypłacane są pieniądze"
+    },
+    "url": "https://apply-for-innovation-funding.service.gov.uk/competition/search",
+    "article": "uk-programmes"
+  },
+  {
+    "id": "uk-rd-relief",
+    "name": "R&D tax relief",
+    "region": "uk",
+    "kind": "relief",
+    "stages": [
+      "mvp",
+      "traction"
+    ],
+    "gives": {
+      "en": "Tax credit on research costs, more generous for some loss-making small companies",
+      "pl": "Ulga podatkowa na koszty badań, korzystniejsza dla części małych firm ze stratą"
+    },
+    "takes": {
+      "en": "Nothing",
+      "pl": "Nic"
+    },
+    "who": {
+      "en": "Companies that pay corporation tax in the UK",
+      "pl": "Firmy płacące podatek dochodowy w Wielkiej Brytanii"
+    },
+    "calls": {
+      "en": "With the company tax return; new claimants notify HMRC beforehand",
+      "pl": "Razem z zeznaniem podatkowym; nowe firmy wcześniej powiadamiają HMRC"
+    },
+    "check": {
+      "en": "Deadline for the advance notice; limits on work done abroad; which scheme applies",
+      "pl": "Termin wcześniejszego powiadomienia; limity prac za granicą; właściwy wariant ulgi"
+    },
+    "url": "https://www.gov.uk/guidance/research-and-development-rd-tax-relief-the-merged-scheme-and-enhanced-rd-intensive-support",
+    "article": "uk-programmes"
+  },
+  {
+    "id": "techstart-ventures",
+    "name": "Techstart Ventures",
+    "region": "uk",
+    "kind": "fund",
+    "stages": [
+      "idea",
+      "mvp"
+    ],
+    "gives": {
+      "en": "First equity investment with money kept for later rounds",
+      "pl": "Pierwsza inwestycja z rezerwą na kolejne rundy"
+    },
+    "takes": {
+      "en": "Equity",
+      "pl": "Udziały"
+    },
+    "who": {
+      "en": "Startups in Scotland and Northern Ireland",
+      "pl": "Startupy ze Szkocji i Irlandii Północnej"
+    },
+    "calls": {
+      "en": "No calls: contact the team all year with a short deck",
+      "pl": "Bez naborów: przez cały rok piszesz do zespołu z krótką prezentacją"
+    },
+    "check": {
+      "en": "Size of the first cheque; share or instrument expected in return; investor rights such as pro rata, veto and board seat",
+      "pl": "Wysokość pierwszej inwestycji; oczekiwany udział lub instrument; prawa inwestora, np. pro rata, weto i miejsce w radzie"
+    },
+    "url": "https://www.techstart.vc/",
+    "article": "uk-programmes"
+  },
+  {
+    "id": "liaa-pre-incubation",
+    "name": "LIAA Pre-incubation",
+    "region": "other",
+    "country": {
+      "en": "Latvia",
+      "pl": "Łotwa"
+    },
+    "kind": "incubator",
+    "stages": [
+      "idea"
+    ],
+    "gives": {
+      "en": "Free advice and training, no cash",
+      "pl": "Bezpłatne doradztwo i szkolenia, bez gotówki"
+    },
+    "takes": {
+      "en": "Nothing",
+      "pl": "Nic"
+    },
+    "who": {
+      "en": "People and very young companies in Latvia",
+      "pl": "Osoby i bardzo młode firmy na Łotwie"
+    },
+    "calls": {
+      "en": "All year while the budget lasts",
+      "pl": "Przez cały rok, dopóki jest budżet"
+    },
+    "check": {
+      "en": "Whether funds are left; company age; route to full incubation",
+      "pl": "Czy zostały środki; wiek firmy; droga do pełnej inkubacji"
+    },
+    "url": "https://liaa.business.gov.lv/en/support-opportunities/business-pre-incubation-aid",
+    "article": "estonia-and-baltics-programmes"
+  },
+  {
+    "id": "liaa-incubation",
+    "name": "LIAA Incubation",
+    "region": "other",
+    "country": {
+      "en": "Latvia",
+      "pl": "Łotwa"
+    },
+    "kind": "incubator",
+    "stages": [
+      "mvp"
+    ],
+    "gives": {
+      "en": "Non-repayable grant towards services, equipment and materials, with advice",
+      "pl": "Bezzwrotna dotacja do usług, sprzętu i materiałów oraz doradztwo"
+    },
+    "takes": {
+      "en": "Own contribution to the costs; no equity",
+      "pl": "Wkład własny w koszty; bez udziałów"
+    },
+    "who": {
+      "en": "Young companies registered in Latvia with an innovative or export product",
+      "pl": "Młode firmy zarejestrowane na Łotwie z produktem innowacyjnym lub eksportowym"
+    },
+    "calls": {
+      "en": "Runs in calls announced on the page; between them you can only prepare",
+      "pl": "Nabory ogłaszane są na stronie; między nimi możesz się tylko przygotować"
+    },
+    "check": {
+      "en": "Share of costs covered; earliest date from which costs count; when the money is paid",
+      "pl": "Jaka część kosztów jest pokrywana; od kiedy koszty się liczą; kiedy wypłacane są pieniądze"
+    },
+    "url": "https://liaa.business.gov.lv/en/support-opportunities/business-incubation-aid",
+    "article": "estonia-and-baltics-programmes"
+  },
+  {
+    "id": "latvia-startup-visa",
+    "name": "Startup Visa Latvia",
+    "region": "other",
+    "country": {
+      "en": "Latvia",
+      "pl": "Łotwa"
+    },
+    "kind": "visa",
+    "stages": [
+      "idea",
+      "mvp"
+    ],
+    "gives": {
+      "en": "A temporary residence permit for founders and their families",
+      "pl": "Zezwolenie na pobyt czasowy dla założycieli i rodzin"
+    },
+    "takes": {
+      "en": "No charge is stated on the page; ask about state fees",
+      "pl": "Strona nie podaje opłat; zapytaj o opłaty urzędowe"
+    },
+    "who": {
+      "en": "Founders from outside the EU with an innovative, scalable idea",
+      "pl": "Założyciele spoza Unii z innowacyjnym, skalowalnym pomysłem"
+    },
+    "calls": {
+      "en": "All year; the idea is assessed first",
+      "pl": "Przez cały rok; najpierw oceniany jest pomysł"
+    },
+    "check": {
+      "en": "Criteria of the committee; fee and length of stay; rules for family and team",
+      "pl": "Kryteria komisji; opłata i długość pobytu; zasady dla rodziny i zespołu"
+    },
+    "url": "https://startuplatvia.eu/startup-visa",
+    "article": "estonia-and-baltics-programmes"
+  },
+  {
+    "id": "lithuania-startup-visa",
+    "name": "Startup Visa Lithuania",
+    "region": "other",
+    "country": {
+      "en": "Lithuania",
+      "pl": "Litwa"
+    },
+    "kind": "visa",
+    "stages": [
+      "idea",
+      "mvp"
+    ],
+    "gives": {
+      "en": "A temporary residence permit that can be extended",
+      "pl": "Zezwolenie na pobyt czasowy z możliwością przedłużenia"
+    },
+    "takes": {
+      "en": "The assessment of the startup is free",
+      "pl": "Ocena startupu jest bezpłatna"
+    },
+    "who": {
+      "en": "Founders from outside the EU with an innovative idea",
+      "pl": "Założyciele spoza Unii z innowacyjnym pomysłem"
+    },
+    "calls": {
+      "en": "All year; a panel assesses the startup first",
+      "pl": "Przez cały rok; najpierw startup ocenia komisja"
+    },
+    "check": {
+      "en": "Criteria of the committee; fee and length of stay; rules for family and team",
+      "pl": "Kryteria komisji; opłata i długość pobytu; zasady dla rodziny i zespołu"
+    },
+    "url": "https://startupvisalithuania.com/",
+    "article": "estonia-and-baltics-programmes"
+  },
+  {
+    "id": "startup-lithuania-calls",
+    "name": "Startup Lithuania: open calls",
+    "region": "other",
+    "country": {
+      "en": "Lithuania",
+      "pl": "Litwa"
+    },
+    "kind": "accelerator",
+    "stages": [
+      "mvp",
+      "traction"
+    ],
+    "gives": {
+      "en": "National list of accelerators, challenges and grants for startups",
+      "pl": "Krajowa lista akceleratorów, konkursów i dotacji dla startupów"
+    },
+    "takes": {
+      "en": "Depends on the call",
+      "pl": "Zależy od naboru"
+    },
+    "who": {
+      "en": "Startups in Lithuania; some calls are open to other countries",
+      "pl": "Startupy na Litwie; część naborów jest otwarta dla innych krajów"
+    },
+    "calls": {
+      "en": "Runs in calls announced on the page; between them you can only prepare",
+      "pl": "Nabory ogłaszane są na stronie; między nimi możesz się tylko przygotować"
+    },
+    "check": {
+      "en": "Organiser of the call; equity or own contribution; de minimis aid counted",
+      "pl": "Organizator naboru; udziały lub wkład własny; naliczona pomoc de minimis"
+    },
+    "url": "https://www.startuplithuania.com/open-calls/",
+    "article": "estonia-and-baltics-programmes"
+  },
+  {
+    "id": "enisa",
+    "name": "ENISA",
+    "region": "other",
+    "country": {
+      "en": "Spain",
+      "pl": "Hiszpania"
+    },
+    "kind": "loan",
+    "stages": [
+      "mvp",
+      "traction"
+    ],
+    "gives": {
+      "en": "Participative loan without security; part of the interest depends on results",
+      "pl": "Pożyczka partycypacyjna bez zabezpieczeń; część odsetek zależy od wyników"
+    },
+    "takes": {
+      "en": "Repayment with interest",
+      "pl": "Spłata z odsetkami"
+    },
+    "who": {
+      "en": "SMEs based in Spain with own funds at least equal to the loan",
+      "pl": "MŚP z Hiszpanii z kapitałem własnym co najmniej równym pożyczce"
+    },
+    "calls": {
+      "en": "Open all year; apply through the page",
+      "pl": "Nabór ciągły; zgłoszenie przez stronę"
+    },
+    "check": {
+      "en": "Total cost with interest and fees; security or personal guarantee; when repayment starts",
+      "pl": "Pełny koszt z odsetkami i opłatami; zabezpieczenie lub poręczenie osobiste; moment rozpoczęcia spłaty"
+    },
+    "url": "https://www.enisa.es/servicios/financiacion/",
+    "article": "rest-of-europe-programmes"
+  },
+  {
+    "id": "startup-voucher-portugal",
+    "name": "StartUP Voucher",
+    "region": "other",
+    "country": {
+      "en": "Portugal",
+      "pl": "Portugalia"
+    },
+    "kind": "fellowship",
+    "stages": [
+      "idea"
+    ],
+    "gives": {
+      "en": "Living grant, training and mentoring",
+      "pl": "Stypendium na życie, szkolenia i mentoring"
+    },
+    "takes": {
+      "en": "Nothing",
+      "pl": "Nic"
+    },
+    "who": {
+      "en": "Young graduates in Portugal with a technology idea; see the age limit",
+      "pl": "Młodzi absolwenci w Portugalii z pomysłem technologicznym; limit wieku podaje strona"
+    },
+    "calls": {
+      "en": "Runs in calls announced on the page; between them you can only prepare",
+      "pl": "Nabory ogłaszane są na stronie; między nimi możesz się tylko przygotować"
+    },
+    "check": {
+      "en": "Age limit and regions; whether you may work or already have a company; what is paid monthly",
+      "pl": "Limit wieku i regiony; czy wolno pracować lub mieć już firmę; co jest wypłacane co miesiąc"
+    },
+    "url": "https://startupportugal.com/pt/programa/startup-voucher/",
+    "article": "rest-of-europe-programmes"
+  },
+  {
+    "id": "smart-start-italia",
+    "name": "Smart&Start Italia",
+    "region": "other",
+    "country": {
+      "en": "Italy",
+      "pl": "Włochy"
+    },
+    "kind": "loan",
+    "stages": [
+      "mvp",
+      "traction"
+    ],
+    "gives": {
+      "en": "Interest-free loan for most of the plan; part is written off in the south",
+      "pl": "Nieoprocentowana pożyczka na większość planu; na południu część jest umarzana"
+    },
+    "takes": {
+      "en": "Repayment without interest and an own contribution",
+      "pl": "Spłata bez odsetek i wkład własny"
+    },
+    "who": {
+      "en": "Young innovative startups with a site in Italy, also before registration",
+      "pl": "Młode innowacyjne startupy z siedzibą we Włoszech, także przed rejestracją"
+    },
+    "calls": {
+      "en": "All year, handled in order of arrival",
+      "pl": "Przez cały rok, w kolejności wpływu"
+    },
+    "check": {
+      "en": "Total cost with interest and fees; security or personal guarantee; when repayment starts",
+      "pl": "Pełny koszt z odsetkami i opłatami; zabezpieczenie lub poręczenie osobiste; moment rozpoczęcia spłaty"
+    },
+    "url": "https://www.invitalia.it/incentivi-e-strumenti/smartstart-italia",
+    "article": "rest-of-europe-programmes"
+  },
+  {
+    "id": "ireland-pssf",
+    "name": "Pre-Seed Start Fund (Enterprise Ireland)",
+    "region": "other",
+    "country": {
+      "en": "Ireland",
+      "pl": "Irlandia"
+    },
+    "kind": "fund",
+    "stages": [
+      "mvp"
+    ],
+    "gives": {
+      "en": "Convertible loan from the state agency",
+      "pl": "Pożyczka konwertowana od agencji państwowej"
+    },
+    "takes": {
+      "en": "Future equity and an own contribution",
+      "pl": "Przyszłe udziały i wkład własny"
+    },
+    "who": {
+      "en": "Early companies registered or being set up in Ireland",
+      "pl": "Wczesne firmy zarejestrowane lub zakładane w Irlandii"
+    },
+    "calls": {
+      "en": "Open all year; apply through the page",
+      "pl": "Nabór ciągły; zgłoszenie przez stronę"
+    },
+    "check": {
+      "en": "Conversion terms; own cash required; what follows if there is no next round",
+      "pl": "Warunki konwersji; wymagana własna gotówka; co dalej bez kolejnej rundy"
+    },
+    "url": "https://www.enterprise-ireland.com/en/supports/pre-seed-start-fund",
+    "article": "rest-of-europe-programmes"
+  },
+  {
+    "id": "vinnova-innovative-startups",
+    "name": "Vinnova: Innovative Startups",
+    "region": "other",
+    "country": {
+      "en": "Sweden",
+      "pl": "Szwecja"
+    },
+    "kind": "grant",
+    "stages": [
+      "mvp"
+    ],
+    "gives": {
+      "en": "Non-repayable grant for a short innovation project",
+      "pl": "Bezzwrotna dotacja na krótki projekt innowacyjny"
+    },
+    "takes": {
+      "en": "No equity",
+      "pl": "Bez udziałów"
+    },
+    "who": {
+      "en": "Young, small Swedish limited companies",
+      "pl": "Młode, małe spółki ze Szwecji"
+    },
+    "calls": {
+      "en": "Runs in calls announced on the page; between them you can only prepare",
+      "pl": "Nabory ogłaszane są na stronie; między nimi możesz się tylko przygotować"
+    },
+    "check": {
+      "en": "Share of costs covered; earliest date from which costs count; when the money is paid",
+      "pl": "Jaka część kosztów jest pokrywana; od kiedy koszty się liczą; kiedy wypłacane są pieniądze"
+    },
+    "url": "https://www.vinnova.se/en/calls-for-proposals/innovative-startups/",
+    "article": "rest-of-europe-programmes"
+  },
+  {
+    "id": "innofounder",
+    "name": "Innofounder",
+    "region": "other",
+    "country": {
+      "en": "Denmark",
+      "pl": "Dania"
+    },
+    "kind": "fellowship",
+    "stages": [
+      "idea"
+    ],
+    "gives": {
+      "en": "Monthly living grant for each founder, development money and mentoring",
+      "pl": "Miesięczne stypendium dla każdej osoby, środki na rozwój i mentoring"
+    },
+    "takes": {
+      "en": "No equity",
+      "pl": "Bez udziałów"
+    },
+    "who": {
+      "en": "Graduates and advanced students working full time on an innovative company in Denmark",
+      "pl": "Absolwenci i zaawansowani studenci pracujący na pełny etat nad innowacyjną firmą w Danii"
+    },
+    "calls": {
+      "en": "Runs in calls announced on the page; between them you can only prepare",
+      "pl": "Nabory ogłaszane są na stronie; między nimi możesz się tylko przygotować"
+    },
+    "check": {
+      "en": "Education required; minimum share and hours; other work allowed",
+      "pl": "Wymagane wykształcenie; minimalny udział i liczba godzin; dozwolona inna praca"
+    },
+    "url": "https://danmarksinnovationsfond.dk/en/programmes/innofounder/",
+    "article": "rest-of-europe-programmes"
+  },
+  {
+    "id": "business-finland-sprint",
+    "name": "Business Finland Sprint Grant",
+    "region": "other",
+    "country": {
+      "en": "Finland",
+      "pl": "Finlandia"
+    },
+    "kind": "grant",
+    "stages": [
+      "mvp",
+      "traction"
+    ],
+    "gives": {
+      "en": "Non-repayable grant to test a solution before larger research spending",
+      "pl": "Bezzwrotna dotacja na sprawdzenie rozwiązania przed większymi badaniami"
+    },
+    "takes": {
+      "en": "Own contribution to the costs; no equity",
+      "pl": "Wkład własny w koszty; bez udziałów"
+    },
+    "who": {
+      "en": "Small Finnish limited companies aiming at foreign markets, with some equity raised",
+      "pl": "Małe spółki z Finlandii, które celują w rynki zagraniczne i mają już kapitał"
+    },
+    "calls": {
+      "en": "All year, after a meeting with an expert",
+      "pl": "Przez cały rok, po rozmowie z ekspertem"
+    },
+    "check": {
+      "en": "Share of costs covered; earliest date from which costs count; when the money is paid",
+      "pl": "Jaka część kosztów jest pokrywana; od kiedy koszty się liczą; kiedy wypłacane są pieniądze"
+    },
+    "url": "https://www.businessfinland.fi/en/services/funding/funding-services/startup-funding/",
+    "article": "rest-of-europe-programmes"
+  },
+  {
+    "id": "aws-preseed",
+    "name": "aws Preseed",
+    "region": "other",
+    "country": {
+      "en": "Austria",
+      "pl": "Austria"
+    },
+    "kind": "grant",
+    "stages": [
+      "idea"
+    ],
+    "gives": {
+      "en": "Non-repayable grant for the prototype phase; separate tracks for innovative solutions and deep tech",
+      "pl": "Bezzwrotna dotacja na etap prototypu; osobne ścieżki dla innowacji i deep tech"
+    },
+    "takes": {
+      "en": "Own contribution to the costs; no equity",
+      "pl": "Wkład własny w koszty; bez udziałów"
+    },
+    "who": {
+      "en": "Teams before founding and very young companies in Austria",
+      "pl": "Zespoły przed założeniem firmy i bardzo młode firmy w Austrii"
+    },
+    "calls": {
+      "en": "Open all year; apply through the page",
+      "pl": "Nabór ciągły; zgłoszenie przez stronę"
+    },
+    "check": {
+      "en": "Share of costs covered; earliest date from which costs count; when the money is paid",
+      "pl": "Jaka część kosztów jest pokrywana; od kiedy koszty się liczą; kiedy wypłacane są pieniądze"
+    },
+    "url": "https://www.aws.at/en/aws-preseed-innovative-solutions/",
+    "article": "rest-of-europe-programmes"
+  },
+  {
+    "id": "vlaio-starters",
+    "name": "Innovatieve starterssteun",
+    "region": "other",
+    "country": {
+      "en": "Belgium (Flanders)",
+      "pl": "Belgia (Flandria)"
+    },
+    "kind": "grant",
+    "stages": [
+      "mvp"
+    ],
+    "gives": {
+      "en": "Non-repayable grant and coaching",
+      "pl": "Bezzwrotna dotacja i coaching"
+    },
+    "takes": {
+      "en": "No equity",
+      "pl": "Bez udziałów"
+    },
+    "who": {
+      "en": "Very young small companies with a site in Flanders",
+      "pl": "Bardzo młode, małe firmy z siedzibą we Flandrii"
+    },
+    "calls": {
+      "en": "Through a VLAIO partner organisation that puts you forward",
+      "pl": "Przez organizację partnerską VLAIO, która Cię zgłasza"
+    },
+    "check": {
+      "en": "Company age; minimum equity and planned effort; how many times you may apply",
+      "pl": "Wiek firmy; minimalny kapitał i nakład pracy; ile razy można się zgłosić"
+    },
+    "url": "https://www.vlaio.be/nl/subsidies-financiering/innovatieve-starterssteun",
+    "article": "rest-of-europe-programmes"
+  },
+  {
+    "id": "innosuisse-coaching",
+    "name": "Innosuisse Initial Coaching",
+    "region": "other",
+    "country": {
+      "en": "Switzerland",
+      "pl": "Szwajcaria"
+    },
+    "kind": "incubator",
+    "stages": [
+      "idea"
+    ],
+    "gives": {
+      "en": "Voucher for work with an accredited coach",
+      "pl": "Voucher na pracę z akredytowanym coachem"
+    },
+    "takes": {
+      "en": "Nothing",
+      "pl": "Nic"
+    },
+    "who": {
+      "en": "Science-based startups with a company or an address in Switzerland",
+      "pl": "Startupy oparte na nauce z firmą lub adresem w Szwajcarii"
+    },
+    "calls": {
+      "en": "Open all year; apply through the page",
+      "pl": "Nabór ciągły; zgłoszenie przez stronę"
+    },
+    "check": {
+      "en": "What counts as science-based; company age; whether money goes to you or the coach",
+      "pl": "Co znaczy oparcie na nauce; wiek firmy; czy pieniądze dostajesz Ty, czy coach"
+    },
+    "url": "https://www.innosuisse.admin.ch/en/initial-coaching-for-start-up",
+    "article": "rest-of-europe-programmes"
+  },
+  {
+    "id": "czech-technology-incubation",
+    "name": "Technologická inkubace (CzechInvest)",
+    "region": "other",
+    "country": {
+      "en": "Czechia",
+      "pl": "Czechy"
+    },
+    "kind": "incubator",
+    "stages": [
+      "idea",
+      "mvp"
+    ],
+    "gives": {
+      "en": "Direct money, services and incubation in specialised hubs",
+      "pl": "Pieniądze, usługi i inkubacja w wyspecjalizowanych hubach"
+    },
+    "takes": {
+      "en": "No equity",
+      "pl": "Bez udziałów"
+    },
+    "who": {
+      "en": "Young technology startups in Czechia",
+      "pl": "Młode startupy technologiczne w Czechach"
+    },
+    "calls": {
+      "en": "Calls by technology area; ask whether another is planned",
+      "pl": "Nabory według technologii; zapytaj, czy planowany jest kolejny"
+    },
+    "check": {
+      "en": "Whether new calls are planned; split between money and services; state aid counted",
+      "pl": "Czy planowane są nowe nabory; podział na pieniądze i usługi; naliczona pomoc publiczna"
+    },
+    "url": "https://technologickainkubace.org/o-technologicke-inkubaci/o-projektu/",
+    "article": "rest-of-europe-programmes"
+  }
+]

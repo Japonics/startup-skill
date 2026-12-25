@@ -1,0 +1,125 @@
+{
+  "id": "ai-code-before-launch",
+  "type": "scorecard",
+  "title": {
+    "pl": "Czy aplikacja jest gotowa na klientów",
+    "en": "Is the app ready for customers"
+  },
+  "intro": {
+    "pl": "Odpowiadaj „tak” tylko wtedy, gdy ktoś to sprawdził. „Chyba tak” oznacza „nie”.",
+    "en": "Answer yes only if somebody has checked it. \"Probably\" means no."
+  },
+  "statements": [
+    {
+      "text": {
+        "pl": "Na dwóch kontach testowych sprawdziliśmy, że jedno nie widzi danych drugiego.",
+        "en": "We checked with two test accounts that one cannot see the other's data."
+      },
+      "hint": {
+        "pl": "Także po ręcznej zmianie numeru w adresie strony.",
+        "en": "Also after changing the number in the page address by hand."
+      }
+    },
+    {
+      "text": {
+        "pl": "Baza danych sama odrzuca zapytania o cudze dane.",
+        "en": "The database itself refuses requests for other people's data."
+      },
+      "hint": {
+        "pl": "Ukrycie przycisku na ekranie nie jest zabezpieczeniem.",
+        "en": "Hiding a button on the screen is not protection."
+      }
+    },
+    {
+      "text": {
+        "pl": "W kodzie i w przeglądarce nie ma tajnych kluczy.",
+        "en": "There are no secret keys in the code or in the browser."
+      }
+    },
+    {
+      "text": {
+        "pl": "Zwykły użytkownik nie otworzy panelu administratora.",
+        "en": "An ordinary user cannot open the admin panel."
+      }
+    },
+    {
+      "text": {
+        "pl": "Kwotę płatności wylicza serwer i nie da się jej zmienić w przeglądarce.",
+        "en": "The payment amount is worked out on the server, away from the customer's browser."
+      }
+    },
+    {
+      "text": {
+        "pl": "Mamy kopię danych i raz ją odtworzyliśmy.",
+        "en": "We have a data backup and have restored it once."
+      }
+    },
+    {
+      "text": {
+        "pl": "Dowiadujemy się o błędzie, zanim napisze klient.",
+        "en": "We learn about an error before a customer writes to us."
+      }
+    },
+    {
+      "text": {
+        "pl": "Doświadczony programista przejrzał logowanie, uprawnienia i płatności.",
+        "en": "An experienced developer has reviewed sign-in, permissions and payments."
+      }
+    },
+    {
+      "text": {
+        "pl": "Wiemy, jak wyłączyć aplikację i kogo wtedy zawiadomić.",
+        "en": "We know how to switch the app off and whom to tell when we do."
+      }
+    }
+  ],
+  "results": [
+    {
+      "min": 0,
+      "title": {
+        "pl": "Zostań przy danych testowych",
+        "en": "Stay with test data"
+      },
+      "body": {
+        "pl": "Pokazuj aplikację na zmyślonych danych. Zacznij od pierwszych czterech punktów, bo dotyczą cudzych danych.",
+        "en": "Show the app with made-up data. Start with the first four points, because they concern other people's data."
+      }
+    },
+    {
+      "min": 60,
+      "title": {
+        "pl": "Blisko, ale jeszcze nie otwieraj",
+        "en": "Close, but do not open yet"
+      },
+      "body": {
+        "pl": "Zamknij brakujące punkty przed pierwszym klientem. Jeśli brakuje testu na dwóch kontach, zrób go dziś.",
+        "en": "Close the missing points before the first customer. If the two-account test is missing, do it today."
+      }
+    },
+    {
+      "min": 100,
+      "title": {
+        "pl": "Możesz wpuścić pierwszych klientów",
+        "en": "You can let the first customers in"
+      },
+      "body": {
+        "pl": "Zacznij od małej grupy i powtórz test po każdej większej zmianie. Przy danych o zdrowiu, finansach lub dzieciach potrzebujesz szerszego audytu.",
+        "en": "Start with a small group and repeat the test after every larger change. For health, financial or children's data you need a broader audit."
+      }
+    }
+  ],
+  "article": {
+    "title": {
+      "pl": "Kod od AI przed premierą",
+      "en": "AI-written code before launch"
+    },
+    "url": {
+      "en": "https://japonics.io/startups/cookbook/ai-code-before-launch",
+      "pl": "https://japonics.io/startupy/cookbook/kod-od-ai-przed-premiera"
+    },
+    "chapter": "product",
+    "checkedOn": "2026-12-22",
+    "validUntil": "2027-06-20",
+    "review": null
+  }
+}

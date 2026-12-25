@@ -1,0 +1,132 @@
+{
+  "id": "company-knowledge-base",
+  "type": "checklist",
+  "title": {
+    "pl": "Baza wiedzy w pierwszym tygodniu",
+    "en": "A knowledge base in the first week"
+  },
+  "groups": [
+    {
+      "title": {
+        "pl": "Dzień 1: miejsce",
+        "en": "Day 1: the place"
+      },
+      "items": [
+        {
+          "text": {
+            "pl": "Jeden wspólny folder na koncie firmy",
+            "en": "One shared folder on a company account"
+          },
+          "hint": {
+            "pl": "Konto prywatne znika razem z osobą.",
+            "en": "A private account leaves with the person."
+          }
+        },
+        {
+          "text": {
+            "pl": "Strona startowa z listą pozostałych stron",
+            "en": "A home page listing all the others"
+          }
+        },
+        {
+          "text": {
+            "pl": "Zasada: na górze strony jest właściciel i data sprawdzenia",
+            "en": "A rule: every page starts with its owner and the date it was checked"
+          }
+        }
+      ]
+    },
+    {
+      "title": {
+        "pl": "Dni 2-4: treść",
+        "en": "Days 2-4: the content"
+      },
+      "items": [
+        {
+          "text": {
+            "pl": "Co robimy, dla kogo i jaki jest cel na kwartał",
+            "en": "What we do, for whom, and this quarter's goal"
+          }
+        },
+        {
+          "text": {
+            "pl": "Zasady pracy i limity zakupów",
+            "en": "Working rules and purchase limits"
+          }
+        },
+        {
+          "text": {
+            "pl": "Lista kont i usług: do czego służą, kto płaci, kto ma dostęp",
+            "en": "Accounts and services: purpose, who pays, who has access"
+          },
+          "hint": {
+            "pl": "Bez haseł. Te są w menedżerze.",
+            "en": "No passwords. Those live in the password manager."
+          }
+        },
+        {
+          "text": {
+            "pl": "Oferta, ceny i odpowiedzi na pięć najczęstszych pytań klientów",
+            "en": "Offer, prices and answers to the five most common customer questions"
+          }
+        },
+        {
+          "text": {
+            "pl": "Instrukcja jednej pracy, która wraca co tydzień",
+            "en": "Instructions for one job that comes back every week"
+          }
+        },
+        {
+          "text": {
+            "pl": "Dziennik decyzji z pierwszymi trzema wpisami",
+            "en": "A decision log with its first three entries"
+          }
+        }
+      ]
+    },
+    {
+      "title": {
+        "pl": "Dzień 5: próba",
+        "en": "Day 5: the test"
+      },
+      "items": [
+        {
+          "text": {
+            "pl": "Ktoś inny wykonał pracę wyłącznie z instrukcji",
+            "en": "Somebody else did the job using only the instructions"
+          },
+          "hint": {
+            "pl": "Zapisz każde miejsce, w którym trzeba było zapytać.",
+            "en": "Note every point where they had to ask."
+          }
+        },
+        {
+          "text": {
+            "pl": "Sprawdzone, że w folderze nie ma haseł ani danych klientów",
+            "en": "Checked that there are no passwords or customer data in the folder"
+          }
+        },
+        {
+          "text": {
+            "pl": "W kalendarzu jest przegląd raz na kwartał",
+            "en": "A quarterly review is in the calendar"
+          }
+        }
+      ]
+    }
+  ],
+  "article": {
+    "title": {
+      "pl": "Baza wiedzy firmy",
+      "en": "A company knowledge base"
+    },
+    "url": {
+      "en": "https://japonics.io/startups/cookbook/company-knowledge-base",
+      "pl": "https://japonics.io/startupy/cookbook/baza-wiedzy-firmy"
+    },
+    "chapter": "team",
+    "checkedOn": "2026-12-22",
+    "validUntil": "2027-12-22",
+    "review": null
+  }
+}

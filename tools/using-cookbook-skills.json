@@ -1,0 +1,119 @@
+{
+  "id": "using-cookbook-skills",
+  "type": "scorecard",
+  "title": {
+    "pl": "Czy zainstalować ten skill",
+    "en": "Should I install this skill"
+  },
+  "intro": {
+    "pl": "Otwórz wszystkie pliki skilla i odpowiedz. „Nie sprawdzono” oznacza „nie”.",
+    "en": "Open every file in the skill and answer. \"Not checked\" means no."
+  },
+  "statements": [
+    {
+      "text": {
+        "pl": "Wiem, kto jest autorem, i mogę to potwierdzić poza stroną pobierania.",
+        "en": "I know who the author is and can confirm it outside the download page."
+      }
+    },
+    {
+      "text": {
+        "pl": "Plik SKILL.md przeczytany od początku do końca.",
+        "en": "I have read SKILL.md from beginning to end."
+      }
+    },
+    {
+      "text": {
+        "pl": "Rozumiem, co robi każdy skrypt w folderze.",
+        "en": "I understand what every script in the folder does."
+      },
+      "hint": {
+        "pl": "Nie programujesz? Poproś kogoś lub wybierz skill bez skryptów.",
+        "en": "Not a developer? Ask someone, or choose a skill without scripts."
+      }
+    },
+    {
+      "text": {
+        "pl": "Skill nie łączy się z adresami, których nie rozpoznaję.",
+        "en": "The skill does not connect to addresses I do not recognise."
+      }
+    },
+    {
+      "text": {
+        "pl": "Nie prosi o hasła, klucze ani pełny dostęp do dysku lub poczty.",
+        "en": "It does not ask for passwords, keys or full access to my disk or email."
+      }
+    },
+    {
+      "text": {
+        "pl": "Zakres uprawnień pasuje do zadania.",
+        "en": "The permissions match the task."
+      },
+      "hint": {
+        "pl": "Skill do tekstów nie potrzebuje kasować plików.",
+        "en": "A writing skill has no need to delete files."
+      }
+    },
+    {
+      "text": {
+        "pl": "Licencja pozwala używać go w firmie.",
+        "en": "The licence allows business use."
+      }
+    },
+    {
+      "text": {
+        "pl": "Pierwsza próba odbędzie się na zmyślonych danych.",
+        "en": "The first trial will use made-up data."
+      }
+    }
+  ],
+  "results": [
+    {
+      "min": 0,
+      "title": {
+        "pl": "Nie instaluj",
+        "en": "Do not install"
+      },
+      "body": {
+        "pl": "Zbyt wiele niewiadomych. Przeczytaj instrukcję i napisz własną, krótszą wersję. Często zajmie to mniej czasu niż sprawdzanie cudzej.",
+        "en": "Too many unknowns. Read the instructions and write your own shorter version. That often takes less time than checking someone else's."
+      }
+    },
+    {
+      "min": 70,
+      "title": {
+        "pl": "Sprawdź brakujące punkty",
+        "en": "Check the missing points"
+      },
+      "body": {
+        "pl": "Zanim wgrasz, wyjaśnij to, co zostało. Skrypty, obce adresy i uprawnienia muszą być sprawdzone zawsze.",
+        "en": "Clear up what is left before you upload. Scripts, unknown addresses and permissions always have to be checked."
+      }
+    },
+    {
+      "min": 100,
+      "title": {
+        "pl": "Możesz wypróbować",
+        "en": "You can try it"
+      },
+      "body": {
+        "pl": "Zacznij od zmyślonych danych i zapisz datę oraz wersję. Po aktualizacji sprawdź pliki jeszcze raz.",
+        "en": "Start with made-up data and note the date and version. After an update, check the files again."
+      }
+    }
+  ],
+  "article": {
+    "title": {
+      "pl": "Skille i cookbook: jak z nich korzystać",
+      "en": "Skills and the cookbook: how to use them"
+    },
+    "url": {
+      "en": "https://japonics.io/startups/cookbook/using-cookbook-skills",
+      "pl": "https://japonics.io/startupy/cookbook/jak-uzywac-skilli"
+    },
+    "chapter": "ai",
+    "checkedOn": "2026-12-22",
+    "validUntil": "2027-03-22",
+    "review": null
+  }
+}

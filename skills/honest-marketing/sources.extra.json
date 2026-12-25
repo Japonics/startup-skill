@@ -1,0 +1,323 @@
+[
+  {
+    "topic": "EU law on claims, reviews and prices",
+    "sources": [
+      {
+        "title": "Directive 2005/29/EC on unfair commercial practices, consolidated 27 September 2026 (EUR-Lex)",
+        "url": "https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02005L0029-20260927",
+        "note": "Art. 5 to 9, 11a, 12 and 13 and Annex I with the additions of 2019 and 2024: the backbone of the skill",
+        "opened": "2026-12-25"
+      },
+      {
+        "title": "Directive (EU) 2024/825 on empowering consumers for the green transition (EUR-Lex)",
+        "url": "https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:32024L0825",
+        "note": "what was added on environmental claims, labels and software updates, and Art. 4 on application",
+        "opened": "2026-12-25"
+      },
+      {
+        "title": "Directive 2006/114/EC on misleading and comparative advertising (EUR-Lex)",
+        "url": "https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:32006L0114",
+        "note": "definitions, conditions for comparisons (Art. 4) and evidence on demand (Art. 7), also between companies",
+        "opened": "2026-12-25"
+      },
+      {
+        "title": "Directive 98/6/EC on price indication, consolidated (EUR-Lex)",
+        "url": "https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:01998L0006-20220528",
+        "note": "Art. 6a: the prior price in a price reduction",
+        "opened": "2026-12-25"
+      },
+      {
+        "title": "Directive 2000/31/EC on electronic commerce (EUR-Lex)",
+        "url": "https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:32000L0031",
+        "note": "Art. 5 company details, Art. 6 recognisable commercial communication",
+        "opened": "2026-12-25"
+      },
+      {
+        "title": "Regulation (EU) 2022/2065, Digital Services Act (EUR-Lex)",
+        "url": "https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:32022R2065",
+        "note": "Art. 25 on interface design of online platforms, Art. 19 on small enterprises",
+        "opened": "2026-12-25"
+      },
+      {
+        "title": "Regulation (EU) 2016/679, GDPR (EUR-Lex)",
+        "url": "https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:32016R0679",
+        "note": "consent and its withdrawal for quotes and photos; Art. 42 on certification",
+        "opened": "2026-12-25"
+      },
+      {
+        "title": "Regulation (EU) 2024/1689, AI Act, consolidated 27 July 2026 (EUR-Lex)",
+        "url": "https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02024R1689-20260727",
+        "note": "Art. 50 on chatbots, generated images and text; Art. 113 on application",
+        "opened": "2026-12-25"
+      },
+      {
+        "title": "Regulation (EC) No 1924/2006 on nutrition and health claims, consolidated (EUR-Lex)",
+        "url": "https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02006R1924-20141213",
+        "note": "Art. 10: health claims only if authorised",
+        "opened": "2026-12-25"
+      },
+      {
+        "title": "Regulation (EU) 2017/745 on medical devices (EUR-Lex)",
+        "url": "https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:32017R0745",
+        "note": "Art. 7: claims about devices",
+        "opened": "2026-12-25"
+      },
+      {
+        "title": "Directive 2011/83/EU on consumer rights, consolidated 28 May 2022 (EUR-Lex)",
+        "url": "https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02011L0083-20220528",
+        "note": "Art. 22 on extra payments and pre-ticked options, Art. 6(1)(ea) on personalised prices",
+        "opened": "2026-12-25"
+      }
+    ]
+  },
+  {
+    "topic": "Commission guidance",
+    "sources": [
+      {
+        "title": "Guidance on Directive 2005/29/EC (2021/C 526/01)",
+        "url": "https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:52021XC1229(05)",
+        "note": "sections on reviews, influencers, dark patterns, free trials, the word free and price advantages",
+        "opened": "2026-12-25"
+      },
+      {
+        "title": "Guidance on Article 6a of Directive 98/6/EC (2021/C 526/02)",
+        "url": "https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:52021XC1229(06)",
+        "note": "the rule covers goods, not services or digital content; general and personalised reductions",
+        "opened": "2026-12-25"
+      }
+    ]
+  },
+  {
+    "topic": "Poland",
+    "sources": [
+      {
+        "title": "Act of 23 August 2007 on counteracting unfair market practices, consolidated (Sejm)",
+        "url": "https://api.sejm.gov.pl/eli/acts/DU/2007/1206/text/U/D20071206Lj.pdf",
+        "note": "review rules, burden of proof in Art. 13, and the entry into force of the green claims additions",
+        "opened": "2026-12-25"
+      },
+      {
+        "title": "Act of 16 April 1993 on combating unfair competition, consolidated (Sejm)",
+        "url": "https://api.sejm.gov.pl/eli/acts/DU/1993/211/text/U/D19930211Lj.pdf",
+        "note": "Art. 14 and 16: false information, misleading and comparative advertising between companies",
+        "opened": "2026-12-25"
+      },
+      {
+        "title": "UOKiK: information about price reductions",
+        "url": "https://prawakonsumenta.uokik.gov.pl/prawo-do-informacji/informacje-o-obnizkach-cen/",
+        "note": "the 30-day price for goods and services",
+        "opened": "2026-12-25"
+      },
+      {
+        "title": "UOKiK: influencer marketing",
+        "url": "https://uokik.gov.pl/influencer-marketing",
+        "note": "labelling of posts, gifts and own products",
+        "opened": "2026-12-25"
+      },
+      {
+        "title": "Rada Reklamy",
+        "url": "https://radareklamy.pl/",
+        "note": "the self-regulation body and its code",
+        "opened": "2026-12-25"
+      }
+    ]
+  },
+  {
+    "topic": "Germany",
+    "sources": [
+      {
+        "title": "Gesetz gegen den unlauteren Wettbewerb (UWG)",
+        "url": "https://www.gesetze-im-internet.de/uwg_2004/BJNR141400004.html",
+        "note": "sections 5, 5a, 5b(3), 6, 8, 13 and the annex; protection of other market participants",
+        "opened": "2026-12-25"
+      },
+      {
+        "title": "Preisangabenverordnung, section 11",
+        "url": "https://www.gesetze-im-internet.de/pangv_2022/__11.html",
+        "note": "price reductions for goods and the exceptions",
+        "opened": "2026-12-25"
+      },
+      {
+        "title": "Wettbewerbszentrale",
+        "url": "https://www.wettbewerbszentrale.de/",
+        "note": "a body that pursues unfair advertising",
+        "opened": "2026-12-25"
+      },
+      {
+        "title": "Deutscher Werberat",
+        "url": "https://werberat.de/",
+        "note": "complaints about advertising content",
+        "opened": "2026-12-25"
+      }
+    ]
+  },
+  {
+    "topic": "France",
+    "sources": [
+      {
+        "title": "Institut national de la consommation: Les pratiques commerciales déloyales",
+        "url": "https://www.inc-conso.fr/content/les-pratiques-commerciales-deloyales",
+        "note": "structure of the Code de la consommation, criminal sanctions, extension to professionals (L. 121-5)",
+        "opened": "2026-12-25"
+      },
+      {
+        "title": "SignalConso",
+        "url": "https://signal.conso.gouv.fr/",
+        "note": "the public complaint channel",
+        "opened": "2026-12-25"
+      },
+      {
+        "title": "ARPP",
+        "url": "https://www.arpp.org/",
+        "note": "self-regulation, recommendations and certificate for influencers",
+        "opened": "2026-12-25"
+      }
+    ]
+  },
+  {
+    "topic": "Netherlands and Estonia",
+    "sources": [
+      {
+        "title": "ACM: using reviews and ratings (Dutch)",
+        "url": "https://www.acm.nl/nl/verkoop-aan-consumenten/reclame-en-verleiden/online-beinvloeden/reviews-en-beoordelingen-gebruiken",
+        "note": "real reviews only, how to explain checks, paid reviews, shared responsibility",
+        "opened": "2026-12-25"
+      },
+      {
+        "title": "ACM: Guidelines on the protection of the online consumer",
+        "url": "https://www.acm.nl/en/publications/guidelines-protection-online-consumer",
+        "note": "the page that carries the guidelines on persuasion and deception by design; the PDF was not read",
+        "opened": "2026-12-25"
+      },
+      {
+        "title": "business.gov.nl: Advertising",
+        "url": "https://business.gov.nl/regulations/advertising/",
+        "note": "the Dutch Advertising Code, comparisons and generated images",
+        "opened": "2026-12-25"
+      },
+      {
+        "title": "Stichting Reclame Code: Dutch Advertising Code, general part",
+        "url": "https://www.reclamecode.nl/nederlandse-reclame-code/algemeen-deel/",
+        "note": "the self-regulation code",
+        "opened": "2026-12-25"
+      },
+      {
+        "title": "TTJA: new rules on showing prices and reviews (Estonian)",
+        "url": "https://www.ttja.ee/uued-reeglid-hindade-ja-arvustuste-kuvamisel",
+        "note": "price reductions for goods only, proof or a note for reviews, personalised prices",
+        "opened": "2026-12-25"
+      },
+      {
+        "title": "TTJA: advertising (Estonian)",
+        "url": "https://ttja.ee/eraklient/tarbijaoiguste-valdkond/tarbijakaitsenouded-ettevotetele/reklaam",
+        "note": "Advertising Act sections 3 to 5",
+        "opened": "2026-12-25"
+      },
+      {
+        "title": "TTJA: environmental claims (Estonian)",
+        "url": "https://ttja.ee/ariklient/ettevotlus/tarbijakaitsenouded-tegevusalale/keskkonnavaited",
+        "note": "the rules on green claims from September 2026",
+        "opened": "2026-12-25"
+      }
+    ]
+  },
+  {
+    "topic": "United Kingdom",
+    "sources": [
+      {
+        "title": "Digital Markets, Competition and Consumers Act 2024, Schedule 20",
+        "url": "https://www.legislation.gov.uk/ukpga/2024/13/schedule/20",
+        "note": "practices that are always unfair, paragraph 13 on reviews",
+        "opened": "2026-12-25"
+      },
+      {
+        "title": "Digital Markets, Competition and Consumers Act 2024, section 226",
+        "url": "https://www.legislation.gov.uk/ukpga/2024/13/section/226",
+        "note": "misleading actions",
+        "opened": "2026-12-25"
+      },
+      {
+        "title": "Digital Markets, Competition and Consumers Act 2024, section 230",
+        "url": "https://www.legislation.gov.uk/ukpga/2024/13/section/230",
+        "note": "what an invitation to purchase must contain",
+        "opened": "2026-12-25"
+      },
+      {
+        "title": "CMA: fake reviews guidance (CMA208), page",
+        "url": "https://www.gov.uk/government/publications/fake-reviews",
+        "note": "the official guidance page",
+        "opened": "2026-12-25"
+      },
+      {
+        "title": "CMA: short guide for businesses publishing consumer reviews",
+        "url": "https://www.gov.uk/government/publications/fake-reviews/short-guide-for-businesses-publishing-consumer-reviews-and-complying-with-consumer-protection-law",
+        "note": "policy, risk assessment, checks and action",
+        "opened": "2026-12-25"
+      },
+      {
+        "title": "CMA: price transparency, summary of CMA209",
+        "url": "https://www.gov.uk/government/publications/price-transparency-cma209/providing-clear-and-accurate-information-about-prices-summary",
+        "note": "total price and drip pricing",
+        "opened": "2026-12-25"
+      },
+      {
+        "title": "Business Protection from Misleading Marketing Regulations 2008, regulation 3",
+        "url": "https://www.legislation.gov.uk/uksi/2008/1276/regulation/3",
+        "note": "misleading advertising to traders",
+        "opened": "2026-12-25"
+      },
+      {
+        "title": "Business Protection from Misleading Marketing Regulations 2008, regulation 4",
+        "url": "https://www.legislation.gov.uk/uksi/2008/1276/regulation/4",
+        "note": "comparative advertising",
+        "opened": "2026-12-25"
+      },
+      {
+        "title": "CAP Code section 03: misleading advertising (ASA)",
+        "url": "https://www.asa.org.uk/type/non_broadcast/code_section/03.html",
+        "note": "evidence before publication, comparisons, testimonials",
+        "opened": "2026-12-25"
+      },
+      {
+        "title": "CMA: price transparency guidance (CMA209), page",
+        "url": "https://www.gov.uk/government/publications/price-transparency-cma209",
+        "note": "the official guidance page",
+        "opened": "2026-12-25"
+      }
+    ]
+  },
+  {
+    "topic": "Self-regulation across Europe",
+    "sources": [
+      {
+        "title": "European Advertising Standards Alliance",
+        "url": "https://www.easa-alliance.org/",
+        "note": "where to find the national self-regulation body",
+        "opened": "2026-12-25"
+      }
+    ]
+  },
+  {
+    "topic": "Polish template: provisions read",
+    "sources": [
+      {
+        "title": "Copyright Act, consolidated text of December 2026",
+        "url": "https://api.sejm.gov.pl/eli/acts/DU/1994/83/text/U/D19940083Lj.pdf",
+        "note": "Art. 41, 43, 66, 67 licence; Art. 81 image",
+        "opened": "2026-12-25"
+      },
+      {
+        "title": "Kodeks cywilny, consolidated text",
+        "url": "https://api.sejm.gov.pl/eli/acts/DU/1964/93/text/U/D19640093Lj.pdf",
+        "note": "Art. 23 and 24 personal interests, Art. 118 limitation",
+        "opened": "2026-12-25"
+      },
+      {
+        "title": "GDPR, Polish text (RODO), EUR-Lex",
+        "url": "https://eur-lex.europa.eu/legal-content/PL/TXT/HTML/?uri=CELEX:32016R0679",
+        "note": "Art. 7 and 13: consent and information",
+        "opened": "2026-12-25"
+      }
+    ]
+  }
+]

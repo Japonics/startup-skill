@@ -1,0 +1,198 @@
+[
+  {
+    "topic": "Method: splitting equity and talking about it (US venture view, used as opinion and translated to Europe)",
+    "sources": [
+      {
+        "title": "Y Combinator: How to Split Equity Among Co-Founders (Michael Seibel, 2 December 2015)",
+        "url": "https://www.ycombinator.com/blog/splitting-equity-among-founders",
+        "note": "the case for an equal or nearly equal split, the arguments for unequal splits he considers poor, four-year vesting with a one-year cliff, and the board-seat suggestion for avoiding deadlock",
+        "opened": "2026-12-24"
+      },
+      {
+        "title": "Y Combinator: Amy Buechler and Michael Seibel on Founder Coaching and Having Hard Conversations (27 March 2019)",
+        "url": "https://www.ycombinator.com/blog/amy-buechler-and-michael-seibel-on-founder-coaching-and-having-hard-conversations",
+        "note": "quiet resentment over an unequal split, equity as what keeps founders in, who opens the conversation, revisiting roles every six to eight months, the cost of long fights",
+        "opened": "2026-12-24"
+      },
+      {
+        "title": "Y Combinator: Turning a Best Friend into a Co-Founder (Michael Seibel, 1 April 2016)",
+        "url": "https://www.ycombinator.com/blog/ask-yc-best-friends-cofounders",
+        "note": "divide the company into areas before starting, with a final say for each owner",
+        "opened": "2026-12-24"
+      },
+      {
+        "title": "Y Combinator: Startup School Week 5 Recap, Kevin Hale, How to Work Together (2 October 2019)",
+        "url": "https://www.ycombinator.com/blog/startup-school-week-5-recap-kirsty-nathoo-and-kevin-hale",
+        "note": "define success and intervention triggers for each area while calm; a documented disagreement process with a tie-breaker; used for the roles and deadlock decisions",
+        "opened": "2026-12-24"
+      },
+      {
+        "title": "Paul Graham: How to Start a Startup (March 2005)",
+        "url": "https://www.paulgraham.com/start.html",
+        "note": "a split tends to stay once made; the rule of thumb that each founder should feel slightly short-changed; have founders assign their work to the company",
+        "opened": "2026-12-24"
+      },
+      {
+        "title": "Paul Graham: The 18 Mistakes That Kill Startups (October 2006)",
+        "url": "https://www.paulgraham.com/startupmistakes.html",
+        "note": "about one in five YC-funded startups had lost a founder by then, the reason YC advises vesting",
+        "opened": "2026-12-24"
+      },
+      {
+        "title": "Video Highlight: summary of Michael Seibel, Co-Founder Equity Mistakes to Avoid (Startup School)",
+        "url": "https://videohighlight.com/v/DISocTmEwiI",
+        "note": "a third-party, machine-made summary of the talk, used only for the point that the talk argues against performance-based splits; the skill says it could not open YC's own page",
+        "opened": "2026-12-24"
+      },
+      {
+        "title": "Stripe: Founder vesting (updated 1 October 2026)",
+        "url": "https://stripe.com/resources/more/founder-vesting",
+        "note": "the US market terms, single and double trigger on a sale, credit for work before incorporation; a vendor guide written for US companies",
+        "opened": "2026-12-24"
+      },
+      {
+        "title": "Y Combinator: Frequently Asked Questions",
+        "url": "https://www.ycombinator.com/faq",
+        "note": "companies incorporated outside the US, Canada, Singapore or the Cayman Islands need a parent company there if accepted",
+        "opened": "2026-12-24"
+      }
+    ]
+  },
+  {
+    "topic": "Poland",
+    "sources": [
+      {
+        "title": "Poland: Kodeks spółek handlowych (consolidated text, Dz.U. 2024 poz. 18)",
+        "url": "https://api.sejm.gov.pl/eli/acts/DU/2024/18/text.html",
+        "note": "Art. 180 form of a share transfer and the S24 template, Art. 182 consent to transfer, Art. 199 redemption and its minimum pay, Art. 246 majorities; articles after 262 were outside the part we could read",
+        "opened": "2026-12-24"
+      }
+    ]
+  },
+  {
+    "topic": "Germany",
+    "sources": [
+      {
+        "title": "Germany: GmbHG, official English translation (as amended to 23 October 2024)",
+        "url": "https://www.gesetze-im-internet.de/englisch_gmbhg/englisch_gmbhg.html",
+        "note": "sections 15(3) to (5) notarial form for the transfer and for the obligation, 34 redemption, 40 list of shareholders, 47 voting, 53 amendment of the articles",
+        "opened": "2026-12-24"
+      },
+      {
+        "title": "CMS Germany: Zulässigkeit von Vesting-Regelungen (Update Gesellschaftsrecht, 9 April 2025)",
+        "url": "https://cms.law/en/deu/publication/update-gesellschaftsrecht-april-2025/zulaessigkeit-von-vesting-regelungen",
+        "note": "Kammergericht Berlin, indicative ruling of 12 August 2024, 2 U 94/21: a first-year cliff at nominal value upheld; the general rule against expulsion clauses under BGB section 138; limits not yet settled",
+        "opened": "2026-12-24"
+      },
+      {
+        "title": "Germany: HGB, section 74",
+        "url": "https://www.gesetze-im-internet.de/hgb/__74.html",
+        "note": "post-termination non-compete for commercial employees: written form and compensation of at least half the last pay",
+        "opened": "2026-12-24"
+      }
+    ]
+  },
+  {
+    "topic": "France",
+    "sources": [
+      {
+        "title": "France, Entreprendre Service Public: Société par actions simplifiée (SAS), verified 6 February 2026",
+        "url": "https://entreprendre.service-public.gouv.fr/vosdroits/F37366",
+        "note": "freedom of the articles, approval, pre-emption and ten-year inalienability clauses, contribution of work outside the capital, majority rules set by the articles",
+        "opened": "2026-12-24"
+      }
+    ]
+  },
+  {
+    "topic": "Netherlands",
+    "sources": [
+      {
+        "title": "Netherlands, Wetboek+: Burgerlijk Wetboek, article 2:196",
+        "url": "https://wetboekplus.nl/burgerlijk-wetboek-boek-2-artikel-196-uitgifte-en-levering/",
+        "note": "a share in a BV passes only by a deed before a notary established in the Netherlands; a contract alone transfers nothing",
+        "opened": "2026-12-24"
+      },
+      {
+        "title": "Netherlands, Wetboek+: Burgerlijk Wetboek, article 2:231",
+        "url": "https://wetboekplus.nl/burgerlijk-wetboek-boek-2-artikel-231-wijzigen-statuten/",
+        "note": "the general meeting amends the articles by ordinary majority unless the articles require more",
+        "opened": "2026-12-24"
+      },
+      {
+        "title": "Netherlands, Business.gov.nl: Legal aspects of selling your business",
+        "url": "https://business.gov.nl/ending-your-business/selling-or-transferring-your-business/legal-aspects-of-selling-your-business",
+        "note": "notarial deed for BV shares, notification to the business register, income tax on a substantial interest",
+        "opened": "2026-12-24"
+      }
+    ]
+  },
+  {
+    "topic": "Estonia",
+    "sources": [
+      {
+        "title": "Estonia: Commercial Code (English translation, Riigi Teataja)",
+        "url": "https://www.riigiteataja.ee/public-api/api/v1/en/akt/527022024004/blob-html",
+        "note": "section 149 notarial transfer, waiver at 10,000 euro of paid-in capital, one-month pre-emption, effect on entry in the register; sections 174 and 175 majorities",
+        "opened": "2026-12-24"
+      }
+    ]
+  },
+  {
+    "topic": "United Kingdom",
+    "sources": [
+      {
+        "title": "United Kingdom: Companies Act 2006, section 283",
+        "url": "https://www.legislation.gov.uk/ukpga/2006/46/section/283",
+        "note": "a special resolution needs at least 75%",
+        "opened": "2026-12-24"
+      },
+      {
+        "title": "United Kingdom: Companies Act 2006, section 168",
+        "url": "https://www.legislation.gov.uk/ukpga/2006/46/section/168",
+        "note": "removal of a director by ordinary resolution with special notice",
+        "opened": "2026-12-24"
+      },
+      {
+        "title": "United Kingdom: Companies Act 2006, section 994",
+        "url": "https://www.legislation.gov.uk/ukpga/2006/46/section/994",
+        "note": "the unfair prejudice petition available to a member",
+        "opened": "2026-12-24"
+      },
+      {
+        "title": "United Kingdom, GOV.UK: Tax when you buy shares",
+        "url": "https://www.gov.uk/tax-buy-shares",
+        "note": "stamp duty is payable by the buyer on paper transfers above a limit; current rate on the page",
+        "opened": "2026-12-25"
+      }
+    ]
+  },
+  {
+    "topic": "Company law cited",
+    "sources": [
+      {
+        "title": "Poland: Kodeks cywilny, consolidated text",
+        "url": "https://api.sejm.gov.pl/eli/acts/DU/1964/93/text/U/D19640093Lj.pdf",
+        "note": "Arts. 389 and 390 preliminary agreement, Art. 484 reduction of an excessive contractual penalty",
+        "opened": "2026-12-25"
+      },
+      {
+        "title": "Poland: Kodeks spółek handlowych, consolidated text",
+        "url": "https://api.sejm.gov.pl/eli/acts/DU/2000/1037/text/U/D20001037Lj.pdf",
+        "note": "Art. 14 work is not a contribution to an sp. z o.o., Art. 266 exclusion of a shareholder, Arts. 300[36], 300[37] and 300[45] on PSA shares; for the Polish template also Arts. 15, 158, 182, 183, 183[1], 199, 203, 210, 230, 246, 300[2], 300[34], 300[39] to 300[46], 300[98]",
+        "opened": "2026-12-25"
+      },
+      {
+        "title": "Poland: Kodeks pracy, consolidated text",
+        "url": "https://api.sejm.gov.pl/eli/acts/DU/1974/141/text/U/D19740141Lj.pdf",
+        "note": "Arts. 101[2] and 101[3]: paid non-compete after employment",
+        "opened": "2026-12-25"
+      },
+      {
+        "title": "Poland: Copyright and related rights act, consolidated text",
+        "url": "https://api.sejm.gov.pl/eli/acts/DU/1994/83/text/U/D19940083Lj.pdf",
+        "note": "Art. 41 fields of use and the ban on transferring all future works, Art. 53 written form",
+        "opened": "2026-12-25"
+      }
+    ]
+  }
+]

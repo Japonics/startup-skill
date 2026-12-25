@@ -1,0 +1,71 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="review" content="lawyer">
+<title>Service level agreement</title>
+</head>
+<body>
+<h1>Service level agreement</h1>
+<p class="meta">Version {{sla_version|version or date}}. Applies to {{service_name|name of the service}} under the {{agreement_name|name of the main agreement}} dated {{agreement_date|date}}.</p>
+
+<table>
+<thead><tr><th>Party</th><th>Company and register number</th><th>Address and email for notices</th><th>Represented by</th></tr></thead>
+<tbody>
+<tr><td><strong>{{ours.short|short name of our company}}</strong><br>supplier</td><td>{{ours.name|full company name}}, {{ours.register|register and number}}</td><td>{{ours.address|registered address}}<br>{{ours.email|email that is read every working day}}</td><td>{{ours.signatory|name and function}}</td></tr>
+<tr><td><strong>{{theirs.short|short name of the other company}}</strong><br>customer</td><td>{{theirs.name|full company name}}, {{theirs.register|register and number}}</td><td>{{theirs.address|registered address}}<br>{{theirs.email|email of the other side for notices}}</td><td>{{theirs.signatory|name and function}}</td></tr>
+</tbody>
+</table>
+<aside class="note">Copy the names and numbers from the register, not from an email footer. Check there who may sign and whether one signature is enough: references/form-and-signature.md, section 4.</aside>
+
+<p>This document is part of the contract when the Order Form lists it. It needs no signature of its own. Words with capital letters have the meaning of the main agreement.</p>
+
+<section class="clause" id="availability">
+<h2>Availability</h2>
+<p data-if="promise=binding" data-label="is the availability a promise with credits, or a goal without">{{ours.short}} keeps the Service available for at least <strong>{{availability|percentage, for example 99.5}} percent</strong> of each calendar month.</p>
+<p data-if="promise=goal">{{ours.short}} aims to keep the Service available for {{availability|percentage, for example 99.5}} percent of each calendar month. This is a goal, not a promise, and no service credits apply. {{ours.short}} publishes the measured figure.</p>
+<p>The Service is available when {{available_means|the functions that must work, for example users can log in, open and save a plan}}. It is measured by {{measured_by|tool or method, from outside our own network, and how often}}.</p>
+<p>Availability in percent = (minutes in the month - excluded minutes - outage minutes) / (minutes in the month - excluded minutes) x 100. An outage starts when {{outage_starts|for example two checks in a row fail or the customer reports it, whichever is first}} and ends when the functions work again.</p>
+<p>{{ours.short}} shows the current state and past outages at {{status_url|web address}} and keeps the figures for {{keep_months|number}} months.</p>
+<aside class="note">Never sign a percentage you have not measured. Put your outages of the last months into a CSV file and run scripts/sla_calc.py history. If you have no measurements, choose "goal" and start measuring today. A promise that your hosting provider does not give you is a promise you pay for yourself. If the customer wants 99.9, show them the minutes: 99.9 percent leaves about 43 minutes in a 30-day month, day and night, at weekends too.</aside>
+</section>
+
+<section class="clause" id="excluded">
+<h2>What does not count</h2>
+<p>These minutes are excluded from the calculation:</p>
+<ol>
+<li>planned maintenance, announced at least {{maintenance_notice|for example two working days}} ahead, inside the window {{maintenance_window|days, hours, time zone}} and at most {{maintenance_hours|number}} hours a month;</li>
+<li>outages caused by equipment, networks or actions of {{theirs.short}} or its users;</li>
+<li>a suspension that the main agreement allows;</li>
+<li>events outside the control of {{ours.short}} as the main agreement defines them;</li>
+<li>functions marked as beta or test.</li>
+</ol>
+<p>A failure of a provider that {{ours.short}} chose, such as its hosting company, is not excluded for that reason alone.</p>
+<aside class="note">The last sentence will surprise your developer and please your customer. If you exclude hosting failures, nothing is left of the promise and a court may see it that way too (France: Civil Code Art. 1170; Germany: § 307(2) BGB). Urgent security updates outside the window count as outage. Fallback if that hurts: a small separate allowance per month.</aside>
+</section>
+
+<section class="clause" id="support">
+<h2>Support</h2>
+<p>Support is available at {{support_channel|email, phone, chat}} during {{support_hours|days, hours, time zone}} except public holidays in {{support_country|country}}. The times below run only during these hours<span data-if="oncall" data-label="on-call service outside support hours for the highest level">, but for level 1 they run day and night</span>.</p>
+<table>
+<thead><tr><th>Level</th><th>Meaning</th><th>First answer within</th><th>Update every</th><th>Goal for a solution</th></tr></thead>
+<tbody><tr data-each="severities"><td>{{.level|1, 2, 3}}</td><td>{{.meaning|what has to be broken}}</td><td>{{.response|time}}</td><td>{{.update|time}}</td><td>{{.goal|time}}</td></tr></tbody>
+</table>
+<p>{{theirs.short}} proposes the level when it reports a fault. {{ours.short}} may change it with a reason. A solution can also be a workaround. The goal in the last column is not a promise.</p>
+<aside class="note">Promise an answer, not a repair: nobody knows how long an unknown fault takes. Count the people who can answer at 3 in the morning. If it is one founder, do not choose on-call. They will ask for fixed repair times. Fallback: a fixed time for a workaround for level 1 only.</aside>
+</section>
+
+<section class="clause" id="credits" data-if="promise=binding">
+<h2>Service credits</h2>
+<p>If the availability in a month is below the promise, {{theirs.short}} gets this share of the fee for that month and for the affected Service as a credit:</p>
+<table>
+<thead><tr><th>Availability in the month</th><th>Credit</th></tr></thead>
+<tbody><tr data-each="credits"><td>below {{.below|percentage}} percent</td><td>{{.credit|percentage}} percent of the monthly fee</td></tr></tbody>
+</table>
+<p>Only the highest matching line applies. For an annual fee the monthly fee is one twelfth. {{theirs.short}} asks for the credit by email within {{claim_days|number}} days after the end of the month. {{ours.short}} deducts it from the next invoice, or pays it out if there is none.</p>
+<p>If the availability is below {{exit_below|percentage}} percent in {{exit_months|number}} months out of six, {{theirs.short}} may end the affected Order Form with {{exit_notice_days|number}} days' notice and gets back the fees paid for the time after its end.</p>
+<p>The credit settles the reduced value of the Service in that month. Further claims for damages stay possible under the liability clause of the main agreement, and the credit is deducted from them.</p>
+<aside class="note">Credits are a price reduction, not a fine. As a rule of thumb the ceiling is 10 to 30 percent of the monthly fee: check with scripts/sla_calc.py what one bad day would cost. Many suppliers write that credits are the only remedy. That reads badly, and in standard terms it can fail together with the liability clause. The right to leave after repeated failure is worth more to the customer than a higher credit, and costs you nothing if the service works.</aside>
+</section>
+</body>
+</html>

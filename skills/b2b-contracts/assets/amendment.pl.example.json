@@ -1,0 +1,44 @@
+{
+  "_status": {
+    "reviewed_by": null,
+    "reviewed_on": null
+  },
+  "_note": "Zmyślone firmy i liczby. Pokazuje kompletny plik danych, nie jest rekomendacją. Daty bez \"r.\", bo dodaje je wzór.",
+  "earlier_amendments": false,
+  "term_extended": true,
+  "price_changed": true,
+  "signature": "electronic",
+  "amendment_number": "1",
+  "date": "1 września 2027",
+  "ours": {
+    "short": "Zmianownik",
+    "name": "Zmianownik sp. z o.o.",
+    "register": "KRS 0000000000",
+    "address": "ul. Przykładowa 1, 00-000 Warszawa",
+    "email": "umowy@zmianownik.example",
+    "signatory": "Anna Przykładowa, prezeska zarządu"
+  },
+  "theirs": {
+    "short": "Bigco",
+    "name": "Bigco GmbH & Co. KG",
+    "register": "HRB 000, Berlin",
+    "address": "Musterweg 2, 10000 Berlin",
+    "email": "zakupy@bigco.example",
+    "signatory": "Bo Example, dyrektor zarządzający"
+  },
+  "agreement_name": "Umowa abonamentowa (SaaS)",
+  "agreement_date": "1 lutego 2027",
+  "last_amendment": "brak",
+  "effective_date": "1 października 2027",
+  "new_end_date": "30 września 2028",
+  "end_date": "29 lutego 2028",
+  "new_price": "56 zł za użytkownika i miesiąc",
+  "old_price": "60 zł za użytkownika i miesiąc",
+  "changes": [
+    {
+      "clause": "Zamówienie nr 2027-001, pkt 2, pozycja 1",
+      "old": "60 użytkowników",
+      "new": "90 użytkowników"
+    }
+  ]
+}

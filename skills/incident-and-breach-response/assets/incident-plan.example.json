@@ -1,0 +1,42 @@
+{
+  "_status": {"reviewed_by": null, "reviewed_on": null},
+  "_note": "Invented company and people. Shows a complete data file.",
+  "company": "Example Quillmoor OÜ",
+  "version": "4 January 2027",
+  "next_check": "1 July 2027",
+  "copies": "red folder in both homes, both phones, vault",
+  "triggers": "personal data may have been seen, changed or lost; a stranger has access; the product is down for more than two hours; money went to a wrong account",
+  "roles": [
+    {"role": "Decides, talks to lawyer and insurer", "name": "Ada Example", "phone": "+372 000 0001", "standin": "Bo Example"},
+    {"role": "Contains, saves evidence", "name": "Bo Example", "phone": "+372 000 0002", "standin": "Cy Example, contractor, +372 000 0006"},
+    {"role": "Writes log and messages", "name": "Ada Example", "phone": "+372 000 0001", "standin": "Dee Example, +372 000 0007"}
+  ],
+  "safe_channel": "phone group 'Quillmoor red'",
+  "off_authority": "Ada or Bo",
+  "off_switch": "host dashboard, maintenance mode; assistant: flag 'assistant_enabled'",
+  "log_sources": "host 90 days, database audit 90 days, mail 180 days, repository 180 days",
+  "decides_notice": "Ada Example",
+  "backups": "second account at another provider, Bo, tested 2 December 2026, 3 hours",
+  "contract_shortest": "24 hours from awareness, Example Hospital",
+  "contract_list": "red folder, page 3",
+  "authority": {"name": "Andmekaitse Inspektsioon", "form": "e-service with ID card, sign-in tested on 3 January 2027"},
+  "people_channel": "product email; backup: weekly export in the vault",
+  "others": [
+    {"who": "Insurer", "when": "the same day, before hiring a specialist", "how": "+372 000 0005, policy EX-000"},
+    {"who": "CERT-EE", "when": "attack or malware", "how": "raport.cert.ee"},
+    {"who": "Police", "when": "crime", "how": "cyber.politsei.ee"}
+  ],
+  "regimes": [
+    {"rule": "NIS2 (Küberturvalisuse seadus)", "applies": "no", "why": "4 people, hosted software, no listed service. Assumed, question for the lawyer"},
+    {"rule": "Cyber Resilience Act", "applies": "open", "why": "we offer a browser extension. Question for the lawyer"},
+    {"rule": "UK GDPR", "applies": "yes", "why": "about 40 users in the UK"}
+  ],
+  "help": [
+    {"who": "Lawyer, data protection", "contact": "Eva Example, +372 000 0003", "agreed": "answers on weekends"},
+    {"who": "Host", "contact": "security@host.example", "agreed": "support plan, reply in 4 hours"}
+  ],
+  "budget": "EUR 5,000",
+  "ransom_rule": "we do not pay. Any exception only after lawyer, insurer and police were heard",
+  "exercise": "March and September",
+  "exercise_result": "nobody but Bo could open the DNS account; fixed"
+}

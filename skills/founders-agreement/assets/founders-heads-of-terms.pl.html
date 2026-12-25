@@ -1,0 +1,213 @@
+<!doctype html>
+<html lang="pl">
+<head>
+<meta charset="utf-8">
+<meta name="review" content="both">
+<title>Ustalenia wspólników</title>
+</head>
+<body>
+<h1>Ustalenia wspólników</h1>
+<p class="meta">Materiał dla prawnika. Spółka: {{company|nazwa, forma prawna, zarejestrowana czy planowana}}; data: {{date|data}}. Obecni: {{present|imiona założycieli, którzy brali udział}}. Prawnik i termin spotkania: {{lawyer|imię, nazwisko i data albo: jeszcze nie wybrany}}.</p>
+
+<p><strong>To nie jest umowa.</strong> To lista decyzji, na podstawie której prawnik przygotuje umowę spółki i umowę wspólników. Powstała z pomocą AI, na podstawie ogólnych informacji, i nie sprawdził jej żaden prawnik. Nikt jej nie podpisuje i nikogo ona nie wiąże. Na jej podstawie nikt nie przenosi udziałów, nie płaci za nie i nie obiecuje ich innym osobom, dopóki strony nie podpiszą dokumentów prawnika w formie, której wymaga prawo.</p>
+<p data-if="one_side" data-label="w rozmowie brał udział tylko jeden założyciel">W przygotowaniu brał udział tylko jeden założyciel ({{present|imię}}). Każdy punkt poniżej to jego stanowisko, które trzeba jeszcze omówić z pozostałymi.</p>
+
+<aside class="note">Miejsca na podpis nie ma celowo. Zwykły podpis pod taką listą nie wystarczy do przeniesienia udziałów, a mógłby zostać odczytany jako zobowiązanie, którego nie chcieliście. Jeżeli ktoś chce coś podpisać, umówcie prawnika.</aside>
+
+<p>Status każdego punktu: <strong>uzgodnione</strong>, <strong>otwarte</strong> (kto i do kiedy rozstrzyga, podaje tabela na końcu) albo <strong>dla prawnika</strong>. W tekście piszemy o udziałach. W prostej spółce akcyjnej odpowiadają im akcje.</p>
+
+<section class="clause" id="goals">
+<h2>Cele</h2>
+<p>Cel na najbliższe trzy lata: {{goals.aim|jedno lub dwa zdania}}.</p>
+<p>Zysk: {{goals.profit|wypłacany czy inwestowany i według jakiej zasady}}. Inwestorzy zewnętrzni: {{goals.investors|tak, nie albo zdarzenie, które o tym zdecyduje}}.</p>
+<p class="plain"><strong>Status:</strong> {{status.goals|uzgodnione, otwarte albo dla prawnika}}.</p>
+</section>
+
+<section class="clause" id="roles">
+<h2>Role i obszary</h2>
+<table>
+<thead><tr><th>Obszar</th><th>Odpowiada</th><th>Decyduje sam</th><th>Uzgadnia z pozostałymi</th></tr></thead>
+<tbody>
+<tr data-each="areas"><td>{{.area|produkt, sprzedaż, finanse i sprawy prawne}}</td><td>{{.owner|jedna osoba}}</td><td>{{.alone|co}}</td><td>{{.together|co}}</td></tr>
+</tbody>
+</table>
+<p>Zarząd: {{roles.board|imiona}}. Reprezentacja spółki: {{roles.signing|zasada, na przykład: każdy samodzielnie}}.</p>
+<p class="plain"><strong>Status:</strong> {{status.roles|uzgodnione, otwarte albo dla prawnika}}.</p>
+<aside class="note">Udziały i miejsce w zarządzie to dwie różne rzeczy. Członka zarządu sp. z o.o. można odwołać w każdym czasie uchwałą wspólników, chyba że umowa spółki ogranicza to do ważnych powodów (art. 203 § 1 i 2 KSH). Bez takiego zapisu większość może odwołać z zarządu mniejszościowego założyciela.</aside>
+</section>
+
+<section class="clause" id="time">
+<h2>Czas pracy</h2>
+<table>
+<thead><tr><th>Założyciel</th><th>Godzin tygodniowo teraz</th><th>Pełny wymiar od</th><th>Jeżeli ten termin minie</th></tr></thead>
+<tbody>
+<tr data-each="time"><td>{{.founder|imię}}</td><td>{{.hours|liczba}}</td><td>{{.full_time|data albo warunek}}</td><td>{{.otherwise|co się wtedy dzieje}}</td></tr>
+</tbody>
+</table>
+<p class="plain"><strong>Status:</strong> {{status.time|uzgodnione, otwarte albo dla prawnika}}.</p>
+</section>
+
+<section class="clause" id="pay">
+<h2>Wynagrodzenie i wydatki</h2>
+<p>Wynagrodzenie: {{pay.salary|brak do jakiego zdarzenia, potem ile}}. Wydatki: {{pay.expenses|limit i kto zatwierdza}}.</p>
+<p>Pożyczki założycieli dla spółki: {{pay.loans|kwota i warunki albo: brak}}.</p>
+<p class="plain"><strong>Status:</strong> {{status.pay|uzgodnione, otwarte albo dla prawnika}}.</p>
+<aside class="note">Umowy między spółką a członkiem zarządu, także o wynagrodzenie, podpisuje za spółkę rada nadzorcza albo pełnomocnik powołany uchwałą wspólników (art. 210 § 1 KSH). Umowa kredytu, pożyczki lub poręczenia między spółką a członkiem zarządu wymaga zgody zgromadzenia wspólników (art. 15 § 1 KSH). Formę wynagrodzenia, składki i podatek omówcie z księgowością.</aside>
+</section>
+
+<section class="clause" id="equity">
+<h2>Podział udziałów</h2>
+<table>
+<thead><tr><th>Kto</th><th>Udział w procentach</th><th>Płaci za udziały</th></tr></thead>
+<tbody>
+<tr data-each="equity"><td>{{.holder|założyciel albo pula dla zespołu}}</td><td>{{.stake|liczba bez znaku procentu}}</td><td>{{.price|kwota i waluta}}</td></tr>
+</tbody>
+</table>
+<p>Uzasadnienie: {{split.reason|jedno zdanie, które powtórzyłby każdy z Was}}.</p>
+<p>Wynik kalkulatora wkładów: {{split.calculator|procent dla każdego albo: nie użyto}}. Do podziału wracamy, gdy nastąpi: {{split.review|zdarzenie albo data}}.</p>
+<p>Pula dla zespołu i nowi wspólnicy: {{split.dilution|wielkość albo zdarzenie i kto oddaje na to udziały}}.</p>
+<p class="plain"><strong>Status:</strong> {{status.equity|uzgodnione, otwarte albo dla prawnika}}.</p>
+<aside class="note">Progi, o których warto pamiętać: zmiana umowy sp. z o.o. wymaga dwóch trzecich głosów (art. 246 § 1 KSH), a prostej spółki akcyjnej trzech czwartych (art. 300[98] § 2 KSH). Umowa może je podnieść. Kto ma więcej niż jedną trzecią głosów w sp. z o.o., może zablokować zmianę umowy. Praca nie może być wkładem na udziały w sp. z o.o. (art. 14 § 1 KSH), a w prostej spółce akcyjnej może być wkładem na akcje (art. 300[2] § 2 KSH).</aside>
+</section>
+
+<section class="clause" id="vesting">
+<h2>Nabywanie praw do udziałów w czasie (vesting)</h2>
+<p>Okres w miesiącach: {{vesting.period|liczba}}. Okres początkowy bez nabycia (cliff) w miesiącach: {{vesting.cliff|liczba}}. Początek: {{vesting.start|data}}. Kroki: {{vesting.steps|co miesiąc albo co kwartał}}.</p>
+<p>Zaliczenie dotychczasowej pracy: {{vesting.credit|liczba miesięcy dla każdego założyciela albo: brak}}. Praca w niepełnym wymiarze: {{vesting.part_time|zasada}}.</p>
+<p>Sprzedaż spółki przed końcem okresu: {{vesting.sale|zasada}}.</p>
+<p class="plain"><strong>Status:</strong> {{status.vesting|uzgodnione, otwarte albo dla prawnika}}.</p>
+<aside class="note">Założyciele mają udziały od pierwszego dnia. Vesting działa tylko wtedy, gdy istnieje ważny sposób odebrania udziałów niezapracowanych bez pomocy osoby, która odchodzi. To pierwsze zadanie dla prawnika, a możliwe drogi opisuje załącznik o spółce.</aside>
+</section>
+
+<section class="clause" id="leaving">
+<h2>Odejście wspólnika</h2>
+<table>
+<thead><tr><th>Zdarzenie</th><th>Kategoria</th><th>Udziały niezapracowane</th><th>Udziały zapracowane</th></tr></thead>
+<tbody>
+<tr data-each="leaver_events"><td>{{.event|lista zamknięta, bez zwrotu: inne szkodliwe działanie}}</td><td>{{.kind|dobre, neutralne albo złe odejście}}</td><td>{{.unearned|cena}}</td><td>{{.earned|zostają albo odkup i cena}}</td></tr>
+</tbody>
+</table>
+<p>Wartość godziwą ustala się tak: {{leaving.value|metoda}}. Kto może kupić: {{leaving.buyer|imiona albo kolejność}}. Zapłata: {{leaving.payment|od razu czy w ratach}}.</p>
+<p>Czas na skorzystanie z prawa odkupu, liczony w dniach od odejścia: {{leaving.window|liczba}}. Kto stwierdza złe odejście: {{leaving.decider|zasada}}.</p>
+<p>Odchodzący, który zachowuje udziały: {{leaving.votes|jak głosuje w sprawie sprzedaży spółki}}.</p>
+<p class="plain"><strong>Status:</strong> {{status.leaving|uzgodnione, otwarte albo dla prawnika}}.</p>
+<aside class="note">Odkup "za złotówkę" może nie obronić się w sądzie. Przy przymusowym umorzeniu ustawa wyznacza dolną granicę ceny. Przy sprzedaży lub ofercie sąd może uznać skrajną cenę za sprzeczną z zasadami współżycia społecznego (art. 58 § 2 KC), a rażąco wygórowaną karę umowną zmniejszyć (art. 484 § 2 KC). O cenę dla każdej kategorii zapytajcie prawnika. Bez umowy sąd wyłącza wspólnika sp. z o.o. tylko z ważnych przyczyn i na żądanie wszystkich pozostałych, którzy mają razem ponad połowę kapitału (art. 266 § 1 KSH). Przy podziale 50 na 50 nikt tego nie uzyska.</aside>
+</section>
+
+<section class="clause" id="rights">
+<h2>Prawa do kodu, marki i kont</h2>
+<table>
+<thead><tr><th>Co</th><th>Kto stworzył</th><th>Kto ma dziś</th><th>Umowa</th><th>Do zrobienia</th></tr></thead>
+<tbody>
+<tr data-each="assets"><td>{{.item|kod, domena, logo, dane, nazwa}}</td><td>{{.maker|imię}}</td><td>{{.holder|konto albo osoba}}</td><td>{{.contract|tak albo nie}}</td><td>{{.action|przeniesienie na spółkę i termin}}</td></tr>
+</tbody>
+</table>
+<p>Każdy założyciel przenosi na spółkę wszystkie prawa do tego, co stworzył dla przedsięwzięcia przed jej założeniem i po nim. Robi to w osobnej umowie w formie pisemnej. Wszystkie konta należą do spółki i mają po dwóch administratorów.</p>
+<p class="plain"><strong>Status:</strong> {{status.rights|uzgodnione, otwarte albo dla prawnika}}.</p>
+<aside class="note">Przeniesienie autorskich praw majątkowych bez formy pisemnej jest nieważne (art. 53 prawa autorskiego), a umowa o wszystkie przyszłe utwory jest w tej części nieważna (art. 41 ust. 3). Wzór jest w umiejętności <strong>ip-and-open-source</strong>: ip-assignment.pl.html.</aside>
+</section>
+
+<section class="clause" id="decisions">
+<h2>Decyzje</h2>
+<p>Zgody wszystkich założycieli wymagają: {{decisions.all|krótka lista zamknięta}}.</p>
+<p>Każdy założyciel sam może wydać nie więcej niż {{decisions.limit|kwota i waluta, na jeden wydatek albo na miesiąc}}. O pozostałych sprawach decyduje osoba odpowiedzialna za obszar.</p>
+<p class="plain"><strong>Status:</strong> {{status.decisions|uzgodnione, otwarte albo dla prawnika}}.</p>
+<aside class="note">Rozporządzenie prawem albo zobowiązanie o wartości dwukrotnie wyższej niż kapitał zakładowy sp. z o.o. wymaga uchwały wspólników, chyba że umowa spółki stanowi inaczej (art. 230 KSH). Przy niskim kapitale to codzienne wydatki. Zapytajcie prawnika, czy ten wymóg wyłączyć i jaki limit wpisać w zamian.</aside>
+</section>
+
+<section class="clause" id="deadlock">
+<h2>Pat decyzyjny</h2>
+<ol>
+<li>{{deadlock.pause|przerwa ilu dni; spółka działa na dotychczasowych zasadach}}</li>
+<li>{{deadlock.outsider|wskazana osoba albo mediator}}</li>
+<li>{{deadlock.casting|kto potem rozstrzyga i w jakich sprawach}}</li>
+<li>{{deadlock.buyout|jak jeden wykupuje drugiego i jak ustala się cenę}}</li>
+</ol>
+<p class="plain"><strong>Status:</strong> {{status.deadlock|uzgodnione, otwarte albo dla prawnika}}.</p>
+</section>
+
+<section class="clause" id="competition">
+<h2>Poufność, inna praca, konkurencja</h2>
+<p>Poufne: {{outside.secret|co i jak długo po odejściu}}.</p>
+<p>Inna praca, na którą się zgadzamy: {{outside.allowed|dla każdego założyciela}}. Zakaz w czasie współpracy: {{outside.forbidden|wąska definicja}}.</p>
+<p>Zakaz po odejściu: {{outside.after|liczba miesięcy, definicja, obszar, płatny czy nie}}. Zakaz pozyskiwania klientów i personelu po odejściu: {{outside.approach|liczba miesięcy}}.</p>
+<p class="plain"><strong>Status:</strong> {{status.outside|uzgodnione, otwarte albo dla prawnika}}.</p>
+<aside class="note">Założyciel, który nadal pracuje na etacie, czyta najpierw własną umowę o pracę: zakaz konkurencji i prawa pracodawcy do kodu. Jeżeli założyciel będzie pracownikiem spółki, zakaz po ustaniu zatrudnienia wymaga formy pisemnej i odszkodowania (art. 101[2] i 101[3] Kodeksu pracy). Dla wspólnika bez etatu granice zakazu ustala prawnik.</aside>
+</section>
+
+<section class="clause" id="sale">
+<h2>Sprzedaż udziałów i sprzedaż spółki</h2>
+<p>Zakaz sprzedaży udziałów obowiązuje do: {{sale.lock|data albo zdarzenie}}. Potem: {{sale.first_refusal|zgoda spółki albo pierwszeństwo pozostałych}}.</p>
+<p>Prawo przyłączenia się do sprzedaży (tag along): {{sale.tag|warunki}}. Obowiązek przyłączenia się do sprzedaży (drag along): {{sale.drag|większość i cena minimalna}}.</p>
+<p class="plain"><strong>Status:</strong> {{status.sale|uzgodnione, otwarte albo dla prawnika}}.</p>
+<aside class="note">Umowa sp. z o.o. może uzależnić zbycie udziału od zgody spółki albo ograniczyć je inaczej. Gdy spółka odmówi zgody, sąd rejestrowy może pozwolić na zbycie z ważnych powodów (art. 182 KSH). W prostej spółce akcyjnej: art. 300[39] (zgoda) i 300[42] (pierwszeństwo). Prawnik wskazuje, co musi być w umowie spółki, a co wystarczy w umowie wspólników, która wiąże tylko jej strony.</aside>
+</section>
+
+<section class="clause" id="life">
+<h2>Śmierć, choroba, rozwód, długi</h2>
+<p>Śmierć lub długa choroba: {{life.illness|kategoria, prawo odkupu, raty}}. Małżonkowie i spadkobiercy: {{life.family|pytanie dla prawnika}}.</p>
+<p class="plain"><strong>Status:</strong> {{status.life|uzgodnione, otwarte albo dla prawnika}}.</p>
+<aside class="note">Umowa sp. z o.o. może ograniczyć albo wyłączyć wejście spadkobierców do spółki, ale musi wtedy określić warunki ich spłaty, inaczej zapis jest bezskuteczny (art. 183 § 1 KSH). Może też ograniczyć wejście małżonka, gdy udziały są objęte wspólnością majątkową (art. 183[1] KSH). Każdy z Was mówi prawnikowi, jaki ma ustrój majątkowy w małżeństwie.</aside>
+</section>
+
+<section class="clause" id="review">
+<h2>Przegląd ustaleń</h2>
+<p>Do tej listy wracamy raz w roku ({{review.date|dzień i miesiąc}}) oraz gdy nastąpi: {{review.events|nowa rola, nowy wspólnik, przejście na pełny wymiar}}.</p>
+<p class="plain"><strong>Status:</strong> {{status.review|uzgodnione, otwarte albo dla prawnika}}.</p>
+</section>
+
+<section class="annex" id="country">
+<h2>Spółka i mechanizm vestingu w Polsce</h2>
+<p data-if="legal_form=spzoo" data-label="forma spółki: spzoo, psa albo undecided (jeszcze nie wiemy)">Wybrana forma: spółka z ograniczoną odpowiedzialnością.</p>
+<p data-if="legal_form=psa">Wybrana forma: prosta spółka akcyjna.</p>
+<p data-if="legal_form=undecided">Forma spółki nie jest wybrana. Prosimy prawnika o porównanie obu.</p>
+<table>
+<thead><tr><th>Zagadnienie</th><th>Sp. z o.o.</th><th>Prosta spółka akcyjna</th></tr></thead>
+<tbody>
+<tr><td>Forma przeniesienia</td><td>pisemna z podpisami notarialnie poświadczonymi; w spółce z wzorca S24 także na wzorcu w systemie, z podpisem kwalifikowanym, zaufanym albo osobistym (art. 180 KSH)</td><td>dokumentowa pod rygorem nieważności (art. 300[36] § 4 KSH); nabycie następuje z chwilą wpisu w rejestrze akcjonariuszy (art. 300[37] § 1 KSH)</td></tr>
+<tr><td>Umorzenie za zgodą wspólnika</td><td>tylko gdy przewiduje je umowa spółki, po wpisie spółki do rejestru; za zgodą wspólnika może nastąpić bez wynagrodzenia (art. 199 § 1 i 3 KSH)</td><td>możliwe za zgodą akcjonariusza; umorzenie jest zmianą umowy spółki (art. 300[44] § 1 i 2 KSH)</td></tr>
+<tr><td>Umorzenie przymusowe</td><td>przesłanki i tryb w umowie spółki, uchwała z uzasadnieniem; wynagrodzenie nie niższe niż aktywa netto na udział z ostatniego rocznego sprawozdania, pomniejszone o kwotę przeznaczoną do podziału między wspólników (art. 199 § 1 i 2 KSH)</td><td>przesłanki w umowie spółki; spłata nie niższa niż wartość godziwa akcji; dodanie do umowy później wymaga zgody uprawnionego z akcji (art. 300[45] KSH)</td></tr>
+<tr><td>Umorzenie automatyczne</td><td>umowa spółki może je przewidzieć na wypadek określonego zdarzenia; stosuje się zasady umorzenia przymusowego, także o cenie (art. 199 § 4 KSH)</td><td>umowa spółki może je przewidzieć na wypadek określonego zdarzenia; nie dochodzi do skutku, gdy spółka nie ma środków na pełną spłatę (art. 300[46] KSH)</td></tr>
+<tr><td>Praca jako wkład</td><td>nie (art. 14 § 1 KSH)</td><td>tak, na pokrycie akcji, ale nie na kapitał akcyjny (art. 300[2] § 2 i art. 14 § 1 KSH)</td></tr>
+<tr><td>Zmiana umowy spółki</td><td>dwie trzecie głosów, a istotna zmiana przedmiotu działalności trzy czwarte (art. 246 § 1 KSH)</td><td>trzy czwarte głosów (art. 300[98] § 2 KSH)</td></tr>
+</tbody>
+</table>
+<p>Mechanizm, o który pytamy: {{country_note.mechanism|nieodwołalna oferta sprzedaży, umowa przedwstępna, umorzenie albo ich połączenie}}.</p>
+<p>Orzecznictwo o cenie przy odejściu: {{country_note.courts|streszczenie ze źródłem albo: nie wiemy, pytamy}}.</p>
+<p>Podatki i zgłoszenia: {{country_note.tax|strona organu i data odczytu albo: pytamy doradcę podatkowego}}.</p>
+<aside class="note">Tabela podaje przepisy, a nie poradę dla Waszej spółki. Prawnik sprawdza ich aktualne brzmienie. Obietnica przeniesienia udziałów działa bez współpracy odchodzącego tylko wtedy, gdy ma formę wymaganą dla samego przeniesienia (art. 390 § 2 KC). Umowa przedwstępna bez terminu wygasa praktycznie po roku, jeżeli nikt nie wyznaczy terminu (art. 389 § 2 KC), więc przy czteroletnim vestingu termin trzeba wpisać i musi być dłuższy niż cały okres. Roszczenia z umowy przedwstępnej przedawniają się po roku od dnia, w którym umowa przyrzeczona miała być zawarta (art. 390 § 3 KC).</aside>
+<aside class="note">Od 18 lutego 2027 r. zgoda na wpis w rejestrze akcjonariuszy prostej spółki akcyjnej, gdy wpis wykreśla lub zmienia czyjeś uprawnienia, wymaga podpisu poświadczonego notarialnie, podpisu w obecności osoby upoważnionej przez prowadzącego rejestr albo podpisu kwalifikowanego, zaufanego lub osobistego (art. 300[34] § 3 KSH, zmiana Dz.U. 2026 poz. 176). Sam e-mail przestaje więc wystarczać do sprawnego wpisu.</aside>
+</section>
+
+<section class="annex" id="lawyer">
+<h2>Dla prawnika</h2>
+<h3>Punkty otwarte</h3>
+<table data-if="has_open" data-label="czy są punkty otwarte">
+<thead><tr><th>Punkt</th><th>Co jest otwarte</th><th>Kto rozstrzyga</th><th>Do kiedy</th></tr></thead>
+<tbody>
+<tr data-each="open_points"><td>{{.point|numer albo nazwa}}</td><td>{{.question|pytanie w jednym zdaniu}}</td><td>{{.who|imię}}</td><td>{{.by|data}}</td></tr>
+</tbody>
+</table>
+<p data-if="!has_open">Brak.</p>
+<h3>Pytania</h3>
+<ol>
+<li>Które ustalenia muszą znaleźć się w umowie spółki, aby wiązały spółkę i nowych wspólników, a które wystarczy zapisać w umowie wspólników?</li>
+<li>Czy przy naszych planach lepsza będzie sp. z o.o., czy prosta spółka akcyjna? Czy umowę z wzorca S24 da się dopasować do tych ustaleń?</li>
+<li>Jaki mechanizm i jaka forma pozwolą odkupić udziały bez współpracy osoby, która odchodzi? Z jakim terminem?</li>
+<li>Czy cena przy złym odejściu obroni się w sądzie?</li>
+<li>Jak przenieść na spółkę to, co powstało przed jej założeniem, i kto podpisze umowę za spółkę, gdy twórca jest w zarządzie?</li>
+<li>Co stanie się z udziałami przy śmierci, rozwodzie albo długach wspólnika?</li>
+<li>Jakie podatki powstaną na początku, przy odkupie i przy umorzeniu? (doradca podatkowy)</li>
+<li data-each="extra_questions">{{.value|kolejne pytanie}}</li>
+</ol>
+<h3>Co przynosimy</h3>
+<ul>
+<li>ten dokument, podział udziałów z danymi wejściowymi i harmonogram vestingu;</li>
+<li>umowę spółki albo jej projekt i odpis z KRS;</li>
+<li>listę kont i domen oraz umowy z grafikami i programistami;</li>
+<li>wcześniejsze dokumenty między nami: warunki próby, wiadomości o udziałach, pożyczki;</li>
+<li>umowę o pracę założyciela, który nadal ma etat.</li>
+</ul>
+</section>
+</body>
+</html>

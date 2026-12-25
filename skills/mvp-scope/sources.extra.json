@@ -1,0 +1,119 @@
+[
+  {
+    "topic": "Method: scoping and launching a first version (Y Combinator and Paul Graham, used as one view and translated to Europe)",
+    "sources": [
+      {
+        "title": "Y Combinator, Michael Seibel: How to plan an MVP (Startup School, 2019)",
+        "url": "https://www.ycombinator.com/library/6f-how-to-plan-an-mvp",
+        "note": "definition of an MVP, order of work before launch, lean versus heavy first versions, time box first, write the list down, cut it again, users give problems not features",
+        "opened": "2026-12-24"
+      },
+      {
+        "title": "Y Combinator, Michael Seibel: How to build an MVP (2023)",
+        "url": "https://www.ycombinator.com/library/Io-how-to-build-an-mvp",
+        "note": "learning starts with a product in front of a user, first users are the ones in most pain, the 'does a desperate customer need it' cutting test, deadlines of weeks",
+        "opened": "2026-12-24"
+      },
+      {
+        "title": "Paul Graham: Do Things that Don't Scale (2013)",
+        "url": "https://paulgraham.com/ds.html",
+        "note": "recruit users by hand, narrow first market, build for one customer like a consultant, do manually what will be automated later, big launches rarely work",
+        "opened": "2026-12-24"
+      },
+      {
+        "title": "Y Combinator: YC's essential startup advice (2020)",
+        "url": "https://www.ycombinator.com/library/4D-yc-s-essential-startup-advice",
+        "note": "launch early, the version that gives most of the value for a fraction of the work, a few customers with a burning problem over many with a mild one",
+        "opened": "2026-12-24"
+      }
+    ]
+  },
+  {
+    "topic": "AI builders and no-code: prices, way of working, export",
+    "sources": [
+      {
+        "title": "Lovable: Best practices",
+        "url": "https://docs.lovable.dev/tips-tricks/best-practice",
+        "note": "smallest first version, plan before building, one change per prompt, sample data first, database and sign-in later, bookmarks, reverting restores code not data, security scan and two-user test",
+        "opened": "2026-12-24"
+      },
+      {
+        "title": "Lovable: GitHub integration",
+        "url": "https://docs.lovable.dev/integrations/github",
+        "note": "two-way sync on all plans, repository created in the connected account or organisation, what happens on transfer or deletion, codebase download on paid plans",
+        "opened": "2026-12-24"
+      },
+      {
+        "title": "Lovable: Pricing",
+        "url": "https://lovable.dev/pricing",
+        "note": "the subscription contains credits; credits pay for building, running the backend and AI features",
+        "opened": "2026-12-24"
+      },
+      {
+        "title": "Lovable: Security",
+        "url": "https://docs.lovable.dev/features/security",
+        "note": "what the automatic and deeper checks cover, where secrets go, and the vendor's statement that the owner remains responsible and the checks do not replace a full review",
+        "opened": "2026-12-24"
+      },
+      {
+        "title": "Lovable: Cloud",
+        "url": "https://docs.lovable.dev/features/cloud",
+        "note": "built on Supabase's open-source foundation, region cannot be changed once the backend is on, removing a database deletes backups, accounts and files, migration is by hand",
+        "opened": "2026-12-24"
+      },
+      {
+        "title": "Bubble: Pricing",
+        "url": "https://bubble.io/pricing",
+        "note": "use is metered in workload units with overage; the choice of hosting location depends on the plan",
+        "opened": "2026-12-24"
+      }
+    ]
+  },
+  {
+    "topic": "Ownership of code and supplier contracts",
+    "sources": [
+      {
+        "title": "Directive 2009/24/EC on the legal protection of computer programs, Art. 2",
+        "url": "https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:32009L0024",
+        "note": "Art. 2(3): the employer exercises the economic rights in a program an employee creates in the course of their duties, unless agreed otherwise",
+        "opened": "2026-12-24"
+      },
+      {
+        "title": "Germany, Urheberrechtsgesetz § 29",
+        "url": "https://www.gesetze-im-internet.de/urhg/__29.html",
+        "note": "copyright cannot be transferred; rights of use are granted instead",
+        "opened": "2026-12-24"
+      },
+      {
+        "title": "Germany, Urheberrechtsgesetz § 69b",
+        "url": "https://www.gesetze-im-internet.de/urhg/__69b.html",
+        "note": "programs written by employees and in service relationships: the employer alone exercises the economic rights unless agreed otherwise",
+        "opened": "2026-12-24"
+      },
+      {
+        "title": "UK, Copyright, Designs and Patents Act 1988, s. 90",
+        "url": "https://www.legislation.gov.uk/ukpga/1988/48/section/90",
+        "note": "s. 90(3): an assignment must be in writing and signed by or on behalf of the assignor",
+        "opened": "2026-12-24"
+      },
+      {
+        "title": "UK, Copyright, Designs and Patents Act 1988, s. 11",
+        "url": "https://www.legislation.gov.uk/ukpga/1988/48/section/11",
+        "note": "the author is the first owner; the employer for works made in the course of employment",
+        "opened": "2026-12-24"
+      },
+      {
+        "title": "UK Intellectual Property Office: Ownership of copyright works",
+        "url": "https://www.gov.uk/guidance/ownership-of-copyright-works",
+        "note": "a commissioner does not own a commissioned work without a written agreement and may hold only an implied licence",
+        "opened": "2026-12-24"
+      },
+      {
+        "title": "GDPR, Art. 28 (processor)",
+        "url": "https://gdpr-info.eu/art-28-gdpr/",
+        "note": "what a contract with a supplier who can reach personal data must contain; prior written authorisation for sub-processors",
+        "opened": "2026-12-24"
+      }
+    ]
+  }
+]

@@ -1,0 +1,81 @@
+<!doctype html>
+<html lang="pl">
+<head>
+<meta charset="utf-8">
+<meta name="review" content="lawyer">
+<title>Zgłoszenie naruszenia ochrony danych osobowych</title>
+</head>
+<body>
+<h1>Zgłoszenie naruszenia ochrony danych osobowych</h1>
+<p class="meta">Do: {{authority|organ nadzorczy, w Polsce Prezes Urzędu Ochrony Danych Osobowych}}. Podstawa: art. 33 rozporządzenia (UE) 2016/679 (RODO). Przygotowano: {{prepared|data i godzina}}.</p>
+<aside class="note">Organ przyjmuje zgłoszenia na własnym formularzu. Ta strona służy do zebrania i sprawdzenia treści, potem przepisz ją do formularza. Jeżeli prawnik nie zdąży odpowiedzieć przed upływem 72 godzin, założyciel decyduje, czy wysłać krótkie zgłoszenie wstępne z samymi pewnymi faktami. Resztę można przekazać później, sukcesywnie (art. 33 ust. 4). Nie wpisuj nazwisk osób, których dotyczy naruszenie, haseł ani kluczy.</aside>
+
+<h2>Rodzaj zgłoszenia</h2>
+<p data-if="kind=initial" data-label="zgłoszenie wstępne, kompletne czy uzupełniające">To jest <strong>zgłoszenie wstępne</strong>. Nadal wyjaśniamy zdarzenie. Brakujące informacje przekażemy do {{next_update|data}}.</p>
+<p data-if="kind=complete">To jest <strong>zgłoszenie kompletne</strong>.</p>
+<p data-if="kind=follow-up">To jest <strong>zgłoszenie uzupełniające</strong> do zgłoszenia {{reference|numer pierwszego zgłoszenia}}. Zmienia ono punkty wskazane poniżej.</p>
+
+<h2>Kto zgłasza</h2>
+<table>
+<tbody>
+<tr><th>Administrator</th><td>{{controller.name|pełna nazwa firmy}}, {{controller.register|rejestr i numer, np. KRS}}, {{controller.address|adres}}</td></tr>
+<tr><th>Kontakt w tej sprawie</th><td>{{contact.name|imię, nazwisko i funkcja; inspektor ochrony danych, jeżeli jest wyznaczony}}, {{contact.email|e-mail}}, {{contact.phone|telefon}}</td></tr>
+<tr data-if="processor_involved" data-label="do naruszenia doszło u podmiotu przetwarzającego"><th>Podmiot przetwarzający</th><td>{{processor.name|firma i adres}}, usługa: {{processor.service|co dla nas robi}}. Zawiadomił nas {{processor.informed|data i godzina}}.</td></tr>
+<tr><th>Inne państwa</th><td>{{countries|państwa UE i EOG, w których mieszkają osoby, których dotyczy naruszenie, albo brak}}</td></tr>
+</tbody>
+</table>
+
+<h2>Kiedy</h2>
+<table>
+<tbody>
+<tr><th>Początek naruszenia</th><td>{{times.began|data i godzina, ustalone lub szacowane}}</td></tr>
+<tr><th>Pierwszy sygnał</th><td>{{times.first_sign|data i godzina, skąd: użytkownik, monitoring, osoba trzecia}}</td></tr>
+<tr><th>Stwierdzenie naruszenia</th><td>{{times.aware|data i godzina}}. Na jakiej podstawie: {{times.aware_reason|co dało wystarczającą pewność}}</td></tr>
+<tr><th>Koniec naruszenia</th><td>{{times.ended|data i godzina albo: nadal trwa}}</td></tr>
+</tbody>
+</table>
+<p data-if="late" data-label="zgłoszenie po upływie 72 godzin">Zgłaszamy naruszenie po upływie 72 godzin od jego stwierdzenia. Przyczyny opóźnienia: {{late_reasons|fakty w kolejności zdarzeń}}</p>
+
+<h2>Co się stało</h2>
+<p>{{description|od trzech do sześciu zdań: co, w jaki sposób, w którym systemie, jak to wykryto}}</p>
+<table>
+<tbody>
+<tr><th>Charakter naruszenia</th><td>{{breach_kind|poufność, integralność, dostępność albo kilka z nich}}</td></tr>
+<tr><th>Przyczyna</th><td>{{cause|ustalona, przypuszczalna albo jeszcze nieznana}}</td></tr>
+<tr><th>Kto miał dostęp do danych</th><td>{{recipient|nieznana osoba, znany odbiorca, według logów nikt}}</td></tr>
+</tbody>
+</table>
+
+<h2>Osoby i dane</h2>
+<table>
+<thead><tr><th>Kategoria osób</th><th>Przybliżona liczba osób</th><th>Kategorie danych</th><th>Przybliżona liczba wpisów</th></tr></thead>
+<tbody>
+<tr data-each="groups"><td>{{.who|użytkownicy, pracownicy, dzieci}}</td><td>{{.people|liczba lub przedział}}</td><td>{{.data|kategorie danych}}</td><td>{{.records|liczba lub przedział}}</td></tr>
+</tbody>
+</table>
+<p data-if="special_data" data-label="szczególne kategorie danych, dane o wyrokach albo dane dzieci">Naruszenie obejmuje dane szczególnych kategorii (art. 9 RODO), dane o wyrokach skazujących (art. 10 RODO) lub dane dzieci: {{special_detail|jakie i w jakim zakresie}}.</p>
+<p>Zabezpieczenia stosowane przed naruszeniem: {{protection|szyfrowanie, skróty haseł i metoda, kontrola dostępu, pseudonimizacja, czy klucze są bezpieczne}}</p>
+
+<h2>Możliwe konsekwencje dla osób</h2>
+<p>{{consequences|co realnie może je spotkać, jak poważne to jest, jak prawdopodobne i dlaczego tak oceniamy}}</p>
+
+<h2>Co zrobiliśmy i co zrobimy</h2>
+<table>
+<thead><tr><th>Środek</th><th>Cel</th><th>Wykonano lub planujemy, data</th></tr></thead>
+<tbody>
+<tr data-each="measures"><td>{{.what|środek}}</td><td>{{.why|zatrzymanie, ograniczenie szkód, zapobieganie}}</td><td>{{.when|data}}</td></tr>
+</tbody>
+</table>
+
+<h2>Zawiadomienie osób, których dane dotyczą</h2>
+<p data-if="people_told=yes" data-label="czy zawiadamiamy osoby, których dane dotyczą">Zawiadomiliśmy je {{people_when|data}}, sposób: {{people_how|kanał}}. Treść zawiadomienia załączamy.</p>
+<p data-if="people_told=planned">Zawiadomimy je do {{people_when|data}}, sposób: {{people_how|kanał}}. Projekt zawiadomienia załączamy.</p>
+<p data-if="people_told=no">Obecnie ich nie zawiadamiamy. Powód: {{people_reason|brak wysokiego ryzyka albo wskazany warunek z art. 34 ust. 3 RODO wraz z faktami}}</p>
+
+<h2>Inne zgłoszenia</h2>
+<p>{{other_reports|Policja lub prokuratura z numerem sprawy, CSIRT, inne organy albo brak}}</p>
+
+<h2>Czego jeszcze nie wiemy</h2>
+<p>{{open_points|co pozostaje do ustalenia i kiedy spodziewamy się odpowiedzi}}</p>
+</body>
+</html>

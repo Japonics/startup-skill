@@ -1,0 +1,112 @@
+{
+  "id": "how-you-work",
+  "type": "builder",
+  "title": {
+    "pl": "Zasady pracy na jednej stronie",
+    "en": "Working rules on one page"
+  },
+  "intro": {
+    "pl": "Wypełnijcie to razem w pół godziny. Wynik wklejcie do bazy wiedzy.",
+    "en": "Fill this in together in half an hour, then paste the result into your knowledge base."
+  },
+  "fields": [
+    {
+      "id": "goal",
+      "label": {
+        "pl": "Cel na ten kwartał",
+        "en": "Goal for this quarter"
+      },
+      "placeholder": {
+        "pl": "30 gabinetów płaci za aplikację",
+        "en": "30 practices pay for the app"
+      }
+    },
+    {
+      "id": "owners",
+      "label": {
+        "pl": "Kto decyduje o czym",
+        "en": "Who decides what"
+      },
+      "placeholder": {
+        "pl": "Produkt: Freya. Sprzedaż i ceny: Mateo. Umowy i pieniądze: oboje",
+        "en": "Product: Freya. Sales and prices: Mateo. Contracts and money: both"
+      },
+      "multiline": true
+    },
+    {
+      "id": "limit",
+      "label": {
+        "pl": "Kwota bez pytania",
+        "en": "Amount without asking"
+      },
+      "placeholder": {
+        "pl": "100 € jednorazowo, 30 € miesięcznie",
+        "en": "€100 once, €30 a month"
+      }
+    },
+    {
+      "id": "approver",
+      "label": {
+        "pl": "Kto zatwierdza większe zakupy i jak szybko",
+        "en": "Who approves larger purchases, and how fast"
+      },
+      "placeholder": {
+        "pl": "Mateo, do końca następnego dnia",
+        "en": "Mateo, by the end of the next day"
+      }
+    },
+    {
+      "id": "no",
+      "label": {
+        "pl": "Czego teraz nie robimy",
+        "en": "What we are not doing now"
+      },
+      "placeholder": {
+        "pl": "Aplikacji mobilnej, drugiej wersji językowej, funkcji dla jednego klienta",
+        "en": "A mobile app, a second language, features for one customer"
+      },
+      "multiline": true
+    },
+    {
+      "id": "meeting",
+      "label": {
+        "pl": "Stałe spotkanie",
+        "en": "Regular meeting"
+      },
+      "placeholder": {
+        "pl": "Poniedziałek 10:00, 30 minut",
+        "en": "Monday 10:00, 30 minutes"
+      }
+    },
+    {
+      "id": "urgent",
+      "label": {
+        "pl": "Co jest pilne i jak to zgłosić",
+        "en": "What is urgent and how to report it"
+      },
+      "placeholder": {
+        "pl": "Klienci nie mogą się zalogować: telefon. Reszta: wiadomość, odpowiedź tego samego dnia",
+        "en": "Customers cannot log in: phone call. Everything else: message, answer the same day"
+      },
+      "multiline": true
+    }
+  ],
+  "template": {
+    "pl": "JAK PRACUJEMY\n\nCel na ten kwartał: [[goal]]\n\nKto decyduje:\n[[owners]]\nOsoba odpowiedzialna pyta innych o zdanie, a potem decyduje sama i zapisuje powód.\n\nZakupy:\nBez pytania: [[limit]]. Wpis do wspólnego arkusza tego samego dnia.\nPowyżej: [[approver]].\n\nTeraz nie robimy:\n[[no]]\nJeśli chcesz to zmienić, powiedz, co wtedy odkładamy.\n\nSpotkanie: [[meeting]]\n1. Co wiemy od klientów?\n2. Co jest zablokowane?\n3. Jaka zła wiadomość powinna paść dzisiaj?\n\nPilne sprawy:\n[[urgent]]",
+    "en": "HOW WE WORK\n\nGoal for this quarter: [[goal]]\n\nWho decides:\n[[owners]]\nThe owner asks others for their view, then decides alone and writes down why.\n\nPurchases:\nWithout asking: [[limit]]. Add it to the shared sheet the same day.\nAbove that: [[approver]].\n\nNot now:\n[[no]]\nIf you want to change this, say what we postpone instead.\n\nMeeting: [[meeting]]\n1. What have we learned from customers?\n2. What is blocked?\n3. What bad news should be said today?\n\nUrgent matters:\n[[urgent]]"
+  },
+  "article": {
+    "title": {
+      "pl": "System pracy: decyzje, zakupy, odmowa",
+      "en": "How you work: decisions, purchases, saying no"
+    },
+    "url": {
+      "en": "https://japonics.io/startups/cookbook/how-you-work",
+      "pl": "https://japonics.io/startupy/cookbook/system-pracy"
+    },
+    "chapter": "team",
+    "checkedOn": "2026-12-22",
+    "validUntil": "2027-12-22",
+    "review": null
+  }
+}

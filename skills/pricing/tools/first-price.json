@@ -1,0 +1,269 @@
+{
+  "id": "first-price",
+  "type": "calculator",
+  "title": {
+    "pl": "Sprawdź swoją cenę",
+    "en": "Check your price"
+  },
+  "intro": {
+    "pl": "Kwoty netto, w przeliczeniu na jednego klienta i jeden miesiąc.",
+    "en": "Amounts without VAT, per customer and per month."
+  },
+  "inputs": [
+    {
+      "id": "price",
+      "label": {
+        "pl": "Cena, którą chcesz podać",
+        "en": "The price you want to name"
+      },
+      "unit": {
+        "pl": "€ netto",
+        "en": "€ net"
+      },
+      "value": 90,
+      "min": 0,
+      "max": 5000,
+      "step": 5
+    },
+    {
+      "id": "value",
+      "label": {
+        "pl": "Ile klient dzięki Tobie zyskuje",
+        "en": "What the customer gains from you"
+      },
+      "hint": {
+        "pl": "Zaoszczędzony czas lub pieniądze, policzone razem z klientem. Nie wiesz? Wpisz 0.",
+        "en": "Time or money saved, worked out with the customer. Not sure? Enter 0."
+      },
+      "unit": {
+        "pl": "€",
+        "en": "€"
+      },
+      "value": 450,
+      "min": 0,
+      "max": 50000,
+      "step": 10
+    },
+    {
+      "id": "direct",
+      "label": {
+        "pl": "Koszty na klienta",
+        "en": "Costs per customer"
+      },
+      "hint": {
+        "pl": "Narzędzia, prowizje, podwykonawcy.",
+        "en": "Tools, payment fees, contractors."
+      },
+      "unit": {
+        "pl": "€",
+        "en": "€"
+      },
+      "value": 10,
+      "min": 0,
+      "max": 5000,
+      "step": 5
+    },
+    {
+      "id": "hours",
+      "label": {
+        "pl": "Twoje godziny na klienta",
+        "en": "Your hours per customer"
+      },
+      "unit": {
+        "pl": "h",
+        "en": "h"
+      },
+      "value": 1,
+      "min": 0,
+      "max": 100,
+      "step": 0.5
+    },
+    {
+      "id": "rate",
+      "label": {
+        "pl": "Ile kosztuje Twoja godzina",
+        "en": "What your hour costs"
+      },
+      "hint": {
+        "pl": "Tyle, ile trzeba by zapłacić komuś za tę pracę.",
+        "en": "What you would have to pay someone else for this work."
+      },
+      "unit": {
+        "pl": "€",
+        "en": "€"
+      },
+      "value": 30,
+      "min": 0,
+      "max": 300,
+      "step": 5
+    },
+    {
+      "id": "fixed",
+      "label": {
+        "pl": "Stałe koszty firmy",
+        "en": "Fixed company costs"
+      },
+      "hint": {
+        "pl": "Księgowość, biuro, abonamenty, pensje.",
+        "en": "Accounting, office, subscriptions, salaries."
+      },
+      "unit": {
+        "pl": "€",
+        "en": "€"
+      },
+      "value": 1500,
+      "min": 0,
+      "max": 100000,
+      "step": 50
+    },
+    {
+      "id": "vat",
+      "label": {
+        "pl": "Stawka VAT",
+        "en": "VAT rate"
+      },
+      "hint": {
+        "pl": "Wpisz stawkę ze swojego kraju. 0, jeśli nie doliczasz VAT-u.",
+        "en": "Enter your country's rate. 0 if you do not charge VAT."
+      },
+      "unit": {
+        "pl": "%",
+        "en": "%"
+      },
+      "value": 20,
+      "min": 0,
+      "max": 27,
+      "step": 1
+    }
+  ],
+  "outputs": [
+    {
+      "id": "cost",
+      "label": {
+        "pl": "Koszt obsługi jednego klienta",
+        "en": "Cost of serving one customer"
+      },
+      "formula": "direct + hours * rate",
+      "format": "money",
+      "currency": "EUR"
+    },
+    {
+      "id": "margin",
+      "label": {
+        "pl": "Zostaje z jednego klienta",
+        "en": "Left over from one customer"
+      },
+      "formula": "price - cost",
+      "format": "money",
+      "currency": "EUR",
+      "primary": true
+    },
+    {
+      "id": "share",
+      "label": {
+        "pl": "Marża",
+        "en": "Margin"
+      },
+      "formula": "price > 0 ? margin / price * 100 : 0",
+      "format": "percent"
+    },
+    {
+      "id": "customers",
+      "label": {
+        "pl": "Klientów, by pokryć koszty stałe",
+        "en": "Customers needed to cover fixed costs"
+      },
+      "formula": "margin > 0 ? ceil(fixed / margin) : 0",
+      "format": "number",
+      "digits": 0
+    },
+    {
+      "id": "multiple",
+      "label": {
+        "pl": "Wartość dla klienta w stosunku do ceny",
+        "en": "Value to the customer against the price"
+      },
+      "formula": "price > 0 ? value / price : 0",
+      "format": "number",
+      "digits": 1,
+      "unit": {
+        "pl": "x",
+        "en": "x"
+      }
+    },
+    {
+      "id": "gross",
+      "label": {
+        "pl": "Cena z VAT-em",
+        "en": "Price with VAT"
+      },
+      "formula": "price * (1 + vat / 100)",
+      "format": "money",
+      "currency": "EUR"
+    }
+  ],
+  "bars": [
+    "cost",
+    "margin"
+  ],
+  "verdicts": [
+    {
+      "when": "margin <= 0",
+      "tone": "bad",
+      "text": {
+        "pl": "Do każdego klienta dopłacasz. Podnieś cenę albo zmniejsz zakres, zanim pozyskasz następnego.",
+        "en": "You lose money on every customer. Raise the price or cut the scope before you win another one."
+      }
+    },
+    {
+      "when": "value > 0 && multiple < 2",
+      "tone": "bad",
+      "text": {
+        "pl": "Klient zyskuje niewiele ponad to, co płaci. Trudno będzie go przekonać, że zmiana jest warta zachodu.",
+        "en": "The customer gains little more than they pay. It will be hard to convince them that switching is worth the trouble."
+      }
+    },
+    {
+      "when": "share < 50",
+      "tone": "bad",
+      "text": {
+        "pl": "Zarabiasz, ale ponad połowę ceny zjada obsługa. Sprawdź, które godziny da się skrócić albo wycenić osobno.",
+        "en": "You make money, but serving the customer eats more than half the price. See which hours can be cut or charged separately."
+      }
+    },
+    {
+      "when": "value == 0",
+      "tone": "bad",
+      "text": {
+        "pl": "Koszty masz pokryte, ale nie znasz wartości dla klienta. Zapytaj o nią w następnej rozmowie, bo cena może być za niska.",
+        "en": "Your costs are covered, but you do not know what this is worth to the customer. Ask in the next conversation, because the price may be too low."
+      }
+    },
+    {
+      "when": "true",
+      "tone": "good",
+      "text": {
+        "pl": "Liczby się zgadzają. Podaj tę cenę pięciu osobom i zapisz, kto naprawdę zapłacił.",
+        "en": "The numbers work. Name this price to five people and note who actually paid."
+      }
+    }
+  ],
+  "note": {
+    "pl": "Progi 50% i dwukrotności to orientacyjne wartości redakcji. Usługa ręczna na start może mieć niższą marżę. Kalkulator nie liczy podatku dochodowego.",
+    "en": "The 50% and two-times thresholds are our rough guides. A manual service may have a lower margin at first. Income tax is not included."
+  },
+  "article": {
+    "title": {
+      "pl": "Pierwsza cena",
+      "en": "Your first price"
+    },
+    "url": {
+      "en": "https://japonics.io/startups/cookbook/first-price",
+      "pl": "https://japonics.io/startupy/cookbook/pierwsza-cena"
+    },
+    "chapter": "sales",
+    "checkedOn": "2026-12-22",
+    "validUntil": "2027-12-20",
+    "review": null
+  }
+}

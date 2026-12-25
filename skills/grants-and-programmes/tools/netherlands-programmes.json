@@ -1,0 +1,123 @@
+{
+  "id": "netherlands-programmes",
+  "type": "scorecard",
+  "title": {
+    "pl": "Czy możesz iść po pożyczkę VFF",
+    "en": "Are you ready for the VFF loan"
+  },
+  "intro": {
+    "pl": "VFF to pożyczka na sprawdzenie, czy technologia i rynek mają sens. Zaznacz to, co jest prawdą dziś.",
+    "en": "VFF is a loan for checking whether the technology and the market make sense. Tick what is true today."
+  },
+  "statements": [
+    {
+      "text": {
+        "en": "The company is young enough: you checked its date in the Dutch KVK register against the age limit on the RVO page.",
+        "pl": "Firma jest dość młoda: data wpisu do holenderskiego rejestru KVK mieści się w limicie wieku ze strony RVO."
+      }
+    },
+    {
+      "text": {
+        "pl": "Możesz pokazać, że projekt jest innowacyjny.",
+        "en": "You can show that the project is innovative."
+      },
+      "hint": {
+        "pl": "Na przykład decyzją WBSO albo opinią niezależnej osoby",
+        "en": "For example with a WBSO decision or an independent expert's opinion"
+      }
+    },
+    {
+      "text": {
+        "pl": "Prace z planu jeszcze się nie zaczęły.",
+        "en": "The work in the plan has not started yet."
+      }
+    },
+    {
+      "text": {
+        "en": "The plan fits the time limit and meets the minimum budget given by RVO.",
+        "pl": "Plan mieści się w limicie czasu i spełnia minimalny budżet podany przez RVO."
+      }
+    },
+    {
+      "text": {
+        "pl": "Inwestor podpisze list, że wejdzie, jeśli plan się powiedzie.",
+        "en": "An investor will sign a letter saying they will come in if the plan works."
+      },
+      "hint": {
+        "pl": "Kwota co najmniej taka, o jaką prosisz państwo",
+        "en": "For at least the amount you ask the state for"
+      }
+    },
+    {
+      "text": {
+        "pl": "Na ten projekt nie masz innej dotacji.",
+        "en": "You have no other subsidy for this project."
+      }
+    },
+    {
+      "text": {
+        "pl": "Wiesz, który urząd obsługuje Twoją prowincję.",
+        "en": "You know which office serves your province."
+      },
+      "hint": {
+        "pl": "Część prowincji ma własne okienko",
+        "en": "Some provinces have their own counter"
+      }
+    },
+    {
+      "text": {
+        "pl": "Wiesz, z czego spłacisz pożyczkę za kilka lat, także przy wolniejszym wzroście.",
+        "en": "You know how you would repay the loan in a few years, even with slower growth."
+      }
+    }
+  ],
+  "results": [
+    {
+      "min": 0,
+      "title": {
+        "pl": "Najpierw WBSO i pierwsi klienci",
+        "en": "WBSO and first customers first"
+      },
+      "body": {
+        "pl": "Na pożyczkę jest za wcześnie. Sprawdź WBSO, porozmawiaj z klientami i wróć, gdy masz plan z kwotami.",
+        "en": "It is too early for the loan. Check WBSO, talk to customers and come back when you have a plan with amounts."
+      }
+    },
+    {
+      "min": 50,
+      "title": {
+        "pl": "Blisko, brakuje papierów",
+        "en": "Close, but papers are missing"
+      },
+      "body": {
+        "pl": "Zacznij od listu inwestora, bo zajmuje najwięcej czasu. Potem zrób na stronie RVO krótki test Quick Scan.",
+        "en": "Start with the investor's letter, because it takes longest. Then do the short Quick Scan on the RVO site."
+      }
+    },
+    {
+      "min": 85,
+      "title": {
+        "pl": "Możesz składać wniosek",
+        "en": "You can apply"
+      },
+      "body": {
+        "en": "Do it early in the year. The national budget is limited, and it can run out before the year ends.",
+        "pl": "Złóż go wcześnie w roku. Budżet krajowy jest ograniczony i może się skończyć przed końcem roku."
+      }
+    }
+  ],
+  "article": {
+    "title": {
+      "pl": "Holandia: programy i pieniądze na start",
+      "en": "Netherlands: programmes and early money"
+    },
+    "url": {
+      "en": "https://japonics.io/startups/cookbook/netherlands-programmes",
+      "pl": "https://japonics.io/startupy/cookbook/holandia-programy"
+    },
+    "chapter": "programmes",
+    "checkedOn": "2026-12-22",
+    "validUntil": "2027-01-31",
+    "review": null
+  }
+}

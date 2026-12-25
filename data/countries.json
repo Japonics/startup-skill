@@ -1,0 +1,30 @@
+{
+  "pl": {
+    "pl": "Polska",
+    "en": "Poland"
+  },
+  "de": {
+    "pl": "Niemcy",
+    "en": "Germany"
+  },
+  "fr": {
+    "pl": "Francja",
+    "en": "France"
+  },
+  "nl": {
+    "pl": "Holandia",
+    "en": "Netherlands"
+  },
+  "ee": {
+    "pl": "Estonia",
+    "en": "Estonia"
+  },
+  "uk": {
+    "pl": "Wielka Brytania",
+    "en": "United Kingdom"
+  },
+  "other": {
+    "pl": "Inny kraj",
+    "en": "Another country"
+  }
+}

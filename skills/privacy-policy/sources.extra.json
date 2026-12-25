@@ -1,0 +1,398 @@
+[
+  {
+    "topic": "GDPR text",
+    "sources": [
+      {
+        "title": "GDPR Art. 13: information where data is collected from the person",
+        "url": "https://gdpr-info.eu/art-13-gdpr/",
+        "note": "The item-by-item checklist, numbered by paragraph and letter.",
+        "opened": "2026-12-24"
+      },
+      {
+        "title": "GDPR Art. 14: information where data is not obtained from the person",
+        "url": "https://gdpr-info.eu/art-14-gdpr/",
+        "note": "Source of data, categories, the one-month timing rule and the exceptions.",
+        "opened": "2026-12-24"
+      },
+      {
+        "title": "GDPR Art. 12: transparent information and deadlines",
+        "url": "https://gdpr-info.eu/art-12-gdpr/",
+        "note": "Plain language as a legal duty; one month to answer requests.",
+        "opened": "2026-12-24"
+      },
+      {
+        "title": "GDPR Art. 6: lawfulness of processing",
+        "url": "https://gdpr-info.eu/art-6-gdpr/",
+        "note": "The six bases and the compatibility test of Art. 6(4).",
+        "opened": "2026-12-24"
+      },
+      {
+        "title": "GDPR Art. 7: conditions for consent",
+        "url": "https://gdpr-info.eu/art-7-gdpr/",
+        "note": "Proof of consent, separation from other matters, withdrawal as easy as giving.",
+        "opened": "2026-12-24"
+      },
+      {
+        "title": "GDPR Art. 8: child's consent",
+        "url": "https://gdpr-info.eu/art-8-gdpr/",
+        "note": "Age 16 with a floor of 13 for national law.",
+        "opened": "2026-12-24"
+      },
+      {
+        "title": "GDPR Art. 9: special categories",
+        "url": "https://gdpr-info.eu/art-9-gdpr/",
+        "note": "The categories and the exceptions that trigger the stop check.",
+        "opened": "2026-12-24"
+      },
+      {
+        "title": "GDPR Art. 21: right to object",
+        "url": "https://gdpr-info.eu/art-21-gdpr/",
+        "note": "Objection must be presented clearly and separately; direct marketing.",
+        "opened": "2026-12-24"
+      },
+      {
+        "title": "GDPR Art. 22: automated individual decision-making",
+        "url": "https://gdpr-info.eu/art-22-gdpr/",
+        "note": "What counts as an automated decision and what the policy must say.",
+        "opened": "2026-12-24"
+      },
+      {
+        "title": "GDPR Art. 27: representatives",
+        "url": "https://gdpr-info.eu/art-27-gdpr/",
+        "note": "When a company outside the EU needs a representative.",
+        "opened": "2026-12-24"
+      },
+      {
+        "title": "GDPR Art. 30: records of processing",
+        "url": "https://gdpr-info.eu/art-30-gdpr/",
+        "note": "Why the under-250 exemption rarely helps a startup.",
+        "opened": "2026-12-24"
+      },
+      {
+        "title": "GDPR Art. 37: designation of the DPO",
+        "url": "https://gdpr-info.eu/art-37-gdpr/",
+        "note": "The three cases where a DPO is mandatory.",
+        "opened": "2026-12-24"
+      },
+      {
+        "title": "GDPR Arts 44 to 49: transfers",
+        "url": "https://gdpr-info.eu/art-46-gdpr/",
+        "note": "Adequacy, safeguards and derogations as three routes.",
+        "opened": "2026-12-24"
+      },
+      {
+        "title": "GDPR Art. 83: fines",
+        "url": "https://gdpr-info.eu/art-83-gdpr/",
+        "note": "The fine tier for breaches of Arts 12 to 22, used to explain severity honestly.",
+        "opened": "2026-12-24"
+      }
+    ]
+  },
+  {
+    "topic": "EDPB and Court of Justice",
+    "sources": [
+      {
+        "title": "Article 29 Working Party: Guidelines on transparency, WP260 rev.01 (endorsed by the EDPB)",
+        "url": "https://www.edpb.europa.eu/system/files/documents/2023-09/wp260rev01_en.pdf",
+        "note": "Wording to avoid, how to state retention and recipients, layered notices, announcing changes.",
+        "opened": "2026-12-24"
+      },
+      {
+        "title": "EDPB: Guidelines 05/2020 on consent, version 1.1",
+        "url": "https://www.edpb.europa.eu/system/files/documents/files/file1/edpb_guidelines_202005_consent_en.pdf",
+        "note": "Bundling, granularity, pre-ticked boxes, proof and lifetime of consent, withdrawal.",
+        "opened": "2026-12-24"
+      },
+      {
+        "title": "EDPB: Guidelines 1/2024 on Art. 6(1)(f), version 2.0 of 10 November 2026",
+        "url": "https://www.edpb.europa.eu/documents/guidelines/guidelines-12024-on-processing-of-personal-data-based-on-article-61f-gdpr_en",
+        "note": "The three-step test, its final status, what to say about legitimate interest in a notice.",
+        "opened": "2026-12-24"
+      },
+      {
+        "title": "EDPB: Data protection guide for small business, respecting individuals' rights",
+        "url": "https://www.edpb.europa.eu/sme-data-protection-guide/respect-individuals-rights_en",
+        "note": "Layered notice for small companies and timing for indirectly collected data.",
+        "opened": "2026-12-24"
+      },
+      {
+        "title": "EDPB: Recommendations 01/2020 on supplementary measures",
+        "url": "https://www.edpb.europa.eu/our-work-tools/our-documents/recommendations/recommendations-012020-measures-supplement-transfer_en",
+        "note": "That standard clauses need an assessment of the destination country.",
+        "opened": "2026-12-24"
+      },
+      {
+        "title": "CJEU C-154/21, RW v Österreichische Post",
+        "url": "https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX:62021CJ0154",
+        "note": "A person asking for access is entitled to the identity of actual recipients: a reason to name vendors.",
+        "opened": "2026-12-24"
+      }
+    ]
+  },
+  {
+    "topic": "International transfers",
+    "sources": [
+      {
+        "title": "European Commission: Adequacy decisions",
+        "url": "https://commission.europa.eu/law/law-topic/data-protection/international-dimension-data-protection/adequacy-decisions_en",
+        "note": "The current list, the scope of the EU-US Data Privacy Framework, the UK renewal of 19 December 2025.",
+        "opened": "2026-12-24"
+      },
+      {
+        "title": "Official Journal C/2025/6610: appeal in case C-703/25 P (Latombe v Commission)",
+        "url": "https://eur-lex.europa.eu/eli/C/2025/6610/oj/eng",
+        "note": "That the challenge to the DPF decision is under appeal, which is why DPF and SCCs are named together.",
+        "opened": "2026-12-24"
+      },
+      {
+        "title": "Commission Implementing Decision (EU) 2021/914: standard contractual clauses",
+        "url": "https://eur-lex.europa.eu/eli/dec_impl/2021/914/oj",
+        "note": "The four modules and the end of the old clauses.",
+        "opened": "2026-12-24"
+      }
+    ]
+  },
+  {
+    "topic": "Countries",
+    "sources": [
+      {
+        "title": "EDPB: Our members (national authorities)",
+        "url": "https://www.edpb.europa.eu/about-edpb/about-edpb/members_en",
+        "note": "Names and postal addresses of the authorities for pl, de, fr, nl, ee.",
+        "opened": "2026-12-24"
+      },
+      {
+        "title": "UODO: contact page",
+        "url": "https://uodo.gov.pl/pl/p/kontakt",
+        "note": "The authority's current address at ul. Moniuszki 1A, which many Polish policies still get wrong.",
+        "opened": "2026-12-24"
+      },
+      {
+        "title": "Poland: Prawo komunikacji elektronicznej, Dz.U. 2024 poz. 1221",
+        "url": "https://api.sejm.gov.pl/eli/acts/DU/2024/1221/text.html",
+        "note": "Art. 398: prior consent for commercial messages, with no exception for existing customers or companies.",
+        "opened": "2026-12-24"
+      },
+      {
+        "title": "Poland: Kodeks cywilny, consolidated text Dz.U. 2026 poz. 795",
+        "url": "https://api.sejm.gov.pl/eli/acts/DU/2026/795/text.pdf",
+        "note": "Art. 118: limitation periods of 6 and 3 years and the end-of-year rule.",
+        "opened": "2026-12-24"
+      },
+      {
+        "title": "Poland: Ordynacja podatkowa, Dz.U. 2026 poz. 622",
+        "url": "https://api.sejm.gov.pl/eli/acts/DU/2026/622/text.pdf",
+        "note": "Arts 70 and 86: how long tax records are kept.",
+        "opened": "2026-12-24"
+      },
+      {
+        "title": "Poland: ustawa o podatku od towarów i usług, Dz.U. 2026 poz. 1263",
+        "url": "https://api.sejm.gov.pl/eli/acts/DU/2026/1263/text.pdf",
+        "note": "Arts 112 and 112a: keeping invoices until the tax liability is time-barred.",
+        "opened": "2026-12-24"
+      },
+      {
+        "title": "Poland: ustawa o rachunkowości, Dz.U. 2026 poz. 522",
+        "url": "https://api.sejm.gov.pl/eli/acts/DU/2026/522/text.pdf",
+        "note": "Art. 74: five years for accounting books and how the period is counted.",
+        "opened": "2026-12-24"
+      },
+      {
+        "title": "Poland: ustawa o języku polskim, Dz.U. 2024 poz. 1556",
+        "url": "https://api.sejm.gov.pl/eli/acts/DU/2024/1556/text.html",
+        "note": "Arts 7 to 8: Polish in dealings with consumers.",
+        "opened": "2026-12-24"
+      },
+      {
+        "title": "Germany: § 7 UWG",
+        "url": "https://www.gesetze-im-internet.de/uwg_2004/__7.html",
+        "note": "Express consent for email advertising and the four conditions of the existing-customer exception.",
+        "opened": "2026-12-24"
+      },
+      {
+        "title": "Germany: BfDI list of Länder authorities",
+        "url": "https://www.bfdi.bund.de/DE/Service/Anschriften/Laender/Laender-node.html",
+        "note": "Which authority a private company names.",
+        "opened": "2026-12-24"
+      },
+      {
+        "title": "Germany: § 195 and § 199 BGB",
+        "url": "https://www.gesetze-im-internet.de/bgb/__195.html",
+        "note": "Three-year limitation from the end of the year.",
+        "opened": "2026-12-24"
+      },
+      {
+        "title": "Germany: § 147 AO",
+        "url": "https://www.gesetze-im-internet.de/ao_1977/__147.html",
+        "note": "Ten, eight and six years for records, with eight for accounting vouchers.",
+        "opened": "2026-12-24"
+      },
+      {
+        "title": "Germany: § 257 HGB",
+        "url": "https://www.gesetze-im-internet.de/hgb/__257.html",
+        "note": "The commercial-law mirror of the retention periods.",
+        "opened": "2026-12-24"
+      },
+      {
+        "title": "CNIL: La prospection commerciale par courrier électronique",
+        "url": "https://www.cnil.fr/fr/la-prospection-commerciale-par-courrier-electronique",
+        "note": "French rules for marketing email to consumers, customers and professionals.",
+        "opened": "2026-12-24"
+      },
+      {
+        "title": "CNIL: Adresser une plainte",
+        "url": "https://www.cnil.fr/fr/adresser-une-plainte",
+        "note": "How complaints reach the CNIL and that the organisation is contacted first.",
+        "opened": "2026-12-24"
+      },
+      {
+        "title": "CNIL: La loi Informatique et Libertés",
+        "url": "https://www.cnil.fr/fr/la-loi-informatique-et-libertes",
+        "note": "Art. 45: age 15 for a child's consent.",
+        "opened": "2026-12-24"
+      },
+      {
+        "title": "CNIL: Les durées de conservation des données",
+        "url": "https://www.cnil.fr/fr/passer-laction/les-durees-de-conservation-des-donnees",
+        "note": "The three phases of retention and how to set a period where no law does.",
+        "opened": "2026-12-24"
+      },
+      {
+        "title": "CNIL: RGPD, exemples de mentions d'information",
+        "url": "https://www.cnil.fr/fr/rgpd-exemples-de-mentions-dinformation",
+        "note": "That the authority's own examples are illustrations to adapt, not universal models.",
+        "opened": "2026-12-24"
+      },
+      {
+        "title": "Service-Public Entreprendre: durée de conservation des documents",
+        "url": "https://entreprendre.service-public.gouv.fr/vosdroits/F10029",
+        "note": "French retention periods for accounting, tax and consumer contract documents.",
+        "opened": "2026-12-24"
+      },
+      {
+        "title": "ACM: Spam",
+        "url": "https://www.acm.nl/nl/onderwerpen/telecommunicatie/internet/spam",
+        "note": "Dutch consent rule, the existing-customer exception and proof of consent.",
+        "opened": "2026-12-24"
+      },
+      {
+        "title": "Netherlands: Staatsblad 2026, 154",
+        "url": "https://zoek.officielebekendmakingen.nl/stb-2026-154.html",
+        "note": "The rewrite of UAVG art. 5 on children's consent.",
+        "opened": "2026-12-24"
+      },
+      {
+        "title": "Belastingdienst: administratie bewaren",
+        "url": "https://www.belastingdienst.nl/wps/wcm/connect/bldcontentnl/belastingdienst/zakelijk/btw/administratie_bijhouden/administratie_bewaren/administratie_bewaren",
+        "note": "Seven and ten years for business records.",
+        "opened": "2026-12-24"
+      },
+      {
+        "title": "e-Justice: time limits on procedures, Netherlands",
+        "url": "https://e-justice.europa.eu/topics/court-procedures/civil-cases/time-limits-procedures/nl_en",
+        "note": "The five-year limitation rule in summary.",
+        "opened": "2026-12-24"
+      },
+      {
+        "title": "Andmekaitse Inspektsioon",
+        "url": "https://www.aki.ee/en",
+        "note": "Address and complaint route of the Estonian authority.",
+        "opened": "2026-12-24"
+      },
+      {
+        "title": "Estonia: Electronic Communications Act (English)",
+        "url": "https://www.riigiteataja.ee/public-api/api/v1/en/akt/529122024010/blob-html",
+        "note": "§ 103-1: consent for natural persons, opt-out for legal persons.",
+        "opened": "2026-12-24"
+      },
+      {
+        "title": "Estonia: General Part of the Civil Code Act (English)",
+        "url": "https://www.riigiteataja.ee/public-api/api/v1/en/akt/503022023002/blob-html",
+        "note": "§§ 146 to 147: three-year limitation.",
+        "opened": "2026-12-24"
+      },
+      {
+        "title": "Estonia: Accounting Act (English)",
+        "url": "https://www.riigiteataja.ee/public-api/api/v1/en/akt/522012025001/blob-html",
+        "note": "§ 12: seven years for source documents.",
+        "opened": "2026-12-24"
+      },
+      {
+        "title": "GOV.UK: Data (Use and Access) Act 2025, plans for commencement",
+        "url": "https://www.gov.uk/guidance/data-use-and-access-act-2025-plans-for-commencement",
+        "note": "The move to the Information Commission on 30 September 2026 and commencement dates.",
+        "opened": "2026-12-24"
+      },
+      {
+        "title": "UK: Data (Use and Access) Act 2025, s.103",
+        "url": "https://www.legislation.gov.uk/ukpga/2025/18/section/103",
+        "note": "The controller's duty to handle complaints, with the 30-day acknowledgement.",
+        "opened": "2026-12-24"
+      },
+      {
+        "title": "UK: PECR 2003, regulation 22",
+        "url": "https://www.legislation.gov.uk/uksi/2003/2426/regulation/22",
+        "note": "Marketing email rule, soft opt-in, corporate subscribers outside it.",
+        "opened": "2026-12-24"
+      },
+      {
+        "title": "UK GDPR Art. 27",
+        "url": "https://www.legislation.gov.uk/eur/2016/679/article/27",
+        "note": "That the UK representative duty still stands.",
+        "opened": "2026-12-24"
+      },
+      {
+        "title": "GOV.UK: data protection fee",
+        "url": "https://www.gov.uk/data-protection-register-notify-ico-personal-data",
+        "note": "Fee tiers and amounts.",
+        "opened": "2026-12-24"
+      },
+      {
+        "title": "UK: Limitation Act 1980, s.5",
+        "url": "https://www.legislation.gov.uk/ukpga/1980/58/section/5",
+        "note": "Six-year limitation for contract claims.",
+        "opened": "2026-12-24"
+      },
+      {
+        "title": "GOV.UK: company and accounting records",
+        "url": "https://www.gov.uk/running-a-limited-company/company-and-accounting-records",
+        "note": "Six years for company records.",
+        "opened": "2026-12-24"
+      }
+    ]
+  },
+  {
+    "topic": "Method and examples",
+    "sources": [
+      {
+        "title": "Y Combinator: Startup legal mechanics (Carolynn Levy, Jon Levy, Jason Kwon)",
+        "url": "https://www.ycombinator.com/library/7R-startup-legal-mechanics",
+        "note": "One view from 2018: generators for basics, a lawyer where the product is sensitive, and that generators probably fall short for the GDPR. The skill turns that into inventory first, then a short lawyer review.",
+        "opened": "2026-12-24"
+      },
+      {
+        "title": "Basecamp: policies (archived, CC BY 4.0)",
+        "url": "https://github.com/basecamp/policies",
+        "note": "Plain-language register and public change history. US law, so structure only.",
+        "opened": "2026-12-24"
+      }
+    ]
+  },
+  {
+    "topic": "AI products and connected accounts",
+    "sources": [
+      {
+        "title": "EDPB: Opinion 28/2024 on AI models",
+        "url": "https://www.edpb.europa.eu/system/files/documents/2024-12/edpb_opinion_202428_ai-models_en.pdf",
+        "note": "Anonymity of a model is judged case by case; what people reasonably expect in the balancing test. Used for the AI product case.",
+        "opened": "2026-12-25"
+      },
+      {
+        "title": "Google: API Services User Data Policy",
+        "url": "https://developers.google.com/terms/api-services-user-data-policy",
+        "note": "Disclosure and narrowest scopes for products that read a user's mail or files.",
+        "opened": "2026-12-25"
+      }
+    ]
+  }
+]

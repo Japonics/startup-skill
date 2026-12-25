@@ -1,0 +1,63 @@
+{
+  "_note": "Invented people. Two founders in Poland, one of them still in a job.",
+  "_status": { "reviewed_by": null, "reviewed_on": null },
+  "company": "Northlamp, sp. z o.o. planned, Poland",
+  "date": "20 December 2026",
+  "present": "Ada and Bo",
+  "lawyer": "not chosen",
+  "one_side": false,
+  "goals": { "aim": "500 dental practices use the rota and the company lives from its customers", "profit": "reinvested until twelve months of costs are in the bank", "investors": "only if a second country is decided" },
+  "areas": [
+    { "area": "Product and code", "owner": "Bo", "alone": "technology, order of the backlog", "together": "stopping a product line" },
+    { "area": "Customers and sales", "owner": "Ada", "alone": "discounts up to 20%", "together": "contracts longer than two years" },
+    { "area": "Money and legal", "owner": "Ada", "alone": "payments in the budget", "together": "loans, guarantees" }
+  ],
+  "roles": { "board": "Ada and Bo", "signing": "each alone up to the spending limit, both above it" },
+  "time": [
+    { "founder": "Ada", "hours": 40, "full_time": "now", "otherwise": "not applicable" },
+    { "founder": "Bo", "hours": 20, "full_time": "1 April 2027", "otherwise": "we talk about the split again within 14 days" }
+  ],
+  "pay": { "salary": "none until monthly income covers costs for three months, then equal pay", "expenses": "receipts, approved by the other founder above the spending limit", "loans": "none" },
+  "equity": [
+    { "holder": "Ada", "stake": 55, "price": "PLN 2,750" },
+    { "holder": "Bo", "stake": 45, "price": "PLN 2,250" }
+  ],
+  "split": { "reason": "Ada has worked on this full time for six months longer and Bo joins full time in April", "calculator": "58% and 42%", "review": "Bo does not start full time on 1 April 2027", "dilution": "pool of 10% when the first employee joins, both give up shares in proportion" },
+  "vesting": { "period": 48, "cliff": 12, "start": "1 February 2027", "steps": "monthly", "credit": "Ada six months, Bo none", "part_time": "months under 20 hours a week do not count", "sale": "half of the unearned part is earned at once, the rest follows if the buyer ends the work" },
+  "leaver_events": [
+    { "event": "illness, death, care duties", "kind": "good", "unearned": "back at the price paid", "earned": "kept, or bought at fair value" },
+    { "event": "joint decision, removal without fault", "kind": "good", "unearned": "back at the price paid", "earned": "kept, or bought at fair value" },
+    { "event": "resignation by choice", "kind": "neutral", "unearned": "back at the price paid", "earned": "kept" },
+    { "event": "theft, work for a competitor, serious breach not put right in 14 days", "kind": "bad", "unearned": "back at the price paid", "earned": "discount, as far as the law allows" }
+  ],
+  "leaving": { "value": "an expert chosen by both, otherwise by the chamber of commerce", "buyer": "the other founder first, then the company if the law allows it", "payment": "twelve equal instalments", "window": 90, "decider": "the court, unless the leaver admits it", "votes": "with the majority on a sale of the whole company" },
+  "assets": [
+    { "item": "Code repository", "maker": "Bo", "holder": "Bo's private account", "contract": "no", "action": "transfer to the company in the week of registration" },
+    { "item": "Domain", "maker": "Ada", "holder": "Ada", "contract": "no", "action": "transfer to the company in the week of registration" },
+    { "item": "Logo", "maker": "Cy, freelancer", "holder": "Ada", "contract": "yes, form unclear", "action": "lawyer checks the form" }
+  ],
+  "decisions": { "all": "new shareholders, loans, sale of the business, change of the product's main market", "limit": "PLN 2,000 for each item" },
+  "deadlock": { "pause": "Pause of seven days, the company runs on existing rules.", "outsider": "A mediator whom both accept, one session within 14 days.", "casting": "The owner of the area decides, except on the list that needs both.", "buyout": "One offers a price, the other chooses to buy or to sell at it." },
+  "outside": { "secret": "customer data, code and prices, three years after leaving", "allowed": "Bo's current job until 31 March 2027", "forbidden": "work on staff planning software for others", "after": "six months, staff planning software, Poland; pay to be asked", "approach": "twelve months" },
+  "sale": { "lock": "1 February 2028", "first_refusal": "the other founder may buy first within 30 days", "tag": "same price and terms", "drag": "both founders agree in the first two years" },
+  "life": { "illness": "good leaver, the other founder may buy, instalments over two years", "family": "ask whether the articles can stop an heir or a spouse from becoming a shareholder" },
+  "review": { "date": "1 February", "events": "a new role, a new shareholder, Bo's move to full time" },
+  "status": {
+    "goals": "agreed", "roles": "agreed", "time": "agreed", "pay": "agreed", "equity": "agreed", "vesting": "agreed", "leaving": "for the lawyer",
+    "rights": "agreed", "decisions": "agreed", "deadlock": "for the lawyer", "outside": "for the lawyer", "sale": "open", "life": "for the lawyer", "review": "agreed"
+  },
+  "vesting_country": "Poland",
+  "country_note": {
+    "transfer": "written form with notarised signatures, KSH Art. 180",
+    "promise": "same form if it should be enforceable: ask",
+    "cancellation": "KSH Art. 199; whether and at what price: ask",
+    "courts": "unknown: ask",
+    "tax": "ask the tax adviser",
+    "mechanism": "irrevocable offer against preliminary agreement"
+  },
+  "has_open": true,
+  "open_points": [
+    { "point": "12", "question": "What minimum price triggers the duty to join a sale?", "who": "Ada and Bo", "by": "10 January 2027" }
+  ],
+  "extra_questions": [ "Bo is still employed: could his employer claim rights in the code?" ]
+}

@@ -1,0 +1,203 @@
+{
+  "id": "y-combinator-from-europe",
+  "type": "decision",
+  "title": {
+    "pl": "Co zrobić przed zgłoszeniem",
+    "en": "What to do before you apply"
+  },
+  "questions": [
+    {
+      "id": "company",
+      "text": {
+        "pl": "Czy masz już spółkę?",
+        "en": "Do you already have a company?"
+      },
+      "answers": [
+        {
+          "text": {
+            "pl": "Nie, jeszcze żadnej",
+            "en": "No, none yet"
+          },
+          "next": "move"
+        },
+        {
+          "text": {
+            "pl": "Tak, w Europie",
+            "en": "Yes, in Europe"
+          },
+          "next": "load"
+        },
+        {
+          "text": {
+            "pl": "Tak, w USA, Kanadzie, Singapurze lub na Kajmanach",
+            "en": "Yes, in the US, Canada, Singapore or Cayman"
+          },
+          "next": "ready"
+        }
+      ]
+    },
+    {
+      "id": "load",
+      "text": {
+        "pl": "Co jest w tej spółce?",
+        "en": "What does that company hold?"
+      },
+      "hint": {
+        "pl": "Dotacja często wymaga utrzymania firmy i projektu w tym samym kraju lub regionie.",
+        "en": "A grant often requires keeping the company and project in the same country or region."
+      },
+      "answers": [
+        {
+          "text": {
+            "pl": "Tylko founderzy, bez inwestorów i dotacji",
+            "en": "Just the founders, no investors or grants"
+          },
+          "next": "move2"
+        },
+        {
+          "text": {
+            "pl": "Inwestorzy, dotacja lub duże umowy",
+            "en": "Investors, a grant or large contracts"
+          },
+          "next": "adviser"
+        }
+      ]
+    },
+    {
+      "id": "move",
+      "text": {
+        "pl": "Czy cały zespół może spędzić trzy miesiące w San Francisco?",
+        "en": "Can the whole team spend three months in San Francisco?"
+      },
+      "answers": [
+        {
+          "text": {
+            "pl": "Tak",
+            "en": "Yes"
+          },
+          "next": "wait"
+        },
+        {
+          "text": {
+            "pl": "Nie",
+            "en": "No"
+          },
+          "next": "other"
+        }
+      ]
+    },
+    {
+      "id": "move2",
+      "text": {
+        "pl": "Czy cały zespół może spędzić trzy miesiące w San Francisco?",
+        "en": "Can the whole team spend three months in San Francisco?"
+      },
+      "answers": [
+        {
+          "text": {
+            "pl": "Tak",
+            "en": "Yes"
+          },
+          "next": "light"
+        },
+        {
+          "text": {
+            "pl": "Nie",
+            "en": "No"
+          },
+          "next": "other"
+        }
+      ]
+    }
+  ],
+  "results": [
+    {
+      "id": "wait",
+      "title": {
+        "pl": "Zgłoś się i nie zakładaj spółki tylko dla YC",
+        "en": "Apply, and do not set up a company just for YC"
+      },
+      "body": {
+        "pl": "YC pomaga założyć spółkę po przyjęciu. Jeśli nie masz jeszcze klientów ani umów, unikniesz w ten sposób przenoszenia europejskiej spółki. Zapisz za to, do kogo należy kod.",
+        "en": "YC helps you set up a company after acceptance. If you have no customers or contracts yet, this saves you from moving a European one. Do write down who owns the code."
+      },
+      "articles": [
+        "y-combinator-application",
+        "who-owns-the-code"
+      ]
+    },
+    {
+      "id": "light",
+      "title": {
+        "pl": "Zgłoś się, a w tym czasie policz koszt przeniesienia",
+        "en": "Apply, and price the move in the meantime"
+      },
+      "body": {
+        "pl": "Prosta spółka z dwojgiem wspólników to najłatwiejszy przypadek. Umów jedną konsultację podatkową przed rozmową z YC, żeby znać kwotę i czas.",
+        "en": "A simple company with two shareholders is the easiest case. Book one tax consultation before the YC interview so you know the cost and the time."
+      },
+      "articles": [
+        "delaware-flip"
+      ]
+    },
+    {
+      "id": "adviser",
+      "title": {
+        "pl": "Najpierw doradca, potem zgłoszenie",
+        "en": "Adviser first, then the application"
+      },
+      "body": {
+        "pl": "Sprawdź umowę dotacji, prawa inwestorów i podatek od zamiany udziałów. Zgłoszenie możesz pisać równolegle, ale odpowiedzi poznaj przed podpisaniem czegokolwiek.",
+        "en": "Check the grant agreement, investors' rights and tax on the share exchange. You can write the application in parallel, but get the answers before signing anything."
+      },
+      "articles": [
+        "delaware-flip",
+        "grant-adviser"
+      ]
+    },
+    {
+      "id": "ready",
+      "title": {
+        "pl": "Zgłoś się teraz",
+        "en": "Apply now"
+      },
+      "body": {
+        "pl": "Struktura pasuje do wymagań YC. Skup się na treści zgłoszenia i na filmie.",
+        "en": "Your structure fits YC's requirements. Focus on the application and the video."
+      },
+      "articles": [
+        "y-combinator-application",
+        "founder-video"
+      ]
+    },
+    {
+      "id": "other",
+      "title": {
+        "pl": "Poszukaj programu bliżej",
+        "en": "Look for a programme closer to home"
+      },
+      "body": {
+        "pl": "YC wymaga obecności na miejscu. Zobacz europejskie programy z podobnymi pieniędzmi i krótszym wyjazdem.",
+        "en": "YC requires you to be there in person. Look at European programmes with similar money and a shorter stay."
+      },
+      "articles": [
+        "accelerator-or-incubator",
+        "what-you-give-up"
+      ]
+    }
+  ],
+  "article": {
+    "title": {
+      "pl": "USA: Y Combinator dla foundera z Europy",
+      "en": "US: Y Combinator for a founder from Europe"
+    },
+    "url": {
+      "en": "https://japonics.io/startups/cookbook/y-combinator-from-europe",
+      "pl": "https://japonics.io/startupy/cookbook/y-combinator-z-europy"
+    },
+    "chapter": "programmes",
+    "checkedOn": "2026-12-22",
+    "validUntil": "2027-06-20",
+    "review": "tax"
+  }
+}

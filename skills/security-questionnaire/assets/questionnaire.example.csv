@@ -1,0 +1,16 @@
+Supplier security assessment;;
+Please answer every question.;;
+No.;Question;Mandatory
+;Access control;
+1.1;Is MFA enforced for all administrative accounts?;Y
+1.2;Do you perform an annual independent penetration test?;Y
+;Data;
+2.1;Where is our data hosted? Is it within the EU?;Y
+2.2;Do you use customer data to train AI models?;Y
+2.3;How often do you take backups and when did you last test a restore?;Y
+;Incidents;
+3.1;Within how many hours will you notify us of a data breach?;Y
+3.2;Have you suffered a data breach in the last 24 months?;Y
+3.3;Are you ISO 27001 certified?;Y
+3.4;Is a clean desk rule in force?;N
+3.5;Do you have a documented information security policy?;Y

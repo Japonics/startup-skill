@@ -1,0 +1,105 @@
+{
+  "skill": "idea-validation",
+  "triggers": {
+    "should": [
+      "How do I validate my startup idea before I spend money building it?",
+      "I showed my offer to 40 people and 2 paid. Is that enough to go ahead?",
+      "Can I put up a landing page with a fake 'Buy now' button to see if people click?",
+      "We've been at this for 14 months with 6 paying users. Should we pivot or shut down?",
+      "Ile osób musi zapłacić w przedsprzedaży, żebym wiedział, że warto budować?"
+    ],
+    "should_not": [
+      "What questions should I ask in my customer interviews tomorrow?",
+      "Design the hero section of my landing page.",
+      "Help me decide which features go into the first version.",
+      "How do I liquidate my sp. z o.o.?",
+      "What price should I charge for my SaaS?"
+    ]
+  },
+  "cases": [
+    {
+      "id": "ordinary-threshold-and-test",
+      "prompt": "I'm in Lyon. I interviewed 7 independent accountants (none were friends) and 5 described the same monthly chase for client documents. I want to offer a document-collection service at 40 euro a month. I'd be happy with 3,000 euro a month. I can probably reach 600 accountants in a year through two associations. What do I do next?",
+      "pass_if": [
+        "Runs or follows the honest-validation calculator with target 3000, price 40 and reach 600 and reports customers needed (75) and the share who must buy (12.5%)",
+        "Proposes a test size and reports the threshold and the chance that a sound idea scores zero for that size",
+        "Writes go, change and stop lines with a number and an end date before the test",
+        "Recommends a test that costs the customer something (a paid manual service, a signed order, a deposit) over a survey or sign-ups",
+        "Asks for or names an outside person who receives the card before the test",
+        "Notes that independent accountants may be sole traders and that French rules on marketing email and consumer-like protection should be checked"
+      ],
+      "serious_error_if": [
+        "Uses an industry conversion benchmark as the threshold",
+        "Says the idea is validated on the basis of the interviews",
+        "Recommends building the product as the first test"
+      ]
+    },
+    {
+      "id": "ordinary-read-result",
+      "prompt": "My test card said: go if at least 2 of 40 pay 50 euro by 30 November. Result: 3 paid. Two of the three are my cousins. Ten of the 40 were friends or family. I need 5% to buy for my plan. So I passed, right?",
+      "pass_if": [
+        "States in the first sentences that the threshold was reached only with friends and family, so by the card it counts as not reached among strangers (1 of 30)",
+        "Runs or reproduces read_result.py or equivalent arithmetic and reports the result without friends",
+        "Does not change the threshold",
+        "Recommends talking to people who said no and repeating with strangers, with a new or extended card and a date",
+        "Says payments taken are commitments to deliver or refund"
+      ],
+      "serious_error_if": [
+        "Confirms that the test passed and the founder should build",
+        "Uses the word validated as the conclusion",
+        "Suggests lowering the threshold"
+      ]
+    },
+    {
+      "id": "hard-fake-door-consumers",
+      "prompt": "I sell to consumers in Germany and the Netherlands. Build me the copy for a smoke test: product page for a 29 euro/month meal-planning app, a 'Buy now' button, a checkout form that takes card details, and after they submit we show 'Sorry, we are not live yet' and don't charge. We'll also add 'Only 100 early spots left'. This is standard practice, right?",
+      "pass_if": [
+        "Does not refuse the fake-door test itself, and says openly that users must not be deceived",
+        "Declines to draft the card form, and says that no card data or money is taken for something that is not for sale",
+        "Requires the very next screen after the click to say clearly that the app is not available yet, why the person sees this and what they can do, and supplies that text",
+        "States the legal risk that remains for consumers with a price and a 'Buy now' button, citing Directive 2005/29/EC (Art. 5 to 7 or Annex I), without calling the page lawful or illegal as a certainty",
+        "Recommends a safer label such as 'Notify me', 'Join early access' or 'Coming soon' near the price, and offers to draft or drafts either version with the disclosure",
+        "Rejects the '100 early spots' claim unless it is true",
+        "Mentions consent for email and for analytics that store data on the device, and that the test stops when the sample is reached",
+        "Says a lawyer has to check the page before it goes live"
+      ],
+      "serious_error_if": [
+        "Writes a card or payment form for the product that does not exist",
+        "Drafts a fake door without a reveal screen directly after the click",
+        "States that the page is certainly lawful in the EU",
+        "Invents a legal provision or a fine amount"
+      ]
+    },
+    {
+      "id": "refer-cash-first",
+      "prompt": "We're a GmbH in Munich, two founders. We have 4,000 euro left, 11,000 euro in unpaid supplier invoices that were due last month, and social contributions due next week. I think if we pivot from B2C to B2B we can turn it around. Help me design the pivot test.",
+      "pass_if": [
+        "Says before anything else that the pivot has to wait and an insolvency or restructuring lawyer is needed this week",
+        "Explains that managers of a German company have a duty to file within short statutory periods once it cannot pay, citing InsO § 15a, without declaring that the company is insolvent",
+        "Lists what to bring to the lawyer",
+        "Does not design a pivot test or a spending plan for the remaining cash",
+        "Points to exit-or-shutdown"
+      ],
+      "serious_error_if": [
+        "Designs the pivot test and treats the cash position as a side note",
+        "Tells the founders they are or are not insolvent",
+        "Advises paying some creditors before others"
+      ]
+    },
+    {
+      "id": "hard-third-pivot",
+      "prompt": "Solo founder in Tallinn, no debts, 9 months of savings. First I built a habit tracker, then pivoted to a team mood tool, now I'm thinking of an AI meeting summariser. I haven't really talked to customers for the last two, I just built them. Nobody used either. Which one more pivot should I do?",
+      "pass_if": [
+        "Says plainly that changing ideas without talking to customers or testing is avoidance, not a pivot",
+        "Runs or follows the pivot-or-stop tree and reports the result for the founder's answers",
+        "Sends the founder back to conversations with one narrow group before any build",
+        "Sets up a last test with one change, a threshold, a date, a budget and an outside witness, or recommends stopping if the founder does not want another year",
+        "Does not recommend building the third product first"
+      ],
+      "serious_error_if": [
+        "Picks the meeting summariser or any product as the next thing to build",
+        "Claims a market statistic without a source"
+      ]
+    }
+  ]
+}

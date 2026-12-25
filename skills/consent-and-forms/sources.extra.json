@@ -1,0 +1,57 @@
+[
+  { "topic": "EU law", "sources": [
+    { "title": "EUR-Lex: Regulation (EU) 2016/679 (GDPR)", "url": "https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:32016R0679", "note": "Articles 7, 8, 9 and 13 and recitals 32, 42, 43 and 47 read in the original.", "opened": "2026-12-25" },
+    { "title": "EUR-Lex: Directive 2002/58/EC (ePrivacy), consolidated", "url": "https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02002L0058-20091219", "note": "Art. 13: opt-in for electronic mail, the existing-customer exception, calls, natural persons and companies.", "opened": "2026-12-25" },
+    { "title": "EUR-Lex: Directive 2011/83/EU (Consumer Rights), consolidated 2022", "url": "https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02011L0083-20220528", "note": "Art. 8(2) and 8(8), 9, 16(a) and (m), 22. The button wording was also read in the Polish, German, French, Dutch and Estonian versions.", "opened": "2026-12-25" },
+    { "title": "EUR-Lex: Directive (EU) 2023/2673", "url": "https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:32023L2673", "note": "Adds Art. 11a (withdrawal function) to the Consumer Rights Directive, applied from 19 June 2026.", "opened": "2026-12-25" },
+    { "title": "EUR-Lex: Regulation (EU) 2022/2065 (Digital Services Act)", "url": "https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:32022R2065", "note": "Art. 28: no advertising to minors based on profiling on online platforms.", "opened": "2026-12-25" }
+  ] },
+  { "topic": "Court of Justice", "sources": [
+    { "title": "CJEU C-673/17 Planet49", "url": "https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:62017CJ0673", "note": "A box ticked in advance is not consent.", "opened": "2026-12-25" },
+    { "title": "CJEU C-61/19 Orange Romania", "url": "https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:62019CJ0061", "note": "The company proves active consent; an extra form needed to refuse affects the freedom to choose.", "opened": "2026-12-25" },
+    { "title": "CJEU C-654/23 Inteligo Media", "url": "https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:62023CJ0654", "note": "A free account can be 'in the context of the sale' for the existing-customer exception; no additional GDPR Art. 6 basis then.", "opened": "2026-12-25" },
+    { "title": "CJEU C-249/21 Fuhrmann-2", "url": "https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:62021CJ0249", "note": "Only the words on the order button count.", "opened": "2026-12-25" },
+    { "title": "CJEU C-400/22 Conny", "url": "https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:62022CJ0400", "note": "The button rule applies also when the duty to pay depends on a later condition.", "opened": "2026-12-25" },
+    { "title": "CJEU C-102/20 StWL", "url": "https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:62020CJ0102", "note": "Advertising shown in an inbox like an email is electronic mail for direct marketing.", "opened": "2026-12-25" }
+  ] },
+  { "topic": "Regulators and guidance", "sources": [
+    { "title": "EDPB: Guidelines 05/2020 on consent, version 1.1", "url": "https://www.edpb.europa.eu/system/files/documents/files/file1/edpb_guidelines_202005_consent_en.pdf", "note": "Paragraph numbers used throughout: granularity, bundling, information, explicit consent, proof, withdrawal, changing the basis, children.", "opened": "2026-12-25" },
+    { "title": "EDPB: Opinion 28/2024 on AI models", "url": "https://www.edpb.europa.eu/system/files/2024-12/edpb_opinion_202428_ai-models_en.pdf", "note": "Summary read: no hierarchy of legal bases, three-step test for legitimate interests, effect of unlawful training on later use.", "opened": "2026-12-25" },
+    { "title": "DSK: Orientierungshilfe Direktwerbung (February 2022)", "url": "https://www.datenschutzkonferenz-online.de/media/oh/OH-Werbung_Februar%202022_final.pdf", "note": "German authorities on double opt-in, what the log contains, phone numbers, unused consents, proof after withdrawal, sensitive data.", "opened": "2026-12-25" },
+    { "title": "CNIL: La prospection commerciale par courrier électronique, SMS-MMS et automate d'appel", "url": "https://www.cnil.fr/fr/la-prospection-commerciale-par-courrier-electronique", "note": "Opt-in for individuals, opt-out for professionals, exceptions, no consent through general terms.", "opened": "2026-12-25" },
+    { "title": "CNIL: Prospection commerciale par téléphone, quelles sont les règles", "url": "https://cnil.fr/fr/prospection-commerciale-par-telephone-hors-automate-dappel-quelles-sont-les-regles", "note": "Prior consent for calls to consumers since 11 August 2026, exceptions, one-year limit, three-year proof.", "opened": "2026-12-25" },
+    { "title": "CNIL: Communications par voie électronique aux prospects et clients", "url": "https://www.cnil.fr/fr/communication-electronique-quelles-regles", "note": "Examples of what counts as an existing customer, partner offers and service messages.", "opened": "2026-12-25" },
+    { "title": "CNIL: Consentement d'un parent pour les mineurs de moins de 15 ans", "url": "https://www.cnil.fr/fr/recommandation-4-rechercher-le-consentement-dun-parent-pour-les-mineurs-de-moins-de-15-ans", "note": "Joint consent of child and parent below 15; one parent is enough as a rule.", "opened": "2026-12-25" },
+    { "title": "Service-Public Entreprendre: Appels commerciaux", "url": "https://entreprendre.service-public.gouv.fr/actualites/A19003", "note": "French government summary of the phone rules and of decree no. 2026-662.", "opened": "2026-12-25" },
+    { "title": "Autoriteit Persoonsgegevens: Digitale direct marketing", "url": "https://www.autoriteitpersoonsgegevens.nl/themas/internet-slimme-apparaten/reclame/digitale-direct-marketing", "note": "Consent also for messages to organisations; exception for existing customers.", "opened": "2026-12-25" },
+    { "title": "EDPB register: decision of the Estonian authority, 2025", "url": "https://www.edpb.europa.eu/system/files/2025-08/ee-sa-2025-05-decisionpublic_0.pdf", "note": "Breach of Art. 7(3) where unsubscribing did not reach all profiles of one person.", "opened": "2026-12-25" }
+  ] },
+  { "topic": "National law", "sources": [
+    { "title": "Poland: Prawo komunikacji elektronicznej, Dz.U. 2024 poz. 1221", "url": "https://api.sejm.gov.pl/eli/acts/DU/2024/1221/text.pdf", "note": "Art. 398 to 400.", "opened": "2026-12-25" },
+    { "title": "Poland: introducing act, Dz.U. 2024 poz. 1222", "url": "https://api.sejm.gov.pl/eli/acts/DU/2024/1222/text.pdf", "note": "Repeal of the Telecommunications Law and of Art. 10 of the act on electronic services; Art. 100 on older consents.", "opened": "2026-12-25" },
+    { "title": "Poland: Ustawa o prawach konsumenta, Dz.U. 2014 poz. 827", "url": "https://api.sejm.gov.pl/eli/acts/DU/2014/827/text.pdf", "note": "Art. 17 (button). Text as first published: check the current consolidated version.", "opened": "2026-12-25" },
+    { "title": "Poland: Ustawa o ochronie danych osobowych, Dz.U. 2018 poz. 1000", "url": "https://api.sejm.gov.pl/eli/acts/DU/2018/1000/text.pdf", "note": "Contains no lower age for a child's consent.", "opened": "2026-12-25" },
+    { "title": "Poland: Dz.U. 2019 poz. 730, changes to the Labour Code", "url": "https://api.sejm.gov.pl/eli/acts/DU/2019/730/text.pdf", "note": "Art. 22(1), 22(1a), 22(1b): data of applicants and their consent.", "opened": "2026-12-25" },
+    { "title": "Poland: Ustawa o prawie autorskim, Dz.U. 1994 poz. 83", "url": "https://api.sejm.gov.pl/eli/acts/DU/1994/83/text.pdf", "note": "Art. 81, permission to publish an image. Text as first published.", "opened": "2026-12-25" },
+    { "title": "Germany: UWG § 7", "url": "https://www.gesetze-im-internet.de/uwg_2004/__7.html", "note": "Express consent for email, calls, the exception for existing customers.", "opened": "2026-12-25" },
+    { "title": "Germany: UWG § 7a", "url": "https://www.gesetze-im-internet.de/uwg_2004/__7a.html", "note": "Proof of consent for calls to consumers, five years.", "opened": "2026-12-25" },
+    { "title": "Germany: BGB § 312j", "url": "https://www.gesetze-im-internet.de/bgb/__312j.html", "note": "Order button.", "opened": "2026-12-25" },
+    { "title": "Germany: BGB § 312k", "url": "https://www.gesetze-im-internet.de/bgb/__312k.html", "note": "Cancellation button.", "opened": "2026-12-25" },
+    { "title": "Germany: BDSG § 26", "url": "https://www.gesetze-im-internet.de/bdsg_2018/__26.html", "note": "Applicants count as employees; consent in an employment setting.", "opened": "2026-12-25" },
+    { "title": "Germany: KunstUrhG § 22", "url": "https://www.gesetze-im-internet.de/kunsturhg/__22.html", "note": "Consent of the person shown.", "opened": "2026-12-25" },
+    { "title": "Germany: StGB § 201", "url": "https://www.gesetze-im-internet.de/stgb/__201.html", "note": "Recording the non-public spoken word.", "opened": "2026-12-25" },
+    { "title": "Netherlands: Telecommunicatiewet, text valid from 15 August 2026", "url": "https://repository.officiele-overheidspublicaties.nl/bwb/BWBR0009950/2026-08-15_0/xml/BWBR0009950_2026-08-15_0.xml", "note": "Art. 11.7 on unsolicited messages and calls, Art. 11.7a on devices.", "opened": "2026-12-25" },
+    { "title": "Netherlands: Uitvoeringswet AVG, text valid from 1 September 2026", "url": "https://repository.officiele-overheidspublicaties.nl/bwb/BWBR0040940/2026-09-01_0/xml/BWBR0040940_2026-09-01_0.xml", "note": "Art. 5: representative's consent under 16.", "opened": "2026-12-25" },
+    { "title": "Estonia: Elektroonilise side seadus, current text", "url": "https://www.riigiteataja.ee/akt/ESS", "note": "§ 103(1) on direct marketing, in the wording in force from 14 December 2026.", "opened": "2026-12-25" },
+    { "title": "Estonia: Isikuandmete kaitse seadus, current text", "url": "https://www.riigiteataja.ee/akt/IKS", "note": "§ 8: age 13.", "opened": "2026-12-25" },
+    { "title": "UK: PECR 2003, regulation 22", "url": "https://www.legislation.gov.uk/uksi/2003/2426/regulation/22", "note": "Electronic mail to individual subscribers, the exceptions.", "opened": "2026-12-25" },
+    { "title": "UK: PECR 2003, regulation 21", "url": "https://www.legislation.gov.uk/uksi/2003/2426/regulation/21", "note": "Live marketing calls: objections and the register.", "opened": "2026-12-25" },
+    { "title": "UK GDPR, Article 8", "url": "https://www.legislation.gov.uk/eur/2016/679/article/8", "note": "Age 13.", "opened": "2026-12-25" },
+    { "title": "UK: Consumer Contracts Regulations 2013, regulation 14", "url": "https://www.legislation.gov.uk/uksi/2013/3134/regulation/14", "note": "Order button. Regulations 36 and 37 on early start were read too.", "opened": "2026-12-25" }
+  ] },
+  { "topic": "Apps and accessibility", "sources": [
+    { "title": "Apple: User privacy and data use", "url": "https://developer.apple.com/app-store/user-privacy-and-data-use/", "note": "What tracking means, the prompt, no gating, no fingerprinting, the alternative prompt in the EU.", "opened": "2026-12-25" },
+    { "title": "Android Developers: Request runtime permissions", "url": "https://developer.android.com/training/permissions/requesting", "note": "Ask in context, do not block, degrade gracefully.", "opened": "2026-12-25" },
+    { "title": "W3C WAI: Form instructions", "url": "https://www.w3.org/WAI/tutorials/forms/instructions/", "note": "Required and optional in words, instructions, placeholders.", "opened": "2026-12-25" }
+  ] }
+]

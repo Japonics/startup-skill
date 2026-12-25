@@ -1,0 +1,85 @@
+<!doctype html>
+<html lang="pl">
+<head>
+<meta charset="utf-8">
+<meta name="review" content="lawyer">
+<title>Umowa o zachowaniu poufności</title>
+</head>
+<body>
+<h1>Umowa o zachowaniu poufności</h1>
+<p class="meta">Data zawarcia: {{date|data ostatniego podpisu, na przykład 1 lutego 2027, bez "r."}} r.</p>
+
+<table>
+<thead><tr><th>Strona</th><th>Firma i numer w rejestrze</th><th>Adres i e-mail do doręczeń</th><th>Reprezentacja</th></tr></thead>
+<tbody>
+<tr><td><strong>{{ours.short|skrócona nazwa naszej firmy}}</strong></td><td>{{ours.name|pełna firma z rejestru}}, {{ours.register|rejestr i numer, na przykład KRS albo CEIDG}}</td><td>{{ours.address|adres siedziby}}<br>{{ours.email|e-mail czytany w każdy dzień roboczy}}</td><td>{{ours.signatory|imię, nazwisko i funkcja}}</td></tr>
+<tr><td><strong>{{theirs.short|skrócona nazwa drugiej strony}}</strong></td><td>{{theirs.name|pełna firma z rejestru}}, {{theirs.register|rejestr i numer, na przykład KRS albo CEIDG}}</td><td>{{theirs.address|adres siedziby}}<br>{{theirs.email|e-mail drugiej strony do zawiadomień}}</td><td>{{theirs.signatory|imię, nazwisko i funkcja}}</td></tr>
+</tbody>
+</table>
+<aside class="note">Przepisz nazwy i numery z KRS albo CEIDG, a nie ze stopki e-maila. Sprawdź tam sposób reprezentacji. Jeżeli zarząd jest wieloosobowy, a umowa spółki milczy, potrzeba dwóch członków zarządu albo członka zarządu z prokurentem (KSH art. 205 § 1). Zajrzyj też do umowy spółki, czy wyłącza art. 230 KSH: references/form-and-signature.md, część 4.</aside>
+
+<section class="clause" id="purpose">
+<h2>Cel</h2>
+<p>Strony chcą rozmawiać o następującym przedsięwzięciu: {{purpose|projekt albo możliwa współpraca, w jednym zdaniu}} (<strong>Cel</strong>). W tym celu muszą pokazać sobie informacje, które nie są publiczne.</p>
+<aside class="note">Opisz Cel wąsko. To on wyznacza, do czego druga strona może użyć Twoich informacji, więc sama "możliwa współpraca" chroni słabo. Najpierw zapytaj, czy ta umowa jest w ogóle potrzebna: demo i cennik nie są tajemnicą. Jeżeli późniejsza umowa ma własny rozdział o poufności, napisz w niej, który z nich obowiązuje.</aside>
+</section>
+
+<section class="clause" id="information">
+<h2>Co jest poufne</h2>
+<p data-if="direction=mutual" data-label="kto ujawnia informacje">Informacją Poufną jest każda informacja, którą jedna strona (<strong>Ujawniający</strong>) przekazuje drugiej (<strong>Odbiorca</strong>) w związku z Celem, w dowolnej formie, jeżeli jest oznaczona jako poufna albo rozsądna osoba uznałaby ją za poufną.</p>
+<p data-if="direction=one-way">Informacje przekazuje tylko jedna strona: {{discloser|skrócona nazwa strony, która ujawnia informacje}} (<strong>Ujawniający</strong>). Druga strona jest <strong>Odbiorcą</strong>. Informacją Poufną jest każda informacja, którą Ujawniający przekazuje Odbiorcy w związku z Celem, w dowolnej formie, jeżeli jest oznaczona jako poufna albo rozsądna osoba uznałaby ją za poufną.</p>
+<p>Informacja nie jest poufna, jeżeli Odbiorca wykaże, że:</p>
+<ol>
+<li>była publiczna albo stała się publiczna bez naruszenia tej umowy;</li>
+<li>Odbiorca znał ją wcześniej zgodnie z prawem albo dostał ją od kogoś, kto mógł ją swobodnie przekazać;</li>
+<li>Odbiorca opracował ją samodzielnie, bez użycia Informacji Poufnych.</li>
+</ol>
+<aside class="note">Wersja wzajemna jest szybsza, bo traktuje obie strony tak samo. Duże firmy często chcą, żeby każdy dokument był oznaczony jako poufny. Jeżeli się zgodzisz, naprawdę to rób, bo plik bez oznaczenia zostanie bez ochrony. Tajemnica przedsiębiorstwa jest chroniona ustawowo tylko wtedy, gdy uprawniony z należytą starannością dba o jej poufność (ustawa o zwalczaniu nieuczciwej konkurencji, art. 11 ust. 2). Ta umowa jest jednym z takich działań.</aside>
+</section>
+
+<section class="clause" id="duties">
+<h2>Obowiązki Odbiorcy</h2>
+<p>Odbiorca używa Informacji Poufnych tylko w Celu i chroni je co najmniej tak starannie jak własne informacje poufne. Udostępnia je tylko pracownikom, współpracownikom, spółkom ze swojej grupy i doradcom, którzy potrzebują ich w Celu i są zobowiązani do poufności.</p>
+<p>Za działania i zaniechania osób i firm, którym Odbiorca udostępnił informacje, Odbiorca odpowiada jak za własne.</p>
+<p data-if="ai_tools_limited" data-label="zakaz wpisywania informacji do narzędzi AI, które się na nich uczą">Odbiorca nie wprowadza Informacji Poufnych do usługi sztucznej inteligencji, której dostawca może ich używać do trenowania modeli albo do innych własnych celów.</p>
+<p>Jeżeli ujawnienia wymaga przepis, sąd albo organ, Odbiorca ujawnia tylko to, co konieczne, i uprzedza o tym Ujawniającego, o ile prawo na to pozwala.</p>
+<p>Jeżeli Odbiorca dowie się, że Informacje Poufne zaginęły albo że widziała je lub użyła ich osoba nieuprawniona, zawiadamia Ujawniającego bez zbędnej zwłoki i pomaga ograniczyć szkodę.</p>
+<p>Ta umowa nie zabrania nikomu zgłaszania naruszeń prawa organom ani w inny sposób, który prawo chroni.</p>
+<aside class="note">Sprawdź, czy Ty też dotrzymasz zakazu dotyczącego AI. Liczą się także narzędzia do notatek ze spotkań i asystenci programisty. Jeżeli Twoje narzędzie może uczyć się na wpisanych danych, zmień ustawienie albo narzędzie przed podpisem.</aside>
+</section>
+
+<section class="clause" id="term">
+<h2>Czas trwania</h2>
+<p>Umowa obejmuje informacje przekazane w okresie {{sharing_period|na przykład 12 miesięcy}} od dnia jej zawarcia. Każda ze stron może zakończyć ten okres wcześniej, z wyprzedzeniem co najmniej {{end_notice_days|liczba}} dni, zawiadomieniem wysłanym e-mailem.</p>
+<p>Obowiązki z pkt <a data-ref="duties"></a> trwają przez {{confidentiality_period|na przykład 3 lata}} od dnia przekazania danej informacji. W przypadku tajemnicy przedsiębiorstwa trwają tak długo, jak długo pozostaje ona tajemnicą.</p>
+<p>Na żądanie Ujawniającego Odbiorca usuwa albo zwraca informacje w ciągu {{return_days|liczba}} dni. Może zachować kopie, których wymaga prawo, oraz rutynowe kopie zapasowe do czasu ich nadpisania. Do tych kopii stosuje się te same obowiązki.</p>
+<aside class="note">Praktyczna reguła: od dwóch do pięciu lat. Druga strona może chcieć ochrony bez końca. Odpowiedź: bez końca dla kodu źródłowego i tajemnic, stały okres dla reszty. Zobowiązanie ciągłe bez terminu można co do zasady wypowiedzieć (KC art. 365[1]). Dlatego przy najważniejszych tajemnicach zapytaj prawnika, czy nie wpisać długiego, ale określonego okresu. Ochrona z ustawy o zwalczaniu nieuczciwej konkurencji nie zależy od tej umowy.</aside>
+</section>
+
+<section class="clause" id="rights">
+<h2>Czego ta umowa nie robi</h2>
+<p>Żadna ze stron nie przenosi praw do informacji i nie udziela na nie licencji. Nikt nie musi niczego ujawniać ani zawierać dalszej umowy. Ujawniający nie zapewnia, że informacje są kompletne i przydatne do określonego celu.</p>
+<p>Każda ze stron może współpracować z konkurentami drugiej strony i rozwijać podobne produkty, jeżeli nie używa przy tym jej Informacji Poufnych.</p>
+<p>Strony nie przekazują sobie na podstawie tej umowy danych osobowych, poza służbowymi danymi kontaktowymi osób, które prowadzą rozmowy. Jeżeli przekazanie innych danych okaże się potrzebne, najpierw podpiszą dokumenty, których wymagają przepisy o ochronie danych.</p>
+<aside class="note">Drugi akapit jest ważny dla startupu. NDA, które zakazuje też konkurencyjnych produktów albo oddaje drugiej stronie pomysły z rozmów, to inna umowa. Odmów tych fragmentów.</aside>
+</section>
+
+<section class="clause" id="penalty" data-if="penalty" data-label="kara umowna za naruszenie">
+<h2>Kara umowna</h2>
+<p>Za każde naruszenie obowiązków z pkt <a data-ref="duties"></a>, za które Odbiorca odpowiada, Odbiorca płaci Ujawniającemu karę umowną w wysokości {{penalty_amount|kwota i waluta}}. Ujawniający może dochodzić odszkodowania przewyższającego karę na zasadach ogólnych.</p>
+<aside class="note">Kara należy się bez względu na wysokość szkody (KC art. 484 § 1). Bez drugiego zdania byłaby jedynym odszkodowaniem. Sąd może ją zmniejszyć, gdy jest rażąco wygórowana albo zobowiązanie w znacznej części wykonano (art. 484 § 2). Można ją zastrzec tylko za zobowiązanie niepieniężne (art. 483 § 1). Pamiętaj, że przy wersji wzajemnej płacisz ją także Ty. Jeżeli głównie dostajesz informacje, nie zgadzaj się na nią lekko. Rozwiązanie pośrednie: łączny limit wszystkich kar.</aside>
+</section>
+
+<section class="clause" id="law">
+<h2>Forma, prawo i spory</h2>
+<p>Zmiana umowy wymaga dokumentu podpisanego przez obie strony, pod rygorem nieważności. Wystarczy podpis elektroniczny, także niekwalifikowany. W ten sam sposób strony mogą zawrzeć tę umowę.</p>
+<p>Umowa podlega prawu polskiemu, z wyłączeniem norm kolizyjnych. Spory rozstrzyga wyłącznie sąd powszechny, którego okręg obejmuje miasto: {{courts|nazwa miasta, na przykład Warszawa}}. Każda ze stron może wystąpić do każdego właściwego sądu o zabezpieczenie roszczenia.</p>
+<aside class="note">Umowa o wybór sądu wymaga formy pisemnej (KPC art. 46 § 1). Między firmami z różnych państw UE wystarcza trwały zapis elektroniczny (rozporządzenie (UE) nr 1215/2012, art. 25 ust. 2). Jeżeli obie strony są z Polski, podpiszcie własnoręcznie albo podpisem kwalifikowanym (KC art. 78 i 78[1]). Przy zwykłym podpisie elektronicznym wybór sądu może być nieskuteczny i zostaje właściwość ogólna: sąd siedziby pozwanego (KPC art. 30) albo sąd miejsca wykonania umowy (art. 34). Sam obowiązek poufności nie wymaga szczególnej formy.</aside>
+</section>
+
+<table class="signatures">
+<tr><td><strong>{{ours.short}}</strong></td><td><strong>{{theirs.short}}</strong></td></tr>
+<tr><td>{{ours.signatory}}<br><br><span class="blank"></span><br>Data: <span class="blank"></span></td><td>{{theirs.signatory}}<br><br><span class="blank"></span><br>Data: <span class="blank"></span></td></tr>
+</table>
+</body>
+</html>

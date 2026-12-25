@@ -1,0 +1,285 @@
+{
+  "id": "selling-a-company",
+  "type": "calculator",
+  "title": {
+    "pl": "Ile zostanie Ci ze sprzedaży",
+    "en": "What you keep from the sale"
+  },
+  "inputs": [
+    {
+      "id": "country",
+      "label": {
+        "pl": "Kraj, w którym rozliczasz podatek",
+        "en": "Country where you pay tax"
+      },
+      "value": 7,
+      "options": [
+        {
+          "label": {
+            "pl": "Polska",
+            "en": "Poland"
+          },
+          "value": 1
+        },
+        {
+          "label": {
+            "pl": "Niemcy",
+            "en": "Germany"
+          },
+          "value": 2
+        },
+        {
+          "label": {
+            "pl": "Francja",
+            "en": "France"
+          },
+          "value": 3
+        },
+        {
+          "label": {
+            "pl": "Holandia",
+            "en": "Netherlands"
+          },
+          "value": 4
+        },
+        {
+          "label": {
+            "pl": "Estonia",
+            "en": "Estonia"
+          },
+          "value": 5
+        },
+        {
+          "label": {
+            "pl": "Wielka Brytania",
+            "en": "United Kingdom"
+          },
+          "value": 6
+        },
+        {
+          "label": {
+            "pl": "Inny kraj",
+            "en": "Another country"
+          },
+          "value": 7
+        }
+      ]
+    },
+    {
+      "id": "own",
+      "label": {
+        "pl": "Stawka podatku w innym kraju",
+        "en": "Tax rate in another country"
+      },
+      "hint": {
+        "pl": "Liczy się tylko po wyborze „Inny kraj”. 25% to założenie, sprawdź swoją stawkę",
+        "en": "Used only with \"Another country\". 25% is an assumption, check your own rate"
+      },
+      "unit": {
+        "pl": "%",
+        "en": "%"
+      },
+      "value": 25,
+      "min": 0,
+      "max": 60,
+      "step": 0.5
+    },
+    {
+      "id": "price",
+      "label": {
+        "pl": "Cena za całą firmę",
+        "en": "Price for the whole company"
+      },
+      "unit": {
+        "pl": "€",
+        "en": "€"
+      },
+      "value": 2000000,
+      "min": 50000,
+      "max": 100000000,
+      "step": 100000
+    },
+    {
+      "id": "share",
+      "label": {
+        "pl": "Twój udział",
+        "en": "Your share"
+      },
+      "unit": {
+        "pl": "%",
+        "en": "%"
+      },
+      "value": 60,
+      "min": 1,
+      "max": 100,
+      "step": 1
+    },
+    {
+      "id": "later",
+      "label": {
+        "pl": "Część ceny w earn-oucie",
+        "en": "Part of the price in the earn-out"
+      },
+      "hint": {
+        "pl": "Płatna po spełnieniu warunków",
+        "en": "Paid once conditions are met"
+      },
+      "unit": {
+        "pl": "%",
+        "en": "%"
+      },
+      "value": 25,
+      "min": 0,
+      "max": 80,
+      "step": 5
+    },
+    {
+      "id": "hit",
+      "label": {
+        "pl": "Ile z earn-outu realnie dostaniesz",
+        "en": "How much of the earn-out you will really get"
+      },
+      "unit": {
+        "pl": "%",
+        "en": "%"
+      },
+      "value": 50,
+      "min": 0,
+      "max": 100,
+      "step": 10
+    },
+    {
+      "id": "basis",
+      "label": {
+        "pl": "Koszt nabycia Twoich udziałów",
+        "en": "What your shares cost you"
+      },
+      "unit": {
+        "pl": "€",
+        "en": "€"
+      },
+      "value": 10000,
+      "min": 0,
+      "max": 5000000,
+      "step": 1000
+    },
+    {
+      "id": "fees",
+      "label": {
+        "pl": "Prawnicy i doradcy, Twoja część",
+        "en": "Lawyers and advisers, your part"
+      },
+      "unit": {
+        "pl": "€",
+        "en": "€"
+      },
+      "value": 40000,
+      "min": 0,
+      "max": 3000000,
+      "step": 5000
+    }
+  ],
+  "outputs": [
+    {
+      "id": "now",
+      "label": {
+        "pl": "Dostajesz przy zamknięciu",
+        "en": "You receive at closing"
+      },
+      "formula": "price * share / 100 * (100 - later) / 100",
+      "format": "money",
+      "currency": "EUR"
+    },
+    {
+      "id": "then",
+      "label": {
+        "pl": "Dostajesz później",
+        "en": "You receive later"
+      },
+      "formula": "price * share / 100 * later / 100 * hit / 100",
+      "format": "money",
+      "currency": "EUR"
+    },
+    {
+      "id": "gain",
+      "label": {
+        "pl": "Dochód do opodatkowania",
+        "en": "Taxable gain"
+      },
+      "formula": "max(0, now + then - basis)",
+      "format": "money",
+      "currency": "EUR"
+    },
+    {
+      "id": "tax",
+      "label": {
+        "pl": "Szacowany podatek",
+        "en": "Estimated tax"
+      },
+      "formula": "country == 1 ? gain * 0.19 + max(0, gain - 225000) * 0.04 : country == 2 ? gain * 0.285 : country == 3 ? gain * 0.314 + max(0, min(gain, 500000) - 250000) * 0.03 + max(0, gain - 500000) * 0.04 : country == 4 ? min(gain, 68843) * 0.235 + max(0, gain - 68843) * 0.29 : country == 5 ? gain * 0.22 : country == 6 ? gain * 0.24 : gain * own / 100",
+      "format": "money",
+      "currency": "EUR"
+    },
+    {
+      "id": "net",
+      "label": {
+        "pl": "Zostaje Ci",
+        "en": "You keep"
+      },
+      "formula": "now + then - tax - fees",
+      "format": "money",
+      "currency": "EUR",
+      "primary": true
+    }
+  ],
+  "bars": [
+    "now",
+    "then",
+    "net"
+  ],
+  "verdicts": [
+    {
+      "when": "net <= 0",
+      "tone": "bad",
+      "text": {
+        "pl": "Koszty i podatki zjadają całą cenę. Zastanów się, czy ta sprzedaż ma sens.",
+        "en": "Costs and taxes eat the whole price. Think about whether this sale makes sense."
+      }
+    },
+    {
+      "when": "later > 40",
+      "tone": "warn",
+      "text": {
+        "pl": "Duża część ceny zależy od przyszłości, na którą po sprzedaży masz mniejszy wpływ. Negocjuj większą kwotę przy zamknięciu.",
+        "en": "A large part of the price depends on a future you will control less after the sale. Negotiate more at closing."
+      }
+    },
+    {
+      "when": "true",
+      "tone": "good",
+      "text": {
+        "pl": "Większość pieniędzy dostajesz przy zamknięciu. Sprawdź jeszcze, czy sama ta kwota Cię zadowala.",
+        "en": "Most of the money comes at closing. Now check whether that amount alone would satisfy you."
+      }
+    }
+  ],
+  "note": {
+    "en": "Historical rates, December 2026, not current. A simplification for an individual who sells shares in one year, with no other income, holding company or investor preferences. Poland: 19% plus a 4% levy above PLN 1 million, here €225,000. Germany: the top rate on 60% of the gain, no church tax. France: the flat rate plus the high-income contribution for a single person. Netherlands: rates published for 2027. United Kingdom: 24%, without Business Asset Disposal Relief. Adviser costs do not reduce the tax here. Check the current rates and the result with a tax adviser.",
+    "pl": "Stawki historyczne z grudnia 2026, nieaktualne. Uproszczenie dla osoby fizycznej, która sprzedaje udziały w jednym roku, bez innych dochodów, holdingu i preferencji inwestorów. Polska: 19% i 4% daniny powyżej 1 mln zł, tu 225 tys. euro. Niemcy: najwyższa stawka od 60% zysku, bez podatku kościelnego. Francja: ryczałt i danina od wysokich dochodów dla jednej osoby. Holandia: stawki ogłoszone na 2027 rok. Wielka Brytania: 24%, bez ulgi BADR. Koszty doradców nie pomniejszają tu podatku. Aktualne stawki i wynik sprawdź z doradcą podatkowym."
+  },
+  "historical": true,
+  "article": {
+    "title": {
+      "pl": "Jak sprzedać firmę",
+      "en": "How to sell a company"
+    },
+    "url": {
+      "en": "https://japonics.io/startups/cookbook/selling-a-company",
+      "pl": "https://japonics.io/startupy/cookbook/jak-sprzedac-firme"
+    },
+    "chapter": "funding",
+    "checkedOn": "2026-12-22",
+    "validUntil": "2027-06-20",
+    "review": "lawyer"
+  }
+}

@@ -1,0 +1,55 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="review" content="lawyer">
+<title>Permission to publish your statement</title>
+</head>
+<body>
+<h1>Permission to publish your statement</h1>
+
+<aside class="note">Send it in the person's language, with every field filled. A person can only agree to a text they have seen. Ask the lawyer whether an email reply "I agree" is enough in your country, and keep the reply. Never write the statement for the person: take their words and send them back.</aside>
+
+<p>{{ours.name|full company name}}, {{ours.address|address}}, {{ours.register|register and number}}, asks {{person.name|name of the person or company}} for this permission. We are responsible for your data in this publication. Contact: {{ours.contact|email}}.</p>
+
+<section class="clause" id="text">
+<h2>What we would like to publish</h2>
+<p>This exact text:</p>
+<blockquote><p>{{quote|the statement, word for word as it will appear}}</p></blockquote>
+<p>We took it from {{source|your message or our call, with the date}}. Changes to your words: {{changes|none, shortened, or translated from which language}}. Please correct anything that is not true or not yours.</p>
+<p>We show with it: {{shown_with|first name and surname, role, company, photo, logo, video or voice; only what is agreed}}.</p>
+</section>
+
+<section class="clause" id="places">
+<h2>Where and how long</h2>
+<p>Places: {{places|website, which social profiles, advertisements, app store pages, sales documents, investor documents}}. Until: {{until|date, or until you withdraw}}. Then we remove it.</p>
+</section>
+
+<section class="clause" id="relation">
+<h2>What you get, and our relationship</h2>
+<p data-if="!reward" data-label="does the person get something in return">You get nothing for it. We say about our relationship: {{relationship|customer, pilot customer without payment, investor, relative, former colleague}}.</p>
+<p data-if="reward">You get {{reward_text|what}} for an honest statement. It does not depend on what you say, and we state it next to the publication. We say about our relationship: {{relationship|customer, pilot customer without payment, investor, relative, former colleague}}.</p>
+<aside class="note">Hiding a reward or a relationship misleads the reader. State it where the statement appears, not only here.</aside>
+</section>
+
+<section class="clause" id="choice">
+<h2>Your choice</h2>
+<p>This is voluntary. Your contract, price and support stay the same if you say no.</p>
+<p>You can withdraw at any time, without a reason, by writing to {{ours.contact|email}}. Within {{removal_days|number}} working days we remove the statement from every place we control and stop using it. What was printed or shared by others may remain.</p>
+<p>You can read about your data and your rights, including a complaint to a data protection authority, at {{privacy_link|address of the privacy policy}}.</p>
+</section>
+
+<section class="clause" id="permission">
+<h2>Permission</h2>
+<p>I have used {{product|product}}. The statement is my own opinion and it is true. I agree to its publication as described here.</p>
+<p data-if="company_logo" data-label="is a company name or logo shown">I may give this permission for {{person.company|company}}. Rules for the logo: {{logo_rules|link, or none}}.</p>
+<aside class="note">Many large companies forbid suppliers to name them. Check the contract before you ask, and ask someone who may decide.</aside>
+</section>
+
+<table class="signatures">
+<tr><td>{{person.name|name}}<br>{{person.role|role and company, or private person}}<br><span class="blank"></span></td><td>Date<br><br><span class="blank"></span></td></tr>
+</table>
+
+<aside class="note">For your own file, not sent: where the original message is kept: {{file.original|place}}. How you know the person used the product: {{file.proof|account, invoice, date}}. Published on, look at it again on, withdrawn on, removed on: write these into the claims register.</aside>
+</body>
+</html>

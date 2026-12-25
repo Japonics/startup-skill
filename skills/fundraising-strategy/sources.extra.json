@@ -1,0 +1,195 @@
+[
+  {
+    "topic": "Method: Y Combinator and Paul Graham",
+    "sources": [
+      {
+        "title": "Paul Graham: How to Raise Money",
+        "url": "https://paulgraham.com/fr.html",
+        "note": "Two modes, parallel talks ranked by expected value, reading actions not words, the first commitment, several plans for different amounts, starting with a low target, dilution reference points, one founder runs the round, when to stop. Retold and translated to Europe.",
+        "opened": "2026-12-24"
+      },
+      {
+        "title": "Paul Graham: How to Convince Investors",
+        "url": "https://paulgraham.com/convince.html",
+        "note": "What investors look for (founders, market, evidence), sticking to the truth, why now, handling rejection, never inventing other investors' interest.",
+        "opened": "2026-12-24"
+      },
+      {
+        "title": "Paul Graham: Default Alive or Default Dead?",
+        "url": "https://paulgraham.com/aord.html",
+        "note": "The break-even-before-cash-runs-out test behind scripts/default_alive.py, the fatal pinch, the written plan B.",
+        "opened": "2026-12-24"
+      },
+      {
+        "title": "Paul Graham: The Equity Equation",
+        "url": "https://paulgraham.com/equity.html",
+        "note": "The 1/(1-n) test, applied here to advisers who ask for shares.",
+        "opened": "2026-12-24"
+      },
+      {
+        "title": "Y Combinator (Geoff Ralston): A Guide to Seed Fundraising",
+        "url": "https://www.ycombinator.com/library/4A-a-guide-to-seed-fundraising",
+        "note": "When to raise, sizing by months and people, dilution ranges, angels versus funds, meeting conduct, light diligence at seed, the do and do not list. US figures are quoted as reference points only.",
+        "opened": "2026-12-24"
+      },
+      {
+        "title": "Y Combinator (Michael Seibel): How to email early stage investors",
+        "url": "https://www.ycombinator.com/blog/how-to-email-early-stage-investors/",
+        "note": "The three-part short message, company address, no hunting for warm introductions.",
+        "opened": "2026-12-24"
+      },
+      {
+        "title": "Y Combinator (Michael Seibel): How To Cold Email Investors",
+        "url": "https://www.ycombinator.com/blog/how-to-cold-email-investors-michael-seibel",
+        "note": "What an investor looks for in a cold message, length, no rapid follow-ups.",
+        "opened": "2026-12-24"
+      },
+      {
+        "title": "Y Combinator (Anu Hariharan): How to create and manage a board",
+        "url": "https://www.ycombinator.com/library/3w-how-to-create-and-manage-a-board",
+        "note": "Short status reporting with highlights, lowlights and key indicators; used as background for the investor update structure, which is our own.",
+        "opened": "2026-12-24"
+      }
+    ]
+  },
+  {
+    "topic": "Europe: rules and public money",
+    "sources": [
+      {
+        "title": "Regulation (EU) 2020/1503 on European crowdfunding service providers for business",
+        "url": "https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:32020R1503",
+        "note": "Art. 1(2)(c) threshold over 12 months, Art. 2(1) covered instruments, Art. 3 and 12 authorisation.",
+        "opened": "2026-12-24"
+      },
+      {
+        "title": "European Commission: Crowdfunding",
+        "url": "https://finance.ec.europa.eu/financial-markets/financial-markets-policy/securities-markets/crowdfunding_en",
+        "note": "Date of application and the single authorisation across the Union.",
+        "opened": "2026-12-24"
+      },
+      {
+        "title": "ESMA: Q&A 2437 on the crowdfunding threshold",
+        "url": "https://www.esma.europa.eu/publications-data/questions-answers/2437",
+        "note": "What is added up towards the crowdfunding threshold.",
+        "opened": "2026-12-24"
+      },
+      {
+        "title": "ESMA: Databases and registers",
+        "url": "https://www.esma.europa.eu/databases-and-registers",
+        "note": "Which registers help check a fund manager, an investment firm or a crowdfunding platform.",
+        "opened": "2026-12-24"
+      },
+      {
+        "title": "European Innovation Council: EIC Accelerator",
+        "url": "https://eic.ec.europa.eu/eic-funding-opportunities/eic-accelerator_en",
+        "note": "Grant and investment components, the short proposal at any time and the full proposal.",
+        "opened": "2026-12-25"
+      },
+      {
+        "title": "EBAN: Membership directory",
+        "url": "https://www.eban.org/our-network-2/",
+        "note": "What the directory lists and how it filters; used for the 'other country' route to angel networks.",
+        "opened": "2026-12-24"
+      }
+    ]
+  },
+  {
+    "topic": "Angel tax relief",
+    "sources": [
+      {
+        "title": "GOV.UK: Apply to use the Seed Enterprise Investment Scheme",
+        "url": "https://www.gov.uk/guidance/venture-capital-schemes-apply-to-use-the-seed-enterprise-investment-scheme",
+        "note": "Company-side SEIS conditions, the order before EIS and the compliance statement.",
+        "opened": "2026-12-25"
+      },
+      {
+        "title": "GOV.UK: Apply to use the Enterprise Investment Scheme",
+        "url": "https://www.gov.uk/guidance/venture-capital-schemes-apply-for-the-enterprise-investment-scheme",
+        "note": "Company-side EIS limits, age and spending rules.",
+        "opened": "2026-12-25"
+      },
+      {
+        "title": "GOV.UK: Tax relief for investors using venture capital schemes",
+        "url": "https://www.gov.uk/guidance/venture-capital-schemes-tax-relief-for-investors",
+        "note": "How the investor's relief works and who cannot claim.",
+        "opened": "2026-12-25"
+      },
+      {
+        "title": "BAFA: INVEST, Zuschuss für Wagniskapital",
+        "url": "https://www.bafa.de/DE/Wirtschaft/Beratung_Finanzierung/Invest/invest_node.html",
+        "note": "The acquisition grant for private investors, company conditions, convertible loans, exit grant, and the order of applications before the contract.",
+        "opened": "2026-12-25"
+      }
+    ]
+  },
+  {
+    "topic": "Public loans and guarantees (official pages)",
+    "sources": [
+      {
+        "title": "BGK: Gwarancja de minimis",
+        "url": "https://www.bgk.pl/produkty/gwarancja-de-minimis/",
+        "note": "How the Polish guarantee works, that it is de minimis aid and which banks take part.",
+        "opened": "2026-12-25"
+      },
+      {
+        "title": "KfW: ERP-Gründerkredit StartGeld",
+        "url": "https://www.kfw.de/inlandsfoerderung/Unternehmen/Gr%C3%BCnden-Nachfolgen/F%C3%B6rderprodukte/ERP-Gr%C3%BCnderkredit-Startgeld-(067)/",
+        "note": "A loan through the founder's bank with part of the risk taken by KfW, applied for before the project starts.",
+        "opened": "2026-12-25"
+      },
+      {
+        "title": "RVO: Vroegefasefinanciering",
+        "url": "https://www.rvo.nl/subsidies-financiering/vroegefasefinanciering",
+        "note": "An early-stage loan repaid with interest, its target groups, national and regional desks, and a yearly budget that can run out.",
+        "opened": "2026-12-25"
+      },
+      {
+        "title": "EIS (Estonia): home page",
+        "url": "https://eis.ee/en/",
+        "note": "That the agency offers loans and loan guarantees; the starting point for current terms.",
+        "opened": "2026-12-25"
+      },
+      {
+        "title": "GOV.UK: Apply for a Start Up Loan",
+        "url": "https://www.gov.uk/apply-start-up-loan",
+        "note": "A government-backed, unsecured personal loan at a fixed rate with a credit check.",
+        "opened": "2026-12-25"
+      }
+    ]
+  },
+  {
+    "topic": "Cloud credits (programme pages)",
+    "sources": [
+      {
+        "title": "AWS Activate credits",
+        "url": "https://aws.amazon.com/startups/credits",
+        "note": "Tiers by funding stage, conditions on age and account, the partner code for larger tiers.",
+        "opened": "2026-12-25"
+      },
+      {
+        "title": "Google for Startups Cloud Program",
+        "url": "https://cloud.google.com/startup",
+        "note": "The start tier and the funded tiers, and who is excluded.",
+        "opened": "2026-12-25"
+      },
+      {
+        "title": "Cloudflare for Startups",
+        "url": "https://www.cloudflare.com/startups/",
+        "note": "Conditions, limited validity without extension, excluded services and applicants.",
+        "opened": "2026-12-25"
+      },
+      {
+        "title": "MongoDB for Startups",
+        "url": "https://www.mongodb.com/solutions/startups",
+        "note": "Eligibility, no agencies, validity from activation.",
+        "opened": "2026-12-25"
+      },
+      {
+        "title": "NVIDIA Inception",
+        "url": "https://www.nvidia.com/en-us/startups/",
+        "note": "What the programme offers.",
+        "opened": "2026-12-25"
+      }
+    ]
+  }
+]

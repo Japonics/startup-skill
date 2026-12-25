@@ -1,0 +1,211 @@
+{
+  "id": "france-programmes",
+  "type": "calculator",
+  "title": {
+    "en": "What you add to a Bourse French Tech Emergence",
+    "pl": "Ile dokładasz do Bourse French Tech Emergence"
+  },
+  "intro": {
+    "en": "The grant covers only part of the costs. Take the rate and ceiling from Bpifrance, and the lump-sum share of unemployment benefit (Arce) from Service Public.",
+    "pl": "Dotacja pokrywa tylko część kosztów. Stawkę i limit weź ze strony Bpifrance, a część zasiłku wypłacaną jednorazowo (Arce) ze strony Service Public."
+  },
+  "inputs": [
+    {
+      "id": "costs",
+      "label": {
+        "en": "Project costs",
+        "pl": "Koszty projektu"
+      },
+      "hint": {
+        "en": "Team time, prototype, market research, patents",
+        "pl": "Praca zespołu, prototyp, badanie rynku, patenty"
+      },
+      "unit": {
+        "en": "€",
+        "pl": "€"
+      },
+      "value": 60000,
+      "min": 0,
+      "max": 1000000,
+      "step": 1000
+    },
+    {
+      "id": "cover",
+      "label": {
+        "en": "Share of costs covered by the grant",
+        "pl": "Część kosztów pokrywana przez dotację"
+      },
+      "hint": {
+        "en": "Invented example. Enter the current figure from the official page.",
+        "pl": "Zmyślony przykład. Wpisz aktualną wartość z oficjalnej strony."
+      },
+      "unit": {
+        "en": "%",
+        "pl": "%"
+      },
+      "value": 60,
+      "min": 1,
+      "max": 100,
+      "step": 1
+    },
+    {
+      "id": "cap",
+      "label": {
+        "en": "Highest grant",
+        "pl": "Najwyższa dotacja"
+      },
+      "hint": {
+        "en": "Invented example. Enter the current figure from the official page.",
+        "pl": "Zmyślony przykład. Wpisz aktualną wartość z oficjalnej strony."
+      },
+      "unit": {
+        "en": "€",
+        "pl": "€"
+      },
+      "value": 50000,
+      "min": 0,
+      "max": 1000000,
+      "step": 1000
+    },
+    {
+      "id": "benefit",
+      "label": {
+        "en": "Unemployment benefit (ARE) still due to you",
+        "pl": "Pozostały zasiłek dla bezrobotnych (ARE)"
+      },
+      "hint": {
+        "en": "Enter 0 if you have no French benefit",
+        "pl": "Wpisz 0, jeśli nie masz francuskiego zasiłku"
+      },
+      "unit": {
+        "en": "€",
+        "pl": "€"
+      },
+      "value": 10000,
+      "min": 0,
+      "max": 300000,
+      "step": 500
+    },
+    {
+      "id": "lump",
+      "label": {
+        "en": "Part of the benefit paid as a lump sum",
+        "pl": "Część zasiłku wypłacana jednorazowo"
+      },
+      "hint": {
+        "en": "Invented example. Enter the current figure from the official page.",
+        "pl": "Zmyślony przykład. Wpisz aktualną wartość z oficjalnej strony."
+      },
+      "unit": {
+        "en": "%",
+        "pl": "%"
+      },
+      "value": 50,
+      "min": 0,
+      "max": 100,
+      "step": 1
+    },
+    {
+      "id": "cash",
+      "label": {
+        "en": "Savings for the project",
+        "pl": "Oszczędności na projekt"
+      },
+      "unit": {
+        "en": "€",
+        "pl": "€"
+      },
+      "value": 5000,
+      "min": 0,
+      "max": 1000000,
+      "step": 500
+    }
+  ],
+  "outputs": [
+    {
+      "id": "missing",
+      "label": {
+        "en": "Still missing",
+        "pl": "Brakuje jeszcze"
+      },
+      "formula": "max(0, costs - min(costs * cover / 100, cap) - benefit * lump / 100 - cash)",
+      "format": "money",
+      "currency": "EUR",
+      "primary": true
+    },
+    {
+      "id": "grant",
+      "label": {
+        "en": "Grant",
+        "pl": "Dotacja"
+      },
+      "formula": "min(costs * cover / 100, cap)",
+      "format": "money",
+      "currency": "EUR"
+    },
+    {
+      "id": "own",
+      "label": {
+        "en": "Your own share",
+        "pl": "Twój wkład"
+      },
+      "formula": "costs - grant",
+      "format": "money",
+      "currency": "EUR"
+    },
+    {
+      "id": "arce",
+      "label": {
+        "en": "Arce",
+        "pl": "Arce"
+      },
+      "formula": "benefit * lump / 100",
+      "format": "money",
+      "currency": "EUR"
+    }
+  ],
+  "verdicts": [
+    {
+      "when": "missing > own / 2",
+      "tone": "bad",
+      "text": {
+        "en": "More than half of your own share is missing. Make the project smaller, or find a partner, a customer or a loan first.",
+        "pl": "Brakuje ponad połowy wkładu własnego. Zmniejsz projekt albo najpierw znajdź partnera, klienta lub pożyczkę."
+      }
+    },
+    {
+      "when": "missing > 0",
+      "tone": "warn",
+      "text": {
+        "en": "Only a part is missing. Ask your local Initiative France network about an honour loan (prêt d'honneur).",
+        "pl": "Brakuje tylko części. Zapytaj lokalną sieć Initiative France o pożyczkę honorową (prêt d'honneur)."
+      }
+    },
+    {
+      "when": "true",
+      "tone": "good",
+      "text": {
+        "en": "The budget adds up. Keep a reserve for living costs, because the last part of the grant comes after the work is done.",
+        "pl": "Budżet się zgadza. Zostaw rezerwę na życie, bo ostatnia część dotacji przychodzi po zakończeniu prac."
+      }
+    }
+  ],
+  "note": {
+    "en": "Estimates only. A supplementary pension contribution is deducted from Arce, and Bpifrance sets the final grant rate.",
+    "pl": "Kwoty orientacyjne. Od Arce odliczana jest składka na emerytury dodatkowe, a ostateczną stawkę dotacji ustala Bpifrance."
+  },
+  "article": {
+    "title": {
+      "pl": "Francja: programy i pieniądze na start",
+      "en": "France: programmes and early money"
+    },
+    "url": {
+      "en": "https://japonics.io/startups/cookbook/france-programmes",
+      "pl": "https://japonics.io/startupy/cookbook/francja-programy"
+    },
+    "chapter": "programmes",
+    "checkedOn": "2026-12-22",
+    "validUntil": "2027-01-28",
+    "review": null
+  }
+}

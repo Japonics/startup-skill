@@ -1,0 +1,52 @@
+<!doctype html>
+<html lang="pl">
+<head>
+<meta charset="utf-8">
+<meta name="review" content="lawyer">
+<title>Aneks</title>
+</head>
+<body>
+<h1>Aneks</h1>
+<p class="meta">Aneks nr {{amendment_number|numer}}. Data zawarcia: {{date|data ostatniego podpisu, na przykład 1 lutego 2027, bez "r."}} r.</p>
+
+<table>
+<thead><tr><th>Strona</th><th>Firma i numer w rejestrze</th><th>Adres i e-mail do doręczeń</th><th>Reprezentacja</th></tr></thead>
+<tbody>
+<tr><td><strong>{{ours.short|skrócona nazwa naszej firmy}}</strong><br>Dostawca</td><td>{{ours.name|pełna firma z rejestru}}, {{ours.register|rejestr i numer, na przykład KRS albo CEIDG}}</td><td>{{ours.address|adres siedziby}}<br>{{ours.email|e-mail czytany w każdy dzień roboczy}}</td><td>{{ours.signatory|imię, nazwisko i funkcja}}</td></tr>
+<tr><td><strong>{{theirs.short|skrócona nazwa drugiej strony}}</strong><br>Klient</td><td>{{theirs.name|pełna firma z rejestru}}, {{theirs.register|rejestr i numer, na przykład KRS albo CEIDG}}</td><td>{{theirs.address|adres siedziby}}<br>{{theirs.email|e-mail drugiej strony do zawiadomień}}</td><td>{{theirs.signatory|imię, nazwisko i funkcja}}</td></tr>
+</tbody>
+</table>
+<aside class="note">Przepisz nazwy i numery z KRS albo CEIDG, a nie ze stopki e-maila. Sprawdź tam sposób reprezentacji. Jeżeli zarząd jest wieloosobowy, a umowa spółki milczy, potrzeba dwóch członków zarządu albo członka zarządu z prokurentem (KSH art. 205 § 1). Zajrzyj też do umowy spółki, czy wyłącza art. 230 KSH: references/form-and-signature.md, część 4.</aside>
+
+<section class="clause" id="what">
+<h2>Co zmieniamy</h2>
+<p>Strony zmieniają następującą umowę: {{agreement_name|nazwa umowy}} z dnia {{agreement_date|data}} r.<span data-if="earlier_amendments" data-label="umowę już wcześniej zmieniano">, ostatnio zmienioną {{last_amendment|data ostatniego aneksu}} r.</span> (<strong>Umowa</strong>).</p>
+<p>Zmiany obowiązują od {{effective_date|data}} r. Nie dotyczą wcześniejszego okresu.</p>
+<aside class="note">Wskaż dokładnie umowę, z datą, i wcześniejsze aneksy. Data obowiązywania w przeszłości wymaga powodu i opinii księgowości. Nigdy nie wpisuj nad podpisem wcześniejszej daty niż prawdziwa.</aside>
+</section>
+
+<section class="clause" id="changes">
+<h2>Zmiany</h2>
+<table>
+<thead><tr><th>Punkt</th><th>Dotychczasowa treść albo wartość</th><th>Nowa treść albo wartość</th></tr></thead>
+<tbody><tr data-each="changes"><td>{{.clause|numer i tytuł}}</td><td>{{.old|dosłowny cytat}}</td><td>{{.new|całe nowe zdanie}}</td></tr></tbody>
+</table>
+<p data-if="term_extended" data-label="okres umowy się wydłuża">Bieżący okres kończy się {{new_end_date|data}} r., a nie {{end_date|dotychczasowa data końca}} r.</p>
+<p data-if="price_changed" data-label="cena się zmienia">Od {{effective_date}} r. cena wynosi {{new_price|kwota, waluta, jednostka i okres}} plus należny VAT. Dotychczasowa cena to {{old_price|kwota, waluta, jednostka i okres}}.</p>
+<aside class="note">Zastępuj całe zdania. Od zapisu "punkt 5 zmienia się odpowiednio" zaczynają się spory. Jeżeli coś dajesz, na przykład niższą cenę, poszukaj, co dostajesz w zamian, na przykład dłuższy okres, i wpisz oba ustalenia do tego samego aneksu.</aside>
+</section>
+
+<section class="clause" id="rest">
+<h2>Co zostaje bez zmian</h2>
+<p>Pozostałe postanowienia Umowy nie zmieniają się. Jeżeli Umowa i ten aneks są ze sobą sprzeczne, obowiązuje aneks.</p>
+<p>Do aneksu stosuje się prawo i sąd wskazane w Umowie.</p>
+<p>Strony podpisują aneks w formie, której Umowa wymaga dla zmian<span data-if="signature=qualified" data-label="forma podpisu: musi odpowiadać temu, czego wymaga umowa albo ustawa">, czyli własnoręcznie albo kwalifikowanym podpisem elektronicznym</span><span data-if="signature=electronic">, czyli podpisem elektronicznym</span>.</p>
+<aside class="note">Najpierw zajrzyj do punktu o zmianach w umowie. Zmiana wymaga formy, którą ustawa albo strony przewidziały (KC art. 77 § 1). E-mail może wystarczyć przy pilotażu, a nie wystarczyć przy umowie zawartej na piśmie. "Qualified" wybierz, jeżeli aneks przenosi prawa autorskie, udziela licencji wyłącznej albo zmienia wybór sądu. Zwykły podpis elektroniczny oznaczałby przy prawach autorskich nieważność tej części, a przy wyborze sądu ryzyko, że wybór nie zadziała. Sprawdź też, czy po zmianie wartość umowy nie wymaga uchwały wspólników (KSH art. 230).</aside>
+</section>
+
+<table class="signatures">
+<tr><td><strong>{{ours.short}}</strong></td><td><strong>{{theirs.short}}</strong></td></tr>
+<tr><td>{{ours.signatory}}<br><br><span class="blank"></span><br>Data: <span class="blank"></span></td><td>{{theirs.signatory}}<br><br><span class="blank"></span><br>Data: <span class="blank"></span></td></tr>
+</table>
+</body>
+</html>

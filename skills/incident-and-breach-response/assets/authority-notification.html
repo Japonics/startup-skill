@@ -1,0 +1,82 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="review" content="lawyer">
+<title>Notification of a personal data breach</title>
+</head>
+<body>
+<h1>Notification of a personal data breach</h1>
+<p class="meta">To: {{authority|competent data protection authority}}. Under Article 33 of Regulation (EU) 2016/679 (GDPR). Prepared {{prepared|date and time, time zone}}.</p>
+<aside class="note">Most authorities take only their own online form. Use this page to collect and check the text, then copy it. If the lawyer cannot answer before the 72 hours end, the founder decides whether to send a short first notice with only the facts that are certain. The law allows the rest to follow in phases. Put no names of affected people, passwords or keys into it.</aside>
+<aside class="note">United Kingdom: write "Article 33 of the UK GDPR" in a copy of this template, and address it to the Information Commission.</aside>
+
+<h2>Type of notification</h2>
+<p data-if="kind=initial" data-label="initial, complete or follow-up notification">This is an <strong>initial notification</strong>. Our investigation continues. Points marked as open will follow by {{next_update|date}}.</p>
+<p data-if="kind=complete">This is a <strong>complete notification</strong>.</p>
+<p data-if="kind=follow-up">This is a <strong>follow-up</strong> to notification {{reference|number of the first notification}}. It replaces the points listed below.</p>
+
+<h2>Who we are</h2>
+<table>
+<tbody>
+<tr><th>Controller</th><td>{{controller.name|full company name}}, {{controller.register|register and number}}, {{controller.address|address}}</td></tr>
+<tr><th>Contact for this breach</th><td>{{contact.name|name and function, data protection officer if there is one}}, {{contact.email|email}}, {{contact.phone|phone}}</td></tr>
+<tr data-if="processor_involved" data-label="the breach happened at a processor"><th>Processor involved</th><td>{{processor.name|company and address}}, service: {{processor.service|what it does for us}}. It informed us on {{processor.informed|date and time}}.</td></tr>
+<tr><th>Other countries concerned</th><td>{{countries|EU and EEA countries where affected people live, or none}}</td></tr>
+</tbody>
+</table>
+
+<h2>When</h2>
+<table>
+<tbody>
+<tr><th>Breach began</th><td>{{times.began|date and time, known or estimated}}</td></tr>
+<tr><th>First sign noticed</th><td>{{times.first_sign|date and time, by whom: user, monitoring, third party}}</td></tr>
+<tr><th>Aware of the breach</th><td>{{times.aware|date and time, time zone}}. Reason: {{times.aware_reason|what made it reasonably certain}}</td></tr>
+<tr><th>Breach ended</th><td>{{times.ended|date and time, or still going on}}</td></tr>
+</tbody>
+</table>
+<p data-if="late" data-label="sent later than 72 hours">This notification comes later than 72 hours after we became aware. Reasons: {{late_reasons|facts, in order of time}}</p>
+
+<h2>What happened</h2>
+<p>{{description|three to six sentences: what, how, which system, how it was found}}</p>
+<table>
+<tbody>
+<tr><th>Kind of breach</th><td>{{breach_kind|confidentiality, integrity, availability, or several}}</td></tr>
+<tr><th>Cause</th><td>{{cause|known, assumed or open}}</td></tr>
+<tr><th>Who had access to the data</th><td>{{recipient|unknown third party, a known recipient, nobody according to logs}}</td></tr>
+</tbody>
+</table>
+
+<h2>People and data</h2>
+<table>
+<thead><tr><th>Group of people</th><th>Number, about</th><th>Categories of data</th><th>Records, about</th></tr></thead>
+<tbody>
+<tr data-each="groups"><td>{{.who|users, employees, children}}</td><td>{{.people|number or range}}</td><td>{{.data|categories}}</td><td>{{.records|number or range}}</td></tr>
+</tbody>
+</table>
+<p data-if="special_data" data-label="special categories, criminal data or children">Special categories of data (Art. 9), data on criminal convictions (Art. 10) or data of children are involved: {{special_detail|which and how}}.</p>
+<p>Protection of the data before the breach: {{protection|encryption, hashing with method, access control, pseudonymisation, and whether keys are safe}}</p>
+
+<h2>Likely consequences for the people</h2>
+<p>{{consequences|what could realistically happen to them, how severe, how likely, and why you think so}}</p>
+
+<h2>What we did and will do</h2>
+<table>
+<thead><tr><th>Measure</th><th>Purpose</th><th>Done or planned, date</th></tr></thead>
+<tbody>
+<tr data-each="measures"><td>{{.what|measure}}</td><td>{{.why|stop, reduce harm, prevent}}</td><td>{{.when|date}}</td></tr>
+</tbody>
+</table>
+
+<h2>Information to the people affected</h2>
+<p data-if="people_told=yes" data-label="are the affected people told">We informed them on {{people_when|date}} by {{people_how|channel}}. The text is attached.</p>
+<p data-if="people_told=planned">We will inform them by {{people_when|date}} by {{people_how|channel}}. The draft is attached.</p>
+<p data-if="people_told=no">We do not inform them at present. Reason: {{people_reason|no high risk, or which condition of Art. 34(3), with facts}}</p>
+
+<h2>Other reports</h2>
+<p>{{other_reports|police with number, CSIRT, other authorities, or none}}</p>
+
+<h2>Still open</h2>
+<p>{{open_points|what you do not know yet and when you expect to know}}</p>
+</body>
+</html>

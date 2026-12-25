@@ -1,0 +1,267 @@
+{
+  "id": "vat-and-oss",
+  "type": "decision",
+  "title": {
+    "pl": "Jaka faktura i jaki VAT",
+    "en": "Which invoice and which VAT"
+  },
+  "intro": {
+    "pl": "Dla firmy z kraju Unii, która sprzedaje usługi i produkty cyfrowe. Przy sprzedaży z Wielkiej Brytanii zajrzyj też do części o krajach.",
+    "en": "For a company in an EU country that sells services and digital products. If you sell from the United Kingdom, read the country section too."
+  },
+  "questions": [
+    {
+      "id": "who",
+      "text": {
+        "pl": "Kto kupuje?",
+        "en": "Who is buying?"
+      },
+      "answers": [
+        {
+          "text": {
+            "pl": "Firma",
+            "en": "A business"
+          },
+          "next": "where"
+        },
+        {
+          "text": {
+            "pl": "Osoba prywatna",
+            "en": "A private person"
+          },
+          "next": "home"
+        }
+      ]
+    },
+    {
+      "id": "where",
+      "text": {
+        "pl": "Gdzie ta firma ma siedzibę?",
+        "en": "Where is that business established?"
+      },
+      "answers": [
+        {
+          "text": {
+            "pl": "W tym samym kraju co Ty",
+            "en": "In the same country as you"
+          },
+          "next": "local"
+        },
+        {
+          "text": {
+            "pl": "W innym kraju Unii",
+            "en": "In another EU country"
+          },
+          "next": "eub2b"
+        },
+        {
+          "text": {
+            "pl": "Poza Unią",
+            "en": "Outside the EU"
+          },
+          "next": "worldb2b"
+        }
+      ]
+    },
+    {
+      "id": "home",
+      "text": {
+        "pl": "Gdzie mieszka klient?",
+        "en": "Where does the customer live?"
+      },
+      "answers": [
+        {
+          "text": {
+            "pl": "W tym samym kraju co Ty",
+            "en": "In the same country as you"
+          },
+          "next": "localb2c"
+        },
+        {
+          "text": {
+            "pl": "W innym kraju Unii",
+            "en": "In another EU country"
+          },
+          "next": "what"
+        },
+        {
+          "text": {
+            "pl": "Poza Unią",
+            "en": "Outside the EU"
+          },
+          "next": "worldb2c"
+        }
+      ]
+    },
+    {
+      "id": "what",
+      "text": {
+        "pl": "Co sprzedajesz?",
+        "en": "What are you selling?"
+      },
+      "hint": {
+        "pl": "Produkt cyfrowy działa prawie bez udziału człowieka.",
+        "en": "A digital product works with almost no human involvement."
+      },
+      "answers": [
+        {
+          "text": {
+            "pl": "Aplikację, abonament, plik lub inny produkt cyfrowy",
+            "en": "An app, a subscription, a file or another digital product"
+          },
+          "next": "limit"
+        },
+        {
+          "text": {
+            "pl": "Pracę człowieka, np. konsultacje na żywo",
+            "en": "Human work, such as live consultations"
+          },
+          "next": "human"
+        }
+      ]
+    },
+    {
+      "id": "limit",
+      "text": {
+        "pl": "Ile sprzedajesz łącznie osobom prywatnym z innych krajów Unii w roku?",
+        "en": "How much do you sell a year to private customers in other EU countries in total?"
+      },
+      "hint": {
+        "en": "Count digital products and goods shipped to customers, without VAT, this year and last year. The threshold is in Article 59c of the VAT Directive and on your tax authority's OSS page.",
+        "pl": "Liczą się produkty cyfrowe i towary wysyłane do klientów, bez VAT, w tym i poprzednim roku. Próg podaje art. 59c dyrektywy VAT i strona OSS Twojego urzędu skarbowego."
+      },
+      "answers": [
+        {
+          "text": {
+            "en": "No more than the EU threshold for cross-border sales",
+            "pl": "Nie więcej niż unijny próg sprzedaży transgranicznej"
+          },
+          "next": "eulow"
+        },
+        {
+          "text": {
+            "pl": "Więcej",
+            "en": "More"
+          },
+          "next": "oss"
+        }
+      ]
+    }
+  ],
+  "results": [
+    {
+      "id": "local",
+      "title": {
+        "pl": "Faktura z VAT Twojego kraju",
+        "en": "An invoice with your own country’s VAT"
+      },
+      "body": {
+        "pl": "Dolicz krajową stawkę, chyba że korzystasz ze zwolnienia dla małych firm. Wtedy podaj na fakturze podstawę zwolnienia. Sprawdź niżej, czy w Twoim kraju faktura musi być już ustrukturyzowana. VAT odłóż na osobne konto do dnia płatności.",
+        "en": "Add the domestic rate, unless you use the small business exemption. In that case state the legal basis on the invoice. Check below whether your country already requires a structured e-invoice. Keep the VAT in a separate account until it is due."
+      },
+      "articles": [
+        "runway"
+      ]
+    },
+    {
+      "id": "eub2b",
+      "title": {
+        "pl": "Faktura bez VAT, rozlicza nabywca",
+        "en": "No VAT, the buyer accounts for it"
+      },
+      "body": {
+        "pl": "Większość usług dla firm opodatkowuje się w kraju nabywcy. Przed sprzedażą zdobądź numer VAT ważny w obrocie unijnym i sprawdź numer klienta w VIES. Zapisz wynik sprawdzenia. Na fakturze zaznacz odwrotne obciążenie i złóż informację podsumowującą.",
+        "en": "Most services for businesses are taxed in the buyer’s country. Before the sale get a VAT number valid for EU trade and check the customer’s number in VIES. Save the result. Mark the invoice as reverse charge and file the EU sales list."
+      }
+    },
+    {
+      "id": "worldb2b",
+      "title": {
+        "pl": "Zwykle faktura bez VAT",
+        "en": "Usually no VAT"
+      },
+      "body": {
+        "pl": "Większości usług dla firm spoza Unii nie obciążasz swoim VAT. Zbierz dowód, że klient jest firmą i skąd jest. Zapytaj w kraju klienta, czy podatek lub rejestracja nie są potrzebne tam.",
+        "en": "You do not charge your VAT on most services for businesses outside the EU. Keep proof that the customer is a business and where it is based. Check whether tax or registration is needed in the customer’s country."
+      }
+    },
+    {
+      "id": "localb2c",
+      "title": {
+        "pl": "Cena z VAT Twojego kraju",
+        "en": "A price that includes your own VAT"
+      },
+      "body": {
+        "pl": "Dolicz krajową stawkę, jeśli nie korzystasz ze zwolnienia. Konsumentowi pokazuj cenę z podatkiem. Zapytaj w biurze rachunkowym, czy w Twoim kraju potrzebujesz kasy lub certyfikowanego programu.",
+        "en": "Add the domestic rate unless you are exempt. Show consumers a price with tax included. Ask your accountant whether your country requires a cash register or certified software."
+      },
+      "articles": [
+        "selling-to-consumers"
+      ]
+    },
+    {
+      "id": "human",
+      "title": {
+        "pl": "Zwykle VAT Twojego kraju",
+        "en": "Usually your own VAT"
+      },
+      "body": {
+        "pl": "Usługi wykonywane przez człowieka dla osób prywatnych opodatkowuje się zwykle tam, gdzie działa sprzedawca. Wyjątki dotyczą m.in. nieruchomości, wydarzeń i transportu. Potwierdź rodzaj usługi z doradcą.",
+        "en": "Services performed by a person for private customers are usually taxed where the seller is. Exceptions include property, events and transport. Confirm the type of service with an adviser."
+      }
+    },
+    {
+      "id": "eulow",
+      "title": {
+        "pl": "Na razie VAT Twojego kraju",
+        "en": "Your own VAT for now"
+      },
+      "body": {
+        "en": "Up to the EU threshold you may treat these sales as domestic ones. Keep a running total in a spreadsheet. The sale that crosses the threshold is already taxed at the rate of the customer's country.",
+        "pl": "Do unijnego progu możesz rozliczać taką sprzedaż jak krajową. Ustaw licznik w arkuszu. Sprzedaż, która przekroczy próg, podlega już stawce kraju klienta."
+      }
+    },
+    {
+      "id": "oss",
+      "title": {
+        "pl": "VAT kraju klienta przez OSS",
+        "en": "The customer’s local VAT, through OSS"
+      },
+      "body": {
+        "pl": "Zarejestruj się do OSS w swoim kraju i nalicz stawkę z kraju klienta. Składasz jedną deklarację na kwartał, a urząd przekazuje VAT dalej. Gdy krajów jest dużo, porównaj to z usługą merchant of record.",
+        "en": "Register for OSS in your own country and charge the rate of the customer’s country. You file one return a quarter and your tax office passes the VAT on. With many countries, compare this with a merchant of record."
+      },
+      "articles": [
+        "merchant-of-record"
+      ]
+    },
+    {
+      "id": "worldb2c",
+      "title": {
+        "pl": "Sprawdź przepisy kraju klienta",
+        "en": "Check the rules in the customer’s country"
+      },
+      "body": {
+        "pl": "Od usług cyfrowych dla osób spoza Unii zwykle nie naliczasz unijnego VAT, ale podatek może należeć się tam, gdzie mieszka klient. Przy sprzedaży do wielu krajów prościej oddać to usłudze merchant of record.",
+        "en": "You usually charge no EU VAT on digital services for people outside the EU, but tax may be due where the customer lives. If you sell to many countries, handing this to a merchant of record is simpler."
+      },
+      "articles": [
+        "merchant-of-record"
+      ]
+    }
+  ],
+  "article": {
+    "title": {
+      "pl": "VAT, OSS i e-faktury",
+      "en": "VAT, OSS and e-invoicing"
+    },
+    "url": {
+      "en": "https://japonics.io/startups/cookbook/vat-and-oss",
+      "pl": "https://japonics.io/startupy/cookbook/vat-i-oss"
+    },
+    "chapter": "money",
+    "checkedOn": "2026-12-22",
+    "validUntil": "2027-06-20",
+    "review": "tax"
+  }
+}

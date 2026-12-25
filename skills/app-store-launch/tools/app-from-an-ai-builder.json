@@ -1,0 +1,99 @@
+{
+  "id": "app-from-an-ai-builder",
+  "type": "builder",
+  "title": {
+    "pl": "Napisz pierwsze polecenie",
+    "en": "Write your first prompt"
+  },
+  "intro": {
+    "pl": "Wypełnij pola i wklej wynik do generatora. Zadziała w Lovable i w podobnych narzędziach.",
+    "en": "Fill in the fields and paste the result into the builder. It works in Lovable and in similar tools."
+  },
+  "fields": [
+    {
+      "id": "person",
+      "label": {
+        "pl": "Kto korzysta",
+        "en": "Who uses it"
+      },
+      "placeholder": {
+        "pl": "recepcjonistka w małym gabinecie",
+        "en": "a receptionist at a small practice"
+      }
+    },
+    {
+      "id": "problem",
+      "label": {
+        "pl": "Jaki ma problem",
+        "en": "What their problem is"
+      },
+      "placeholder": {
+        "pl": "codziennie dzwoni do pacjentów, żeby potwierdzić wizyty",
+        "en": "she phones patients every day to confirm visits"
+      }
+    },
+    {
+      "id": "path",
+      "label": {
+        "pl": "Kroki jednej ścieżki",
+        "en": "Steps of one path"
+      },
+      "placeholder": {
+        "pl": "1. Widzi listę jutrzejszych wizyt. 2. Zaznacza potwierdzone. 3. Dostaje listę osób do telefonu.",
+        "en": "1. Sees tomorrow's visits. 2. Ticks the confirmed ones. 3. Gets a list of people to call."
+      },
+      "multiline": true
+    },
+    {
+      "id": "data",
+      "label": {
+        "pl": "Jakie dane są na ekranie",
+        "en": "What data is on the screen"
+      },
+      "placeholder": {
+        "pl": "imię, godzina wizyty, status",
+        "en": "first name, visit time, status"
+      }
+    },
+    {
+      "id": "out",
+      "label": {
+        "pl": "Czego ma nie być",
+        "en": "What must not be there"
+      },
+      "placeholder": {
+        "pl": "logowania, płatności, kalendarza",
+        "en": "sign-in, payments, a calendar"
+      }
+    },
+    {
+      "id": "done",
+      "label": {
+        "pl": "Po czym poznasz, że działa",
+        "en": "How you will know it works"
+      },
+      "placeholder": {
+        "pl": "po zaznaczeniu dwóch wizyt lista do telefonu skraca się o dwie osoby",
+        "en": "after ticking two visits the call list is two people shorter"
+      }
+    }
+  ],
+  "template": {
+    "pl": "Zbuduj prototyp jednej ścieżki.\n\nUżytkownik: [[person]].\nProblem: [[problem]].\n\nŚcieżka:\n[[path]]\n\nDane na ekranie: [[data]]. Użyj zmyślonych danych przykładowych, minimum 10 pozycji.\n\nNie dodawaj: [[out]]. Jeśli uważasz, że czegoś brakuje, zapytaj, zanim to zbudujesz.\n\nGotowe, gdy: [[done]].\n\nZanim zaczniesz, przedstaw plan w punktach i wypisz założenia, których nie masz potwierdzonych.",
+    "en": "Build a prototype of one path.\n\nUser: [[person]].\nProblem: [[problem]].\n\nPath:\n[[path]]\n\nData on the screen: [[data]]. Use made-up sample data, at least 10 items.\n\nDo not add: [[out]]. If you think something is missing, ask before you build it.\n\nDone when: [[done]].\n\nBefore you start, show me a plan in bullet points and list the assumptions you have not confirmed."
+  },
+  "article": {
+    "title": {
+      "pl": "Aplikacja z generatora AI",
+      "en": "An app from an AI builder"
+    },
+    "url": {
+      "en": "https://japonics.io/startups/cookbook/app-from-an-ai-builder",
+      "pl": "https://japonics.io/startupy/cookbook/aplikacja-z-generatora-ai"
+    },
+    "chapter": "product",
+    "checkedOn": "2026-12-22",
+    "validUntil": "2027-03-22",
+    "review": null
+  }
+}

@@ -1,0 +1,115 @@
+{
+  "id": "eic-accelerator",
+  "type": "scorecard",
+  "title": {
+    "pl": "Czy warto zaczynać teraz",
+    "en": "Should you start now"
+  },
+  "intro": {
+    "pl": "Odpowiadaj tak, jakby po drugiej stronie siedział sceptyczny ekspert.",
+    "en": "Answer as if a sceptical expert sat across the table."
+  },
+  "statements": [
+    {
+      "text": {
+        "pl": "Technologia zadziałała już poza laboratorium i mamy na to wyniki.",
+        "en": "The technology has worked outside the laboratory and we have results."
+      },
+      "hint": {
+        "en": "Compare it with the technology readiness level (TRL) in the current work programme",
+        "pl": "Porównaj to z poziomem gotowości technologii (TRL) w aktualnym programie prac"
+      }
+    },
+    {
+      "text": {
+        "pl": "Potrafimy jednym zdaniem powiedzieć, co robimy lepiej niż dzisiejsze rozwiązania i o ile.",
+        "en": "We can say in one sentence what we do better than today's solutions, and by how much."
+      }
+    },
+    {
+      "text": {
+        "pl": "Mamy prawa do technologii i wiemy, czy ktoś nie ma podobnego patentu.",
+        "en": "We own the rights and know whether anyone holds a similar patent."
+      }
+    },
+    {
+      "text": {
+        "pl": "Klienci podpisali testy, listy intencyjne albo zamówienia.",
+        "en": "Customers have signed pilots, letters of intent or orders."
+      }
+    },
+    {
+      "text": {
+        "pl": "Umiemy wyjaśnić, dlaczego prywatny inwestor nie sfinansuje tego sam.",
+        "en": "We can explain why a private investor will not fund this alone."
+      }
+    },
+    {
+      "text": {
+        "pl": "W zespole jest osoba od technologii i osoba od sprzedaży.",
+        "en": "The team has someone for technology and someone for sales."
+      }
+    },
+    {
+      "text": {
+        "pl": "Mamy pieniądze na wkład własny i na życie firmy przez następny rok.",
+        "en": "We have money for our share of costs and to keep the company going for a year."
+      }
+    },
+    {
+      "text": {
+        "pl": "Jedna osoba może przez kilka tygodni zajmować się głównie wnioskiem.",
+        "en": "One person can spend several weeks mainly on the proposal."
+      }
+    }
+  ],
+  "results": [
+    {
+      "min": 0,
+      "title": {
+        "pl": "Jeszcze nie teraz",
+        "en": "Not yet"
+      },
+      "body": {
+        "pl": "Wniosek zabrałby kilka tygodni, a szanse są małe. Najpierw zdobądź wyniki testów i pierwszych klientów. Dla wczesnej technologii sprawdź EIC Pre-Accelerator.",
+        "en": "A proposal would take weeks with little chance. Get test results and first customers first. For early technology, look at EIC Pre-Accelerator."
+      }
+    },
+    {
+      "min": 50,
+      "title": {
+        "pl": "Wyślij krótki wniosek i uzupełniaj braki",
+        "en": "Send the short proposal and close the gaps"
+      },
+      "body": {
+        "pl": "Masz podstawy. Krótki etap kosztuje mało pracy i daje opinię ekspertów. Zanim siądziesz do pełnego wniosku, zajmij się punktami bez zaznaczenia.",
+        "en": "You have a base. The short stage takes little work and brings expert feedback. Deal with the unticked points before the full proposal."
+      }
+    },
+    {
+      "min": 80,
+      "title": {
+        "pl": "Zaczynaj",
+        "en": "Go ahead"
+      },
+      "body": {
+        "pl": "Wybierz termin pełnego wniosku i licz wstecz. Równolegle ćwicz rozmowę z jury, bo to ona rozstrzyga.",
+        "en": "Pick a full proposal date and count back. Practise the jury interview alongside, because that is what decides."
+      }
+    }
+  ],
+  "article": {
+    "title": {
+      "pl": "UE: EIC Accelerator",
+      "en": "EU: EIC Accelerator"
+    },
+    "url": {
+      "en": "https://japonics.io/startups/cookbook/eic-accelerator",
+      "pl": "https://japonics.io/startupy/cookbook/eic-accelerator"
+    },
+    "chapter": "programmes",
+    "checkedOn": "2026-12-22",
+    "validUntil": "2027-03-17",
+    "review": null
+  }
+}

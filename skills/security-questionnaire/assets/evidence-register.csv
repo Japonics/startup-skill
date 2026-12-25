@@ -1,0 +1,18 @@
+id,claim,evidence,system,date,owner,next_check,where_stored,may_be_shared,bank_ids
+E01,Second factor enforced for email,screenshot of the admin setting,[email provider],,,,[folder],nda,access-mfa
+E02,Second factor enforced for hosting and database console,screenshot of the admin setting,[hosting],,,,[folder],nda,access-mfa
+E03,Second factor enforced for the code repository,screenshot of the organisation setting,[repository],,,,[folder],nda,access-mfa
+E04,List of people with production access,export of members and roles,[hosting],,,,[folder],internal,access-least|access-review
+E05,Backup restored,log with date duration and result,[database],,,,[folder],nda,ops-backup|ops-continuity
+E06,Backup schedule and retention,screenshot of the setting,[database],,,,[folder],nda,ops-backup|data-deletion
+E07,Region of production data,screenshot of the region setting,[hosting],,,,[folder],nda,data-location
+E08,Encryption of stored data,setting or provider documentation,[hosting],,,,[link],public,data-encryption-rest
+E09,TLS of the public domain,result of an external test,[domain],,,,[link],public,data-encryption-transit
+E10,Computers encrypted and updated,device list with date,[devices],,,,[folder],internal,ops-devices
+E11,Access between two customer accounts refused,test note,[product],,,,[folder],nda,data-separation
+E12,Policies approved,signed PDF,[documents],,,,[folder],nda,gov-policy|gov-owner
+E13,Training held,date topics and number of participants,[team],,,,[folder],nda,people-training
+E14,Incident exercise,note with date and lessons,[team],,,,[folder],nda,inc-process
+E15,Supplier register reviewed,register with review dates,[register],,,,[folder],nda,sup-check|sup-list
+E16,No training on customer data at the AI provider,contract clause and screenshot of the setting,[AI provider],,,,[folder],nda,ai-training
+E17,Insurance,insurer's confirmation,[insurer],,,,[folder],nda,ins-cover

@@ -1,0 +1,233 @@
+{
+  "id": "customer-data-in-ai",
+  "type": "decision",
+  "title": {
+    "pl": "Czy mogę to wkleić",
+    "en": "Can I paste this"
+  },
+  "intro": {
+    "pl": "Pomyśl o konkretnym pliku lub wiadomości.",
+    "en": "Think of a specific file or message."
+  },
+  "questions": [
+    {
+      "id": "person",
+      "text": {
+        "pl": "Czy po tym tekście można rozpoznać jakąś osobę?",
+        "en": "Could someone be recognised from this text?"
+      },
+      "hint": {
+        "pl": "Nazwisko, mail, telefon, numer zamówienia, a czasem samo stanowisko i miasto.",
+        "en": "A name, email, phone, order number, and sometimes just a job title and a city."
+      },
+      "answers": [
+        {
+          "text": {
+            "pl": "Tak lub nie wiem",
+            "en": "Yes, or I am not sure"
+          },
+          "next": "special"
+        },
+        {
+          "text": {
+            "pl": "Nie",
+            "en": "No"
+          },
+          "next": "secret"
+        }
+      ]
+    },
+    {
+      "id": "secret",
+      "text": {
+        "pl": "Czy to hasło, klucz albo coś objętego umową o poufności?",
+        "en": "Is it a password, a key or something covered by a confidentiality agreement?"
+      },
+      "answers": [
+        {
+          "text": {
+            "pl": "Tak",
+            "en": "Yes"
+          },
+          "next": "stop"
+        },
+        {
+          "text": {
+            "pl": "Nie",
+            "en": "No"
+          },
+          "next": "free"
+        }
+      ]
+    },
+    {
+      "id": "special",
+      "text": {
+        "pl": "Czy dotyczy zdrowia, dzieci albo decyzji o czyjejś pracy lub kredycie?",
+        "en": "Does it concern health, children or a decision about someone's job or credit?"
+      },
+      "answers": [
+        {
+          "text": {
+            "pl": "Tak",
+            "en": "Yes"
+          },
+          "next": "expert"
+        },
+        {
+          "text": {
+            "pl": "Nie",
+            "en": "No"
+          },
+          "next": "remove"
+        }
+      ]
+    },
+    {
+      "id": "remove",
+      "text": {
+        "pl": "Czy zadanie uda się po zastąpieniu danych zmyślonymi?",
+        "en": "Would the task still work with made-up data instead?"
+      },
+      "answers": [
+        {
+          "text": {
+            "pl": "Tak",
+            "en": "Yes"
+          },
+          "next": "replace"
+        },
+        {
+          "text": {
+            "pl": "Nie",
+            "en": "No"
+          },
+          "next": "plan"
+        }
+      ]
+    },
+    {
+      "id": "plan",
+      "text": {
+        "pl": "Czy masz plan firmowy z umową powierzenia i bez trenowania na Twoich danych?",
+        "en": "Do you have a business plan with a data processing agreement and no training on your data?"
+      },
+      "answers": [
+        {
+          "text": {
+            "pl": "Tak",
+            "en": "Yes"
+          },
+          "next": "ready"
+        },
+        {
+          "text": {
+            "pl": "Nie",
+            "en": "No"
+          },
+          "next": "upgrade"
+        }
+      ]
+    }
+  ],
+  "results": [
+    {
+      "id": "free",
+      "title": {
+        "pl": "Możesz wkleić",
+        "en": "You can paste it"
+      },
+      "body": {
+        "pl": "Nie ma tu danych osobowych ani tajemnic. Sprawdź jeszcze stopkę maila i nazwy plików, bo tam zwykle coś zostaje.",
+        "en": "There is no personal or secret data here. Check the email footer and the file names, because something is usually left there."
+      },
+      "articles": [
+        "what-to-delegate-to-ai"
+      ]
+    },
+    {
+      "id": "stop",
+      "title": {
+        "pl": "Nie wklejaj",
+        "en": "Do not paste it"
+      },
+      "body": {
+        "pl": "Haseł i kluczy nie podawaj nigdy. Przy umowie o poufności sprawdź, czy pozwala korzystać z podwykonawców, albo zapytaj drugą stronę.",
+        "en": "Never share passwords or keys. With a confidentiality agreement, check whether it allows subcontractors, or ask the other party."
+      },
+      "articles": [
+        "security"
+      ]
+    },
+    {
+      "id": "expert",
+      "title": {
+        "pl": "Najpierw specjalista",
+        "en": "A specialist first"
+      },
+      "body": {
+        "pl": "Takie dane i decyzje mają ostrzejsze zasady. Przed pierwszym użyciem opisz cały proces prawnikowi od ochrony danych.",
+        "en": "Such data and decisions have stricter rules. Before the first use, describe the whole process to a data protection lawyer."
+      },
+      "articles": [
+        "ai-act-for-small-companies"
+      ]
+    },
+    {
+      "id": "replace",
+      "title": {
+        "pl": "Zamień dane na zmyślone",
+        "en": "Replace the data with made-up data"
+      },
+      "body": {
+        "pl": "Podmień nazwiska, maile, numery i nazwy firm. Prawdziwe wstaw z powrotem już u siebie, po otrzymaniu wyniku.",
+        "en": "Swap names, emails, numbers and company names. Put the real ones back on your side once you have the result."
+      },
+      "articles": [
+        "what-to-delegate-to-ai"
+      ]
+    },
+    {
+      "id": "ready",
+      "title": {
+        "pl": "Możesz, jeśli powiesz o tym klientom",
+        "en": "You can, if customers have been told"
+      },
+      "body": {
+        "pl": "Sprawdź trzy rzeczy: czy masz podstawę prawną dla tego celu, czy dostawca jest wymieniony w polityce prywatności i kto w zespole ma dostęp. Przy umowie o poufności przeczytaj też jej zapisy.",
+        "en": "Check three things: do you have a legal basis for this purpose, is the supplier listed in your privacy policy, and who on the team has access. If a confidentiality agreement applies, read its terms too."
+      },
+      "articles": [
+        "privacy-policy"
+      ]
+    },
+    {
+      "id": "upgrade",
+      "title": {
+        "pl": "Poczekaj i zmień plan",
+        "en": "Wait and change the plan"
+      },
+      "body": {
+        "pl": "Prywatne konto, także płatne, to zła droga dla danych klientów. Przejdź na plan firmowy albo zrób to zadanie bez AI.",
+        "en": "A private account, even a paid one, is the wrong place for customer data. Move to a business plan or do this task without AI."
+      },
+      "articles": [
+        "ai-starter-toolset"
+      ]
+    }
+  ],
+  "article": {
+    "title": {
+      "pl": "Dane klientów w AI",
+      "en": "Customer data in AI tools"
+    },
+    "url": {
+      "en": "https://japonics.io/startups/cookbook/customer-data-in-ai",
+      "pl": "https://japonics.io/startupy/cookbook/dane-klientow-w-ai"
+    },
+    "chapter": "ai",
+    "checkedOn": "2026-12-22",
+    "validUntil": "2027-06-20",
+    "review": "lawyer"
+  }
+}

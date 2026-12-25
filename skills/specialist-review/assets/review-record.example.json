@@ -1,0 +1,59 @@
+{
+  "_note": "Invented example. The fingerprints are zeros on purpose.",
+  "reviews": [
+    {
+      "document": "contracts/acme/nda",
+      "reviewer": "Jan Example",
+      "role": "advocate",
+      "registration": "Estonian Bar, 000",
+      "country": "Estonia",
+      "reviewed_on": "2026-12-20",
+      "outcome": "approved-with-changes",
+      "scope": "whole text under Estonian law; not checked: tax",
+      "changes": "confidentiality period shortened",
+      "remaining_risks": [
+        "penalty clause untested in court"
+      ],
+      "next_review": "2027-12-20",
+      "files": [
+        {
+          "file": "contracts/acme/nda.json",
+          "sha256": "0000000000000000000000000000000000000000000000000000000000000000",
+          "content_sha256": "0000000000000000000000000000000000000000000000000000000000000000"
+        },
+        {
+          "file": "contracts/acme/nda.html",
+          "sha256": "0000000000000000000000000000000000000000000000000000000000000000",
+          "content_sha256": "0000000000000000000000000000000000000000000000000000000000000000"
+        },
+        {
+          "file": "contracts/acme/nda.pdf",
+          "sha256": "0000000000000000000000000000000000000000000000000000000000000000",
+          "content_sha256": "0000000000000000000000000000000000000000000000000000000000000000"
+        }
+      ]
+    },
+    {
+      "document": "legal/terms/terms",
+      "reviewer": "Maria Example",
+      "role": "radca prawny",
+      "registration": "OIRP, 000",
+      "country": "Poland",
+      "reviewed_on": "2026-12-22",
+      "outcome": "changes-needed",
+      "scope": "consumer terms",
+      "changes": "",
+      "remaining_risks": [
+        "withdrawal clause void as written"
+      ],
+      "next_review": null,
+      "files": [
+        {
+          "file": "legal/terms/terms.md",
+          "sha256": "0000000000000000000000000000000000000000000000000000000000000000",
+          "content_sha256": "0000000000000000000000000000000000000000000000000000000000000000"
+        }
+      ]
+    }
+  ]
+}

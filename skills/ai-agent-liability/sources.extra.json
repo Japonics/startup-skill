@@ -1,0 +1,398 @@
+[
+  {
+    "topic": "Contracts made by automated systems",
+    "sources": [
+      {
+        "title": "Directive 2000/31/EC on electronic commerce",
+        "url": "https://eur-lex.europa.eu/eli/dir/2000/31/oj/eng",
+        "note": "Arts 9 to 11. The text was read through the Publications Office.",
+        "opened": "2026-12-25"
+      },
+      {
+        "title": "UNCITRAL Model Law on Automated Contracting (2024)",
+        "url": "https://uncitral.un.org/sites/uncitral.un.org/files/mlac_en.pdf",
+        "note": "Arts 7, 8 and 10: attribution, unexpected results. Not binding.",
+        "opened": "2026-12-25"
+      },
+      {
+        "title": "UNCITRAL Model Law on Automated Contracting with guide to enactment",
+        "url": "https://uncitral.un.org/sites/uncitral.un.org/files/2424674e-mlautomatedcontracting-ebook.pdf",
+        "note": "Paragraphs 59 to 66 explain attribution.",
+        "opened": "2026-12-25"
+      },
+      {
+        "title": "European Law Institute: interim report on EU consumer law and automated decision-making",
+        "url": "https://europeanlawinstitute.eu/fileadmin/user_upload/p_eli/Publications/ELI_Interim_Report_on_EU_Consumer_Law_and_Automated_Decision-Making.pdf",
+        "note": "Principles on digital assistants. The final model rules of 2025 were not read.",
+        "opened": "2026-12-25"
+      },
+      {
+        "title": "European Commission: review of EU consumer law, proposal for a Digital Fairness Act",
+        "url": "https://commission.europa.eu/law/law-topic/consumer-protection-law/review-eu-consumer-law_en",
+        "note": "COM(2026) 1100. Arts 25 to 27. A proposal, not law.",
+        "opened": "2026-12-25"
+      },
+      {
+        "title": "Freshfields: how the Digital Fairness Act would regulate agentic commerce",
+        "url": "https://www.freshfields.com/en/our-thinking/blogs/technology-quotient/eu-consumer-package-2-agentic-commerce-how-the-digital-fairness-act-would-re-102ofbp",
+        "note": "Secondary source on the proposal.",
+        "opened": "2026-12-25"
+      }
+    ]
+  },
+  {
+    "topic": "National civil law",
+    "sources": [
+      {
+        "title": "Poland: Civil Code, consolidated text 2025",
+        "url": "https://api.sejm.gov.pl/eli/acts/DU/2025/1071/text.pdf",
+        "note": "Arts 60, 61, 65, 84, 95, 103, 355, 385(1), 415, 429, 430, 473, 474.",
+        "opened": "2026-12-25"
+      },
+      {
+        "title": "Germany: Civil Code, English translation of the ministry",
+        "url": "https://www.gesetze-im-internet.de/englisch_bgb/englisch_bgb.html",
+        "note": "Sections 119 to 122, 133, 157, 164, 177, 179, 276, 278, 307, 310, 312i, 823, 831.",
+        "opened": "2026-12-25"
+      },
+      {
+        "title": "Germany: BGB § 309",
+        "url": "https://www.gesetze-im-internet.de/bgb/__309.html",
+        "note": "No. 7: limits of liability in consumer standard terms.",
+        "opened": "2026-12-25"
+      },
+      {
+        "title": "France: Civil Code, English translation after the 2016 reform",
+        "url": "https://www.trans-lex.org/601101/_/french-civil-code-2016/",
+        "note": "Older translation. The official site refused access. Check the current text.",
+        "opened": "2026-12-25"
+      },
+      {
+        "title": "Netherlands: Civil Code Book 3",
+        "url": "https://repository.officiele-overheidspublicaties.nl/bwb/BWBR0005291/2025-07-01_0/xml/BWBR0005291_2025-07-01_0.xml",
+        "note": "Arts 33, 35, 61, 66, 69, 70.",
+        "opened": "2026-12-25"
+      },
+      {
+        "title": "Netherlands: Civil Code Book 6, version of 9 December 2026",
+        "url": "https://repository.officiele-overheidspublicaties.nl/bwb/BWBR0005289/2026-12-09_0/xml/BWBR0005289_2026-12-09_0.xml",
+        "note": "Arts 76, 77, 162, 170, 171, 185 to 192, 227b, 227c, 228, 233, 236, 237, 248.",
+        "opened": "2026-12-25"
+      },
+      {
+        "title": "Estonia: Law of Obligations Act, English translation",
+        "url": "https://www.riigiteataja.ee/public-api/api/v1/en/akt/506112013011/blob-html",
+        "note": "Older translation. Check the current Estonian text.",
+        "opened": "2026-12-25"
+      },
+      {
+        "title": "Estonia: General Part of the Civil Code Act, English translation",
+        "url": "https://www.riigiteataja.ee/public-api/api/v1/en/akt/530102013019/blob-html",
+        "note": "Older translation. Check the current Estonian text.",
+        "opened": "2026-12-25"
+      },
+      {
+        "title": "UK: Unfair Contract Terms Act 1977, s. 2",
+        "url": "https://www.legislation.gov.uk/ukpga/1977/50/section/2",
+        "note": "Negligence liability.",
+        "opened": "2026-12-25"
+      },
+      {
+        "title": "UK: Consumer Rights Act 2015, s. 57",
+        "url": "https://www.legislation.gov.uk/ukpga/2015/15/section/57",
+        "note": "Sections 49, 57, 62 and 65 were read.",
+        "opened": "2026-12-25"
+      },
+      {
+        "title": "UK: Digital Markets, Competition and Consumers Act 2024, s. 226",
+        "url": "https://www.legislation.gov.uk/ukpga/2024/13/section/226",
+        "note": "Misleading actions.",
+        "opened": "2026-12-25"
+      },
+      {
+        "title": "UK: Electronic Commerce Regulations 2002, reg. 11",
+        "url": "https://www.legislation.gov.uk/uksi/2002/2013/regulation/11",
+        "note": "Placing of the order.",
+        "opened": "2026-12-25"
+      },
+      {
+        "title": "Freshfields: UKJT legal statement on liability for AI harms",
+        "url": "https://www.freshfields.com/our-thinking/blogs/risk-and-compliance/ukjt-legal-statement-on-liability-for-ai-harms-applying-existing-principles-to-i-102nf0j",
+        "note": "Secondary source. The statement itself could not be opened.",
+        "opened": "2026-12-25"
+      }
+    ]
+  },
+  {
+    "topic": "Product liability",
+    "sources": [
+      {
+        "title": "Directive (EU) 2024/2853 on liability for defective products",
+        "url": "https://eur-lex.europa.eu/eli/dir/2024/2853/oj",
+        "note": "Arts 1 to 22 and recitals 13 to 15, 24, 31, 40, 48.",
+        "opened": "2026-12-25"
+      },
+      {
+        "title": "Corrigendum of 7 May 2026 to Directive (EU) 2024/2853",
+        "url": "https://eur-lex.europa.eu/eli/dir/2024/2853/corrigendum/2026-05-07/oj",
+        "note": "Art. 2(1): after 8 December 2026 instead of 9 December.",
+        "opened": "2026-12-25"
+      },
+      {
+        "title": "Germany: Produkthaftungsgesetz 2026",
+        "url": "https://www.gesetze-im-internet.de/prodhaftg_2026/",
+        "note": "Sections 2, 18, 19, 20 and 23.",
+        "opened": "2026-12-25"
+      },
+      {
+        "title": "Netherlands: act of 11 November 2026, Stb. 2026, 422",
+        "url": "https://zoek.officielebekendmakingen.nl/stb-2026-422.html",
+        "note": "Transposition.",
+        "opened": "2026-12-25"
+      },
+      {
+        "title": "Netherlands: commencement, Stb. 2026, 423",
+        "url": "https://zoek.officielebekendmakingen.nl/stb-2026-423.html",
+        "note": "In force on 9 December 2026.",
+        "opened": "2026-12-25"
+      },
+      {
+        "title": "Faegre Drinker: member state progress report, December 2026",
+        "url": "https://www.faegredrinker.com/en/insights/publications/2026/12/transposing-the-eu-new-product-liability-directive-a-member-state-progress-report-december-2026-update",
+        "note": "Secondary source for Poland, France and Estonia.",
+        "opened": "2026-12-25"
+      },
+      {
+        "title": "UK: Consumer Protection Act 1987, s. 1",
+        "url": "https://www.legislation.gov.uk/ukpga/1987/43/section/1",
+        "note": "Definition of product.",
+        "opened": "2026-12-25"
+      },
+      {
+        "title": "Law Commission of England and Wales: product liability project",
+        "url": "https://www.lawcom.gov.uk/project/product-liability/",
+        "note": "Consultation open until 14 January 2027.",
+        "opened": "2026-12-25"
+      },
+      {
+        "title": "Withdrawal of Commission proposals, C/2025/5423",
+        "url": "https://eur-lex.europa.eu/eli/C/2025/5423/oj/eng",
+        "note": "Contains the AI liability directive, 2022/0303(COD).",
+        "opened": "2026-12-25"
+      }
+    ]
+  },
+  {
+    "topic": "AI Act, data protection, consumers, payments",
+    "sources": [
+      {
+        "title": "Regulation (EU) 2024/1689, AI Act",
+        "url": "https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:32024R1689",
+        "note": "Arts 5, 12 to 14, 19, 25, 26, 50.",
+        "opened": "2026-12-25"
+      },
+      {
+        "title": "Regulation (EU) 2026/1744 amending the AI Act",
+        "url": "https://eur-lex.europa.eu/eli/reg/2026/1744/oj/eng",
+        "note": "New dates for high-risk systems.",
+        "opened": "2026-12-25"
+      },
+      {
+        "title": "AI Act Service Desk: how AI agents are treated",
+        "url": "https://ai-act-service-desk.ec.europa.eu/de/ai-act/faq/wie-werden-ki-agenten-im-rahmen-des-ki-gesetzes-behandelt",
+        "note": "German version read. The answer is marked as preliminary.",
+        "opened": "2026-12-25"
+      },
+      {
+        "title": "Regulation (EU) 2016/679, GDPR",
+        "url": "https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:32016R0679",
+        "note": "Arts 9, 15, 22, 28, 33, 82.",
+        "opened": "2026-12-25"
+      },
+      {
+        "title": "AEPD: Agentic artificial intelligence, guide of February 2026",
+        "url": "https://www.aepd.es/en/guides/agentic-artificial-intelligence.pdf",
+        "note": "View of the Spanish authority on roles, human supervision and logs.",
+        "opened": "2026-12-25"
+      },
+      {
+        "title": "Autoriteit Persoonsgegevens: warning about security risks of AI agents",
+        "url": "https://www.autoriteitpersoonsgegevens.nl/en/current/ap-warns-of-major-security-risks-with-ai-agents-like-openclaw",
+        "note": "View of the Dutch authority.",
+        "opened": "2026-12-25"
+      },
+      {
+        "title": "Directive 2005/29/EC on unfair commercial practices",
+        "url": "https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:32005L0029",
+        "note": "Arts 2 and 6.",
+        "opened": "2026-12-25"
+      },
+      {
+        "title": "Directive 93/13/EEC on unfair terms",
+        "url": "https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:31993L0013",
+        "note": "Annex 1(a) and (b).",
+        "opened": "2026-12-25"
+      },
+      {
+        "title": "Directive 2011/83/EU on consumer rights",
+        "url": "https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:32011L0083",
+        "note": "Art. 8(2), original version.",
+        "opened": "2026-12-25"
+      },
+      {
+        "title": "Directive (EU) 2019/770 on digital content and services",
+        "url": "https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:32019L0770",
+        "note": "Conformity.",
+        "opened": "2026-12-25"
+      },
+      {
+        "title": "CMA: complying with consumer law when using AI agents",
+        "url": "https://www.gov.uk/government/publications/complying-with-consumer-law-when-using-ai-agents/complying-with-consumer-law-when-using-ai-agents",
+        "note": "UK guidance of March 2026.",
+        "opened": "2026-12-25"
+      },
+      {
+        "title": "Directive (EU) 2015/2366, PSD2",
+        "url": "https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:32015L2366",
+        "note": "Arts 64, 72 to 74, 97.",
+        "opened": "2026-12-25"
+      },
+      {
+        "title": "UK: Payment Services Regulations 2017, reg. 67",
+        "url": "https://www.legislation.gov.uk/uksi/2017/752/regulation/67",
+        "note": "Consent to a payment.",
+        "opened": "2026-12-25"
+      },
+      {
+        "title": "Stibbe: what changes with PSD3 and the PSR",
+        "url": "https://www.stibbe.com/publications-and-insights/what-changes-now-that-the-european-parliament-has-adopted-psd3-and-the",
+        "note": "Secondary source on the timetable.",
+        "opened": "2026-12-25"
+      }
+    ]
+  },
+  {
+    "topic": "Decisions",
+    "sources": [
+      {
+        "title": "OLG Hamm, 12 May 2026, I-4 UKl 3/25, press release",
+        "url": "https://www.justiz.nrw/presse/2026-05-12",
+        "note": "False statements of a chatbot.",
+        "opened": "2026-12-25"
+      },
+      {
+        "title": "Consumer association NRW on the same judgment",
+        "url": "https://www.verbraucherzentrale.nrw/urteile/zurechnung-von-falschangaben-eines-kichatbots-auf-einer-webseite-123347",
+        "note": "States that the judgment is final.",
+        "opened": "2026-12-25"
+      },
+      {
+        "title": "BGH, 16 October 2012, X ZR 37/12",
+        "url": "https://lexetius.com/2012,6033",
+        "note": "Declarations through an automated booking system.",
+        "opened": "2026-12-25"
+      },
+      {
+        "title": "Court of Justice, C-634/21",
+        "url": "https://curia.europa.eu/juris/liste.jsf?num=C-634/21",
+        "note": "Scoring as automated decision. Text read through the Publications Office.",
+        "opened": "2026-12-25"
+      },
+      {
+        "title": "Court of Justice, C-203/22",
+        "url": "https://curia.europa.eu/juris/liste.jsf?num=C-203/22",
+        "note": "Explanation of automated decisions. Text read through the Publications Office.",
+        "opened": "2026-12-25"
+      },
+      {
+        "title": "Singapore Court of Appeal, [2020] SGCA(I) 2",
+        "url": "https://www.elitigation.sg/gd/s/2020_SGCAI_2",
+        "note": "Trades between algorithms, mistake.",
+        "opened": "2026-12-25"
+      },
+      {
+        "title": "B. Sookman on Moffatt v. Air Canada, 2024 BCCRT 149",
+        "url": "https://barrysookman.com/2024/02/16/moffatt-v-air-canada-a-misrepresentation-by-an-ai-chatbot/",
+        "note": "Secondary source. The tribunal's page refused access.",
+        "opened": "2026-12-25"
+      }
+    ]
+  },
+  {
+    "topic": "Security, suppliers, insurance",
+    "sources": [
+      {
+        "title": "NCSC: Prompt injection is not SQL injection",
+        "url": "https://www.ncsc.gov.uk/blog-post/prompt-injection-is-not-sql-injection",
+        "note": "Why the risk may never be fully removed.",
+        "opened": "2026-12-25"
+      },
+      {
+        "title": "OWASP LLM06:2025 Excessive agency",
+        "url": "https://genai.owasp.org/llmrisk/llm062025-excessive-agency/",
+        "note": "Functions, permissions, autonomy.",
+        "opened": "2026-12-25"
+      },
+      {
+        "title": "OWASP LLM01:2025 Prompt injection",
+        "url": "https://genai.owasp.org/llmrisk/llm01-prompt-injection/",
+        "note": "How hostile text changes what a model does.",
+        "opened": "2026-12-25"
+      },
+      {
+        "title": "OWASP Top 10 for agentic applications",
+        "url": "https://genai.owasp.org/resource/owasp-top-10-for-agentic-applications-for-2026/",
+        "note": "Overview page.",
+        "opened": "2026-12-25"
+      },
+      {
+        "title": "OpenAI services agreement",
+        "url": "https://openai.com/policies/services-agreement/",
+        "note": "Read for the common pattern only. Open the current version.",
+        "opened": "2026-12-25"
+      },
+      {
+        "title": "Anthropic commercial terms",
+        "url": "https://www.anthropic.com/legal/commercial-terms",
+        "note": "Same.",
+        "opened": "2026-12-25"
+      },
+      {
+        "title": "Gemini API additional terms",
+        "url": "https://ai.google.dev/gemini-api/terms",
+        "note": "Same. Contains a section on agentic services.",
+        "opened": "2026-12-25"
+      },
+      {
+        "title": "Google Cloud service specific terms",
+        "url": "https://cloud.google.com/terms/service-terms",
+        "note": "Same.",
+        "opened": "2026-12-25"
+      },
+      {
+        "title": "Mistral commercial terms",
+        "url": "https://legal.mistral.ai/terms/commercial-terms-of-service",
+        "note": "Same.",
+        "opened": "2026-12-25"
+      },
+      {
+        "title": "AWS service terms",
+        "url": "https://aws.amazon.com/service-terms/",
+        "note": "Same. Section 50.",
+        "opened": "2026-12-25"
+      },
+      {
+        "title": "Microsoft: customer copyright commitment, required mitigations",
+        "url": "https://learn.microsoft.com/en-us/azure/ai-foundry/responsible-ai/openai/customer-copyright-commitment",
+        "note": "Conditions of the commitment.",
+        "opened": "2026-12-25"
+      },
+      {
+        "title": "Insurance Journal: new AI exclusions, 7 December 2026",
+        "url": "https://www.insurancejournal.com/magazines/mag-features/2026/12/07/894423.htm",
+        "note": "Trade press on the United States.",
+        "opened": "2026-12-25"
+      }
+    ]
+  }
+]

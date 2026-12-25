@@ -1,0 +1,248 @@
+{
+  "id": "what-if-it-works",
+  "type": "calculator",
+  "title": {
+    "pl": "Twój tydzień, gdy się uda",
+    "en": "Your week when it works"
+  },
+  "intro": {
+    "pl": "Wpisz liczbę klientów, o której marzysz, i zobacz, ile godzin pracy z niej wynika.",
+    "en": "Enter the number of customers you dream of and see how many hours of work it creates."
+  },
+  "inputs": [
+    {
+      "id": "clients",
+      "label": {
+        "pl": "Liczba stałych klientów",
+        "en": "Number of regular customers"
+      },
+      "value": 100,
+      "min": 0,
+      "max": 5000,
+      "step": 5
+    },
+    {
+      "id": "price",
+      "label": {
+        "pl": "Miesięczna opłata od klienta",
+        "en": "Monthly fee per customer"
+      },
+      "unit": {
+        "pl": "€",
+        "en": "€"
+      },
+      "value": 40,
+      "min": 0,
+      "max": 5000,
+      "step": 5
+    },
+    {
+      "id": "minutes",
+      "label": {
+        "pl": "Obsługa jednego klienta w miesiącu",
+        "en": "Serving one customer per month"
+      },
+      "unit": {
+        "pl": "min",
+        "en": "min"
+      },
+      "hint": {
+        "pl": "Pytania, poprawki, faktury, telefony.",
+        "en": "Questions, fixes, invoices, calls."
+      },
+      "value": 20,
+      "min": 0,
+      "max": 1200,
+      "step": 5
+    },
+    {
+      "id": "fresh",
+      "label": {
+        "pl": "Nowi klienci w miesiącu",
+        "en": "New customers per month"
+      },
+      "value": 8,
+      "min": 0,
+      "max": 500,
+      "step": 1
+    },
+    {
+      "id": "onboard",
+      "label": {
+        "pl": "Czas na pozyskanie i wdrożenie jednego",
+        "en": "Time to win and set up one"
+      },
+      "unit": {
+        "pl": "godz.",
+        "en": "h"
+      },
+      "value": 3,
+      "min": 0,
+      "max": 80,
+      "step": 0.5
+    },
+    {
+      "id": "fixed",
+      "label": {
+        "pl": "Produkt, księgowość i reszta w tygodniu",
+        "en": "Product, accounting and the rest per week"
+      },
+      "unit": {
+        "pl": "godz.",
+        "en": "h"
+      },
+      "value": 18,
+      "min": 0,
+      "max": 80,
+      "step": 1
+    },
+    {
+      "id": "people",
+      "label": {
+        "pl": "Ile osób dzieli tę pracę",
+        "en": "How many people share this work"
+      },
+      "value": 1,
+      "min": 1,
+      "max": 20,
+      "step": 1
+    },
+    {
+      "id": "costs",
+      "label": {
+        "pl": "Koszty firmy w miesiącu",
+        "en": "Company costs per month"
+      },
+      "unit": {
+        "pl": "€",
+        "en": "€"
+      },
+      "value": 1000,
+      "min": 0,
+      "max": 100000,
+      "step": 50
+    }
+  ],
+  "outputs": [
+    {
+      "id": "service",
+      "label": {
+        "pl": "Obsługa klientów w tygodniu",
+        "en": "Customer service per week"
+      },
+      "formula": "clients * minutes / 60 / 4.33",
+      "format": "number",
+      "digits": 1,
+      "unit": {
+        "pl": "godz.",
+        "en": "h"
+      }
+    },
+    {
+      "id": "growth",
+      "label": {
+        "pl": "Nowi klienci w tygodniu",
+        "en": "New customers per week"
+      },
+      "formula": "fresh * onboard / 4.33",
+      "format": "number",
+      "digits": 1,
+      "unit": {
+        "pl": "godz.",
+        "en": "h"
+      }
+    },
+    {
+      "id": "week",
+      "label": {
+        "pl": "Tydzień pracy jednej osoby",
+        "en": "One person's working week"
+      },
+      "formula": "people > 0 ? (service + growth + fixed) / people : 0",
+      "format": "number",
+      "digits": 0,
+      "unit": {
+        "pl": "godz.",
+        "en": "h"
+      },
+      "primary": true
+    },
+    {
+      "id": "left",
+      "label": {
+        "pl": "Zostaje w miesiącu przed podatkami i wypłatami",
+        "en": "Left per month before tax and pay"
+      },
+      "formula": "clients * price - costs",
+      "format": "money",
+      "currency": "EUR"
+    },
+    {
+      "id": "hourly",
+      "label": {
+        "pl": "Na godzinę pracy",
+        "en": "Per hour worked"
+      },
+      "formula": "(service + growth + fixed) > 0 ? left / ((service + growth + fixed) * 4.33) : 0",
+      "format": "money",
+      "currency": "EUR"
+    }
+  ],
+  "bars": [
+    "service",
+    "growth",
+    "week"
+  ],
+  "verdicts": [
+    {
+      "when": "left <= 0",
+      "tone": "bad",
+      "text": {
+        "pl": "Przy tej cenie i kosztach sukces nie daje pieniędzy. Zmień cenę lub koszty, zanim zaczniesz szukać klientów.",
+        "en": "At this price and cost, success brings no money. Change the price or the costs before you look for customers."
+      }
+    },
+    {
+      "when": "week > 55",
+      "tone": "bad",
+      "text": {
+        "pl": "Sukces oznacza tu ponad 55 godzin pracy w tygodniu. Podnieś cenę, skróć obsługę albo zaplanuj drugą osobę.",
+        "en": "Success here means more than 55 working hours a week. Raise the price, shorten the service or plan for a second person."
+      }
+    },
+    {
+      "when": "week > 40",
+      "tone": "bad",
+      "text": {
+        "pl": "Więcej niż pełny etat, i to na stałe. Sprawdź, co się stanie po podniesieniu ceny i zmniejszeniu liczby klientów.",
+        "en": "More than full time, for good. See what happens with a higher price and fewer customers."
+      }
+    },
+    {
+      "when": "true",
+      "tone": "good",
+      "text": {
+        "pl": "Tydzień mieści się w etacie. Zapytaj jeszcze siebie, czy podoba Ci się to, z czego się składa.",
+        "en": "The week fits into a full-time job. Now ask yourself if you like what it consists of."
+      }
+    }
+  ],
+  "note": {
+    "pl": "Miesiąc liczymy jako 4,33 tygodnia. Kalkulator pomija urlopy, choroby i okresy z większą liczbą zgłoszeń.",
+    "en": "A month counts as 4.33 weeks. The calculator ignores holidays, illness and busy periods."
+  },
+  "article": {
+    "title": {
+      "pl": "A co, jeśli się uda?",
+      "en": "What if it works?"
+    },
+    "url": {
+      "en": "https://japonics.io/startups/cookbook/what-if-it-works",
+      "pl": "https://japonics.io/startupy/cookbook/a-co-jesli-sie-uda"
+    },
+    "chapter": "idea",
+    "checkedOn": "2026-12-22",
+    "validUntil": "2027-12-22",
+    "review": null
+  }
+}

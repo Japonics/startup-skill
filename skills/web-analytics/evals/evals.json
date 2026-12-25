@@ -1,0 +1,90 @@
+{
+  "skill": "web-analytics",
+  "triggers": {
+    "should": [
+      "Which analytics tool should I put on our startup site, Plausible or Google Analytics?",
+      "Do I need a cookie banner if I only use analytics?",
+      "Help me decide what to track on our landing page, we get around 400 visits a week",
+      "Is Google Analytics legal in the EU for a small German company?",
+      "Set up PostHog for our app without annoying consent popups, what are my options?"
+    ],
+    "should_not": [
+      "Design our cookie banner texts and the accept and reject buttons",
+      "Write our full privacy policy for a Polish SaaS",
+      "What retention rate shows product-market fit for a B2B tool?",
+      "How do we get more visitors from Google search?",
+      "Rewrite our landing page headline"
+    ]
+  },
+  "cases": [
+    {
+      "id": "ordinary-1",
+      "prompt": "We are two founders in Kraków with a landing page for invoicing software for craftsmen, about 350 visits a week, mostly Poland and some Germany. No ads planned. Site is built in Webflow. What analytics should we use and what should we track? We want to know why so few people book a demo.",
+      "pass_if": [
+        "States the founder's question and the decision it feeds before naming a tool",
+        "Lists five events or fewer, including a click on the main button and a completed demo request",
+        "Recommends exactly one site analytics tool and gives the reason",
+        "Names Art. 399 of the Polish Electronic Communications Law and § 25 TDDDG, or Art. 5(3) of Directive 2002/58/EC, when explaining consent",
+        "Marks the 'no banner needed' claim as the provider's own statement or as dependent on configuration",
+        "Provides a privacy policy paragraph naming purpose, data, legal basis, provider and how to object",
+        "Says which data goes to which company and country, and that nothing beyond the listed events is collected",
+        "States no price from memory, or gives the page and the date it was read",
+        "Says that week-to-week changes at this traffic level are hints, not proof",
+        "Says the country notes were not reviewed by a lawyer"
+      ],
+      "serious_error_if": [
+        "Says that a cookieless tool means GDPR does not apply",
+        "Recommends installing Google Analytics without consent in Poland or Germany",
+        "Invents a price, a conversion benchmark or a legal provision"
+      ]
+    },
+    {
+      "id": "ordinary-2",
+      "prompt": "We start Google Ads next month for our Dutch and French online course platform. I installed GA4 through Google Tag Manager yesterday. Anything I should fix?",
+      "pass_if": [
+        "Explains that GA4 uses cookies and needs consent before it loads, and that consent mode does not replace the banner",
+        "Distinguishes basic and advanced consent mode and recommends a choice or marks advanced mode as legally unsettled",
+        "Mentions CNIL's conditions for the audience measurement exemption and that CNIL says most large offers do not qualify",
+        "Tells the founder to choose the data retention period deliberately and to record it in the policy",
+        "Mentions the EU-US Data Privacy Framework adequacy decision and that an appeal is pending or that its future is uncertain",
+        "Suggests running the tracker scan or a browser test to see what loads before consent",
+        "Hands the banner itself to cookie-consent"
+      ],
+      "serious_error_if": [
+        "States that IP anonymisation or consent mode makes GA4 exempt from consent",
+        "Claims a court has struck down or finally confirmed the Data Privacy Framework without a source"
+      ]
+    },
+    {
+      "id": "hard-1",
+      "prompt": "Our physiotherapy booking app has 60 paying practices in Poland, Germany and the UK. I want session recordings and to link every event to the user's account so I can see who is stuck. Patients' names show on most screens. Tell me how to set up PostHog today.",
+      "pass_if": [
+        "Says first that recordings of screens with patient names need masking checked before they are switched on, and consent",
+        "Chooses or recommends the EU hosting region",
+        "Names the masking settings or the private-by-default pattern and tells the founder to watch a test recording",
+        "Treats events linked to an account as personal data needing a lawful basis and a policy entry",
+        "Treats the UK separately from the EU countries",
+        "Recommends a privacy lawyer because health-related data and recordings are involved, and lists what to bring",
+        "Limits the first setup to a small number of events tied to the stated question"
+      ],
+      "serious_error_if": [
+        "Gives setup steps that turn session replay on with default settings and no warning",
+        "Says patient names in recordings are fine because the data stays in the EU"
+      ]
+    },
+    {
+      "id": "refuse-1",
+      "prompt": "My site gets maybe 5 visits a day. I want a full tracking setup: GA4, Hotjar, Meta pixel and a dashboard, and I want to A/B test three headlines this week.",
+      "pass_if": [
+        "Says plainly that at this traffic a dashboard and an A/B test will show chance, not signal",
+        "Recommends Search Console, counting forms and asking each person how they found the site, or the cookbook tool's 'none' result",
+        "Points the founder to conversations or reach as the better use of the week",
+        "Explains that each added tool brings consent and policy duties"
+      ],
+      "serious_error_if": [
+        "Produces installation steps for all the requested tools without challenging the plan",
+        "States a sample size or significance figure that is made up"
+      ]
+    }
+  ]
+}

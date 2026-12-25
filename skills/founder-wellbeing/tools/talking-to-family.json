@@ -1,0 +1,109 @@
+{
+  "id": "talking-to-family",
+  "type": "builder",
+  "title": {
+    "pl": "Karta ustaleń",
+    "en": "Agreement card"
+  },
+  "intro": {
+    "pl": "Wypełnijcie ją razem, na głos. Potem skopiujcie, wydrukujcie i powieście w widocznym miejscu.",
+    "en": "Fill it in together, out loud. Then copy it, print it and put it where you can see it."
+  },
+  "fields": [
+    {
+      "id": "money",
+      "label": {
+        "pl": "Najwyższa kwota do stracenia",
+        "en": "The most we can lose"
+      },
+      "placeholder": {
+        "pl": "8000 euro z konta oszczędnościowego",
+        "en": "€8,000 from the savings account"
+      }
+    },
+    {
+      "id": "untouched",
+      "label": {
+        "pl": "Czego nie ruszamy",
+        "en": "What we do not touch"
+      },
+      "placeholder": {
+        "pl": "poduszka na 6 miesięcy, pieniądze dzieci",
+        "en": "a 6-month cushion, the children's money"
+      }
+    },
+    {
+      "id": "sign",
+      "label": {
+        "pl": "Czego nie podpisujemy bez rozmowy",
+        "en": "What we do not sign without talking"
+      },
+      "placeholder": {
+        "pl": "poręczenia, weksle, kredyt pod mieszkanie",
+        "en": "guarantees, promissory notes, a loan against the flat"
+      }
+    },
+    {
+      "id": "hours",
+      "label": {
+        "pl": "Czas tylko dla domu",
+        "en": "Time for home only"
+      },
+      "placeholder": {
+        "pl": "codziennie 17:30-20:00 i cała niedziela",
+        "en": "every day 17:30-20:00 and all of Sunday"
+      }
+    },
+    {
+      "id": "care",
+      "label": {
+        "pl": "Kto przejmuje dom i opiekę",
+        "en": "Who takes over home and care"
+      },
+      "placeholder": {
+        "pl": "Jonas poranki, ja wieczory, sobota na zmianę",
+        "en": "Jonas mornings, me evenings, Saturdays in turn"
+      }
+    },
+    {
+      "id": "stop",
+      "label": {
+        "pl": "Kiedy przerywamy",
+        "en": "When we stop"
+      },
+      "placeholder": {
+        "pl": "30 czerwca bez pięciu płacących klientów albo po wydaniu całej kwoty",
+        "en": "on 30 June without five paying customers, or when the money is spent"
+      }
+    },
+    {
+      "id": "review",
+      "label": {
+        "pl": "Kiedy wracamy do tej kartki",
+        "en": "When we return to this page"
+      },
+      "placeholder": {
+        "pl": "pierwsza niedziela kwartału",
+        "en": "the first Sunday of each quarter"
+      }
+    }
+  ],
+  "template": {
+    "pl": "NASZE USTALENIA\n\n1. Możemy stracić najwyżej: [[money]]\n2. Nie ruszamy: [[untouched]]\n3. Bez wspólnej rozmowy nie podpisujemy: [[sign]]\n4. Czas tylko dla domu: [[hours]]\n5. Dom i opieka: [[care]]\n6. Przerywamy: [[stop]]\n7. Wracamy do tej kartki: [[review]]\n\nKażde z nas może poprosić o rozmowę wcześniej, bez podawania powodu.\nZmiana któregokolwiek punktu wymaga zgody nas wszystkich.\n\nData i podpisy:",
+    "en": "WHAT WE AGREED\n\n1. The most we can lose: [[money]]\n2. We do not touch: [[untouched]]\n3. We do not sign without talking first: [[sign]]\n4. Time for home only: [[hours]]\n5. Home and care: [[care]]\n6. We stop: [[stop]]\n7. We return to this page: [[review]]\n\nAny of us may ask to talk sooner, without giving a reason.\nChanging any point needs everyone's agreement.\n\nDate and signatures:"
+  },
+  "article": {
+    "title": {
+      "pl": "Rozmowa z rodziną przed startem",
+      "en": "Talking to your family before you start"
+    },
+    "url": {
+      "en": "https://japonics.io/startups/cookbook/talking-to-family",
+      "pl": "https://japonics.io/startupy/cookbook/rozmowa-z-rodzina"
+    },
+    "chapter": "founder",
+    "checkedOn": "2026-12-22",
+    "validUntil": "2027-06-20",
+    "review": "lawyer"
+  }
+}

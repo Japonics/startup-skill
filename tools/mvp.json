@@ -1,0 +1,193 @@
+{
+  "id": "mvp",
+  "type": "decision",
+  "title": {
+    "pl": "Znajdź swoją drogę do MVP",
+    "en": "Find your route to an MVP"
+  },
+  "questions": [
+    {
+      "id": "problem",
+      "text": {
+        "pl": "Czy pięć osób spoza znajomych potwierdziło problem?",
+        "en": "Have five people you did not know before confirmed the problem?"
+      },
+      "answers": [
+        {
+          "text": {
+            "pl": "Tak",
+            "en": "Yes"
+          },
+          "next": "manual"
+        },
+        {
+          "text": {
+            "pl": "Nie",
+            "en": "No"
+          },
+          "next": "talk"
+        }
+      ]
+    },
+    {
+      "id": "manual",
+      "text": {
+        "pl": "Czy możesz dostarczyć efekt ręcznie pierwszym kilku klientom?",
+        "en": "Can you deliver the result by hand for the first few customers?"
+      },
+      "hint": {
+        "pl": "Arkusz, formularz i telefon też się liczą.",
+        "en": "A spreadsheet, a form and a phone count too."
+      },
+      "answers": [
+        {
+          "text": {
+            "pl": "Tak",
+            "en": "Yes"
+          },
+          "next": "service"
+        },
+        {
+          "text": {
+            "pl": "Nie",
+            "en": "No"
+          },
+          "next": "sensitive"
+        }
+      ]
+    },
+    {
+      "id": "sensitive",
+      "text": {
+        "pl": "Czy produkt dotyka zdrowia, pieniędzy, dzieci lub innych wrażliwych danych?",
+        "en": "Does the product touch health, money, children or other sensitive data?"
+      },
+      "answers": [
+        {
+          "text": {
+            "pl": "Tak",
+            "en": "Yes"
+          },
+          "next": "experienced"
+        },
+        {
+          "text": {
+            "pl": "Nie",
+            "en": "No"
+          },
+          "next": "advantage"
+        }
+      ]
+    },
+    {
+      "id": "advantage",
+      "text": {
+        "pl": "Czy to technologia jest Twoją przewagą nad innymi?",
+        "en": "Is the technology itself your advantage over others?"
+      },
+      "answers": [
+        {
+          "text": {
+            "pl": "Tak",
+            "en": "Yes"
+          },
+          "next": "cofounder"
+        },
+        {
+          "text": {
+            "pl": "Nie",
+            "en": "No"
+          },
+          "next": "nocode"
+        }
+      ]
+    }
+  ],
+  "results": [
+    {
+      "id": "talk",
+      "title": {
+        "pl": "Jeszcze nie buduj",
+        "en": "Do not build yet"
+      },
+      "body": {
+        "pl": "Umów pięć rozmów z osobami, które mogą mieć ten problem. Pytaj o to, co robią dziś, i nie pokazuj rozwiązania.",
+        "en": "Book five conversations with people who may have this problem. Ask what they do today and do not show them a solution."
+      },
+      "articles": [
+        "customer-conversations"
+      ]
+    },
+    {
+      "id": "service",
+      "title": {
+        "pl": "Zacznij od usługi ręcznej",
+        "en": "Start with a manual service"
+      },
+      "body": {
+        "pl": "Obsłuż pierwszych klientów własnymi rękami i weź za to pieniądze. Zapisuj, co się powtarza. To będzie zakres pierwszej wersji.",
+        "en": "Serve the first customers yourself and charge for it. Note what repeats. That becomes the scope of your first version."
+      },
+      "articles": [
+        "first-10-customers"
+      ]
+    },
+    {
+      "id": "experienced",
+      "title": {
+        "pl": "Włącz doświadczoną osobę techniczną",
+        "en": "Bring in someone technically experienced"
+      },
+      "body": {
+        "pl": "Potrzebujesz jej przed pierwszym użytkownikiem. Może to być wspólnik, doradca lub software house.",
+        "en": "You need them before the first user. It can be a co-founder, an adviser or a software house."
+      },
+      "articles": [
+        "choosing-a-software-house",
+        "technical-co-founder"
+      ]
+    },
+    {
+      "id": "cofounder",
+      "title": {
+        "pl": "Szukaj technicznego wspólnika",
+        "en": "Look for a technical co-founder"
+      },
+      "body": {
+        "pl": "Rdzeń przewagi powinien powstawać w firmie. Zanim podzielicie udziały, zróbcie razem mały projekt.",
+        "en": "The core of your advantage should be built inside the company. Do a small project together before you split any equity."
+      },
+      "articles": [
+        "technical-co-founder"
+      ]
+    },
+    {
+      "id": "nocode",
+      "title": {
+        "pl": "No-code lub generator AI",
+        "en": "No-code or an AI builder"
+      },
+      "body": {
+        "pl": "Zbuduj jedną ścieżkę od początku do końca. Z góry ustal, kiedy zapłacisz za przegląd kodu i bezpieczeństwa.",
+        "en": "Build one path from start to finish. Decide up front when you will pay for a code and security review."
+      },
+      "articles": [
+        "app-from-an-ai-builder"
+      ]
+    }
+  ],
+  "article": {
+    "title": {
+      "pl": "Jak zbudować MVP i kto ma to zrobić",
+      "en": "How to build your MVP and who should do it"
+    },
+    "url": {
+      "en": "https://japonics.io/startups/cookbook/how-to-build-your-mvp",
+      "pl": "https://japonics.io/startupy/cookbook/jak-zbudowac-mvp"
+    },
+    "chapter": "product",
+    "checkedOn": "2026-12-22",
+    "validUntil": "2027-06-20",
+    "review": null
+  }
+}

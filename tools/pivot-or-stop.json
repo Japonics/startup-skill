@@ -1,0 +1,195 @@
+{
+  "id": "pivot-or-stop",
+  "type": "decision",
+  "title": {
+    "pl": "Zmienić, zostać czy skończyć",
+    "en": "Change, stay or finish"
+  },
+  "questions": [
+    {
+      "id": "cash",
+      "text": {
+        "pl": "Czy firma płaci rachunki na czas i wystarczy jej pieniędzy na najbliższe trzy miesiące?",
+        "en": "Does the company pay its bills on time, with enough money for the next three months?"
+      },
+      "hint": {
+        "pl": "Policz też podatki, składki i pensje.",
+        "en": "Count taxes, contributions and salaries too."
+      },
+      "answers": [
+        {
+          "text": {
+            "pl": "Tak",
+            "en": "Yes"
+          },
+          "next": "problem"
+        },
+        {
+          "text": {
+            "pl": "Nie",
+            "en": "No"
+          },
+          "next": "urgent"
+        }
+      ]
+    },
+    {
+      "id": "problem",
+      "text": {
+        "pl": "Czy ludzie wydają dziś czas lub pieniądze, żeby poradzić sobie z tym problemem?",
+        "en": "Do people spend time or money today to cope with this problem?"
+      },
+      "answers": [
+        {
+          "text": {
+            "pl": "Tak, mam na to dowody",
+            "en": "Yes, I have proof"
+          },
+          "next": "return"
+        },
+        {
+          "text": {
+            "pl": "Nie albo nie wiem",
+            "en": "No, or I do not know"
+          },
+          "next": "newproblem"
+        }
+      ]
+    },
+    {
+      "id": "return",
+      "text": {
+        "pl": "Czy ci, którzy spróbowali Twojego rozwiązania, wracają lub płacą dalej?",
+        "en": "Do people who tried your solution come back or keep paying?"
+      },
+      "answers": [
+        {
+          "text": {
+            "pl": "Tak, choć jest ich mało",
+            "en": "Yes, though there are few of them"
+          },
+          "next": "stay"
+        },
+        {
+          "text": {
+            "pl": "Nie",
+            "en": "No"
+          },
+          "next": "will"
+        }
+      ]
+    },
+    {
+      "id": "will",
+      "text": {
+        "pl": "Czy chcesz zajmować się tym problemem jeszcze rok i stać Cię na jeden porządny test?",
+        "en": "Do you want to work on this problem for another year, and can you afford one proper test?"
+      },
+      "answers": [
+        {
+          "text": {
+            "pl": "Tak",
+            "en": "Yes"
+          },
+          "next": "pivot"
+        },
+        {
+          "text": {
+            "pl": "Nie",
+            "en": "No"
+          },
+          "next": "stop"
+        }
+      ]
+    }
+  ],
+  "results": [
+    {
+      "id": "urgent",
+      "title": {
+        "pl": "Najpierw pieniądze i terminy",
+        "en": "Money and deadlines first"
+      },
+      "body": {
+        "pl": "Zmiana kierunku musi poczekać. Policz, na co wystarczy gotówki, i jeszcze w tym tygodniu porozmawiaj z prawnikiem od restrukturyzacji lub upadłości. Terminy ustawowe są krótkie.",
+        "en": "A change of direction has to wait. Work out what the cash covers and talk to a restructuring or insolvency lawyer this week. The statutory deadlines are short."
+      },
+      "articles": [
+        "closing-a-company",
+        "runway"
+      ]
+    },
+    {
+      "id": "newproblem",
+      "title": {
+        "pl": "Szukaj innego problemu",
+        "en": "Look for another problem"
+      },
+      "body": {
+        "pl": "Nowe funkcje tu nie pomogą. Wróć do rozmów z tą samą grupą i zapytaj, na czym naprawdę traci czas i pieniądze.",
+        "en": "New features will not help here. Go back to the same group and ask what really costs them time and money."
+      },
+      "articles": [
+        "where-ideas-come-from",
+        "customer-conversations"
+      ]
+    },
+    {
+      "id": "stay",
+      "title": {
+        "pl": "Zostań i popraw sprzedaż",
+        "en": "Stay and fix sales"
+      },
+      "body": {
+        "pl": "Produkt komuś pomaga. Brakuje dotarcia do kolejnych osób. Znajdź dziesięć osób podobnych do tych, które wracają.",
+        "en": "The product helps someone, so what is missing is reach. Find ten people similar to those who come back."
+      },
+      "articles": [
+        "first-10-customers",
+        "positioning"
+      ]
+    },
+    {
+      "id": "pivot",
+      "title": {
+        "pl": "Zmień jedną rzecz",
+        "en": "Change one thing"
+      },
+      "body": {
+        "pl": "Zostaw problem, a zmień rozwiązanie, grupę albo cenę. Jedną naraz. Zapisz próg i datę ostatniego testu.",
+        "en": "Keep the problem and change the solution, the group or the price. One at a time. Write down the threshold and the date of the last test."
+      },
+      "articles": [
+        "honest-validation"
+      ]
+    },
+    {
+      "id": "stop",
+      "title": {
+        "pl": "Zakończ porządnie",
+        "en": "Finish properly"
+      },
+      "body": {
+        "pl": "To uprawniona decyzja. Powiedz o niej klientom i wspólnikom, rozlicz zobowiązania, zachowaj notatki i kontakty.",
+        "en": "This is a legitimate decision. Tell customers and co-founders, settle what you owe, and keep your notes and contacts."
+      },
+      "articles": [
+        "closing-a-company"
+      ]
+    }
+  ],
+  "article": {
+    "title": {
+      "pl": "Pivot czy koniec",
+      "en": "Pivot or stop"
+    },
+    "url": {
+      "en": "https://japonics.io/startups/cookbook/pivot-or-stop",
+      "pl": "https://japonics.io/startupy/cookbook/pivot-czy-koniec"
+    },
+    "chapter": "idea",
+    "checkedOn": "2026-12-22",
+    "validUntil": "2027-06-22",
+    "review": "lawyer"
+  }
+}

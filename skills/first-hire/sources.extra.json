@@ -1,0 +1,366 @@
+[
+  {
+    "topic": "Method: Y Combinator, Paul Graham, Startup School talks",
+    "sources": [
+      {
+        "title": "Paul Graham: Default Alive or Default Dead? (October 2015)",
+        "url": "https://paulgraham.com/aord.html",
+        "note": "The default-alive test and his warning that hiring too fast is the biggest killer of funded startups. Basis for the 'whether to hire at all' gate and the runway check.",
+        "opened": "2026-12-24"
+      },
+      {
+        "title": "Y Combinator blog: How to Hire Your First Engineer, Harj Taggar (21 August 2018)",
+        "url": "https://www.ycombinator.com/blog/how-to-hire-your-first-engineer",
+        "note": "Define the ideal hire and score against it; personal networks for the first three hires; ranking of sourcing channels. The author ran a hiring marketplace and discloses it.",
+        "opened": "2026-12-24"
+      },
+      {
+        "title": "Sam Altman: Employee Equity",
+        "url": "https://blog.samaltman.com/employee-equity",
+        "note": "More equity for early employees, long exercise windows, telling employees their percentage and a concrete sale scenario. US-specific (ISOs, AMT); the skill says what carries over.",
+        "opened": "2026-12-24"
+      },
+      {
+        "title": "YC Root Access: Max Hodak, There Are No Blanket Rules (Startup School 2026)",
+        "url": "https://www.ycrootaccess.com/p/max-hodak-there-are-no-blanket-rules",
+        "note": "A fixed hiring process followed every time; the periodic 'would we hire again' question. Presented as one founder's practice, with a European data protection caveat.",
+        "opened": "2026-12-24"
+      },
+      {
+        "title": "YC Root Access: Max Junestrand, You Need the Willingness (Startup School 2026)",
+        "url": "https://www.ycrootaccess.com/p/max-junestrand-you-need-the-willingness",
+        "note": "Hiring for speed of learning over famous names.",
+        "opened": "2026-12-24"
+      },
+      {
+        "title": "Y Combinator: Startup School week 5 recap, Kevin Hale, How to Work Together",
+        "url": "https://www.ycombinator.com/blog/startup-school-week-5-recap-kirsty-nathoo-and-kevin-hale",
+        "note": "Observation, effect, need, specific request as the structure of a hard conversation; raising small problems early.",
+        "opened": "2026-12-24"
+      }
+    ]
+  },
+  {
+    "topic": "Employee equity in Europe",
+    "sources": [
+      {
+        "title": "Not Optional",
+        "url": "https://www.notoptional.eu/",
+        "note": "Country ranking of option rules and a timeline of national reforms. A lobbying campaign founded by Index Ventures; said so in the reference.",
+        "opened": "2026-12-24"
+      },
+      {
+        "title": "Index Ventures, Rewarding Talent: ESOP rules",
+        "url": "https://www.indexventures.com/rewarding-talent/esop-rules",
+        "note": "Vesting, strike price, leaver terms and acceleration in Europe compared with the US. Undated page with older survey data.",
+        "opened": "2026-12-24"
+      },
+      {
+        "title": "Index Ventures, Rewarding Talent: Option grants at seed",
+        "url": "https://www.indexventures.com/rewarding-talent/option-grants-at-seed",
+        "note": "Direction only: early European hires receive options less often and in smaller total than US ones; Paul Graham's dilution test. Old data, no figures taken.",
+        "opened": "2026-12-24"
+      },
+      {
+        "title": "Index Ventures, Rewarding Talent: Country by country review",
+        "url": "https://www.indexventures.com/rewarding-talent/country-by-country-review",
+        "note": "Background on national schemes; appears to date from 2020 to 2021, so used only for orientation and not for current figures.",
+        "opened": "2026-12-24"
+      },
+      {
+        "title": "gov.uk: Enterprise Management Incentives (EMI)",
+        "url": "https://www.gov.uk/tax-employee-share-schemes/enterprise-management-incentives-emis",
+        "note": "The tests: company assets, number of employees, value of options per person, working time, excluded trades; current limits are on the page.",
+        "opened": "2026-12-25"
+      },
+      {
+        "title": "Einkommensteuergesetz § 19a",
+        "url": "https://www.gesetze-im-internet.de/estg/__19a.html",
+        "note": "Deferral of tax on employee shares, the three events that end it, the employer liability option, company size and age limits; the text does not address social contributions.",
+        "opened": "2026-12-25"
+      },
+      {
+        "title": "BOFiP BOI-RSA-ES-20-40-40: BSPCE",
+        "url": "https://bofip.impots.gouv.fr/doctrine/BOI-RSA-ES-20-40-40",
+        "note": "Split into gain on exercise, with a lower rate after three years of service, and gain on sale; current rates.",
+        "opened": "2026-12-24"
+      },
+      {
+        "title": "Estonian Tax and Customs Board: fringe benefits",
+        "url": "https://www.emta.ee/en/business-client/taxes-and-payment/income-and-social-taxes/fringe-benefits",
+        "note": "How fringe benefits are taxed; the share option sub-pages could not be opened.",
+        "opened": "2026-12-24"
+      }
+    ]
+  },
+  {
+    "topic": "EU law on hiring, equal treatment and candidate data",
+    "sources": [
+      {
+        "title": "Directive (EU) 2023/970 on pay transparency",
+        "url": "https://eur-lex.europa.eu/eli/dir/2023/970/oj/eng",
+        "note": "Art. 5: pay range before the interview, no questions about pay history, gender-neutral ads.",
+        "opened": "2026-12-24"
+      },
+      {
+        "title": "Eversheds Sutherland: EU Pay Transparency Directive snapshot, December 2026",
+        "url": "https://www.eversheds-sutherland.com/en/global/insights/eu-pay-transparency-directive-snapshot-update-december-2026",
+        "note": "State of transposition by country at one date. A law firm tracker, used to show that many countries were late.",
+        "opened": "2026-12-24"
+      },
+      {
+        "title": "Directive (EU) 2019/1152 on transparent and predictable working conditions",
+        "url": "https://eur-lex.europa.eu/eli/dir/2019/1152/oj/eng",
+        "note": "Arts. 4, 5, 8, 9 and 18: written terms and their deadlines, six-month limit on trial periods, second jobs, written reasons.",
+        "opened": "2026-12-24"
+      },
+      {
+        "title": "Directive 2000/78/EC on equal treatment in employment",
+        "url": "https://eur-lex.europa.eu/eli/dir/2000/78/oj/eng",
+        "note": "Grounds, direct and indirect discrimination, recruitment in scope, occupational requirement, reasonable accommodation, burden of proof.",
+        "opened": "2026-12-24"
+      },
+      {
+        "title": "General Data Protection Regulation (EU) 2016/679",
+        "url": "https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:32016R0679",
+        "note": "Arts. 5, 6, 9, 10, 13 and 14 as applied to candidates' data; the page was read up to Art. 18.",
+        "opened": "2026-12-24"
+      },
+      {
+        "title": "CNIL: Le guide du recrutement (30 January 2023, sheet 16 updated May 2026)",
+        "url": "https://www.cnil.fr/fr/le-guide-du-recrutement",
+        "note": "Only data with a direct and necessary link to the job; criminal records; tests; public profiles; retention period to be defined in advance.",
+        "opened": "2026-12-24"
+      },
+      {
+        "title": "Allgemeines Gleichbehandlungsgesetz (AGG), official English translation",
+        "url": "https://www.gesetze-im-internet.de/englisch_agg/englisch_agg.html",
+        "note": "Applicants covered, job ads, compensation and its two-month time limit, burden of proof.",
+        "opened": "2026-12-24"
+      }
+    ]
+  },
+  {
+    "topic": "Employment status",
+    "sources": [
+      {
+        "title": "Sozialgesetzbuch IV § 7a: Feststellung des Erwerbsstatus",
+        "url": "https://www.gesetze-im-internet.de/sgb_4/__7a.html",
+        "note": "Who can apply, advance decision before work starts, the one-month rule, group opinion, and that some paragraphs are limited in time.",
+        "opened": "2026-12-25"
+      },
+      {
+        "title": "Business.gov.nl: avoid false self-employment",
+        "url": "https://business.gov.nl/starting-your-business/starting-as-a-self-employed-professional/avoid-false-self-employment/",
+        "note": "Checks and their history, limits on back-dated assessments, model agreements, the planned hourly-rate presumption; no fines without intent or gross negligence at the time of reading.",
+        "opened": "2026-12-25"
+      },
+      {
+        "title": "gov.uk: Check employment status for tax (CEST)",
+        "url": "https://www.gov.uk/guidance/check-employment-status-for-tax",
+        "note": "What the tool decides and when HMRC stands by the result; tax only.",
+        "opened": "2026-12-24"
+      },
+      {
+        "title": "gov.uk: Employment status, worker",
+        "url": "https://www.gov.uk/employment-status/worker",
+        "note": "Which rights a 'worker' has and does not have.",
+        "opened": "2026-12-24"
+      }
+    ]
+  },
+  {
+    "topic": "Ending employment",
+    "sources": [
+      {
+        "title": "Your Europe: Terminating employment contracts",
+        "url": "https://europa.eu/youreurope/business/human-resources/employment-contracts/redundancies/index_en.htm",
+        "note": "Prohibited grounds, protected groups, collective redundancy thresholds and duties.",
+        "opened": "2026-12-25"
+      },
+      {
+        "title": "business.gov.uk: unfair dismissal rights",
+        "url": "https://www.business.gov.uk/campaign/employment-changes/employers/unfair-dismissal-rights",
+        "note": "Shorter qualifying period, removal of the cap, effective date of termination decides, Great Britain only.",
+        "opened": "2026-12-25"
+      },
+      {
+        "title": "Poland: Kodeks pracy, consolidated text",
+        "url": "https://api.sejm.gov.pl/eli/acts/DU/1974/141/text/U/D19740141Lj.pdf",
+        "note": "Art. 22 the test of employment, Art. 22(1) candidate data, Art. 25 trial contract, Arts. 30, 34 and 36 form and notice, Art. 264 time to appeal.",
+        "opened": "2026-12-25"
+      },
+      {
+        "title": "Germany: BGB section 622",
+        "url": "https://www.gesetze-im-internet.de/bgb/__622.html",
+        "note": "Notice periods.",
+        "opened": "2026-12-25"
+      },
+      {
+        "title": "Germany: BGB section 623",
+        "url": "https://www.gesetze-im-internet.de/bgb/__623.html",
+        "note": "Written form; electronic form excluded.",
+        "opened": "2026-12-25"
+      },
+      {
+        "title": "Germany: KSchG section 4",
+        "url": "https://www.gesetze-im-internet.de/kschg/__4.html",
+        "note": "Three weeks to sue.",
+        "opened": "2026-12-25"
+      },
+      {
+        "title": "Germany: KSchG section 23",
+        "url": "https://www.gesetze-im-internet.de/kschg/__23.html",
+        "note": "Size of business from which a reason is needed.",
+        "opened": "2026-12-25"
+      },
+      {
+        "title": "Netherlands, Business.gov.nl: notice period",
+        "url": "https://business.gov.nl/regulations/notice-period/",
+        "note": "One month, plus one after every five years, end of the calendar month.",
+        "opened": "2026-12-25"
+      },
+      {
+        "title": "Netherlands, Business.gov.nl: transition payment",
+        "url": "https://business.gov.nl/regulations/transition-payment/",
+        "note": "The formula and the yearly maximum.",
+        "opened": "2026-12-25"
+      },
+      {
+        "title": "France, Entreprendre Service Public: Rupture conventionnelle",
+        "url": "https://entreprendre.service-public.gouv.fr/vosdroits/F19030",
+        "note": "Parting by agreement: meeting, withdrawal, official approval.",
+        "opened": "2026-12-25"
+      }
+    ]
+  },
+  {
+    "topic": "Pay, contributions and minimum wage (where the current figures are)",
+    "sources": [
+      {
+        "title": "Poland, ZUS: contribution rates",
+        "url": "https://www.zus.pl/baza-wiedzy/skladki-wskazniki-odsetki/skladki/stopy-procentowe-skladek-na-ubezpieczenia-spoleczne",
+        "note": "Employer's and employee's share by kind of insurance.",
+        "opened": "2026-12-25"
+      },
+      {
+        "title": "Germany, BMAS: Mindestlohn",
+        "url": "https://www.bmas.de/DE/Arbeit/Arbeitsrecht/Mindestlohn/mindestlohn.html",
+        "note": "Current minimum wage and who it covers.",
+        "opened": "2026-12-25"
+      },
+      {
+        "title": "Germany, Health Ministry: contributions",
+        "url": "https://www.bundesgesundheitsministerium.de/beitraege",
+        "note": "Health insurance rates and the average supplement.",
+        "opened": "2026-12-25"
+      },
+      {
+        "title": "France, Entreprendre Service Public: Smic",
+        "url": "https://entreprendre.service-public.gouv.fr/vosdroits/F2300",
+        "note": "Current SMIC and how it is revised.",
+        "opened": "2026-12-25"
+      },
+      {
+        "title": "Netherlands, Business.gov.nl: minimum wage",
+        "url": "https://business.gov.nl/regulations/minimum-wage/",
+        "note": "Current hourly amount and when it changes.",
+        "opened": "2026-12-25"
+      },
+      {
+        "title": "Estonian Tax and Customs Board: Tax rates",
+        "url": "https://www.emta.ee/en/business-client/taxes-and-payment/income-and-social-taxes/tax-rates",
+        "note": "Social tax, unemployment insurance, minimum base and minimum wage per year.",
+        "opened": "2026-12-25"
+      },
+      {
+        "title": "GOV.UK: National Minimum Wage rates",
+        "url": "https://www.gov.uk/national-minimum-wage-rates",
+        "note": "Rates by age, changed every April.",
+        "opened": "2026-12-25"
+      },
+      {
+        "title": "GOV.UK: Rates and thresholds for employers",
+        "url": "https://www.gov.uk/guidance/rates-and-thresholds-for-employers-2026-to-2027",
+        "note": "Employer National Insurance; one page per tax year.",
+        "opened": "2026-12-25"
+      }
+    ]
+  },
+  {
+    "topic": "Contractor agreement: rights and form",
+    "sources": [
+      {
+        "title": "Polish Copyright Act, consolidated text Dz.U. 2025 poz. 24",
+        "url": "https://api.sejm.gov.pl/eli/acts/DU/2025/24/text/U/D20250024Lj.pdf",
+        "note": "Art. 41, 46 and 53: named fields of use, adaptations, written form.",
+        "opened": "2026-12-25"
+      },
+      {
+        "title": "German Copyright Act § 31",
+        "url": "https://www.gesetze-im-internet.de/urhg/__31.html",
+        "note": "Exclusive rights of use; § 29 excludes a transfer.",
+        "opened": "2026-12-25"
+      },
+      {
+        "title": "Copyright, Designs and Patents Act 1988, s. 90",
+        "url": "https://www.legislation.gov.uk/ukpga/1988/48/section/90",
+        "note": "Signed writing for an assignment.",
+        "opened": "2026-12-25"
+      }
+    ]
+  },
+  {
+    "topic": "Polish template: provisions read",
+    "sources": [
+      {
+        "title": "National Labour Inspectorate Act, consolidated text",
+        "url": "https://api.sejm.gov.pl/eli/acts/DU/2007/589/text/U/D20070589Lj.pdf",
+        "note": "Arts. 11, 14b, 33a, 34: order, decision on employment, interpretation",
+        "opened": "2026-12-25"
+      },
+      {
+        "title": "Act of 11 March 2026 amending the PIP Act (Dz.U. 2026 poz. 473)",
+        "url": "https://api.sejm.gov.pl/eli/acts/DU/2026/473/text/O/D20260473.pdf",
+        "note": "Arts. 14, 16, 20: running contracts, 12 months to convert, entry into force",
+        "opened": "2026-12-25"
+      },
+      {
+        "title": "Kodeks postępowania cywilnego, consolidated text",
+        "url": "https://api.sejm.gov.pl/eli/acts/DU/1964/296/text/U/D19640296Lj.pdf",
+        "note": "Art. 477[7b]: appeal within a month",
+        "opened": "2026-12-25"
+      },
+      {
+        "title": "Kodeks cywilny, consolidated text",
+        "url": "https://api.sejm.gov.pl/eli/acts/DU/1964/93/text/U/D19640093Lj.pdf",
+        "note": "Arts. 473, 627, 638, 644, 734 to 751: specific work and services",
+        "opened": "2026-12-25"
+      },
+      {
+        "title": "Minimum wage act, consolidated text",
+        "url": "https://api.sejm.gov.pl/eli/acts/DU/2002/1679/text/U/D20021679Lj.pdf",
+        "note": "Art. 1(1b), 8a to 8d: minimum hourly rate and record of hours",
+        "opened": "2026-12-25"
+      },
+      {
+        "title": "Late payment act, consolidated text",
+        "url": "https://api.sejm.gov.pl/eli/acts/DU/2013/403/text/U/D20130403Lj.pdf",
+        "note": "Art. 7: payment terms and interest",
+        "opened": "2026-12-25"
+      },
+      {
+        "title": "VAT act, consolidated text",
+        "url": "https://api.sejm.gov.pl/eli/acts/DU/2004/535/text/U/D20040535Lj.pdf",
+        "note": "Art. 106ga and 106na: invoices in KSeF",
+        "opened": "2026-12-25"
+      },
+      {
+        "title": "Copyright Act, consolidated text of December 2026",
+        "url": "https://api.sejm.gov.pl/eli/acts/DU/1994/83/text/U/D19940083Lj.pdf",
+        "note": "Arts. 41, 50, 53, 55, 74",
+        "opened": "2026-12-25"
+      }
+    ]
+  }
+]

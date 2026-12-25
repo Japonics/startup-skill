@@ -1,0 +1,216 @@
+<!doctype html>
+<!--
+Status: draft. Not reviewed by a lawyer. Do not publish before review.
+
+Online withdrawal function, Art. 11a of Directive 2011/83/EU (added by Directive (EU) 2023/2673).
+A working pattern for a developer: plain HTML, no script needed, usable by keyboard and screen reader.
+Copy one language block, split it into three pages of your site (entry, statement, result) and style it like the rest.
+
+Labels, read on 2026-12-25
+  en  "withdraw from contract here", "confirm withdrawal"          words of the directive
+  pl  "odstąp od umowy tutaj", "potwierdź odstąpienie od umowy"    words of the directive and of the Polish draft act; no act yet
+  de  "Vertrag widerrufen", "Widerruf bestätigen"                  BGB section 356a
+  fr  "renoncer au contrat ici", "confirmer la rétractation"       words of the directive; check D. 221-5 Code de la consommation
+  nl  "hier de overeenkomst herroepen", "herroeping bevestigen"    words of the directive; the Dutch act prescribes none
+  et  "Taganen lepingust", "Kinnitan taganemise"                   VÕS section 56 with superscript 4
+
+Where the entry goes
+  - on every page of the site or in the account, and in the order confirmation; easy to see, not in small grey print
+  - for the whole withdrawal period; the simplest way is to show it always
+  - reachable without the app if people can buy without it, and without login if they can buy without an account
+  - separate from "cancel subscription": ending a renewal is not a withdrawal
+
+The statement
+  - ask only for name, contract and where to send the receipt; prefill them for a logged-in customer
+  - "part of the order" is only for shops that allow it or where the law does: delete the field otherwise
+  - no reason, no survey, no offer to stay, no captcha that a blind person cannot pass
+  - the second button carries only the confirmation words
+
+The server
+  - store content, date and time in the moment the form arrives; the statement is in time if it was SENT before the period ended
+  - accept it even if the order number is wrong or the period seems over: confirm receipt first, decide afterwards
+  - send the receipt at once, by email, with content, date and time; do not show whether an order exists for a name or number
+  - resend or call if the email bounces; keep the record as proof
+  - limit repeated requests by address, but never lose a statement
+-->
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Online withdrawal function: pattern in English, Polish and German</title>
+</head>
+<body>
+<main>
+<h1>Online withdrawal function</h1>
+<p>Draft for the developer and the lawyer. Take one language block. Text in [square brackets] is yours to fill in. The notes are in the source of this page.</p>
+
+<!-- ===== en ===== -->
+<section lang="en" aria-labelledby="set-en">
+<h2 id="set-en">Withdraw from a contract (en)</h2>
+
+<h3>1. Entry</h3>
+<p><a href="#form-en">Withdraw from contract here</a></p>
+
+<h3 id="form-en">2. Withdraw from contract</h3>
+<p>You bought from us online and have changed your mind? Send this statement within the withdrawal period. You do not have to give a reason. An email to [email address] or a letter works just as well.</p>
+<!-- Show this box only after a failed attempt, and move the focus to it by loading the page with #errors-en -->
+<div id="errors-en" role="alert" tabindex="-1" hidden>
+<p>Your statement was not sent. Please correct:</p>
+<ul><li><a href="#contract-en">Which contract?</a></li></ul>
+</div>
+<form method="post" action="/withdraw">
+<!-- Add your framework's token against forged requests here. -->
+<p><label for="name-en">Your name</label><br>
+<input id="name-en" name="name" type="text" autocomplete="name" required></p>
+<p><label for="contract-en">Which contract?</label><br>
+<span id="contract-hint-en">Order number, or the product and the day you ordered. You find the number in our confirmation email.</span><br>
+<input id="contract-en" name="contract" type="text" aria-describedby="contract-hint-en" required></p>
+<p><label for="part-en">Only part of the order (optional)</label><br>
+<span id="part-hint-en">Leave empty to withdraw from the whole contract.</span><br>
+<input id="part-en" name="part" type="text" aria-describedby="part-hint-en"></p>
+<p><label for="email-en">Where do we send the confirmation of receipt?</label><br>
+<span id="email-hint-en">Email address</span><br>
+<input id="email-en" name="email" type="email" autocomplete="email" aria-describedby="email-hint-en" required></p>
+<p><strong>I withdraw from the contract named above.</strong></p>
+<p><button type="submit">Confirm withdrawal</button></p>
+</form>
+
+<h3>3. We have received your withdrawal</h3>
+<p>Received on [date] at [time, time zone]. We have sent a confirmation with the content of your statement to [email address]. If it does not arrive, write to [email address of the shop].</p>
+<p>What happens next: [we pay the money back by (date) to the payment method you used / how to return the goods].</p>
+
+<h3>4. Confirmation email: English</h3>
+<pre>Subject: We received your withdrawal, [contract or order number]
+
+Hello [name],
+
+we received your withdrawal on [date] at [time, time zone]. This is what you sent us:
+
+    Name: [name]
+    Contract: [contract or order number, product, date of order]
+    Part of the order: [whole contract / items]
+    Statement: I withdraw from the contract named above.
+    Confirmation to: [email address]
+
+This email confirms that your statement arrived and when. We now check it and write to you by [date].
+If the withdrawal is valid, we pay the money back at the latest on [date], to the payment method you used. [Goods: send them back by (date) to (address). Cost of the return: (who pays).]
+
+Please keep this email.
+
+[Company, legal form, address, email, phone]</pre>
+</section>
+
+<!-- ===== pl ===== -->
+<section lang="pl" aria-labelledby="set-pl">
+<h2 id="set-pl">Odstąpienie od umowy (pl)</h2>
+
+<h3>1. Entry</h3>
+<p><a href="#form-pl">Odstąp od umowy tutaj</a></p>
+
+<h3 id="form-pl">2. Odstąpienie od umowy</h3>
+<p>Kupiłeś lub kupiłaś u nas przez internet i zmieniasz zdanie? Wyślij to oświadczenie przed upływem terminu na odstąpienie. Nie musisz podawać przyczyny. Możesz też napisać na [adres e-mail] albo wysłać list.</p>
+<!-- Show this box only after a failed attempt, and move the focus to it by loading the page with #errors-pl -->
+<div id="errors-pl" role="alert" tabindex="-1" hidden>
+<p>Oświadczenie nie zostało wysłane. Popraw:</p>
+<ul><li><a href="#contract-pl">Której umowy dotyczy oświadczenie?</a></li></ul>
+</div>
+<form method="post" action="/withdraw">
+<!-- Add your framework's token against forged requests here. -->
+<p><label for="name-pl">Imię i nazwisko</label><br>
+<input id="name-pl" name="name" type="text" autocomplete="name" required></p>
+<p><label for="contract-pl">Której umowy dotyczy oświadczenie?</label><br>
+<span id="contract-hint-pl">Numer zamówienia albo produkt i dzień zamówienia. Numer jest w e-mailu z potwierdzeniem.</span><br>
+<input id="contract-pl" name="contract" type="text" aria-describedby="contract-hint-pl" required></p>
+<p><label for="part-pl">Tylko część zamówienia (nieobowiązkowe)</label><br>
+<span id="part-hint-pl">Zostaw puste, jeśli odstępujesz od całej umowy.</span><br>
+<input id="part-pl" name="part" type="text" aria-describedby="part-hint-pl"></p>
+<p><label for="email-pl">Dokąd wysłać potwierdzenie otrzymania?</label><br>
+<span id="email-hint-pl">Adres e-mail</span><br>
+<input id="email-pl" name="email" type="email" autocomplete="email" aria-describedby="email-hint-pl" required></p>
+<p><strong>Odstępuję od umowy wskazanej powyżej.</strong></p>
+<p><button type="submit">Potwierdź odstąpienie od umowy</button></p>
+</form>
+
+<h3>3. Otrzymaliśmy Twoje oświadczenie o odstąpieniu</h3>
+<p>Data i godzina otrzymania: [data], [godzina, strefa czasowa]. Potwierdzenie z treścią oświadczenia wysłaliśmy na [adres e-mail]. Jeśli nie dotrze, napisz na [adres e-mail sklepu].</p>
+<p>Co dalej: [zwrócimy pieniądze do (data) tą samą metodą płatności / jak odesłać towar].</p>
+
+<h3>4. Potwierdzenie e-mail: polski</h3>
+<pre>Temat: Otrzymaliśmy Twoje oświadczenie o odstąpieniu od umowy, [numer umowy lub zamówienia]
+
+Dzień dobry [imię i nazwisko],
+
+Twoje oświadczenie o odstąpieniu od umowy otrzymaliśmy [data] o godz. [godzina, strefa czasowa]. Jego treść:
+
+    Imię i nazwisko: [imię i nazwisko]
+    Umowa: [numer umowy lub zamówienia, produkt, data zamówienia]
+    Część zamówienia: [cała umowa / pozycje]
+    Oświadczenie: Odstępuję od umowy wskazanej powyżej.
+    Potwierdzenie na adres: [adres e-mail]
+
+Ten e-mail potwierdza, że oświadczenie do nas dotarło i kiedy. Teraz je sprawdzimy i odpiszemy do [data].
+Jeśli odstąpienie jest skuteczne, zwrócimy pieniądze najpóźniej [data], tą samą metodą płatności. [Towar: odeślij go do (data) na adres (adres). Koszt odesłania: (kto płaci).]
+
+Zachowaj tę wiadomość.
+
+[Firma, forma prawna, adres, e-mail, telefon]</pre>
+</section>
+
+<!-- ===== de ===== -->
+<section lang="de" aria-labelledby="set-de">
+<h2 id="set-de">Vertrag widerrufen (de)</h2>
+
+<h3>1. Entry</h3>
+<p><a href="#form-de">Vertrag widerrufen</a></p>
+
+<h3 id="form-de">2. Vertrag widerrufen</h3>
+<p>Sie haben online bei uns bestellt und möchten den Vertrag widerrufen? Senden Sie diese Erklärung vor Ablauf der Widerrufsfrist ab. Sie müssen keinen Grund angeben. Eine E-Mail an [E-Mail-Adresse] oder ein Brief genügt ebenso.</p>
+<!-- Show this box only after a failed attempt, and move the focus to it by loading the page with #errors-de -->
+<div id="errors-de" role="alert" tabindex="-1" hidden>
+<p>Ihre Erklärung wurde nicht gesendet. Bitte korrigieren Sie:</p>
+<ul><li><a href="#contract-de">Um welchen Vertrag geht es?</a></li></ul>
+</div>
+<form method="post" action="/withdraw">
+<!-- Add your framework's token against forged requests here. -->
+<p><label for="name-de">Ihr Name</label><br>
+<input id="name-de" name="name" type="text" autocomplete="name" required></p>
+<p><label for="contract-de">Um welchen Vertrag geht es?</label><br>
+<span id="contract-hint-de">Bestellnummer oder Produkt und Tag der Bestellung. Die Nummer steht in unserer Bestätigungs-E-Mail.</span><br>
+<input id="contract-de" name="contract" type="text" aria-describedby="contract-hint-de" required></p>
+<p><label for="part-de">Nur ein Teil der Bestellung (freiwillig)</label><br>
+<span id="part-hint-de">Leer lassen, wenn Sie den ganzen Vertrag widerrufen.</span><br>
+<input id="part-de" name="part" type="text" aria-describedby="part-hint-de"></p>
+<p><label for="email-de">Wohin senden wir die Eingangsbestätigung?</label><br>
+<span id="email-hint-de">E-Mail-Adresse</span><br>
+<input id="email-de" name="email" type="email" autocomplete="email" aria-describedby="email-hint-de" required></p>
+<p><strong>Ich widerrufe den oben genannten Vertrag.</strong></p>
+<p><button type="submit">Widerruf bestätigen</button></p>
+</form>
+
+<h3>3. Ihr Widerruf ist eingegangen</h3>
+<p>Eingegangen am [Datum] um [Uhrzeit, Zeitzone]. Eine Bestätigung mit dem Inhalt Ihrer Erklärung haben wir an [E-Mail-Adresse] gesendet. Kommt sie nicht an, schreiben Sie an [E-Mail-Adresse des Anbieters].</p>
+<p>Wie es weitergeht: [Rückzahlung bis (Datum) über dasselbe Zahlungsmittel / wie Sie die Ware zurücksenden].</p>
+
+<h3>4. Bestätigungs-E-Mail: Deutsch</h3>
+<pre>Betreff: Ihr Widerruf ist eingegangen, [Vertrags- oder Bestellnummer]
+
+Guten Tag [Name],
+
+Ihr Widerruf ist am [Datum] um [Uhrzeit, Zeitzone] bei uns eingegangen. Das haben Sie uns gesendet:
+
+    Name: [Name]
+    Vertrag: [Vertrags- oder Bestellnummer, Produkt, Datum der Bestellung]
+    Teil der Bestellung: [ganzer Vertrag / Positionen]
+    Erklärung: Ich widerrufe den oben genannten Vertrag.
+    Bestätigung an: [E-Mail-Adresse]
+
+Diese E-Mail bestätigt, dass und wann Ihre Erklärung eingegangen ist. Wir prüfen sie jetzt und schreiben Ihnen bis zum [Datum].
+Ist der Widerruf wirksam, zahlen wir spätestens am [Datum] über dasselbe Zahlungsmittel zurück. [Ware: Senden Sie sie bis zum (Datum) an (Adresse). Kosten der Rücksendung: (wer zahlt).]
+
+Bitte bewahren Sie diese E-Mail auf.
+
+[Firma, Rechtsform, Anschrift, E-Mail, Telefon]</pre>
+</section>
+</main>
+</body>
+</html>

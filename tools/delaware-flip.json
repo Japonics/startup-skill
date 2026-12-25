@@ -1,0 +1,115 @@
+{
+  "id": "delaware-flip",
+  "type": "scorecard",
+  "title": {
+    "pl": "Czy to dobry moment na flip",
+    "en": "Is this the right time to flip"
+  },
+  "intro": {
+    "pl": "Zaznacz „tak” tylko przy rzeczach, które masz na piśmie lub już załatwione.",
+    "en": "Mark \"yes\" only for things you have in writing or have already done."
+  },
+  "statements": [
+    {
+      "text": {
+        "pl": "Konkretny inwestor lub akcelerator wymaga spółki w USA.",
+        "en": "A specific investor or accelerator requires a US company."
+      },
+      "hint": {
+        "pl": "Liczy się mail lub dokument. „Podobno wolą” się nie liczy.",
+        "en": "An email or document counts. \"I heard they prefer it\" does not."
+      }
+    },
+    {
+      "text": {
+        "pl": "Pieniądze z tej inwestycji pokryją prawników i dwie księgowości.",
+        "en": "The money from this investment covers the lawyers and two sets of books."
+      }
+    },
+    {
+      "text": {
+        "pl": "Doradca podatkowy z kraju każdego wspólnika opisał skutki dla tej osoby.",
+        "en": "A tax adviser from each shareholder's country has described the effects for them separately."
+      }
+    },
+    {
+      "text": {
+        "pl": "Wiemy, po jakiej wycenie nastąpi wymiana udziałów.",
+        "en": "We know the valuation at which the shares will be exchanged."
+      }
+    },
+    {
+      "text": {
+        "pl": "Wszyscy wspólnicy zgadzają się na zmianę, także ci z małym pakietem.",
+        "en": "All shareholders agree to the change, including those with small stakes."
+      }
+    },
+    {
+      "text": {
+        "pl": "Prawa do kodu i marki ma nasza spółka i umiemy to udowodnić.",
+        "en": "Our company owns the code and brand, and we can prove it."
+      }
+    },
+    {
+      "text": {
+        "pl": "Umowy dotacji i większe kontrakty pozwalają na zmianę właściciela.",
+        "en": "Grant agreements and larger contracts allow a change of owner."
+      }
+    },
+    {
+      "text": {
+        "pl": "Wiadomo, kto pilnuje terminów w USA po rejestracji.",
+        "en": "It is clear who watches the US deadlines after registration."
+      }
+    }
+  ],
+  "results": [
+    {
+      "min": 0,
+      "title": {
+        "pl": "Zostań przy obecnej spółce",
+        "en": "Stay with your current company"
+      },
+      "body": {
+        "pl": "Flip niczego teraz nie przyspieszy. Dbaj o porządek w udziałach i prawach do kodu: to przyspieszy go, gdy będzie potrzebny.",
+        "en": "A flip will not speed anything up now. Keep shares and code rights in order: that will make it faster when you need it."
+      }
+    },
+    {
+      "min": 50,
+      "title": {
+        "pl": "Przygotuj się, ale nie podpisuj",
+        "en": "Prepare, but do not sign"
+      },
+      "body": {
+        "pl": "Zacznij od punktów o podatkach, wycenie i zgodach. Poproś inwestora o rozmowę ze swoim prawnikiem i ustal, kto płaci za zmianę.",
+        "en": "Start with the points on tax, valuation and consents. Ask the investor for a call with their lawyer and agree who pays for the change."
+      }
+    },
+    {
+      "min": 80,
+      "title": {
+        "pl": "Można ruszać z doradcami",
+        "en": "Ready to go, with advisers"
+      },
+      "body": {
+        "pl": "Masz powód i przygotowanie. Poproś prawnika z USA i doradcę ze swojego kraju o jeden wspólny plan kroków z datami.",
+        "en": "You have a reason and the groundwork. Ask the US lawyer and the adviser in your country for one shared step plan with dates."
+      }
+    }
+  ],
+  "article": {
+    "title": {
+      "pl": "Delaware i flip",
+      "en": "Delaware and the flip"
+    },
+    "url": {
+      "en": "https://japonics.io/startups/cookbook/delaware-flip",
+      "pl": "https://japonics.io/startupy/cookbook/delaware-i-flip"
+    },
+    "chapter": "company",
+    "checkedOn": "2026-12-22",
+    "validUntil": "2027-06-20",
+    "review": "tax"
+  }
+}

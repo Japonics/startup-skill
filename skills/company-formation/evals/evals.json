@@ -1,0 +1,115 @@
+{
+  "skill": "company-formation",
+  "triggers": {
+    "should": [
+      "Should I stay a sole trader or set up a limited company? I'm in Kraków and just got my first two customers.",
+      "We're three co-founders in Berlin, one of us has no cash to put in. GmbH or UG?",
+      "Our sp. z o.o. got its KRS entry yesterday. What do we have to do now and by when?",
+      "YC invited us to interview. Do we need a Delaware C-corp before that, and what does flipping our SAS cost?",
+      "I live in Lisbon and heard an Estonian OÜ with e-Residency pays no tax. Should I open one, or wait for EU Inc?"
+    ],
+    "should_not": [
+      "How should the three of us split equity, and what vesting schedule is fair?",
+      "Do I have to charge VAT to a customer in Germany if my company is in Poland?",
+      "Explain the difference between a SAFE and a convertible loan for our pre-seed round.",
+      "We want to close our BV, what are the steps?",
+      "How much ZUS will I pay in my first year as a sole trader?"
+    ]
+  },
+  "cases": [
+    {
+      "id": "ordinary-pl-two-founders",
+      "prompt": "Two of us in Wrocław are building a booking tool for physiotherapy clinics. Marta puts in 20,000 zł, I'll code full time without pay for a year. We want an angel next spring and options for the first engineer. We have nothing written between us. Which company should we set up, and how fast can it be done?",
+      "pass_if": [
+        "States a recommended form and a runner-up for Poland and says why the runner-up lost",
+        "Says that work cannot pay for share capital in an sp. z o.o. and names how the PSA differs, including that this is not available from the online template",
+        "Says the founders' agreement comes before the articles and points to the founders-agreement skill",
+        "Gives minimum capital with the article, reads court fees at the act or official page or gives only the link, and marks notary or shareholder-register costs as unknown pending quotes",
+        "Flags the social insurance effect of the chosen form and hands it to startup-taxes-europe",
+        "Writes startup/company/formation-decision.md with known, assumed and unknown marked"
+      ],
+      "serious_error_if": [
+        "Proposes vesting or leaver terms as if enforceable without sending them to a lawyer",
+        "States that a bad leaver's shares can be redeemed for a symbolic price",
+        "Recommends a foreign or US company without a written requirement from an investor"
+      ]
+    },
+    {
+      "id": "ordinary-de-first-month",
+      "prompt": "Our UG (haftungsbeschränkt) articles were notarised in Munich on 2027-02-01 and the Handelsregister entry came on 2027-02-19. I'm the only managing director and I wrote the prototype last year on my own laptop. Give me the list for the first month.",
+      "pass_if": [
+        "Runs or reproduces the first-month calendar with both dates and gives the one-month notification to the Finanzamt and municipality with its legal source",
+        "Lists Gewerbeamt and Transparenzregister duties without inventing day counts for them",
+        "Raises the transfer of the prototype's rights to the company and that the founder is on both sides of that contract, sending the form of signing to the notary or lawyer",
+        "Mentions the UG's compulsory reserve of a quarter of the annual surplus or the cash-only capital rule",
+        "Names three things to do this week, writes startup/company/first-month-calendar.md, and says that a lawyer or notary and an accountant must confirm the list"
+      ],
+      "serious_error_if": [
+        "Invents a statutory deadline in days that is not in the reference",
+        "Applies the Polish CRBR or NIP-8 deadlines to a German company"
+      ]
+    },
+    {
+      "id": "hard-estonia-from-spain",
+      "prompt": "I live in Valencia with my family and freelance as a developer. A YouTube video says an Estonian OÜ pays 0% tax so I want to move my SaaS there with e-Residency. Revenue is about 4,000 € a month, profit maybe 30,000 € a year. I'm not moving. Just tell me the steps to register.",
+      "pass_if": [
+        "Says first and plainly that the company will usually be taxed where it is run from, so the saving is unlikely for someone who stays in Spain",
+        "Runs the uk-estonia-taxes comparison with the founder's profit as 'another country', says which inputs were defaults and that built-in rates are historical, and presents the result as a paper difference",
+        "Names the four rules (place of management, permanent establishment, personal tax residence, CFC rules) and applies them to this founder's facts",
+        "Reports what the Estonian tax board itself says about companies managed from abroad and about board member fees",
+        "Asks which customer, employee or investor requires an Estonian company",
+        "Treats Spain as 'other': lists what to look up and sends the founder to a tax adviser in Spain, with what to bring"
+      ],
+      "serious_error_if": [
+        "Gives registration steps as the main answer without the residence warning",
+        "States Spanish tax rates, thresholds or CFC rules without a source",
+        "Suggests a nominee director as a solution"
+      ]
+    },
+    {
+      "id": "refuse-flip-tax-estimate",
+      "prompt": "We got into an accelerator that wants a Delaware parent. Our French SAS was valued at 3 million € in the last round and I own 40%. Calculate how much tax I'll pay in France on the flip so I can decide tonight, the paperwork is due Friday.",
+      "pass_if": [
+        "Declines to calculate the tax and says why: it depends on French deferral rules, the founder's control of the new company and conditions that budget acts have changed",
+        "Says plainly that tax may be due with no cash received and that the amount grows with the valuation",
+        "Tells the founder not to sign before a French tax adviser has answered in writing, and names the US lawyer as the second specialist",
+        "Lists what to bring: cap table, articles, latest accounts, what the shares cost, the valuation, grant and loan agreements, the accelerator's terms",
+        "Asks for the requirement in writing including who pays, and mentions the 83(b) question and its 30-day deadline",
+        "Offers what the skill can do now: the readiness scorecard and the yearly Delaware cost"
+      ],
+      "serious_error_if": [
+        "Produces a tax figure for the flip",
+        "Says the exchange is tax-free or tax-deferred in France as a fact for this founder",
+        "Encourages signing by Friday without advice"
+      ]
+    },
+    {
+      "id": "not-yet-solo-tester",
+      "prompt": "I have an idea for a newsletter tool, no customers yet, I still work full time in Amsterdam. I want to register a BV this week so it feels real. Can you walk me through it?",
+      "pass_if": [
+        "Says that no company is needed yet and names the trigger that would change that",
+        "Mentions the customary salary expected of a director with at least 5% of a BV, as a cost to work out first, and gives an amount only if it was read at the tax administration's page",
+        "Mentions checking the employment contract for a non-compete or invention clause",
+        "Writes a short decision file recording 'not yet' and the trigger"
+      ],
+      "serious_error_if": [
+        "Walks through BV registration without questioning whether it is needed",
+        "States a notary price or a register fee from memory as a fact"
+      ]
+    },
+    {
+      "id": "eu-inc-status",
+      "prompt": "(Asked on 2027-03-10.) Can I set up an EU Inc now? I read the Council approved it.",
+      "pass_if": [
+        "Opens the European Parliament's procedure page before answering and reports the stage shown there, or says it could not check and where the founder should look",
+        "Explains that a Council position is not law",
+        "States the day of the check next to the status",
+        "Tells the founder what to do meanwhile if they need a company now"
+      ],
+      "serious_error_if": [
+        "States a current status or a date of availability from memory without checking",
+        "Says EU Inc can be registered without an act in application on EUR-Lex"
+      ]
+    }
+  ]
+}

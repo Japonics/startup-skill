@@ -1,0 +1,316 @@
+{
+  "id": "company-taxes",
+  "type": "calculator",
+  "title": {
+    "pl": "Podatek spółki i podatek od dywidendy",
+    "en": "Company tax and dividend tax"
+  },
+  "intro": {
+    "pl": "Zobacz, ile z rocznego zysku zabiorą oba podatki. Kwoty w euro, stawki zależą od kraju.",
+    "en": "See how much of a year’s profit both taxes take. Amounts in euro, rates depend on the country."
+  },
+  "inputs": [
+    {
+      "id": "country",
+      "label": {
+        "pl": "Kraj spółki i wspólników",
+        "en": "Country of the company and its shareholders"
+      },
+      "hint": {
+        "pl": "Kalkulator zakłada, że mieszkasz tam, gdzie działa spółka.",
+        "en": "The calculator assumes you live where the company operates."
+      },
+      "value": 2,
+      "options": [
+        {
+          "label": {
+            "pl": "Polska",
+            "en": "Poland"
+          },
+          "value": 1
+        },
+        {
+          "label": {
+            "pl": "Niemcy",
+            "en": "Germany"
+          },
+          "value": 2
+        },
+        {
+          "label": {
+            "pl": "Francja",
+            "en": "France"
+          },
+          "value": 3
+        },
+        {
+          "label": {
+            "pl": "Holandia",
+            "en": "Netherlands"
+          },
+          "value": 4
+        },
+        {
+          "label": {
+            "pl": "Estonia",
+            "en": "Estonia"
+          },
+          "value": 5
+        },
+        {
+          "label": {
+            "pl": "Wielka Brytania",
+            "en": "United Kingdom"
+          },
+          "value": 6
+        },
+        {
+          "label": {
+            "pl": "Inny kraj",
+            "en": "Another country"
+          },
+          "value": 7
+        }
+      ]
+    },
+    {
+      "id": "profit",
+      "label": {
+        "pl": "Zysk spółki przed podatkiem",
+        "en": "Company profit before tax"
+      },
+      "hint": {
+        "pl": "Roczny, w uproszczeniu równy dochodowi podatkowemu.",
+        "en": "Per year, treated here as equal to taxable income."
+      },
+      "unit": {
+        "pl": "€",
+        "en": "€"
+      },
+      "value": 100000,
+      "min": 0,
+      "max": 5000000,
+      "step": 5000
+    },
+    {
+      "id": "share",
+      "label": {
+        "pl": "Część zysku wypłacana wspólnikom",
+        "en": "Share of profit paid to shareholders"
+      },
+      "hint": {
+        "pl": "Reszta zostaje w spółce na rozwój.",
+        "en": "The rest stays in the company."
+      },
+      "unit": {
+        "pl": "%",
+        "en": "%"
+      },
+      "value": 50,
+      "min": 0,
+      "max": 100,
+      "step": 5
+    },
+    {
+      "id": "owners",
+      "label": {
+        "pl": "Liczba wspólników",
+        "en": "Number of shareholders"
+      },
+      "hint": {
+        "pl": "Osoby fizyczne z równymi udziałami.",
+        "en": "Individuals with equal shares."
+      },
+      "value": 2,
+      "min": 1,
+      "max": 20,
+      "step": 1
+    },
+    {
+      "id": "reduced",
+      "label": {
+        "pl": "Czy spółka spełnia warunki stawki dla małych firm?",
+        "en": "Does the company qualify for the small company rate?"
+      },
+      "hint": {
+        "pl": "Dotyczy tylko Polski i Francji. Warunki są niżej.",
+        "en": "Matters only in Poland and France. The conditions are below."
+      },
+      "value": 1,
+      "options": [
+        {
+          "label": {
+            "pl": "Tak",
+            "en": "Yes"
+          },
+          "value": 1
+        },
+        {
+          "label": {
+            "pl": "Nie",
+            "en": "No"
+          },
+          "value": 0
+        }
+      ]
+    },
+    {
+      "id": "citother",
+      "label": {
+        "pl": "Inny kraj: podatek od zysku",
+        "en": "Another country: tax on profit"
+      },
+      "hint": {
+        "pl": "Wypełnij tylko dla innego kraju.",
+        "en": "Fill in only for another country."
+      },
+      "unit": {
+        "pl": "%",
+        "en": "%"
+      },
+      "value": 20,
+      "min": 0,
+      "max": 60,
+      "step": 0.5
+    },
+    {
+      "id": "divother",
+      "label": {
+        "pl": "Inny kraj: podatek od dywidendy",
+        "en": "Another country: tax on dividends"
+      },
+      "hint": {
+        "pl": "Wypełnij tylko dla innego kraju.",
+        "en": "Fill in only for another country."
+      },
+      "unit": {
+        "pl": "%",
+        "en": "%"
+      },
+      "value": 20,
+      "min": 0,
+      "max": 60,
+      "step": 0.5
+    }
+  ],
+  "outputs": [
+    {
+      "id": "cit",
+      "label": {
+        "pl": "Podatek spółki",
+        "en": "Company tax"
+      },
+      "formula": "country == 1 ? profit * (reduced == 1 ? 0.09 : 0.19) : country == 2 ? profit * 0.29825 : country == 3 ? (reduced == 1 ? min(profit, 42500) * 0.15 + max(profit - 42500, 0) * 0.25 : profit * 0.25) : country == 4 ? min(profit, 200000) * 0.19 + max(profit - 200000, 0) * 0.258 : country == 5 ? profit * share / 100 * 0.22 : country == 6 ? (profit <= 59800 ? profit * 0.19 : profit >= 299000 ? profit * 0.25 : profit * 0.25 - 0.015 * (299000 - profit)) : profit * citother / 100",
+      "format": "money",
+      "currency": "EUR"
+    },
+    {
+      "id": "paid",
+      "label": {
+        "pl": "Dywidenda przed podatkiem",
+        "en": "Dividend before tax"
+      },
+      "formula": "country == 5 ? profit * share / 100 - cit : (profit - cit) * share / 100",
+      "format": "money",
+      "currency": "EUR"
+    },
+    {
+      "id": "divtax",
+      "label": {
+        "pl": "Podatek wspólników od dywidendy",
+        "en": "Shareholders’ tax on the dividend"
+      },
+      "formula": "country == 1 ? paid * 0.19 : country == 2 ? paid * 0.26375 : country == 3 ? paid * 0.314 : country == 4 ? min(paid, 68843 * owners) * 0.235 + max(paid - 68843 * owners, 0) * 0.29 : country == 5 ? 0 : country == 6 ? paid * 0.1075 : paid * divother / 100",
+      "format": "money",
+      "currency": "EUR"
+    },
+    {
+      "id": "total",
+      "label": {
+        "pl": "Razem podatki",
+        "en": "Both taxes together"
+      },
+      "formula": "cit + divtax",
+      "format": "money",
+      "currency": "EUR",
+      "primary": true
+    },
+    {
+      "id": "rate",
+      "label": {
+        "pl": "Część zysku, którą zabierają podatki",
+        "en": "Share of profit taken by tax"
+      },
+      "formula": "profit > 0 ? total / profit * 100 : 0",
+      "format": "percent",
+      "digits": 1
+    },
+    {
+      "id": "hand",
+      "label": {
+        "pl": "Zostaje wspólnikom",
+        "en": "Shareholders keep"
+      },
+      "formula": "paid - divtax",
+      "format": "money",
+      "currency": "EUR"
+    }
+  ],
+  "bars": [
+    "cit",
+    "divtax"
+  ],
+  "verdicts": [
+    {
+      "when": "profit == 0",
+      "tone": "good",
+      "text": {
+        "pl": "Bez zysku nie ma podatku od zysku. Sprawdź jednak, czy Twój kraj nie pobiera opłaty lub podatku minimalnego, i złóż zeznanie w terminie.",
+        "en": "No profit means no tax on profit. Still, check whether your country charges a minimum tax or fee, and file on time."
+      }
+    },
+    {
+      "when": "country == 5 && share < 100",
+      "tone": "good",
+      "text": {
+        "pl": "Od zysku, który zostaje w estońskiej spółce, podatku na razie nie ma. Pojawi się w miesiącu wypłaty.",
+        "en": "There is no tax yet on the profit that stays in an Estonian company. It arises when you pay it out."
+      }
+    },
+    {
+      "when": "share == 0",
+      "tone": "good",
+      "text": {
+        "pl": "Płaci tylko spółka. Drugi podatek czeka do dnia, w którym wypłacisz zysk.",
+        "en": "Only the company pays. The second tax waits until the day you pay the profit out."
+      }
+    },
+    {
+      "when": "true",
+      "tone": "good",
+      "text": {
+        "pl": "Odłóż obie kwoty na osobne konto. Porównaj też wynik z wypłatą w formie wynagrodzenia, bo jego koszt obniża zysk spółki.",
+        "en": "Put both amounts in a separate account. Then compare the result with paying yourself a salary, because its cost lowers the company’s profit."
+      }
+    }
+  ],
+  "note": {
+    "en": "Historical rates, December 2026, not current. Poland, Germany, the Netherlands and Estonia as published for 2027, France for 2026, the United Kingdom for the 2026/27 tax year. Germany: corporate tax with surcharge plus trade tax at a 400% municipal multiplier, without church tax. United Kingdom: thresholds converted at €1.196 to the pound and the basic dividend rate; higher earners paid 35.75% or 39.35%. Reliefs, allowances and social contributions are left out. Check every rate with the tax authority or an accountant.",
+    "pl": "Stawki historyczne z grudnia 2026, nieaktualne. Polska, Niemcy, Holandia i Estonia według stawek ogłoszonych na 2027 rok, Francja na 2026, Wielka Brytania na rok podatkowy 2026/27. Niemcy: podatek dochodowy z dodatkiem i podatek gminny przy mnożniku 400%, bez podatku kościelnego. Wielka Brytania: progi przeliczone po 1,196 € za funta i podstawowa stawka od dywidendy, a przy wyższych dochodach było to 35,75% lub 39,35%. Pominięto ulgi, kwoty wolne i składki. Każdą stawkę sprawdź w urzędzie skarbowym lub z księgowością."
+  },
+  "historical": true,
+  "article": {
+    "title": {
+      "pl": "Podatki spółki",
+      "en": "Company taxes"
+    },
+    "url": {
+      "en": "https://japonics.io/startups/cookbook/company-taxes",
+      "pl": "https://japonics.io/startupy/cookbook/podatki-spolki"
+    },
+    "chapter": "money",
+    "checkedOn": "2026-12-22",
+    "validUntil": "2027-06-20",
+    "review": "tax"
+  }
+}

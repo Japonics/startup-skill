@@ -1,0 +1,144 @@
+{
+  "id": "documents-your-site-needs",
+  "type": "checklist",
+  "title": {
+    "pl": "Dokumenty przed startem",
+    "en": "Documents before launch"
+  },
+  "intro": {
+    "pl": "Pomiń grupy, które Cię nie dotyczą.",
+    "en": "Skip the groups that do not apply to you."
+  },
+  "groups": [
+    {
+      "title": {
+        "pl": "Każda strona firmy",
+        "en": "Every company site"
+      },
+      "items": [
+        {
+          "text": {
+            "pl": "W stopce są pełna nazwa, adres i e-mail firmy",
+            "en": "The footer has the company's full name, address and email"
+          },
+          "hint": {
+            "pl": "Ten sam zestaw danych co w rejestrze.",
+            "en": "The same details as in the register."
+          }
+        },
+        {
+          "text": {
+            "pl": "Spółka podaje rejestr, numer, formę prawną i siedzibę",
+            "en": "A company states its register, number, legal form and registered office"
+          },
+          "hint": {
+            "pl": "Tego wymaga prawo unijne od spółek kapitałowych. Kraj może dodać kolejne dane, zobacz zakładki niżej.",
+            "en": "EU law requires this of limited companies. A country may add more, see the tabs below."
+          }
+        },
+        {
+          "text": {
+            "pl": "Przy każdym formularzu jest link do informacji o prywatności",
+            "en": "Every form links to the privacy notice"
+          }
+        },
+        {
+          "text": {
+            "pl": "Wiesz, co strona zapisuje w przeglądarce, i masz na to zgodę, jeśli jest potrzebna",
+            "en": "You know what the site stores in the browser and have consent where it is needed"
+          }
+        }
+      ]
+    },
+    {
+      "title": {
+        "pl": "Usługa online, konto lub aplikacja",
+        "en": "Online service, account or app"
+      },
+      "items": [
+        {
+          "text": {
+            "pl": "Regulamin opisuje usługę, wymagania techniczne, zawarcie i zakończenie umowy oraz reklamacje",
+            "en": "The terms cover the service, technical requirements, starting and ending the contract, and complaints"
+          }
+        },
+        {
+          "text": {
+            "pl": "Regulamin można przeczytać i zapisać przed założeniem konta",
+            "en": "The terms can be read and saved before signing up"
+          }
+        },
+        {
+          "text": {
+            "pl": "Zapisujesz, którą wersję regulaminu ktoś zaakceptował i kiedy",
+            "en": "You record which version of the terms someone accepted and when"
+          }
+        }
+      ]
+    },
+    {
+      "title": {
+        "pl": "Sprzedaż osobom prywatnym",
+        "en": "Selling to consumers"
+      },
+      "items": [
+        {
+          "text": {
+            "pl": "Przed zakupem widać pełną cenę, dane firmy i sposób reklamacji",
+            "en": "The full price, company details and complaint route are visible before purchase"
+          }
+        },
+        {
+          "text": {
+            "pl": "Jest pouczenie o odstąpieniu i wzór formularza",
+            "en": "There is a withdrawal notice and the model form"
+          },
+          "hint": {
+            "pl": "Oba wzory są w załączniku do dyrektywy o prawach konsumentów i w ustawie Twojego kraju.",
+            "en": "Both models are annexed to the Consumer Rights Directive and to your country's law."
+          }
+        },
+        {
+          "text": {
+            "pl": "Przycisk zamówienia mówi wprost o obowiązku zapłaty",
+            "en": "The order button says plainly that the order means paying"
+          }
+        }
+      ]
+    },
+    {
+      "title": {
+        "pl": "Treści dodawane przez użytkowników",
+        "en": "Content added by users"
+      },
+      "items": [
+        {
+          "text": {
+            "pl": "Każdy może zgłosić nielegalną treść formularzem lub mailem",
+            "en": "Anyone can report illegal content by form or email"
+          }
+        },
+        {
+          "text": {
+            "pl": "Regulamin mówi, co usuwasz i kto o tym decyduje",
+            "en": "The terms say what you remove and who decides"
+          }
+        }
+      ]
+    }
+  ],
+  "article": {
+    "title": {
+      "pl": "Dokumenty na stronie",
+      "en": "Documents your site needs"
+    },
+    "url": {
+      "en": "https://japonics.io/startups/cookbook/documents-your-site-needs",
+      "pl": "https://japonics.io/startupy/cookbook/dokumenty-na-stronie"
+    },
+    "chapter": "product-law",
+    "checkedOn": "2026-12-22",
+    "validUntil": "2027-06-20",
+    "review": "lawyer"
+  }
+}

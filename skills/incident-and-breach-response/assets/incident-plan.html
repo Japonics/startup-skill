@@ -1,0 +1,66 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="review" content="lawyer">
+<title>Incident plan</title>
+</head>
+<body>
+<h1>Incident plan: {{company|company name}}</h1>
+<p class="meta">Version of {{version|date}}. Next check: {{next_check|date, at most six months ahead}}. Copies: {{copies|where, one outside our systems}}.</p>
+<aside class="note">Keep it at two or three pages. If a line is not needed at two in the morning, leave it out. The lawyer checks it once: roles as controller and processor, authority, other regimes, texts.</aside>
+
+<h2>When this plan starts</h2>
+<p>As soon as one of these is suspected: {{triggers|personal data seen, changed or lost; a stranger has access; product down longer than promised; money sent to a wrong account}}. Whoever notices it calls the person who decides, at any hour. Nobody is in trouble for calling.</p>
+
+<h2>Who</h2>
+<table>
+<thead><tr><th>Role</th><th>Name</th><th>Phone</th><th>Stand-in</th></tr></thead>
+<tbody><tr data-each="roles"><td>{{.role|decides, contains, writes}}</td><td>{{.name|name}}</td><td>{{.phone|phone}}</td><td>{{.standin|name, phone}}</td></tr></tbody>
+</table>
+<p>Second channel when mail and chat may be read by others: {{safe_channel|which}}. {{off_authority|who}} may switch off the product or a feature without asking. How: {{off_switch|steps}}.</p>
+
+<h2>What we do</h2>
+<ol>
+<li>First hour: the card "First hour". Stop it, save evidence, start the log, call.</li>
+<li>Write the time of awareness into the log and calculate the deadlines.</li>
+<li>Establish data, people, period, state. Sources: {{log_sources|which logs, where, kept for how long}}.</li>
+<li>Decide on the notices. {{decides_notice|name}} decides after hearing the lawyer, writes the reasons down and signs.</li>
+<li>Tell: customers, authority, people, others. One fact sheet for all texts.</li>
+<li>Restore from a clean state. Backups: {{backups|where, who, last test}}.</li>
+<li>Register entry, review within two weeks, at most five actions with owner and date.</li>
+</ol>
+
+<h2>Whom we tell</h2>
+<table>
+<thead><tr><th>Who</th><th>When</th><th>How, contact</th></tr></thead>
+<tbody>
+<tr><td>Business customers, for their data</td><td>without undue delay (GDPR Art. 33(2)); shortest contract: {{contract_shortest|hours, from when, which customer}}</td><td>{{contract_list|where the list of contacts and hours is}}</td></tr>
+<tr><td>{{authority.name|data protection authority}}</td><td>without undue delay, at the latest 72 hours after being aware, unless a risk to people is unlikely (Art. 33(1))</td><td>{{authority.form|form, sign-in tested on date}}</td></tr>
+<tr><td>People affected</td><td>without undue delay when a high risk is likely (Art. 34)</td><td>{{people_channel|channel and backup channel}}</td></tr>
+<tr data-each="others"><td>{{.who|insurer, CSIRT, police, bank, platform, other regime}}</td><td>{{.when|when}}</td><td>{{.how|contact}}</td></tr>
+</tbody>
+</table>
+
+<h2>Which rules apply to us</h2>
+<table>
+<thead><tr><th>Rule</th><th>Applies</th><th>Why, checked by whom and when</th></tr></thead>
+<tbody>
+<tr data-each="regimes"><td>{{.rule|NIS2, Cyber Resilience Act, DORA customers, telecom, UK GDPR}}</td><td>{{.applies|yes, no, open}}</td><td>{{.why|reason}}</td></tr>
+</tbody>
+</table>
+
+<h2>Help</h2>
+<table>
+<thead><tr><th>Who</th><th>Contact</th><th>Agreed</th></tr></thead>
+<tbody><tr data-each="help"><td>{{.who|lawyer, forensic firm, host, database, mail, repository}}</td><td>{{.contact|phone, email, contract number}}</td><td>{{.agreed|availability, budget}}</td></tr></tbody>
+</table>
+
+<h2>What we decided in advance</h2>
+<ul>
+<li>Up to {{budget|amount}} for lawyer and specialists needs no further vote.</li>
+<li>Ransom: {{ransom_rule|for example: we do not pay. Any exception only after lawyer, insurer and police were heard}}</li>
+<li>Exercise: {{exercise|dates}}. Last result: {{exercise_result|one sentence}}</li>
+</ul>
+</body>
+</html>

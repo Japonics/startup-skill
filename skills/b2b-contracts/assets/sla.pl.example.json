@@ -1,0 +1,82 @@
+{
+  "_status": {
+    "reviewed_by": null,
+    "reviewed_on": null
+  },
+  "_note": "Zmyślone firmy i liczby. Pokazuje kompletny plik danych, nie jest rekomendacją. Daty bez \"r.\", bo dodaje je wzór.",
+  "promise": "binding",
+  "oncall": false,
+  "sla_version": "2027-01",
+  "service_name": "Zmianownik Grafik",
+  "agreement_name": "Umowa abonamentowa (SaaS)",
+  "agreement_date": "1 lutego 2027",
+  "ours": {
+    "short": "Zmianownik",
+    "name": "Zmianownik sp. z o.o.",
+    "register": "KRS 0000000000",
+    "address": "ul. Przykładowa 1, 00-000 Warszawa",
+    "email": "umowy@zmianownik.example",
+    "signatory": "Anna Przykładowa, prezeska zarządu"
+  },
+  "theirs": {
+    "short": "Bigco",
+    "name": "Bigco GmbH & Co. KG",
+    "register": "HRB 000, Berlin",
+    "address": "Musterweg 2, 10000 Berlin",
+    "email": "zakupy@bigco.example",
+    "signatory": "Bo Example, dyrektor zarządzający"
+  },
+  "availability": "99,5",
+  "available_means": "użytkownicy mogą się zalogować, otworzyć i zapisać grafik",
+  "measured_by": "zewnętrzna usługa monitoringu, która co minutę sprawdza te funkcje z dwóch miejsc",
+  "outage_starts": "dwa kolejne sprawdzenia się nie udadzą albo Klient ją zgłosi, zależnie od tego, co nastąpi wcześniej",
+  "status_url": "https://status.zmianownik.example",
+  "keep_months": 24,
+  "maintenance_notice": "2 dni robocze",
+  "maintenance_window": "niedziela, od 6:00 do 10:00 czasu warszawskiego",
+  "maintenance_hours": 4,
+  "support_channel": "pomoc@zmianownik.example",
+  "support_hours": "od 9:00 do 17:00 czasu warszawskiego, od poniedziałku do piątku",
+  "support_country": "Polska",
+  "claim_days": 30,
+  "exit_below": "99,0",
+  "exit_months": 3,
+  "exit_notice_days": 30,
+  "severities": [
+    {
+      "level": "1",
+      "meaning": "nikt nie może korzystać z Usługi",
+      "response": "1 godzina",
+      "update": "co 2 godziny",
+      "goal": "8 godzin"
+    },
+    {
+      "level": "2",
+      "meaning": "nie działa ważna funkcja i nie ma obejścia",
+      "response": "4 godziny",
+      "update": "co 1 dzień",
+      "goal": "3 dni"
+    },
+    {
+      "level": "3",
+      "meaning": "wszystko inne oraz pytania",
+      "response": "1 dzień",
+      "update": "gdy są nowe informacje",
+      "goal": "jedno z kolejnych wydań"
+    }
+  ],
+  "credits": [
+    {
+      "below": "99,5",
+      "credit": "5"
+    },
+    {
+      "below": "99,0",
+      "credit": "10"
+    },
+    {
+      "below": "95,0",
+      "credit": "25"
+    }
+  ]
+}

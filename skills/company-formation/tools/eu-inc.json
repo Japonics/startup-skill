@@ -1,0 +1,177 @@
+{
+  "id": "eu-inc",
+  "type": "decision",
+  "title": {
+    "pl": "Czekać na EU Inc czy zakładać teraz",
+    "en": "Wait for EU Inc or register now"
+  },
+  "questions": [
+    {
+      "id": "need",
+      "text": {
+        "pl": "Czy w ciągu roku będziesz podpisywać umowy, brać pieniądze lub zatrudniać?",
+        "en": "Will you sign contracts, take money or hire within a year?"
+      },
+      "answers": [
+        {
+          "text": {
+            "pl": "Tak",
+            "en": "Yes"
+          },
+          "next": "investor"
+        },
+        {
+          "text": {
+            "pl": "Nie, jeszcze sprawdzam pomysł",
+            "en": "No, I am still testing the idea"
+          },
+          "next": "test"
+        }
+      ]
+    },
+    {
+      "id": "investor",
+      "text": {
+        "pl": "Czy inwestor lub akcelerator wskazał kraj spółki?",
+        "en": "Has an investor or accelerator named a country for the company?"
+      },
+      "answers": [
+        {
+          "text": {
+            "pl": "Tak, inny niż mój",
+            "en": "Yes, one other than mine"
+          },
+          "next": "abroad"
+        },
+        {
+          "text": {
+            "pl": "Nie",
+            "en": "No"
+          },
+          "next": "team"
+        }
+      ]
+    },
+    {
+      "id": "team",
+      "text": {
+        "pl": "Dlaczego interesuje Cię EU Inc?",
+        "en": "Why are you interested in EU Inc?"
+      },
+      "answers": [
+        {
+          "text": {
+            "pl": "Mam klientów w kilku krajach Unii",
+            "en": "I have customers in several EU countries"
+          },
+          "next": "sell"
+        },
+        {
+          "text": {
+            "pl": "Chcę prostego startu i tanich formalności",
+            "en": "I want a simple start and cheap paperwork"
+          },
+          "next": "national"
+        },
+        {
+          "text": {
+            "pl": "Chcę dać zespołowi opcje",
+            "en": "I want to give the team options"
+          },
+          "next": "options"
+        }
+      ]
+    }
+  ],
+  "results": [
+    {
+      "id": "test",
+      "title": {
+        "pl": "Nie potrzebujesz jeszcze żadnej spółki",
+        "en": "You do not need any company yet"
+      },
+      "body": {
+        "pl": "Rozmawiaj z klientami i sprzedawaj w małej skali. Do decyzji o formie wróć, gdy pojawią się pierwsze umowy.",
+        "en": "Talk to customers and sell on a small scale. Come back to the legal form when the first contracts appear."
+      },
+      "articles": [
+        "customer-conversations",
+        "legal-form"
+      ]
+    },
+    {
+      "id": "abroad",
+      "title": {
+        "pl": "Najpierw warunki inwestora",
+        "en": "The investor's terms first"
+      },
+      "body": {
+        "pl": "EU Inc nie spełni dziś takiego wymogu, bo nie istnieje. Poproś o warunek na piśmie i policz skutki podatkowe w kraju, w którym mieszkasz.",
+        "en": "EU Inc cannot meet such a requirement today, because it does not exist. Get the condition in writing and work out the tax effects in the country where you live."
+      },
+      "articles": [
+        "delaware-flip",
+        "y-combinator-from-europe"
+      ]
+    },
+    {
+      "id": "sell",
+      "title": {
+        "pl": "Krajowa spółka wystarczy do sprzedaży w Unii",
+        "en": "A national company can sell across the EU"
+      },
+      "body": {
+        "pl": "Klientów w innych krajach obsłużysz bez spółki w każdym z nich. Zajmij się VAT i umową dla klientów z zagranicy.",
+        "en": "You can serve customers in other countries without a company in each. Look into VAT and a contract for foreign customers."
+      },
+      "articles": [
+        "vat-and-oss",
+        "second-market"
+      ]
+    },
+    {
+      "id": "national",
+      "title": {
+        "pl": "Zakładaj teraz",
+        "en": "Register now"
+      },
+      "body": {
+        "pl": "W krajach Unii spółkę z ograniczoną odpowiedzialnością można co do zasady założyć przez internet. Czekanie na nową formę kosztuje więcej niż ewentualna zmiana w przyszłości.",
+        "en": "In EU countries a limited company can as a rule be formed online. Waiting for a new form costs more than a possible change later."
+      },
+      "articles": [
+        "legal-form",
+        "first-30-days-of-a-company"
+      ]
+    },
+    {
+      "id": "options",
+      "title": {
+        "pl": "Sprawdź rozwiązania w swoim kraju",
+        "en": "Look at the options in your country"
+      },
+      "body": {
+        "pl": "Wiele krajów ma już własne zasady dla opcji i udziałów pracowniczych, zwykle pod warunkami. Zacznij od nich, zamiast czekać na Unię.",
+        "en": "Many countries already have their own rules for employee options and shares, usually with conditions. Start there while the EU negotiates."
+      },
+      "articles": [
+        "stock-options",
+        "legal-form"
+      ]
+    }
+  ],
+  "article": {
+    "title": {
+      "pl": "EU Inc: aktualny stan",
+      "en": "EU Inc: where it stands"
+    },
+    "url": {
+      "en": "https://japonics.io/startups/cookbook/eu-inc",
+      "pl": "https://japonics.io/startupy/cookbook/eu-inc"
+    },
+    "chapter": "company",
+    "checkedOn": "2026-12-22",
+    "validUntil": "2027-01-31",
+    "review": "lawyer"
+  }
+}

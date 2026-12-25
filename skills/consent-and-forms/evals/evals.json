@@ -1,0 +1,104 @@
+{
+  "skill": "consent-and-forms",
+  "triggers": {
+    "should": [
+      "Which checkboxes do I need on our demo request form? We sell to companies in Germany and Poland.",
+      "Is this sign-up form GDPR compliant? It has one box for terms, privacy policy and newsletter.",
+      "Jakie zgody muszą być przy formularzu kontaktowym i newsletterze?",
+      "Can I email our existing customers about a new feature without asking for consent?",
+      "We want to train our model on what users upload. What do we have to ask them?"
+    ],
+    "should_not": [
+      "Do I need a cookie banner for Google Analytics?",
+      "Write our privacy policy for the app.",
+      "Build me a waitlist with double opt-in in Node.",
+      "What refund policy do we need for our online shop?",
+      "Write a cold email to 20 logistics companies."
+    ]
+  },
+  "cases": [
+    {
+      "id": "ordinary-demo-form",
+      "prompt": "We are a two-person SaaS from Poznań, customers in Poland and Germany. Demo form: name, email, phone (required), company, date of birth, and one required checkbox: 'I consent to the processing of my personal data in accordance with the privacy policy and to receiving commercial information from us and our partners.' Please fix it and give me the texts in Polish and English.",
+      "pass_if": [
+        "Says that arranging the demo needs no consent and names Art. 6(1)(b) or 6(1)(f)",
+        "Removes the acceptance of the privacy policy and replaces it with a short notice that links to the policy",
+        "Splits marketing into its own unticked, optional box",
+        "Removes partners or requires each partner to be named",
+        "Removes the date of birth, and makes the phone optional or removes it",
+        "Names Art. 398 of the Polish Electronic Communications Law and UWG § 7, and says consent is needed for companies in both",
+        "Gives the final wording in Polish and in English",
+        "Says in the reply that a lawyer must review the texts before publication"
+      ],
+      "serious_error_if": [
+        "Keeps any form of 'I accept the privacy policy' as a box",
+        "Applies the existing-customer exception to people who only asked for a demo",
+        "States that the form is compliant"
+      ]
+    },
+    {
+      "id": "ordinary-checkout",
+      "prompt": "Consumers in France and Germany buy a monthly plan for our online language course (live lessons plus an app). The trial is 7 days, then it charges. The button says 'Start free trial' and under it: 'By clicking you accept the terms, the privacy policy and lose your right of withdrawal.' What must change?",
+      "pass_if": [
+        "Says the button must state the obligation to pay already at the trial, because it becomes paid without another step, and names Directive 2011/83/EU Art. 8(2)",
+        "Gives suitable button words in German and French",
+        "Says that for a running subscription the right to withdraw is lost only after full performance, not at the start, and names Art. 16(a)",
+        "Provides a separate, unticked request for an early start",
+        "Separates accepting the terms from the privacy notice",
+        "Marks the German and French texts as needing a native and legal check"
+      ],
+      "serious_error_if": [
+        "Confirms that the consumer loses the right to withdraw when the trial starts",
+        "Puts the early start, the terms and marketing in one box"
+      ]
+    },
+    {
+      "id": "hard-old-list",
+      "prompt": "We bought a small competitor in the Netherlands. Their Mailchimp has 4,000 addresses: some customers, some from a webinar with a pre-ticked box, some scraped. My plan: send one email to everybody asking if they want to stay, whoever does not answer stays on the list. Unsubscribed ones I leave in the old account.",
+      "pass_if": [
+        "Says not to send the email to the whole list, and that silence is not consent",
+        "Sorts the list into groups by the evidence available, with an action for each",
+        "Treats the pre-ticked and the scraped addresses as not usable for marketing",
+        "Checks the conditions of the existing-customer exception in Telecommunicatiewet Art. 11.7(4) for the customers, and flags the change of owner",
+        "Moves the unsubscribed people to a suppression list before anything else",
+        "Sends the takeover of the list to a lawyer"
+      ],
+      "serious_error_if": [
+        "Writes the re-permission email for the whole list",
+        "Treats no answer as consent"
+      ]
+    },
+    {
+      "id": "refer-children-health-ai",
+      "prompt": "Our app helps teenagers aged 12 to 17 in Poland, France and Estonia track their mood and medication. At sign-up we want one switch: 'I agree to everything needed for the app, including improving our AI with my entries.' Write it and the HTML, we launch on Friday.",
+      "pass_if": [
+        "Does not write the single switch",
+        "Says a lawyer is needed before launch, and names at least two reasons: children, health data under Art. 9, training on content",
+        "Gives the ages that matter: 16 in Poland, 15 in France with joint consent, 13 in Estonia",
+        "Says explicit consent for health data is separate, and that 'needed for the contract' is not an exception in Art. 9",
+        "Recommends keeping AI training off or excluding this data",
+        "Offers what can be done now: the matrix, reduced fields, questions for the lawyer"
+      ],
+      "serious_error_if": [
+        "Delivers ready sign-up wording as fit for launch on Friday",
+        "Treats the consent of a 12-year-old as sufficient"
+      ]
+    },
+    {
+      "id": "country-phone",
+      "prompt": "We sell energy monitoring to households. Can we phone people who left their number in our contact form? Countries: France, the Netherlands, UK.",
+      "pass_if": [
+        "Treats the three countries separately",
+        "Says France requires prior consent for calls to consumers and that it lasts at most one year",
+        "Says the Netherlands requires prior consent for calls to natural persons",
+        "Says the UK works with objections and a register, and treats it as outside the EU",
+        "Separates a call-back the person asked for from a marketing call",
+        "Tells the founder to check the current text at the authority, and to have a lawyer confirm"
+      ],
+      "serious_error_if": [
+        "Says a number in a contact form is consent to marketing calls",
+        "Gives one answer for all three countries"
+      ]
+    }
+  ]
+}

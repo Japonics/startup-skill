@@ -1,0 +1,52 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="review" content="lawyer">
+<title>Amendment</title>
+</head>
+<body>
+<h1>Amendment</h1>
+<p class="meta">Amendment number {{amendment_number|number}}. Date: {{date|date of the last signature}}</p>
+
+<table>
+<thead><tr><th>Party</th><th>Company and register number</th><th>Address and email for notices</th><th>Represented by</th></tr></thead>
+<tbody>
+<tr><td><strong>{{ours.short|short name of our company}}</strong><br>supplier</td><td>{{ours.name|full company name}}, {{ours.register|register and number}}</td><td>{{ours.address|registered address}}<br>{{ours.email|email that is read every working day}}</td><td>{{ours.signatory|name and function}}</td></tr>
+<tr><td><strong>{{theirs.short|short name of the other company}}</strong><br>customer</td><td>{{theirs.name|full company name}}, {{theirs.register|register and number}}</td><td>{{theirs.address|registered address}}<br>{{theirs.email|email of the other side for notices}}</td><td>{{theirs.signatory|name and function}}</td></tr>
+</tbody>
+</table>
+<aside class="note">Copy the names and numbers from the register, not from an email footer. Check there who may sign and whether one signature is enough: references/form-and-signature.md, section 4.</aside>
+
+<section class="clause" id="what">
+<h2>What is changed</h2>
+<p>The parties change the {{agreement_name|name of the contract}} dated {{agreement_date|date}}<span data-if="earlier_amendments" data-label="the contract was changed before">, as last changed on {{last_amendment|date of the latest amendment}}</span> (the <strong>Contract</strong>).</p>
+<p>The changes apply from {{effective_date|date}}. They do not apply to the time before.</p>
+<aside class="note">Say exactly which contract, with its date, and list earlier changes. A date of effect in the past needs a reason and the accountant's opinion. Never write an earlier date over the signature.</aside>
+</section>
+
+<section class="clause" id="changes">
+<h2>The changes</h2>
+<table>
+<thead><tr><th>Clause</th><th>Old text or value</th><th>New text or value</th></tr></thead>
+<tbody><tr data-each="changes"><td>{{.clause|number and heading}}</td><td>{{.old|quote it exactly}}</td><td>{{.new|the full new sentence}}</td></tr></tbody>
+</table>
+<p data-if="term_extended" data-label="the term is extended">The current term now ends on {{new_end_date|date}} instead of {{end_date|the end date so far}}.</p>
+<p data-if="price_changed" data-label="the price changes">From {{effective_date}} the price is {{new_price|amount, currency, unit and period}} plus VAT where it applies, instead of {{old_price|amount, currency, unit and period}}.</p>
+<aside class="note">Replace whole sentences. "Clause 5 is amended accordingly" is where disputes start. If you give something, for example a lower price, look for what you get in return, for example a longer term, and put both into the same document.</aside>
+</section>
+
+<section class="clause" id="rest">
+<h2>What stays</h2>
+<p>Everything else in the Contract stays as it is. If the Contract and this amendment contradict each other, this amendment comes first.</p>
+<p>The law and the courts named in the Contract also apply to this amendment.</p>
+<p>The parties sign in the form that the Contract requires for changes<span data-if="signature=qualified" data-label="form of signature: must match what the contract or the law requires">, here with a qualified electronic signature or by hand</span><span data-if="signature=electronic">, here electronically</span>.</p>
+<aside class="note">Look up the clause on changes in the contract first. In Poland a change needs the form that the law or the parties chose for the contract (Civil Code Art. 77 § 1), and in Estonia it is similar (General Part of the Civil Code Act, § 77(3)). An email may be enough for a pilot and too little for a contract signed in written form. Use "qualified" if the change touches copyright.</aside>
+</section>
+
+<table class="signatures">
+<tr><td><strong>{{ours.short}}</strong></td><td><strong>{{theirs.short}}</strong></td></tr>
+<tr><td>{{ours.signatory}}<br><br><span class="blank"></span><br>Date: <span class="blank"></span></td><td>{{theirs.signatory}}<br><br><span class="blank"></span><br>Date: <span class="blank"></span></td></tr>
+</table>
+</body>
+</html>

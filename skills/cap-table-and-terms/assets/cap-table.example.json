@@ -1,0 +1,28 @@
+{
+  "_comment": "MADE-UP EXAMPLE. Replace every value. Delete 'convertibles', 'round' or 'exit' if you do not need them.",
+  "currency": "EUR",
+  "holders": [
+    { "name": "Founder A", "class": "founder", "shares": 500000 },
+    { "name": "Founder B", "class": "founder", "shares": 400000 },
+    { "name": "Adviser (vesting, 12 of 24 months earned)", "class": "adviser", "shares": 10000 },
+    { "name": "Options granted to employees", "class": "options", "shares": 20000 },
+    { "name": "Option pool, unallocated", "class": "pool", "shares": 30000 }
+  ],
+  "convertibles": [
+    { "name": "Angel 1, SAFE-style agreement", "type": "safe_post", "amount": 100000, "cap": 2500000, "discount": 0 },
+    { "name": "Angel 2, convertible loan", "type": "loan_pre", "amount": 150000, "cap": 3000000, "discount": 20, "rate": 6, "months": 18 }
+  ],
+  "round": {
+    "investor": "Seed fund",
+    "pre_money": 4000000,
+    "new_money": 1000000,
+    "pool_post_pct": 10,
+    "pool_in_pre": true
+  },
+  "exit": {
+    "prices": [2000000, 5000000, 15000000],
+    "pref_multiple": 1,
+    "participating": false,
+    "convertibles_preferred": true
+  }
+}

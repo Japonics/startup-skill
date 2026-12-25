@@ -1,0 +1,139 @@
+{
+  "id": "accessibility",
+  "type": "scorecard",
+  "title": {
+    "pl": "Oceń swoją stronę",
+    "en": "Score your own site"
+  },
+  "intro": {
+    "pl": "Otwórz stronę na komputerze i odłóż mysz. Zaznaczaj tylko to, co udało się sprawdzić.",
+    "en": "Open your site on a computer and put the mouse away. Mark only what you have actually checked."
+  },
+  "statements": [
+    {
+      "text": {
+        "pl": "Klawiszem Tab dojdziesz do każdego linku, przycisku i pola",
+        "en": "The Tab key reaches every link, button and field"
+      }
+    },
+    {
+      "text": {
+        "pl": "Zawsze widać, który element jest teraz wybrany",
+        "en": "You can always see which element is selected"
+      },
+      "hint": {
+        "pl": "Projektanci często usuwają obramowanie. Przywróć je.",
+        "en": "Designers often remove the outline. Bring it back."
+      }
+    },
+    {
+      "text": {
+        "pl": "Tekst ma kontrast co najmniej 4,5:1",
+        "en": "Text has a contrast of at least 4.5:1"
+      },
+      "hint": {
+        "pl": "Jasnoszary na białym prawie zawsze odpada. Wpisz kolory w darmowy kalkulator kontrastu.",
+        "en": "Light grey on white almost always fails. Put the colours into a free contrast checker."
+      }
+    },
+    {
+      "text": {
+        "pl": "Każde pole formularza ma widoczną etykietę obok lub nad nim",
+        "en": "Every form field has a visible label next to or above it"
+      },
+      "hint": {
+        "pl": "Szary tekst w środku znika, gdy ktoś zacznie pisać.",
+        "en": "Grey text inside disappears once somebody starts typing."
+      }
+    },
+    {
+      "text": {
+        "pl": "Komunikat błędu mówi słowami, które pole poprawić i jak",
+        "en": "The error message says in words which field to fix and how"
+      }
+    },
+    {
+      "text": {
+        "pl": "Obrazy, które coś znaczą, mają opis, a ozdobne mają opis pusty",
+        "en": "Images that mean something have a description, decorative ones have an empty one"
+      }
+    },
+    {
+      "text": {
+        "pl": "Strona ma jeden nagłówek główny, a pozostałe tworzą spis treści",
+        "en": "The page has one main heading and the others form an outline"
+      }
+    },
+    {
+      "text": {
+        "pl": "Po powiększeniu do 200% nic nie znika i nie nachodzi na siebie",
+        "en": "At 200% zoom nothing disappears or overlaps"
+      }
+    },
+    {
+      "text": {
+        "pl": "Filmy mają napisy",
+        "en": "Videos have captions"
+      }
+    },
+    {
+      "text": {
+        "pl": "W kodzie strony ustawiony jest język",
+        "en": "The page's language is set in the code"
+      },
+      "hint": {
+        "pl": "Bez tego czytnik ekranu przeczyta francuski tekst z angielską wymową.",
+        "en": "Without it a screen reader may read French text with English pronunciation."
+      }
+    }
+  ],
+  "results": [
+    {
+      "min": 0,
+      "title": {
+        "pl": "Zacznij od formularza",
+        "en": "Start with the form"
+      },
+      "body": {
+        "pl": "Część osób nie może się dziś z Tobą skontaktować. Popraw najpierw etykiety, kontrast i obsługę klawiaturą na stronie z formularzem.",
+        "en": "Some people cannot contact you today. First fix labels, contrast and keyboard use on the page with the form."
+      }
+    },
+    {
+      "min": 50,
+      "title": {
+        "pl": "Podstawy są, zostały luki",
+        "en": "The basics are there, with gaps"
+      },
+      "body": {
+        "pl": "Wypisz brakujące punkty i zrób je w tym tygodniu. Większość to drobne zmiany w stylach.",
+        "en": "List the missing points and do them this week. Most are small changes to styles."
+      }
+    },
+    {
+      "min": 80,
+      "title": {
+        "pl": "Dobry stan",
+        "en": "In good shape"
+      },
+      "body": {
+        "pl": "Poproś teraz kogoś, kto na co dzień używa czytnika ekranu lub powiększenia, o przejście przez zakup albo kontakt.",
+        "en": "Now ask somebody who uses a screen reader or magnification every day to go through a purchase or an enquiry."
+      }
+    }
+  ],
+  "article": {
+    "title": {
+      "pl": "Dostępność strony",
+      "en": "Website accessibility"
+    },
+    "url": {
+      "en": "https://japonics.io/startups/cookbook/accessibility",
+      "pl": "https://japonics.io/startupy/cookbook/dostepnosc-strony"
+    },
+    "chapter": "website",
+    "checkedOn": "2026-12-22",
+    "validUntil": "2027-06-20",
+    "review": "lawyer"
+  }
+}

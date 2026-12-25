@@ -1,0 +1,248 @@
+{
+  "id": "cloud-credits",
+  "type": "decision",
+  "title": {
+    "pl": "O które kredyty wystąpić najpierw",
+    "en": "Which credits to apply for first"
+  },
+  "questions": [
+    {
+      "id": "kind",
+      "text": {
+        "pl": "Co sprzedaje Twoja firma?",
+        "en": "What does your company sell?"
+      },
+      "answers": [
+        {
+          "text": {
+            "pl": "Własny produkt cyfrowy",
+            "en": "Its own digital product"
+          },
+          "next": "site"
+        },
+        {
+          "text": {
+            "pl": "Usługi dla klientów: programowanie, doradztwo, agencja",
+            "en": "Client services: development, consulting, agency work"
+          },
+          "next": "none"
+        }
+      ]
+    },
+    {
+      "id": "site",
+      "text": {
+        "pl": "Czy masz działającą stronę i adres e-mail w tej samej domenie?",
+        "en": "Do you have a live website and an email address on the same domain?"
+      },
+      "answers": [
+        {
+          "text": {
+            "pl": "Tak",
+            "en": "Yes"
+          },
+          "next": "need"
+        },
+        {
+          "text": {
+            "pl": "Jeszcze nie",
+            "en": "Not yet"
+          },
+          "next": "prepare"
+        }
+      ]
+    },
+    {
+      "id": "need",
+      "text": {
+        "pl": "Co będzie kosztować najwięcej?",
+        "en": "What will cost the most?"
+      },
+      "answers": [
+        {
+          "text": {
+            "pl": "Serwery i baza danych aplikacji",
+            "en": "Servers and a database for the app"
+          },
+          "next": "cloud"
+        },
+        {
+          "text": {
+            "pl": "Szybka strona, pliki i lekkie funkcje blisko użytkownika",
+            "en": "A fast site, files and light functions close to the user"
+          },
+          "next": "cloudflare"
+        },
+        {
+          "text": {
+            "pl": "Własne modele AI na kartach graficznych",
+            "en": "Our own AI models on graphics cards"
+          },
+          "next": "nvidia"
+        },
+        {
+          "text": {
+            "pl": "Jeszcze nie wiem, dopiero testujemy",
+            "en": "I do not know yet, we are testing"
+          },
+          "next": "small"
+        }
+      ]
+    },
+    {
+      "id": "cloud",
+      "text": {
+        "pl": "Którą chmurę zna osoba, która będzie ją utrzymywać?",
+        "en": "Which cloud does the person who will run it know?"
+      },
+      "answers": [
+        {
+          "text": {
+            "pl": "AWS",
+            "en": "AWS"
+          },
+          "next": "aws"
+        },
+        {
+          "text": {
+            "pl": "Google Cloud",
+            "en": "Google Cloud"
+          },
+          "next": "google"
+        },
+        {
+          "text": {
+            "pl": "Azure",
+            "en": "Azure"
+          },
+          "next": "azure"
+        },
+        {
+          "text": {
+            "pl": "Żadnej",
+            "en": "None"
+          },
+          "next": "small"
+        }
+      ]
+    }
+  ],
+  "results": [
+    {
+      "id": "aws",
+      "title": {
+        "en": "AWS Activate",
+        "pl": "AWS Activate"
+      },
+      "body": {
+        "en": "There is a tier for self-funded companies. You need an account on a paid plan. Before you apply, read the size of the tier and when the credits expire.",
+        "pl": "Jest próg dla firm bez inwestora. Potrzebujesz konta na płatnym planie. Przed złożeniem wniosku sprawdź wielkość progu i termin ważności kredytów."
+      }
+    },
+    {
+      "id": "google",
+      "title": {
+        "en": "Google for Startups Cloud, the entry tier",
+        "pl": "Google for Startups Cloud, próg wejściowy"
+      },
+      "body": {
+        "en": "The entry tier is for young companies with a working MVP. Google also asks about plans to raise venture capital, so answer honestly. Read the age limit and the amount on the page.",
+        "pl": "Próg wejściowy jest dla młodych firm z działającym MVP. Google pyta też o plan pozyskania funduszu, więc odpowiedz szczerze. Limit wieku i kwotę sprawdź na stronie."
+      }
+    },
+    {
+      "id": "azure",
+      "title": {
+        "pl": "Microsoft for Startups",
+        "en": "Microsoft for Startups"
+      },
+      "body": {
+        "en": "You start with a small amount and get more after business verification. Each part has its own expiry date and the clock starts quickly, so apply just before you deploy.",
+        "pl": "Zaczynasz od małej kwoty, a po weryfikacji firmy dostajesz więcej. Każda część ma własny termin ważności, a zegar rusza szybko, więc złóż wniosek tuż przed wdrożeniem."
+      }
+    },
+    {
+      "id": "cloudflare",
+      "title": {
+        "pl": "Cloudflare for Startups",
+        "en": "Cloudflare for Startups"
+      },
+      "body": {
+        "en": "The lowest tier is open to companies without an investor. A startup can use the programme only once, so apply when you are ready to use the credits.",
+        "pl": "Najniższy próg jest otwarty dla firm bez inwestora. Z programu można skorzystać tylko raz, więc złóż wniosek, gdy naprawdę wykorzystasz kredyty."
+      },
+      "articles": [
+        "hosting"
+      ]
+    },
+    {
+      "id": "nvidia",
+      "title": {
+        "pl": "NVIDIA Inception",
+        "en": "NVIDIA Inception"
+      },
+      "body": {
+        "pl": "Program jest bezpłatny i nie wymaga finansowania. Daje szkolenia, zniżki i oferty partnerów. Kwoty kredytów zależą od oferty, więc nie wpisuj ich do budżetu.",
+        "en": "The programme is free and needs no funding. It gives training, discounts and partner offers. Credit amounts depend on the offer, so do not put them in the budget."
+      }
+    },
+    {
+      "id": "small",
+      "title": {
+        "pl": "Zacznij od małego rachunku",
+        "en": "Start with a small bill"
+      },
+      "body": {
+        "pl": "Na etapie testów wybierz prosty hosting i ustaw limit wydatków. O kredyty wystąp, gdy znasz miesięczny koszt, bo ich ważność liczy się od przyznania.",
+        "en": "While you test, choose simple hosting and set a spending alert. Apply for credits once you know the monthly cost, because their validity runs from the start."
+      },
+      "articles": [
+        "technology-costs",
+        "hosting"
+      ]
+    },
+    {
+      "id": "prepare",
+      "title": {
+        "pl": "Najpierw strona i poczta",
+        "en": "Website and email first"
+      },
+      "body": {
+        "pl": "Większość programów sprawdza stronę produktu i adres w tej samej domenie. Przygotuj je, a dopiero potem złóż wniosek.",
+        "en": "Most programmes check the product website and an address on the same domain. Set them up, then apply."
+      },
+      "articles": [
+        "website",
+        "email-on-your-domain"
+      ]
+    },
+    {
+      "id": "none",
+      "title": {
+        "pl": "Te programy raczej nie są dla Ciebie",
+        "en": "These programmes are probably not for you"
+      },
+      "body": {
+        "pl": "Google, Cloudflare i MongoDB wykluczają agencje i software house'y. Jeśli budujesz osobny produkt, złóż wniosek dopiero jako firma produktowa, z własną stroną.",
+        "en": "Google, Cloudflare and MongoDB exclude agencies and software houses. If you are building a separate product, apply only as a product company with its own website."
+      },
+      "articles": [
+        "technology-costs"
+      ]
+    }
+  ],
+  "article": {
+    "title": {
+      "pl": "Kredyty chmurowe bez inwestora",
+      "en": "Cloud credits without an investor"
+    },
+    "url": {
+      "en": "https://japonics.io/startups/cookbook/cloud-credits",
+      "pl": "https://japonics.io/startupy/cookbook/kredyty-chmurowe"
+    },
+    "chapter": "funding",
+    "checkedOn": "2026-12-22",
+    "validUntil": "2027-03-22",
+    "review": null
+  }
+}

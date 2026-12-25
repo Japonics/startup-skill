@@ -1,0 +1,46 @@
+{
+  "_status": {"reviewed_by": null, "reviewed_on": null},
+  "_note": "Zmyślona firma, osoby i zdarzenie. Pokazuje kompletny plik danych.",
+  "authority": "Prezes Urzędu Ochrony Danych Osobowych",
+  "prepared": "8 marca 2027 r., 11:40",
+  "kind": "initial",
+  "next_update": "19 marca 2027 r.",
+  "reference": "nie dotyczy",
+  "controller": {"name": "Przykładowa Wrzosownia sp. z o.o.", "register": "KRS 0000000000", "address": "ul. Przykładowa 1, 40-000 Katowice"},
+  "contact": {"name": "Anna Przykładowa, prezes zarządu", "email": "dane@wrzosownia.example", "phone": "+48 000 000 001"},
+  "processor_involved": false,
+  "processor": {"name": "brak", "service": "brak", "informed": "brak"},
+  "countries": "Polska, Czechy, Niemcy",
+  "times": {
+    "began": "3 marca 2027 r., około 9:10 (pierwsze nieznane połączenie w logach)",
+    "first_sign": "5 marca 2027 r., 15:05, wiadomość od użytkownika",
+    "aware": "5 marca 2027 r., 16:20",
+    "aware_reason": "logi pokazały pobranie tabeli użytkowników kluczem, którego nikt w firmie wtedy nie używał",
+    "ended": "5 marca 2027 r., 16:32, unieważnienie klucza"
+  },
+  "late": false,
+  "late_reasons": "nie dotyczy",
+  "description": "3 marca przez pomyłkę opublikowaliśmy w publicznym repozytorium kodu klucz dostępu do naszego magazynu plików. Nieznana osoba pobrała za jego pomocą jeden plik z danymi kont użytkowników. O kluczu w repozytorium napisał nam użytkownik. Unieważniliśmy klucz i sprawdziliśmy logi magazynu z całego okresu.",
+  "breach_kind": "poufność",
+  "cause": "Ustalona: klucz zapisany w publicznym repozytorium. Nie działała automatyczna kontrola wykrywająca klucze.",
+  "recipient": "nieznana osoba, dwa adresy sieciowe",
+  "groups": [
+    {"who": "zarejestrowani użytkownicy, osoby dorosłe", "people": "około 1150", "data": "imię i nazwisko, adres e-mail, skrót hasła, język, data rejestracji", "records": "około 1150"},
+    {"who": "byli użytkownicy", "people": "około 90", "data": "imię i nazwisko, adres e-mail", "records": "około 90"}
+  ],
+  "special_data": false,
+  "special_detail": "brak",
+  "protection": "Hasła były zapisane jako skróty z solą, utworzone aktualną metodą. Imiona, nazwiska i adresy e-mail w pliku nie były zaszyfrowane.",
+  "consequences": "Dane mogą posłużyć do wysyłania wiarygodnie wyglądających fałszywych wiadomości w naszym imieniu. Osoby, które używają słabego hasła także w innych serwisach, mogą stracić dostęp do tamtych kont. Oceniamy ryzyko dla nich jako wysokie, bo ktoś pobrał dane celowo i nie wiemy, kto to jest.",
+  "measures": [
+    {"what": "Unieważnienie klucza i wymiana wszystkich kluczy do magazynu plików", "why": "zatrzymanie", "when": "wykonano 5 marca 2027 r."},
+    {"what": "Zakończenie wszystkich sesji i wymuszenie nowego hasła", "why": "ograniczenie szkód", "when": "wykonano 6 marca 2027 r."},
+    {"what": "Automatyczna kontrola, która blokuje zapis kluczy w repozytorium", "why": "zapobieganie", "when": "planujemy do 15 marca 2027 r."}
+  ],
+  "people_told": "yes",
+  "people_when": "7 marca 2027 r.",
+  "people_how": "indywidualna wiadomość e-mail",
+  "people_reason": "nie dotyczy",
+  "other_reports": "Zawiadomienie o podejrzeniu popełnienia przestępstwa złożone na Policji 6 marca 2027 r. Zgłoszenie do CERT Polska.",
+  "open_points": "Czy ta sama osoba otworzyła inne pliki w magazynie. Pełnych logów od dostawcy spodziewamy się do 12 marca 2027 r."
+}

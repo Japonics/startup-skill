@@ -1,0 +1,220 @@
+{
+  "id": "cap-table",
+  "type": "calculator",
+  "title": {
+    "pl": "Ile zostanie Ci po rundach",
+    "en": "What you keep after the rounds"
+  },
+  "inputs": [
+    {
+      "id": "mine",
+      "label": {
+        "pl": "Twój udział dziś",
+        "en": "Your share today"
+      },
+      "unit": {
+        "pl": "%",
+        "en": "%"
+      },
+      "value": 50,
+      "min": 1,
+      "max": 100,
+      "step": 1
+    },
+    {
+      "id": "pre",
+      "label": {
+        "pl": "Wycena przed inwestycją (pre-money)",
+        "en": "Valuation before the investment (pre-money)"
+      },
+      "unit": {
+        "pl": "€",
+        "en": "€"
+      },
+      "value": 4000000,
+      "min": 500000,
+      "max": 50000000,
+      "step": 100000
+    },
+    {
+      "id": "inv",
+      "label": {
+        "pl": "Kwota inwestycji",
+        "en": "Amount invested"
+      },
+      "unit": {
+        "pl": "€",
+        "en": "€"
+      },
+      "value": 1000000,
+      "min": 0,
+      "max": 20000000,
+      "step": 50000
+    },
+    {
+      "id": "pool",
+      "label": {
+        "pl": "Nowa pula dla zespołu",
+        "en": "New option pool"
+      },
+      "hint": {
+        "pl": "Procent całej spółki po rundzie",
+        "en": "Per cent of the whole company after the round"
+      },
+      "unit": {
+        "pl": "%",
+        "en": "%"
+      },
+      "value": 10,
+      "min": 0,
+      "max": 20,
+      "step": 1
+    },
+    {
+      "id": "nextsold",
+      "label": {
+        "pl": "Druga runda: ile kupuje inwestor",
+        "en": "Second round: share sold"
+      },
+      "unit": {
+        "pl": "%",
+        "en": "%"
+      },
+      "value": 20,
+      "min": 0,
+      "max": 40,
+      "step": 1
+    },
+    {
+      "id": "nextpool",
+      "label": {
+        "pl": "Druga runda: powiększenie puli",
+        "en": "Second round: pool increase"
+      },
+      "hint": {
+        "pl": "O ile punktów procentowych spółki",
+        "en": "In percentage points of the company"
+      },
+      "unit": {
+        "pl": "%",
+        "en": "%"
+      },
+      "value": 5,
+      "min": 0,
+      "max": 15,
+      "step": 1
+    }
+  ],
+  "outputs": [
+    {
+      "id": "start",
+      "label": {
+        "pl": "Ty dziś",
+        "en": "You today"
+      },
+      "formula": "mine",
+      "format": "percent",
+      "digits": 1
+    },
+    {
+      "id": "post",
+      "label": {
+        "pl": "Wycena po inwestycji (post-money)",
+        "en": "Valuation after the investment (post-money)"
+      },
+      "formula": "pre + inv",
+      "format": "money",
+      "currency": "EUR"
+    },
+    {
+      "id": "investor",
+      "label": {
+        "pl": "Inwestor po pierwszej rundzie",
+        "en": "Investor after the first round"
+      },
+      "formula": "inv / post * 100",
+      "format": "percent",
+      "digits": 1
+    },
+    {
+      "id": "first",
+      "label": {
+        "pl": "Ty po pierwszej rundzie",
+        "en": "You after the first round"
+      },
+      "formula": "mine * max(0, 100 - investor - pool) / 100",
+      "format": "percent",
+      "digits": 1
+    },
+    {
+      "id": "second",
+      "label": {
+        "pl": "Ty po drugiej rundzie",
+        "en": "You after the second round"
+      },
+      "formula": "first * (100 - nextsold - nextpool) / 100",
+      "format": "percent",
+      "digits": 1,
+      "primary": true
+    },
+    {
+      "id": "real",
+      "label": {
+        "pl": "Wycena bez puli, czyli wartość dotychczasowych udziałów",
+        "en": "Valuation without the pool: what the existing shares are worth"
+      },
+      "formula": "max(0, pre - post * pool / 100)",
+      "format": "money",
+      "currency": "EUR"
+    }
+  ],
+  "bars": [
+    "start",
+    "first",
+    "second"
+  ],
+  "verdicts": [
+    {
+      "when": "investor > 40",
+      "tone": "bad",
+      "text": {
+        "pl": "Inwestor bierze ponad 40% w jednej rundzie. Kolejny fundusz może uznać, że founderom zostało za mało.",
+        "en": "The investor takes over 40% in one round. The next fund may decide the founders have too little left."
+      }
+    },
+    {
+      "when": "investor > 25",
+      "tone": "warn",
+      "text": {
+        "pl": "Ponad 25% w pierwszej rundzie to dużo. Sprawdź mniejszą kwotę albo wyższą wycenę.",
+        "en": "Over 25% in a first round is a lot. Try a smaller amount or a higher valuation."
+      }
+    },
+    {
+      "when": "true",
+      "tone": "good",
+      "text": {
+        "pl": "Udział inwestora jest w rozsądnym zakresie. Sprawdź jeszcze, kto ponosi koszt puli.",
+        "en": "The investor's share is within a sensible range. Now check who bears the cost of the pool."
+      }
+    }
+  ],
+  "note": {
+    "pl": "Założenia: pula powstaje przed wejściem inwestora i obciąża dotychczasowych wspólników, nie ma SAFE ani pożyczek do zamiany, a Ty nie dokupujesz udziałów.",
+    "en": "Assumptions: the pool is created before the investor comes in and dilutes existing holders, there are no SAFEs or loans to convert, and you do not buy more shares."
+  },
+  "article": {
+    "title": {
+      "pl": "Cap table od zera",
+      "en": "The cap table from scratch"
+    },
+    "url": {
+      "en": "https://japonics.io/startups/cookbook/cap-table",
+      "pl": "https://japonics.io/startupy/cookbook/cap-table-od-zera"
+    },
+    "chapter": "funding",
+    "checkedOn": "2026-12-22",
+    "validUntil": "2027-12-20",
+    "review": null
+  }
+}

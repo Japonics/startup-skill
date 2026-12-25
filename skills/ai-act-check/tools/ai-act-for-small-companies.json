@@ -1,0 +1,241 @@
+{
+  "id": "ai-act-for-small-companies",
+  "type": "decision",
+  "title": {
+    "pl": "Co z AI Act Cię dotyczy",
+    "en": "Which part of the AI Act applies to you"
+  },
+  "intro": {
+    "pl": "Wynik wskazuje temat do sprawdzenia. Klasyfikację potwierdza prawnik.",
+    "en": "The result points to what you should check. A lawyer confirms the classification."
+  },
+  "questions": [
+    {
+      "id": "role",
+      "text": {
+        "pl": "Jak używasz AI?",
+        "en": "How do you use AI?"
+      },
+      "answers": [
+        {
+          "text": {
+            "pl": "Tylko jako narzędzia w pracy",
+            "en": "Only as a tool at work"
+          },
+          "next": "people"
+        },
+        {
+          "text": {
+            "pl": "AI jest częścią produktu pod naszą marką",
+            "en": "AI is part of a product under our brand"
+          },
+          "next": "area"
+        }
+      ]
+    },
+    {
+      "id": "people",
+      "text": {
+        "pl": "Czy to narzędzie pomaga wybierać lub oceniać ludzi?",
+        "en": "Does the tool help select or assess people?"
+      },
+      "hint": {
+        "pl": "Sortowanie CV, ocena pracowników, zdolność kredytowa.",
+        "en": "Sorting CVs, assessing staff, creditworthiness."
+      },
+      "answers": [
+        {
+          "text": {
+            "pl": "Tak",
+            "en": "Yes"
+          },
+          "next": "deployer"
+        },
+        {
+          "text": {
+            "pl": "Nie",
+            "en": "No"
+          },
+          "next": "publish"
+        }
+      ]
+    },
+    {
+      "id": "publish",
+      "text": {
+        "pl": "Czy publikujesz realistyczne wideo, głos lub zdjęcia z AI albo teksty z AI o sprawach publicznych?",
+        "en": "Do you publish realistic AI video, voice or photos, or AI-written texts on public matters?"
+      },
+      "answers": [
+        {
+          "text": {
+            "pl": "Tak",
+            "en": "Yes"
+          },
+          "next": "label"
+        },
+        {
+          "text": {
+            "pl": "Nie",
+            "en": "No"
+          },
+          "next": "basic"
+        }
+      ]
+    },
+    {
+      "id": "area",
+      "text": {
+        "pl": "Czy produkt działa w jednym z tych obszarów?",
+        "en": "Does the product work in one of these areas?"
+      },
+      "hint": {
+        "pl": "Rekrutacja i ocena pracowników, ocenianie uczniów, kredyt, ubezpieczenie na życie i zdrowotne, biometria, wyrób medyczny.",
+        "en": "Hiring and staff assessment, grading students, credit, life and health insurance, biometrics, medical devices."
+      },
+      "answers": [
+        {
+          "text": {
+            "pl": "Tak",
+            "en": "Yes"
+          },
+          "next": "high"
+        },
+        {
+          "text": {
+            "pl": "Nie",
+            "en": "No"
+          },
+          "next": "talks"
+        }
+      ]
+    },
+    {
+      "id": "talks",
+      "text": {
+        "pl": "Co robi AI w produkcie?",
+        "en": "What does the AI in your product do?"
+      },
+      "answers": [
+        {
+          "text": {
+            "pl": "Rozmawia z ludźmi",
+            "en": "Talks to people"
+          },
+          "next": "chat"
+        },
+        {
+          "text": {
+            "pl": "Tworzy tekst, obraz, dźwięk lub wideo",
+            "en": "Creates text, images, sound or video"
+          },
+          "next": "generate"
+        },
+        {
+          "text": {
+            "pl": "Działa w tle: sortuje, podpowiada, szuka",
+            "en": "Works in the background: sorts, suggests, searches"
+          },
+          "next": "basic"
+        }
+      ]
+    }
+  ],
+  "results": [
+    {
+      "id": "basic",
+      "title": {
+        "pl": "Obowiązki podstawowe",
+        "en": "Basic duties"
+      },
+      "body": {
+        "pl": "Zadbaj o kompetencje osób, które używają AI: krótkie szkolenie, zasady na jednej stronie, lista narzędzi. Zapisz, że system nie ocenia ludzi. Wróć do testu przy każdej nowej funkcji.",
+        "en": "Look after the skills of the people who use AI: a short training, one page of rules, a list of tools. Note down that the system does not assess people. Repeat the test with each new feature."
+      },
+      "articles": [
+        "customer-data-in-ai"
+      ]
+    },
+    {
+      "id": "label",
+      "title": {
+        "pl": "Oznacz treść",
+        "en": "Label the content"
+      },
+      "body": {
+        "pl": "Deepfake, czyli realistyczny obraz, dźwięk lub film udający prawdę, trzeba ujawnić jako wytworzony przez AI. Tekst o sprawach publicznych też, chyba że sprawdził go człowiek i ktoś bierze za niego odpowiedzialność redakcyjną.",
+        "en": "A deepfake, meaning a realistic image, sound or video passing as real, has to be disclosed as made by AI. So does text on matters of public interest, unless a person reviewed it and someone holds editorial responsibility."
+      },
+      "articles": [
+        "who-owns-ai-output"
+      ]
+    },
+    {
+      "id": "deployer",
+      "title": {
+        "pl": "Możliwy system wysokiego ryzyka",
+        "en": "A possible high-risk system"
+      },
+      "body": {
+        "pl": "Używasz AI tam, gdzie wynik wpływa na czyjąś pracę lub pieniądze. Zapytaj dostawcę na piśmie, jak klasyfikuje system. Decyzję zostaw człowiekowi i porozmawiaj z prawnikiem, także o RODO.",
+        "en": "You use AI where the result affects someone's job or money. Ask the supplier in writing how it classifies the system. Leave the decision to a person and talk to a lawyer, about the GDPR as well."
+      },
+      "articles": [
+        "privacy-policy"
+      ]
+    },
+    {
+      "id": "high",
+      "title": {
+        "pl": "Sprawdź wysokie ryzyko, zanim zbudujesz",
+        "en": "Check for high risk before you build"
+      },
+      "body": {
+        "pl": "Jako dostawca możesz mieć pełny zestaw obowiązków: dokumentację, zarządzanie ryzykiem, nadzór człowieka. Są wyjątki dla prostych zadań pomocniczych, ale wymagają uzasadnienia. Umów prawnika teraz.",
+        "en": "As the provider you may face the full set of duties: documentation, risk management, human oversight. There are exceptions for simple supporting tasks, but they need reasons. Book a lawyer now."
+      },
+      "articles": [
+        "regulated-industries"
+      ]
+    },
+    {
+      "id": "chat",
+      "title": {
+        "pl": "Powiedz, że to AI",
+        "en": "Say that it is AI"
+      },
+      "body": {
+        "pl": "Informacja ma się pojawić najpóźniej przy pierwszej wiadomości i być zrozumiała. Dodaj drogę do człowieka. Nie dawaj botowi imienia i zdjęcia sugerujących prawdziwą osobę.",
+        "en": "The notice has to appear with the first message at the latest and be easy to understand. Add a way to reach a person. Do not give the bot a name and photo that suggest a real human."
+      }
+    },
+    {
+      "id": "generate",
+      "title": {
+        "pl": "Wyniki muszą być rozpoznawalne",
+        "en": "Outputs have to be recognisable"
+      },
+      "body": {
+        "pl": "Dostawca takiego systemu oznacza wyniki w formacie czytelnym dla maszyn. Sprawdź, czy robi to już model, z którego korzystasz, i czy Twoja aplikacja tego oznaczenia nie usuwa.",
+        "en": "The provider of such a system marks outputs in a machine-readable format. Check whether the model you use already does it, and whether your app strips the marking."
+      },
+      "articles": [
+        "who-owns-ai-output"
+      ]
+    }
+  ],
+  "article": {
+    "title": {
+      "pl": "AI Act dla małej firmy",
+      "en": "The AI Act for a small company"
+    },
+    "url": {
+      "en": "https://japonics.io/startups/cookbook/ai-act-for-small-companies",
+      "pl": "https://japonics.io/startupy/cookbook/ai-act-dla-malej-firmy"
+    },
+    "chapter": "product-law",
+    "checkedOn": "2026-12-22",
+    "validUntil": "2027-06-20",
+    "review": "lawyer"
+  }
+}

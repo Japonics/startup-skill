@@ -1,0 +1,186 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="review" content="lawyer">
+<title>Transfer of rights to the company</title>
+</head>
+<body>
+<h1 data-if="law!=de" data-label="country whose copyright law applies: pl de fr nl ee uk other">Transfer of rights to the company</h1>
+<h1 data-if="law=de">Exclusive rights of use for the company</h1>
+<p class="meta">Date: {{date|date of the last signature, never an earlier one}}</p>
+
+<aside class="note">A lawyer of the country where the author lives and works drafts the final text from this. The same sentence is valid in London and void in Warsaw, and a void transfer looks exactly like a valid one until someone tests it. One document for each author. The tax adviser looks at the fee, above all when a founder brings in work made before the company existed. Do not backdate: a document signed today that covers past work is the honest form.</aside>
+
+<table>
+<thead><tr><th>Party</th><th>Name and number</th><th>Address</th><th>Signs</th></tr></thead>
+<tbody>
+<tr><td><strong>The Company</strong></td><td>{{ours.name|full company name}}, {{ours.register|register and number}}</td><td>{{ours.address|registered address}}</td><td>{{ours.signatory|name and function; not the author, if the law forbids a person to sign for both sides}}</td></tr>
+<tr><td><strong>The Author</strong></td><td>{{theirs.name|full name of the person who made the work}}, {{theirs.register|identity number or date of birth; business register number if there is one}}</td><td>{{theirs.address|address}}</td><td>{{theirs.signatory|the author; for a holding company also its representative}}</td></tr>
+</tbody>
+</table>
+
+<section class="clause" id="background">
+<h2>Background</h2>
+<p data-if="author_role=founder" data-label="who is the author: founder or contractor">The Author is a founder of the Company. The Author has worked on {{project|name of the product, in one sentence what it does}} (the <strong>Project</strong>), also before the Company was registered on {{company_registered|date}}.</p>
+<p data-if="author_role=contractor">The Author has worked or works on {{project|name of the product, in one sentence what it does}} (the <strong>Project</strong>) as an independent contractor under {{service_contract|title and date of the service contract, or none}}.</p>
+<p>The parties want the Company to hold all rights in what the Author makes for the Project. Holding shares, being paid or having access to the repository does not give the Company those rights. This agreement does.</p>
+</section>
+
+<section class="clause" id="works">
+<h2>The Works</h2>
+<p data-if="past_works" data-label="cover work that already exists"><strong>Existing Works</strong> are everything the Author made for the Project up to {{cutoff|date and commit}}, whether before or after the Company was formed. Annex <a data-ref="existing"></a> lists them.</p>
+<p data-if="future_works" data-label="cover work still to be made for this project"><strong>New Works</strong> are what the Author makes for the Project after that, within {{future_scope|the tasks or modules, described so that a stranger can tell what belongs to them}}, until {{future_until|end date or end of the service contract}}.</p>
+<p>Together they are the <strong>Works</strong>. They include source and object code, documentation, interface and graphic design, texts, data models and databases, tests, build files and drafts.</p>
+<p data-if="future_works">The Author records New Works by putting them into the repository {{repository|address of the company's repository}}. At least every {{record_period|for example month}} the parties confirm in a signed list which New Works were delivered.</p>
+<aside class="note">Contracts about "everything the author will ever make" fail in several countries: void in Poland (Copyright Act, Art. 41(3)) and in France (CPI Art. L131-1), open to termination after five years in Germany if the future works are not specified (UrhG § 40). So tie new work to one project and repeat with a signed list. For Poland and France the lawyer decides whether each list must itself be signed as a transfer.</aside>
+</section>
+
+<section class="clause" id="grant">
+<h2>What the Company gets</h2>
+<p data-if="law=pl">The Author transfers to the Company the author's economic rights (autorskie prawa majątkowe) in the Works, without limits of time and territory, for each field of use listed in Annex <a data-ref="uses"></a>.</p>
+<p data-if="law=pl">The Author also transfers to the Company the exclusive right to permit others to use and dispose of adaptations of the Works (prawo zezwalania na wykonywanie zależnego prawa autorskiego), and gives the Company permission to make such adaptations and to have them made.</p>
+<p data-if="law=de">The Author grants the Company exclusive rights of use (ausschließliche Nutzungsrechte) in the Works, unlimited in time, territory and content, for all types of use listed in Annex <a data-ref="uses"></a> and for types of use that are not yet known.</p>
+<p data-if="law=de">The Author agrees that the Company may transfer these rights in whole or in part, and may grant further rights of use to others, without asking again. The Author does not use the Works and does not allow others to use them.</p>
+<p data-if="law=fr">The Author assigns to the Company, exclusively, each of the rights listed separately in Annex <a data-ref="uses"></a>. For each right the annex states its extent, its purpose, the place and the duration.</p>
+<p data-if="law=nl">The Author hereby transfers and delivers to the Company the entire copyright in the Works and all related rights, and the Company accepts. This document is the deed of transfer. For New Works the Author does so now for then: the rights pass when the work comes into being.</p>
+<p data-if="law=ee">The Author transfers to the Company all economic rights in the Works, without limits of purpose, term, territory or manner of use, including the uses listed in Annex <a data-ref="uses"></a>.</p>
+<p data-if="law=uk">The Author assigns to the Company, with full title guarantee, all copyright, database rights and design rights in the Works, throughout the world and for their full term, including rights in New Works as future copyright, and the right to claim for past infringement.</p>
+<p data-if="law=other">{{other_grant|the wording a lawyer of that country gives you: transfer or exclusive licence, and how the uses must be described}}</p>
+<p>The Company may change the Works, combine them with others, put them into services and products, have all this done by others, and sell or license its rights to anyone, also when the business is sold.</p>
+<aside class="note"><strong>Poland:</strong> written form or the transfer is void (Copyright Act, Art. 53); only uses named in the contract pass (Art. 41(2)) and only uses known on the day (Art. 41(4)); the right over adaptations stays with the author unless the contract says otherwise (Art. 46). <strong>Germany:</strong> copyright cannot be transferred (UrhG § 29(1)), so an "assignment" does not fit; name the types of use, because the purpose of the contract limits what is not named (§ 31(5)); written form for unknown types (§ 31a); passing the rights on needs consent, which is given here (§ 34). <strong>France:</strong> each right separately, with extent, purpose, place and duration (CPI Art. L131-3). <strong>Netherlands:</strong> a deed that itself transfers, and since 2015 a deed for an exclusive licence too (Auteurswet Art. 2). <strong>Estonia:</strong> author's contract in writing (Copyright Act § 49). <strong>United Kingdom:</strong> in writing and signed by the assignor (CDPA 1988 s. 90(3)); future copyright s. 91.</aside>
+</section>
+
+<section class="clause" id="passing">
+<h2>When the rights pass</h2>
+<p data-if="passing=signature" data-label="when the rights pass">Rights in Existing Works pass when both parties have signed. Rights in New Works pass when the work is created, and at the latest when it reaches the repository.</p>
+<p data-if="passing=payment">Rights in a Work pass when the fee due for it has been paid. Until then the Company may use the Work for its business, and the Author may withdraw that permission only if the fee stays unpaid for {{withdraw_after|number}} days after a written reminder.</p>
+<aside class="note">Investors and buyers prefer "on creation". "After payment" is common and fair for a contractor, but then the Company must be able to prove every payment. The bridge in the second sentence stops an argument about the last invoice from switching off the product.</aside>
+</section>
+
+<section class="clause" id="fee">
+<h2>Fee</h2>
+<p data-if="fee_kind=separate" data-label="how the author is paid for the rights">The Company pays the Author {{fee_amount|amount and currency}} by {{fee_date|date}} for the rights in this agreement.</p>
+<p data-if="fee_kind=included">The fee for the rights is included in the fee under {{service_contract|title and date of the service contract}}.</p>
+<p data-if="fee_kind=contribution">The Author receives for the rights {{contribution|what the author receives, for example shares issued for a contribution in kind, with the document that says so}}.</p>
+<p data-if="fee_kind=none">The Author transfers the rights without payment.</p>
+<p>That fee covers every right and every use in this agreement. Rules that give an author further pay which cannot be waived stay in force.</p>
+<aside class="note">In Poland an author can claim separate pay for each field of use unless the contract says otherwise (Art. 45). A gift, a contribution in kind and a sale are taxed differently, and "without payment" can still cause tax. In the United Kingdom consider a deed where nothing is paid. Tax adviser and lawyer.</aside>
+</section>
+
+<section class="clause" id="moral">
+<h2>Moral rights</h2>
+<p data-if="law!=uk">The Author keeps the moral rights that the law does not allow to give up. As far as the law allows, the Author agrees that the Company publishes the Works, changes them, and uses them without naming the Author, and does not assert moral rights against that.</p>
+<p data-if="law=uk">The Author waives all moral rights in the Works under Chapter IV of Part I of the Copyright, Designs and Patents Act 1988 in favour of the Company, those it licenses to and those who hold the rights after it.</p>
+<p data-if="credit" data-label="name the author publicly">The Company names the Author as {{credit_text|wording and place}} for as long as the Work is used in a recognisable form. A mistake is corrected without delay after notice.</p>
+</section>
+
+<section class="clause" id="thirdparty">
+<h2>Parts that are not new</h2>
+<p>Annex <a data-ref="components"></a> lists the parts of the Works that come from elsewhere: the Author's own earlier material, open-source software, and other third-party material.</p>
+<p>For the Author's own earlier material the Author gives the Company a permanent, worldwide licence, free of further charge, to use and change it as part of the Works and to pass that licence on together with them. The licence is not exclusive and cannot be ended while the Company keeps to it.</p>
+<aside class="note"><strong>Poland:</strong> use ip-assignment.pl.html. A licence lasts five years unless the contract says otherwise, and one without a time limit can be ended with notice (Copyright Act, Arts 66 and 68), so the sentence above is not enough there.</aside>
+<p>Open-source software keeps its own licence. The Author adds it only if the Company's licence policy allows it or the Company has agreed in writing.</p>
+<p>What Annex <a data-ref="components"></a> does not name counts as new and made by the Author.</p>
+<aside class="note">An undisclosed library is the usual surprise in due diligence. Run the licence inventory of this skill on the repository before signing and compare it with the annex.</aside>
+</section>
+
+<section class="clause" id="ai">
+<h2>Parts made with AI tools</h2>
+<p>Annex <a data-ref="aiparts"></a> says which AI tools the Author used, on which plan, and for what.</p>
+<p>The parties know that a part made by a tool with little human contribution may not be protected by copyright. This agreement covers whatever rights exist in such parts. The Author's duties and the fee do not depend on whether such rights exist.</p>
+<p>The Author does not claim rights of their own in those parts, treats unpublished ones as confidential, and does not put the Company's confidential information into a tool whose provider may use it for its own purposes.</p>
+</section>
+
+<section class="clause" id="assurance">
+<h2>What the Author confirms</h2>
+<p>The Author confirms that:</p>
+<ol>
+<li>the Author made the Works alone, or together with the people named in Annex <a data-ref="existing"></a>;</li>
+<li>the Author has not given anybody else rights in the Works;</li>
+<li>the Author has copied nothing without permission;</li>
+<li>no employer, client, university or funding body has rights in the Works, apart from: {{third_party_claims|names, or none}}.</li>
+</ol>
+<p>If someone claims rights in a Work, the parties tell each other at once. The Author helps to answer the claim and answers for a confirmation that was untrue.</p>
+<aside class="note">The fourth point is where founders slip. Somebody who had a job while writing the code reads the employment contract first and asks the employer for a written release if the fields overlap.</aside>
+</section>
+
+<section class="clause" id="handover">
+<h2>Handover and further rights</h2>
+<p>Within {{handover_days|number}} days after signing the Author hands over the source files, history, design files, keys and accounts for the Works and keeps no copy outside the Company's systems, except what the law requires.</p>
+<p data-if="names" data-label="also transfer a name, domain or accounts">The Author also transfers to the Company: {{names_list|product name and any trade mark application, domain names, app store and social media accounts}}. The Author does what the registries need for the change.</p>
+<p>If the Works contain an invention or a design that can be registered, only the Company may apply for it. The Author signs the documents needed.</p>
+<p>If a register, an authority or a buyer of the business needs a further signature to prove the transfer, the Author gives it without delay. The Company pays the costs.</p>
+</section>
+
+<section class="clause" id="final">
+<h2>Law and form</h2>
+<p>The law of {{governing_law|country}} applies. Disputes go to the courts of {{courts|city}}.</p>
+<p>This agreement stays in force when the Author stops working for the Company or stops being a shareholder.</p>
+<p>The parties sign {{signature_form|by hand on paper, or with qualified electronic signatures}}. Changes need the same form.</p>
+<aside class="note">Handwritten signatures on paper, or qualified electronic signatures on both sides, are the cautious choice everywhere. A click, an email, a scanned signature or a simple signing service does not meet the Polish written form (Civil Code Art. 78 and 78[1]). Use the stricter form if author and company sit in different countries.</aside>
+</section>
+
+<table class="signatures">
+<tr><td><strong>The Company</strong></td><td><strong>The Author</strong></td></tr>
+<tr><td>{{ours.signatory|name and function}}<br><br><span class="blank"></span></td><td>{{theirs.signatory|name}}<br><br><span class="blank"></span></td></tr>
+</table>
+
+<section class="annex" id="existing">
+<h2>Existing Works</h2>
+<table>
+<thead><tr><th>Work</th><th>Where it is</th><th>Made when</th><th>Other people who worked on it</th></tr></thead>
+<tbody>
+<tr data-each="existing_works"><td>{{.work|name and kind}}</td><td>{{.place|repository, folder, file; for code the last commit}}</td><td>{{.period|from, to}}</td><td>{{.others|names, or none}}</td></tr>
+</tbody>
+</table>
+<aside class="note">Another person in the last column needs a document of their own.</aside>
+</section>
+
+<section class="annex" id="uses">
+<h2>Ways of use</h2>
+<ol data-if="law!=fr">
+<li>permanent or temporary copying of a Work, in whole or in part, by any means and in any form, including loading, displaying, running, transmitting and storing it;</li>
+<li>translating, adapting, rearranging and otherwise changing a Work, and using the results in all the ways listed here;</li>
+<li>distributing the original and copies, including sale, lending and rental;</li>
+<li>making a Work available so that anyone can reach it at a place and time they choose, on the internet, in an app and through an interface for programs;</li>
+<li>offering a Work as a service that users reach over a network;</li>
+<li>combining a Work with other software, content or devices;</li>
+<li>showing, performing, broadcasting and transmitting a Work in public, also in advertising and in presentations to customers and investors;</li>
+<li>using a Work to develop, test and train software, as far as the parties know such use today.</li>
+</ol>
+<table data-if="law=fr">
+<thead><tr><th>Right</th><th>Extent</th><th>Purpose</th><th>Place</th><th>Duration</th></tr></thead>
+<tbody>
+<tr><td>To reproduce, permanently or temporarily, including loading, running and storing</td><td>whole or part, any medium, any number of copies</td><td>making, operating and selling the Company's products and services</td><td>worldwide</td><td>the full legal term of protection</td></tr>
+<tr><td>To translate, adapt, arrange and change, and to reproduce the result</td><td>all versions and languages, by the Company or others for it</td><td>developing and maintaining products and services</td><td>worldwide</td><td>the full legal term of protection</td></tr>
+<tr><td>To place on the market, for payment or free, including rental</td><td>originals and copies, any channel</td><td>selling and distributing products</td><td>worldwide</td><td>the full legal term of protection</td></tr>
+<tr><td>To show to the public, including online, in apps and as a service</td><td>any network, device and interface</td><td>operating products and services</td><td>worldwide</td><td>the full legal term of protection</td></tr>
+<tr><td>To use in advertising and presentations</td><td>extracts, images and descriptions</td><td>promoting the Company and its products</td><td>worldwide</td><td>the full legal term of protection</td></tr>
+</tbody>
+</table>
+<p data-if="extra_uses" data-label="further uses for this product">Also: {{extra_uses_text|for example hardware, games, printed material, music}}.</p>
+<aside class="note">Read the list with the product in mind and strike what makes no sense. The first three items follow the exclusive rights in a program under Directive 2009/24/EC, Art. 4.</aside>
+</section>
+
+<section class="annex" id="components">
+<h2>Parts from elsewhere</h2>
+<table>
+<thead><tr><th>Part</th><th>Whose it is</th><th>Licence</th><th>Where it is used</th></tr></thead>
+<tbody>
+<tr data-each="outside_parts"><td>{{.part|name and version, or "none"}}</td><td>{{.owner|author's own earlier work, open-source project, vendor}}</td><td>{{.licence|name of the licence}}</td><td>{{.used_in|module}}</td></tr>
+</tbody>
+</table>
+</section>
+
+<section class="annex" id="aiparts">
+<h2>AI tools used</h2>
+<table>
+<thead><tr><th>Tool and plan</th><th>Used for</th><th>What a person decided or changed</th></tr></thead>
+<tbody>
+<tr data-each="ai_tools"><td>{{.tool|name and plan, or "none"}}</td><td>{{.used_for|which parts}}</td><td>{{.human_part|selection, structure, rewriting, tests}}</td></tr>
+</tbody>
+</table>
+</section>
+</body>
+</html>

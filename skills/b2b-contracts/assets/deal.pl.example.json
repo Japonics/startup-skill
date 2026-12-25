@@ -1,0 +1,254 @@
+{
+  "_status": {
+    "reviewed_by": null,
+    "reviewed_on": null
+  },
+  "_note": "Zmyślone firmy i liczby. Jeden plik dla wszystkich dokumentów jednej transakcji, dla scripts/deal_pack.py.",
+  "language": "pl",
+  "documents": [
+    "saas-agreement",
+    "order-form",
+    "sla",
+    "statement-of-work"
+  ],
+  "overrides": {},
+  "affiliates": false,
+  "sla": "yes",
+  "training": "never",
+  "usage_statistics": true,
+  "ai_features": true,
+  "ai_switch": true,
+  "reference": "ask",
+  "gross_unlimited": true,
+  "raised_cap": true,
+  "data_act": true,
+  "early_exit": "refund",
+  "export_exempt": true,
+  "agreement_version": "2027-01",
+  "agreement_date": "1 lutego 2027",
+  "ours": {
+    "short": "Zmianownik",
+    "name": "Zmianownik sp. z o.o.",
+    "register": "KRS 0000000000",
+    "address": "ul. Przykładowa 1, 00-000 Warszawa",
+    "email": "umowy@zmianownik.example",
+    "signatory": "Anna Przykładowa, prezeska zarządu",
+    "vat": "PL0000000000"
+  },
+  "theirs": {
+    "short": "Bigco",
+    "name": "Bigco GmbH & Co. KG",
+    "register": "HRB 000, Berlin",
+    "address": "Musterweg 2, 10000 Berlin",
+    "email": "zakupy@bigco.example",
+    "signatory": "Bo Example, dyrektor zarządzający",
+    "vat": "DE000000000"
+  },
+  "service_name": "Zmianownik Grafik",
+  "service_description": "narzędzie online, które układa grafiki zmian w magazynach i wysyła je pracownikom",
+  "change_notice_days": 60,
+  "docs_url": "https://docs.zmianownik.example",
+  "maintenance_notice": "2 dni robocze",
+  "support_channel": "pomoc@zmianownik.example",
+  "support_hours": "od 9:00 do 17:00 czasu warszawskiego, od poniedziałku do piątku",
+  "payment_days": 30,
+  "price_increase_limit": "5 procent",
+  "price_notice_days": 90,
+  "price_exit_days": 30,
+  "jurisdiction_url": "https://zmianownik.example/lokalizacja-danych",
+  "ai_functions": "projekt grafiku i odpowiedzi na czacie pomocy",
+  "ai_list_url": "https://zmianownik.example/ai",
+  "security_document": "Środki bezpieczeństwa, wersja 2027-01",
+  "incident_hours": 48,
+  "audit_days": 2,
+  "confidentiality_period": "3 lata",
+  "liability_cap": "100 procent opłat za ten rok Umowy, nie mniej niż 100 000 zł",
+  "raised_cap_text": "400 000 zł",
+  "cure_days": 30,
+  "unpaid_end_days": 60,
+  "suspend_days": 30,
+  "switch_notice": "30 dni",
+  "register_url": "https://zmianownik.example/eksport",
+  "early_exit_share": "30 procent",
+  "retrieval_days": 30,
+  "backup_days": 35,
+  "transfer_exit_days": 30,
+  "force_majeure_days": 30,
+  "talks_days": 30,
+  "courts": "Warszawa",
+  "exempt_data": "wewnętrzne oceny silnika planowania",
+  "export_data": [
+    {
+      "data": "Grafiki zmian, zespoły i czas pracy",
+      "format": "CSV i JSON",
+      "how": "przycisk w ustawieniach albo API"
+    },
+    {
+      "data": "Użytkownicy, role i ustawienia",
+      "format": "JSON",
+      "how": "przycisk w ustawieniach albo API"
+    },
+    {
+      "data": "Komentarze i historia zmian",
+      "format": "JSON",
+      "how": "API"
+    }
+  ],
+  "discount": true,
+  "renewal": "auto",
+  "purchase_order": true,
+  "personal_data": true,
+  "special_terms": false,
+  "order_number": "2027-001",
+  "date": "1 lutego 2027",
+  "agreement_name": "Umowa abonamentowa (SaaS)",
+  "contract_total": "48 000 zł",
+  "discount_text": "12 zł za użytkownika i miesiąc",
+  "discount_reason": "Klient bierze udział w opisie wdrożenia",
+  "discount_end": "29 lutego 2028",
+  "list_price": "72 zł za użytkownika i miesiąc",
+  "overage": "nalicza tę samą cenę jednostkową do końca okresu, po zawiadomieniu Klienta",
+  "start_date": "1 marca 2027",
+  "end_date": "29 lutego 2028",
+  "renewal_period": "12 miesięcy",
+  "renewal_notice_days": 60,
+  "reminder_days": 30,
+  "billing": "za cały pierwszy okres w dniu jego rozpoczęcia",
+  "invoice_address": "faktury@bigco.example",
+  "po_number": "PO-000",
+  "vat_treatment": "odwrotne obciążenie, do potwierdzenia przez księgowość",
+  "our_contact": "Anna Przykładowa, założycielka, anna@zmianownik.example",
+  "their_contact": "Cem Example, kierownik operacyjny, cem@bigco.example",
+  "special_terms_text": "brak",
+  "contract_documents": [
+    {
+      "name": "Umowa abonamentowa (SaaS)",
+      "version": "2027-01"
+    },
+    {
+      "name": "Umowa o poziomie usług (SLA)",
+      "version": "2027-01"
+    },
+    {
+      "name": "Umowa powierzenia przetwarzania danych",
+      "version": "1 lutego 2027"
+    },
+    {
+      "name": "Środki bezpieczeństwa",
+      "version": "2027-01"
+    }
+  ],
+  "items": [
+    {
+      "item": "Grafik, plan dla zespołów",
+      "quantity": "60 użytkowników",
+      "price": "60 zł za użytkownika i miesiąc",
+      "total": "43 200 zł"
+    },
+    {
+      "item": "Uruchomienie i import danych",
+      "quantity": "jednorazowo",
+      "price": "4 800 zł",
+      "total": "4 800 zł"
+    }
+  ],
+  "promise": "binding",
+  "oncall": false,
+  "sla_version": "2027-01",
+  "availability": "99,5",
+  "available_means": "użytkownicy mogą się zalogować, otworzyć i zapisać grafik",
+  "measured_by": "zewnętrzna usługa monitoringu, która co minutę sprawdza te funkcje z dwóch miejsc",
+  "outage_starts": "dwa kolejne sprawdzenia się nie udadzą albo Klient ją zgłosi, zależnie od tego, co nastąpi wcześniej",
+  "status_url": "https://status.zmianownik.example",
+  "keep_months": 24,
+  "maintenance_window": "niedziela, od 6:00 do 10:00 czasu warszawskiego",
+  "maintenance_hours": 4,
+  "support_country": "Polska",
+  "claim_days": 30,
+  "exit_below": "99,0",
+  "exit_months": 3,
+  "exit_notice_days": 30,
+  "severities": [
+    {
+      "level": "1",
+      "meaning": "nikt nie może korzystać z Usługi",
+      "response": "1 godzina",
+      "update": "co 2 godziny",
+      "goal": "8 godzin"
+    },
+    {
+      "level": "2",
+      "meaning": "nie działa ważna funkcja i nie ma obejścia",
+      "response": "4 godziny",
+      "update": "co 1 dzień",
+      "goal": "3 dni"
+    },
+    {
+      "level": "3",
+      "meaning": "wszystko inne oraz pytania",
+      "response": "1 dzień",
+      "update": "gdy są nowe informacje",
+      "goal": "jedno z kolejnych wydań"
+    }
+  ],
+  "credits": [
+    {
+      "below": "99,5",
+      "credit": "5"
+    },
+    {
+      "below": "99,0",
+      "credit": "10"
+    },
+    {
+      "below": "95,0",
+      "credit": "25"
+    }
+  ],
+  "pricing": "fixed",
+  "ownership": "licence",
+  "maintenance": true,
+  "sow_number": "1",
+  "sow_goal": "połączenie Grafiku z systemem rejestracji czasu pracy Klienta, tak żeby przepracowane godziny pojawiały się w grafiku",
+  "sow_out": "zmiany w systemie rejestracji czasu pracy, dane sprzed 2027 roku, kolejne magazyny",
+  "sow_inputs": "konto testowe w systemie rejestracji czasu pracy do 15 marca 2027 r. oraz jedna osoba z IT, do czterech godzin w tygodniu",
+  "sow_total": "24 000 zł",
+  "day_rate": "2 800 zł",
+  "estimate_days": 8,
+  "acceptance_days": 14,
+  "reminder_acceptance_days": 7,
+  "use_days": 14,
+  "change_answer_days": 5,
+  "transferred_results": "interfejs do systemu rejestracji czasu pracy",
+  "components": "w przekazywanym pliku COMPONENTS",
+  "warranty_period": "6 miesięcy",
+  "maintenance_fee": "320 zł za miesiąc",
+  "maintenance_end": "koniec abonamentu",
+  "sow_stop_days": 14,
+  "deliverables": [
+    {
+      "name": "Interfejs do systemu rejestracji czasu pracy",
+      "due": "30 kwietnia 2027",
+      "test": "godziny dziesięciu testowych pracowników z jednego tygodnia przechodzą bez różnic"
+    },
+    {
+      "name": "Instrukcja dla administratorów",
+      "due": "7 maja 2027",
+      "test": "administrator Klienta umie z nią ponownie uruchomić import"
+    }
+  ],
+  "milestones": [
+    {
+      "when": "podpisanie tego dokumentu",
+      "amount": "8 000 zł"
+    },
+    {
+      "when": "odbiór interfejsu",
+      "amount": "12 000 zł"
+    },
+    {
+      "when": "odbiór instrukcji",
+      "amount": "4 000 zł"
+    }
+  ]
+}

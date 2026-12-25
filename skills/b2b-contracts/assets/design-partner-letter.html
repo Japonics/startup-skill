@@ -1,0 +1,90 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="review" content="lawyer">
+<title>Design partner letter</title>
+</head>
+<body>
+<h1>Design partner letter</h1>
+<p class="meta">Date: {{date|date of the letter}}</p>
+
+<table>
+<thead><tr><th>Party</th><th>Company and register number</th><th>Address and email for notices</th><th>Represented by</th></tr></thead>
+<tbody>
+<tr><td><strong>{{ours.short|short name of our company}}</strong><br>we</td><td>{{ours.name|full company name}}, {{ours.register|register and number}}</td><td>{{ours.address|registered address}}<br>{{ours.email|email that is read every working day}}</td><td>{{ours.signatory|name and function}}</td></tr>
+<tr><td><strong>{{theirs.short|short name of the other company}}</strong><br>you</td><td>{{theirs.name|full company name}}, {{theirs.register|register and number}}</td><td>{{theirs.address|registered address}}<br>{{theirs.email|email of the other side for notices}}</td><td>{{theirs.signatory|name and function}}</td></tr>
+</tbody>
+</table>
+<aside class="note">Copy the names and numbers from the register, not from an email footer. Check there who may sign and whether one signature is enough: references/form-and-signature.md, section 4.</aside>
+
+<p>Dear {{contact_name|name of the person you work with}},</p>
+<p>Thank you for helping us build {{service_name|name of the product}}. This letter says what each of us gives and gets. It is short on purpose. If you agree, please sign it and send it back.</p>
+<aside class="note">Use this before the product is finished, when a customer gives time and opinions instead of the full price. If someone pays real money for a result by a date, use the pilot agreement. A design partner is not "free forever": the end date and the later price are what makes this worth your time.</aside>
+
+<section class="clause" id="status">
+<h2>Where the product stands</h2>
+<p>{{service_name}} is {{product_state|one honest sentence: what works today and what does not}}. It will change often. Parts may fail, lose data or be removed.</p>
+<p>Please do not use it for {{not_for|what it must not be used for, for example payroll, medical or safety decisions}}, and keep your own copy of everything you put in.</p>
+<aside class="note">Be exact. "Beta" tells the reader nothing. A clear warning is fair to them and is also what you will point to if something breaks.</aside>
+</section>
+
+<section class="clause" id="ours">
+<h2>What {{ours.short}} does</h2>
+<p>From {{start_date|date}} to {{end_date|date}} you may use {{service_name}} with up to {{user_limit|number}} people in your company, for your own work.</p>
+<p>You have a direct line to {{our_contact|name and function of the person who answers}}, who replies within {{reply_time|for example two working days}}. We listen to your requests and tell you honestly which ones we will build. We do not promise any of them.</p>
+<p data-if="fee=free" data-label="what the design partner pays">You pay nothing during this period.</p>
+<p data-if="fee=discounted">You pay {{partner_fee|amount, currency and period}} plus VAT during this period, within {{payment_days|number}} days of our invoice. The normal price is {{normal_price|amount, currency and period}}.</p>
+<p data-if="later_price" data-label="fix the price after the design partnership now">If you become a customer by {{offer_until|date}}, you pay {{later_price_text|for example 30 percent less than the list price}} for {{later_price_period|for example the first 12 months}}. Nothing starts by itself: you sign a new contract or you leave.</p>
+<aside class="note">Always write a duration for the discount. "For life" and "the best price you give anyone" follow you into every later deal and into the funding round. If they pay nothing, ask your accountant how to record a free service.</aside>
+</section>
+
+<section class="clause" id="yours">
+<h2>What {{theirs.short}} does</h2>
+<p>You give us about {{hours|number}} hours of {{people|which people, for example two site managers}} per {{hours_period|month or week}}: {{sessions|for example one call every two weeks and one visit}}.</p>
+<p>You tell us what works and what does not. We may use your feedback, ideas and suggestions in our products, for ever and without payment. We do not name you or show your data when we do.</p>
+<p data-if="reference=yes" data-label="permission to name the customer">We may say that you are a design partner of {{service_name}} and show your name and logo on our website and in presentations. We show you a longer text, a quote or a case study first and publish it only if you agree. You can withdraw this permission at any time for the future.</p>
+<p data-if="reference=ask">We do not name you in public. If the period goes well, we will ask you for a short quote, and you are free to say no.</p>
+<aside class="note">Time is the price here. If they cannot name the people and hours, they are not a design partner. A large company may need its communication team to approve the logo: start with "ask" and get the quote when they are happy.</aside>
+</section>
+
+<section class="clause" id="data">
+<h2>Data and confidentiality</h2>
+<p>What you put into the product stays yours. We use it only to run and improve the product for you, and never to train AI models of ours or of others.</p>
+<p data-if="!personal_data" data-label="will the product hold personal data of the partner's staff or customers">Please do not enter personal data. Use invented or anonymous examples.</p>
+<p data-if="personal_data">Because the product will hold personal data, we sign the data processing agreement dated {{dpa_date|date}} before you enter any.</p>
+<p>Each of us keeps the other's non-public information confidential, uses it only for this cooperation, and does so for {{confidentiality_period|for example 3 years}} after it ends.</p>
+<aside class="note">Names and work email addresses of their staff are personal data too. "False" is right only if accounts can be created without them, or if you hold them as your own controller under your privacy policy. When in doubt choose "true" and use the skill data-processing-agreement.</aside>
+</section>
+
+<section class="clause" id="ownership">
+<h2>Who owns what</h2>
+<p>The product, its code and everything we build during this period belong to {{ours.short}}, also where an idea came from you. You get no shares and no exclusivity, and we get no claim to your data, documents or know-how.</p>
+</section>
+
+<section class="clause" id="end">
+<h2>How it ends</h2>
+<p>This ends on {{end_date}}. Either of us may stop earlier with {{stop_days|number}} days' notice by email, without giving a reason.</p>
+<p>We give you a copy of your data in {{export_format|for example CSV}} if you ask within {{export_days|number}} days after the end. After that we delete it.</p>
+</section>
+
+<section class="clause" id="liability">
+<h2>If something goes wrong</h2>
+<p>You are testing an unfinished product<span data-if="fee=free"> without payment</span>. So we give no guarantee that it works, is available or fits a purpose.</p>
+<p>We are liable without limit for damage we cause intentionally or by gross negligence, for injury to people, and wherever the law does not allow a limit.<span data-if="law!=de" data-label="which country's law applies: pl, de, fr, nl, ee, uk or other"> For everything else our total liability is limited to {{liability_cap|a fixed sum, for example EUR 1,000}}.</span><span data-if="law=de"> For ordinary negligence we are liable only if we breach a duty that is essential for this cooperation, and only for damage that was foreseeable and is typical for it.</span></p>
+<aside class="note">A total exclusion fails almost everywhere: references/liability-and-caps.md. A small fixed sum is more believable than zero. For German law a sum in a standard text is unsafe, so the German option limits the kind of damage instead.</aside>
+</section>
+
+<section class="clause" id="law">
+<h2>Law</h2>
+<p>{{governing_law|for example Polish}} law applies and the courts of {{courts|city}} decide disputes.</p>
+</section>
+
+<p>Kind regards, {{ours.signatory}}, for {{ours.name}}. {{theirs.short}} agrees to this letter by signing below. An electronic signature is enough.</p>
+
+<table class="signatures">
+<tr><td><strong>{{ours.short}}</strong></td><td><strong>{{theirs.short}}</strong></td></tr>
+<tr><td>{{ours.signatory}}<br><br><span class="blank"></span><br>Date: <span class="blank"></span></td><td>{{theirs.signatory}}<br><br><span class="blank"></span><br>Date: <span class="blank"></span></td></tr>
+</table>
+</body>
+</html>

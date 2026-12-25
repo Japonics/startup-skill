@@ -1,0 +1,211 @@
+<!doctype html>
+<html lang="pl">
+<head>
+<meta charset="utf-8">
+<meta name="review" content="lawyer">
+<title>Umowa abonamentowa (SaaS)</title>
+</head>
+<body>
+<h1>Umowa abonamentowa (SaaS)</h1>
+<p class="meta">Wersja {{agreement_version|wersja albo data tego tekstu}}. Data zawarcia: {{agreement_date|data ostatniego podpisu, na przykład 1 lutego 2027, bez "r."}} r.</p>
+
+<table>
+<thead><tr><th>Strona</th><th>Firma i numer w rejestrze</th><th>Adres i e-mail do doręczeń</th><th>Reprezentacja</th></tr></thead>
+<tbody>
+<tr><td><strong>{{ours.short|skrócona nazwa naszej firmy}}</strong><br>Dostawca</td><td>{{ours.name|pełna firma z rejestru}}, {{ours.register|rejestr i numer, na przykład KRS albo CEIDG}}</td><td>{{ours.address|adres siedziby}}<br>{{ours.email|e-mail czytany w każdy dzień roboczy}}</td><td>{{ours.signatory|imię, nazwisko i funkcja}}</td></tr>
+<tr><td><strong>{{theirs.short|skrócona nazwa drugiej strony}}</strong><br>Klient</td><td>{{theirs.name|pełna firma z rejestru}}, {{theirs.register|rejestr i numer, na przykład KRS albo CEIDG}}</td><td>{{theirs.address|adres siedziby}}<br>{{theirs.email|e-mail drugiej strony do zawiadomień}}</td><td>{{theirs.signatory|imię, nazwisko i funkcja}}</td></tr>
+</tbody>
+</table>
+<aside class="note">Przepisz nazwy i numery z KRS albo CEIDG, a nie ze stopki e-maila. Sprawdź tam sposób reprezentacji. Jeżeli zarząd jest wieloosobowy, a umowa spółki milczy, potrzeba dwóch członków zarządu albo członka zarządu z prokurentem (KSH art. 205 § 1). Zajrzyj też do umowy spółki, czy wyłącza art. 230 KSH: references/form-and-signature.md, część 4.</aside>
+
+<section class="clause" id="documents">
+<h2>Czego dotyczy umowa</h2>
+<p>Dostawca udostępnia Klientowi w abonamencie usługę {{service_name|nazwa usługi}} (<strong>Usługa</strong>). Opis Usługi: {{service_description|jedno lub dwa zdania o tym, co robi}}.</p>
+<p>Każde <strong>Zamówienie</strong> podpisane przez obie strony na podstawie tej umowy określa, co Klient kupuje, na jak długo i za ile. Na <strong>Umowę</strong> składają się: Zamówienie, ten dokument z załącznikiem oraz dokumenty wymienione w Zamówieniu.</p>
+<p>Jeżeli te dokumenty są ze sobą sprzeczne, obowiązuje kolejność: umowa powierzenia przetwarzania danych w sprawach danych osobowych, potem Zamówienie, potem ten dokument, potem pozostałe dokumenty.</p>
+<p>Ogólne warunki stron, na przykład warunki zakupu na zamówieniu albo w portalu dla dostawców, nie obowiązują, nawet jeżeli druga strona się im nie sprzeciwi.</p>
+<aside class="note">Jedna umowa, wiele zamówień: prawnik klienta czyta długi tekst tylko raz. Duży klient przyśle własne warunki zakupu albo każe je zaakceptować w portalu. Gdy obie firmy używają sprzecznych wzorców, sprzeczne postanowienia odpadają (KC art. 385[4] § 1), więc ten akapit jest potrzebny. Rozwiązanie: przyjmij zamówienie jako numer do faktury i odpisz, że obowiązuje ta umowa. Jeżeli klient nalega na własny wzór, użyj skilla contract-review.</aside>
+</section>
+
+<section class="clause" id="service">
+<h2>Korzystanie z Usługi</h2>
+<p>W czasie obowiązywania Zamówienia Klient może korzystać z Usługi we własnej działalności, w granicach Zamówienia. Prawo to jest niewyłączne. Klient nie może go sprzedać ani przekazać innym.</p>
+<p>Jeżeli korzystanie z Usługi wymaga licencji na program komputerowy, Dostawca udziela jej na czas obowiązywania Zamówienia, bez ograniczeń terytorialnych i bez prawa do sublicencji. Licencja obejmuje uruchamianie, wyświetlanie i stosowanie programu oraz jego czasowe zwielokrotnianie w pamięci urządzeń, w zakresie potrzebnym do korzystania z Usługi. Opłaty obejmują wynagrodzenie za licencję.</p>
+<p><strong>Użytkownik</strong> to osoba, której Klient pozwala korzystać z Usługi, na przykład pracownik albo współpracownik. Konta są osobiste. Klient odpowiada za Użytkowników jak za siebie.</p>
+<p data-if="affiliates" data-label="z usługi mogą korzystać spółki z grupy klienta">Z Usługi mogą też korzystać, w tych samych granicach, spółki, które kontrolują Klienta, są przez niego kontrolowane albo pozostają z nim pod wspólną kontrolą. Klient odpowiada za nie jak za siebie i tylko on zgłasza ich roszczenia, także o naprawienie ich szkody.</p>
+<p>Klient:</p>
+<ol>
+<li>nie narusza prawa ani praw innych osób za pomocą Usługi i nie wprowadza do niej treści bezprawnych ani złośliwego oprogramowania;</li>
+<li>nie obchodzi zabezpieczeń ani limitów Usługi i nie testuje jej bezpieczeństwa bez zgody udzielonej na piśmie lub e-mailem;</li>
+<li>nie kopiuje i nie dekompiluje Usługi, poza przypadkami, w których prawo na to pozwala bez zgody uprawnionego;</li>
+<li>nie odsprzedaje Usługi i nie używa jej do zbudowania konkurencyjnej kopii.</li>
+</ol>
+<p>Dostawca może ulepszać i zmieniać Usługę. Jeżeli zmiana usunie albo istotnie pogorszy funkcję, za którą Klient płaci, Dostawca uprzedza o niej co najmniej {{change_notice_days|liczba}} dni wcześniej. Klient może wtedy wypowiedzieć Zamówienie, którego dotyczy zmiana, ze skutkiem na dzień zmiany. Dostawca zwraca wówczas opłaty za okres po tym dniu.</p>
+<aside class="note">Klienci często chcą stałej listy funkcji na cały okres. Zaproponuj ostatni akapit: to jest to, czego naprawdę potrzebują. Licencja bez innych ustaleń trwa pięć lat i obejmuje tylko kraj siedziby licencjobiorcy (prawo autorskie, art. 66 ust. 1), a obejmuje tylko pola wyraźnie wymienione (art. 41 ust. 2). Stąd drugi akapit. Kopii zapasowej, badania działania programu i dekompilacji potrzebnej do współdziałania z innym programem nie można w umowie zakazać (art. 75 ust. 2 i 3 oraz art. 76).</aside>
+</section>
+
+<section class="clause" id="quality">
+<h2>Jakość, dostępność i wsparcie</h2>
+<p>Dostawca świadczy Usługę z należytą starannością, z uwzględnieniem zawodowego charakteru swojej działalności, tak jak opisują ją Zamówienie i dokumentacja pod adresem {{docs_url|adres strony}}. Dokumentacja podaje też wymagania techniczne. Zgłoszenia i reklamacje Klient wysyła na adres e-mail Dostawcy z pierwszej strony, a Dostawca odpowiada na nie bez zbędnej zwłoki.</p>
+<p data-if="sla=yes" data-label="czy obiecujemy mierzoną dostępność w umowie SLA">Dostępność, czasy wsparcia i bonifikaty określa umowa o poziomie usług (SLA) wymieniona w Zamówieniu.</p>
+<p data-if="sla=no">Dostawca dba o to, żeby Usługa była stale dostępna, ale nie obiecuje określonego procentu dostępności. Planowane prace zapowiada co najmniej {{maintenance_notice|na przykład 2 dni robocze}} wcześniej. Kontakt do wsparcia: {{support_channel|adres e-mail albo czat}}. Godziny wsparcia: {{support_hours|godziny i strefa czasowa}}, w dni robocze.</p>
+<p>Jeżeli Usługa nie działa zgodnie z opisem, Dostawca naprawia ją w rozsądnym czasie. Jeżeli mu się to nie uda mimo dodatkowego, odpowiedniego terminu wyznaczonego przez Klienta, Klient może żądać obniżenia opłaty za okres, w którym Usługa działała wadliwie. Może też wypowiedzieć Zamówienie, którego to dotyczy. Dostawca zwraca wtedy opłaty za okres po jego zakończeniu.</p>
+<p>Zasady z tego punktu zastępują rękojmię za wady Usługi inne niż wady prawne. Nie wyłączają roszczeń o naprawienie szkody.</p>
+<aside class="note">Nie wpisuj procentu, którego nie mierzysz. Najpierw uruchom scripts/sla_calc.py na prawdziwej historii awarii. "Nie mamy SLA" to uczciwa odpowiedź młodego produktu, a klient i tak ma tu środki ochrony. Usługi świadczone drogą elektroniczną wymagają regulaminu z zakresem usług, wymaganiami technicznymi, zakazem treści bezprawnych, warunkami zawarcia i zakończenia oraz trybem reklamacji (ustawa o świadczeniu usług drogą elektroniczną, art. 8). Ta umowa zawiera te elementy, ale zapytaj prawnika, czy w Twoim przypadku wystarczy. Rękojmię między przedsiębiorcami można wyłączyć (KC art. 558 § 1). Klient, który chce skreślić ten akapit, niewiele Ci zabierze.</aside>
+</section>
+
+<section class="clause" id="fees">
+<h2>Opłaty i płatność</h2>
+<p>Klient płaci opłaty określone w Zamówieniu. Są to kwoty netto. Dostawca dolicza do nich VAT i podobne podatki, jeżeli wymaga tego prawo.</p>
+<p>Termin płatności wynosi {{payment_days|liczba}} dni od doręczenia faktury. Dostawca wystawia i doręcza faktury w sposób, którego wymagają przepisy, w tym przez Krajowy System e-Faktur, jeżeli ma on zastosowanie.</p>
+<p>Od kwoty niezapłaconej w terminie Klient płaci, bez wezwania, odsetki w wysokości odsetek ustawowych za opóźnienie w transakcjach handlowych. Dotyczy to także faktur wystawionych z góry. Dostawcy przysługuje też rekompensata za koszty odzyskiwania należności, gdy przewiduje ją ustawa.</p>
+<p>Jeżeli Klient w dobrej wierze kwestionuje część faktury, przed terminem płatności podaje powód i płaci resztę.</p>
+<p>Ceny nie zmieniają się w trakcie okresu Zamówienia. Na kolejny okres Dostawca może je podnieść najwyżej o {{price_increase_limit|na przykład 5 procent albo nazwany wskaźnik}}, jeżeli zawiadomi o tym Klienta co najmniej {{price_notice_days|liczba}} dni przed odnowieniem. Klient może wtedy zrezygnować z odnowienia, nawet jeżeli minął zwykły termin na rezygnację. Ma na to {{price_exit_days|liczba}} dni od otrzymania zawiadomienia.</p>
+<p>Strona, która jest dużym przedsiębiorcą, składa drugiej stronie oświadczenie o tym najpóźniej w chwili zawarcia Umowy.</p>
+<aside class="note">Podstawy z ustawy o przeciwdziałaniu nadmiernym opóźnieniom w transakcjach handlowych. Do 60 dni bez dodatkowych warunków, dłużej tylko z wyraźnym ustaleniem, które nie jest rażąco nieuczciwe wobec wierzyciela (art. 7 ust. 2). Gdy płaci duży przedsiębiorca, a sprzedaje mikro, mały lub średni, 60 dni to granica bez wyjątku (art. 7 ust. 2a). Duży ma obowiązek oświadczyć, że nim jest (art. 4c). Rekompensata to równowartość 40, 70 albo 100 euro, zależnie od kwoty (art. 10). Tych praw nie można wyłączyć (art. 13 ust. 1). Od 31. dnia, także przy dłuższym terminie, wierzyciel, który nie jest duży, może żądać odsetek ustawowych (art. 5). Nie wolno ustalać daty doręczenia faktury (art. 8a). Odsetki od faktur z góry zapisano osobno, bo ustawa wiąże swoje odsetki ze spełnionym już świadczeniem (art. 7 ust. 1). Dłuższy termin wymieniaj na roczną płatność z góry: references/late-payment.md. KSeF i moment doręczenia faktury omów z księgowością. Nieograniczone prawo do podwyżek prawnik klienta skreśli jako pierwsze.</aside>
+</section>
+
+<section class="clause" id="data">
+<h2>Dane Klienta</h2>
+<p><strong>Dane Klienta</strong> to wszystko, co Klient i jego Użytkownicy wprowadzają do Usługi, oraz to, co Usługa z tego dla nich tworzy. W stosunkach między stronami należą one do Klienta.</p>
+<p>Dostawca używa Danych Klienta tylko po to, żeby świadczyć, zabezpieczać i wspierać Usługę, na polecenie Klienta oraz wtedy, gdy wymaga tego prawo.</p>
+<p data-if="training=never" data-label="czy na danych klienta wolno trenować modele AI">Dostawca nie używa Danych Klienta do trenowania modeli AI i nie pozwala na to swoim dostawcom.</p>
+<p data-if="training=opt-in">Dostawca używa Danych Klienta do trenowania lub ulepszania modeli AI tylko wtedy, gdy administrator po stronie Klienta włączy to w ustawieniach. W każdej chwili może to wyłączyć na przyszłość.</p>
+<p data-if="usage_statistics" data-label="zgoda na anonimowe statystyki użycia">Dostawca może liczyć, jak używana jest Usługa. Może publikować i wykorzystywać takie dane liczbowe, jeżeli nie da się z nich rozpoznać Klienta ani żadnej osoby.</p>
+<p>Jeżeli Dostawca przetwarza dane osobowe w imieniu Klienta, obowiązuje umowa powierzenia przetwarzania danych wymieniona w Zamówieniu. Strony podpisują ją wcześniej.</p>
+<p>Klient dba o to, żeby mógł zgodnie z prawem wprowadzać dane do Usługi. W czasie trwania Umowy może w każdej chwili pobrać Dane Klienta.</p>
+<p>Jeżeli organ spoza Unii Europejskiej zażąda od Dostawcy Danych Klienta, Dostawca zawiadamia Klienta przed odpowiedzią, chyba że prawo tego zabrania. Udostępnia tylko to, co musi. Strona {{jurisdiction_url|adres strony}} podaje, jurysdykcji którego kraju podlega infrastruktura i jak dane są chronione przed bezprawnym dostępem obcych organów.</p>
+<aside class="note">Nie proś o licencję na "ulepszanie produktu", której nikt nie umie wyjaśnić, bo klienci czytają ten punkt najpierw. Umowa powierzenia jest obowiązkowa, gdy przetwarzasz dane osobowe w imieniu klienta (RODO art. 28 ust. 3). Ostatni akapit wynika z aktu o danych, rozporządzenie (UE) 2023/2854, art. 28 i 32. Jeżeli Twoja usługa jest usługą przetwarzania danych, ta strona musi istnieć i być wskazana w umowie.</aside>
+</section>
+
+<section class="clause" id="ai" data-if="ai_features" data-label="usługa ma funkcje AI">
+<h2>Funkcje AI</h2>
+<p>Niektóre funkcje używają sztucznej inteligencji: {{ai_functions|które funkcje}}. Listę dostawców modeli i miejsc przetwarzania danych zawiera strona {{ai_list_url|adres strony}}.</p>
+<p>Wyniki AI mogą być błędne albo niepełne, nawet gdy brzmią pewnie. Zanim Klient oprze na nich decyzję, która dotyczy ludzi, pieniędzy albo bezpieczeństwa, sprawdza je właściwa osoba po jego stronie.</p>
+<p>W stosunkach między stronami wyniki należą do Klienta, o ile istnieją do nich prawa. Dostawca nie zapewnia, że chroni je prawo autorskie ani że inni nie otrzymają podobnych wyników.</p>
+<p>Dostawca dba o to, żeby osoby rozmawiające z systemem AI w Usłudze mogły to rozpoznać, i oznacza wygenerowane treści tak, jak wymaga prawo. Klient nie usuwa tych oznaczeń i sam przekazuje informacje, do których prawo zobowiązuje podmiot stosujący system AI.</p>
+<p>Klient nie używa funkcji AI do celów, których akt w sprawie sztucznej inteligencji, rozporządzenie (UE) 2024/1689, zakazuje albo które zalicza do wysokiego ryzyka, takich jak wybór lub ocena pracowników albo decyzje kredytowe. Wyjątkiem jest cel, na który strony zgodziły się na piśmie.</p>
+<p data-if="ai_switch" data-label="klient może wyłączyć funkcje AI">Klient może wyłączyć funkcje AI. Pozostała część Usługi działa dalej.</p>
+<aside class="note">Akapit o celach zakazanych i wysokiego ryzyka usuń tylko wtedy, gdy produkt powstał właśnie do takiego użycia. Masz wtedy obowiązki dostawcy systemu wysokiego ryzyka: najpierw użyj skilla ai-act-check. Jeżeli oprogramowanie działa samo, na przykład wysyła, kupuje albo usuwa, ten punkt nie wystarczy: użyj skilla ai-agent-liability. Terminy stosowania aktu o AI zmieniono w 2026 roku, sprawdź aktualny tekst.</aside>
+</section>
+
+<section class="clause" id="security">
+<h2>Bezpieczeństwo</h2>
+<p>Dostawca chroni Usługę i Dane Klienta środkami odpowiednimi do ryzyka i aktualnego stanu wiedzy technicznej. Opisuje je dokument: {{security_document|nazwa i wersja dokumentu}}. Dostawca może je zmieniać, jeżeli ochrona nie staje się słabsza.</p>
+<p>Jeżeli Dostawca stwierdzi incydent bezpieczeństwa, który dotyczy Danych Klienta, zawiadamia Klienta bez zbędnej zwłoki, najpóźniej w ciągu {{incident_hours|liczba}} godzin. Podaje, co się stało, których danych to dotyczy i co robi. Krótsze terminy z umowy powierzenia przetwarzania danych mają pierwszeństwo.</p>
+<p>Dostawca raz w roku odpowiada na rozsądne pytania o bezpieczeństwo. Jeżeli to nie wystarcza do kontroli, której prawo wymaga od Klienta, strony uzgadniają termin i zakres audytu, w godzinach pracy i bez dostępu do danych innych klientów. Każda strona ponosi własne koszty, Dostawca do {{audit_days|liczba}} dni roboczych w roku.</p>
+<aside class="note">Wymień tylko te środki, które istnieją. Nieprawdziwy dokument o bezpieczeństwie jest gorszy niż krótki. Klient ma na zgłoszenie niektórych naruszeń danych osobowych 72 godziny (RODO art. 33 ust. 1), więc poprosi Cię o 24. Zgódź się tylko wtedy, gdy ktoś naprawdę dyżuruje. Częste żądanie to nieograniczone darmowe audyty, a limit dni jest Twoją odpowiedzią. Ankiety: skill security-questionnaire.</aside>
+</section>
+
+<section class="clause" id="confidentiality">
+<h2>Poufność</h2>
+<p>Każda ze stron zachowuje w poufności to, czego dowie się od drugiej strony i co jest oznaczone jako poufne albo w oczywisty sposób takie jest. Dotyczy to także cen, dokumentów o bezpieczeństwie i Danych Klienta. Używa tych informacji tylko na potrzeby Umowy i udostępnia je tylko osobom i doradcom, którzy ich potrzebują i są zobowiązani do poufności.</p>
+<p>Nie dotyczy to informacji, które są lub staną się publiczne bez naruszenia Umowy, były już znane zgodnie z prawem, pochodzą zgodnie z prawem od kogoś innego albo zostały opracowane samodzielnie. Strona może ujawnić to, czego wymaga przepis, sąd albo organ. Jeżeli wolno, najpierw uprzedza o tym drugą stronę.</p>
+<p>Obowiązki te trwają także po zakończeniu Umowy, przez {{confidentiality_period|na przykład 3 lata}}. Tajemnicę przedsiębiorstwa strony chronią tak długo, jak długo pozostaje tajemnicą, a Dane Klienta do czasu ich usunięcia.</p>
+</section>
+
+<section class="clause" id="rights">
+<h2>Prawa do Usługi i uwagi Klienta</h2>
+<p>Usługa, jej oprogramowanie, wygląd i dokumentacja należą do Dostawcy albo jego licencjodawców. Klient ma tylko te prawa, które daje mu Umowa.</p>
+<p>Dostawca może swobodnie i bezpłatnie używać sugestii i uwag Klienta. Nie obejmuje to Danych Klienta ani informacji poufnych. Jeżeli uwaga jest utworem, Klient udziela Dostawcy nieodpłatnej, niewyłącznej licencji, bez ograniczeń terytorialnych i na czas nieoznaczony, z prawem do sublicencji. Licencja obejmuje utrwalanie, zwielokrotnianie, zmienianie, włączanie do produktów i rozpowszechnianie, w tym publiczne udostępnianie w internecie, oraz korzystanie z opracowań.</p>
+<p data-if="reference=yes" data-label="zgoda na podanie nazwy klienta">Dostawca może podawać nazwę Klienta jako swojego klienta i pokazywać jego logo na swojej stronie i w prezentacjach, zgodnie z otrzymanymi zasadami używania marki. Klient może to w każdej chwili cofnąć na przyszłość.</p>
+<p data-if="reference=ask">Dostawca podaje publicznie nazwę Klienta tylko za jego wcześniejszą zgodą, wyrażoną co najmniej e-mailem.</p>
+<aside class="note">Niektórzy klienci chcą mieć prawa do wszystkiego, co dla nich zrobisz. Rozszerzenie na zamówienie należy do osobnego zakresu prac, w którym decydujecie o prawach tylko do tego elementu. W umowie abonamentowej nigdy nie pisz, że "wszystkie rezultaty należą do klienta".</aside>
+</section>
+
+<section class="clause" id="claims">
+<h2>Roszczenia osób trzecich</h2>
+<p>Jeżeli ktoś twierdzi, że sama Usługa narusza jego prawa autorskie, patent, znak towarowy albo tajemnicę przedsiębiorstwa, Dostawca na własny koszt prowadzi obronę Klienta albo przystępuje do sporu po jego stronie. Zwalnia też Klienta z obowiązku zapłaty kwot, które zasądzi sąd albo które Dostawca uzgodni w ugodzie. Jeżeli Klient już je zapłacił, Dostawca je zwraca.</p>
+<p>Dostawca może wtedy uzyskać prawo do dalszego świadczenia Usługi albo zmienić ją tak, żeby nie naruszała praw. Jeżeli żadne z tych rozwiązań nie jest rozsądne, może wypowiedzieć Zamówienie, którego to dotyczy, i zwraca opłaty za okres po jego zakończeniu.</p>
+<p>Dostawca nie odpowiada na tej podstawie w zakresie, w jakim roszczenie wynika z Danych Klienta, ze zmiany, której nie dokonał Dostawca, albo z użycia niezgodnego z dokumentacją.</p>
+<p>Jeżeli ktoś kieruje roszczenie do Dostawcy dlatego, że Dane Klienta albo użycie Usługi przez Klienta niezgodne z Umową naruszają prawo lub cudze prawa, Klient broni Dostawcy i zwalnia go z obowiązku zapłaty na takich samych zasadach. Nie dotyczy to sytuacji, gdy Klient nie ponosi winy.</p>
+<p>Strona, do której skierowano roszczenie, niezwłocznie zawiadamia drugą stronę, pozwala jej prowadzić obronę i pomaga jej na jej koszt. Bez jej zgody niczego nie uznaje i nie zawiera ugody.</p>
+<aside class="note">Prawo polskie nie zna "indemnity" jako osobnej instytucji. Działa tu przyjęcie odpowiedzialności szerszej niż ustawowa (KC art. 473 § 1) i obowiązek zwolnienia z długu na wzór art. 392 KC. W procesie strona pozwana sama jest stroną, dlatego umowa mówi też o przystąpieniu do sporu (interwencja uboczna, KPC art. 76). Klient powinien przypozwać Dostawcę (KPC art. 84). Zanim obiecasz pierwszy akapit, sprawdź, czy kod jest Twój: skill ip-and-open-source. Obietnicy co do patentów nie da się w pełni sprawdzić. Rozwiązanie: tylko patenty, o których wiesz. Kwota mieści się w podwyższonym limicie odpowiedzialności.</aside>
+</section>
+
+<section class="clause" id="liability">
+<h2>Odpowiedzialność</h2>
+<p id="unlimited">Umowa nie ogranicza odpowiedzialności za szkodę wyrządzoną umyślnie, za szkodę na osobie ani odpowiedzialności, której prawo nie pozwala ograniczyć, na przykład za produkt niebezpieczny.<span data-if="gross_unlimited" data-label="rażące niedbalstwo jest poza limitem"> Nie ogranicza też odpowiedzialności za szkodę wyrządzoną wskutek rażącego niedbalstwa.</span></p>
+<p id="cap">W pozostałych przypadkach łączna odpowiedzialność każdej ze stron za wszystkie zdarzenia z jednego roku Umowy jest ograniczona. Limit wynosi: {{liability_cap|na przykład 100 procent opłat za ten rok Umowy, nie mniej niż 100 000 zł}}. Obowiązuje niezależnie od podstawy prawnej, także przy odpowiedzialności za czyn niedozwolony. Rok Umowy to każde kolejne 12 miesięcy od początku pierwszego Zamówienia.</p>
+<p data-if="raised_cap" data-label="wyższy limit za dane, poufność i roszczenia osób trzecich">Za naruszenie zasad dotyczących Danych Klienta, bezpieczeństwa, poufności i roszczeń osób trzecich (pkt <a data-ref="data"></a>, <a data-ref="security"></a>, <a data-ref="confidentiality"></a> i <a data-ref="claims"></a>) oraz umowy powierzenia przetwarzania danych obowiązuje zamiast tego limit: {{raised_cap_text|na przykład trzykrotność tej kwoty albo suma ubezpieczenia}}. Limitów się nie sumuje.</p>
+<p>W przypadkach objętych limitem żadna ze stron nie odpowiada za utracone korzyści drugiej strony, w tym utracony zysk i przychód. Za stratę, którą należy naprawić, uważa się w szczególności uzasadnione koszty odtworzenia danych, zawiadomienia osób, których dane dotyczą, i koniecznej usługi zastępczej.</p>
+<p>Obowiązek zapłaty opłat przez Klienta nie jest ograniczony i nie wlicza się do limitu. Bonifikaty wliczają się do limitu Dostawcy.</p>
+<p>Każda ze stron podejmuje rozsądne działania, żeby szkoda była jak najmniejsza. Ten punkt nie dotyczy roszczeń osób, których dane dotyczą, ani decyzji organów.</p>
+<aside class="note">O ten punkt będziecie negocjować. Ustal kwoty przed pierwszą rozmową, na podstawie polisy i najgorszego zdarzenia, jakie umiesz sobie wyobrazić. Typowa droga, jako praktyczna reguła: klient chce odpowiedzialności bez limitu, Ty proponujesz opłaty za rok, spotykacie się przy wyższej kwocie tylko za dane. Nigdy nie przyjmuj braku limitu za zwykłe niedbalstwo, bo jedno roszczenie kończy firmę. Odpowiedzialności za szkodę umyślną nie da się wyłączyć (KC art. 473 § 2). Rażące niedbalstwo w limicie jest między przedsiębiorcami spotykane, ale we wzorcu dla wielu klientów ryzykowne w świetle art. 353[1] i 58 KC: niech oceni to prawnik i powiedz o tym klientowi otwarcie. Pojęcie "szkoda pośrednia" nie ma definicji w kodeksie, dlatego tekst używa podziału na stratę i utracone korzyści z art. 361 § 2 KC. Jeżeli klient prowadzi jednoosobową działalność, a umowa nie ma dla niego charakteru zawodowego, limit może go nie wiązać (KC art. 385[5]). references/liability-and-caps.md ma obliczenie.</aside>
+</section>
+
+<section class="clause" id="term">
+<h2>Czas trwania i zakończenie</h2>
+<p>Ta umowa obowiązuje od {{agreement_date}} r. i trwa tak długo, jak długo obowiązuje choć jedno Zamówienie. Początek, okres i odnowienie każdego Zamówienia określa samo Zamówienie. W trakcie okresu Zamówienia strona może wypowiedzieć Umowę tylko w przypadkach, które przewiduje Umowa, oraz z ważnych powodów.</p>
+<p>Z ważnego powodu każda ze stron może wypowiedzieć Umowę ze skutkiem natychmiastowym. Takim powodem jest w szczególności istotne naruszenie Umowy, którego druga strona nie usunęła w ciągu {{cure_days|liczba}} dni od wezwania z opisem naruszenia. Uprawnienia, których prawo nie pozwala wyłączyć, pozostają bez zmian.</p>
+<p>Dostawca może też wypowiedzieć Umowę, jeżeli bezsporna faktura nadal jest niezapłacona po upływie {{unpaid_end_days|liczba}} dni od wezwania, które zapowiadało ten krok.</p>
+<p>Jeżeli Klient wypowie Umowę dlatego, że Dostawca ją naruszył, Dostawca zwraca opłaty za okres po jej zakończeniu.</p>
+<p>Wypowiedzenie wymaga formy dokumentowej i jest wysyłane e-mailem na adres z pierwszej strony. Klient może też użyć funkcji rezygnacji w Usłudze, jeżeli ona istnieje.</p>
+<aside class="note">Do usług nieuregulowanych osobno stosuje się przepisy o zleceniu (KC art. 750). Bez umownych zasad klient mógłby wypowiedzieć w każdym czasie (art. 746 § 1), dlatego pierwszy akapit wiąże obie strony na czas Zamówienia. Prawa do wypowiedzenia z ważnych powodów nie można się z góry zrzec (art. 746 § 3), więc nie obiecuj ani nie żądaj "umowy bez możliwości wypowiedzenia". Forma dokumentowa wypowiedzenia odpowiada art. 77 § 2 KC.</aside>
+</section>
+
+<section class="clause" id="suspension">
+<h2>Zawieszenie dostępu</h2>
+<p>Dostawca może zablokować dostęp, tylko w koniecznym zakresie i przez konieczny czas, jeżeli:</p>
+<ol>
+<li>sposób korzystania zagraża bezpieczeństwu Usługi albo innych klientów;</li>
+<li>wymaga tego prawo albo organ;</li>
+<li>bezsporna faktura jest niezapłacona po upływie {{suspend_days|liczba}} dni od wezwania, które zapowiadało blokadę.</li>
+</ol>
+<p>Dostawca uprzedza o blokadzie, a w razie zagrożenia zawiadamia o niej od razu po fakcie. Podaje powód i przywraca dostęp, gdy tylko powód ustanie. Nie usuwa Danych Klienta z powodu blokady, a Klient nadal może otrzymać ich kopię.</p>
+</section>
+
+<section class="clause" id="leaving">
+<h2>Odejście i zabranie danych</h2>
+<p data-if="data_act" data-label="usługa jest usługą przetwarzania danych według aktu o danych (zwykły SaaS: przyjmij, że tak)">Klient może w każdej chwili, także w trakcie okresu Zamówienia, zawiadomić Dostawcę e-mailem, że chce (a) przejść do innego dostawcy, którego dane wtedy podaje, (b) przenieść się do własnych systemów albo (c) usunąć swoje dane. Okres zawiadomienia wynosi {{switch_notice|najwyżej 2 miesiące, na przykład 30 dni}}.</p>
+<p data-if="data_act">W przypadkach (a) i (b) zmiana dostawcy kończy się w ciągu 30 dni kalendarzowych od upływu okresu zawiadomienia. W tym czasie Umowa nadal obowiązuje, a Dostawca rozsądnie pomaga Klientowi i osobom przez niego wskazanym. Z należytą starannością utrzymuje ciągłość Usługi, ostrzega o znanych zagrożeniach dla ciągłości i zapewnia wysoki poziom bezpieczeństwa danych, także podczas ich przesyłania i odbioru.</p>
+<p data-if="data_act">Jeżeli 30 dni jest technicznie niewykonalne, Dostawca zawiadamia o tym w ciągu 14 dni roboczych od żądania, podaje powody i wskazuje inny okres, nie dłuższy niż 7 miesięcy. Klient może raz przedłużyć okres przejściowy o czas, którego potrzebuje.</p>
+<p data-if="data_act">Umowa kończy się, gdy zmiana dostawcy zostanie skutecznie zakończona, a w przypadku (c) z upływem okresu zawiadomienia. Dostawca potwierdza Klientowi jej zakończenie.</p>
+<p data-if="data_act">Dostawca wspiera plan odejścia Klienta potrzebnymi informacjami. Załącznik nr <a data-ref="export"></a> wymienia, co można wyeksportować, a czego nie. Strona {{register_url|adres strony}} pokazuje aktualne struktury i formaty danych oraz sposób zmiany dostawcy.</p>
+<p data-if="data_act">Dostawca nie pobiera opłat za zmianę dostawcy.<span data-if="early_exit=refund" data-label="co dzieje się z opłatami, gdy klient odchodzi w trakcie okresu"> Zwraca opłaty za okres po zakończeniu Umowy.</span><span data-if="early_exit=charge"> Jeżeli Umowa kończy się w ten sposób w trakcie okresu Zamówienia, Klient płaci opłatę za wcześniejsze zakończenie. Wynosi ona {{early_exit_share|na przykład 30 procent}} opłat za resztę tego okresu. Dostawca zwraca opłaty zapłacone z góry ponad tę kwotę. Zamówienie podaje tę opłatę przed podpisaniem.</span></p>
+<p>Po zakończeniu Umowy, bez względu na przyczynę, Klient może odebrać swoje dane w ciągu {{retrieval_days|liczba, co najmniej 30}} dni kalendarzowych<span data-if="data_act"> od końca okresu przejściowego, a jeżeli go nie było, od zakończenia Umowy</span>. Potem Dostawca całkowicie je usuwa i na żądanie to potwierdza. Kopie zapasowe są nadpisywane w ciągu {{backup_days|liczba}} dni od usunięcia i do tego czasu pozostają chronione. Dane, które Dostawca musi zachować na podstawie prawa, są zablokowane tylko przez wymagany czas.</p>
+<aside class="note">Tych punktów w umowie na piśmie wymaga rozdział VI aktu o danych, rozporządzenie (UE) 2023/2854, art. 25: najwyżej 2 miesiące zawiadomienia, 30 dni przejścia, co najmniej 30 dni na odbiór danych. Opłaty za zmianę dostawcy są zakazane od 12 stycznia 2027, a wcześniej nie mogą przekraczać kosztów (art. 29 ust. 1 do 3), więc tekst nie przewiduje żadnych. Opłata za wcześniejsze zakończenie to coś innego. Akt o niej wspomina i każe poinformować o niej przed umową (art. 29 ust. 4), ale nie może ona przeszkadzać w zmianie dostawcy (art. 23). Trzymaj ją wyraźnie poniżej pełnej reszty opłat i zapytaj prawnika. To cena za wcześniejsze zakończenie, a nie kara umowna, bo Klient niczego nie narusza. Projekt złagodzenia tych zasad, COM(2025) 837, nie był przyjęty, gdy powstawał ten tekst: sprawdź EUR-Lex. Ten punkt pomaga też sprzedawać: "możesz odejść ze swoimi danymi" kończy wiele obiekcji.</aside>
+</section>
+
+<section class="clause" id="changes">
+<h2>Zmiany umowy</h2>
+<p>Zmiana Umowy wymaga dokumentu podpisanego przez obie strony, pod rygorem nieważności. Wystarczy podpis elektroniczny, także niekwalifikowany, chyba że ustawa wymaga formy pisemnej.</p>
+<p>Dostawca może sam dostosować załącznik, dokumentację i dokument o bezpieczeństwie, jeżeli zmiana nie pogarsza sytuacji Klienta albo wymaga jej nowe prawo lub orzeczenie. Zawiadamia o tym co najmniej {{change_notice_days}} dni wcześniej.</p>
+<aside class="note">Zmiana umowy wymaga formy, którą strony przewidziały (KC art. 77 § 1), więc trzymaj się jej także przy drobiazgach. "Możemy zmienić warunki w każdej chwili, publikując je na stronie" nie pasuje do podpisanej umowy. Wzorzec zmieniony w trakcie umowy wiąże klienta tylko po doręczeniu, i jeżeli nie wypowie umowy w najbliższym terminie (KC art. 384[1]). Warunki online dla wielu małych klientów: skill terms-of-service.</aside>
+</section>
+
+<section class="clause" id="general">
+<h2>Pozostałe postanowienia</h2>
+<p>Dostawca może korzystać z podwykonawców, na przykład przy hostingu, i odpowiada za nich jak za siebie. Do podwykonawców, którzy przetwarzają dane osobowe, stosuje się umowę powierzenia przetwarzania danych.</p>
+<p>Żadna ze stron nie przenosi praw ani obowiązków z Umowy na inną osobę bez zgody drugiej strony. Zgody nie wolno odmówić bez ważnego powodu. Strony już teraz zgadzają się, żeby nabywca całego przedsiębiorstwa strony wstąpił w jej prawa i obowiązki, jeżeli może wykonywać Umowę. O takim przejściu druga strona dowiaduje się z wyprzedzeniem. Jeżeli nabywca jest jej konkurentem, może wypowiedzieć Umowę w ciągu {{transfer_exit_days|liczba}} dni od zawiadomienia.</p>
+<p>Strona nie odpowiada za niewykonanie Umowy w czasie, gdy uniemożliwia je siła wyższa, czyli zdarzenie zewnętrzne, którego nie mogła przewidzieć ani uniknąć mimo należytej staranności. Zawiadamia o niej drugą stronę niezwłocznie. Jeżeli siła wyższa trwa dłużej niż {{force_majeure_days|liczba}} dni, każda ze stron może wypowiedzieć Zamówienie, którego to dotyczy, a Dostawca zwraca opłaty za okres po jego zakończeniu. Awaria u podwykonawcy liczy się tylko wtedy, gdy jego samego dotknęła siła wyższa.</p>
+<p>Jeżeli jakieś postanowienie jest nieważne, w jego miejsce wchodzą przepisy prawa, a reszta Umowy obowiązuje.</p>
+<p>Zasady dotyczące poufności, praw, odpowiedzialności, zwrotu danych i sporów obowiązują także po zakończeniu Umowy.</p>
+<aside class="note">Wyjątek dla sprzedaży całej firmy jest dla Ciebie. Bez niego każdy klient może zablokować sprzedaż albo wymusić za zgodę zapłatę. Przejście obowiązków na nabywcę wymaga zgody drugiej strony, a zgoda wymaga formy pisemnej pod rygorem nieważności (KC art. 519 i 522). To drugi powód, obok wyboru sądu, żeby podpisać tę umowę własnoręcznie albo podpisem kwalifikowanym. Sprzedaż udziałów w Twojej spółce nie zmienia strony umowy, więc zgody nie wymaga. Zakaz przelewu wierzytelności przestaje działać, gdy klient jest dużym przedsiębiorcą, Ty nie, a on spóźnia się z zapłatą (ustawa o przeciwdziałaniu nadmiernym opóźnieniom, art. 9a).</aside>
+</section>
+
+<section class="clause" id="law">
+<h2>Prawo i spory</h2>
+<p>Umowa podlega prawu polskiemu, z wyłączeniem norm kolizyjnych i Konwencji Narodów Zjednoczonych o umowach międzynarodowej sprzedaży towarów.</p>
+<p>W razie sporu osoby zarządzające po obu stronach najpierw próbują go rozwiązać w ciągu {{talks_days|liczba}} dni. Nie zamyka to drogi do sądu po zabezpieczenie roszczenia ani po to, żeby roszczenie się nie przedawniło.</p>
+<p>Spory rozstrzyga wyłącznie sąd powszechny, którego okręg obejmuje miasto: {{courts|nazwa miasta, na przykład Warszawa}}.</p>
+<aside class="note">Ten wzór jest napisany dla prawa polskiego. Jeżeli strony wybiorą inne prawo, użyj wersji angielskiej z polem "law" i prawnika z tego kraju. Klient z zagranicy może chcieć swojego sądu. Pomyśl, gdzie trzeba by ściągać pieniądze, bo wyrok jest najwięcej wart tam, gdzie klient ma majątek. Rozwiązanie pośrednie: sąd pozwanego. Umowa o wybór sądu wymaga formy pisemnej (KPC art. 46 § 1). Między firmami z różnych państw UE wystarcza trwały zapis elektroniczny (rozporządzenie (UE) nr 1215/2012, art. 25 ust. 2). Jeżeli obie strony są z Polski, podpiszcie własnoręcznie albo podpisem kwalifikowanym (KC art. 78 i 78[1]). Przy zwykłym podpisie elektronicznym wybór sądu może być nieskuteczny i zostaje właściwość ogólna: sąd siedziby pozwanego (KPC art. 30) albo sąd miejsca wykonania umowy (art. 34). Terminów przedawnienia nie można zmieniać umową (KC art. 119). references/law-and-courts.md.</aside>
+</section>
+
+<table class="signatures">
+<tr><td><strong>{{ours.short}}</strong></td><td><strong>{{theirs.short}}</strong></td></tr>
+<tr><td>{{ours.signatory}}<br><br><span class="blank"></span><br>Data: <span class="blank"></span></td><td>{{theirs.signatory}}<br><br><span class="blank"></span><br>Data: <span class="blank"></span></td></tr>
+</table>
+
+<section class="annex" id="export">
+<h2>Dane, które można wyeksportować</h2>
+<p>Klient może wyeksportować wszystkie dane z tabeli. Inne dane, które powstały przez korzystanie z Usługi przez Klienta, też są objęte eksportem, nawet jeżeli ich tu brakuje.</p>
+<table>
+<thead><tr><th>Dane</th><th>Format</th><th>Sposób</th></tr></thead>
+<tbody><tr data-each="export_data"><td>{{.data|kategoria danych}}</td><td>{{.format|otwarty format do odczytu maszynowego}}</td><td>{{.how|przycisk, API albo na żądanie}}</td></tr></tbody>
+</table>
+<p data-if="export_exempt" data-label="część danych wewnętrznych jest wyłączona z eksportu z powodu tajemnicy przedsiębiorstwa">Eksport nie obejmuje danych, które pokazują wewnętrzne działanie Usługi i ujawniłyby tajemnicę przedsiębiorstwa Dostawcy: {{exempt_data|dokładna lista kategorii}}. Nie opóźnia to ani nie utrudnia zmiany dostawcy.</p>
+<aside class="note">Akt o danych wymaga pełnej listy obu grup (art. 25 ust. 2 lit. e i f). Przejdź tabele bazy danych z programistą: często pomija się pliki, komentarze, historię i ustawienia. Wyłącz tylko to, co naprawdę jest wewnętrzne.</aside>
+</section>
+</body>
+</html>

@@ -1,0 +1,115 @@
+{
+  "id": "time-to-build-mvp",
+  "type": "scorecard",
+  "title": {
+    "pl": "Czy masz dowody, żeby budować",
+    "en": "Do you have the evidence to build"
+  },
+  "intro": {
+    "pl": "Odpowiadaj „tak” tylko wtedy, gdy możesz pokazać dowód: nazwisko, przelew, notatkę.",
+    "en": "Answer \"yes\" only if you can show proof: a name, a transfer, a note."
+  },
+  "statements": [
+    {
+      "text": {
+        "pl": "Mam notatki z co najmniej pięciu rozmów z osobami spoza znajomych.",
+        "en": "I have notes from at least five conversations with people I did not know."
+      }
+    },
+    {
+      "text": {
+        "pl": "Trzy osoby opowiedziały tę samą historię własnymi słowami.",
+        "en": "Three people told the same story in their own words."
+      }
+    },
+    {
+      "text": {
+        "pl": "Ktoś zapłacił, podpisał zamówienie albo regularnie oddaje swój czas.",
+        "en": "Someone has paid, signed an order or regularly gives their time."
+      }
+    },
+    {
+      "text": {
+        "pl": "Efekt został już dostarczony ręcznie co najmniej jednej osobie.",
+        "en": "The result has already been delivered by hand to at least one person."
+      },
+      "hint": {
+        "pl": "Arkusz, telefon i mail wystarczą.",
+        "en": "A spreadsheet, a phone and email are enough."
+      }
+    },
+    {
+      "text": {
+        "pl": "Znam z imienia pierwszych pięciu użytkowników.",
+        "en": "I can name the first five users."
+      }
+    },
+    {
+      "text": {
+        "pl": "Pierwsza wersja ma jedną ścieżkę, którą opiszę w dwóch zdaniach.",
+        "en": "The first version has one path I can describe in two sentences."
+      }
+    },
+    {
+      "text": {
+        "pl": "Jest lista rzeczy, których w pierwszej wersji nie będzie.",
+        "en": "There is a list of things the first version will not do."
+      }
+    },
+    {
+      "text": {
+        "pl": "Po zbudowaniu zostanie mi budżet i czas na co najmniej dwie rundy poprawek.",
+        "en": "After building I will still have budget and time for at least two rounds of changes."
+      }
+    }
+  ],
+  "results": [
+    {
+      "min": 0,
+      "title": {
+        "pl": "Za wcześnie",
+        "en": "Too early"
+      },
+      "body": {
+        "pl": "Najwięcej zyskasz na rozmowach i ręcznej usłudze. Kosztują czas, a oszczędzają budżet.",
+        "en": "You gain most from conversations and a manual service. They cost time and save your budget."
+      }
+    },
+    {
+      "min": 50,
+      "title": {
+        "pl": "Zbuduj najpierw brakujący dowód",
+        "en": "Get the missing evidence first"
+      },
+      "body": {
+        "pl": "Każde „nie” da się zamienić w zadanie na jeden lub dwa tygodnie. Zacznij od pieniędzy i pierwszych użytkowników.",
+        "en": "Every \"no\" can become a task for a week or two. Start with money and the first users."
+      }
+    },
+    {
+      "min": 80,
+      "title": {
+        "pl": "Możesz budować",
+        "en": "You can build"
+      },
+      "body": {
+        "pl": "Zrób jedną ścieżkę i daj ją pięciu osobom, które znasz z imienia. Resztę listy zostaw na później.",
+        "en": "Build one path and give it to the five people you can name. Leave the rest of the list for later."
+      }
+    }
+  ],
+  "article": {
+    "title": {
+      "pl": "Czy już budować MVP",
+      "en": "Is it time to build an MVP"
+    },
+    "url": {
+      "en": "https://japonics.io/startups/cookbook/time-to-build-mvp",
+      "pl": "https://japonics.io/startupy/cookbook/czy-juz-budowac-mvp"
+    },
+    "chapter": "idea",
+    "checkedOn": "2026-12-22",
+    "validUntil": "2027-12-22",
+    "review": null
+  }
+}

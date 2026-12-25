@@ -1,0 +1,231 @@
+{
+  "id": "katowice-and-silesia",
+  "type": "decision",
+  "title": {
+    "pl": "Dokąd pójść najpierw",
+    "en": "Where to go first"
+  },
+  "questions": [
+    {
+      "id": "need",
+      "text": {
+        "pl": "Czego dziś potrzebujesz?",
+        "en": "What do you need today?"
+      },
+      "answers": [
+        {
+          "text": {
+            "pl": "Miejsca do pracy i ludzi",
+            "en": "A place to work and people"
+          },
+          "next": "student"
+        },
+        {
+          "text": {
+            "pl": "Pieniędzy na start",
+            "en": "Money to start"
+          },
+          "next": "status"
+        },
+        {
+          "text": {
+            "pl": "Hali, laboratorium lub kontaktu z przemysłem",
+            "en": "A hall, a laboratory or industry contacts"
+          },
+          "next": "tech"
+        }
+      ]
+    },
+    {
+      "id": "student",
+      "text": {
+        "pl": "Czy studiujesz w Katowicach?",
+        "en": "Do you study in Katowice?"
+      },
+      "answers": [
+        {
+          "text": {
+            "pl": "Tak",
+            "en": "Yes"
+          },
+          "next": "uni"
+        },
+        {
+          "text": {
+            "pl": "Nie",
+            "en": "No"
+          },
+          "next": "rawa"
+        }
+      ]
+    },
+    {
+      "id": "status",
+      "text": {
+        "pl": "Czy Twoja firma już działa?",
+        "en": "Is your company already running?"
+      },
+      "answers": [
+        {
+          "text": {
+            "pl": "Tak",
+            "en": "Yes"
+          },
+          "next": "fund"
+        },
+        {
+          "text": {
+            "pl": "Nie, mam rejestrację w urzędzie pracy",
+            "en": "No, I am registered as unemployed"
+          },
+          "next": "office"
+        },
+        {
+          "text": {
+            "pl": "Nie, mam pomysł i pracę",
+            "en": "No, I have an idea and a job"
+          },
+          "next": "contest"
+        }
+      ]
+    },
+    {
+      "id": "tech",
+      "text": {
+        "pl": "Czego szukasz dokładnie?",
+        "en": "What exactly are you after?"
+      },
+      "answers": [
+        {
+          "text": {
+            "pl": "Hali lub działki",
+            "en": "A hall or a plot"
+          },
+          "next": "gapr"
+        },
+        {
+          "text": {
+            "pl": "Pomocy przy AI i cyberbezpieczeństwie",
+            "en": "Help with AI and cybersecurity"
+          },
+          "next": "ai"
+        }
+      ]
+    }
+  ],
+  "results": [
+    {
+      "id": "uni",
+      "title": {
+        "pl": "Inkubator uczelni",
+        "en": "Your university's incubator"
+      },
+      "body": {
+        "pl": "Na Uniwersytecie Ekonomicznym działa INCUB4TE, a Uniwersytet Śląski ma centrum spinPLACE. Zacznij tam, bo znają regulaminy uczelni i prawa do prac studenckich.",
+        "en": "The University of Economics has INCUB4TE and the University of Silesia has the spinPLACE centre. Start there, because they know university rules and rights to student work."
+      },
+      "articles": [
+        "who-owns-the-code"
+      ]
+    },
+    {
+      "id": "rawa",
+      "title": {
+        "pl": "Rawa.Ink",
+        "en": "Rawa.Ink"
+      },
+      "body": {
+        "pl": "Umów się na rozmowę i obejrzyj coworking przy Teatralnej 17a. Zapytaj o najbliższe bezpłatne szkolenie i dyżur mentora.",
+        "en": "Arrange a chat and see the coworking space at Teatralna 17a. Ask about the next free training and a mentor's office hours."
+      },
+      "articles": [
+        "asking-for-help"
+      ]
+    },
+    {
+      "id": "fund",
+      "title": {
+        "pl": "Fundusz Górnośląski",
+        "en": "Fundusz Górnośląski"
+      },
+      "body": {
+        "pl": "Oferuje pożyczki i doradztwo dla małych firm. Poproś o tabelę wszystkich opłat i porównaj ją z kredytem w banku.",
+        "en": "It offers loans and advice for small companies. Ask for a table of all fees and compare it with a bank loan."
+      },
+      "articles": [
+        "money-map"
+      ]
+    },
+    {
+      "id": "office",
+      "title": {
+        "pl": "Urząd pracy",
+        "en": "The employment office"
+      },
+      "body": {
+        "pl": "Zapytaj w swoim powiecie o dotację na start. Do podpisania umowy nie zakładaj firmy.",
+        "en": "Ask about a start-up grant in your county. Do not register a business before you sign the agreement."
+      },
+      "articles": [
+        "employment-office-grant"
+      ]
+    },
+    {
+      "id": "contest",
+      "title": {
+        "pl": "Kopalnia Start-upów",
+        "en": "Kopalnia Start-upów"
+      },
+      "body": {
+        "en": "A local competition for ideas with a cash prize and a desk at Rawa.Ink. Check on the city's or Rawa.Ink's page whether a call is open, and collect customer conversations in the meantime.",
+        "pl": "Lokalny konkurs na pomysły z nagrodą pieniężną i biurkiem w Rawa.Ink. Na stronie miasta lub Rawa.Ink sprawdź, czy trwa nabór, a do tego czasu zbieraj rozmowy z klientami."
+      },
+      "articles": [
+        "customer-conversations",
+        "honest-validation"
+      ]
+    },
+    {
+      "id": "gapr",
+      "title": {
+        "pl": "GAPR w Gliwicach albo KSSE",
+        "en": "GAPR in Gliwice or KSSE"
+      },
+      "body": {
+        "pl": "GAPR wynajmuje biura i hale, a KSSE prowadzi ulgi podatkowe dla inwestycji. Zadzwoń do obu z opisem metrażu i planu.",
+        "en": "GAPR rents offices and halls, and KSSE handles tax relief for investments. Call both with your floor area and plan."
+      },
+      "articles": [
+        "company-taxes"
+      ]
+    },
+    {
+      "id": "ai",
+      "title": {
+        "pl": "Łukasiewicz AI w Katowicach",
+        "en": "Łukasiewicz AI in Katowice"
+      },
+      "body": {
+        "en": "The institute works with companies on AI and cybersecurity. Come with a specific problem and data, then agree the cost and rights to the results.",
+        "pl": "Instytut pracuje z firmami nad AI i cyberbezpieczeństwem. Przyjdź z konkretnym problemem i danymi, a potem ustal koszt i prawa do wyników."
+      },
+      "articles": [
+        "who-owns-the-code"
+      ]
+    }
+  ],
+  "article": {
+    "title": {
+      "pl": "Polska: Katowice i Śląsk",
+      "en": "Poland: Katowice and Silesia"
+    },
+    "url": {
+      "en": "https://japonics.io/startups/cookbook/katowice-and-silesia",
+      "pl": "https://japonics.io/startupy/cookbook/katowice-i-slask"
+    },
+    "chapter": "programmes",
+    "checkedOn": "2026-12-22",
+    "validUntil": "2027-04-15",
+    "review": null
+  }
+}

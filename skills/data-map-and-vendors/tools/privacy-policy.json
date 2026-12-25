@@ -1,0 +1,132 @@
+{
+  "id": "privacy-policy",
+  "type": "builder",
+  "title": {
+    "pl": "Szkic informacji o prywatności",
+    "en": "Draft privacy notice"
+  },
+  "intro": {
+    "pl": "Wypełnij dla jednego celu, na przykład formularza kontaktowego. Dla kolejnych celów powtórz środkową część.",
+    "en": "Fill it in for one purpose, such as the contact form. For further purposes repeat the middle part."
+  },
+  "fields": [
+    {
+      "id": "company",
+      "label": {
+        "pl": "Firma i adres",
+        "en": "Company and address"
+      },
+      "placeholder": {
+        "pl": "Example GmbH, Musterstraße 1, Berlin",
+        "en": "Example GmbH, Musterstraße 1, Berlin"
+      }
+    },
+    {
+      "id": "contact",
+      "label": {
+        "pl": "Kontakt w sprawach danych",
+        "en": "Contact for data matters"
+      },
+      "placeholder": {
+        "pl": "privacy@twojafirma.eu",
+        "en": "privacy@yourcompany.eu"
+      }
+    },
+    {
+      "id": "data",
+      "label": {
+        "pl": "Jakie dane",
+        "en": "What data"
+      },
+      "placeholder": {
+        "pl": "imię, e-mail, treść wiadomości",
+        "en": "name, email, message text"
+      }
+    },
+    {
+      "id": "purpose",
+      "label": {
+        "pl": "Po co",
+        "en": "What for"
+      },
+      "placeholder": {
+        "pl": "odpowiedź na pytanie z formularza",
+        "en": "answering the question sent through the form"
+      }
+    },
+    {
+      "id": "basis",
+      "label": {
+        "pl": "Podstawa prawna",
+        "en": "Legal basis"
+      },
+      "placeholder": {
+        "pl": "prawnie uzasadniony interes: odpowiadanie na zapytania (art. 6 ust. 1 lit. f RODO)",
+        "en": "legitimate interest: answering enquiries (article 6(1)(f) GDPR)"
+      }
+    },
+    {
+      "id": "receivers",
+      "label": {
+        "pl": "Kto jeszcze je dostaje i w jakim kraju",
+        "en": "Who else receives it and in which country"
+      },
+      "placeholder": {
+        "pl": "dostawca poczty (Irlandia), hosting (Niemcy)",
+        "en": "email provider (Ireland), hosting (Germany)"
+      },
+      "multiline": true
+    },
+    {
+      "id": "time",
+      "label": {
+        "pl": "Jak długo",
+        "en": "How long"
+      },
+      "placeholder": {
+        "pl": "12 miesięcy od ostatniej wiadomości",
+        "en": "12 months from the last message"
+      }
+    },
+    {
+      "id": "required",
+      "label": {
+        "pl": "Co się stanie, gdy ktoś nie poda danych",
+        "en": "What happens if someone does not give the data"
+      },
+      "placeholder": {
+        "pl": "nie będziemy mogli odpowiedzieć",
+        "en": "we will not be able to reply"
+      }
+    },
+    {
+      "id": "authority",
+      "label": {
+        "pl": "Urząd ochrony danych w Twoim kraju",
+        "en": "Data protection authority in your country"
+      },
+      "placeholder": {
+        "pl": "CNIL we Francji, AP w Holandii, AKI w Estonii",
+        "en": "CNIL in France, AP in the Netherlands, AKI in Estonia"
+      }
+    }
+  ],
+  "template": {
+    "pl": "Informacja o prywatności (szkic do sprawdzenia przez prawnika)\n\nKto odpowiada za Twoje dane\nAdministratorem danych jest [[company]]. W sprawach danych napisz: [[contact]].\n\nPo co i na jakiej podstawie\nZbieramy: [[data]].\nCel: [[purpose]].\nPodstawa: [[basis]].\n\nKto jeszcze ma do nich dostęp\n[[receivers]]\nJeśli któryś odbiorca działa poza Europejskim Obszarem Gospodarczym, dopisz podstawę przekazania danych.\n\nJak długo\n[[time]]\n\nTwoje prawa\nMożesz zażądać dostępu do danych, ich sprostowania, usunięcia lub ograniczenia przetwarzania, a także przeniesienia, gdy przepisy to przewidują. Możesz wnieść sprzeciw, jeśli przetwarzamy dane na podstawie uzasadnionego interesu. Zgodę możesz cofnąć w każdej chwili. Możesz też złożyć skargę do urzędu ochrony danych: [[authority]].\n\nCzy musisz podać dane\nPodanie danych jest dobrowolne. Bez nich: [[required]].\n\nAutomatyczne decyzje\nUzupełnij, jeśli system sam podejmuje decyzje o ludziach. Jeśli nie, napisz to wprost.",
+    "en": "Privacy notice (draft for a lawyer to check)\n\nWho is responsible for your data\nThe data controller is [[company]]. For data matters write to: [[contact]].\n\nWhy we need it and on what basis\nWe collect: [[data]].\nPurpose: [[purpose]].\nLegal basis: [[basis]].\n\nWho else has access\n[[receivers]]\nIf a recipient is outside the European Economic Area, add the basis for the transfer.\n\nHow long\n[[time]]\n\nYour rights\nYou can ask for access to your data, its correction, deletion or restriction, and for portability where the law provides for it. You can object if we rely on legitimate interest. You can withdraw consent at any time. You can also complain to the data protection authority: [[authority]].\n\nDo you have to give us the data\nGiving the data is voluntary. Without it: [[required]].\n\nAutomated decisions\nFill this in if the system makes decisions about people by itself. If it does not, say so."
+  },
+  "article": {
+    "title": {
+      "pl": "Polityka prywatności i powierzenie danych",
+      "en": "Privacy policy and data processing"
+    },
+    "url": {
+      "en": "https://japonics.io/startups/cookbook/privacy-policy",
+      "pl": "https://japonics.io/startupy/cookbook/polityka-prywatnosci"
+    },
+    "chapter": "product-law",
+    "checkedOn": "2026-12-22",
+    "validUntil": "2027-06-20",
+    "review": "lawyer"
+  }
+}

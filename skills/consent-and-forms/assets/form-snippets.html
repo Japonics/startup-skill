@@ -1,0 +1,236 @@
+<!-- Status: draft. Not reviewed by a lawyer. Do not publish, sign or file before review. -->
+<!--
+  Form snippets. Plain HTML and CSS, no framework, no request to any other company.
+  Copy the <form> you need, replace every [bracket], translate with assets/wording.md.
+  Rules the snippets keep, and the page has to keep after your changes:
+  - no box is ticked by you, optional boxes really are optional, the form works when they are empty;
+  - one box, one purpose; the wording and its version go into the consent log (data-text-id);
+  - the server never trusts the page: it checks the required fields, reads the text id, writes the log;
+  - every POST needs protection against forged requests (CSRF token) and against bots without a third-party script.
+  The order button stands on its own words (Consumer Rights Directive Art. 8(2)).
+-->
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Form snippets</title>
+<style>
+  body { font: 1rem/1.5 system-ui, sans-serif; max-width: 40rem; margin: 2rem auto; padding: 0 1rem; color: #1a1a1a; background: #fff; }
+  form { border: 1px solid #767676; border-radius: .5rem; padding: 1.25rem; margin: 0 0 3rem; }
+  .field { margin: 0 0 1rem; }
+  .field > label, legend { display: block; font-weight: 600; }
+  .hint { color: #4a4a4a; margin: 0 0 .25rem; }
+  input:not([type=checkbox]):not([type=radio]), textarea, select { width: 100%; box-sizing: border-box; font: inherit; padding: .6rem; border: 1px solid #767676; border-radius: .25rem; }
+  .choice { display: grid; grid-template-columns: 1.5rem 1fr; gap: .75rem; margin: 0 0 1rem; padding: .5rem 0; }
+  .choice input { width: 1.5rem; height: 1.5rem; margin: 0; }
+  fieldset { border: 0; padding: 0; margin: 0 0 1rem; }
+  button { font: inherit; font-weight: 600; min-height: 2.75rem; padding: .6rem 1.25rem; border: 2px solid #1a1a1a; border-radius: .25rem; background: #1a1a1a; color: #fff; }
+  button.plain { background: #fff; color: #1a1a1a; }
+  :focus-visible { outline: 3px solid #0b57d0; outline-offset: 2px; }
+</style>
+</head>
+<body>
+<h1>Form snippets</h1>
+
+<h2>1. Contact</h2>
+<form id="contact-form" action="/contact" method="post">
+  <p>All fields are required unless marked optional.</p>
+  <div class="field">
+    <label for="contact-name">Name (optional)</label>
+    <input id="contact-name" name="name" autocomplete="name">
+  </div>
+  <div class="field">
+    <label for="contact-email">Email</label>
+    <input id="contact-email" name="email" type="email" autocomplete="email" required>
+  </div>
+  <div class="field">
+    <label for="contact-message">Message</label>
+    <p class="hint" id="contact-hint">Please leave out health information and other sensitive details.</p>
+    <textarea id="contact-message" name="message" rows="5" aria-describedby="contact-hint" required></textarea>
+  </div>
+  <p>[Company] uses your message and email address to answer you. We keep them for [period]. More in our <a href="/privacy#contact">privacy policy</a>.</p>
+  <button type="submit">Send message</button>
+</form>
+
+<h2>2. Demo request</h2>
+<form id="demo-form" action="/demo" method="post">
+  <p>All fields are required unless marked optional.</p>
+  <div class="field">
+    <label for="demo-name">Name</label>
+    <input id="demo-name" name="name" autocomplete="name" required>
+  </div>
+  <div class="field">
+    <label for="demo-email">Work email</label>
+    <input id="demo-email" name="email" type="email" autocomplete="email" required>
+  </div>
+  <div class="field">
+    <label for="demo-company">Company</label>
+    <input id="demo-company" name="company" autocomplete="organization" required>
+  </div>
+  <div class="field">
+    <label for="demo-phone">Phone (optional, if you prefer a call to arrange the time)</label>
+    <input id="demo-phone" name="phone" type="tel" autocomplete="tel">
+  </div>
+  <p>[Company] uses these details to arrange and hold the demo and to send the offer you ask for. We keep them for [period]. More in our <a href="/privacy#demo">privacy policy</a>.</p>
+  <div class="choice">
+    <input id="demo-news" name="consent_newsletter" type="checkbox" value="yes" data-text-id="C1-en-v1">
+    <label for="demo-news">Optional: yes, send me product news from [Company] by email, about [once a month]. I can unsubscribe at any time with one click.</label>
+  </div>
+  <button type="submit">Request a demo</button>
+</form>
+
+<h2>3. Newsletter, a form with one purpose</h2>
+<form id="newsletter-form" action="/newsletter" method="post" data-text-id="C2-en-v1">
+  <p id="newsletter-text">Get [guides for salon owners] from [Company] by email, about [twice a month]. You can unsubscribe in every message. We send with [tool]. <a href="/privacy#newsletter">Privacy policy</a></p>
+  <div class="field">
+    <label for="newsletter-email">Email</label>
+    <input id="newsletter-email" name="email" type="email" autocomplete="email" aria-describedby="newsletter-text" required>
+  </div>
+  <button type="submit">Subscribe</button>
+</form>
+<!-- Next page: "Check your inbox and confirm." Same answer whether or not the address is already on the list. -->
+
+<h2>3a. Page behind the link in the confirmation email</h2>
+<!-- Opening the page changes nothing: mail scanners open links. The button confirms. -->
+<form id="newsletter-confirm-form" action="/newsletter/confirm" method="post">
+  <input type="hidden" name="token" value="[signed, single-use, expires]">
+  <p>Press the button to receive [guides for salon owners] from [Company] by email.</p>
+  <button type="submit">Yes, subscribe me</button>
+</form>
+
+<h2>4. Sign-up</h2>
+<form id="signup-form" action="/signup" method="post">
+  <div class="field">
+    <label for="signup-email">Email</label>
+    <input id="signup-email" name="email" type="email" autocomplete="email" required>
+  </div>
+  <div class="field">
+    <label for="signup-password">Password</label>
+    <p class="hint" id="signup-hint">At least [12] characters. Password managers welcome.</p>
+    <input id="signup-password" name="password" type="password" autocomplete="new-password" aria-describedby="signup-hint" required>
+  </div>
+  <div class="choice">
+    <input id="signup-terms" name="terms" type="checkbox" value="terms-v1" required>
+    <label for="signup-terms">I accept the <a href="/terms">terms of service</a>. (required)</label>
+  </div>
+  <div class="choice">
+    <input id="signup-news" name="consent_newsletter" type="checkbox" value="yes" data-text-id="C1-en-v1">
+    <label for="signup-news">Optional: yes, send me product news from [Company] by email, about [once a month]. I can unsubscribe at any time with one click.</label>
+  </div>
+  <p>We use your email address and login details to run your account. How we handle data: <a href="/privacy#account">privacy policy</a>.</p>
+  <button type="submit">Create account</button>
+</form>
+
+<h2>5. Checkout for a consumer, subscription to an online service</h2>
+<form id="checkout-form" action="/order" method="post">
+  <div class="field">
+    <label for="checkout-name">Name for the invoice</label>
+    <input id="checkout-name" name="name" autocomplete="name" required>
+  </div>
+  <div class="field">
+    <label for="checkout-email">Email for the order confirmation</label>
+    <input id="checkout-email" name="email" type="email" autocomplete="email" required>
+  </div>
+  <div class="field">
+    <label for="checkout-address">Billing address</label>
+    <textarea id="checkout-address" name="address" rows="3" autocomplete="street-address" required></textarea>
+  </div>
+  <fieldset>
+    <legend>When should the service start?</legend>
+    <p>You can withdraw from this contract within 14 days without giving a reason. <a href="/withdrawal">How to withdraw</a></p>
+    <div class="choice">
+      <input id="start-now" name="start" type="radio" value="now" data-text-id="W1-en-v1" required>
+      <label for="start-now">Now. I ask [Company] to start before the 14 days end. If I withdraw during that period, I pay for the part already provided. Once the service has been fully provided, I no longer have a right to withdraw.</label>
+    </div>
+    <div class="choice">
+      <input id="start-later" name="start" type="radio" value="later">
+      <label for="start-later">After the 14 days, on [date].</label>
+    </div>
+  </fieldset>
+  <!-- A file or other digital content instead of a service: use text W2 and confirm it in the order email. -->
+  <div class="choice">
+    <input id="checkout-terms" name="terms" type="checkbox" value="terms-v1" required>
+    <label for="checkout-terms">I accept the <a href="/terms">terms of service</a>. (required)</label>
+  </div>
+  <p>We use your details to deliver the order and to issue the invoice. [Payment provider] handles the payment. More in our <a href="/privacy#order">privacy policy</a>.</p>
+  <!-- These facts stay directly above the button. -->
+  <section aria-label="Your order">
+    <p><strong>[Plan name]</strong>: [what it includes]. <strong>[Total price including tax] per [month]</strong>. Renews every [month] until cancelled. You can cancel [how, by when]. Minimum term: [none].</p>
+  </section>
+  <button type="submit">Order with obligation to pay</button>
+</form>
+
+<h2>6. Event registration</h2>
+<form id="event-form" action="/events/register" method="post">
+  <div class="field">
+    <label for="event-name">Name for the badge</label>
+    <input id="event-name" name="name" autocomplete="name" required>
+  </div>
+  <div class="field">
+    <label for="event-email">Email</label>
+    <input id="event-email" name="email" type="email" autocomplete="email" required>
+  </div>
+  <div class="field">
+    <label for="event-needs">Do you need anything from us to take part, for example food or access? (optional)</label>
+    <textarea id="event-needs" name="needs" rows="2"></textarea>
+  </div>
+  <div class="choice">
+    <input id="event-needs-consent" name="consent_needs" type="checkbox" value="yes" data-text-id="S1-en-v1">
+    <label for="event-needs-consent">Only if you filled in the field above: I agree that [Company] uses this information to arrange [food and access]. Only [role] sees it. It is deleted after the event. I can withdraw this at any time.</label>
+  </div>
+  <div class="choice">
+    <input id="event-photo" name="consent_photo" type="checkbox" value="yes" data-text-id="P1-en-v1">
+    <label for="event-photo">Optional: yes, [Company] may publish photos from [event] in which I can be recognised on [its website]. I can withdraw this for future use at any time.</label>
+  </div>
+  <p>[Organiser] uses your details to run the event and to send practical information. We delete them [period] after it. More in our <a href="/privacy#events">privacy policy</a>.</p>
+  <button type="submit">Register</button>
+</form>
+
+<h2>7. Job application</h2>
+<form id="job-application-form" action="/jobs/apply" method="post" enctype="multipart/form-data">
+  <div class="field">
+    <label for="job-name">Name</label>
+    <input id="job-name" name="name" autocomplete="name" required>
+  </div>
+  <div class="field">
+    <label for="job-email">Email</label>
+    <input id="job-email" name="email" type="email" autocomplete="email" required>
+  </div>
+  <div class="field">
+    <label for="job-cv">CV (PDF, up to [5] MB)</label>
+    <p class="hint" id="job-hint">No photo, date of birth or marital status, please. We do not need them.</p>
+    <input id="job-cv" name="cv" type="file" accept="application/pdf" aria-describedby="job-hint" required>
+  </div>
+  <div class="choice">
+    <input id="job-later" name="consent_later_jobs" type="checkbox" value="yes" data-text-id="C7-en-v1">
+    <label for="job-later">Optional: yes, keep my application for [12 months], so that [Company] can contact me about other jobs. I can withdraw this at any time. It has no effect on this application.</label>
+  </div>
+  <p>[Company] uses your application only for this vacancy. [Roles] read it. We delete it [period] after the recruitment ends, unless you chose otherwise above. More in our <a href="/privacy#applicants">privacy notice for applicants</a>.</p>
+  <button type="submit">Send application</button>
+</form>
+
+<h2>8. Preferences in the account, and the page behind "unsubscribe"</h2>
+<!-- Show the real state from the consent log. A box is ticked here only because the person ticked it earlier. -->
+<form id="preferences-form" action="/account/preferences" method="post">
+  <fieldset>
+    <legend>What we may send you</legend>
+    <div class="choice">
+      <input id="pref-news" name="consent_newsletter" type="checkbox" value="yes" data-text-id="C1-en-v1">
+      <label for="pref-news">Product news by email, about [once a month]. Untick and save to unsubscribe.</label>
+    </div>
+    <div class="choice">
+      <input id="pref-ai" name="consent_ai_training" type="checkbox" value="yes" data-text-id="A1-en-v1">
+      <label for="pref-ai">Use my content to improve [Company]'s models. If you switch it off, we stop using your content for new training. A model already trained may keep what it learned.</label>
+    </div>
+  </fieldset>
+  <button type="submit">Save</button>
+</form>
+
+<form id="unsubscribe-form" action="/unsubscribe" method="post">
+  <input type="hidden" name="token" value="[signed]">
+  <p>Stop all marketing emails from [Company] to this address.</p>
+  <button type="submit">Unsubscribe</button>
+</form>
+</body>
+</html>

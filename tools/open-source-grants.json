@@ -1,0 +1,114 @@
+{
+  "id": "open-source-grants",
+  "type": "builder",
+  "title": {
+    "pl": "Przygotuj szkic wniosku",
+    "en": "Prepare a draft application"
+  },
+  "intro": {
+    "en": "The NLnet form is in English with short character limits. NLnet's policy bars generative AI from writing proposals: use this tool only to collect your own facts, write the text yourself and read the current policy on nlnet.nl first.",
+    "pl": "Formularz NLnet jest po angielsku i ma krótkie limity znaków. Zasady NLnet zabraniają pisania wniosków przez generatywną AI: użyj tego narzędzia tylko do zebrania własnych faktów, tekst napisz samodzielnie i najpierw przeczytaj aktualne zasady na nlnet.nl."
+  },
+  "fields": [
+    {
+      "id": "name",
+      "label": {
+        "pl": "Nazwa projektu",
+        "en": "Project name"
+      },
+      "placeholder": {
+        "pl": "OpenSlots (przykład)",
+        "en": "OpenSlots (example)"
+      }
+    },
+    {
+      "id": "what",
+      "label": {
+        "pl": "Co powstanie, w dwóch zdaniach",
+        "en": "What you will build, in two sentences"
+      },
+      "placeholder": {
+        "pl": "biblioteka do bezpiecznej wymiany terminów między systemami rezerwacji",
+        "en": "a library for safely exchanging slots between booking systems"
+      },
+      "multiline": true
+    },
+    {
+      "id": "why",
+      "label": {
+        "pl": "Komu to pomoże poza Twoją firmą",
+        "en": "Who it helps besides your company"
+      },
+      "placeholder": {
+        "pl": "każdemu, kto tworzy otwarty kalendarz i nie chce zależeć od jednego dostawcy",
+        "en": "anyone building an open calendar who does not want to depend on one supplier"
+      },
+      "multiline": true
+    },
+    {
+      "id": "past",
+      "label": {
+        "pl": "Co już powstało i co masz za sobą",
+        "en": "What exists already and what you have done"
+      },
+      "placeholder": {
+        "pl": "działający prototyp, 40 testów, wcześniejsza biblioteka z 300 użytkownikami",
+        "en": "a working prototype, 40 tests, an earlier library with 300 users"
+      },
+      "multiline": true
+    },
+    {
+      "id": "tasks",
+      "label": {
+        "pl": "Etapy z kwotami",
+        "en": "Stages with amounts"
+      },
+      "placeholder": {
+        "pl": "1. Format wymiany, 6 tys. EUR. 2. Biblioteka, 14 tys. EUR. 3. Audyt i dokumentacja, 5 tys. EUR",
+        "en": "1. Exchange format, EUR 6k. 2. Library, EUR 14k. 3. Audit and documentation, EUR 5k"
+      },
+      "multiline": true
+    },
+    {
+      "id": "compare",
+      "label": {
+        "pl": "Czym różni się od istniejących projektów",
+        "en": "How it differs from existing projects"
+      },
+      "placeholder": {
+        "pl": "obecne rozwiązania wymagają wspólnego serwera, nasze działa bez niego",
+        "en": "current solutions need a shared server, ours works without one"
+      },
+      "multiline": true
+    },
+    {
+      "id": "licence",
+      "label": {
+        "pl": "Licencja",
+        "en": "Licence"
+      },
+      "placeholder": {
+        "pl": "MIT albo AGPL",
+        "en": "MIT or AGPL"
+      }
+    }
+  ],
+  "template": {
+    "pl": "Projekt: [[name]]\n\nCo zrobimy: [[what]]\n\nKomu to pomoże: [[why]]\n\nCo już mamy: [[past]]\n\nEtapy i budżet: [[tasks]]\n\nCo jest inne niż dotąd: [[compare]]\n\nLicencja wyników: [[licence]]",
+    "en": "Project: [[name]]\n\nWhat we will do: [[what]]\n\nWho it helps: [[why]]\n\nWhat we already have: [[past]]\n\nStages and budget: [[tasks]]\n\nWhat is different: [[compare]]\n\nLicence of the results: [[licence]]"
+  },
+  "article": {
+    "title": {
+      "pl": "UE: granty na open source",
+      "en": "EU: open source grants"
+    },
+    "url": {
+      "en": "https://japonics.io/startups/cookbook/open-source-grants",
+      "pl": "https://japonics.io/startupy/cookbook/granty-na-open-source"
+    },
+    "chapter": "programmes",
+    "checkedOn": "2026-12-22",
+    "validUntil": "2027-01-04",
+    "review": null
+  }
+}

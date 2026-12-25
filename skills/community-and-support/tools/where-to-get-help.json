@@ -1,0 +1,262 @@
+{
+  "id": "where-to-get-help",
+  "type": "decision",
+  "title": {
+    "pl": "Do kogo zadzwonić",
+    "en": "Who to call"
+  },
+  "intro": {
+    "pl": "Dwa lub trzy pytania. Odpowiedzi nigdzie nie zapisujemy.",
+    "en": "Two or three questions. We do not store the answers."
+  },
+  "questions": [
+    {
+      "id": "danger",
+      "text": {
+        "pl": "Czy ktoś, Ty albo inna osoba, jest teraz w niebezpieczeństwie?",
+        "en": "Is anyone, you or another person, in danger right now?"
+      },
+      "hint": {
+        "pl": "Także wtedy, gdy masz myśli o odebraniu sobie życia i boisz się, że coś zrobisz.",
+        "en": "This includes thoughts of ending your life when you are afraid you might act on them."
+      },
+      "answers": [
+        {
+          "text": {
+            "pl": "Tak",
+            "en": "Yes"
+          },
+          "next": "emergency"
+        },
+        {
+          "text": {
+            "pl": "Nie wiem",
+            "en": "I am not sure"
+          },
+          "next": "emergency"
+        },
+        {
+          "text": {
+            "pl": "Nie",
+            "en": "No"
+          },
+          "next": "need"
+        }
+      ]
+    },
+    {
+      "id": "need",
+      "text": {
+        "pl": "Czego teraz potrzebujesz?",
+        "en": "What do you need now?"
+      },
+      "answers": [
+        {
+          "text": {
+            "pl": "Porozmawiać z kimś od razu",
+            "en": "To talk to someone straight away"
+          },
+          "next": "place"
+        },
+        {
+          "text": {
+            "pl": "Spotkać się ze specjalistą",
+            "en": "To see a specialist"
+          },
+          "next": "centre"
+        },
+        {
+          "text": {
+            "pl": "Dowiedzieć się, jak pomóc komuś bliskiemu",
+            "en": "To find out how to help someone close"
+          },
+          "next": "someone"
+        }
+      ]
+    },
+    {
+      "id": "place",
+      "text": {
+        "pl": "Gdzie jesteś?",
+        "en": "Where are you?"
+      },
+      "answers": [
+        {
+          "text": {
+            "pl": "Polska",
+            "en": "Poland"
+          },
+          "next": "pl"
+        },
+        {
+          "text": {
+            "pl": "Niemcy",
+            "en": "Germany"
+          },
+          "next": "de"
+        },
+        {
+          "text": {
+            "pl": "Francja",
+            "en": "France"
+          },
+          "next": "fr"
+        },
+        {
+          "text": {
+            "pl": "Holandia",
+            "en": "Netherlands"
+          },
+          "next": "nl"
+        },
+        {
+          "text": {
+            "pl": "Estonia",
+            "en": "Estonia"
+          },
+          "next": "ee"
+        },
+        {
+          "text": {
+            "pl": "Wielka Brytania",
+            "en": "United Kingdom"
+          },
+          "next": "uk"
+        },
+        {
+          "text": {
+            "pl": "Inny kraj",
+            "en": "Another country"
+          },
+          "next": "abroad"
+        }
+      ]
+    }
+  ],
+  "results": [
+    {
+      "id": "emergency",
+      "title": {
+        "pl": "Zadzwoń pod 112",
+        "en": "Call 112"
+      },
+      "body": {
+        "pl": "Działa w całej Unii i w Wielkiej Brytanii, gdzie możesz też wybrać 999. Powiedz, gdzie jesteś i co się dzieje. Możesz też pojechać do najbliższego szpitala. Jeśli możesz, nie zostawaj bez towarzystwa: zadzwoń do kogoś bliskiego i poproś, żeby przyjechał.",
+        "en": "It works across the EU and in the UK, where you can also dial 999. Say where you are and what is happening. You can also go to the nearest hospital. If you can, do not stay alone: phone someone close and ask them to come."
+      }
+    },
+    {
+      "id": "pl",
+      "title": {
+        "pl": "800 70 2222 albo 116 123",
+        "en": "800 70 2222 or 116 123"
+      },
+      "body": {
+        "pl": "Oba numery są bezpłatne i czynne całą dobę. Gdy jeden jest zajęty, wybierz drugi. Na stronach centrumwsparcia.pl i 116sos.pl jest też czat.",
+        "en": "Both are free and open around the clock. If one is busy, try the other. There is also a chat at centrumwsparcia.pl and 116sos.pl."
+      }
+    },
+    {
+      "id": "de",
+      "title": {
+        "pl": "116 123 albo 0800 1110111",
+        "en": "116 123 or 0800 1110111"
+      },
+      "body": {
+        "pl": "TelefonSeelsorge odbiera bezpłatnie całą dobę, także pod 0800 1110222. Rozmowa jest anonimowa. Na telefonseelsorge.de jest też czat i e-mail.",
+        "en": "TelefonSeelsorge answers free of charge around the clock, also on 0800 1110222. The call is anonymous. There is chat and email at telefonseelsorge.de."
+      }
+    },
+    {
+      "id": "fr",
+      "title": {
+        "pl": "3114",
+        "en": "3114"
+      },
+      "body": {
+        "pl": "Bezpłatnie, całą dobę, w całej Francji. Odbiera osoba z wykształceniem medycznym, przeszkolona w zapobieganiu samobójstwom.",
+        "en": "Free, around the clock, everywhere in France. A health professional trained in suicide prevention answers."
+      }
+    },
+    {
+      "id": "nl",
+      "title": {
+        "pl": "113",
+        "en": "113"
+      },
+      "body": {
+        "pl": "Bezpłatnie, całą dobę i anonimowo. Na 113.nl możesz też pisać na czacie.",
+        "en": "Free, around the clock and anonymous. You can also chat at 113.nl."
+      }
+    },
+    {
+      "id": "ee",
+      "title": {
+        "pl": "116 123, od 10:00 do 24:00",
+        "en": "116 123, from 10:00 to 24:00"
+      },
+      "body": {
+        "pl": "Bezpłatnie, codziennie, po estońsku, rosyjsku i angielsku. W nocy sprawdź linie na eluliin.ee, a przy zagrożeniu życia dzwoń pod 112.",
+        "en": "Free, every day, in Estonian, Russian and English. At night look at the lines on eluliin.ee, and if a life is in danger call 112."
+      }
+    },
+    {
+      "id": "uk",
+      "title": {
+        "pl": "116 123",
+        "en": "116 123"
+      },
+      "body": {
+        "pl": "Samaritans odbierają bezpłatnie o każdej porze, każdego dnia w roku. Gdy potrzebujesz pilnej pomocy medycznej, zadzwoń w Anglii pod 111 i wybierz opcję zdrowia psychicznego.",
+        "en": "Samaritans answer free of charge, day and night, every day of the year. For urgent medical help in England call 111 and choose the mental health option."
+      }
+    },
+    {
+      "id": "abroad",
+      "title": {
+        "pl": "Lokalna linia z katalogu",
+        "en": "A local line from the directory"
+      },
+      "body": {
+        "pl": "Wejdź na findahelpline.com i wybierz kraj. Zobaczysz godziny, język oraz informację, czy jest czat. Jeśli nie możesz niczego znaleźć, a jest bardzo źle, zadzwoń pod numer alarmowy: w Unii to 112.",
+        "en": "Go to findahelpline.com and choose your country. You will see the hours, the language and whether there is a chat. If you cannot find anything and things are very bad, call the emergency number: in the EU that is 112."
+      }
+    },
+    {
+      "id": "centre",
+      "title": {
+        "pl": "Zacznij od lekarza rodzinnego",
+        "en": "Start with a family doctor"
+      },
+      "body": {
+        "pl": "W wielu krajach to najkrótsza droga do dalszej pomocy. Zasady dla sześciu krajów są w tym artykule. Jeśli nie wytrzymasz do terminu wizyty, zadzwoń na linię wsparcia już dziś.",
+        "en": "In many countries this is the shortest way to further care. Rules for six countries are in this article. If you cannot hold out until the appointment, call a support line today."
+      }
+    },
+    {
+      "id": "someone",
+      "title": {
+        "pl": "Zapytaj wprost i zostań obok",
+        "en": "Ask directly and stay close"
+      },
+      "body": {
+        "pl": "Zadzwoń na linię wsparcia w swoim kraju i opisz sytuację. Numery są na górze tej strony. Jeśli ta osoba mówi o śmierci lub żegna się z ludźmi, potraktuj to poważnie. Przy bezpośrednim zagrożeniu dzwoń pod 112.",
+        "en": "Call a support line in your country and describe the situation. The numbers are at the top of this page. If the person talks about dying or says goodbye to people, take it seriously. In immediate danger call 112."
+      }
+    }
+  ],
+  "article": {
+    "title": {
+      "pl": "Gdzie szukać pomocy, gdy jest źle",
+      "en": "Where to get help when things are bad"
+    },
+    "url": {
+      "en": "https://japonics.io/startups/cookbook/where-to-get-help",
+      "pl": "https://japonics.io/startupy/cookbook/gdzie-szukac-pomocy"
+    },
+    "chapter": "founder",
+    "checkedOn": "2026-12-22",
+    "validUntil": "2027-03-22",
+    "review": "psychologist"
+  }
+}

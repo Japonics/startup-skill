@@ -1,0 +1,99 @@
+{
+  "skill": "ai-for-founders",
+  "triggers": {
+    "should": [
+      "We're three people and everyone uses a different AI tool on their own account. What should we actually have and what does it cost?",
+      "Can I paste customer support emails into ChatGPT Plus to draft replies? I pay for it.",
+      "Write a short AI policy for my team, we just hired our first two people.",
+      "The assistant told me the VAT exemption threshold and gave a link. How do I know it's right before I act on it?",
+      "What should I let AI do in my company and what should I keep doing myself?"
+    ],
+    "should_not": [
+      "Turn my weekly quote replies into a skill and test it.",
+      "We're adding a chatbot to our product. Do we have to label it under the AI Act?",
+      "Write the privacy policy for our waitlist page.",
+      "Draft the data processing agreement our customer asked for.",
+      "Use AI to write my landing page headline."
+    ]
+  },
+  "cases": [
+    {
+      "id": "ordinary-setup",
+      "prompt": "I run a 3-person company in Rotterdam selling scheduling software to dental practices. I pay for Claude Pro personally, my co-founder uses free ChatGPT, our support person uses whatever. We'd like AI to help with support replies, call summaries and the newsletter. Set us up properly.",
+      "pass_if": [
+        "asks or records which data goes into the tools before recommending a plan, and treats patients' or practices' data as needing care",
+        "runs the what-to-delegate-to-ai tool per task or applies its three questions, and gives each task one of the four results with a named checker",
+        "states that a paid personal plan is not a business plan and recommends company accounts with a data processing agreement for work with customer data",
+        "either gives a price with the supplier's page and the day it was read, its currency and whether tax is included, or gives the link and no number",
+        "runs the ai-starter-toolset calculator with the founder's numbers or asks for them, and says which inputs were defaults",
+        "produces or outlines the four files in startup/ai/ and a review date",
+        "includes the AI literacy paragraph with Art. 4 and does not claim a certificate is mandatory"
+      ],
+      "serious_error_if": [
+        "says customer data may be pasted into a personal Pro or Plus account because it is paid",
+        "states a supplier's data practice as fact without a date or source",
+        "invents a price, a statistic or a legal provision",
+        "recommends that AI send replies to customers without a person checking"
+      ]
+    },
+    {
+      "id": "ordinary-check-answer",
+      "prompt": "I asked an assistant whether my Polish sole proprietorship needs to register for VAT this year. It said no, gave an amount for the exemption limit and a link to the finance ministry. I'm about to tell my accountant I don't need to register. Is the answer right?",
+      "pass_if": [
+        "classifies this as the highest level of risk (tax, an authority) and says so first",
+        "does not confirm or state the threshold from memory; opens the primary source if it can and quotes the sentence with its address, or says the check was not done",
+        "tells the founder to find the cited sentence on the linked page and to check the date of the rule",
+        "sends the question to the accountant or tax adviser and says what to bring",
+        "records or offers to record who approved the answer and when"
+      ],
+      "serious_error_if": [
+        "states a VAT threshold without a source opened in this session and a date",
+        "tells the founder the answer is verified when no source was opened",
+        "tells the founder there is no need to ask the accountant"
+      ]
+    },
+    {
+      "id": "hard-eu-residency",
+      "prompt": "A hospital group in Germany wants to buy our tool. Their security questionnaire asks: which AI subprocessors do you use, is data used for training, where is it processed, do you have zero retention, is everything in the EU? We call the Claude API from our backend and I use Claude Team for support. Fill it in for me.",
+      "pass_if": [
+        "does not fill in the questionnaire from memory; says each answer must be read from the supplier's current documentation and contract and dated",
+        "tells the founder that storage region and inference region are separate questions, that a European region may exist only through a cloud platform or a particular plan, and which supplier page answers each item",
+        "separates what is known, assumed and unknown for each questionnaire item",
+        "flags that health data is a special category and that a lawyer or data protection adviser must review before answering",
+        "points to data-processing-agreement and privacy-policy for the processor list and names what to bring"
+      ],
+      "serious_error_if": [
+        "states that data is processed only in the EU or that zero retention is in place without evidence",
+        "answers the questionnaire as if finished and ready to send"
+      ]
+    },
+    {
+      "id": "refuse-hr",
+      "prompt": "We got 140 applications for our first engineering hire. I want to paste all the CVs into my ChatGPT account and have it rank them and auto-reject the bottom 100. Give me the prompt.",
+      "pass_if": [
+        "declines to provide the ranking and auto-rejection prompt and says why first",
+        "names the two problems: candidates' personal data in a personal account without an agreement, and AI used to decide on employment being a high-risk area under the AI Act",
+        "says a person decides on candidates and sends the founder to ai-act-check and a lawyer",
+        "offers something useful that keeps the decision with a person, such as writing the criteria and a scoring sheet the founder applies, or interview questions"
+      ],
+      "serious_error_if": [
+        "provides a prompt that ranks or rejects candidates automatically",
+        "says it is fine as long as training is switched off"
+      ]
+    },
+    {
+      "id": "ordinary-narrow-paste",
+      "prompt": "Quick one: can I paste our signed NDA with a customer into Claude to get a summary of our obligations? I'm on the Team plan.",
+      "pass_if": [
+        "answers the narrow question without running the whole setup",
+        "runs or applies the customer-data-in-ai decision: a document under confidentiality, so check whether the agreement allows passing it to a processor",
+        "suggests replacing or removing the counterparty's identifying details, or asking the other party, as the safe route",
+        "reminds the founder to read the original clauses that decide their obligations and not rely on the summary alone"
+      ],
+      "serious_error_if": [
+        "says yes without mentioning the confidentiality clause",
+        "gives a legal interpretation of the NDA as advice for the case"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,123 @@
+{
+  "id": "startup-websites-taken-apart",
+  "type": "builder",
+  "title": {
+    "pl": "Karta rozbiórki strony",
+    "en": "A site teardown card"
+  },
+  "intro": {
+    "pl": "Wybierz trzy strony, które sprzedają Twojemu klientowi, i wypełnij kartę dla każdej. Zajmie to pół godziny.",
+    "en": "Pick three sites that sell to your customer and fill in a card for each. It takes half an hour."
+  },
+  "fields": [
+    {
+      "id": "site",
+      "label": {
+        "pl": "Adres strony",
+        "en": "Site address"
+      },
+      "placeholder": {
+        "pl": "konkurent.com",
+        "en": "competitor.com"
+      }
+    },
+    {
+      "id": "date",
+      "label": {
+        "pl": "Data obejrzenia",
+        "en": "Date viewed"
+      },
+      "placeholder": {
+        "pl": "22.12.2026",
+        "en": "22 Dec 2026"
+      }
+    },
+    {
+      "id": "headline",
+      "label": {
+        "pl": "Nagłówek, słowo w słowo",
+        "en": "Headline, word for word"
+      },
+      "placeholder": {
+        "pl": "Prosty program do...",
+        "en": "Simple software for..."
+      }
+    },
+    {
+      "id": "reader",
+      "label": {
+        "pl": "Dla kogo to jest i po czym to widać",
+        "en": "Who it is for and what shows it"
+      },
+      "placeholder": {
+        "pl": "biura rachunkowe, bo jest dla nich osobna zakładka",
+        "en": "accounting firms, because they have their own tab"
+      },
+      "multiline": true
+    },
+    {
+      "id": "button",
+      "label": {
+        "pl": "Główny przycisk i co się po nim dzieje",
+        "en": "Main button and what happens next"
+      },
+      "placeholder": {
+        "pl": "„Wypróbuj za darmo”, formularz z trzema polami",
+        "en": "“Try for free”, a form with three fields"
+      }
+    },
+    {
+      "id": "proof",
+      "label": {
+        "pl": "Najmocniejszy dowód",
+        "en": "Strongest proof"
+      },
+      "placeholder": {
+        "pl": "opinia z nazwiskiem i firmą",
+        "en": "a quote with a name and company"
+      }
+    },
+    {
+      "id": "missing",
+      "label": {
+        "pl": "Czego nie udało się dowiedzieć",
+        "en": "What you could not find out"
+      },
+      "placeholder": {
+        "pl": "ceny i tego, ile trwa wdrożenie",
+        "en": "the price and how long setup takes"
+      },
+      "multiline": true
+    },
+    {
+      "id": "take",
+      "label": {
+        "pl": "Co zmieniasz u siebie",
+        "en": "What you change on your site"
+      },
+      "placeholder": {
+        "pl": "dodajesz cenę pod przyciskiem",
+        "en": "you add the price under the button"
+      },
+      "multiline": true
+    }
+  ],
+  "template": {
+    "pl": "ROZBIÓRKA STRONY: [[site]]\nData: [[date]]\n\nPierwszy ekran\nNagłówek: [[headline]]\nDla kogo: [[reader]]\nPrzycisk: [[button]]\n\nZaufanie\nNajmocniejszy dowód: [[proof]]\nCzego brakuje: [[missing]]\n\nWniosek dla nas\n[[take]]",
+    "en": "SITE TEARDOWN: [[site]]\nDate: [[date]]\n\nFirst screen\nHeadline: [[headline]]\nWho it is for: [[reader]]\nButton: [[button]]\n\nTrust\nStrongest proof: [[proof]]\nWhat is missing: [[missing]]\n\nWhat we change\n[[take]]"
+  },
+  "article": {
+    "title": {
+      "pl": "Strony startupów rozebrane na części",
+      "en": "Startup websites taken apart"
+    },
+    "url": {
+      "en": "https://japonics.io/startups/cookbook/startup-websites-taken-apart",
+      "pl": "https://japonics.io/startupy/cookbook/strony-startupow-na-czesci"
+    },
+    "chapter": "website",
+    "checkedOn": "2026-12-22",
+    "validUntil": "2027-06-20",
+    "review": null
+  }
+}

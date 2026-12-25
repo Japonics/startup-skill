@@ -1,0 +1,71 @@
+# robots.txt examples. The crawler names are examples, not a complete list.
+# Open each vendor's crawler page and confirm the names before copying:
+#   https://developers.openai.com/api/docs/bots
+#   https://support.claude.com/en/articles/8896518
+#   https://docs.perplexity.ai/guides/bots
+#   https://developers.google.com/crawling/docs/crawlers-fetchers/google-common-crawlers
+# Keep exactly one variant. Lines starting with # are comments.
+
+# ---------------------------------------------------------------
+# Variant A: be found everywhere, allow training too
+# (marketing site, public docs, a blog that exists to be found)
+# ---------------------------------------------------------------
+User-agent: *
+Allow: /
+
+Sitemap: https://example.com/sitemap.xml
+
+# ---------------------------------------------------------------
+# Variant B: allow search crawlers, opt out of model training
+# ---------------------------------------------------------------
+User-agent: *
+Allow: /
+
+# OpenAI: training
+User-agent: GPTBot
+Disallow: /
+
+# Anthropic: training
+User-agent: ClaudeBot
+Disallow: /
+
+# Google: use of content for AI training (control token, not a crawler).
+# Read Google's page on Google-Extended before relying on this line.
+User-agent: Google-Extended
+Disallow: /
+
+Sitemap: https://example.com/sitemap.xml
+
+# ---------------------------------------------------------------
+# Variant C: content is the product. Keep the paid sections out of
+# training and out of indexes, leave the marketing pages open.
+# Paid content must also sit behind a login: robots.txt is a
+# convention, not access control.
+# ---------------------------------------------------------------
+User-agent: *
+Disallow: /members/
+Disallow: /courses/lessons/
+
+User-agent: GPTBot
+Disallow: /
+
+User-agent: ClaudeBot
+Disallow: /
+
+User-agent: Google-Extended
+Disallow: /
+
+Sitemap: https://example.com/sitemap.xml
+
+# ---------------------------------------------------------------
+# Notes
+# - A crawler follows the most specific group that names it. A group for
+#   GPTBot replaces the * group for GPTBot, it does not add to it.
+# - OAI-SearchBot, Claude-SearchBot and PerplexityBot are search crawlers.
+#   Do not list them under Disallow if you want to appear in answers.
+# - ChatGPT-User and Perplexity-User fetch on a user's request and may
+#   ignore robots.txt.
+# - A page blocked here can still appear in Google if others link to it.
+#   To remove a page from search use noindex and allow crawling.
+# - Bot protection at your host or CDN can block crawlers regardless of
+#   this file. Check it.

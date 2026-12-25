@@ -1,0 +1,228 @@
+{
+  "id": "one-marketing-channel",
+  "type": "calculator",
+  "title": {
+    "pl": "Ile kosztuje klient z tego kanału",
+    "en": "What a customer from this channel costs"
+  },
+  "intro": {
+    "pl": "Wpisz wynik całego kwartału, czyli 13 tygodni. W trakcie testu wpisz prognozę.",
+    "en": "Enter the result of the whole quarter, 13 weeks. During the test enter your forecast."
+  },
+  "inputs": [
+    {
+      "id": "money",
+      "label": {
+        "pl": "Wydane pieniądze",
+        "en": "Money spent"
+      },
+      "hint": {
+        "pl": "Reklamy, narzędzia, grafik, bilety na wydarzenia.",
+        "en": "Ads, tools, a designer, event tickets."
+      },
+      "unit": {
+        "pl": "€",
+        "en": "€"
+      },
+      "value": 500,
+      "min": 0,
+      "max": 100000,
+      "step": 50
+    },
+    {
+      "id": "hours",
+      "label": {
+        "pl": "Twoje godziny tygodniowo",
+        "en": "Your hours per week"
+      },
+      "unit": {
+        "pl": "h",
+        "en": "h"
+      },
+      "value": 5,
+      "min": 0,
+      "max": 60,
+      "step": 1
+    },
+    {
+      "id": "rate",
+      "label": {
+        "pl": "Ile kosztuje Twoja godzina",
+        "en": "What your hour costs"
+      },
+      "unit": {
+        "pl": "€",
+        "en": "€"
+      },
+      "value": 30,
+      "min": 0,
+      "max": 300,
+      "step": 5
+    },
+    {
+      "id": "enquiries",
+      "label": {
+        "pl": "Zapytania od właściwych osób",
+        "en": "Enquiries from the right people"
+      },
+      "value": 24,
+      "min": 0,
+      "max": 5000,
+      "step": 1
+    },
+    {
+      "id": "customers",
+      "label": {
+        "pl": "Nowi płacący klienci",
+        "en": "New paying customers"
+      },
+      "value": 6,
+      "min": 0,
+      "max": 5000,
+      "step": 1
+    },
+    {
+      "id": "margin",
+      "label": {
+        "pl": "Ile zostaje z klienta miesięcznie",
+        "en": "What is left from a customer per month"
+      },
+      "hint": {
+        "pl": "Cena minus koszt obsługi.",
+        "en": "Price minus the cost of serving them."
+      },
+      "unit": {
+        "pl": "€",
+        "en": "€"
+      },
+      "value": 70,
+      "min": 0,
+      "max": 20000,
+      "step": 5
+    }
+  ],
+  "outputs": [
+    {
+      "id": "total",
+      "label": {
+        "pl": "Pełny koszt kwartału",
+        "en": "Full cost of the quarter"
+      },
+      "formula": "money + hours * 13 * rate",
+      "format": "money",
+      "currency": "EUR"
+    },
+    {
+      "id": "lead",
+      "label": {
+        "pl": "Koszt jednego zapytania",
+        "en": "Cost per enquiry"
+      },
+      "formula": "enquiries > 0 ? total / enquiries : 0",
+      "format": "money",
+      "currency": "EUR"
+    },
+    {
+      "id": "cac",
+      "label": {
+        "pl": "Koszt jednego klienta",
+        "en": "Cost per customer"
+      },
+      "formula": "customers > 0 ? total / customers : 0",
+      "format": "money",
+      "currency": "EUR",
+      "primary": true
+    },
+    {
+      "id": "conversion",
+      "label": {
+        "pl": "Zapytania, które stały się klientami",
+        "en": "Enquiries that became customers"
+      },
+      "formula": "enquiries > 0 ? min(customers, enquiries) / enquiries * 100 : 0",
+      "format": "percent"
+    },
+    {
+      "id": "payback",
+      "label": {
+        "pl": "Po ilu miesiącach się zwróci",
+        "en": "Months until it pays back"
+      },
+      "formula": "margin > 0 ? cac / margin : 0",
+      "format": "number",
+      "digits": 1
+    }
+  ],
+  "bars": [
+    "lead",
+    "cac"
+  ],
+  "verdicts": [
+    {
+      "when": "enquiries == 0",
+      "tone": "bad",
+      "text": {
+        "pl": "Brak zapytań. Sprawdź, czy klienci w ogóle są w tym miejscu, zanim poprawisz treść.",
+        "en": "No enquiries. Check that customers are in this place at all before you improve the content."
+      }
+    },
+    {
+      "when": "customers == 0",
+      "tone": "bad",
+      "text": {
+        "pl": "Kanał daje rozmowy, ale nie sprzedaż. Problem leży raczej w ofercie, cenie lub doborze osób.",
+        "en": "The channel brings conversations but no sales. The problem is more likely the offer, the price or who responds."
+      }
+    },
+    {
+      "when": "margin == 0",
+      "tone": "bad",
+      "text": {
+        "pl": "Bez kwoty, która zostaje z klienta, nie da się ocenić kanału. Policz ją najpierw.",
+        "en": "You cannot judge a channel without knowing what is left from a customer. Work that out first."
+      }
+    },
+    {
+      "when": "payback > 12",
+      "tone": "bad",
+      "text": {
+        "pl": "Zwrot trwa ponad rok. Przy małej ilości gotówki to za długo, chyba że klienci zostają na lata.",
+        "en": "It takes over a year to pay back. With little cash that is too long, unless customers stay for years."
+      }
+    },
+    {
+      "when": "customers < 5",
+      "tone": "bad",
+      "text": {
+        "pl": "Liczby wyglądają dobrze, ale opierają się na kilku osobach. Powtórz kwartał, zanim zwiększysz budżet.",
+        "en": "The numbers look good but rest on a few people. Repeat the quarter before you raise the budget."
+      }
+    },
+    {
+      "when": "true",
+      "tone": "good",
+      "text": {
+        "pl": "Kanał się broni. Sprawdź, czy da się oddać część godzin komuś innemu bez utraty zapytań.",
+        "en": "The channel holds up. See whether you can hand over some of the hours without losing enquiries."
+      }
+    }
+  ],
+  "note": {
+    "pl": "Progi roku i pięciu klientów to nasze orientacyjne granice.",
+    "en": "The one-year and five-customer limits are our rough guides."
+  },
+  "article": {
+    "title": {
+      "pl": "Jeden kanał marketingu na 90 dni",
+      "en": "One marketing channel for 90 days"
+    },
+    "url": {
+      "en": "https://japonics.io/startups/cookbook/one-marketing-channel",
+      "pl": "https://japonics.io/startupy/cookbook/jeden-kanal-marketingu"
+    },
+    "chapter": "sales",
+    "checkedOn": "2026-12-22",
+    "validUntil": "2027-12-20",
+    "review": null
+  }
+}

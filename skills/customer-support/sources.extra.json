@@ -1,0 +1,280 @@
+[
+  {
+    "topic": "Method",
+    "sources": [
+      {
+        "title": "Paul Graham: Do Things that Don't Scale",
+        "url": "https://paulgraham.com/ds.html",
+        "note": "Attention to single customers as the advantage of a small company.",
+        "opened": "2026-12-25"
+      },
+      {
+        "title": "RFC 9116: security.txt",
+        "url": "https://www.rfc-editor.org/rfc/rfc9116.txt",
+        "note": "A file that tells finders of security holes where to write.",
+        "opened": "2026-12-25"
+      },
+      {
+        "title": "IASP: crisis centres and helplines",
+        "url": "https://www.iasp.info/crisis-centres-helplines/",
+        "note": "Where to look up a crisis line by country.",
+        "opened": "2026-12-25"
+      },
+      {
+        "title": "European Commission: 112",
+        "url": "https://digital-strategy.ec.europa.eu/en/policies/112",
+        "note": "The emergency number in all EU countries.",
+        "opened": "2026-12-25"
+      },
+      {
+        "title": "GOV.UK: 999 and 112",
+        "url": "https://www.gov.uk/guidance/999-and-112-the-uks-national-emergency-numbers",
+        "note": "Both work in the UK.",
+        "opened": "2026-12-25"
+      }
+    ]
+  },
+  {
+    "topic": "Contact, complaints, dispute bodies",
+    "sources": [
+      {
+        "title": "Directive 2000/31/EC (E-Commerce)",
+        "url": "https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:32000L0031",
+        "note": "Art. 5(1): general information, rapid and direct contact.",
+        "opened": "2026-12-25"
+      },
+      {
+        "title": "Directive 2011/83/EU (Consumer Rights), consolidated 27 September 2026",
+        "url": "https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02011L0083-20260927",
+        "note": "Art. 6(1)(c) and (g), Art. 21.",
+        "opened": "2026-12-25"
+      },
+      {
+        "title": "Court of Justice, C-649/17",
+        "url": "https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:62017CJ0649",
+        "note": "Means of contact under the earlier wording of Art. 6(1)(c).",
+        "opened": "2026-12-25"
+      },
+      {
+        "title": "Court of Justice, C-568/15",
+        "url": "https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:62015CJ0568",
+        "note": "What the basic rate for customer lines is.",
+        "opened": "2026-12-25"
+      },
+      {
+        "title": "Regulation (EU) 2022/2065 (Digital Services Act)",
+        "url": "https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:32022R2065",
+        "note": "Art. 11, 12, 16, 17, 19, 20.",
+        "opened": "2026-12-25"
+      },
+      {
+        "title": "Directive 2013/11/EU (consumer dispute resolution)",
+        "url": "https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:32013L0011",
+        "note": "Art. 13: information by traders.",
+        "opened": "2026-12-25"
+      },
+      {
+        "title": "Directive (EU) 2025/2647",
+        "url": "https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:32025L2647",
+        "note": "New dispute resolution rules, applied from 20 September 2028.",
+        "opened": "2026-12-25"
+      },
+      {
+        "title": "Regulation (EU) 2024/3228",
+        "url": "https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:32024R3228",
+        "note": "End of the ODR platform on 20 July 2025.",
+        "opened": "2026-12-25"
+      },
+      {
+        "title": "Commission: list of dispute resolution bodies",
+        "url": "https://consumer-redress.ec.europa.eu/dispute-resolution-bodies_en",
+        "note": "Recognised bodies by country.",
+        "opened": "2026-12-25"
+      },
+      {
+        "title": "Directive (EU) 2019/882 (European Accessibility Act)",
+        "url": "https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:32019L0882",
+        "note": "Annex I on support services, Art. 3(23) and 4(5) on microenterprises.",
+        "opened": "2026-12-25"
+      }
+    ]
+  },
+  {
+    "topic": "Data, AI, recordings",
+    "sources": [
+      {
+        "title": "Regulation (EU) 2016/679 (GDPR)",
+        "url": "https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:32016R0679",
+        "note": "Art. 6, 12, 21, 22, 28, 33.",
+        "opened": "2026-12-25"
+      },
+      {
+        "title": "EDPB Guidelines 01/2022 on the right of access",
+        "url": "https://www.edpb.europa.eu/system/files/2023-04/edpb_guidelines_202201_data_subject_rights_access_v2_en.pdf",
+        "note": "No form needed, any channel provided, regular contact persons (paragraphs 52 to 57).",
+        "opened": "2026-12-25"
+      },
+      {
+        "title": "Regulation (EU) 2024/1689 (AI Act), consolidated 27 July 2026",
+        "url": "https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02024R1689-20260727",
+        "note": "Art. 4, 50 and 113.",
+        "opened": "2026-12-25"
+      },
+      {
+        "title": "Higher Regional Court of Hamm, press release of 12 May 2026, 4 UKl 3/25",
+        "url": "https://www.justiz.nrw/presse/2026-05-12",
+        "note": "A company answers for its chatbot's false statements; further appeal allowed.",
+        "opened": "2026-12-25"
+      },
+      {
+        "title": "Pinsent Masons on Moffatt v. Air Canada",
+        "url": "https://www.pinsentmasons.com/en-gb/out-law/news/air-canada-chatbot-case-highlights-ai-liability-risks",
+        "note": "Secondary source for the decision of the tribunal in British Columbia, 2024.",
+        "opened": "2026-12-25"
+      },
+      {
+        "title": "CMA: Complying with consumer law when using AI agents",
+        "url": "https://www.gov.uk/government/publications/complying-with-consumer-law-when-using-ai-agents/complying-with-consumer-law-when-using-ai-agents",
+        "note": "Responsibility, labelling, testing, monitoring.",
+        "opened": "2026-12-25"
+      },
+      {
+        "title": "European Parliament: Digital Fairness Act, legislative train",
+        "url": "https://www.europarl.europa.eu/legislative-train/package-consumer-package/file-digital-fairness-act",
+        "note": "Status of the proposal of 11 November 2026.",
+        "opened": "2026-12-25"
+      },
+      {
+        "title": "Freshfields: Subscriptions under the proposed Digital Fairness Act",
+        "url": "https://www.freshfields.com/en/our-thinking/blogs/technology-quotient/eu-consumer-package-1-subscriptions-under-the-proposed-digital-fairness-act-102oepl",
+        "note": "Secondary source for the proposed access to a human.",
+        "opened": "2026-12-25"
+      },
+      {
+        "title": "Directive 2002/58/EC (ePrivacy), consolidated",
+        "url": "https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02002L0058-20091219",
+        "note": "Art. 5(1) and (2): confidentiality and business recordings.",
+        "opened": "2026-12-25"
+      },
+      {
+        "title": "Germany: § 201 StGB",
+        "url": "https://www.gesetze-im-internet.de/stgb/__201.html",
+        "note": "Recording the spoken word without authority.",
+        "opened": "2026-12-25"
+      },
+      {
+        "title": "France: CNIL on listening to and recording calls at work",
+        "url": "https://www.cnil.fr/fr/lecoute-et-lenregistrement-des-appels-sur-le-lieu-de-travail",
+        "note": "Limits, information, six months.",
+        "opened": "2026-12-25"
+      },
+      {
+        "title": "UK: SI 2018/356, interception by businesses",
+        "url": "https://www.legislation.gov.uk/uksi/2018/356/made",
+        "note": "Purposes and the duty to inform.",
+        "opened": "2026-12-25"
+      }
+    ]
+  },
+  {
+    "topic": "Countries",
+    "sources": [
+      {
+        "title": "Poland: act on consumer rights, Dz.U. 2026 poz. 1244",
+        "url": "https://api.sejm.gov.pl/eli/acts/DU/2026/1244/text.pdf",
+        "note": "Art. 7a, 11 and 12.",
+        "opened": "2026-12-25"
+      },
+      {
+        "title": "Poland: UOKiK, out-of-court dispute resolution",
+        "url": "https://polubowne.uokik.gov.pl/",
+        "note": "Register of bodies.",
+        "opened": "2026-12-25"
+      },
+      {
+        "title": "Germany: § 5 DDG",
+        "url": "https://www.gesetze-im-internet.de/ddg/__5.html",
+        "note": "General information duties.",
+        "opened": "2026-12-25"
+      },
+      {
+        "title": "Germany: § 312a BGB",
+        "url": "https://www.gesetze-im-internet.de/bgb/__312a.html",
+        "note": "Paragraph 5: cost of customer lines.",
+        "opened": "2026-12-25"
+      },
+      {
+        "title": "Germany: § 36 VSBG",
+        "url": "https://www.gesetze-im-internet.de/vsbg/__36.html",
+        "note": "Statement on dispute resolution.",
+        "opened": "2026-12-25"
+      },
+      {
+        "title": "Germany: Universalschlichtungsstelle des Bundes",
+        "url": "https://www.verbraucher-schlichter.de/",
+        "note": "General dispute body.",
+        "opened": "2026-12-25"
+      },
+      {
+        "title": "France: Entreprendre.Service-Public, consumer mediation",
+        "url": "https://entreprendre.service-public.gouv.fr/vosdroits/F33338",
+        "note": "Duty to join a mediator.",
+        "opened": "2026-12-25"
+      },
+      {
+        "title": "Netherlands: De Geschillencommissie",
+        "url": "https://www.degeschillencommissie.nl/",
+        "note": "Procedure and affiliated sectors.",
+        "opened": "2026-12-25"
+      },
+      {
+        "title": "Estonia: Consumer Protection Act",
+        "url": "https://www.riigiteataja.ee/public-api/api/v1/en/akt/526072023003/blob-html",
+        "note": "§ 24 and 25.",
+        "opened": "2026-12-25"
+      },
+      {
+        "title": "Estonia: Consumer Disputes Committee",
+        "url": "https://ttja.ee/en/consumer-disputes-committee",
+        "note": "Procedure and list of traders.",
+        "opened": "2026-12-25"
+      },
+      {
+        "title": "UK: Data Protection Act 2018, section 164A",
+        "url": "https://www.legislation.gov.uk/ukpga/2018/12/section/164A",
+        "note": "Complaints to controllers, 30 days to acknowledge.",
+        "opened": "2026-12-25"
+      },
+      {
+        "title": "UK: Business Companion, alternative dispute resolution",
+        "url": "https://www.businesscompanion.info/focus/alternative-dispute-resolution/introduction",
+        "note": "When traders must inform.",
+        "opened": "2026-12-25"
+      },
+      {
+        "title": "UK: Digital Markets, Competition and Consumers Act 2024, section 294",
+        "url": "https://www.legislation.gov.uk/ukpga/2024/13/section/294",
+        "note": "Accredited providers, in force 6 April 2026.",
+        "opened": "2026-12-25"
+      },
+      {
+        "title": "UK: Consumer Contracts Regulations 2013, regulation 41",
+        "url": "https://www.legislation.gov.uk/uksi/2013/3134/regulation/41",
+        "note": "Basic rate for customer lines.",
+        "opened": "2026-12-25"
+      },
+      {
+        "title": "UK: Electronic Commerce Regulations 2002, regulation 6",
+        "url": "https://www.legislation.gov.uk/uksi/2002/2013/regulation/6",
+        "note": "General information.",
+        "opened": "2026-12-25"
+      },
+      {
+        "title": "Spain: Ley 10/2025, consolidated",
+        "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2025-26698",
+        "note": "Customer service law and changes to art. 21 of the consumer act.",
+        "opened": "2026-12-25"
+      }
+    ]
+  }
+]

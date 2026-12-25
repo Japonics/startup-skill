@@ -1,0 +1,123 @@
+{
+  "id": "where-ideas-come-from",
+  "type": "scorecard",
+  "title": {
+    "pl": "Oceń jeden problem",
+    "en": "Score one problem"
+  },
+  "intro": {
+    "pl": "Weź jeden wpis z dziennika i odpowiedz osobno dla niego. Potem powtórz dla dwóch kolejnych i porównaj wyniki.",
+    "en": "Take one entry from your log and answer for that one only. Then repeat it for two more and compare the results."
+  },
+  "statements": [
+    {
+      "text": {
+        "pl": "Znam z imienia co najmniej trzy osoby, które mają ten problem.",
+        "en": "I can name at least three people who have this problem."
+      },
+      "hint": {
+        "pl": "„Małe firmy” to nie osoba.",
+        "en": "\"Small companies\" is not a person."
+      }
+    },
+    {
+      "text": {
+        "pl": "Problem wraca co najmniej raz w miesiącu.",
+        "en": "The problem comes back at least once a month."
+      }
+    },
+    {
+      "text": {
+        "pl": "Ktoś już dziś go obchodzi: arkuszem, dodatkową osobą albo narzędziem do czegoś innego.",
+        "en": "Someone already works around it: with a spreadsheet, an extra person or a tool meant for something else."
+      },
+      "hint": {
+        "pl": "Obejście to najlepszy dowód, że boli.",
+        "en": "A workaround is the best proof that it hurts."
+      }
+    },
+    {
+      "text": {
+        "pl": "Umiem powiedzieć, ile czasu lub pieniędzy kosztuje jedno wystąpienie.",
+        "en": "I can say how much time or money one occurrence costs."
+      }
+    },
+    {
+      "text": {
+        "pl": "Wiem, kto wydałby na to pieniądze, i czy to ta sama osoba, która cierpi.",
+        "en": "I know who would spend the money, and whether it is the same person who suffers."
+      }
+    },
+    {
+      "text": {
+        "pl": "Potrafię dotrzeć do dziesięciu takich osób w ciągu miesiąca.",
+        "en": "I can reach ten such people within a month."
+      }
+    },
+    {
+      "text": {
+        "pl": "Wiem o tym problemie coś, czego nie widać z zewnątrz.",
+        "en": "I know something about this problem that is not visible from outside."
+      },
+      "hint": {
+        "pl": "Z pracy, z branży, z własnego życia.",
+        "en": "From a job, an industry or your own life."
+      }
+    },
+    {
+      "text": {
+        "pl": "Chcę zajmować się tymi ludźmi przez kilka lat.",
+        "en": "I want to spend several years working with these people."
+      }
+    }
+  ],
+  "results": [
+    {
+      "min": 0,
+      "title": {
+        "pl": "To jeszcze obserwacja",
+        "en": "Still an observation"
+      },
+      "body": {
+        "pl": "Zostaw wpis w dzienniku i szukaj dalej. Wróć do niego, gdy poznasz kogoś, kto z tym walczy na co dzień.",
+        "en": "Leave the entry in the log and keep looking. Come back when you meet someone who fights this every day."
+      }
+    },
+    {
+      "min": 50,
+      "title": {
+        "pl": "Warto zapytać",
+        "en": "Worth asking about"
+      },
+      "body": {
+        "pl": "Umów pięć rozmów. Zacznij od pytań, na które odpowiedź brzmiała „nie”.",
+        "en": "Book five conversations. Start with the questions you answered \"no\" to."
+      }
+    },
+    {
+      "min": 80,
+      "title": {
+        "pl": "Dobry kandydat",
+        "en": "A strong candidate"
+      },
+      "body": {
+        "pl": "Zacznij rozmowy w tym tygodniu. To nadal Twoja ocena, a potwierdzić może ją tylko ktoś, kto ma ten problem.",
+        "en": "Start conversations this week. This is still your own view, and only someone who has the problem can confirm it."
+      }
+    }
+  ],
+  "article": {
+    "title": {
+      "pl": "Skąd wziąć pomysł",
+      "en": "Where ideas come from"
+    },
+    "url": {
+      "en": "https://japonics.io/startups/cookbook/where-ideas-come-from",
+      "pl": "https://japonics.io/startupy/cookbook/skad-wziac-pomysl"
+    },
+    "chapter": "idea",
+    "checkedOn": "2026-12-22",
+    "validUntil": "2027-12-22",
+    "review": null
+  }
+}

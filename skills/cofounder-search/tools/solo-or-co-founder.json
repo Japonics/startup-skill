@@ -1,0 +1,233 @@
+{
+  "id": "solo-or-co-founder",
+  "type": "decision",
+  "title": {
+    "pl": "Czy potrzebujesz wspólnika teraz",
+    "en": "Do you need a co-founder now"
+  },
+  "intro": {
+    "pl": "Odpowiadaj o najbliższych sześciu miesiącach.",
+    "en": "Answer for the next six months."
+  },
+  "questions": [
+    {
+      "id": "gap",
+      "text": {
+        "pl": "Czy brakuje Ci umiejętności, bez której nie dotrzesz do pierwszego płacącego klienta?",
+        "en": "Do you lack a skill without which you cannot reach a first paying customer?"
+      },
+      "hint": {
+        "pl": "Na przykład: nikt nie umie zbudować produktu albo nikt nie chce sprzedawać.",
+        "en": "For example: nobody can build the product, or nobody wants to sell."
+      },
+      "answers": [
+        {
+          "text": {
+            "pl": "Tak",
+            "en": "Yes"
+          },
+          "next": "buy"
+        },
+        {
+          "text": {
+            "pl": "Nie",
+            "en": "No"
+          },
+          "next": "load"
+        }
+      ]
+    },
+    {
+      "id": "buy",
+      "text": {
+        "pl": "Czy możesz tę umiejętność kupić na kilka tygodni?",
+        "en": "Can you buy that skill for a few weeks?"
+      },
+      "hint": {
+        "pl": "Freelancer, doradca, gotowe narzędzie.",
+        "en": "A freelancer, an adviser, an off-the-shelf tool."
+      },
+      "answers": [
+        {
+          "text": {
+            "pl": "Tak, mam na to budżet",
+            "en": "Yes, I have the budget"
+          },
+          "next": "hire"
+        },
+        {
+          "text": {
+            "pl": "Nie, to rdzeń firmy",
+            "en": "No, it is the core of the company"
+          },
+          "next": "person"
+        }
+      ]
+    },
+    {
+      "id": "load",
+      "text": {
+        "pl": "Dlaczego więc myślisz o wspólniku?",
+        "en": "So why are you thinking about a co-founder?"
+      },
+      "answers": [
+        {
+          "text": {
+            "pl": "Trudno mi to dźwigać bez drugiej osoby",
+            "en": "It is hard to carry this alone"
+          },
+          "next": "support"
+        },
+        {
+          "text": {
+            "pl": "Mam na oku konkretną osobę",
+            "en": "I have a specific person in mind"
+          },
+          "next": "person"
+        },
+        {
+          "text": {
+            "pl": "Podobno inwestorzy tego chcą",
+            "en": "I heard investors want it"
+          },
+          "next": "alone"
+        }
+      ]
+    },
+    {
+      "id": "person",
+      "text": {
+        "pl": "Czy zdarzyło Wam się już razem pracować pod presją?",
+        "en": "Have you already worked together under pressure?"
+      },
+      "answers": [
+        {
+          "text": {
+            "pl": "Tak, nad czymś trudnym",
+            "en": "Yes, on something hard"
+          },
+          "next": "agree"
+        },
+        {
+          "text": {
+            "pl": "Nie, ale się znamy",
+            "en": "No, but we know each other"
+          },
+          "next": "trial"
+        },
+        {
+          "text": {
+            "pl": "Jeszcze nie mam tej osoby",
+            "en": "I have not found anyone yet"
+          },
+          "next": "search"
+        }
+      ]
+    }
+  ],
+  "results": [
+    {
+      "id": "hire",
+      "title": {
+        "pl": "Kup umiejętność, zachowaj udziały",
+        "en": "Buy the skill, keep the equity"
+      },
+      "body": {
+        "pl": "Zamów mały, zamknięty zakres i podpisz przeniesienie praw. Udział w firmie to najdroższa forma zapłaty, jeśli wystarczy kilka tygodni pracy.",
+        "en": "Order a small, closed piece of work and sign over the rights. Equity is the most expensive way to pay when a few weeks of work would do."
+      },
+      "articles": [
+        "who-owns-the-code",
+        "mvp"
+      ]
+    },
+    {
+      "id": "support",
+      "title": {
+        "pl": "Najpierw wsparcie, potem wspólnik",
+        "en": "Support first, a co-founder later"
+      },
+      "body": {
+        "pl": "Umów stałą rozmowę z kimś, kto prowadzi firmę, i oddaj jedno zadanie na zewnątrz. Samotność jest ważnym sygnałem, ale słabym kryterium wyboru osoby na lata.",
+        "en": "Set up a regular call with someone who runs a company and hand one task to somebody else. Loneliness is a real signal, but a poor way to pick a person for years."
+      },
+      "articles": [
+        "asking-for-help",
+        "founder-mental-health"
+      ]
+    },
+    {
+      "id": "alone",
+      "title": {
+        "pl": "Zacznij bez wspólnika",
+        "en": "Start on your own"
+      },
+      "body": {
+        "pl": "Wspólnik dobrany dla inwestora to kiepski początek. Zdobądź pierwszych klientów. Z nimi łatwiej będzie znaleźć dobrą osobę i lepiej rozmawiać o podziale.",
+        "en": "A co-founder picked to please an investor is a bad start. Win your first customers. With them you will find a good person more easily and negotiate the split on better terms."
+      },
+      "articles": [
+        "customer-conversations",
+        "first-10-customers"
+      ]
+    },
+    {
+      "id": "trial",
+      "title": {
+        "pl": "Zróbcie projekt próbny",
+        "en": "Do a trial project"
+      },
+      "body": {
+        "pl": "Znajomość nie mówi, jak ktoś pracuje. Weźcie jeden cel na 30 dni i spiszcie zasady przed startem. Plan jest niżej.",
+        "en": "Knowing someone does not tell you how they work. Pick one goal for 30 days and write down the rules first. The plan is below."
+      },
+      "articles": [
+        "technical-co-founder"
+      ]
+    },
+    {
+      "id": "agree",
+      "title": {
+        "pl": "Czas na zasady na piśmie",
+        "en": "Time to write the rules down"
+      },
+      "body": {
+        "pl": "Znacie się w pracy, więc przejdźcie do podziału udziałów, vestingu i umowy. Zróbcie to przed pierwszym wspólnym kodem lub wydatkiem.",
+        "en": "You know each other at work, so move on to the split, vesting and the agreement. Do it before the first shared code or expense."
+      },
+      "articles": [
+        "how-to-split-equity",
+        "founders-agreement"
+      ]
+    },
+    {
+      "id": "search",
+      "title": {
+        "pl": "Szukaj i działaj równolegle",
+        "en": "Search while you move"
+      },
+      "body": {
+        "pl": "Opisz jednym zdaniem, kogo szukasz i co już wiesz o kliencie. Rozmowy z klientami prowadź dalej: to one przekonują dobrych kandydatów.",
+        "en": "Write one sentence about who you need and what you already know about the customer. Keep talking to customers: that is what convinces good candidates."
+      },
+      "articles": [
+        "technical-co-founder",
+        "customer-conversations"
+      ]
+    }
+  ],
+  "article": {
+    "title": {
+      "pl": "Sam czy ze współzałożycielem",
+      "en": "Solo or with a co-founder"
+    },
+    "url": {
+      "en": "https://japonics.io/startups/cookbook/solo-or-co-founder",
+      "pl": "https://japonics.io/startupy/cookbook/sam-czy-ze-wspolnikiem"
+    },
+    "chapter": "cofounders",
+    "checkedOn": "2026-12-22",
+    "validUntil": "2027-12-20",
+    "review": null
+  }
+}

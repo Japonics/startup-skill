@@ -1,0 +1,112 @@
+{
+  "id": "agents-and-skills",
+  "type": "builder",
+  "title": {
+    "pl": "Napisz pierwszy skill",
+    "en": "Write your first skill"
+  },
+  "intro": {
+    "pl": "Wynik zapisz jako plik SKILL.md w folderze o tej samej nazwie co skill.",
+    "en": "Save the result as a file named SKILL.md in a folder with the same name as the skill."
+  },
+  "fields": [
+    {
+      "id": "name",
+      "label": {
+        "pl": "Nazwa: małe litery bez znaków diakrytycznych, cyfry i łączniki",
+        "en": "Name: lowercase letters, digits and hyphens"
+      },
+      "placeholder": {
+        "pl": "notatka-po-rozmowie",
+        "en": "call-notes"
+      }
+    },
+    {
+      "id": "what",
+      "label": {
+        "pl": "Co robi, w jednym zdaniu",
+        "en": "What it does, in one sentence"
+      },
+      "placeholder": {
+        "pl": "Zamienia surowe notatki z rozmowy z klientem w krótkie podsumowanie z następnym krokiem",
+        "en": "Turns raw notes from a customer call into a short summary with a next step"
+      }
+    },
+    {
+      "id": "when",
+      "label": {
+        "pl": "Kiedy ma się uruchomić",
+        "en": "When it should run"
+      },
+      "placeholder": {
+        "pl": "gdy użytkownik wkleja notatki lub zapis rozmowy z klientem",
+        "en": "when the user pastes notes or a transcript of a customer call"
+      }
+    },
+    {
+      "id": "input",
+      "label": {
+        "pl": "Czego potrzebuje na wejściu",
+        "en": "What it needs as input"
+      },
+      "placeholder": {
+        "pl": "treść notatek, nazwa klienta, data rozmowy",
+        "en": "the notes, the customer's name, the date of the call"
+      }
+    },
+    {
+      "id": "steps",
+      "label": {
+        "pl": "Kroki",
+        "en": "Steps"
+      },
+      "placeholder": {
+        "pl": "1. Wypisz fakty i cytaty. 2. Oddziel je od domysłów. 3. Podaj jeden następny krok z datą.",
+        "en": "1. List facts and quotes. 2. Separate them from guesses. 3. Give one next step with a date."
+      },
+      "multiline": true
+    },
+    {
+      "id": "limits",
+      "label": {
+        "pl": "Czego nie wolno",
+        "en": "What is not allowed"
+      },
+      "placeholder": {
+        "pl": "Nie dopisuj potrzeb, których klient nie nazwał. Niczego nie wysyłaj.",
+        "en": "Do not add needs the customer did not name. Do not send anything."
+      },
+      "multiline": true
+    },
+    {
+      "id": "done",
+      "label": {
+        "pl": "Po czym poznać dobry wynik",
+        "en": "How to recognise a good result"
+      },
+      "placeholder": {
+        "pl": "najwyżej 150 słów, każdy cytat jest w notatkach, jest data następnego kroku",
+        "en": "150 words at most, every quote appears in the notes, the next step has a date"
+      },
+      "multiline": true
+    }
+  ],
+  "template": {
+    "pl": "---\nname: [[name]]\ndescription: [[what]]. Użyj, [[when]].\n---\n\n## Dane wejściowe\n[[input]]\nJeśli czegoś brakuje, zapytaj, zanim zaczniesz.\n\n## Kroki\n[[steps]]\n\n## Granice\n[[limits]]\nJeśli nie masz pewności, napisz to wprost.\n\n## Gotowe, gdy\n[[done]]\nPrzed oddaniem wyniku sprawdź każdy z tych warunków.",
+    "en": "---\nname: [[name]]\ndescription: [[what]]. Use [[when]].\n---\n\n## Input\n[[input]]\nIf anything is missing, ask before you start.\n\n## Steps\n[[steps]]\n\n## Limits\n[[limits]]\nIf you are not sure, say so plainly.\n\n## Done when\n[[done]]\nCheck each of these conditions before you return the result."
+  },
+  "article": {
+    "title": {
+      "pl": "Agenci i skille",
+      "en": "Agents and skills"
+    },
+    "url": {
+      "en": "https://japonics.io/startups/cookbook/agents-and-skills",
+      "pl": "https://japonics.io/startupy/cookbook/agenci-i-skille"
+    },
+    "chapter": "ai",
+    "checkedOn": "2026-12-22",
+    "validUntil": "2027-06-20",
+    "review": null
+  }
+}

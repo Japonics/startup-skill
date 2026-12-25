@@ -1,0 +1,60 @@
+{
+  "_note": "Zmyślone osoby. Dwoje założycieli, jedno z nich nadal pracuje na etacie.",
+  "_status": { "reviewed_by": null, "reviewed_on": null },
+  "company": "planowana sp. z o.o. Przykładowa Wrzosownia",
+  "date": "20 grudnia 2026 roku",
+  "present": "Anna i Jan",
+  "lawyer": "jeszcze nie wybrany",
+  "one_side": false,
+  "legal_form": "spzoo",
+  "goals": { "aim": "z grafiku korzysta 500 gabinetów, a firma utrzymuje się z opłat klientów", "profit": "inwestowany, dopóki na koncie nie ma pieniędzy na dwanaście miesięcy kosztów", "investors": "tylko jeżeli zdecydujemy się na drugi kraj" },
+  "areas": [
+    { "area": "Produkt i kod", "owner": "Jan", "alone": "technologia, kolejność zadań", "together": "zamknięcie części produktu" },
+    { "area": "Klienci i sprzedaż", "owner": "Anna", "alone": "rabaty do 20%", "together": "umowy dłuższe niż dwa lata" },
+    { "area": "Finanse i sprawy prawne", "owner": "Anna", "alone": "płatności w ramach budżetu", "together": "pożyczki, poręczenia" }
+  ],
+  "roles": { "board": "Anna i Jan", "signing": "każdy samodzielnie; powyżej limitu wydatków wewnętrznie wymagana zgoda obojga" },
+  "time": [
+    { "founder": "Anna", "hours": 40, "full_time": "już teraz", "otherwise": "nie dotyczy" },
+    { "founder": "Jan", "hours": 20, "full_time": "1 kwietnia 2027 roku", "otherwise": "w ciągu 14 dni wracamy do podziału udziałów" }
+  ],
+  "pay": { "salary": "brak, dopóki przez trzy miesiące z rzędu przychody nie pokryją kosztów, potem równe", "expenses": "na podstawie faktur, powyżej limitu zatwierdza druga osoba", "loans": "brak" },
+  "equity": [
+    { "holder": "Anna", "stake": 55, "price": "2 750 zł" },
+    { "holder": "Jan", "stake": 45, "price": "2 250 zł" }
+  ],
+  "split": { "reason": "Anna pracuje nad tym w pełnym wymiarze o pół roku dłużej, a Jan dołącza na pełny etat w kwietniu", "calculator": "58% i 42%", "review": "Jan nie zacznie pracy w pełnym wymiarze 1 kwietnia 2027 roku", "dilution": "pula 10% przy pierwszym pracowniku, oboje oddają udziały proporcjonalnie" },
+  "vesting": { "period": 48, "cliff": 12, "start": "1 lutego 2027 roku", "steps": "co miesiąc", "credit": "Anna sześć miesięcy, Jan brak", "part_time": "miesiące z wymiarem poniżej 20 godzin tygodniowo się nie liczą", "sale": "połowa niezapracowanej części jest nabyta od razu, reszta wtedy, gdy kupujący zakończy współpracę" },
+  "leaver_events": [
+    { "event": "choroba, śmierć, opieka nad bliskim", "kind": "dobre", "unearned": "odkup po cenie zapłaconej", "earned": "zostają albo odkup po wartości godziwej" },
+    { "event": "wspólna decyzja, odwołanie bez winy", "kind": "dobre", "unearned": "odkup po cenie zapłaconej", "earned": "zostają albo odkup po wartości godziwej" },
+    { "event": "odejście z własnego wyboru", "kind": "neutralne", "unearned": "odkup po cenie zapłaconej", "earned": "zostają" },
+    { "event": "kradzież, praca dla konkurencji, poważne naruszenie nieusunięte w 14 dni", "kind": "złe", "unearned": "odkup po cenie zapłaconej", "earned": "odkup z obniżką w granicach, na które pozwala prawo" }
+  ],
+  "leaving": { "value": "wycenia rzeczoznawca wybrany wspólnie, a gdy nie ma zgody, wskazany przez izbę gospodarczą", "buyer": "najpierw drugi założyciel, potem spółka, jeżeli prawo na to pozwala", "payment": "dwanaście równych rat miesięcznych", "window": 90, "decider": "sąd, chyba że odchodzący to przyzna", "votes": "tak jak większość, gdy sprzedawana jest cała spółka" },
+  "assets": [
+    { "item": "Repozytorium kodu", "maker": "Jan", "holder": "prywatne konto Jana", "contract": "nie", "action": "przeniesienie na spółkę w tygodniu rejestracji" },
+    { "item": "Domena", "maker": "Anna", "holder": "Anna", "contract": "nie", "action": "przeniesienie na spółkę w tygodniu rejestracji" },
+    { "item": "Logo", "maker": "Ewa, graficzka", "holder": "Anna", "contract": "tak, forma niejasna", "action": "prawnik sprawdza formę umowy" }
+  ],
+  "decisions": { "all": "nowi wspólnicy, pożyczki, sprzedaż przedsiębiorstwa, zmiana głównego rynku produktu", "limit": "2 000 zł na jeden wydatek" },
+  "deadlock": { "pause": "Siedem dni przerwy, spółka działa na dotychczasowych zasadach.", "outsider": "Mediator, na którego zgadzają się oboje, jedno spotkanie w ciągu 14 dni.", "casting": "Rozstrzyga osoba odpowiedzialna za obszar, poza listą spraw wymagających zgody obojga.", "buyout": "Jedna osoba podaje cenę, druga wybiera, czy po niej kupuje, czy sprzedaje." },
+  "outside": { "secret": "dane klientów, kod i ceny, przez trzy lata po odejściu", "allowed": "obecny etat Jana do 31 marca 2027 roku", "forbidden": "praca dla innych nad oprogramowaniem do planowania grafiku", "after": "sześć miesięcy, oprogramowanie do planowania grafiku, Polska; czy zakaz ma być płatny, pytamy prawnika", "approach": "dwanaście miesięcy" },
+  "sale": { "lock": "1 lutego 2028 roku", "first_refusal": "drugi założyciel ma pierwszeństwo przez 30 dni", "tag": "ta sama cena i warunki", "drag": "przez pierwsze dwa lata zgoda obojga założycieli" },
+  "life": { "illness": "dobre odejście, drugi założyciel może kupić udziały, raty przez dwa lata", "family": "czy umowa spółki może wyłączyć wejście spadkobiercy i małżonka i jak ich wtedy spłacić" },
+  "review": { "date": "1 lutego", "events": "nowa rola, nowy wspólnik, przejście Jana na pełny wymiar" },
+  "status": {
+    "goals": "uzgodnione", "roles": "uzgodnione", "time": "uzgodnione", "pay": "uzgodnione", "equity": "uzgodnione", "vesting": "uzgodnione", "leaving": "dla prawnika",
+    "rights": "uzgodnione", "decisions": "uzgodnione", "deadlock": "dla prawnika", "outside": "dla prawnika", "sale": "otwarte", "life": "dla prawnika", "review": "uzgodnione"
+  },
+  "country_note": {
+    "courts": "nie wiemy, pytamy",
+    "tax": "pytamy doradcę podatkowego",
+    "mechanism": "nieodwołalna oferta sprzedaży w porównaniu z umową przedwstępną"
+  },
+  "has_open": true,
+  "open_points": [
+    { "point": "12", "question": "Od jakiej ceny minimalnej działa obowiązek przyłączenia się do sprzedaży?", "who": "Anna i Jan", "by": "10 stycznia 2027 roku" }
+  ],
+  "extra_questions": [ "Jan ma jeszcze etat: czy jego pracodawca może mieć prawa do kodu?" ]
+}

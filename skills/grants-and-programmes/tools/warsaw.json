@@ -1,0 +1,118 @@
+{
+  "id": "warsaw",
+  "type": "checklist",
+  "title": {
+    "pl": "Twój pierwszy miesiąc w Warszawie",
+    "en": "Your first month in Warsaw"
+  },
+  "intro": {
+    "pl": "Zaznaczaj po kolei. Po miesiącu masz znać dziesięć osób, które rozumieją Twój problem.",
+    "en": "Tick them off in order. After a month you should know ten people who understand your problem."
+  },
+  "groups": [
+    {
+      "title": {
+        "pl": "Tydzień 1: podstawy",
+        "en": "Week 1: basics"
+      },
+      "items": [
+        {
+          "text": {
+            "pl": "Umów bezpłatną konsultację przy Smolnej 4",
+            "en": "Book a free consultation at Smolna 4"
+          },
+          "hint": {
+            "pl": "Weź jedno pytanie, na przykład o formę firmy",
+            "en": "Bring one question, for example about the legal form"
+          }
+        },
+        {
+          "text": {
+            "pl": "Sprawdź kalendarz bezpłatnych szkoleń miasta i zapisz się na jedno",
+            "en": "Look at the city's free training calendar and join one"
+          }
+        },
+        {
+          "text": {
+            "pl": "Zapisz w dwóch zdaniach, komu pomagasz i kogo chcesz poznać",
+            "en": "Write in two sentences who you help and who you want to meet"
+          }
+        }
+      ]
+    },
+    {
+      "title": {
+        "pl": "Tydzień 2: ludzie",
+        "en": "Week 2: people"
+      },
+      "items": [
+        {
+          "text": {
+            "pl": "Idź na Venture Café i porozmawiaj z pięcioma osobami",
+            "en": "Go to Venture Café and talk to five people"
+          }
+        },
+        {
+          "text": {
+            "pl": "Następnego dnia napisz do każdej z nich jedno konkretne zdanie",
+            "en": "Write each of them one specific sentence the next day"
+          }
+        }
+      ]
+    },
+    {
+      "title": {
+        "pl": "Tydzień 3: miejsce i klienci",
+        "en": "Week 3: a place and customers"
+      },
+      "items": [
+        {
+          "text": {
+            "pl": "Obejrzyj biurka na Smolnej i w centrum w swojej dzielnicy",
+            "en": "See the desks at Smolna and at a centre in your district"
+          }
+        },
+        {
+          "text": {
+            "pl": "Zrób trzy rozmowy z klientami poza środowiskiem startupowym",
+            "en": "Have three customer conversations outside the startup scene"
+          }
+        }
+      ]
+    },
+    {
+      "title": {
+        "pl": "Tydzień 4: decyzja",
+        "en": "Week 4: a decision"
+      },
+      "items": [
+        {
+          "text": {
+            "pl": "Wybierz najwyżej jeden program i przeczytaj jego umowę",
+            "en": "Choose one programme at most and read its contract"
+          }
+        },
+        {
+          "text": {
+            "pl": "Wpisz do kalendarza terminy, na które chcesz się zgłosić",
+            "en": "Put the deadlines you want to meet in your calendar"
+          }
+        }
+      ]
+    }
+  ],
+  "article": {
+    "title": {
+      "pl": "Polska: Warszawa",
+      "en": "Poland: Warsaw"
+    },
+    "url": {
+      "en": "https://japonics.io/startups/cookbook/warsaw",
+      "pl": "https://japonics.io/startupy/cookbook/warszawa"
+    },
+    "chapter": "programmes",
+    "checkedOn": "2026-12-22",
+    "validUntil": "2027-01-15",
+    "review": null
+  }
+}

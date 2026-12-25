@@ -1,0 +1,249 @@
+{
+  "id": "backups",
+  "type": "calculator",
+  "title": {
+    "pl": "Ile kosztuje najgorszy dzień",
+    "en": "What the worst day costs"
+  },
+  "inputs": [
+    {
+      "id": "interval",
+      "label": {
+        "pl": "Jak często robi się kopia",
+        "en": "How often the backup runs"
+      },
+      "value": 24,
+      "options": [
+        {
+          "label": {
+            "pl": "co godzinę",
+            "en": "every hour"
+          },
+          "value": 1
+        },
+        {
+          "label": {
+            "pl": "raz dziennie",
+            "en": "once a day"
+          },
+          "value": 24
+        },
+        {
+          "label": {
+            "pl": "raz w tygodniu",
+            "en": "once a week"
+          },
+          "value": 168
+        }
+      ]
+    },
+    {
+      "id": "records",
+      "label": {
+        "pl": "Nowe wpisy dziennie",
+        "en": "New records a day"
+      },
+      "hint": {
+        "pl": "Zamówienia, wizyty, notatki klientów.",
+        "en": "Orders, bookings, customer notes."
+      },
+      "value": 40,
+      "min": 0,
+      "max": 5000,
+      "step": 1
+    },
+    {
+      "id": "minutes",
+      "label": {
+        "pl": "Czas odtworzenia jednego wpisu ręcznie",
+        "en": "Time to recreate one record by hand"
+      },
+      "unit": {
+        "pl": "min",
+        "en": "min"
+      },
+      "value": 5,
+      "min": 0,
+      "max": 120,
+      "step": 1
+    },
+    {
+      "id": "restore",
+      "label": {
+        "pl": "Czas przywrócenia działania",
+        "en": "Time to get running again"
+      },
+      "hint": {
+        "pl": "Nie znasz go? Zrób próbę opisaną niżej.",
+        "en": "Do not know it? Run the drill described below."
+      },
+      "unit": {
+        "pl": "godz.",
+        "en": "h"
+      },
+      "value": 6,
+      "min": 0,
+      "max": 240,
+      "step": 1
+    },
+    {
+      "id": "standstill",
+      "label": {
+        "pl": "Koszt godziny przestoju",
+        "en": "Cost of an hour of downtime"
+      },
+      "unit": {
+        "pl": "€",
+        "en": "€"
+      },
+      "value": 40,
+      "min": 0,
+      "max": 5000,
+      "step": 5
+    },
+    {
+      "id": "work",
+      "label": {
+        "pl": "Koszt godziny pracy",
+        "en": "Cost of an hour of work"
+      },
+      "unit": {
+        "pl": "€",
+        "en": "€"
+      },
+      "value": 25,
+      "min": 0,
+      "max": 300,
+      "step": 5
+    },
+    {
+      "id": "notice",
+      "label": {
+        "pl": "Po ilu dniach zauważysz zepsute dane",
+        "en": "Days until you notice damaged data"
+      },
+      "unit": {
+        "pl": "dni",
+        "en": "days"
+      },
+      "value": 3,
+      "min": 0,
+      "max": 180,
+      "step": 1
+    },
+    {
+      "id": "retention",
+      "label": {
+        "pl": "Ile dni trzymasz kopie",
+        "en": "Days you keep backups"
+      },
+      "unit": {
+        "pl": "dni",
+        "en": "days"
+      },
+      "value": 7,
+      "min": 0,
+      "max": 365,
+      "step": 1
+    }
+  ],
+  "outputs": [
+    {
+      "id": "lost",
+      "label": {
+        "pl": "Utracone wpisy w najgorszym razie",
+        "en": "Records lost in the worst case"
+      },
+      "formula": "round(records * interval / 24)",
+      "format": "number",
+      "digits": 0
+    },
+    {
+      "id": "redo",
+      "label": {
+        "pl": "Ręczne odtwarzanie",
+        "en": "Recreating by hand"
+      },
+      "formula": "lost * minutes / 60 * work",
+      "format": "money",
+      "currency": "EUR"
+    },
+    {
+      "id": "stop",
+      "label": {
+        "pl": "Przestój",
+        "en": "Downtime"
+      },
+      "formula": "restore * standstill",
+      "format": "money",
+      "currency": "EUR"
+    },
+    {
+      "id": "total",
+      "label": {
+        "pl": "Koszt najgorszego dnia",
+        "en": "Cost of the worst day"
+      },
+      "formula": "redo + stop",
+      "format": "money",
+      "currency": "EUR",
+      "primary": true
+    }
+  ],
+  "bars": [
+    "redo",
+    "stop"
+  ],
+  "verdicts": [
+    {
+      "when": "retention <= notice",
+      "tone": "bad",
+      "text": {
+        "pl": "Gdy zauważysz błąd, dobrej kopii już nie będzie. Wydłuż przechowywanie, zanim zrobisz cokolwiek innego.",
+        "en": "By the time you notice the error, the good backup will be gone. Keep copies longer before you do anything else."
+      }
+    },
+    {
+      "when": "interval >= 168",
+      "tone": "bad",
+      "text": {
+        "pl": "Kopia raz w tygodniu oznacza do siedmiu dni pracy klientów do odtworzenia. Przejdź na codzienną.",
+        "en": "A weekly backup means up to seven days of customers' work to recreate. Switch to a daily one."
+      }
+    },
+    {
+      "when": "restore > 24",
+      "tone": "bad",
+      "text": {
+        "pl": "Ponad doba przestoju. Opisz kroki odtwarzania i przećwicz je, bo to zwykle najtańsza poprawa.",
+        "en": "More than a day of downtime. Write down the restore steps and practise them, because that is usually the cheapest improvement."
+      }
+    },
+    {
+      "when": "true",
+      "tone": "good",
+      "text": {
+        "pl": "Ustawienia są rozsądne. Porównaj ten koszt z ceną częstszych kopii i wpisz datę próby do kalendarza.",
+        "en": "The settings are sensible. Compare this cost with the price of more frequent backups and put a drill in the calendar."
+      }
+    }
+  ],
+  "note": {
+    "pl": "Kalkulator nie liczy klientów, którzy odejdą, ani kar umownych.",
+    "en": "The calculator leaves out customers who leave and contractual penalties."
+  },
+  "article": {
+    "title": {
+      "pl": "Kopie, które da się odtworzyć",
+      "en": "Backups you can restore"
+    },
+    "url": {
+      "en": "https://japonics.io/startups/cookbook/backups",
+      "pl": "https://japonics.io/startupy/cookbook/kopie-ktore-da-sie-odtworzyc"
+    },
+    "chapter": "product",
+    "checkedOn": "2026-12-22",
+    "validUntil": "2027-06-20",
+    "review": null
+  }
+}

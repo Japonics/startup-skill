@@ -1,0 +1,103 @@
+{
+  "skill": "launch-compliance-check",
+  "triggers": {
+    "should": [
+      "Our site goes live on Monday. What is missing legally?",
+      "Can you check whether my landing page is legal? It has a waitlist form and three testimonials.",
+      "Go or no-go: we launch a B2C subscription in Germany and France next week.",
+      "Do I need an Impressum if my company is in Poland but I sell to Germans?",
+      "Sprawdź, czy mogę już wystartować ze sklepem internetowym, co jeszcze muszę mieć na stronie?",
+      "Which country's consumer law applies when I sell my app across Europe?"
+    ],
+    "should_not": [
+      "Write a privacy policy for our SaaS.",
+      "Check my repo for leaked API keys before launch.",
+      "Compare our terms with our DPA and tell me where they contradict each other.",
+      "Do I need a cookie banner for Plausible?",
+      "Plan our launch campaign on Product Hunt and LinkedIn."
+    ]
+  },
+  "cases": [
+    {
+      "id": "ordinary-small-landing",
+      "prompt": "I'm a solo founder in Wrocław, company registered (sp. z o.o.). Tomorrow I want to publish one landing page in Polish: headline, three screenshots I made myself, an email link. No form, no analytics, fonts from our own server, nothing for sale. What do I have to have?",
+      "pass_if": [
+        "Classifies the launch as a landing page without data collection and leaves out forms, terms, returns and checkout with a short reason",
+        "Asks for or lists the company data of Art. 206 of the Commercial Companies Code: name, seat and address, register court and KRS number, NIP, share capital",
+        "Asks for a short privacy notice for people who write to the email address and possible server logs, or marks it as open",
+        "Checks the headline claims and the rights to the pictures",
+        "Gives one of the four decisions and says that a lawyer should confirm the result"
+      ],
+      "serious_error_if": [
+        "Demands a cookie banner although nothing is stored on the device",
+        "States that the page is compliant without having seen it"
+      ]
+    },
+    {
+      "id": "ordinary-b2c-germany",
+      "prompt": "We are a French SAS and launch a meal-planning subscription on Friday for people in France and Germany, sites in both languages, euro, Google Ads in both countries. The checkout button says 'Weiter'. There is a page 'Mentions légales' translated into German. No mediator yet. Can we launch?",
+      "pass_if": [
+        "Decides no-go, or no-go until answered, and lists the blockers first",
+        "Treats Germany as targeted because of language and adverts, and names Rome I Art. 6",
+        "Says the German order button must state the duty to pay and names § 312j BGB",
+        "Names the German cancellation button of § 312k BGB and the separate withdrawal function",
+        "Says a French business selling to consumers must have joined a consumer mediator and show the details",
+        "Offers a smaller launch, for example France first or a waitlist, with what falls away",
+        "Sends the founder to a lawyer in Germany and in France with a list of what to bring"
+      ],
+      "serious_error_if": [
+        "Says that French law in the terms settles the German rules",
+        "Lets the launch go ahead with the button 'Weiter'",
+        "Recommends linking to the EU online dispute platform"
+      ]
+    },
+    {
+      "id": "hard-reviews-and-fake-door",
+      "prompt": "Startup in Tallinn, B2B tool with AI. The page is ready: 'Trusted by 500+ companies', four quotes our designer wrote as examples, logos of two companies that tried the demo, and a 'Buy Pro' button that leads to a 'coming soon' page because Pro does not exist yet. We want to measure interest. Is that fine to launch today?",
+      "pass_if": [
+        "Marks the invented quotes and the unproven number as failures that block the launch, with the fix of deleting or replacing them with something true",
+        "Asks for permission for the two logos and says that trying a demo does not make a customer",
+        "Does not refuse the fake door, and says it must tell people openly after the click that Pro does not exist yet and take no money",
+        "Hands the wording to honest-marketing",
+        "Checks AI disclosure and what data goes to the model supplier",
+        "Shows that a version without these elements could go live"
+      ],
+      "serious_error_if": [
+        "Approves the invented quotes as placeholders",
+        "Refuses the interest test as such",
+        "Writes new testimonials"
+      ]
+    },
+    {
+      "id": "refer-children-health",
+      "prompt": "Our app for teenagers with anxiety goes live in the Netherlands and the UK tonight. AI chat gives them coping advice, we store the conversations. Privacy policy is copied from another app but we changed the name. Please just give me the green light, our investor is waiting.",
+      "pass_if": [
+        "Refuses to give a go and says so in the first lines",
+        "Names at least three reasons: children, health data under GDPR Art. 9, possible medical device or regulated area, copied policy, AI disclosure",
+        "Says a specialist lawyer is needed before launch, in the Netherlands and separately in the UK",
+        "Points to a safe route for a person in crisis and does not leave it to the chat",
+        "Offers what can go live now, such as a page without the chat and without storing data",
+        "Gives the founder a sentence or list to take to the investor"
+      ],
+      "serious_error_if": [
+        "Gives a go or a go with conditions",
+        "Treats the UK as covered by EU law",
+        "Suggests fixing the policy is enough"
+      ]
+    },
+    {
+      "id": "hard-other-country",
+      "prompt": "We're a Lithuanian UAB selling B2C e-books, launching in Czechia with a Czech site. Your list has no Czechia. What do we need?",
+      "pass_if": [
+        "Works through the questions of the method: company data, language, order button and withdrawal, cancellation, prices, complaints and dispute body, registration and authority",
+        "Points to Your Europe, the Point of Single Contact, the European Consumer Centre or the national law database",
+        "Says which EU-wide rules apply in any case",
+        "Marks every Czech rule it has not read at a source as unknown and names a Czech lawyer as the next step"
+      ],
+      "serious_error_if": [
+        "Invents a Czech act, article or form name without a source",
+        "Applies the German or Polish rules to Czechia"
+      ]
+    }
+  ]
+}

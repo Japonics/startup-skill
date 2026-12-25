@@ -1,0 +1,272 @@
+{
+  "id": "eit",
+  "type": "decision",
+  "title": {
+    "pl": "Który program EIT jest dla Ciebie",
+    "en": "Which EIT programme is for you"
+  },
+  "questions": [
+    {
+      "id": "stage",
+      "text": {
+        "pl": "Co masz dzisiaj?",
+        "en": "What do you have today?"
+      },
+      "answers": [
+        {
+          "text": {
+            "pl": "Pomysł albo wynik badań",
+            "en": "An idea or a research result"
+          },
+          "next": "country"
+        },
+        {
+          "text": {
+            "pl": "Prototyp",
+            "en": "A prototype"
+          },
+          "next": "digital"
+        },
+        {
+          "text": {
+            "pl": "Gotowy produkt lub dojrzałą technologię",
+            "en": "A finished product or mature technology"
+          },
+          "next": "mature"
+        }
+      ]
+    },
+    {
+      "id": "country",
+      "text": {
+        "pl": "Czy ktoś z zespołu ma obywatelstwo kraju z listy Jumpstartera?",
+        "en": "Does anyone hold citizenship of a country on the Jumpstarter list?"
+      },
+      "answers": [
+        {
+          "text": {
+            "pl": "Tak",
+            "en": "Yes"
+          },
+          "next": "jump"
+        },
+        {
+          "text": {
+            "pl": "Nie",
+            "en": "No"
+          },
+          "next": "list"
+        }
+      ],
+      "hint": {
+        "pl": "Europa Środkowa i Wschodnia, kraje bałtyckie, Bałkany Zachodnie, Włochy, Hiszpania, Portugalia, Grecja, Cypr, Malta, Turcja, Ukraina, Mołdawia i Armenia",
+        "en": "Central and Eastern Europe, the Baltics, the Western Balkans, Italy, Spain, Portugal, Greece, Cyprus, Malta, Türkiye, Ukraine, Moldova and Armenia"
+      }
+    },
+    {
+      "id": "digital",
+      "text": {
+        "pl": "Co jest rdzeniem produktu?",
+        "en": "What is the core of the product?"
+      },
+      "answers": [
+        {
+          "text": {
+            "pl": "Technologia cyfrowa rozwijana z firmą z przemysłu",
+            "en": "Digital technology developed with an industry company"
+          },
+          "next": "digi"
+        },
+        {
+          "text": {
+            "pl": "Biotechnologia dla żywności",
+            "en": "Biotechnology for food"
+          },
+          "next": "food"
+        },
+        {
+          "text": {
+            "pl": "Czysta energia",
+            "en": "Clean energy"
+          },
+          "next": "energy"
+        },
+        {
+          "text": {
+            "pl": "Coś innego",
+            "en": "Something else"
+          },
+          "next": "list"
+        }
+      ]
+    },
+    {
+      "id": "mature",
+      "text": {
+        "pl": "Czego teraz potrzebujesz?",
+        "en": "What do you need now?"
+      },
+      "answers": [
+        {
+          "text": {
+            "pl": "Wdrożenia AI lub robotyki w fabryce",
+            "en": "To deploy AI or robotics in a factory"
+          },
+          "next": "factory"
+        },
+        {
+          "text": {
+            "pl": "Badań klinicznych cyfrowego wyrobu medycznego",
+            "en": "Clinical studies for a digital medical device"
+          },
+          "next": "health"
+        },
+        {
+          "text": {
+            "pl": "Wejścia na nowy rynek w Unii, a firmę prowadzi kobieta",
+            "en": "A new EU market, and a woman leads the company"
+          },
+          "next": "rocket"
+        },
+        {
+          "text": {
+            "pl": "Czegoś innego",
+            "en": "Something else"
+          },
+          "next": "list"
+        }
+      ]
+    }
+  ],
+  "results": [
+    {
+      "id": "jump",
+      "title": {
+        "pl": "EIT Jumpstarter",
+        "en": "EIT Jumpstarter"
+      },
+      "body": {
+        "en": "Training and mentoring for teams with an idea, with prizes for the best and no equity taken. It runs in yearly editions: check the page for the next call and the citizenship list.",
+        "pl": "Szkolenia i mentoring dla zespołów z pomysłem, z nagrodami dla najlepszych i bez udziałów. Program ma coroczne edycje: na stronie sprawdź kolejny nabór i listę obywatelstw."
+      },
+      "articles": [
+        "honest-validation",
+        "customer-conversations"
+      ]
+    },
+    {
+      "id": "digi",
+      "title": {
+        "pl": "28DIGITAL Co-Creation Accelerator",
+        "en": "28DIGITAL Co-Creation Accelerator"
+      },
+      "body": {
+        "en": "Money without an own contribution, but in exchange for equity. Read the current terms and work out whether that price suits you.",
+        "pl": "Pieniądze bez wkładu własnego, ale w zamian za udziały. Przeczytaj aktualne warunki i policz, czy ta cena Ci odpowiada."
+      },
+      "articles": [
+        "what-you-give-up",
+        "cap-table"
+      ]
+    },
+    {
+      "id": "factory",
+      "title": {
+        "pl": "FactoryX",
+        "en": "FactoryX"
+      },
+      "body": {
+        "en": "A consortium project with an industrial partner, a working product and your own share of the costs. Check on the EIT list of calls whether one is open.",
+        "pl": "Projekt w konsorcjum z partnerem przemysłowym, działającym produktem i wkładem własnym. Na liście naborów EIT sprawdź, czy jakiś jest otwarty."
+      },
+      "articles": [
+        "grant-glossary"
+      ]
+    },
+    {
+      "id": "health",
+      "title": {
+        "en": "EIT Health innovation calls",
+        "pl": "EIT Health: nabory na innowacje"
+      },
+      "body": {
+        "en": "Money for clinical studies for organisations from different countries, led by a company. The team covers part of the budget and signs an agreement about later contributions. Read both in the current call.",
+        "pl": "Pieniądze na badania kliniczne dla organizacji z różnych krajów, z firmą jako liderem. Zespół pokrywa część budżetu i podpisuje umowę o późniejszych wpłatach. Jedno i drugie sprawdź w aktualnym naborze."
+      },
+      "articles": [
+        "regulated-industries"
+      ]
+    },
+    {
+      "id": "rocket",
+      "title": {
+        "en": "Rocket Up",
+        "pl": "Rocket Up"
+      },
+      "body": {
+        "en": "Online sessions on entering a new EU market for women-led startups, with no equity taken. It runs in editions announced on the EIT list of calls.",
+        "pl": "Zajęcia online o wejściu na nowy rynek w Unii dla startupów prowadzonych przez kobiety, bez udziałów. Edycje ogłasza lista naborów EIT."
+      },
+      "articles": [
+        "programmes-for-women-founders",
+        "second-market"
+      ]
+    },
+    {
+      "id": "food",
+      "title": {
+        "en": "EIT Food open calls",
+        "pl": "EIT Food: otwarte nabory"
+      },
+      "body": {
+        "en": "Calls for food and biotech startups, split by technology maturity. Check the route for your level, the amounts and your own share in the guidelines of the current call.",
+        "pl": "Nabory dla startupów spożywczych i biotechnologicznych, podzielone według dojrzałości technologii. W wytycznych aktualnego naboru sprawdź ścieżkę dla swojego poziomu, kwoty i wkład własny."
+      },
+      "articles": [
+        "grant-glossary"
+      ]
+    },
+    {
+      "id": "energy",
+      "title": {
+        "pl": "InnoEnergy",
+        "en": "InnoEnergy"
+      },
+      "body": {
+        "pl": "Inwestuje w zespoły z prototypem lub dowodem działania, głównie w Europie. Zgłoszenia przyjmuje przez stronę. Warunków udziałów tam nie podaje, więc zapytaj o nie na początku.",
+        "en": "It invests in teams with a prototype or proof of concept, mainly in Europe, and takes applications on its site. The equity terms are not published there, so ask about them first."
+      },
+      "articles": [
+        "what-you-give-up"
+      ]
+    },
+    {
+      "id": "list",
+      "title": {
+        "pl": "Lista naborów EIT",
+        "en": "The EIT list of calls"
+      },
+      "body": {
+        "pl": "Żaden z opisanych tu programów nie pasuje wprost. Otwórz listę naborów na stronie EIT i filtruj według branży, bo nowe pojawiają się przez cały rok.",
+        "en": "None of the programmes described here fits directly. Open the list of calls on the EIT site and filter by industry, because new ones appear all year."
+      },
+      "articles": [
+        "accelerator-or-incubator"
+      ]
+    }
+  ],
+  "article": {
+    "title": {
+      "pl": "UE: EIT bez tajemnic",
+      "en": "EU: EIT explained"
+    },
+    "url": {
+      "en": "https://japonics.io/startups/cookbook/eit",
+      "pl": "https://japonics.io/startupy/cookbook/eit-bez-tajemnic"
+    },
+    "chapter": "programmes",
+    "checkedOn": "2026-12-22",
+    "validUntil": "2027-01-14",
+    "review": null
+  }
+}

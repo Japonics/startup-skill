@@ -1,0 +1,215 @@
+{
+  "id": "rejected-what-next",
+  "type": "decision",
+  "title": {
+    "pl": "Co zrobić z tą odmową",
+    "en": "What to do with this rejection"
+  },
+  "questions": [
+    {
+      "id": "who",
+      "text": {
+        "pl": "Kto odmówił?",
+        "en": "Who said no?"
+      },
+      "answers": [
+        {
+          "text": {
+            "pl": "Akcelerator lub konkurs",
+            "en": "An accelerator or a contest"
+          },
+          "next": "stage"
+        },
+        {
+          "text": {
+            "pl": "Inwestor",
+            "en": "An investor"
+          },
+          "next": "reason"
+        },
+        {
+          "text": {
+            "pl": "Instytucja przyznająca dotację",
+            "en": "A public grant body"
+          },
+          "next": "grant"
+        }
+      ]
+    },
+    {
+      "id": "stage",
+      "text": {
+        "pl": "Czy była rozmowa?",
+        "en": "Was there an interview?"
+      },
+      "answers": [
+        {
+          "text": {
+            "pl": "Tak",
+            "en": "Yes"
+          },
+          "next": "feedback"
+        },
+        {
+          "text": {
+            "pl": "Nie, odpadło samo zgłoszenie",
+            "en": "No, the application itself was turned down"
+          },
+          "next": "rewrite"
+        }
+      ]
+    },
+    {
+      "id": "reason",
+      "text": {
+        "pl": "Co usłyszysz, gdy przeczytasz odpowiedź jeszcze raz?",
+        "en": "What does the reply say when you read it again?"
+      },
+      "answers": [
+        {
+          "text": {
+            "pl": "Konkretny powód, na przykład za mało klientów",
+            "en": "A specific reason, such as too few customers"
+          },
+          "next": "fix"
+        },
+        {
+          "text": {
+            "pl": "„Odezwijcie się później” albo cisza",
+            "en": "\"Stay in touch\" or silence"
+          },
+          "next": "move"
+        }
+      ]
+    },
+    {
+      "id": "grant",
+      "text": {
+        "pl": "Czy ocena zawiera błąd, a termin na odwołanie jeszcze trwa?",
+        "en": "Does the assessment contain an error, and is the time to appeal still running?"
+      },
+      "hint": {
+        "pl": "Termin i sposób podaje pouczenie w piśmie. Dni liczysz od daty doręczenia lub daty pisma.",
+        "en": "The letter says how and by when. Days run from delivery or from the date of the letter."
+      },
+      "answers": [
+        {
+          "text": {
+            "pl": "Tak",
+            "en": "Yes"
+          },
+          "next": "protest"
+        },
+        {
+          "text": {
+            "pl": "Nie",
+            "en": "No"
+          },
+          "next": "nextcall"
+        }
+      ]
+    }
+  ],
+  "results": [
+    {
+      "id": "feedback",
+      "title": {
+        "pl": "Poproś o uwagi i zapisz pytania",
+        "en": "Ask for feedback and write down the questions"
+      },
+      "body": {
+        "pl": "Spisz dziś pytania, na które zabrakło odpowiedzi. Jeśli program nie przysłał uwag, poproś o jedną. To najlepsza lista zadań przed kolejną edycją.",
+        "en": "Write down today the questions you could not answer. If the programme sent no comments, ask for one. It is the best task list you can get before the next round."
+      },
+      "articles": [
+        "interview"
+      ]
+    },
+    {
+      "id": "rewrite",
+      "title": {
+        "pl": "Popraw pierwsze zdania i zdobądź postęp",
+        "en": "Fix the opening sentences and make progress"
+      },
+      "body": {
+        "pl": "Daj zgłoszenie osobie spoza branży. Jeśli nie umie powtórzyć, co robisz, napisz je od nowa. Następne zgłoszenie wyślij z nową liczbą.",
+        "en": "Give the application to someone outside your field. If they cannot repeat what you do, rewrite it. Send the next one with a new number in it."
+      },
+      "articles": [
+        "application-answer-bank"
+      ]
+    },
+    {
+      "id": "fix",
+      "title": {
+        "pl": "Usuń powód i wróć",
+        "en": "Remove the reason and come back"
+      },
+      "body": {
+        "pl": "Zapytaj, jaki wynik zmieniłby decyzję. Ustal z zespołem, czy ten cel i tak ma sens. Jeśli tak, wróć z dowodem.",
+        "en": "Ask what result would change the decision. Agree with your team whether that goal makes sense anyway. If it does, return with proof."
+      },
+      "articles": [
+        "first-metrics"
+      ]
+    },
+    {
+      "id": "move",
+      "title": {
+        "pl": "Uznaj to za „nie”",
+        "en": "Treat it as a no"
+      },
+      "body": {
+        "pl": "Podziękuj, dopisz osobę do listy na krótką aktualizację raz na kwartał i rozmawiaj z kolejnymi. Bez przelewu i umowy nie ma inwestycji.",
+        "en": "Say thank you, add them to a short quarterly update if they agree, and talk to the next ones. Without a contract and a transfer there is no investment."
+      },
+      "articles": [
+        "asking-for-help",
+        "european-funds-and-angels"
+      ]
+    },
+    {
+      "id": "protest",
+      "title": {
+        "pl": "Rozważ odwołanie, licz dni",
+        "en": "Consider an appeal and count the days"
+      },
+      "body": {
+        "pl": "Zapisz ostatni dzień terminu. Sprawdź, czy odwołanie może dotyczyć oceny, czy tylko błędów w procedurze. Wskaż konkretne miejsca i uzasadnij je treścią wniosku. Zadzwoń do prawnika dziś.",
+        "en": "Write down the last day. Check whether you can dispute the score or only errors in the procedure. Name the exact places and argue from what the application says. Call a lawyer today."
+      },
+      "articles": [
+        "grant-adviser"
+      ]
+    },
+    {
+      "id": "nextcall",
+      "title": {
+        "pl": "Popraw wniosek na kolejny nabór",
+        "en": "Improve the application for the next call"
+      },
+      "body": {
+        "pl": "Weź kartę oceny i przy każdym odjętym punkcie zapisz, czego zabrakło. Sprawdź, czy projekt w ogóle pasuje do tego programu.",
+        "en": "Take the assessment sheet and note what was missing for every lost point. Check whether the project fits this programme at all."
+      },
+      "articles": [
+        "money-map",
+        "grant-glossary"
+      ]
+    }
+  ],
+  "article": {
+    "title": {
+      "pl": "Odmowa: co dalej",
+      "en": "Rejected: what next"
+    },
+    "url": {
+      "en": "https://japonics.io/startups/cookbook/rejected-what-next",
+      "pl": "https://japonics.io/startupy/cookbook/odmowa-co-dalej"
+    },
+    "chapter": "funding",
+    "checkedOn": "2026-12-22",
+    "validUntil": "2027-06-20",
+    "review": "lawyer"
+  }
+}

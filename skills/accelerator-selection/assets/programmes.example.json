@@ -1,0 +1,80 @@
+{
+  "about": "INVENTED EXAMPLE. These programmes do not exist and the terms are made up to show one offer of each common type. Delete them. Enter the terms you read yourself on the programme's own page or in your written offer, with the link in 'source' and the day in 'read_on', and add your own costs of taking part.",
+  "offers": [
+    {
+      "name": "Example Accelerator Abroad (invented, fixed part plus uncapped MFN)",
+      "currency": "USD",
+      "fixed_cash": 100000,
+      "fixed_pct": 6,
+      "mfn_cash": 300000,
+      "fee_cash": 0,
+      "fee_pct": 0,
+      "own_costs": 45000,
+      "later_cash": 0,
+      "weeks": 12,
+      "read_on": "",
+      "source": "",
+      "note": "Invented. Needs a new parent company abroad: lawyers, tax advice and living costs are in own_costs."
+    },
+    {
+      "name": "Example Regional Accelerator (invented, investment with a cash fee)",
+      "currency": "EUR",
+      "fixed_cash": 60000,
+      "fixed_pct": 6,
+      "mfn_cash": 0,
+      "fee_cash": 20000,
+      "fee_pct": 0,
+      "own_costs": 2000,
+      "later_cash": 0,
+      "weeks": 12,
+      "read_on": "",
+      "source": "",
+      "note": "Invented. The fee is invoiced after the investment arrives, but the equity is given for the whole sum."
+    },
+    {
+      "name": "Example Talent Studio (invented, equity fee and next-round money)",
+      "currency": "EUR",
+      "fixed_cash": 80000,
+      "fixed_pct": 8,
+      "mfn_cash": 0,
+      "fee_cash": 0,
+      "fee_pct": 3,
+      "own_costs": 5000,
+      "later_cash": 200000,
+      "weeks": 10,
+      "read_on": "",
+      "source": "",
+      "note": "Invented. The later money comes only if the next round closes within an agreed time, on the new investors' terms."
+    },
+    {
+      "name": "Example Negotiated Programme (invented, percentage not published)",
+      "currency": "EUR",
+      "fixed_cash": 90000,
+      "fixed_pct": null,
+      "mfn_cash": 0,
+      "fee_cash": 30000,
+      "fee_pct": 0,
+      "own_costs": 0,
+      "later_cash": 0,
+      "weeks": 14,
+      "read_on": "",
+      "source": "",
+      "note": "Invented. Equity is agreed case by case: put the percentage from the written offer into fixed_pct."
+    },
+    {
+      "name": "Example Paid Course (invented, fee and warrant, no investment)",
+      "currency": "EUR",
+      "fixed_cash": 0,
+      "fixed_pct": 0,
+      "mfn_cash": 0,
+      "fee_cash": 900,
+      "fee_pct": 2,
+      "own_costs": 0,
+      "later_cash": 0,
+      "weeks": 0,
+      "read_on": "",
+      "source": "",
+      "note": "Invented. Part time. The warrant applies only after a priced round from outside investors."
+    }
+  ]
+}

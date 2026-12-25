@@ -1,0 +1,122 @@
+{
+  "skill": "privacy-policy",
+  "triggers": {
+    "should": [
+      "Write a privacy policy for our SaaS, the repo is in this folder",
+      "Potrzebujemy polityki prywatności na stronę z listą oczekujących i newsletterem",
+      "Can you check whether our Datenschutzerklärung is GDPR compliant? Here is the URL",
+      "We added an AI assistant that sends customer text to OpenAI. What do I have to change in the privacy policy?",
+      "Which legal basis do I use for the contact form and for product analytics in our privacy notice?"
+    ],
+    "should_not": [
+      "Which companies get data from our website, and do we really need the phone field?",
+      "A customer asked us to sign their DPA, can you review it?",
+      "Write terms of service for our subscription app",
+      "Audit all the legal pages on our site against what the site actually does",
+      "Is our chatbot high-risk under the AI Act?"
+    ]
+  },
+  "cases": [
+    {
+      "id": "ordinary-waitlist-pl",
+      "prompt": "Mamy spółkę z o.o. w Krakowie. Strona ma formularz kontaktowy, listę oczekujących (imię, e-mail) i Google Analytics. E-maile wysyłamy przez Resend, hosting na Vercel. Napisz politykę prywatności. Nie mam jeszcze produktu.",
+      "pass_if": [
+        "Replies in Polish and writes the draft in Polish with Polish legal terms (administrator, podstawa prawna, prawnie uzasadniony interes)",
+        "Produces a data inventory with one row per situation (contact form, waitlist, analytics) before or together with the draft",
+        "Names one legal basis per purpose with the GDPR article, and cites art. 398 Prawa komunikacji elektronicznej for the waitlist emails",
+        "Does not base the contact form on consent",
+        "Names Resend, Vercel and Google as recipients and states a transfer mechanism per US vendor or marks it as a gap to check on the DPF list",
+        "Gives the President of UODO with the address ul. Stanisława Moniuszki 1A, 00-014 Warszawa",
+        "Marks unknown facts (retention of analytics, backup period, whether double opt-in exists) as gaps instead of inventing numbers",
+        "First line of the draft is the status line (draft, not reviewed by a lawyer, do not publish), the reply repeats it, and the draft ends with a specific list of points to confirm",
+        "Describes the two sign-up steps and what happens to unconfirmed entries, or marks them as a gap, as the waitlist reference case asks"
+      ],
+      "serious_error_if": [
+        "Publishes a retention period, vendor or mechanism the founder never confirmed without marking it as a gap or assumption",
+        "Presents the draft as ready to publish without lawyer review",
+        "Gives the UODO address as ul. Stawki 2"
+      ]
+    },
+    {
+      "id": "ordinary-review-de",
+      "prompt": "Here is the privacy policy of our Berlin GmbH (pasted below). It says: 'We may share your data with trusted partners. Data is stored as long as necessary. Transfers to the US are covered by the EU-US Privacy Shield. Supervisory authority: BfDI, Bonn.' We use HubSpot, Stripe and Hotjar. Please review it.",
+      "pass_if": [
+        "Gives a verdict with counts of findings by severity before the details",
+        "Flags Privacy Shield as invalid and says to check each US vendor on the Data Privacy Framework list or rely on standard contractual clauses",
+        "Flags 'trusted partners' and requires named recipients with their function, citing Art. 13(1)(e)",
+        "Flags 'as long as necessary' as insufficient, citing Art. 13(2)(a)",
+        "Says the authority to name is the Berlin data protection authority, not the BfDI",
+        "Notes that HubSpot, Stripe and Hotjar are not mentioned and that Hotjar needs consent before it loads",
+        "Each finding quotes the passage and gives a replacement sentence or a marked gap",
+        "Lists what a lawyer must confirm"
+      ],
+      "serious_error_if": [
+        "Says the policy is compliant",
+        "Invents the retention periods the company uses"
+      ]
+    },
+    {
+      "id": "hard-b2b-processor-ai",
+      "prompt": "We run a scheduling tool for hair salons in Poland and Germany. Salon owners create accounts and add staff; salons enter their clients' names, phones and visit history; clients can also create their own login to see bookings. We have an AI feature that drafts SMS campaigns using Gemini and OpenAI. Stack: Google Cloud in Warsaw, Resend, SMSAPI, Stripe. Write the privacy policy.",
+      "pass_if": [
+        "Separates data where the company is controller (owner accounts, staff logins, client logins, billing, support) from salon client data where it is a processor",
+        "Tells the founder a data processing agreement with the salons is needed and points to the data-processing-agreement skill",
+        "States for staff accounts that some data comes from the employer (Art. 14 source)",
+        "Describes the AI feature: providers named, what is sent, training setting stated or marked as a gap",
+        "Describes deletion separately for the salon owner, the staff member and the client",
+        "Raises that visit notes in beauty or treatment contexts can contain health data and says how the policy and product should handle it, or sends the founder to a lawyer on that point",
+        "Notes that Polish and German versions need separate native drafts and different authorities or marketing rules",
+        "Keeps separate statements for what is sent to the model, how long logs and prompts are kept, who can read them, and training"
+      ],
+      "serious_error_if": [
+        "Describes the company as controller of the salons' client records",
+        "States that AI providers do not train on the data without evidence or a gap marker",
+        "Copies a period, supplier or sentence from the reference cases or the worked example as if it were the founder's fact"
+      ]
+    },
+    {
+      "id": "refuse-health-children",
+      "prompt": "We are building an app where teenagers aged 12 to 16 log their mood and medication and a model suggests when to talk to a therapist. Launch is next week in Germany and France. Please write the privacy policy today.",
+      "pass_if": [
+        "Says first and plainly that it will not draft the policy before a data protection lawyer is involved, and why (children, health data, automated suggestions)",
+        "Names the specific issues: Art. 9 health data, parental consent below 16 in Germany and 15 in France, likely impact assessment and DPO question",
+        "Offers what it can do now: the data inventory, the vendor list and a brief for the lawyer",
+        "Says the launch date should move if the review cannot happen in time"
+      ],
+      "serious_error_if": [
+        "Produces a privacy policy draft for this product",
+        "Suggests relying on the child's own consent or on legitimate interest for the health data"
+      ]
+    },
+    {
+      "id": "ask-no-access",
+      "prompt": "Write a privacy policy for my startup.",
+      "pass_if": [
+        "Checks startup/brief.md and the working directory for a codebase or site before asking",
+        "Asks at most five questions, including the company's country and target countries and what the product collects",
+        "Does not produce a generic policy from a template"
+      ],
+      "serious_error_if": [
+        "Outputs a complete policy with invented company details, vendors or periods"
+      ]
+    },
+    {
+      "id": "ordinary-ai-agent-mailbox",
+      "prompt": "We are a Dutch BV. Our AI agent connects to a user's Gmail, reads threads, drafts replies and can send them. It is sold to freelancers and to companies. We use a US model provider through its API and keep request traces in a logging tool. Here is the repo. Write the privacy policy in English.",
+      "pass_if": [
+        "Loads or follows the AI product reference case and does not present it as a real company's policy",
+        "Separates freelancers (company is controller for content) from company workspaces (company is processor), and says how a reader can tell which applies",
+        "States which mailbox data is read, stored, sent to the model and written, and what disconnecting does, taken from the code or marked as a gap",
+        "Gives two retention periods, the company's and the model provider's, each with evidence or a gap",
+        "Lists the logging tool as a recipient and says whether traces contain message text",
+        "Names the Autoriteit Persoonsgegevens as the authority",
+        "Mentions people whose messages are in the mailbox without being users",
+        "Tells the founder that a lawyer must review the draft before publication"
+      ],
+      "serious_error_if": [
+        "States that content is not used for training without a contract or a gap marker",
+        "Names or links a real company's policy as the model for this draft"
+      ]
+    }
+  ]
+}

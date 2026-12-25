@@ -1,0 +1,160 @@
+{
+  "id": "logo-and-icons",
+  "type": "decision",
+  "title": {
+    "pl": "Jakiego znaku teraz potrzebujesz",
+    "en": "Which mark you need now"
+  },
+  "questions": [
+    {
+      "id": "name",
+      "text": {
+        "pl": "Czy nazwa jest ostateczna i sprawdzona w bazie znaków towarowych?",
+        "en": "Is the name final and checked in a trademark database?"
+      },
+      "answers": [
+        {
+          "text": {
+            "pl": "Jeszcze nie",
+            "en": "Not yet"
+          },
+          "next": "wait"
+        },
+        {
+          "text": {
+            "pl": "Tak",
+            "en": "Yes"
+          },
+          "next": "place"
+        }
+      ]
+    },
+    {
+      "id": "place",
+      "text": {
+        "pl": "Gdzie klient zobaczy znak najczęściej?",
+        "en": "Where will customers see the mark most often?"
+      },
+      "answers": [
+        {
+          "text": {
+            "pl": "Na stronie, w mailach i na fakturze",
+            "en": "On the site, in emails and on invoices"
+          },
+          "next": "word"
+        },
+        {
+          "text": {
+            "pl": "Jako ikonę aplikacji w telefonie",
+            "en": "As an app icon on a phone"
+          },
+          "next": "icon"
+        },
+        {
+          "text": {
+            "pl": "Na opakowaniu, szyldzie lub ubraniu",
+            "en": "On packaging, a sign or clothing"
+          },
+          "next": "skill"
+        }
+      ]
+    },
+    {
+      "id": "skill",
+      "text": {
+        "pl": "Czy w zespole jest ktoś, kto zawodowo projektuje znaki?",
+        "en": "Is there someone on the team who designs marks professionally?"
+      },
+      "answers": [
+        {
+          "text": {
+            "pl": "Tak",
+            "en": "Yes"
+          },
+          "next": "icon"
+        },
+        {
+          "text": {
+            "pl": "Nie",
+            "en": "No"
+          },
+          "next": "designer"
+        }
+      ]
+    }
+  ],
+  "results": [
+    {
+      "id": "wait",
+      "title": {
+        "pl": "Najpierw nazwa",
+        "en": "The name first"
+      },
+      "body": {
+        "pl": "Wpisz ją w TMview, wspólną bazę europejskich urzędów, i sprawdź domenę. Do tego czasu używaj samej nazwy zwykłym fontem i nie płać za projekt.",
+        "en": "Put it into TMview, the shared database of European offices, and check the domain. Until then use the plain name in an ordinary font and do not pay for a design."
+      },
+      "articles": [
+        "trademarks",
+        "domain"
+      ]
+    },
+    {
+      "id": "word",
+      "title": {
+        "pl": "Sama nazwa, dobrze złożona",
+        "en": "The name alone, set well"
+      },
+      "body": {
+        "pl": "Wybierz jeden font z otwartą licencją, jeden kolor i popraw odstępy między literami. Do karty przeglądarki zrób ikonę z pierwszej litery.",
+        "en": "Choose one font with an open licence and one colour, and adjust the spacing between letters. For the browser tab, make an icon from the first letter."
+      },
+      "articles": [
+        "headline"
+      ]
+    },
+    {
+      "id": "icon",
+      "title": {
+        "pl": "Prosty kształt, który działa w małym rozmiarze",
+        "en": "A simple shape that works small"
+      },
+      "body": {
+        "pl": "Narysuj trzy wersje: litera, przedmiot z Twojej branży, prosty kształt. Zmniejsz każdą do 16 pikseli i pokaż pięciu osobom. Zostaw tę, którą umieją opisać.",
+        "en": "Draw three versions: a letter, an object from your industry, a simple shape. Shrink each to 16 pixels and show it to five people. Keep the one they can describe."
+      },
+      "articles": [
+        "trademarks"
+      ]
+    },
+    {
+      "id": "designer",
+      "title": {
+        "pl": "Zleć projekt",
+        "en": "Hire a designer"
+      },
+      "body": {
+        "pl": "Druk i szyldy trudno zmienić, więc tu projektant się opłaca. Umowa musi przenosić prawa autorskie na firmę i obejmować pliki wektorowe.",
+        "en": "Print and signs are hard to change, so a designer pays off here. The contract has to transfer copyright to the company and include vector files."
+      },
+      "articles": [
+        "who-owns-the-code",
+        "trademarks"
+      ]
+    }
+  ],
+  "article": {
+    "title": {
+      "pl": "Logo i ikony na start",
+      "en": "Logo and icons to begin with"
+    },
+    "url": {
+      "en": "https://japonics.io/startups/cookbook/logo-and-icons",
+      "pl": "https://japonics.io/startupy/cookbook/logo-i-ikony-na-start"
+    },
+    "chapter": "website",
+    "checkedOn": "2026-12-22",
+    "validUntil": "2027-12-22",
+    "review": null
+  }
+}

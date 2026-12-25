@@ -1,0 +1,38 @@
+<!doctype html>
+<html lang="pl">
+<head>
+<meta charset="utf-8">
+<meta name="review" content="lawyer">
+<title>Twoje dane: co się stało i co możesz zrobić</title>
+</head>
+<body>
+<p class="meta">{{company.name|pełna nazwa firmy}}, {{company.address|adres}}<br>{{date|data}}</p>
+<h1>{{headline|na przykład: Ktoś uzyskał dostęp do Twojego imienia, nazwiska i adresu e-mail}}</h1>
+<aside class="note">Osobna wiadomość, tylko o tej sprawie (Wytyczne EROD 9/2022, pkt 89). Dla grup, których dane się różnią, przygotuj osobne wersje. Nie wysyłaj jej kanałem, nad którym mógł zapanować atakujący. Bez śledzenia otwarć i kliknięć. Tekst jest na "Ty". Jeżeli zwykle piszesz do klientów per Pan, Pani, zmień formę w całym liście.</aside>
+<p>{{salutation|Dzień dobry}},</p>
+<p>{{what_happened|od dwóch do czterech zdań: co się stało, od kiedy do kiedy, jak się dowiedzieliśmy. Bez przymiotników}}</p>
+
+<h2>Których Twoich danych to dotyczy</h2>
+<ul><li data-each="data">{{.item|jeden rodzaj danych}}</li></ul>
+<p data-if="not_affected" data-label="coś, o co ludzie będą się martwić, na pewno nie zostało naruszone">Naruszenie nie objęło {{not_affected_text|tylko to, co zostało sprawdzone, w dopełniaczu}}.</p>
+
+<h2>Co to może dla Ciebie oznaczać</h2>
+<p>{{consequences|co realnie może się zdarzyć, prostymi słowami}}</p>
+
+<h2>Co możesz teraz zrobić</h2>
+<ol><li data-each="advice">{{.step|jeden konkretny krok}}</li></ol>
+
+<h2>Co już zrobiliśmy</h2>
+<ul><li data-each="done">{{.item|jedno działanie}}</li></ul>
+<p>{{reported|zgłosiliśmy sprawę Prezesowi UODO i Policji albo to, co jest prawdą}}</p>
+
+<h2>Czego jeszcze nie wiemy</h2>
+<p>{{unknown|co pozostaje do wyjaśnienia i kiedy napiszemy ponownie albo: zakończyliśmy wyjaśnianie sprawy}}</p>
+
+<h2>Masz pytania?</h2>
+<p>Napisz lub zadzwoń: {{contact.name|imię i nazwisko albo inspektor ochrony danych}}, {{contact.email|e-mail}}, {{contact.phone|telefon}}, {{contact.hours|kiedy ktoś odbiera}}. Tę samą informację znajdziesz na naszej stronie: {{page|adres, który można wpisać samodzielnie}}. W związku z tą sprawą nigdy nie poprosimy Cię o hasło ani o dane karty.</p>
+<p>Możesz też skontaktować się z organem nadzorczym: {{authority|nazwa i strona internetowa}}.</p>
+<p>To nie powinno było się wydarzyć. Przepraszamy.</p>
+<p>{{signed|imię, nazwisko i funkcja założyciela}}</p>
+</body>
+</html>

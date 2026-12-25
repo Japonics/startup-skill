@@ -1,0 +1,207 @@
+{
+  "id": "closing-a-company",
+  "type": "decision",
+  "title": {
+    "pl": "Co zrobić najpierw",
+    "en": "What to do first"
+  },
+  "intro": {
+    "pl": "Zacznij od długów, bo to one mają najkrótszy termin.",
+    "en": "Start with debts, because they have the shortest deadline."
+  },
+  "questions": [
+    {
+      "id": "debts",
+      "text": {
+        "pl": "Czy firma płaci wszystkie wymagalne zobowiązania i wystarczy jej na pozostałe?",
+        "en": "Does the company pay everything that is due, with enough left for the rest?"
+      },
+      "hint": {
+        "pl": "Policz podatki, składki, pensje, dostawców, pożyczki i zwroty dla klientów.",
+        "en": "Count taxes, social contributions, salaries, suppliers, loans and customer refunds."
+      },
+      "answers": [
+        {
+          "text": {
+            "pl": "Tak",
+            "en": "Yes"
+          },
+          "next": "final"
+        },
+        {
+          "text": {
+            "pl": "Nie",
+            "en": "No"
+          },
+          "next": "insolvent"
+        },
+        {
+          "text": {
+            "pl": "Nie wiem",
+            "en": "I do not know"
+          },
+          "next": "count"
+        }
+      ]
+    },
+    {
+      "id": "final",
+      "text": {
+        "pl": "Czy to koniec na dobre?",
+        "en": "Is this the end for good?"
+      },
+      "answers": [
+        {
+          "text": {
+            "pl": "Tak",
+            "en": "Yes"
+          },
+          "next": "form"
+        },
+        {
+          "text": {
+            "pl": "Potrzebuję przerwy",
+            "en": "I need a break"
+          },
+          "next": "pause"
+        },
+        {
+          "text": {
+            "pl": "Ktoś może chcieć to przejąć",
+            "en": "Someone may want to take it over"
+          },
+          "next": "sell"
+        }
+      ]
+    },
+    {
+      "id": "form",
+      "text": {
+        "pl": "W jakiej formie działa firma?",
+        "en": "What legal form does it have?"
+      },
+      "answers": [
+        {
+          "text": {
+            "pl": "Działalność na własne nazwisko",
+            "en": "Sole trader"
+          },
+          "next": "sole"
+        },
+        {
+          "text": {
+            "pl": "Spółka z ograniczoną odpowiedzialnością",
+            "en": "A limited company"
+          },
+          "next": "company"
+        },
+        {
+          "text": {
+            "pl": "Spółka osobowa lub inna forma",
+            "en": "A partnership or another form"
+          },
+          "next": "other"
+        }
+      ]
+    }
+  ],
+  "results": [
+    {
+      "id": "insolvent",
+      "title": {
+        "pl": "Prawnik jeszcze w tym tygodniu",
+        "en": "A lawyer this week"
+      },
+      "body": {
+        "pl": "Zapisz dzień, w którym firma przestała płacić na czas. W wielu krajach od utraty zdolności do płacenia biegnie krótki termin na wniosek o upadłość, od trzech tygodni w górę. Nie spłacaj wybranych osób, zwłaszcza siebie i rodziny, zanim porozmawiasz z prawnikiem.",
+        "en": "Write down the day the company stopped paying on time. In many countries a short period for the insolvency filing runs from the loss of the ability to pay, from three weeks upwards. Do not pay off chosen people, above all yourself or family, before you talk to a lawyer."
+      }
+    },
+    {
+      "id": "count",
+      "title": {
+        "pl": "Policz to dziś",
+        "en": "Work it out today"
+      },
+      "body": {
+        "pl": "Zrób dwie listy: co firma ma i co jest winna, z terminami. Zaznacz płatności, które już się spóźniają, i sprawdź termin swojego kraju w tym artykule. Przy wątpliwości idź do prawnika z tymi listami.",
+        "en": "Make two lists: what the company has and what it owes, with due dates. Mark the payments that are already late and check your country's deadline in this article. If in doubt, take the lists to a lawyer."
+      },
+      "articles": [
+        "runway"
+      ]
+    },
+    {
+      "id": "pause",
+      "title": {
+        "pl": "Sprawdź, czy możesz zawiesić firmę",
+        "en": "Check whether you can pause"
+      },
+      "body": {
+        "pl": "W części krajów firmę da się zawiesić albo zgłosić jako nieaktywną. Zwykle zachowuje wtedy numer i historię, ale nadal ma obowiązki, na przykład sprawozdania. Zapytaj księgowość, co zostaje i ile kosztuje rok przerwy.",
+        "en": "Some countries let you suspend a business or report it as dormant. It usually keeps its number and history but still has duties, such as filing accounts. Ask an accountant what remains and what a year of pause costs."
+      }
+    },
+    {
+      "id": "sell",
+      "title": {
+        "pl": "Sprawdź sprzedaż przed likwidacją",
+        "en": "Look at a sale before winding up"
+      },
+      "body": {
+        "pl": "Kod, domena, lista klientów i umowy mogą mieć wartość dla konkurenta lub partnera. Wyznacz sobie miesiąc na rozmowy, żeby nie przeciągać decyzji.",
+        "en": "Code, a domain, a customer list and contracts may be worth something to a competitor or partner. Give yourself a month for talks so the decision does not drag on."
+      },
+      "articles": [
+        "selling-a-company"
+      ]
+    },
+    {
+      "id": "sole",
+      "title": {
+        "pl": "Wykreślenie z rejestru i rozliczenia",
+        "en": "Deregistration and the final accounts"
+      },
+      "body": {
+        "pl": "Zgłoś koniec działalności w rejestrze, urzędzie skarbowym i ubezpieczeniu społecznym. Złóż ostatnie deklaracje, także VAT. Długi zostają przy Tobie także po wykreśleniu.",
+        "en": "Report the end of the business to the register, the tax office and social insurance. File the last returns, VAT included. The debts stay with you after removal."
+      }
+    },
+    {
+      "id": "company",
+      "title": {
+        "pl": "Likwidacja",
+        "en": "A winding-up"
+      },
+      "body": {
+        "pl": "Uchwała, likwidator, ogłoszenie dla wierzycieli, spłata długów i dopiero potem podział tego, co zostało. Na końcu wniosek o wykreślenie. Terminy sprawdź w zakładce swojego kraju.",
+        "en": "A resolution, a liquidator, a notice to creditors, payment of debts, and only then the division of what is left. The request for removal comes last. Check the time limits in your country's tab."
+      }
+    },
+    {
+      "id": "other",
+      "title": {
+        "pl": "Zależy od umowy spółki",
+        "en": "It depends on the agreement"
+      },
+      "body": {
+        "pl": "W spółkach osobowych wspólnicy często odpowiadają za długi własnym majątkiem, a sposób zakończenia zapisuje umowa. Zabierz ją do prawnika lub księgowości.",
+        "en": "In partnerships the partners are often liable for debts with their own assets, and the agreement says how it ends. Take it to a lawyer or accountant."
+      }
+    }
+  ],
+  "article": {
+    "title": {
+      "pl": "Jak zamknąć firmę",
+      "en": "How to close a company"
+    },
+    "url": {
+      "en": "https://japonics.io/startups/cookbook/closing-a-company",
+      "pl": "https://japonics.io/startupy/cookbook/jak-zamknac-firme"
+    },
+    "chapter": "founder",
+    "checkedOn": "2026-12-22",
+    "validUntil": "2027-03-22",
+    "review": "lawyer"
+  }
+}

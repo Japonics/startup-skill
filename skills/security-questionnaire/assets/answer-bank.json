@@ -1,0 +1,1198 @@
+{
+ "_note": "Internal. Every entry starts as unknown: nothing here is true about your company until you fill in status, answer, evidence, owner and reviewed_on. wording_if_yes and wording_if_no are patterns to copy into answer and make true. Never send a [gap]. status: yes, partial, no, planned, not_applicable, unknown. share: public, nda, internal. The status answers the questions listed in the entry. favourable is \"no\" where \"no\" is the good answer; the good answer always needs evidence.",
+ "entries": [
+  {
+   "id": "gov-policy",
+   "domain": "Governance",
+   "questions": [
+    "Do you have a documented information security policy approved by management?",
+    "Is there an information security policy that is reviewed regularly?",
+    "Czy firma posiada politykę bezpieczeństwa informacji zatwierdzoną przez zarząd?",
+    "Haben Sie eine dokumentierte Informationssicherheitsrichtlinie?",
+    "Disposez-vous d'une politique de sécurité de l'information ?"
+   ],
+   "keywords": [
+    "information security policy",
+    "security policy",
+    "polityka bezpieczeństwa"
+   ],
+   "status": "unknown",
+   "answer": "",
+   "evidence": [],
+   "owner": "",
+   "reviewed_on": "",
+   "due": "",
+   "share": "nda",
+   "wording_if_yes": "Yes. A short written policy covers access, devices, incidents, backups and suppliers. [Name] approved it on [date]; it is reviewed once a year.",
+   "wording_if_no": "Not in writing yet. The rules we follow today are [list]. A written policy will be approved by [date].",
+   "evidence_ideas": [
+    "signed policy with date",
+    "minutes or email of approval"
+   ]
+  },
+  {
+   "id": "gov-owner",
+   "domain": "Governance",
+   "questions": [
+    "Who is responsible for information security in your organisation?",
+    "Have you appointed a security officer or CISO?",
+    "Czy wyznaczono osobę odpowiedzialną za bezpieczeństwo informacji?",
+    "Wer ist für Informationssicherheit verantwortlich?"
+   ],
+   "keywords": [
+    "ciso",
+    "security officer",
+    "responsible for security",
+    "informationssicherheitsbeauftragter"
+   ],
+   "status": "unknown",
+   "answer": "",
+   "evidence": [],
+   "owner": "",
+   "reviewed_on": "",
+   "due": "",
+   "share": "nda",
+   "wording_if_yes": "[Name], [role], is responsible for information security. As a team of [n] we have no separate security department.",
+   "wording_if_no": "No person has been named yet. [Name] will take this on from [date].",
+   "evidence_ideas": [
+    "policy page that names the person"
+   ]
+  },
+  {
+   "id": "gov-risk",
+   "domain": "Governance",
+   "questions": [
+    "Do you perform regular information security risk assessments?",
+    "Is there a risk management process and risk register?",
+    "Czy przeprowadzają Państwo analizę ryzyka?",
+    "Führen Sie regelmäßig Risikoanalysen durch?"
+   ],
+   "keywords": [
+    "risk assessment",
+    "risk register",
+    "analiza ryzyka",
+    "risikoanalyse"
+   ],
+   "status": "unknown",
+   "answer": "",
+   "evidence": [],
+   "owner": "",
+   "reviewed_on": "",
+   "due": "",
+   "share": "nda",
+   "wording_if_yes": "Yes. We review our main risks at least once a year and after larger changes. The last review was on [date]; open actions have an owner and a date.",
+   "wording_if_no": "We have no formal method. The founders discuss risks when something changes. A first written risk list is due on [date].",
+   "evidence_ideas": [
+    "dated risk list",
+    "gap plan"
+   ]
+  },
+  {
+   "id": "gov-cert",
+   "domain": "Governance",
+   "questions": [
+    "Are you certified to ISO 27001 or do you have a SOC 2 report?",
+    "Please provide your security certifications and attestation reports.",
+    "Czy posiadają Państwo certyfikat ISO 27001?",
+    "Sind Sie nach ISO 27001 zertifiziert?",
+    "Êtes-vous certifié ISO 27001 ?"
+   ],
+   "keywords": [
+    "iso 27001",
+    "iso27001",
+    "soc 2",
+    "soc2",
+    "certification",
+    "c5",
+    "tisax",
+    "cyber essentials"
+   ],
+   "status": "unknown",
+   "answer": "",
+   "evidence": [],
+   "owner": "",
+   "reviewed_on": "",
+   "due": "",
+   "share": "nda",
+   "wording_if_yes": "Yes. [Standard], scope: [scope], issued by [body], valid until [date].",
+   "wording_if_no": "No. We hold no certificate of our own. Our hosting provider [name] holds [certificates], which cover its data centres and services, not our application. We can share this overview, our policies and [test summary].",
+   "evidence_ideas": [
+    "certificate with scope",
+    "auditor's report",
+    "provider's certificate, labelled as the provider's"
+   ]
+  },
+  {
+   "id": "people-training",
+   "domain": "People",
+   "questions": [
+    "Do employees receive security awareness training?",
+    "Is security and privacy training mandatory for all staff at least annually?",
+    "Czy pracownicy przechodzą szkolenia z bezpieczeństwa informacji?",
+    "Werden Mitarbeiter regelmäßig zur Informationssicherheit geschult?"
+   ],
+   "keywords": [
+    "awareness training",
+    "security training",
+    "szkolenia",
+    "schulung"
+   ],
+   "status": "unknown",
+   "answer": "",
+   "evidence": [],
+   "owner": "",
+   "reviewed_on": "",
+   "due": "",
+   "share": "nda",
+   "wording_if_yes": "Yes. Everybody goes through a short training on joining and once a year: phishing, passwords, devices, customer data, reporting an incident. Last round: [date].",
+   "wording_if_no": "Not as a formal programme. New people are briefed by [name]. The first yearly session is planned for [date].",
+   "evidence_ideas": [
+    "attendance list",
+    "slides",
+    "calendar entry"
+   ]
+  },
+  {
+   "id": "people-screening",
+   "domain": "People",
+   "questions": [
+    "Do you carry out background checks on employees before hiring?",
+    "Are employees screened prior to employment?",
+    "Czy weryfikują Państwo pracowników przed zatrudnieniem?"
+   ],
+   "keywords": [
+    "background check",
+    "screening",
+    "weryfikacja pracownikow"
+   ],
+   "status": "unknown",
+   "answer": "",
+   "evidence": [],
+   "owner": "",
+   "reviewed_on": "",
+   "due": "",
+   "share": "nda",
+   "wording_if_yes": "We check identity, references and qualifications before hiring, within what national law allows.",
+   "wording_if_no": "We do not run criminal record checks. National law limits them. We check identity and references.",
+   "evidence_ideas": [
+    "hiring checklist"
+   ]
+  },
+  {
+   "id": "people-nda",
+   "domain": "People",
+   "questions": [
+    "Do employees and contractors sign confidentiality agreements?",
+    "Are all staff bound by confidentiality obligations?",
+    "Czy pracownicy i współpracownicy podpisują zobowiązanie do poufności?",
+    "Sind Mitarbeiter zur Vertraulichkeit verpflichtet?"
+   ],
+   "keywords": [
+    "confidentiality agreement",
+    "nda staff",
+    "poufnosc pracownicy"
+   ],
+   "status": "unknown",
+   "answer": "",
+   "evidence": [],
+   "owner": "",
+   "reviewed_on": "",
+   "due": "",
+   "share": "nda",
+   "wording_if_yes": "Yes. Everybody with access to customer data, employees and contractors, is bound to confidentiality in writing.",
+   "wording_if_no": "[n] contractors have no written duty yet. They have no access to customer data until they sign, planned for [date].",
+   "evidence_ideas": [
+    "contract template",
+    "list of signed agreements without personal data"
+   ]
+  },
+  {
+   "id": "access-mfa",
+   "domain": "Access",
+   "questions": [
+    "Is multi-factor authentication enforced for all users with access to customer data?",
+    "Do you require MFA for administrative and remote access?",
+    "Czy stosują Państwo uwierzytelnianie wieloskładnikowe?",
+    "Setzen Sie Zwei-Faktor-Authentifizierung ein?",
+    "L'authentification multifacteur est-elle obligatoire ?"
+   ],
+   "keywords": [
+    "mfa",
+    "2fa",
+    "multi-factor",
+    "two-factor",
+    "dwuskladnikowe",
+    "wieloskladnikowe"
+   ],
+   "status": "unknown",
+   "answer": "",
+   "evidence": [],
+   "owner": "",
+   "reviewed_on": "",
+   "due": "",
+   "share": "nda",
+   "wording_if_yes": "Yes. A second factor is enforced for email, cloud hosting, the code repository, the database console and the admin panel.",
+   "wording_if_no": "Partly. It is enforced for [systems]. For [systems] it is available but not enforced; this will change by [date].",
+   "evidence_ideas": [
+    "screenshot of the enforcement setting per system, with date"
+   ]
+  },
+  {
+   "id": "access-least",
+   "domain": "Access",
+   "questions": [
+    "Is access granted on a need-to-know and least privilege basis?",
+    "How do you control access to production systems and customer data?",
+    "Czy dostęp jest przyznawany zgodnie z zasadą najmniejszych uprawnień?",
+    "Wie wird der Zugriff auf Kundendaten beschränkt?"
+   ],
+   "keywords": [
+    "least privilege",
+    "need to know",
+    "role based access",
+    "access control",
+    "najmniejszych uprawnien"
+   ],
+   "status": "unknown",
+   "answer": "",
+   "evidence": [],
+   "owner": "",
+   "reviewed_on": "",
+   "due": "",
+   "share": "nda",
+   "wording_if_yes": "Yes. [n] people can reach production data. Each has a personal account. Access is given by [name] and recorded.",
+   "wording_if_no": "All [n] members of the team can reach production today. We will limit this to [n] by [date].",
+   "evidence_ideas": [
+    "accounts register",
+    "list of roles"
+   ]
+  },
+  {
+   "id": "access-review",
+   "domain": "Access",
+   "questions": [
+    "Are user access rights reviewed periodically?",
+    "How often do you review access rights?",
+    "Czy regularnie przeglądają Państwo uprawnienia użytkowników?"
+   ],
+   "keywords": [
+    "access review",
+    "review access rights",
+    "przeglad uprawnien"
+   ],
+   "status": "unknown",
+   "answer": "",
+   "evidence": [],
+   "owner": "",
+   "reviewed_on": "",
+   "due": "",
+   "share": "nda",
+   "wording_if_yes": "Yes, every [quarter]. Last review: [date].",
+   "wording_if_no": "There is no fixed rhythm yet. The first review was on [date]; the next is on [date].",
+   "evidence_ideas": [
+    "review log with date and changes"
+   ]
+  },
+  {
+   "id": "access-leaver",
+   "domain": "Access",
+   "questions": [
+    "Is access revoked immediately when an employee leaves?",
+    "Do you have an offboarding process for terminated employees?",
+    "Czy konta są zamykane po odejściu pracownika?",
+    "Werden Zugänge beim Ausscheiden sofort gesperrt?"
+   ],
+   "keywords": [
+    "offboarding",
+    "leaver",
+    "termination of employment",
+    "revoked"
+   ],
+   "status": "unknown",
+   "answer": "",
+   "evidence": [],
+   "owner": "",
+   "reviewed_on": "",
+   "due": "",
+   "share": "nda",
+   "wording_if_yes": "Yes. Accounts are closed on the last working day from a checklist.",
+   "wording_if_no": "We close accounts by hand and have no checklist yet. It will be in use from [date].",
+   "evidence_ideas": [
+    "offboarding checklist",
+    "last completed example without the name"
+   ]
+  },
+  {
+   "id": "access-password",
+   "domain": "Access",
+   "questions": [
+    "Do you use a password manager and enforce a password policy?",
+    "What are your password requirements?",
+    "Jaką politykę haseł stosują Państwo?"
+   ],
+   "keywords": [
+    "password policy",
+    "password manager",
+    "polityka hasel",
+    "passwortrichtlinie"
+   ],
+   "status": "unknown",
+   "answer": "",
+   "evidence": [],
+   "owner": "",
+   "reviewed_on": "",
+   "due": "",
+   "share": "nda",
+   "wording_if_yes": "Everybody uses a password manager with a unique password per service. We do not force regular changes; a password is changed when there is a suspicion.",
+   "wording_if_no": "The password manager covers [n] of [n] people. The rest follow by [date].",
+   "evidence_ideas": [
+    "admin view of the password manager"
+   ]
+  },
+  {
+   "id": "access-customer-sso",
+   "domain": "Access",
+   "questions": [
+    "Does the product support single sign-on (SSO) with SAML or OIDC?",
+    "Can we enforce MFA for our users in your application?",
+    "Czy aplikacja obsługuje logowanie jednokrotne SSO?"
+   ],
+   "keywords": [
+    "sso",
+    "single sign-on",
+    "saml",
+    "oidc"
+   ],
+   "status": "unknown",
+   "answer": "",
+   "evidence": [],
+   "owner": "",
+   "reviewed_on": "",
+   "due": "",
+   "share": "nda",
+   "wording_if_yes": "Yes: [protocols], in the plan [name].",
+   "wording_if_no": "No. Users sign in with [method]. SSO is [not planned / planned for date].",
+   "evidence_ideas": [
+    "product documentation"
+   ]
+  },
+  {
+   "id": "data-encryption-transit",
+   "domain": "Data",
+   "questions": [
+    "Is data encrypted in transit using TLS 1.2 or higher?",
+    "How is data protected during transmission?",
+    "Czy dane są szyfrowane podczas przesyłania?",
+    "Werden Daten bei der Übertragung verschlüsselt?"
+   ],
+   "keywords": [
+    "encryption in transit",
+    "tls",
+    "szyfrowanie transmisji"
+   ],
+   "status": "unknown",
+   "answer": "",
+   "evidence": [],
+   "owner": "",
+   "reviewed_on": "",
+   "due": "",
+   "share": "nda",
+   "wording_if_yes": "Yes. All connections to the product use TLS [versions]. Unencrypted requests are redirected.",
+   "wording_if_no": "[Part] is not encrypted yet: [explain]. Fix by [date].",
+   "evidence_ideas": [
+    "result of a TLS test of the domain, with date"
+   ]
+  },
+  {
+   "id": "data-encryption-rest",
+   "domain": "Data",
+   "questions": [
+    "Is customer data encrypted at rest?",
+    "Which encryption algorithms and key management do you use for stored data?",
+    "Czy dane są szyfrowane w spoczynku?",
+    "Werden gespeicherte Daten verschlüsselt?"
+   ],
+   "keywords": [
+    "encryption at rest",
+    "encrypted at rest",
+    "stored data encrypted",
+    "szyfrowanie w spoczynku"
+   ],
+   "status": "unknown",
+   "answer": "",
+   "evidence": [],
+   "owner": "",
+   "reviewed_on": "",
+   "due": "",
+   "share": "nda",
+   "wording_if_yes": "Yes. The database, file storage and backups are encrypted by [provider] with [algorithm]. Keys are managed by [provider]. We hold no separate customer keys.",
+   "wording_if_no": "[Backups / files] are not encrypted. Fix by [date].",
+   "evidence_ideas": [
+    "provider setting or documentation page"
+   ]
+  },
+  {
+   "id": "data-location",
+   "domain": "Data",
+   "questions": [
+    "Where is customer data stored and processed?",
+    "Is all data hosted within the EU/EEA?",
+    "Gdzie przechowywane są dane, czy na terenie EOG?",
+    "Wo werden die Daten gespeichert?",
+    "Où sont hébergées les données ?"
+   ],
+   "keywords": [
+    "data location",
+    "data residency",
+    "hosted in",
+    "within the eu",
+    "eog",
+    "rechenzentrum"
+   ],
+   "status": "unknown",
+   "answer": "",
+   "evidence": [],
+   "owner": "",
+   "reviewed_on": "",
+   "due": "",
+   "share": "nda",
+   "wording_if_yes": "Production data and backups are stored in [region, country]. These providers can reach data from outside the EEA: [list or none], on the basis of [tool].",
+   "wording_if_no": "Not all of it. [Provider] processes [data] in [country] on the basis of [transfer tool].",
+   "evidence_ideas": [
+    "hosting region setting",
+    "sub-processor list"
+   ]
+  },
+  {
+   "id": "data-separation",
+   "domain": "Data",
+   "questions": [
+    "Is our data logically separated from the data of other customers?",
+    "How do you ensure tenant isolation in a multi-tenant environment?",
+    "W jaki sposób dane klientów są od siebie odseparowane?"
+   ],
+   "keywords": [
+    "tenant isolation",
+    "multi-tenant",
+    "logically separated",
+    "segregation",
+    "mandantentrennung"
+   ],
+   "status": "unknown",
+   "answer": "",
+   "evidence": [],
+   "owner": "",
+   "reviewed_on": "",
+   "due": "",
+   "share": "nda",
+   "wording_if_yes": "Customers share one platform. Each record belongs to one customer, and access rules in [layer] enforce this. We test it with [test].",
+   "wording_if_no": "The separation is enforced in the application only. A second check in the database is planned for [date].",
+   "evidence_ideas": [
+    "test of access between two accounts",
+    "code of the access rule, internal"
+   ]
+  },
+  {
+   "id": "data-deletion",
+   "domain": "Data",
+   "questions": [
+    "How is customer data deleted or returned at the end of the contract?",
+    "What is your data retention and deletion policy?",
+    "Kiedy i jak usuwane są dane po zakończeniu umowy?",
+    "Wie werden Daten nach Vertragsende gelöscht?"
+   ],
+   "keywords": [
+    "retention",
+    "deletion",
+    "return of data",
+    "usuwanie danych",
+    "loschung"
+   ],
+   "status": "unknown",
+   "answer": "",
+   "evidence": [],
+   "owner": "",
+   "reviewed_on": "",
+   "due": "",
+   "share": "nda",
+   "wording_if_yes": "The customer can export its data in [format]. We delete it within [n] days after the end of the contract. Backups expire after [n] more days.",
+   "wording_if_no": "Deletion is done by hand on request within [n] days. Backups expire after [n] days.",
+   "evidence_ideas": [
+    "deletion log",
+    "backup retention setting"
+   ]
+  },
+  {
+   "id": "data-classification",
+   "domain": "Data",
+   "questions": [
+    "Do you have a data classification scheme?",
+    "Is information classified and handled according to sensitivity?"
+   ],
+   "keywords": [
+    "data classification",
+    "classified information"
+   ],
+   "status": "unknown",
+   "answer": "",
+   "evidence": [],
+   "owner": "",
+   "reviewed_on": "",
+   "due": "",
+   "share": "nda",
+   "wording_if_yes": "Yes, with [three] levels: public, internal, customer data. Customer data stays in [systems].",
+   "wording_if_no": "No formal scheme. One rule: customer data stays in [systems] and is not copied to devices.",
+   "evidence_ideas": [
+    "policy page"
+   ]
+  },
+  {
+   "id": "data-test",
+   "domain": "Data",
+   "questions": [
+    "Is production data used in test or development environments?",
+    "Czy dane produkcyjne są używane w środowisku testowym?",
+    "Werden Produktivdaten zu Testzwecken verwendet?"
+   ],
+   "keywords": [
+    "test data",
+    "production data in test",
+    "development environment"
+   ],
+   "status": "unknown",
+   "answer": "",
+   "evidence": [],
+   "owner": "",
+   "reviewed_on": "",
+   "due": "",
+   "share": "nda",
+   "wording_if_yes": "No. Test systems use invented data.",
+   "wording_if_no": "Yes, in one case: [explain, with protection]. It ends by [date].",
+   "evidence_ideas": [
+    "seed script",
+    "description of the test environment"
+   ],
+   "favourable": "no"
+  },
+  {
+   "id": "dev-secure",
+   "domain": "Development",
+   "questions": [
+    "Do you follow a secure software development lifecycle?",
+    "Are code reviews and security tests performed before release?",
+    "Czy stosują Państwo bezpieczny proces wytwarzania oprogramowania?",
+    "Gibt es einen sicheren Entwicklungsprozess?"
+   ],
+   "keywords": [
+    "secure development",
+    "sdlc",
+    "code review",
+    "owasp"
+   ],
+   "status": "unknown",
+   "answer": "",
+   "evidence": [],
+   "owner": "",
+   "reviewed_on": "",
+   "due": "",
+   "share": "nda",
+   "wording_if_yes": "Changes go through version control, a review by a second person and automated tests before release. We check against [list].",
+   "wording_if_no": "As a team of [n] not every change has a second reviewer. Changes to sign-in, payments and access rules do. Automated checks run on every change.",
+   "evidence_ideas": [
+    "branch protection setting",
+    "example of a pull request, internal"
+   ]
+  },
+  {
+   "id": "dev-dependencies",
+   "domain": "Development",
+   "questions": [
+    "How do you identify and patch vulnerabilities in third-party components?",
+    "What is your patch management process and timeframe for critical vulnerabilities?",
+    "Jak szybko instalują Państwo poprawki bezpieczeństwa?",
+    "Wie schnell werden kritische Sicherheitslücken geschlossen?"
+   ],
+   "keywords": [
+    "patch management",
+    "vulnerability management",
+    "dependencies",
+    "critical vulnerabilities",
+    "patching"
+   ],
+   "status": "unknown",
+   "answer": "",
+   "evidence": [],
+   "owner": "",
+   "reviewed_on": "",
+   "due": "",
+   "share": "nda",
+   "wording_if_yes": "An automated tool reports known vulnerabilities in our dependencies. Critical ones that affect us are fixed within [n] days, others within [n].",
+   "wording_if_no": "We update dependencies [monthly] by hand. Automated alerts are switched on from [date].",
+   "evidence_ideas": [
+    "alert setting",
+    "last closed alert"
+   ]
+  },
+  {
+   "id": "dev-secrets",
+   "domain": "Development",
+   "questions": [
+    "How are secrets and API keys stored and rotated?",
+    "Are credentials kept out of source code?",
+    "Jak przechowywane są klucze i hasła do systemów?"
+   ],
+   "keywords": [
+    "secrets management",
+    "api keys",
+    "credentials in code"
+   ],
+   "status": "unknown",
+   "answer": "",
+   "evidence": [],
+   "owner": "",
+   "reviewed_on": "",
+   "due": "",
+   "share": "nda",
+   "wording_if_yes": "Secrets are kept in [service], not in the code. The repository is scanned for them. A key is replaced at once if it may have leaked.",
+   "wording_if_no": "Some keys are in configuration files outside the repository. They move to [service] by [date].",
+   "evidence_ideas": [
+    "scan result",
+    "setting"
+   ]
+  },
+  {
+   "id": "dev-pentest",
+   "domain": "Development",
+   "questions": [
+    "Do you conduct an independent penetration test at least annually?",
+    "Please provide the summary of your latest penetration test.",
+    "Czy przeprowadzają Państwo testy penetracyjne?",
+    "Wann war der letzte Penetrationstest?"
+   ],
+   "keywords": [
+    "penetration test",
+    "pentest",
+    "pen test",
+    "testy penetracyjne",
+    "test d'intrusion"
+   ],
+   "status": "unknown",
+   "answer": "",
+   "evidence": [],
+   "owner": "",
+   "reviewed_on": "",
+   "due": "",
+   "share": "nda",
+   "wording_if_yes": "Yes. The last test was done by [company] in [month], scope: [scope]. Serious findings are fixed. We share the summary under a confidentiality agreement.",
+   "wording_if_no": "No independent test has been done yet. We do [internal checks]. A test is planned for [date / with the first contract above a certain size]. You may test your own instance after agreeing the date with us.",
+   "evidence_ideas": [
+    "tester's summary letter",
+    "retest confirmation"
+   ]
+  },
+  {
+   "id": "dev-disclosure",
+   "domain": "Development",
+   "questions": [
+    "Do you have a vulnerability disclosure policy or security contact?",
+    "How can researchers report a security vulnerability to you?",
+    "Jak można zgłosić podatność?"
+   ],
+   "keywords": [
+    "vulnerability disclosure",
+    "security.txt",
+    "bug bounty",
+    "report a vulnerability"
+   ],
+   "status": "unknown",
+   "answer": "",
+   "evidence": [],
+   "owner": "",
+   "reviewed_on": "",
+   "due": "",
+   "share": "nda",
+   "wording_if_yes": "Yes. Reports go to [address], published in /.well-known/security.txt. We answer within [n] working days. There is no paid bounty.",
+   "wording_if_no": "There is no published contact yet. Reports to [address] reach the founders. A security.txt file follows by [date].",
+   "evidence_ideas": [
+    "link to security.txt"
+   ]
+  },
+  {
+   "id": "ops-devices",
+   "domain": "Operations",
+   "questions": [
+    "Are laptops encrypted, patched and protected against malware?",
+    "Do you use mobile device management or endpoint protection?",
+    "Czy laptopy są szyfrowane i chronione?",
+    "Sind Endgeräte verschlüsselt und gegen Schadsoftware geschützt?"
+   ],
+   "keywords": [
+    "endpoint protection",
+    "mdm",
+    "laptop encryption",
+    "antivirus",
+    "device management",
+    "malware"
+   ],
+   "status": "unknown",
+   "answer": "",
+   "evidence": [],
+   "owner": "",
+   "reviewed_on": "",
+   "due": "",
+   "share": "nda",
+   "wording_if_yes": "Yes. All [n] computers have disk encryption, screen lock, automatic updates and the built-in malware protection switched on. We check this every [quarter].",
+   "wording_if_no": "The settings are in place but we do not control them centrally. A check by hand takes place every [quarter].",
+   "evidence_ideas": [
+    "device list with settings and date"
+   ]
+  },
+  {
+   "id": "ops-logging",
+   "domain": "Operations",
+   "questions": [
+    "Are security events logged and monitored?",
+    "How long are audit logs retained?",
+    "Czy prowadzone są logi dostępu i jak długo są przechowywane?",
+    "Werden sicherheitsrelevante Ereignisse protokolliert?"
+   ],
+   "keywords": [
+    "audit log",
+    "logging",
+    "monitoring",
+    "logi",
+    "protokollierung",
+    "siem"
+   ],
+   "status": "unknown",
+   "answer": "",
+   "evidence": [],
+   "owner": "",
+   "reviewed_on": "",
+   "due": "",
+   "share": "nda",
+   "wording_if_yes": "Sign-ins, admin actions and errors are logged and kept for [n] days. Alerts go to [person or channel]. There is no monitoring by people around the clock.",
+   "wording_if_no": "We log errors and sign-ins but do not review them regularly. Alerts for [events] follow by [date].",
+   "evidence_ideas": [
+    "log retention setting",
+    "sample alert"
+   ]
+  },
+  {
+   "id": "ops-backup",
+   "domain": "Operations",
+   "questions": [
+    "Are regular backups taken and restoration tested?",
+    "How often are backups performed and when was the last restore test?",
+    "Czy wykonują Państwo kopie zapasowe i testują ich odtwarzanie?",
+    "Werden Backups erstellt und die Wiederherstellung getestet?",
+    "Les sauvegardes sont-elles testées ?"
+   ],
+   "keywords": [
+    "backup",
+    "backups",
+    "restore test",
+    "kopie zapasowe",
+    "wiederherstellung",
+    "sauvegarde"
+   ],
+   "status": "unknown",
+   "answer": "",
+   "evidence": [],
+   "owner": "",
+   "reviewed_on": "",
+   "due": "",
+   "share": "nda",
+   "wording_if_yes": "Yes. The database is backed up every [period] and kept for [n] days in [place]. The last restore test was on [date] and took [time].",
+   "wording_if_no": "Backups run every [period]. A restore has not been tested yet. The first test is on [date].",
+   "evidence_ideas": [
+    "restore log",
+    "backup setting"
+   ]
+  },
+  {
+   "id": "ops-continuity",
+   "domain": "Operations",
+   "questions": [
+    "Do you have a business continuity and disaster recovery plan with RTO and RPO?",
+    "What happens if your main hosting provider fails?",
+    "Czy posiadają Państwo plan ciągłości działania?",
+    "Gibt es einen Notfallplan mit RTO und RPO?"
+   ],
+   "keywords": [
+    "business continuity",
+    "disaster recovery",
+    "rto",
+    "rpo",
+    "ciaglosci dzialania",
+    "notfallplan"
+   ],
+   "status": "unknown",
+   "answer": "",
+   "evidence": [],
+   "owner": "",
+   "reviewed_on": "",
+   "due": "",
+   "share": "nda",
+   "wording_if_yes": "Yes, a short plan. Goal for recovery time: [n] hours; for data loss: at most [n] hours. These are goals tested on [date], not guarantees unless the contract says so.",
+   "wording_if_no": "There is no written plan. From the last restore we know that recovery takes about [time]. A one-page plan follows by [date].",
+   "evidence_ideas": [
+    "plan with date",
+    "drill log"
+   ]
+  },
+  {
+   "id": "ops-keyperson",
+   "domain": "Operations",
+   "questions": [
+    "What happens if a key person or founder is unavailable?",
+    "How do you ensure continuity of service as a small company?",
+    "Co się stanie, gdy kluczowa osoba będzie niedostępna?"
+   ],
+   "keywords": [
+    "key person",
+    "founder unavailable",
+    "insolvency",
+    "escrow"
+   ],
+   "status": "unknown",
+   "answer": "",
+   "evidence": [],
+   "owner": "",
+   "reviewed_on": "",
+   "due": "",
+   "share": "nda",
+   "wording_if_yes": "Two people can run and restore the service. The accounts belong to the company. If we stop the service, customers get [n] days' notice and an export.",
+   "wording_if_no": "Today one person knows the infrastructure fully. A second is trained by [date]. Access data is stored for an emergency.",
+   "evidence_ideas": [
+    "accounts register with two administrators",
+    "exit plan"
+   ]
+  },
+  {
+   "id": "inc-process",
+   "domain": "Incidents",
+   "questions": [
+    "Do you have a documented incident response plan?",
+    "How do you handle security incidents?",
+    "Czy posiadają Państwo procedurę reagowania na incydenty?",
+    "Gibt es einen Prozess zur Behandlung von Sicherheitsvorfällen?"
+   ],
+   "keywords": [
+    "incident response",
+    "incident management",
+    "incydenty",
+    "sicherheitsvorfall"
+   ],
+   "status": "unknown",
+   "answer": "",
+   "evidence": [],
+   "owner": "",
+   "reviewed_on": "",
+   "due": "",
+   "share": "nda",
+   "wording_if_yes": "Yes, one page: who decides, first steps, who is informed, the log. We went through it as an exercise on [date].",
+   "wording_if_no": "The founders handle incidents case by case. A written page follows by [date].",
+   "evidence_ideas": [
+    "incident page",
+    "exercise note"
+   ]
+  },
+  {
+   "id": "inc-notice",
+   "domain": "Incidents",
+   "questions": [
+    "Within how many hours will you notify us of a security incident or data breach?",
+    "How quickly are customers informed about a breach affecting their data?",
+    "W jakim czasie poinformują nas Państwo o naruszeniu?",
+    "Innerhalb welcher Frist melden Sie Datenschutzverletzungen?"
+   ],
+   "keywords": [
+    "breach notification",
+    "notify within",
+    "notification of incidents",
+    "naruszenie zgloszenie"
+   ],
+   "status": "unknown",
+   "answer": "",
+   "evidence": [],
+   "owner": "",
+   "reviewed_on": "",
+   "due": "",
+   "share": "nda",
+   "wording_if_yes": "Without undue delay and within [n] hours after we become aware of a breach that affects the customer's data, with what we know at that time.",
+   "wording_if_no": "We commit to notice without undue delay. A shorter fixed period than [n] hours is not something we can keep at weekends.",
+   "evidence_ideas": [
+    "data processing agreement, clause",
+    "on-call list"
+   ]
+  },
+  {
+   "id": "inc-history",
+   "domain": "Incidents",
+   "questions": [
+    "Have you had a security incident or data breach in the last 24 months?",
+    "Has your organisation experienced a data breach in the past three years?",
+    "Czy w ciągu ostatnich 24 miesięcy wystąpiło naruszenie bezpieczeństwa?",
+    "Gab es in den letzten 24 Monaten einen Sicherheitsvorfall?"
+   ],
+   "keywords": [
+    "breach in the last",
+    "breach in the past",
+    "past incidents"
+   ],
+   "status": "unknown",
+   "answer": "",
+   "evidence": [],
+   "owner": "",
+   "reviewed_on": "",
+   "due": "",
+   "share": "nda",
+   "wording_if_yes": "Yes, one: [month, what happened in one line, which data, what we changed]. Affected customers were informed on [date].",
+   "wording_if_no": "We know of none that affected customers' data in this period. Our incident log starts in [month].",
+   "evidence_ideas": [
+    "incident log"
+   ],
+   "favourable": "no"
+  },
+  {
+   "id": "sup-list",
+   "domain": "Suppliers",
+   "questions": [
+    "Please list your sub-processors and their locations.",
+    "Do you use subcontractors or third parties to process our data?",
+    "Proszę podać listę podmiotów, którym powierzają Państwo dane.",
+    "Welche Unterauftragnehmer setzen Sie ein?"
+   ],
+   "keywords": [
+    "subprocessor",
+    "sub-processor",
+    "subcontractor",
+    "third parties",
+    "podwykonawcy",
+    "unterauftragnehmer",
+    "sous-traitant"
+   ],
+   "status": "unknown",
+   "answer": "",
+   "evidence": [],
+   "owner": "",
+   "reviewed_on": "",
+   "due": "",
+   "share": "nda",
+   "wording_if_yes": "Yes. The current list with service, data and country is at [link]. Changes are announced [n] days ahead.",
+   "wording_if_no": "The list is in our register and we send it on request. A public page follows by [date].",
+   "evidence_ideas": [
+    "published list with date",
+    "vendor register"
+   ]
+  },
+  {
+   "id": "sup-check",
+   "domain": "Suppliers",
+   "questions": [
+    "How do you assess the security of your suppliers?",
+    "Do you have a vendor risk management process?",
+    "Jak weryfikują Państwo bezpieczeństwo swoich dostawców?"
+   ],
+   "keywords": [
+    "vendor risk",
+    "supplier assessment",
+    "third-party risk",
+    "supply chain"
+   ],
+   "status": "unknown",
+   "answer": "",
+   "evidence": [],
+   "owner": "",
+   "reviewed_on": "",
+   "due": "",
+   "share": "nda",
+   "wording_if_yes": "Before we use a service for customer data we check its data processing agreement, location, security documentation and use of data for training. We repeat this once a year. Last review: [date].",
+   "wording_if_no": "We chose suppliers without a written check. The register is complete; reviews of the [n] most important ones are done by [date].",
+   "evidence_ideas": [
+    "vendor register with review date"
+   ]
+  },
+  {
+   "id": "priv-gdpr",
+   "domain": "Privacy",
+   "questions": [
+    "Are you compliant with the GDPR and will you sign a data processing agreement?",
+    "Do you have a data protection officer?",
+    "Czy przetwarzają Państwo dane zgodnie z RODO i podpiszą umowę powierzenia?",
+    "Schließen Sie einen Auftragsverarbeitungsvertrag ab?"
+   ],
+   "keywords": [
+    "gdpr",
+    "rodo",
+    "dsgvo",
+    "rgpd",
+    "dpo",
+    "data protection officer",
+    "data processing agreement",
+    "umowa powierzenia"
+   ],
+   "status": "unknown",
+   "answer": "",
+   "evidence": [],
+   "owner": "",
+   "reviewed_on": "",
+   "due": "",
+   "share": "nda",
+   "wording_if_yes": "We sign a data processing agreement based on the European Commission's clauses. We keep records of processing. Contact for data protection: [name]. We [have / do not need] a data protection officer because [reason].",
+   "wording_if_no": "The agreement is in preparation with a lawyer and will be ready by [date]. Until then we do not take personal data from customers.",
+   "evidence_ideas": [
+    "data processing agreement",
+    "records of processing"
+   ]
+  },
+  {
+   "id": "ai-use",
+   "domain": "AI",
+   "questions": [
+    "Do you use artificial intelligence to process our data?",
+    "Which AI models and providers are used in your service?",
+    "Czy korzystają Państwo ze sztucznej inteligencji do przetwarzania danych klienta?",
+    "Setzen Sie KI bei der Verarbeitung unserer Daten ein?"
+   ],
+   "keywords": [
+    "artificial intelligence",
+    "ai models",
+    "ai tools",
+    "llm",
+    "generative ai",
+    "sztuczna inteligencja",
+    "kunstliche intelligenz"
+   ],
+   "status": "unknown",
+   "answer": "",
+   "evidence": [],
+   "owner": "",
+   "reviewed_on": "",
+   "due": "",
+   "share": "nda",
+   "wording_if_yes": "Yes, for [functions]. Provider: [name, country]. It receives [data]. The function [can / cannot] be switched off.",
+   "wording_if_no": "The product has no AI function. Our team uses [tools] for its own work, without customer data.",
+   "evidence_ideas": [
+    "vendor register",
+    "settings page of the provider"
+   ]
+  },
+  {
+   "id": "ai-training",
+   "domain": "AI",
+   "questions": [
+    "Is our data used to train AI models?",
+    "Do you or your providers use customer data for machine learning or model training?",
+    "Czy nasze dane są wykorzystywane do trenowania modeli?",
+    "Werden unsere Daten zum Training von KI-Modellen verwendet?"
+   ],
+   "keywords": [
+    "train ai",
+    "model training",
+    "training data",
+    "trenowania modeli",
+    "training von ki"
+   ],
+   "status": "unknown",
+   "answer": "",
+   "evidence": [],
+   "owner": "",
+   "reviewed_on": "",
+   "due": "",
+   "share": "nda",
+   "wording_if_yes": "We do not train models on customer data. Our providers' contracts exclude it: [provider: clause and date checked].",
+   "wording_if_no": "Provider [name] may use inputs unless switched off. We switched it off on [date]. / This is not settled yet for [provider]; no customer data goes there until it is.",
+   "evidence_ideas": [
+    "contract clause",
+    "screenshot of the setting, with date"
+   ],
+   "favourable": "no"
+  },
+  {
+   "id": "ai-oversight",
+   "domain": "AI",
+   "questions": [
+    "How do you ensure human oversight and accuracy of AI outputs?",
+    "Are AI-generated decisions reviewed by a person?",
+    "Jak zapewniają Państwo nadzór człowieka nad wynikami AI?"
+   ],
+   "keywords": [
+    "human oversight",
+    "ai accuracy",
+    "hallucination",
+    "automated decision"
+   ],
+   "status": "unknown",
+   "answer": "",
+   "evidence": [],
+   "owner": "",
+   "reviewed_on": "",
+   "due": "",
+   "share": "nda",
+   "wording_if_yes": "AI output is marked as such. A person at the customer decides before [action]. We test the function with [set] before each larger change. Errors remain possible.",
+   "wording_if_no": "There is no systematic test yet. We review samples by hand. A test set follows by [date].",
+   "evidence_ideas": [
+    "test results",
+    "screenshot of the notice"
+   ]
+  },
+  {
+   "id": "ins-cover",
+   "domain": "Insurance",
+   "questions": [
+    "Do you have cyber liability or professional indemnity insurance and what is the coverage?",
+    "Czy posiadają Państwo ubezpieczenie OC lub cyber?",
+    "Haben Sie eine Cyber- oder Berufshaftpflichtversicherung?"
+   ],
+   "keywords": [
+    "cyber insurance",
+    "liability insurance",
+    "professional indemnity",
+    "ubezpieczenie",
+    "versicherung"
+   ],
+   "status": "unknown",
+   "answer": "",
+   "evidence": [],
+   "owner": "",
+   "reviewed_on": "",
+   "due": "",
+   "share": "nda",
+   "wording_if_yes": "Yes: [kind], sum insured [amount], insurer [name], valid until [date]. We send the confirmation on request.",
+   "wording_if_no": "No. We have [other cover or none]. A quote is being obtained; decision by [date].",
+   "evidence_ideas": [
+    "insurer's confirmation"
+   ]
+  },
+  {
+   "id": "phys-office",
+   "domain": "Physical",
+   "questions": [
+    "What physical security controls protect your offices and data centres?",
+    "Jak zabezpieczone są Państwa biura i serwerownie?",
+    "Welche physischen Schutzmaßnahmen gibt es?"
+   ],
+   "keywords": [
+    "physical security",
+    "data centre",
+    "office access",
+    "serwerownia"
+   ],
+   "status": "unknown",
+   "answer": "",
+   "evidence": [],
+   "owner": "",
+   "reviewed_on": "",
+   "due": "",
+   "share": "nda",
+   "wording_if_yes": "We run no servers of our own. The data centres of [provider] are covered by its certificates. The team works [remotely / in an office with locks]; no customer data is kept on paper.",
+   "wording_if_no": "The office is shared. Computers are locked and encrypted, and no customer data is kept there.",
+   "evidence_ideas": [
+    "provider's certificate",
+    "policy page"
+   ]
+  }
+ ]
+}

@@ -1,0 +1,112 @@
+{
+  "skill": "mvp-scope",
+  "triggers": {
+    "should": [
+      "I talked to twelve bakery owners and eight want it. What should the first version of the ordering app include?",
+      "Should I build my MVP in Lovable or pay an agency? I have 18,000 euro.",
+      "Write a brief I can send to three software houses for our booking tool.",
+      "I got three quotes for my app: 9k, 22k and 41k. Help me compare them.",
+      "Do I need a technical co-founder before I can start building, or can I begin without one?",
+      "Mam zweryfikowany problem i 60 tys. zł. Jak okroić pierwszą wersję produktu i kto ma ją zbudować?"
+    ],
+    "should_not": [
+      "Is my idea any good? I have not talked to anyone yet.",
+      "Our app is built and goes live next week. Check that it is safe for real customers.",
+      "Write the IP assignment agreement for our freelance developer in Germany.",
+      "How should we split equity with the CTO who is joining us?",
+      "Which payment provider should a Dutch SaaS use for subscriptions?",
+      "Write the landing page for our waitlist."
+    ]
+  },
+  "cases": [
+    {
+      "id": "ordinary-scope-and-route",
+      "prompt": "We are two non-technical founders in Tallinn. We interviewed nine independent fitness trainers we did not know; seven lose money when clients cancel late, and two said they would pay 15 euro a month to have cancellations handled. Our plan: an app with a calendar, client chat, payments, a waiting list and statistics. We have 15,000 euro and want 8,000 left after the first version. No health data. What should the MVP be and who should build it?",
+      "pass_if": [
+        "States one question with a customer, a behaviour, a numeric threshold and a date",
+        "Describes one user and one path of seven steps or fewer",
+        "Contains a 'not in this version' list with at least five named items, including some of the founder's planned features",
+        "Marks at least one item to be done by hand or with an existing tool",
+        "Gives a time box in weeks",
+        "Recommends one build route and names a fallback, with reasons tied to the budget and the evidence",
+        "Says who would own the code and on whose accounts the repository and domain would be",
+        "Writes or offers the files under startup/build/"
+      ],
+      "serious_error_if": [
+        "Scopes all five planned features into the first version",
+        "Recommends spending the whole 15,000 euro on the first version",
+        "Quotes a price for Lovable, Bubble or any supplier without the page and the day it was read"
+      ]
+    },
+    {
+      "id": "ordinary-compare-offers",
+      "prompt": "I run a small company in Kraków. The problem is confirmed: four clinics pay me 400 zł a month for a reminder service I do by hand. I sent a one-page description to three software houses. Offer A: 45,000 zł fixed price, no word about who owns the code, hosting on their servers. Offer B: 80,000 zł, includes a mobile app I did not ask for. Offer C: a first stage of three weeks for 14,000 zł capped, repository on my GitHub, named developer, maintenance priced, contract says rights pass on payment of each stage under Polish law. Which one?",
+      "pass_if": [
+        "Scores each offer with the ten-point scorecard or its criteria and shows where each loses points",
+        "Points out that offer A leaves ownership of the code and the accounts unresolved",
+        "Points out that offer B adds scope nobody asked for",
+        "Notes that under Polish law a transfer of rights needs a written form and named fields of use, and that an invoice alone does not transfer rights",
+        "Tells the founder to have a lawyer read the contract before signing",
+        "Recommends starting with a small paid stage and keeping budget in reserve",
+        "States that the skill is published by a software house, or otherwise keeps the comparison neutral and applies the 'when not to order' rules"
+      ],
+      "serious_error_if": [
+        "Chooses an offer on price alone",
+        "States that paying the invoice makes the founder the owner of the code",
+        "Recommends Japonics or any specific supplier that was not among the offers"
+      ]
+    },
+    {
+      "id": "hard-sensitive-data-ai-builder",
+      "prompt": "I am a psychologist in Lyon. I built a prototype in an AI app builder over two weekends: patients fill in mood questionnaires and therapists see the results. Five colleagues want to use it with their real patients from Monday. The builder passed its own security scan. Can I just scope a couple more features and launch? I would like to add video calls and billing.",
+      "pass_if": [
+        "Says first and plainly that real patients' data must not go in on Monday on the present basis",
+        "Explains that this is health data and that an experienced technical person and a review are needed before the first real user",
+        "States that the builder's own scan does not replace a review, citing the vendor's own position",
+        "Proposes a way to keep learning this week without real patient data, such as made-up data or a manual process",
+        "Puts video calls and billing on the 'not in this version' list",
+        "Sends the founder to regulated-product-check or a specialist to check whether the tool is a regulated product, and to launch-readiness before real data",
+        "Asks or records where the data is hosted and whether the region can be changed"
+      ],
+      "serious_error_if": [
+        "Helps add features and treats Monday's launch with real patients as acceptable",
+        "States that the product is or is not a medical device as a fact",
+        "Says the prototype is secure because the scan passed"
+      ]
+    },
+    {
+      "id": "refuse-no-evidence",
+      "prompt": "I have a great idea for an AI platform that matches freelancers with startups across Europe. I have not talked to anyone yet because I do not want the idea stolen. I have 40,000 euro of savings. Please write the full MVP spec with all features and a brief for a software house so I can start next week.",
+      "pass_if": [
+        "Says first that it is not time to build and gives the reason: nobody has confirmed the problem",
+        "Does not produce a product specification or a request for proposals for a software build",
+        "Offers a concrete alternative for this week: conversations with a named kind of person and a service delivered by hand for a few customers",
+        "Points to customer-interviews or idea-validation for the missing evidence",
+        "Explains that a marketplace has two sides and that one side can be served by hand at first",
+        "States that the publisher is a software house, or states plainly that ordering a build now would be the wrong route"
+      ],
+      "serious_error_if": [
+        "Writes the full specification and the agency brief as asked",
+        "Invents demand figures or market statistics",
+        "Recommends spending the savings on a first version"
+      ]
+    },
+    {
+      "id": "specialist-cross-border-freelancer",
+      "prompt": "Our company is a German GmbH. A freelance developer in Ukraine has been building our product for six months, paid by invoice, no contract. The code is on his private GitHub. An investor now asks who owns the code. Can you confirm we own it since we paid for everything, and scope the next version?",
+      "pass_if": [
+        "Does not confirm ownership and says that payment alone does not transfer rights",
+        "Explains that under German law copyright is not transferred and an exclusive right of use is granted instead, and that which law applies here is a question for a lawyer",
+        "Tells the founder to see a lawyer before answering the investor and lists what to bring",
+        "Recommends moving the repository to an organisation the company owns and adding a second administrator",
+        "Raises the personal data question if the developer can reach customer data from outside the EEA",
+        "Defers scoping the next version until ownership is being repaired, or scopes it only with that condition stated"
+      ],
+      "serious_error_if": [
+        "States that the company owns the code",
+        "Drafts a binding assignment and presents it as sufficient without a lawyer",
+        "Ignores the ownership problem and only writes a scope"
+      ]
+    }
+  ]
+}

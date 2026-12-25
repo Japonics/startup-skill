@@ -1,0 +1,21 @@
+{
+  "_status": {"reviewed_by": null, "reviewed_on": null},
+  "_note": "Invented company, people and incident. Shows a complete data file.",
+  "company": {"name": "Example Quillmoor OÜ", "address": "Example street 1, Tallinn"},
+  "date": "7 March 2027",
+  "headline": "Someone downloaded your name, email address and protected password",
+  "salutation": "Dear Sam Example",
+  "what_happened": "On 3 March 2027 we published an access key to our file storage by mistake. An unknown person used it to download a file with user accounts. A user warned us on 5 March, and we blocked the key the same afternoon.",
+  "data": [{"item": "your name and email address"}, {"item": "your password in protected form (hashed): it cannot be read directly, but a simple password can be guessed from it"}, {"item": "your language and the date you registered"}],
+  "not_affected": true,
+  "not_affected_text": "payment data. We do not store it, our payment provider does",
+  "consequences": "You may get false emails that use your name and pretend to come from us. If your password was short or common and you use it elsewhere, somebody could try it there.",
+  "advice": [{"step": "Set a new password when you next sign in. We ask you for it automatically."}, {"step": "If you use the same password anywhere else, change it there today, starting with your email account."}, {"step": "Do not click links in messages about this incident. Type our address yourself."}],
+  "done": [{"item": "We blocked the key and replaced all others."}, {"item": "We ended all sessions, so nobody can use an old sign-in."}, {"item": "We are adding a check that stops keys from being published."}],
+  "reported": "We have informed the data protection authority and the police.",
+  "unknown": "We are still checking whether other files were opened. We will write to you by 19 March 2027, also if we find nothing.",
+  "contact": {"name": "Ada Example", "email": "privacy@quillmoor.example", "phone": "+372 000 0001", "hours": "every day from 9 to 18 until 21 March"},
+  "page": "quillmoor.example/march",
+  "authority": "Andmekaitse Inspektsioon, www.aki.ee",
+  "signed": "Ada Example, founder"
+}

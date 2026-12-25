@@ -1,0 +1,183 @@
+[
+  {
+    "topic": "EU law",
+    "sources": [
+      {
+        "title": "Directive 2011/7/EU on combating late payment",
+        "url": "https://eur-lex.europa.eu/eli/dir/2011/7/oj",
+        "note": "Art. 3, 4, 6, 7: 30 and 60 days, acceptance period, interest, EUR 40, grossly unfair terms.",
+        "opened": "2026-12-25"
+      },
+      {
+        "title": "Regulation (EU) 2023/2854 (Data Act)",
+        "url": "https://eur-lex.europa.eu/eli/reg/2023/2854/oj",
+        "note": "Art. 13 unfair terms imposed on another enterprise; Art. 25, 29, 31 switching between data processing services.",
+        "opened": "2026-12-25"
+      },
+      {
+        "title": "Regulation (EU) 2022/2554 (DORA)",
+        "url": "https://eur-lex.europa.eu/eli/reg/2022/2554/oj",
+        "note": "Art. 30: contract terms a financial entity must have with ICT providers; audit rights for critical or important functions.",
+        "opened": "2026-12-25"
+      },
+      {
+        "title": "Regulation (EU) 2016/679 (GDPR)",
+        "url": "https://eur-lex.europa.eu/eli/reg/2016/679/oj",
+        "note": "Art. 28 instructions, audits, processor that sets purposes; Art. 82 liability towards people.",
+        "opened": "2026-12-25"
+      },
+      {
+        "title": "Regulation (EU) 2022/720 on vertical agreements",
+        "url": "https://eur-lex.europa.eu/eli/reg/2022/720/oj",
+        "note": "Art. 3 market share limit, Art. 5 non-compete longer than five years.",
+        "opened": "2026-12-25"
+      },
+      {
+        "title": "Directive 2014/24/EU on public procurement",
+        "url": "https://eur-lex.europa.eu/eli/dir/2014/24/oj",
+        "note": "Art. 72: when a public contract may change during its term.",
+        "opened": "2026-12-25"
+      },
+      {
+        "title": "Directive 2009/24/EC on computer programs",
+        "url": "https://eur-lex.europa.eu/eli/dir/2009/24/oj",
+        "note": "Art. 5, 6, 8: rights of a lawful user that a contract cannot remove.",
+        "opened": "2026-12-25"
+      },
+      {
+        "title": "European Commission: Antitrust in Labour Markets, competition policy brief 2/2024",
+        "url": "https://competition-policy.ec.europa.eu/document/download/adb27d8b-3dd8-4202-958d-198cf0740ce3_en",
+        "note": "How the Commission sees no-poach agreements and when they may be ancillary.",
+        "opened": "2026-12-25"
+      },
+      {
+        "title": "Trans.info: the Commission wants to withdraw the late payment proposal",
+        "url": "https://trans.info/en/a-120-day-payment-period-for-freight-charges-is-still-the-norm-meanwhile-the-european-commission-wants-to-withdraw-a-proposal-to-curb-payment-backlogs-515420",
+        "note": "Press report of November 2026 on the state of the proposal. Check against the Commission's work programme.",
+        "opened": "2026-12-25"
+      }
+    ]
+  },
+  {
+    "topic": "Poland",
+    "sources": [
+      {
+        "title": "Act on counteracting excessive delays in commercial transactions, consolidated text (Dz.U. 2023 poz. 1790)",
+        "url": "https://api.sejm.gov.pl/eli/acts/DU/2023/1790/text.html",
+        "note": "Art. 4c, 5, 7, 8, 10, 13: maximum payment periods, large debtors, replacement of terms that are too long.",
+        "opened": "2026-12-25"
+      },
+      {
+        "title": "Public Procurement Law, consolidated text (Dz.U. 2024 poz. 1320)",
+        "url": "https://api.sejm.gov.pl/eli/acts/DU/2024/1320/text.html",
+        "note": "Art. 433, 436, 439, 454, 455: forbidden terms, ceiling for penalties, price changes, changes to the contract.",
+        "opened": "2026-12-25"
+      },
+      {
+        "title": "Civil Code, consolidated text",
+        "url": "https://api.sejm.gov.pl/eli/acts/DU/1964/93/text/U/D19640093Lj.pdf",
+        "note": "Art. 353¹, 385, 385¹, 473, 483, 484: freedom of contract, standard forms, liability for intent, penalties.",
+        "opened": "2026-12-25"
+      }
+    ]
+  },
+  {
+    "topic": "Germany",
+    "sources": [
+      {
+        "title": "German Civil Code (BGB), English translation",
+        "url": "https://www.gesetze-im-internet.de/englisch_bgb/englisch_bgb.html",
+        "note": "§§ 271a, 276, 288, 305b, 305c, 307, 308 nos. 1a and 1b, 310, 343.",
+        "opened": "2026-12-25"
+      },
+      {
+        "title": "Commercial Code (HGB) § 348",
+        "url": "https://www.gesetze-im-internet.de/hgb/__348.html",
+        "note": "No reduction of a penalty promised by a merchant.",
+        "opened": "2026-12-25"
+      }
+    ]
+  },
+  {
+    "topic": "France",
+    "sources": [
+      {
+        "title": "Service Public Entreprendre: payment periods between professionals",
+        "url": "https://entreprendre.service-public.gouv.fr/vosdroits/F23211",
+        "note": "30 days by default, 60 days or 45 days end of month at most, special sectors.",
+        "opened": "2026-12-25"
+      },
+      {
+        "title": "Code civil, consolidated text of 25 December 2026 (codes.droit.org, unofficial copy)",
+        "url": "https://codes.droit.org/PDF/Code%20civil.pdf",
+        "note": "Art. 1110, 1170, 1171, 1231-3, 1231-5. Légifrance did not open for an automated reader: compare there.",
+        "opened": "2026-12-25"
+      }
+    ]
+  },
+  {
+    "topic": "Netherlands, Estonia, United Kingdom",
+    "sources": [
+      {
+        "title": "Ondernemersplein: payment periods, collection costs and statutory interest",
+        "url": "https://ondernemersplein.overheid.nl/wetten-en-regels/betalingstermijn-incassokosten-en-wettelijke-rente/",
+        "note": "30 days for large companies towards SMEs, 60 days otherwise, public bodies.",
+        "opened": "2026-12-25"
+      },
+      {
+        "title": "Explanatory memorandum to the Dutch act shortening the payment period (Kamerstuk 35769, no. 3)",
+        "url": "https://zoek.officielebekendmakingen.nl/kst-35769-3.html",
+        "note": "Scope of art. 6:119a(6) Civil Code: large debtor, SME creditor.",
+        "opened": "2026-12-25"
+      },
+      {
+        "title": "PIANOo: Gids Proportionaliteit",
+        "url": "https://www.pianoo.nl/nl/regelgeving/document/12664/gids-proportionaliteit",
+        "note": "The guide is mandatory for Dutch contracting authorities.",
+        "opened": "2026-12-25"
+      },
+      {
+        "title": "Estonian Law of Obligations Act, English translation",
+        "url": "https://www.riigiteataja.ee/public-api/api/v1/en/akt/510092026001/blob-html",
+        "note": "§§ 42, 44, 82¹, 106, 162. The version read was in force until 26 November 2026: check the current one.",
+        "opened": "2026-12-25"
+      },
+      {
+        "title": "Late Payment of Commercial Debts (Interest) Act 1998",
+        "url": "https://www.legislation.gov.uk/ukpga/1998/20",
+        "note": "Sections 4, 5A, 8.",
+        "opened": "2026-12-25"
+      },
+      {
+        "title": "Unfair Contract Terms Act 1977",
+        "url": "https://www.legislation.gov.uk/ukpga/1977/50",
+        "note": "Sections 3, 11, 26.",
+        "opened": "2026-12-25"
+      },
+      {
+        "title": "GOV.UK: Commercial Payments Bill, overview",
+        "url": "https://www.gov.uk/government/publications/commercial-payments-bill-factsheets/commercial-payments-bill-overview",
+        "note": "What the bill plans: 60-day maximum, mandatory interest.",
+        "opened": "2026-12-25"
+      },
+      {
+        "title": "UK Parliament: Commercial Payments Bill, record 4128",
+        "url": "https://bills-api.parliament.uk/api/v1/Bills/4128",
+        "note": "Stage of the bill: second reading in the Commons, record updated 8 December 2026.",
+        "opened": "2026-12-25"
+      },
+      {
+        "title": "Procurement Act 2023, section 68",
+        "url": "https://www.legislation.gov.uk/ukpga/2023/54/section/68",
+        "note": "30-day payment term implied into public contracts.",
+        "opened": "2026-12-25"
+      },
+      {
+        "title": "PPN 014: Cyber Essentials scheme",
+        "url": "https://www.gov.uk/government/publications/ppn-014-cyber-essentials-scheme/ppn-014-cyber-essentials-scheme-html",
+        "note": "When central government and NHS buyers must ask suppliers for controls.",
+        "opened": "2026-12-25"
+      }
+    ]
+  }
+]

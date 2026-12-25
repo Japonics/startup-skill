@@ -1,0 +1,155 @@
+{
+  "id": "domain",
+  "type": "calculator",
+  "title": {
+    "pl": "Policz domeny na kilka lat",
+    "en": "Work out several years of domains"
+  },
+  "intro": {
+    "en": "Enter prices from the registrar's page, with or without VAT, as long as both fields match. The defaults are invented examples.",
+    "pl": "Wpisz ceny ze strony rejestratora, z VAT albo bez, byle w obu polach tak samo. Wartości startowe to zmyślone przykłady."
+  },
+  "inputs": [
+    {
+      "id": "first",
+      "label": {
+        "en": "First year of one domain",
+        "pl": "Pierwszy rok jednej domeny"
+      },
+      "hint": {
+        "en": "Invented example. Enter the price from the provider's page.",
+        "pl": "Zmyślony przykład. Wpisz cenę ze strony dostawcy."
+      },
+      "unit": {
+        "en": "€",
+        "pl": "€"
+      },
+      "value": 5,
+      "min": 0,
+      "max": 500,
+      "step": 0.01
+    },
+    {
+      "id": "renewal",
+      "label": {
+        "en": "Each following year",
+        "pl": "Każdy kolejny rok"
+      },
+      "hint": {
+        "en": "Invented example. Look for the word “renewal”.",
+        "pl": "Zmyślony przykład. Szukaj słowa „odnowienie”."
+      },
+      "unit": {
+        "en": "€",
+        "pl": "€"
+      },
+      "value": 15,
+      "min": 0,
+      "max": 500,
+      "step": 0.01
+    },
+    {
+      "id": "domains",
+      "label": {
+        "pl": "Ile domen",
+        "en": "How many domains"
+      },
+      "value": 2,
+      "min": 1,
+      "max": 30,
+      "step": 1
+    },
+    {
+      "id": "years",
+      "label": {
+        "pl": "Przez ile lat",
+        "en": "For how many years"
+      },
+      "value": 5,
+      "min": 1,
+      "max": 10,
+      "step": 1
+    }
+  ],
+  "outputs": [
+    {
+      "id": "total",
+      "label": {
+        "pl": "Razem przez cały okres",
+        "en": "Total for the whole period"
+      },
+      "formula": "domains * (first + renewal * (years - 1))",
+      "format": "money",
+      "currency": "EUR",
+      "primary": true
+    },
+    {
+      "id": "start",
+      "label": {
+        "pl": "Pierwszy rok",
+        "en": "First year"
+      },
+      "formula": "domains * first",
+      "format": "money",
+      "currency": "EUR"
+    },
+    {
+      "id": "later",
+      "label": {
+        "pl": "Każdy następny rok",
+        "en": "Each later year"
+      },
+      "formula": "domains * renewal",
+      "format": "money",
+      "currency": "EUR"
+    }
+  ],
+  "bars": [
+    "start",
+    "later"
+  ],
+  "verdicts": [
+    {
+      "when": "domains > 4",
+      "tone": "warn",
+      "text": {
+        "pl": "To dużo domen jak na start. Sprawdź, które z nich naprawdę prowadzą do klienta.",
+        "en": "That is a lot of domains for a start. Check which of them really lead to a customer."
+      }
+    },
+    {
+      "when": "first > 0 && renewal > first * 1.5",
+      "tone": "warn",
+      "text": {
+        "pl": "Odnowienie kosztuje ponad półtora raza tyle co pierwszy rok. Porównaj je u drugiego rejestratora.",
+        "en": "Renewal costs more than one and a half times the first year. Compare it with a second registrar."
+      }
+    },
+    {
+      "when": "true",
+      "tone": "good",
+      "text": {
+        "pl": "Cena jest równa w kolejnych latach. Zostaje włączyć automatyczne odnawianie.",
+        "en": "The price stays level over the years. All that is left is to turn on automatic renewal."
+      }
+    }
+  ],
+  "note": {
+    "pl": "Kalkulator zakłada tę samą cenę dla każdej domeny i brak podwyżek.",
+    "en": "The calculator assumes the same price for every domain and no price rises."
+  },
+  "article": {
+    "title": {
+      "pl": "Domena: jaką kupić i na kogo",
+      "en": "Domain: which one to buy and in whose name"
+    },
+    "url": {
+      "en": "https://japonics.io/startups/cookbook/domain",
+      "pl": "https://japonics.io/startupy/cookbook/domena"
+    },
+    "chapter": "website",
+    "checkedOn": "2026-12-22",
+    "validUntil": "2027-06-20",
+    "review": null
+  }
+}

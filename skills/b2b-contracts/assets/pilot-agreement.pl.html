@@ -1,0 +1,131 @@
+<!doctype html>
+<html lang="pl">
+<head>
+<meta charset="utf-8">
+<meta name="review" content="lawyer">
+<title>Umowa pilotażowa</title>
+</head>
+<body>
+<h1>Umowa pilotażowa</h1>
+<p class="meta">Data zawarcia: {{date|data ostatniego podpisu, na przykład 1 lutego 2027, bez "r."}} r.</p>
+
+<table>
+<thead><tr><th>Strona</th><th>Firma i numer w rejestrze</th><th>Adres i e-mail do doręczeń</th><th>Reprezentacja</th></tr></thead>
+<tbody>
+<tr><td><strong>{{ours.short|skrócona nazwa naszej firmy}}</strong><br>Dostawca</td><td>{{ours.name|pełna firma z rejestru}}, {{ours.register|rejestr i numer, na przykład KRS albo CEIDG}}</td><td>{{ours.address|adres siedziby}}<br>{{ours.email|e-mail czytany w każdy dzień roboczy}}</td><td>{{ours.signatory|imię, nazwisko i funkcja}}</td></tr>
+<tr><td><strong>{{theirs.short|skrócona nazwa drugiej strony}}</strong><br>Klient</td><td>{{theirs.name|pełna firma z rejestru}}, {{theirs.register|rejestr i numer, na przykład KRS albo CEIDG}}</td><td>{{theirs.address|adres siedziby}}<br>{{theirs.email|e-mail drugiej strony do zawiadomień}}</td><td>{{theirs.signatory|imię, nazwisko i funkcja}}</td></tr>
+</tbody>
+</table>
+<aside class="note">Przepisz nazwy i numery z KRS albo CEIDG, a nie ze stopki e-maila. Sprawdź tam sposób reprezentacji. Jeżeli zarząd jest wieloosobowy, a umowa spółki milczy, potrzeba dwóch członków zarządu albo członka zarządu z prokurentem (KSH art. 205 § 1). Zajrzyj też do umowy spółki, czy wyłącza art. 230 KSH: references/form-and-signature.md, część 4.</aside>
+
+<section class="clause" id="purpose">
+<h2>Czemu służy pilotaż</h2>
+<p>Klient chce sprawdzić, czy {{service_name|nazwa produktu}} (<strong>Usługa</strong>) {{pilot_question|co ma osiągnąć, na przykład skraca o połowę czas układania grafiku}}. Pilotaż obejmuje: {{pilot_group|zespół, zakład albo proces}}. Ta umowa dotyczy tylko pilotażu.</p>
+<p>W zakresie pilotażu: {{scope_in|funkcje, użytkownicy, miejsca, zestaw danych}}. Poza zakresem: {{scope_out|co celowo pomijamy}}.</p>
+<aside class="note">Jedno pytanie, jeden zespół. Klient poprosi o "jeszcze tylko jeden zakład". Odpowiedź: chętnie, w umowie po pilotażu.</aside>
+</section>
+
+<section class="clause" id="time">
+<h2>Czas</h2>
+<p>Pilotaż trwa od {{start_date|data}} r. do {{end_date|data}} r. Jeżeli Klient spóźni się z czymś, co wymienia pkt <a data-ref="inputs"></a>, koniec pilotażu przesuwa się o tyle samo dni.</p>
+<p>Strony spotkają się {{review_date|data, przed końcem pilotażu}} r., żeby omówić wyniki. W spotkaniu ze strony Klienta bierze udział: {{decision_maker|imię, nazwisko i funkcja osoby, która może zatwierdzić zakup}}.</p>
+<aside class="note">Praktyczna reguła: od dwóch do sześciu tygodni. W dniu podpisu wpisz spotkanie do obu kalendarzy, z osobą, która może powiedzieć "tak". Pilotaż bez niej kończy się słowami "omówimy to wewnętrznie".</aside>
+</section>
+
+<section class="clause" id="success">
+<h2>Jak mierzymy sukces</h2>
+<p>Pilotaż jest udany, jeżeli zostanie spełniony ten warunek: {{success_rule|na przykład osiągnięcie wszystkich celów albo dwóch z trzech}}. Cele podaje tabela:</p>
+<table>
+<thead><tr><th>Miara</th><th>Dziś</th><th>Cel</th><th>Kto mierzy i jak</th></tr></thead>
+<tbody><tr data-each="criteria"><td>{{.measure|co jest mierzone}}</td><td>{{.today|wartość przed pilotażem}}</td><td>{{.target|wartość do osiągnięcia}}</td><td>{{.method|osoba i sposób}}</td></tr></tbody>
+</table>
+<p>Wyniki są mierzone podczas używania Usługi w czasie pilotażu. Cel uważa się za osiągnięty, jeżeli nie dało się go zmierzyć dlatego, że Klient nie dostarczył tego, czego wymaga pkt <a data-ref="inputs"></a>.</p>
+<aside class="note">Dwie lub trzy miary, każda jako liczba, którą da się odczytać z systemu. Kolumnę "Dziś" wypełnij przed startem, inaczej nie będzie z czym porównać. Jeżeli klient skreśli ostatnie zdanie, zgódź się, gdy materiałów od niego jest mało i masz na nie wpływ.</aside>
+</section>
+
+<section class="clause" id="inputs">
+<h2>Co robi każda ze stron</h2>
+<p>Dostawca uruchamia Usługę do {{setup_date|data}} r. i szkoli użytkowników. Na pytania odpowiada w ciągu {{reply_time|na przykład 1 dnia roboczego}}. Wyniki przesyła regularnie: {{report_rhythm|na przykład w każdy piątek}}.</p>
+<p>Klient zapewnia:</p>
+<table>
+<thead><tr><th>Co</th><th>Do kiedy</th></tr></thead>
+<tbody><tr data-each="inputs"><td>{{.what|dane, dostęp, osoba i liczba godzin}}</td><td>{{.when|data}}</td></tr></tbody>
+</table>
+</section>
+
+<section class="clause" id="fee">
+<h2>Opłata</h2>
+<p>Opłata za pilotaż wynosi {{pilot_fee|kwota i waluta}} plus należny VAT. Dostawca wystawia fakturę {{invoice_date|data}} r. Termin płatności to {{payment_days|liczba}} dni od doręczenia faktury. Jeżeli Klient się spóźni, płaci od dnia wymagalności odsetki w wysokości odsetek ustawowych za opóźnienie w transakcjach handlowych. Dostawcy przysługuje też rekompensata za koszty odzyskiwania należności, gdy przewiduje ją ustawa.</p>
+<p data-if="fee_credited" data-label="zaliczenie opłaty za pilotaż na poczet pierwszej umowy">Jeżeli do {{decision_date|data}} r. Klient podpisze umowę, o której mowa w pkt <a data-ref="after"></a>, Dostawca zaliczy opłatę za pilotaż na poczet pierwszej faktury z tej umowy.</p>
+<aside class="note">Poproś o zapłatę na początku. Opłata poniżej kwoty, którą Twój rozmówca może zatwierdzić sam, omija dział zakupów. Kto prosi o darmowy pilotaż, może dostać mniejszy albo obietnicę zwrotu, gdy cele nie zostaną osiągnięte. Odsetki zapisano wprost, bo ustawowe odsetki handlowe wymagają, żeby wierzyciel spełnił już swoje świadczenie (ustawa o przeciwdziałaniu nadmiernym opóźnieniom w transakcjach handlowych, art. 7 ust. 1), a ta faktura jest z góry. Sposób rozliczenia zaliczonej opłaty i wystawienia faktury, także w KSeF, ustal z księgowością.</aside>
+</section>
+
+<section class="clause" id="after">
+<h2>Po pilotażu</h2>
+<p>Do {{decision_date|data kilka dni po końcu}} r. Klient informuje Dostawcę e-mailem, czy idzie dalej, czy kończy. Brak odpowiedzi oznacza, że kończy.</p>
+<p>Klient może raz przedłużyć pilotaż, jeżeli zawiadomi o tym Dostawcę przed {{end_date}} r. Długość przedłużenia: {{extension|na przykład 2 tygodnie}}. Opłata za przedłużenie: {{extension_fee|kwota albo "bez opłaty"}}, plus należny VAT. Wszystkie późniejsze daty z tej umowy przesuwają się wtedy o ten sam czas.</p>
+<p>Jeżeli Klient idzie dalej, cena wynosi {{price_after|kwota za jednostkę i okres}} plus należny VAT. Okres umowy: {{term_after|na przykład 12 miesięcy}}. Obowiązują warunki dokumentu, który Klient już otrzymał: {{agreement_name|nazwa i wersja umowy głównej}}. Dostawca jest związany tą ofertą do {{decision_date}} r.</p>
+<p>Nic nie zaczyna się samo. Płatna umowa zaczyna się dopiero wtedy, gdy obie strony podpiszą zamówienie.</p>
+<aside class="note">Cena po sukcesie należy do tego miejsca, zanim przyjdzie sukces. Trzeci akapit jest ofertą w rozumieniu art. 66 KC: do podanej daty nie możesz się wycofać. Załącz umowę główną już teraz, żeby prawnicy czytali ją w trakcie pilotażu. Wzorzec wiąże drugą stronę, jeżeli dostała go przed zawarciem umowy (KC art. 384 § 1). Klient może chcieć, żebyś związał się ceną, choć sam nie zobowiązuje się do zakupu. Dokładnie to robi ten punkt, a krótki termin jest Twoją częścią wymiany.</aside>
+</section>
+
+<section class="clause" id="data">
+<h2>Dane</h2>
+<p>W stosunkach między stronami dane, które Klient i jego użytkownicy wprowadzą do Usługi, oraz wyniki, które Usługa z nich tworzy, należą do Klienta. Dostawca używa ich tylko do prowadzenia, zabezpieczenia i wsparcia pilotażu oraz do pomiaru wyników. Nie trenuje na nich modeli AI.</p>
+<p data-if="pilot_data=test" data-label="jakie dane trafiają do pilotażu">Pilotaż używa tylko danych zmyślonych, anonimowych albo testowych. Klient nie wprowadza danych osobowych ani tajemnic przedsiębiorstwa.</p>
+<p data-if="pilot_data=business">Pilotaż używa prawdziwych danych biznesowych, ale bez danych osobowych innych niż dane do logowania użytkowników.</p>
+<p data-if="pilot_data=personal">Pilotaż używa danych osobowych. Zanim Klient przekaże pierwsze dane, strony podpisują umowę powierzenia ich przetwarzania. Data tej umowy: {{dpa_date|data}} r.</p>
+<p>Miejsce przechowywania danych: {{data_location|kraj albo region}}. Zabezpieczenia: {{security_measures|na przykład szyfrowanie przesyłania i przechowywania, indywidualne konta, dwuskładnikowe logowanie personelu}}. Incydent bezpieczeństwa, który dotyczy tych danych, Dostawca zgłasza Klientowi bez zbędnej zwłoki, najpóźniej w ciągu {{incident_hours|liczba}} godzin od jego stwierdzenia.</p>
+<p>Klient może pobrać dane w ciągu {{retrieval_days|liczba}} dni od końca pilotażu. Format: {{export_format|na przykład CSV}}. Potem Dostawca usuwa dane i potwierdza to e-mailem. Kopie zapasowe są nadpisywane w ciągu {{backup_days|liczba}} dni od usunięcia.</p>
+<aside class="note">Najszybsza droga to dane testowe. Nazwiska i adresy e-mail użytkowników też są danymi osobowymi, więc zapytaj prawnika, czy przy samych danych do logowania potrzebna jest umowa powierzenia. Wielu klientów i tak jej zażąda. Wersja testowa na ograniczony czas nie podlega zasadom zmiany dostawcy z aktu o danych (rozporządzenie (UE) 2023/2854, art. 31 ust. 2), ale przed podpisem musisz powiedzieć klientowi, które obowiązki nie mają zastosowania (art. 31 ust. 3). Pilotaż na zwykłym, produkcyjnym systemie nie jest wersją testową. Wtedy daj co najmniej 30 dni na odbiór danych.</aside>
+</section>
+
+<section class="clause" id="test_version" data-if="test_version" data-label="pilotaż działa na wersji testowej, a nie na produkcyjnej">
+<h2>Wersja testowa</h2>
+<p>Pilotaż działa na wersji do testów i oceny, przez ograniczony czas. Dlatego nie stosuje się do niego zasad zmiany dostawcy usług przetwarzania danych z rozdziału VI rozporządzenia (UE) 2023/2854. Stosuje się je do Usługi po pilotażu, jeżeli Usługa im podlega.</p>
+</section>
+
+<section class="clause" id="confidentiality">
+<h2>Poufność</h2>
+<p data-if="nda_signed" data-label="umowa o zachowaniu poufności jest już podpisana">Pilotaż obejmuje umowa o zachowaniu poufności z dnia {{nda_date|data}} r. Informacje przekazane w pilotażu są objęte nią także wtedy, gdy wcześniej upłynął jej okres przekazywania informacji.</p>
+<p data-if="!nda_signed">Każda ze stron zachowuje w poufności niepubliczne informacje drugiej strony, używa ich tylko w pilotażu i udostępnia je tylko osobom, które ich potrzebują i są zobowiązane do poufności. Obowiązek ten trwa także po końcu pilotażu, przez {{confidentiality_period|na przykład 3 lata}}. Nie dotyczy informacji, które są publiczne, były już znane, pochodzą zgodnie z prawem od kogoś innego, zostały opracowane samodzielnie albo muszą być ujawnione na podstawie prawa.</p>
+</section>
+
+<section class="clause" id="rights">
+<h2>Prawa, uwagi i referencje</h2>
+<p>Usługa, jej kod i wszystkie ulepszenia należą do Dostawcy albo jego licencjodawców. Klient może korzystać z Usługi na potrzeby pilotażu i przez czas jego trwania. Opłata za pilotaż nie obejmuje nabycia praw do Usługi ani do funkcji, które powstaną w pilotażu.</p>
+<p>Dostawca może swobodnie i bezpłatnie używać uwag i sugestii Klienta, ale nie jego danych ani informacji poufnych. Jeżeli uwaga jest utworem, Klient udziela Dostawcy nieodpłatnej, niewyłącznej licencji, bez ograniczeń terytorialnych i na czas nieoznaczony, z prawem do sublicencji. Licencja obejmuje utrwalanie, zwielokrotnianie, zmienianie, włączanie do produktów i rozpowszechnianie, w tym publiczne udostępnianie w internecie, oraz korzystanie z opracowań.</p>
+<p data-if="reference=yes" data-label="zgoda na podanie nazwy klienta">Dostawca może podawać nazwę i logo Klienta jako swojego klienta. Jeżeli pilotaż będzie udany, Klient udzieli krótkiej wypowiedzi albo weźmie udział w opisie wdrożenia. Tekst zatwierdza przed publikacją.</p>
+<p data-if="reference=ask">Dostawca podaje publicznie nazwę Klienta tylko za jego wcześniejszą zgodą, wyrażoną co najmniej e-mailem.</p>
+</section>
+
+<section class="clause" id="liability">
+<h2>Jakość i odpowiedzialność</h2>
+<p>Dostawca prowadzi pilotaż z należytą starannością, właściwą dla zawodowego dostawcy oprogramowania, i usuwa błędy tak szybko, jak to rozsądnie możliwe. Usługa jest wypróbowywana i może mieć przerwy. Dostawca nie zapewnia określonej dostępności. Klient nie opiera wyłącznie na Usłudze następujących działań: {{not_for|na przykład decyzje o wynagrodzeniu albo zwolnieniu}}.</p>
+<p>Umowa nie ogranicza odpowiedzialności za szkodę wyrządzoną umyślnie lub wskutek rażącego niedbalstwa, za szkodę na osobie ani odpowiedzialności, której prawo nie pozwala ograniczyć.</p>
+<p>W pozostałych przypadkach łączna odpowiedzialność każdej ze stron w związku z tą umową, niezależnie od podstawy prawnej, jest ograniczona do kwoty {{liability_cap|kwota, na przykład dwukrotność opłaty za pilotaż}}. Żadna ze stron nie odpowiada wtedy za utracone korzyści drugiej strony. Nie ogranicza to obowiązku zapłaty opłaty.</p>
+<p>Zasady z tego punktu zastępują rękojmię za wady Usługi inne niż wady prawne.</p>
+<aside class="note">Umyślności nie da się wyłączyć (KC art. 473 § 2). Pojęcie "szkoda pośrednia" nie ma w kodeksie definicji, dlatego umowa mówi o utraconych korzyściach, które zna art. 361 § 2 KC. Limit bliski zera wygląda nieuczciwie i może się nie utrzymać. Jedna lub dwie opłaty albo stała kwota, którą pokrywa polisa, są łatwe do obrony. To praktyczna reguła. Jeżeli klient żąda nieograniczonej odpowiedzialności za dane, zaproponuj osobną, wyższą kwotę: references/liability-and-caps.md, część 4. Wyłączenie rękojmi między przedsiębiorcami jest dopuszczalne (KC art. 558 § 1). Czy do usługi online w ogóle stosuje się rękojmię, jest sporne, więc zdanie jest na wszelki wypadek.</aside>
+</section>
+
+<section class="clause" id="end">
+<h2>Wcześniejsze zakończenie</h2>
+<p>Każda ze stron może wypowiedzieć umowę z wyprzedzeniem co najmniej {{stop_days|liczba}} dni. Jeżeli wypowiada Dostawca bez ważnego powodu po stronie Klienta, zwraca opłatę za pozostałe dni. Jeżeli wypowiada Klient bez ważnego powodu po stronie Dostawcy, opłata pozostaje należna w całości.</p>
+<p>Każda ze stron może wypowiedzieć umowę ze skutkiem natychmiastowym z ważnego powodu. Takim powodem jest w szczególności istotne naruszenie umowy, którego druga strona nie usunęła w ciągu {{cure_days|liczba}} dni od wezwania.</p>
+<p>Wypowiedzenie wymaga formy dokumentowej, na przykład e-maila na adres z pierwszej strony.</p>
+<aside class="note">Pilotaż jest usługą, do której stosuje się przepisy o zleceniu (KC art. 750). Prawa do wypowiedzenia z ważnych powodów nie można się z góry zrzec (art. 746 § 3). Skutki wypowiedzenia bez ważnego powodu strony mogą ustalić same, i to robi pierwszy akapit.</aside>
+</section>
+
+<section class="clause" id="law">
+<h2>Forma, prawo i spory</h2>
+<p>Zmiana umowy wymaga zgody obu stron w formie dokumentowej, pod rygorem nieważności. Wystarczy podpis elektroniczny albo wymiana e-maili, które wskazują tę umowę.</p>
+<p>Umowa podlega prawu polskiemu, z wyłączeniem norm kolizyjnych. Spory rozstrzyga wyłącznie sąd powszechny, którego okręg obejmuje miasto: {{courts|nazwa miasta, na przykład Warszawa}}.</p>
+<aside class="note">Forma dokumentowa to oświadczenie, z którego da się ustalić, kto je złożył, na przykład e-mail (KC art. 77[2] i 77[3]). Bez słów "pod rygorem nieważności" forma byłaby w razie wątpliwości zastrzeżona tylko dla celów dowodowych (art. 76), a między przedsiębiorcami nie miałoby to skutku (art. 74 § 4). Umowa o wybór sądu wymaga formy pisemnej (KPC art. 46 § 1). Między firmami z różnych państw UE wystarcza trwały zapis elektroniczny (rozporządzenie (UE) nr 1215/2012, art. 25 ust. 2). Jeżeli obie strony są z Polski, podpiszcie własnoręcznie albo podpisem kwalifikowanym (KC art. 78 i 78[1]). Przy zwykłym podpisie elektronicznym wybór sądu może być nieskuteczny i zostaje właściwość ogólna: sąd siedziby pozwanego (KPC art. 30) albo sąd miejsca wykonania umowy (art. 34).</aside>
+</section>
+
+<table class="signatures">
+<tr><td><strong>{{ours.short}}</strong></td><td><strong>{{theirs.short}}</strong></td></tr>
+<tr><td>{{ours.signatory}}<br><br><span class="blank"></span><br>Data: <span class="blank"></span></td><td>{{theirs.signatory}}<br><br><span class="blank"></span><br>Data: <span class="blank"></span></td></tr>
+</table>
+</body>
+</html>

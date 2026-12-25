@@ -1,0 +1,99 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="review" content="lawyer">
+<title>Statement of work</title>
+</head>
+<body>
+<h1>Statement of work</h1>
+<p class="meta">Number {{sow_number|number}}. Date: {{date|date of the last signature}}. Part of the {{agreement_name|name of the main agreement}} dated {{agreement_date|date}}.</p>
+
+<table>
+<thead><tr><th>Party</th><th>Company and register number</th><th>Address and email for notices</th><th>Represented by</th></tr></thead>
+<tbody>
+<tr><td><strong>{{ours.short|short name of our company}}</strong><br>supplier</td><td>{{ours.name|full company name}}, {{ours.register|register and number}}</td><td>{{ours.address|registered address}}<br>{{ours.email|email that is read every working day}}</td><td>{{ours.signatory|name and function}}</td></tr>
+<tr><td><strong>{{theirs.short|short name of the other company}}</strong><br>customer</td><td>{{theirs.name|full company name}}, {{theirs.register|register and number}}</td><td>{{theirs.address|registered address}}<br>{{theirs.email|email of the other side for notices}}</td><td>{{theirs.signatory|name and function}}</td></tr>
+</tbody>
+</table>
+<aside class="note">Copy the names and numbers from the register, not from an email footer. Check there who may sign and whether one signature is enough: references/form-and-signature.md, section 4.</aside>
+
+<section class="clause" id="goal">
+<h2>Goal</h2>
+<p>{{ours.short}} does the following work for {{theirs.short}}: {{sow_goal|the result in one or two sentences}}.</p>
+<p>The main agreement applies to this work, including its clauses on confidentiality and liability. Where this document says something different, it comes first for this work only.</p>
+<p>Not included: {{sow_out|what a customer might expect but does not get}}.</p>
+<aside class="note">Use this for set-up, migration, integrations and custom features. If nothing is made for this customer, an extra line in the order form is enough. The "not included" list prevents more disputes than any other sentence here.</aside>
+</section>
+
+<section class="clause" id="results">
+<h2>Results</h2>
+<table>
+<thead><tr><th>Result</th><th>Ready by</th><th>It is accepted when</th></tr></thead>
+<tbody><tr data-each="deliverables"><td>{{.name|what is handed over}}</td><td>{{.due|date}}</td><td>{{.test|a test that either side can repeat}}</td></tr></tbody>
+</table>
+<p>{{theirs.short}} provides on time: {{sow_inputs|data, access, decisions, named person}}. If it is late, the dates of {{ours.short}} move by the same time. Extra cost that this causes is agreed as a change under clause <a data-ref="changes"></a>.</p>
+</section>
+
+<section class="clause" id="price">
+<h2>Price</h2>
+<p data-if="pricing=fixed" data-label="fixed price or by time">The fixed price is {{sow_total|amount and currency}} plus VAT where it applies, payable in these parts:</p>
+<table data-if="pricing=fixed">
+<thead><tr><th>When</th><th>Amount</th></tr></thead>
+<tbody><tr data-each="milestones"><td>{{.when|event, for example signing or acceptance of result 1}}</td><td>{{.amount|amount and currency}}</td></tr></tbody>
+</table>
+<p data-if="pricing=time">{{ours.short}} charges {{day_rate|amount and currency}} plus VAT per person and day of eight hours, for actual time, with a record of the days and tasks. The estimate is {{estimate_days|number}} days. {{ours.short}} warns {{theirs.short}} when 80 percent is used and does not go beyond the estimate without its agreement.</p>
+<p>Travel and other costs are charged only if {{theirs.short}} agreed to them first. Invoices are due {{payment_days|number}} days after receipt.</p>
+<aside class="note">A fixed price only for work you have done before. Take a first part on signing, because a startup should not finance its customer. If the last part depends on acceptance, the acceptance clause below must have a deadline, as it has.</aside>
+</section>
+
+<section class="clause" id="acceptance">
+<h2>Acceptance</h2>
+<p>{{ours.short}} tells {{theirs.short}} when a result is ready. {{theirs.short}} tests it within {{acceptance_days|number, at most 30}} days and then either accepts it by email or lists the faults that make the test in clause <a data-ref="results"></a> fail.</p>
+<p>Small faults that do not hinder use do not stop acceptance. {{ours.short}} still repairs them.</p>
+<p>If {{theirs.short}} does not answer in time, {{ours.short}} sends a reminder that sets a further {{reminder_acceptance_days|number}} days and explains the consequence. If no fault is named by then, the result counts as accepted. Productive use for more than {{use_days|number}} days also counts as acceptance.</p>
+<p>{{ours.short}} repairs listed faults without charge and presents the result again. If a result still fails its test after the second repair, {{theirs.short}} may reduce the price for that result or cancel that part and get back what it paid for it.</p>
+<aside class="note">In the EU the time for acceptance is at most 30 days unless something else is expressly agreed and it is not grossly unfair to the supplier (Directive 2011/7/EU, Art. 3(4)). Poland does not allow more (Act on excessive delays, Art. 9(1)). In Germany the law itself knows acceptance by silence after a reasonable deadline (§ 640(2) BGB).</aside>
+</section>
+
+<section class="clause" id="changes">
+<h2>Change requests</h2>
+<p>Either party may ask for a change by email. {{ours.short}} answers within {{change_answer_days|number}} working days with the effect on price and dates. A change counts only when both parties have agreed to it in writing, and an exchange of emails is enough. Until then the work goes on as planned.</p>
+<aside class="note">Say "happy to, here is what it changes" to every request, even small ones, and keep a list. Free changes are fine if they are written down as free. Exception: where this clause changes who owns the results, use the form in the next clause.</aside>
+</section>
+
+<section class="clause" id="ownership">
+<h2>Who owns the results</h2>
+<p>Each party keeps what it had before or makes outside this work: {{ours.short}} its product, tools, libraries and know-how, {{theirs.short}} its data, documents and brands.</p>
+<p data-if="ownership=supplier" data-label="who owns what is built">The results belong to {{ours.short}}. {{theirs.short}} may use them with the Service, without extra payment, as long as its subscription runs.</p>
+<p data-if="ownership=licence">The results belong to {{ours.short}}. {{theirs.short}} gets a right that is not exclusive, has no time limit and applies worldwide, to use, copy and change them for its own business, also after the subscription ends. The right starts when they are fully paid.</p>
+<p data-if="ownership=customer">The rights in {{transferred_results|exact list of the results that pass to the customer}} (the <strong>Transferred Results</strong>) go to {{theirs.short}} when they are fully paid. {{ours.short}} may reuse general know-how and may build similar things for others without using confidential information.</p>
+<p data-if="ownership=customer&amp;law=pl" data-label="which country's law applies: pl, de, fr, nl, ee, uk or other">On full payment {{ours.short}} transfers to {{theirs.short}} the economic copyrights in the Transferred Results, without limits of time or territory, for these fields of use: permanent or temporary copying by any means and in any form; translating, adapting, rearranging and any other change; distributing, including lending and renting; making available to the public so that anyone can access them at a place and time they choose. {{ours.short}} also transfers the right to permit adaptations. The price covers every field of use and the copies handed over. This document is signed by hand or with a qualified electronic signature.</p>
+<p data-if="ownership=customer&amp;law=de">On full payment {{ours.short}} grants {{theirs.short}} the exclusive right, transferable, open to sublicensing and unlimited in time and territory, to use the Transferred Results in all known ways, in particular to copy, change, distribute, make them publicly available and run them as a service.</p>
+<p data-if="ownership=customer&amp;law=fr">On full payment {{ours.short}} assigns to {{theirs.short}}, for the whole world and for the full term of protection, for the internal and commercial needs of its business: the right to reproduce the Transferred Results on any medium, the right to represent them and make them available by any network, the right to adapt, translate and change them, and the right to distribute them and put them on the market. The price includes the price of the assignment.</p>
+<p data-if="ownership=customer&amp;law=nl|ee|uk|other">{{ours.short}} assigns to {{theirs.short}}, with effect from full payment, all copyright and other economic rights in the Transferred Results worldwide, for the full term of protection and for every use, including copying, changing, distributing, making available and running them as a service. This signed document is the assignment. {{ours.short}} signs any further document that the law of a country requires.</p>
+<p>If a result contains material of {{ours.short}} or open-source software, {{theirs.short}} may use that material as part of the result, for open-source software under its own licence. {{ours.short}} lists such components: {{components|list, or where the list is}}.</p>
+<p>{{ours.short}} makes sure that the people who do the work have passed on the necessary rights to it.</p>
+<aside class="note">Polish law: use statement-of-work.pl.html. A licence without a time limit can be ended with notice there unless the contract deals with it (Copyright Act Art. 68). Start with "supplier". "We paid for it, so we own it" is the usual reaction. What they mostly need is to keep using it: that is "licence". Choose "customer" only for a piece you will never sell again, at a price that reflects that. A transfer needs the right form: Poland, written form or void (Copyright Act Art. 53) with the fields of use named (Art. 41(2)); the Netherlands, a signed deed (Auteurswet Art. 2(3)); the UK, writing signed by the assignor (CDPA 1988, s. 90(3)); Germany, copyright itself cannot be transferred (§ 29 UrhG), so you grant rights of use. In France the text must name each right separately with its extent, purpose, place and duration (Intellectual Property Code, Art. L131-3). For any transfer a lawyer of that country checks the clause: references/form-and-signature.md, section 3, and skill ip-and-open-source.</aside>
+</section>
+
+<section class="clause" id="after">
+<h2>After acceptance</h2>
+<p>{{ours.short}} repairs faults in the results that {{theirs.short}} reports within {{warranty_period|for example 6 months}} after acceptance, without charge. This does not cover faults that come from changes made by others. Rights that the law does not allow the parties to limit stay as they are.</p>
+<p data-if="maintenance" data-label="ongoing maintenance of the results is agreed">After that {{ours.short}} maintains the results for {{maintenance_fee|amount, currency, period}} plus VAT until {{maintenance_end|date or event}}.</p>
+<p data-if="!maintenance">Further maintenance is not included. {{ours.short}} makes an offer if {{theirs.short}} asks for it.</p>
+<aside class="note">Every custom feature must be kept alive with each release of your product. Either charge for it or say in writing that you will not do it. Shortening the legal period for faults in standard terms has limits in several countries: ask the lawyer.</aside>
+</section>
+
+<section class="clause" id="people">
+<h2>People and ending</h2>
+<p>Contacts: {{our_contact|name, function, email}} for {{ours.short}}, {{their_contact|name, function, email}} for {{theirs.short}}. Each party directs its own people. Nobody who works for one party becomes an employee of the other.</p>
+<p>{{theirs.short}} may stop the work with {{sow_stop_days|number}} days' notice. It pays for the work done until then and for costs that {{ours.short}} can no longer avoid. If one party ends the main agreement for a serious reason, it may also end this work.</p>
+</section>
+
+<table class="signatures">
+<tr><td><strong>{{ours.short}}</strong></td><td><strong>{{theirs.short}}</strong></td></tr>
+<tr><td>{{ours.signatory}}<br><br><span class="blank"></span><br>Date: <span class="blank"></span></td><td>{{theirs.signatory}}<br><br><span class="blank"></span><br>Date: <span class="blank"></span></td></tr>
+</table>
+</body>
+</html>

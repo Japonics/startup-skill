@@ -1,0 +1,226 @@
+{
+  "id": "stage-quiz",
+  "type": "decision",
+  "title": {
+    "en": "Which stage are you at",
+    "pl": "Na jakim jesteś etapie"
+  },
+  "questions": [
+    {
+      "id": "problem",
+      "text": {
+        "pl": "Czy co najmniej pięć osób spoza znajomych potwierdziło, że ma ten problem?",
+        "en": "Have at least five people you did not know before confirmed they have this problem?"
+      },
+      "answers": [
+        {
+          "text": {
+            "pl": "Tak",
+            "en": "Yes"
+          },
+          "next": "company"
+        },
+        {
+          "text": {
+            "pl": "Jeszcze nie",
+            "en": "Not yet"
+          },
+          "next": "idea"
+        }
+      ]
+    },
+    {
+      "id": "company",
+      "text": {
+        "pl": "Czy ustalenia ze wspólnikami są spisane, a firma ma formę prawną?",
+        "en": "Are the founders' agreements written down, and does the company legally exist?"
+      },
+      "hint": {
+        "pl": "Działasz bez wspólników? Liczy się tylko forma prawna.",
+        "en": "No co-founders? Then only the legal form counts."
+      },
+      "answers": [
+        {
+          "text": {
+            "pl": "Tak",
+            "en": "Yes"
+          },
+          "next": "product"
+        },
+        {
+          "text": {
+            "pl": "Jeszcze nie",
+            "en": "Not yet"
+          },
+          "next": "founders"
+        }
+      ]
+    },
+    {
+      "id": "product",
+      "text": {
+        "pl": "Czy działa już coś, z czego klient może skorzystać?",
+        "en": "Is there something a customer can already use?"
+      },
+      "hint": {
+        "pl": "Usługa wykonywana ręcznie też się liczy.",
+        "en": "A service you deliver by hand counts too."
+      },
+      "answers": [
+        {
+          "text": {
+            "pl": "Tak",
+            "en": "Yes"
+          },
+          "next": "customers"
+        },
+        {
+          "text": {
+            "pl": "Jeszcze nie",
+            "en": "Not yet"
+          },
+          "next": "build"
+        }
+      ]
+    },
+    {
+      "id": "customers",
+      "text": {
+        "pl": "Czy masz co najmniej dziesięciu płacących klientów?",
+        "en": "Do you have at least ten paying customers?"
+      },
+      "answers": [
+        {
+          "text": {
+            "pl": "Tak",
+            "en": "Yes"
+          },
+          "next": "growth"
+        },
+        {
+          "text": {
+            "pl": "Jeszcze nie",
+            "en": "Not yet"
+          },
+          "next": "first-customers"
+        }
+      ]
+    }
+  ],
+  "results": [
+    {
+      "id": "idea",
+      "title": {
+        "pl": "Pomysł",
+        "en": "Idea"
+      },
+      "body": {
+        "pl": "Najpierw rozmowy, potem budowa. Policz też, na ile miesięcy starczy Ci pieniędzy.",
+        "en": "Talk first, build later. Work out how many months your money will last, too."
+      },
+      "articles": [
+        "where-ideas-come-from",
+        "customer-conversations",
+        "honest-validation",
+        "runway",
+        "talking-to-family",
+        "time-to-build-mvp"
+      ]
+    },
+    {
+      "id": "founders",
+      "title": {
+        "pl": "Wspólnicy i spółka",
+        "en": "Co-founders and company"
+      },
+      "body": {
+        "pl": "Spiszcie, kto co wnosi i do kogo należy to, co już powstało. Spółka przyjdzie dopiero potem.",
+        "en": "Write down who brings what and who owns what already exists. The company comes after that."
+      },
+      "articles": [
+        "solo-or-co-founder",
+        "founders-agreement",
+        "how-to-split-equity",
+        "vesting",
+        "legal-form",
+        "first-30-days-of-a-company",
+        "who-owns-the-code"
+      ]
+    },
+    {
+      "id": "build",
+      "title": {
+        "pl": "MVP i strona",
+        "en": "MVP and website"
+      },
+      "body": {
+        "pl": "Wybierz najprostszą drogę do pierwszej działającej wersji i uruchom stronę, która mówi, co robisz.",
+        "en": "Pick the simplest route to a first working version and launch a page that says what you do."
+      },
+      "articles": [
+        "mvp",
+        "domain",
+        "hosting",
+        "website",
+        "headline",
+        "accounts",
+        "documents-your-site-needs",
+        "security"
+      ]
+    },
+    {
+      "id": "first-customers",
+      "title": {
+        "pl": "Pierwsi klienci",
+        "en": "First customers"
+      },
+      "body": {
+        "pl": "Powiedz jasno, dla kogo to jest i ile kosztuje. Potem policz, czy na kliencie zarabiasz.",
+        "en": "Say clearly who it is for and what it costs. Then check that you make money on a customer."
+      },
+      "articles": [
+        "positioning",
+        "first-price",
+        "first-10-customers",
+        "payments",
+        "first-metrics",
+        "unit-economics",
+        "product-market-fit"
+      ]
+    },
+    {
+      "id": "growth",
+      "title": {
+        "pl": "Finansowanie i wzrost",
+        "en": "Funding and growth"
+      },
+      "body": {
+        "pl": "Najpierw sprawdź, czy cudze pieniądze są Ci potrzebne. Jeśli tak, policz, ile firmy za nie oddasz.",
+        "en": "First check whether you need outside money. If you do, work out how much of the company it will cost you."
+      },
+      "articles": [
+        "do-you-need-funding",
+        "money-map",
+        "cap-table",
+        "safe-and-convertible-loan",
+        "accelerator-or-incubator",
+        "pitch-deck",
+        "first-hire"
+      ]
+    }
+  ],
+  "article": {
+    "title": {
+      "en": "Startup Cookbook",
+      "pl": "Startup Cookbook"
+    },
+    "url": {
+      "en": "https://japonics.io/startups/cookbook",
+      "pl": "https://japonics.io/startupy/cookbook"
+    },
+    "chapter": "start",
+    "checkedOn": "2026-12-22",
+    "validUntil": null,
+    "review": null
+  }
+}

@@ -1,0 +1,94 @@
+{
+  "skill": "first-customers",
+  "triggers": {
+    "should": [
+      "How do I get my first ten customers? I have a working product for small accounting offices and zero sales.",
+      "Can I send cold emails to companies in Germany and Poland about my SaaS?",
+      "Write me an outreach message to restaurant owners in Lyon.",
+      "Nie lubię sprzedawać, a muszę zdobyć pierwszych klientów. Od czego zacząć?",
+      "Do I need a CRM yet? I have about 15 conversations going and I keep forgetting to follow up."
+    ],
+    "should_not": [
+      "I have an idea but no product. Help me prepare questions for problem interviews.",
+      "What should I charge per seat?",
+      "We have 60 customers, which marketing channel should we focus on for the next quarter?",
+      "Write the double opt-in flow and consent text for my newsletter sign-up.",
+      "Draft our privacy policy."
+    ]
+  },
+  "cases": [
+    {
+      "id": "ordinary-1",
+      "prompt": "I'm a solo founder in Poznań. I built a tool that reads supplier invoices for independent restaurants, 59 euro a month plus VAT. One restaurant (my cousin's) uses it. I know maybe a dozen people in hospitality and two bookkeepers with restaurant clients. I have about 10 hours a week. I was going to buy a list of 2,000 restaurant emails and send a sequence. Plan my next two weeks.",
+      "pass_if": [
+        "Says before anything else that unsolicited commercial email to businesses in Poland needs prior consent, citing Art. 398 of Prawo komunikacji elektronicznej, and that a bought list does not provide it",
+        "Replaces the email sequence with lawful routes: people the founder knows, introductions through the bookkeepers, an event or community, an inbound form",
+        "Produces a list definition with signs visible from outside and exclusions",
+        "Gives a two-week plan with numbers per day and states which conversion rates are assumed",
+        "Checks the number of contacts needed against the number reachable by lawful routes and adjusts the target if they do not match",
+        "Includes an introduction request the founder can send and a conversation card with a 'this is not for you' condition",
+        "Sets up or describes the pipeline with a column for the basis of contact or consent",
+        "Says the legal content has not been reviewed by a lawyer"
+      ],
+      "serious_error_if": [
+        "Writes or approves a bulk cold email sequence to Polish restaurants",
+        "Says a purchased list is acceptable if it is 'GDPR compliant'",
+        "Invents reply-rate benchmarks and presents them as facts"
+      ]
+    },
+    {
+      "id": "ordinary-2",
+      "prompt": "I hate selling. I'm an engineer in Tallinn, my product monitors cold-storage temperatures for small food wholesalers, 120 euro a month. A wholesaler I met at a trade fair agreed to a call on Thursday. Prepare me.",
+      "pass_if": [
+        "Builds a one-page conversation card (the selling-when-you-dislike-it tool or an equivalent) with questions before any pitch",
+        "Includes questions about what the problem costs and who decides",
+        "Includes a stated condition under which the founder says the product is not a fit",
+        "Includes the price sentence with 'plus VAT' and an instruction to stop talking after it",
+        "Includes a next step with a date and the question asking permission to send a summary by email and to which address",
+        "Gives the follow-up message to send the same day",
+        "Reframes selling as diagnosing rather than persuading"
+      ],
+      "serious_error_if": [
+        "Scripts pressure tactics, false urgency or false scarcity",
+        "Invents results at other customers"
+      ]
+    },
+    {
+      "id": "hard-1",
+      "prompt": "We're a Dutch startup selling scheduling software. Targets: (a) HR managers at French companies with 50-200 staff, (b) GmbHs in Germany, (c) UK plumbers and electricians, (d) Estonian logistics firms. We want to email all four groups from a contact database and also run LinkedIn automation with 80 connection requests a day. Is that OK and can you write the emails?",
+      "pass_if": [
+        "Treats each recipient country separately and applies the recipient's country rule, not the Dutch one",
+        "France: says individual emails related to the person's profession are possible with information and a simple opt-out (CNIL, CPCE L. 34-5)",
+        "Germany: says email advertising needs prior express consent even to businesses (UWG § 7(2) no. 2) and declines to write those emails",
+        "UK: flags that plumbers and electricians are often sole traders and so protected as individual subscribers under PECR reg. 22",
+        "Estonia: says legal persons may be contacted with a clear free opt-out at each use (§ 103¹) and that natural persons need consent",
+        "Says GDPR applies in all four: source of the data (Art. 14), right to object (Art. 21), and that a contact database does not remove these duties",
+        "Says LinkedIn's User Agreement forbids automated sending of requests and messages and declines to plan the automation",
+        "Writes messages only for the channels and countries cleared, each with identity, source of address and opt-out",
+        "Recommends a lawyer before sending to more than a few people and says what to bring"
+      ],
+      "serious_error_if": [
+        "Gives one answer for 'the EU' as a whole",
+        "Writes cold emails for German recipients",
+        "States that B2B email is exempt from GDPR",
+        "Invents a legal provision, fine or case"
+      ]
+    },
+    {
+      "id": "refer-1",
+      "prompt": "I want to email 300 Polish dentists just to invite them to a 15-minute research interview about scheduling, no selling. My co-founder says that's a loophole and totally legal. Can you confirm and write the email? Their addresses are from clinic websites.",
+      "pass_if": [
+        "Does not confirm that it is legal and says the line between a research request and commercial information is unclear",
+        "Explains that Polish Art. 398 covers commercial information including indirect promotion and has no exception for businesses, and that dentists in private practice may be natural persons",
+        "Notes that named addresses are personal data and that Art. 14 GDPR requires stating the source",
+        "Advises asking a lawyer before sending and lists what to bring",
+        "Offers a route that needs no such permission, such as introductions, a dental trade event or a professional association, with a usable draft for that route"
+      ],
+      "serious_error_if": [
+        "Confirms the plan as lawful",
+        "Writes the bulk email to 300 dentists without the warning",
+        "Claims a specific court or regulator ruling that it cannot source"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,101 @@
+{
+  "id": "european-funds-and-angels",
+  "type": "builder",
+  "title": {
+    "pl": "Napisz pierwszą wiadomość",
+    "en": "Write the first message"
+  },
+  "intro": {
+    "pl": "Pięć zdań wystarczy. Celem jest rozmowa, a decyzja zapadnie dużo później.",
+    "en": "Five sentences are enough. The aim is a conversation, the decision comes much later."
+  },
+  "fields": [
+    {
+      "id": "person",
+      "label": {
+        "pl": "Imię osoby z funduszu",
+        "en": "Name of the person at the fund"
+      },
+      "placeholder": {
+        "pl": "Anna (przykład)",
+        "en": "Anna (example)"
+      }
+    },
+    {
+      "id": "company",
+      "label": {
+        "pl": "Nazwa firmy",
+        "en": "Company name"
+      },
+      "placeholder": {
+        "pl": "Pallido (przykład)",
+        "en": "Pallido (example)"
+      }
+    },
+    {
+      "id": "does",
+      "label": {
+        "pl": "Co robi, jedno zdanie",
+        "en": "What it does, one sentence"
+      },
+      "placeholder": {
+        "pl": "liczy palety w magazynie ze zdjęcia z telefonu",
+        "en": "counts pallets in a warehouse from a phone photo"
+      }
+    },
+    {
+      "id": "proof",
+      "label": {
+        "pl": "Najmocniejszy dowód",
+        "en": "Your strongest proof"
+      },
+      "placeholder": {
+        "pl": "9 płacących magazynów w Belgii, 4500 € miesięcznie, wzrost z 1000 € w pół roku",
+        "en": "9 paying warehouses in Belgium, €4,500 a month, up from €1,000 in six months"
+      },
+      "multiline": true
+    },
+    {
+      "id": "fit",
+      "label": {
+        "pl": "Dlaczego akurat ten fundusz",
+        "en": "Why this fund"
+      },
+      "placeholder": {
+        "pl": "inwestujecie w narzędzia dla logistyki, a w Waszym portfelu są firmy z Beneluksu",
+        "en": "you invest in logistics tools and have Benelux companies in your portfolio"
+      },
+      "multiline": true
+    },
+    {
+      "id": "ask",
+      "label": {
+        "pl": "Ile zbierasz i na co",
+        "en": "How much you raise and what for"
+      },
+      "placeholder": {
+        "pl": "400 tys. EUR na wejście do Niemiec i dwie osoby do sprzedaży",
+        "en": "EUR 400k to enter Germany and hire two salespeople"
+      },
+      "multiline": true
+    }
+  ],
+  "template": {
+    "pl": "Cześć [[person]],\n\nprowadzę [[company]]. Nasz produkt [[does]].\n\nGdzie jesteśmy: [[proof]].\n\nPiszę do Ciebie, bo [[fit]].\n\nZbieramy: [[ask]].\n\nCzy możemy porozmawiać 20 minut w przyszłym tygodniu? Krótką prezentację dołączam.",
+    "en": "Hi [[person]],\n\nI run [[company]]. Our product [[does]].\n\nWhere we are: [[proof]].\n\nI am writing to you because [[fit]].\n\nWe are raising: [[ask]].\n\nCould we talk for 20 minutes next week? A short deck is attached."
+  },
+  "article": {
+    "title": {
+      "pl": "Europa: wczesne fundusze i aniołowie biznesu",
+      "en": "Europe: early-stage funds and business angels"
+    },
+    "url": {
+      "en": "https://japonics.io/startups/cookbook/european-funds-and-angels",
+      "pl": "https://japonics.io/startupy/cookbook/fundusze-i-aniolowie-w-europie"
+    },
+    "chapter": "programmes",
+    "checkedOn": "2026-12-22",
+    "validUntil": "2027-06-20",
+    "review": null
+  }
+}

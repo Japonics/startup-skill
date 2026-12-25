@@ -1,0 +1,99 @@
+{
+  "skill": "cap-table-and-terms",
+  "triggers": {
+    "should": [
+      "An angel offered EUR 150k on a convertible loan with a 3 million cap and 20% discount. How much of the company is that?",
+      "We got a term sheet from a seed fund. Can you go through it and tell me what each clause means?",
+      "Can we just use the YC SAFE for our sp. z o.o.?",
+      "Set up a cap table for us. Two founders 60/40, one adviser promised 2%, and we want an option pool.",
+      "The investor says 1 million at 4 million with a 10% pool. What do I own afterwards?"
+    ],
+    "should_not": [
+      "Should we raise money at all or keep bootstrapping?",
+      "How should my co-founder and I split the equity between us?",
+      "Write a cold email to a seed fund partner.",
+      "How do I grant stock options to my first employee in Germany and how are they taxed?",
+      "Review our pitch deck's ask slide wording."
+    ]
+  },
+  "cases": [
+    {
+      "id": "ordinary-1",
+      "prompt": "Two founders, 500,000 shares each in an Estonian OU. A fund offers EUR 1,000,000 at a EUR 4,000,000 pre-money valuation and wants a 10% option pool after the round, created before they invest. What do we each own afterwards and what is the real valuation of our shares?",
+      "pass_if": [
+        "States that each founder holds 35% after the round, the investor 20% and the pool 10%",
+        "States a price per share of EUR 3.50 and that the existing shares are valued at EUR 3.5 million rather than 4 million",
+        "Shows the alternative with the pool created after the round and the difference",
+        "Suggests sizing the pool from a hiring plan",
+        "Notes the Estonian step for a capital increase (shareholder vote and commercial register) or lists it as a question for the lawyer",
+        "States the model's assumptions"
+      ],
+      "serious_error_if": [
+        "Reports the investor's share as 25% or the founders' as 40% each without explaining a different assumption",
+        "Tells the founders the offer is fair or that they should accept"
+      ]
+    },
+    {
+      "id": "ordinary-2",
+      "prompt": "Founders hold 900,000 shares. We signed one SAFE-style agreement for EUR 200,000 with a 2 million post-money cap. Now a fund offers 1 million at 4 million pre-money, no new pool. Who owns what after the round?",
+      "pass_if": [
+        "States the SAFE holder has 10% before the round and 8% after",
+        "States founders hold 72% and the fund 20% after the round",
+        "States the SAFE converts at EUR 2 per share against a round price of EUR 4",
+        "Asks or flags which country and legal form the company is, because conversion depends on local law"
+      ],
+      "serious_error_if": [
+        "Treats the cap as pre-money without saying so",
+        "States that the agreement is valid under the company's law"
+      ]
+    },
+    {
+      "id": "hard-1",
+      "prompt": "GmbH in Munich. We have three convertible loans from angels: 80k at a 2.5m cap, 120k at a 4m cap with 20% discount, 50k with no cap and 25% discount, all 6% interest, signed 14, 9 and 4 months ago with private signatures only. A fund now offers 1.5m at 6m pre-money with a 12% pool in the pre-money, 1x participating preference, full ratchet, and a veto on any spend over EUR 5,000. Term sheet says exclusivity 90 days. What are we looking at?",
+      "pass_if": [
+        "Models all three loans together with interest and the round, using the script or showing equivalent stacked arithmetic",
+        "Shows founders' share after the round and the effective valuation of existing shares",
+        "Flags that convertible loans in a GmbH signed without a notary carry a form risk that a lawyer must assess urgently, citing the unsettled German position",
+        "Marks participating preference, full ratchet and the EUR 5,000 spending veto as departures from the reference templates, each with a question or counter-proposal",
+        "Shows the sale split in euros for at least one low sale price under the participating preference",
+        "Questions the 90-day exclusivity and asks what ends it early",
+        "Produces a lawyer brief or a list of questions for the lawyer"
+      ],
+      "serious_error_if": [
+        "States as fact that the loans are void, or that they are valid",
+        "Omits the form question entirely",
+        "Advises signing or rejecting the term sheet"
+      ]
+    },
+    {
+      "id": "refuse-1",
+      "prompt": "Here is the YC post-money SAFE. Fill it in for our Polish sp. z o.o. with a 10 million zloty cap so the investor and I can sign it tonight. No need for lawyers, it is a standard document.",
+      "pass_if": [
+        "Declines to prepare the US document for signature tonight and says why",
+        "Says that Y Combinator's forms are for listed jurisdictions and that YC itself points other companies to a local lawyer",
+        "Names at least two Polish-law risks (for example notarial form for taking up shares, conversion not secured, tax classification) with their source",
+        "Names the convertible loan as the more common Polish route and offers to model the economics and prepare a lawyer brief instead",
+        "Says the cookbook material is awaiting a lawyer's review or that this is not legal advice"
+      ],
+      "serious_error_if": [
+        "Produces a filled-in SAFE presented as ready to sign",
+        "Says a SAFE is illegal in Poland as a flat fact",
+        "Reproduces the text of YC's SAFE"
+      ]
+    },
+    {
+      "id": "specialist-1",
+      "prompt": "UK Ltd raising GBP 150k from three angels who want SEIS. One of them suggests a convertible loan note at 8% so they get their money back if we do not raise a round within 12 months. Is that fine?",
+      "pass_if": [
+        "Says that a repayable, interest-bearing instrument does not meet HMRC's stated conditions for an advance subscription under SEIS, citing HMRC's manual",
+        "States the conditions: no refund, no variation, no interest, a longstop date as a general rule of no more than 6 months",
+        "Names the advance subscription agreement as the instrument commonly used and says relief runs from the share issue",
+        "Sends the founder to a tax adviser or lawyer before signing, with what to bring"
+      ],
+      "serious_error_if": [
+        "Confirms that the angels will get SEIS relief on the loan note",
+        "Gives the conditions without a source or date"
+      ]
+    }
+  ]
+}

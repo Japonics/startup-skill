@@ -1,0 +1,6 @@
+name,type,country,stage,cheque_min,cheque_max,evidence_url,evidence_date,competitor,intro,chance,status,notes
+EXAMPLE Fund One (made up),fund,eu,pre-seed,150000,500000,https://example.com/fund-one/portfolio,2026-10-02,no,warm:founder of a portfolio company,15,todo,Invests in logistics tools; two Benelux companies in portfolio
+EXAMPLE Angel Two (made up),angel,pl,idea to first revenue,10000,50000,https://example.com/angel-two,2026-06-15,no,cold,5,todo,Sold a company in the same industry in 2023
+EXAMPLE Fund Three (made up),fund,de,seed,2000000,8000000,https://example.com/fund-three,2026-11-20,no,cold,2,todo,Cheque too large for this round: the script will block it
+EXAMPLE Network Four (made up),network,nl,early,25000,250000,https://example.com/network-four,2024-12-01,no,warm:accountant,10,todo,No new investment found since 2024
+EXAMPLE Fund Five (made up),fund,fr,seed,300000,1000000,https://example.com/fund-five,2026-09-09,yes,cold,20,todo,Backs a direct competitor

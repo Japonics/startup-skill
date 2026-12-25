@@ -1,0 +1,44 @@
+{
+  "_status": {
+    "reviewed_by": null,
+    "reviewed_on": null
+  },
+  "_note": "Invented companies and numbers. Shows a complete data file, not a recommendation.",
+  "earlier_amendments": false,
+  "term_extended": true,
+  "price_changed": true,
+  "signature": "electronic",
+  "amendment_number": "1",
+  "date": "1 September 2027",
+  "ours": {
+    "short": "Northlamp",
+    "name": "Northlamp OÜ",
+    "register": "Estonian register 000",
+    "address": "Tallinn, Example Street 1",
+    "email": "contracts@northlamp.example",
+    "signatory": "Ada Example, member of the board"
+  },
+  "theirs": {
+    "short": "Bigco",
+    "name": "Bigco GmbH & Co. KG",
+    "register": "HRB 000, Berlin",
+    "address": "Berlin, Musterweg 2",
+    "email": "purchasing@bigco.example",
+    "signatory": "Bo Example, managing director"
+  },
+  "agreement_name": "Subscription agreement",
+  "agreement_date": "1 February 2027",
+  "last_amendment": "none",
+  "effective_date": "1 October 2027",
+  "new_end_date": "30 September 2028",
+  "end_date": "29 February 2028",
+  "new_price": "EUR 14 per user and month",
+  "old_price": "EUR 15 per user and month",
+  "changes": [
+    {
+      "clause": "Order form 2027-001, clause 2, item 1",
+      "old": "60 users",
+      "new": "90 users"
+    }
+  ]
+}

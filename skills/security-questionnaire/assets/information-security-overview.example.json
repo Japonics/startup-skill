@@ -1,0 +1,39 @@
+{
+  "_status": { "reviewed_by": null, "reviewed_on": null },
+  "_note": "Invented company. Shows a complete data file with an honest list of gaps.",
+  "company": { "name": "Northlamp OÜ", "short": "Northlamp", "country": "Estonia" },
+  "product": "Northlamp Scheduling", "what": "it plans shifts for teams of up to 200 people",
+  "date": "20 December 2026", "version": "1.0", "team_size": 5,
+  "data": "names, work email addresses and shifts of the customer's employees",
+  "location": "Frankfurt, Germany, with Example Cloud", "access_people": 2,
+  "restore_date": "14 November 2026", "restore_time": "2 hours 10 minutes",
+  "notice_hours": 48, "certificate": "none", "contact": "security@northlamp.example",
+  "owner": "The CTO", "policy": true, "policy_date": "1 December 2026",
+  "training": true, "training_date": "October 2026", "confidentiality": true,
+  "mfa": "some", "mfa_systems": "email, hosting, repository and database", "mfa_missing": "the support desk", "mfa_date": "31 January 2027",
+  "access_review": true, "access_review_period": "three months", "access_review_date": "1 December 2026",
+  "encryption_rest": true, "encryption_provider": "Example Cloud", "encryption_scope": "the database, files and backups",
+  "separation": "Each record carries the number of the customer, and the database refuses requests from another customer.",
+  "separation_test": true, "separation_test_date": "3 December 2026",
+  "export_format": "CSV", "deletion_days": 30, "backup_expiry_days": 30, "test_data": true,
+  "review_rule": "A second person reviews changes to sign-in, permissions and customer data.",
+  "dependency_alerts": true, "patch_days": 7, "secret_store": true,
+  "devices": true, "device_check_period": "six months", "logs": true, "log_days": 90, "alert_people": 2,
+  "backup_scope": "the database and files", "backup_period": "day", "backup_days": 30, "backup_place": "a separate account in Ireland",
+  "objectives": true, "rto": 8, "rpo": 24, "two_people": true,
+  "incident_lead": "The CTO", "security_contact": true,
+  "suppliers": [
+    { "name": "Example Cloud GmbH", "service": "hosting, database and backups", "data": "all customer data", "country": "Germany, Ireland" },
+    { "name": "Example Mail Ltd", "service": "email to users", "data": "name, email address", "country": "Ireland" }
+  ],
+  "supplier_notice": 30,
+  "ai_in_product": "yes", "ai_functions": "a summary of shift notes", "ai_provider": "Example Model Ltd, Ireland", "ai_data": "the text of the note, without names",
+  "ai_no_training": true, "ai_checked": "2 December 2026", "ai_oversight": "The planner sees the note next to the summary and decides.",
+  "pentest": "planned", "pentest_date": "March 2027", "pentest_company": "Example Test GmbH", "pentest_scope": "the application and its API",
+  "gaps": [
+    { "topic": "Second factor", "today": "not enforced for the support desk", "next": "change of plan", "date": "31 January 2027" },
+    { "topic": "Certificate", "today": "none", "next": "decision after ten paying customers", "date": "June 2027" },
+    { "topic": "Monitoring at night", "today": "automatic alerts only", "next": "accepted for a team of five", "date": "none" }
+  ],
+  "approved_by": "Ada Example, CEO", "approved_on": "20 December 2026"
+}

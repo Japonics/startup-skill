@@ -1,0 +1,130 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="review" content="both">
+<title>Heads of terms for a founder's departure</title>
+</head>
+<body>
+<h1>Heads of terms for a founder's departure</h1>
+<p class="meta">Private. {{company|name, legal form, country}}. Written on {{date|date}}, with {{written_with|both sides present, or one side only: whose position this is}}.</p>
+
+<p><strong>This is not a contract and transfers no shares.</strong> It lists what the founders agree on and what is open, so that a lawyer can draft the documents. Nobody is bound by it, nobody signs it, and nobody transfers shares, resigns, pays or gives up a claim because of it. Those steps happen only in the documents of the lawyer, in the form the law requires.</p>
+
+<aside class="note">Why there is no signature block: in some countries a signed paper about shares is void for lack of form (in Germany and Poland a share transfer needs a notary or notarised signatures), and in others a signed "summary" may bind you to more than you meant. If someone asks for a signature on this page, send the page to the lawyer instead.</aside>
+
+<p>Status words: <strong>agreed</strong>, <strong>open</strong> (who resolves it, by when), <strong>for the lawyer</strong>.</p>
+
+<section class="clause" id="roles">
+<h2>Who leaves, which roles, when</h2>
+<p>Leaving: {{leaver|name}}. Staying: {{stayers|names}}.</p>
+<table>
+<thead><tr><th>Role</th><th>Ends on</th><th>How</th></tr></thead>
+<tbody>
+<tr data-each="roles"><td>{{.role|day-to-day work, board, shareholder, employee}}</td><td>{{.ends|date, or "stays"}}</td><td>{{.how|written resignation, resolution, sale, end of contract}}</td></tr>
+</tbody>
+</table>
+<p class="plain"><strong>Status:</strong> {{status.roles|agreed, open or for the lawyer}}.</p>
+<aside class="note">Each role ends separately. A forgotten one leaves a signature, a vote or a password behind.</aside>
+</section>
+
+<section class="clause" id="shares">
+<h2>Shares</h2>
+<p>Stake today: {{shares.stake|percent}}. Vesting terms: {{shares.vesting|period, cliff, start, or none written}}.</p>
+<p data-if="vesting_applies" data-label="is there a written vesting rule">Earned on the leaving date: {{shares.earned|percent of the company}}. Not earned: {{shares.unearned|percent of the company}}. The agreement treats this as: {{shares.leaver_kind|good, neutral or bad leaver, and the clause}}.</p>
+<p data-if="!vesting_applies">Nothing in writing takes shares back. {{leaver|name}} owns them, and the rest of this section is a proposal.</p>
+<p data-if="buyback" data-label="are shares bought back">Bought back: {{shares.bought|percent}}, by {{shares.buyer|who, or the company if the law allows it}}, at {{shares.price|price or method}}, paid {{shares.payment|at once or in instalments, dates, security}}.</p>
+<p data-if="buyback">Last day for using the right in the agreement: {{shares.deadline|date, or none written}}. Form needed: {{shares.form|notary, notarised signatures, written form}}.</p>
+<p data-if="keeps_shares" data-label="does the leaver keep shares">{{leaver|name}} keeps {{shares.kept|percent}}. Voting on a sale of the company: {{shares.voting|rule}}. If {{leaver|name}} wants to sell: {{shares.first_refusal|the others may buy first, on which terms}}. Joining or being taken along in a sale: {{shares.tag_drag|terms}}.</p>
+<p class="plain"><strong>Status:</strong> {{status.shares|agreed, open or for the lawyer}}.</p>
+<aside class="note">A price far below value for earned shares invites a dispute, and some courts correct it. The tax adviser looks at price and form for both sides before anyone agrees on a number.</aside>
+</section>
+
+<section class="clause" id="money">
+<h2>Money between us</h2>
+<table data-if="has_money" data-label="unpaid pay, expenses or loans between the parties">
+<thead><tr><th>What for</th><th>From</th><th>To</th><th>Amount</th><th>When</th></tr></thead>
+<tbody>
+<tr data-each="money_items"><td>{{.item|unpaid pay, expenses, loan}}</td><td>{{.from|who pays}}</td><td>{{.to|who receives}}</td><td>{{.amount|amount and currency}}</td><td>{{.when|date}}</td></tr>
+</tbody>
+</table>
+<p data-if="!has_money">No open pay, expenses or loans.</p>
+<p class="plain"><strong>Status:</strong> {{status.money|agreed, open or for the lawyer}}.</p>
+</section>
+
+<section class="clause" id="guarantees">
+<h2>Guarantees, leases and loans in the leaver's name</h2>
+<table data-if="has_guarantees" data-label="has the leaver guaranteed or signed anything personally">
+<thead><tr><th>What</th><th>To whom</th><th>What happens</th><th>By</th></tr></thead>
+<tbody>
+<tr data-each="guarantees"><td>{{.item|guarantee, lease, loan, card}}</td><td>{{.party|bank, landlord}}</td><td>{{.action|release or replacement, consent needed}}</td><td>{{.by|date}}</td></tr>
+</tbody>
+</table>
+<p data-if="!has_guarantees">None known. {{leaver|name}} checks this again before the lawyer's documents are signed.</p>
+<p class="plain"><strong>Status:</strong> {{status.guarantees|agreed, open or for the lawyer}}.</p>
+<aside class="note">The bank or landlord has to agree. A promise between the founders alone does not free the person who signed.</aside>
+</section>
+
+<section class="clause" id="rights">
+<h2>Rights, access and property</h2>
+<p>Rights in code, designs and brand: {{rights.state|transferred on which date, or to be transferred in writing by when}}.</p>
+<p>Handover register completed on {{rights.handover|date}}. A second administrator works in every account before access is removed on {{rights.access|date}}.</p>
+<p>Equipment returned and company data deleted from private devices by {{rights.property|date}}, confirmed in writing.</p>
+<p class="plain"><strong>Status:</strong> {{status.rights|agreed, open or for the lawyer}}.</p>
+</section>
+
+<section class="clause" id="after">
+<h2>After leaving</h2>
+<p>Confidential: {{after.secret|what, for how long}}.</p>
+<p>Competition, customers and staff: {{after.competition|what is not allowed, how long, where, paid or not; or nothing}}.</p>
+<p class="plain"><strong>Status:</strong> {{status.after|agreed, open or for the lawyer}}.</p>
+</section>
+
+<section class="clause" id="messages">
+<h2>What we say</h2>
+<p>To the team on {{say.team_date|date}}: "{{say.team|one sentence both can say}}"</p>
+<p>To customers on {{say.customers_date|date}}: "{{say.customers|one sentence, and who looks after them now}}"</p>
+<p>In public and for references: "{{say.public|one sentence}}"</p>
+<p class="plain"><strong>Status:</strong> {{status.messages|agreed, open or for the lawyer}}.</p>
+</section>
+
+<section class="clause" id="disagree">
+<h2>If we disagree later</h2>
+<p>First: {{later.first|mediation, with whom or how the mediator is chosen}}. Then: {{later.then|court or arbitration, where}}.</p>
+<p class="plain"><strong>Status:</strong> {{status.later|agreed, open or for the lawyer}}.</p>
+</section>
+
+<section class="clause" id="filings">
+<h2>Filings</h2>
+<table>
+<thead><tr><th>What</th><th>Where</th><th>Due</th><th>Who files</th></tr></thead>
+<tbody>
+<tr data-each="filings"><td>{{.what|board change, list of shareholders, beneficial owner, tax on the transfer}}</td><td>{{.where|register or office}}</td><td>{{.due|date, checked in the current law}}</td><td>{{.who|name or notary}}</td></tr>
+</tbody>
+</table>
+</section>
+
+<section class="clause" id="open">
+<h2>Open points</h2>
+<table data-if="has_open" data-label="are points still open">
+<thead><tr><th>Point</th><th>What is open</th><th>Who resolves it</th><th>By</th></tr></thead>
+<tbody>
+<tr data-each="open_points"><td>{{.point|section}}</td><td>{{.question|the question in one sentence}}</td><td>{{.who|name}}</td><td>{{.by|date}}</td></tr>
+</tbody>
+</table>
+<p data-if="!has_open">None.</p>
+</section>
+
+<section class="clause" id="questions">
+<h2>Questions for the lawyer and the tax adviser</h2>
+<ol>
+<li>Which form do the share transfer and the settlement need here?</li>
+<li>Which deadlines are already running, under the agreement and under the law?</li>
+<li>Which claims can we give up between us, and which not?</li>
+<li>For what does the leaver stay liable from the time on the board?</li>
+<li>Which tax arises for buyer and seller at this price? (tax adviser)</li>
+<li>{{extra_question|a further question, or: does the company's lawyer act for one of us, and who needs their own?}}</li>
+</ol>
+</section>
+</body>
+</html>

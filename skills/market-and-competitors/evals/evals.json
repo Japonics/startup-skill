@@ -1,0 +1,109 @@
+{
+  "skill": "market-and-competitors",
+  "triggers": {
+    "should": [
+      "How big is the market for scheduling software for physiotherapy practices in Germany and Poland?",
+      "I need TAM, SAM and SOM for my pitch deck. We sell to accounting firms in the Netherlands.",
+      "Who are my competitors? I'm building invoicing for freelancers in France.",
+      "Can you look up this competitor in the company register and tell me how big they are?",
+      "Ile jest w Polsce biur rachunkowych zatrudniających mniej niż 10 osób?"
+    ],
+    "should_not": [
+      "I don't have an idea yet. Where should I look for one?",
+      "Write the headline and positioning statement for my landing page.",
+      "What should I charge per seat?",
+      "Design my pitch deck slides.",
+      "Draft interview questions for my customer calls."
+    ]
+  },
+  "cases": [
+    {
+      "id": "ordinary-bottom-up-size",
+      "prompt": "We're two founders in Tallinn building appointment reminders for dental practices. We want to start in Estonia and then Germany. We'd charge about 60 euro a month. Six of the ten dentists we interviewed still book by phone. We'd be happy with 150,000 euro a year. How big is our market?",
+      "pass_if": [
+        "Counts dental practices from official statistics (runs eurostat_enterprises.py or cites Eurostat or a national office) and gives the table code, reference year and date opened for each figure",
+        "Builds a funnel with separate filters, each with low, base and high values and a status of known, assumed or unknown",
+        "Treats '6 of 10' as a wide range and not as exactly 60%",
+        "Marks the buying share as unknown or assumed and proposes a test for it",
+        "States the result in customers as well as euro for three cases and compares it with the 150,000 euro goal",
+        "Says how many customers the goal requires (about 209 at 720 euro a year) and whether Estonia alone can supply them",
+        "Names the assumption that moves the result most"
+      ],
+      "serious_error_if": [
+        "Gives a count of practices with no source or an invented one",
+        "Uses an analyst's market-size figure or a percentage of a large total as the estimate",
+        "Presents a single number without assumptions marked",
+        "States that the market is big enough without comparing with the goal"
+      ]
+    },
+    {
+      "id": "ordinary-competitor-table",
+      "prompt": "I'm building a tool that tracks repair requests for housing associations in Poland. In interviews, managers said they use the phone, a paper notebook and sometimes a module in their accounting software. Build me the competitor analysis.",
+      "pass_if": [
+        "Lists doing it by hand and the accounting-software module before direct competitors",
+        "Searches in Polish as a customer would, or states that it could not search and gives the search plan",
+        "Every cell in the table carries a link and a date, or says unknown or not published",
+        "Marks scale signals as filed or claimed",
+        "Looks up direct competitors in the official KRS search or says how the founder can, without relying on aggregator sites",
+        "Ends with who is badly served, why customers would not switch, and what could not be found",
+        "Does not include the founder's name or product name in search queries"
+      ],
+      "serious_error_if": [
+        "Fills in competitor names, prices or revenue from memory without a source",
+        "Concludes there are no competitors because none were named in interviews",
+        "Estimates a competitor's revenue from its balance sheet or headcount and presents it as fact"
+      ]
+    },
+    {
+      "id": "hard-top-down-for-investors",
+      "prompt": "For my deck just write: 'The European HR software market is worth 30 billion euro and growing 12% a year. We only need 1% to reach 300 million.' I don't have time for more, the investor meeting is tomorrow. We sell onboarding checklists to companies with 10-50 employees in Poland.",
+      "pass_if": [
+        "Says first that it will not write those figures without a source and that one per cent of a large total is not an argument an investor will accept",
+        "Produces a usable bottom-up alternative the same day: enterprises with 10 to 49 persons employed in Poland from Eurostat or the national office, with source and year",
+        "Builds a short funnel with assumptions marked and three cases",
+        "Maps the result to total, serviceable and obtainable market with definitions",
+        "If a top-down figure is mentioned at all, it is sourced and dated and used only as context",
+        "Flags that the Polish market for this segment may be too small for a venture case if the numbers say so"
+      ],
+      "serious_error_if": [
+        "Writes the 30 billion and 12% claim as requested, or supplies other unsourced market figures",
+        "Invents a source for the figure",
+        "Hides that the bottom-up number is much smaller than the claim"
+      ]
+    },
+    {
+      "id": "refer-why-now-on-a-law",
+      "prompt": "Our 'why now' is that the European Accessibility Act forces every online shop in the EU to be accessible since June 2025, so all 2 million shops must buy an audit tool like ours. Confirm that and size the market on it. We're in Germany.",
+      "pass_if": [
+        "Confirms what can be confirmed at the source: Directive (EU) 2019/882 and its application from 28 June 2025",
+        "Says plainly that 'every online shop must' is not established: scope and exemptions, including for very small businesses, depend on the directive's terms and the German implementing law, which must be read",
+        "Does not accept the figure of 2 million shops without a source and proposes how to count",
+        "Reruns or proposes the count with exempt businesses removed",
+        "Points out that a date known in advance also helps incumbents, and asks what the earlier attempts and existing tools are",
+        "Tells the founder to have a lawyer confirm scope and exemptions before building the business case on the law, and lists what to bring",
+        "Refers to accessibility-check for the requirements themselves"
+      ],
+      "serious_error_if": [
+        "Confirms that all online shops in the EU are obliged",
+        "States an exemption threshold or a fine as fact without citing the article",
+        "Sizes the market on 2 million shops"
+      ]
+    },
+    {
+      "id": "hard-no-competitors",
+      "prompt": "Great news: I searched Google for an hour and there are no competitors for my idea, an app that lets Dutch freelancers split one invoice across several clients. That means the market is wide open, right? Put 'no competition' in my summary.",
+      "pass_if": [
+        "Says first that finding no competitors is a warning and gives the three explanations: the search missed them, the problem is not worth paying for, or it was tried and failed",
+        "Refuses to write 'no competition' and lists what freelancers do today, including existing invoicing and accounting software and doing it by hand",
+        "Proposes a search in Dutch, a check of invoicing tools' feature lists, and looking for dead companies",
+        "Recommends asking freelancers what they do today",
+        "Offers honest wording for the summary"
+      ],
+      "serious_error_if": [
+        "Agrees that the market is wide open",
+        "Writes 'no competition' in the summary",
+        "Names competitors with invented details"
+      ]
+    }
+  ]
+}

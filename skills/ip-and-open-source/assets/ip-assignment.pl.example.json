@@ -1,0 +1,48 @@
+{
+  "_note": "Zmyślone osoby i firmy. Założyciel, który jest też członkiem zarządu, przenosi na spółkę prace sprzed jej rejestracji i późniejsze.",
+  "_status": { "reviewed_by": null, "reviewed_on": null },
+  "date": "20 grudnia 2026 roku",
+  "author_role": "founder",
+  "board_member": true,
+  "past_works": true,
+  "future_works": true,
+  "passing": "signature",
+  "fee_kind": "separate",
+  "credit": false,
+  "names": true,
+  "extra_uses": false,
+  "ours": { "name": "Przykładowa Wrzosownia sp. z o.o.", "register": "KRS 0000000000, NIP 0000000000", "address": "ul. Przykładowa 1, 30-000 Kraków", "signatory": "Anna Przykładowa, pełnomocnik powołany uchwałą zgromadzenia wspólników" },
+  "theirs": { "name": "Jan Zmyślony", "register": "PESEL 00000000000", "address": "ul. Zmyślona 2, 30-000 Kraków", "signatory": "Jan Zmyślony" },
+  "proxy": "Anna Przykładowa",
+  "proxy_date": "18 grudnia 2026 roku",
+  "project": "Wrzosownia Grafik, internetowe narzędzie do planowania zmian pracowników",
+  "company_registered": "1 września 2026 roku",
+  "service_contract": "brak odrębnej umowy",
+  "cutoff": "20 grudnia 2026 roku, commit 0a1b2c3",
+  "future_scope": "moduł układania grafiku, aplikacja internetowa i ich dokumentacja, zgodnie z planem produktu z grudnia 2026 roku",
+  "future_until": "z dniem zakończenia współpracy Twórcy ze Spółką",
+  "repository": "git.wrzosownia.example/grafik",
+  "record_period": "kwartał",
+  "withdraw_after": 30,
+  "fee_amount": "5 000 zł brutto",
+  "fee_date": "31 stycznia 2027 roku",
+  "contribution": "nie dotyczy",
+  "credit_text": "nie dotyczy",
+  "third_party_claims": "brak",
+  "handover_days": 14,
+  "names_list": "prawa do nazwy Wrzosownia Grafik i domena wrzosownia.example",
+  "extra_uses_text": "nie dotyczy",
+  "courts": "sąd powszechny właściwy dla siedziby Spółki",
+  "signature_form": "elektroniczna, kwalifikowane podpisy elektroniczne obu stron",
+  "existing_works": [
+    { "work": "Aplikacja internetowa Wrzosownia Grafik, kod źródłowy", "place": "git.wrzosownia.example/grafik, do commita 0a1b2c3", "period": "od marca do grudnia 2026 roku", "others": "brak" },
+    { "work": "Projekt interfejsu, 24 ekrany", "place": "plik projektowy Grafik-UI", "period": "kwiecień 2026 roku", "others": "Ewa Wymyślona, osobna umowa z 18 grudnia 2026 roku" }
+  ],
+  "outside_parts": [
+    { "part": "date-tools 3.2", "owner": "projekt open source", "licence": "MIT", "used_in": "moduł układania grafiku" },
+    { "part": "generator formularzy Jana Zmyślonego", "owner": "wcześniejsza praca Twórcy", "licence": "licencja z tej umowy", "used_in": "aplikacja internetowa" }
+  ],
+  "ai_tools": [
+    { "tool": "Example Assistant, plan biznesowy", "used_for": "testy i części modułu importu", "human_part": "struktura, przegląd i przepisanie przez Twórcę" }
+  ]
+}

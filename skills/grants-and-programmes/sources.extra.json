@@ -1,0 +1,592 @@
+[
+  {
+    "topic": "State aid and eligibility law",
+    "sources": [
+      {
+        "title": "EUR-Lex: Regulation (EU) 2023/2831 on de minimis aid",
+        "url": "https://eur-lex.europa.eu/eli/reg/2023/2831/oj/eng",
+        "note": "Ceiling and rolling window (Art. 3), single undertaking (Art. 2(2)), excluded sectors (Art. 1), loans and guarantees (Art. 4), cumulation (Art. 5), central register (Art. 6).",
+        "opened": "2026-12-24"
+      },
+      {
+        "title": "EUR-Lex: Recommendation 2003/361/EC, SME definition",
+        "url": "https://eur-lex.europa.eu/eli/reco/2003/361/oj/eng",
+        "note": "Thresholds (Annex Art. 2), partner and linked enterprises and the investor exceptions (Art. 3), two-period rule (Art. 4), annual work units (Art. 5), aggregation (Art. 6). Basis of scripts/sme_status.py.",
+        "opened": "2026-12-24"
+      },
+      {
+        "title": "European Commission: review of the General Block Exemption Regulation",
+        "url": "https://competition-policy.ec.europa.eu/state-aid/gber-review_en",
+        "note": "The new GBER, Regulation (EU) 2026/2814, with its text, a correlation table to the old articles and a note on the transition. Basis of the difficulty, incentive-effect and aid-intensity sections.",
+        "opened": "2026-12-25"
+      },
+      {
+        "title": "EUR-Lex: Regulation (EU) No 651/2014 (the old GBER), consolidated text",
+        "url": "https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX:02014R0651-20230701",
+        "note": "Undertaking in difficulty (Art. 2(18)), incentive effect (Art. 6), start-up aid (Art. 22), R&D aid (Art. 25), innovation aid (Art. 28). Still relevant to schemes in the transition period.",
+        "opened": "2026-12-24"
+      },
+      {
+        "title": "European Commission: SME definition",
+        "url": "https://single-market-economy.ec.europa.eu/smes/sme-fundamentals/sme-definition_en",
+        "note": "User guide and self-assessment tool for SME status.",
+        "opened": "2026-12-25"
+      },
+      {
+        "title": "European Commission: Aid beneficiaries and the de minimis register",
+        "url": "https://competition-policy.ec.europa.eu/state-aid/aid-beneficiaries_en",
+        "note": "The central register, national or the EU's eAidRegister, and what is published in it.",
+        "opened": "2026-12-25"
+      },
+      {
+        "title": "UK legislation: Subsidy Control Act 2022, section 36",
+        "url": "https://www.legislation.gov.uk/ukpga/2022/23/section/36",
+        "note": "Minimal Financial Assistance: how the ceiling and the period are counted, confirmation by the granting body.",
+        "opened": "2026-12-25"
+      }
+    ]
+  },
+  {
+    "topic": "EU-level programmes",
+    "sources": [
+      {
+        "title": "EIC: Accelerator",
+        "url": "https://eic.ec.europa.eu/eic-funding-opportunities/eic-accelerator_en",
+        "note": "Who can apply, grant and investment parts, the steps of selection.",
+        "opened": "2026-12-25"
+      },
+      {
+        "title": "EIC: Accelerator FAQ",
+        "url": "https://eic.ec.europa.eu/eic-frequently-asked-questions/faqs-eic-accelerator_en",
+        "note": "The limit on rejections, who may attend the interview, Seal of Excellence, limits on equity for some associated countries.",
+        "opened": "2026-12-25"
+      },
+      {
+        "title": "EIC: Tips for applicants to the EIC Accelerator",
+        "url": "https://eic.ec.europa.eu/tips-applicants-eic-accelerator_en",
+        "note": "What evaluators look for under each criterion. Basis of the review criteria set.",
+        "opened": "2026-12-25"
+      },
+      {
+        "title": "EIC: Pre-Accelerator",
+        "url": "https://eic.ec.europa.eu/eic-funding-opportunities/eic-pre-accelerator_en",
+        "note": "Purpose, eligible widening countries, technology levels, form of support.",
+        "opened": "2026-12-25"
+      },
+      {
+        "title": "EIC: Pre-Accelerator FAQ",
+        "url": "https://eic.ec.europa.eu/eic-frequently-asked-questions/faqs-eic-pre-accelerator_en",
+        "note": "Single applicant, SME status and its loss, lump sum, civil use, IP ownership, double funding, Fast Track.",
+        "opened": "2026-12-25"
+      },
+      {
+        "title": "EIC: Funding opportunities",
+        "url": "https://eic.ec.europa.eu/eic-funding-opportunities_en",
+        "note": "Overview of the EIC's schemes.",
+        "opened": "2026-12-25"
+      },
+      {
+        "title": "EIC Board: observations on the use of consultants in EIC applications",
+        "url": "https://eic.ec.europa.eu/news/eic-board-observations-use-consultants-eic-applications-2025-02-28_en",
+        "note": "Success is possible without a consultant; what to check before hiring; caution on exclusivity, IP clauses and success fees; free alternatives.",
+        "opened": "2026-12-25"
+      },
+      {
+        "title": "EIC: Do you need help?",
+        "url": "https://eic.ec.europa.eu/do-you-need-help_en",
+        "note": "Free help: National Contact Points, Enterprise Europe Network, Access2EIC.",
+        "opened": "2026-12-25"
+      },
+      {
+        "title": "EIT: Opportunities",
+        "url": "https://www.eit.europa.eu/our-activities/opportunities",
+        "note": "Calls of all EIT communities in one list, each with its own terms.",
+        "opened": "2026-12-25"
+      },
+      {
+        "title": "EIT Jumpstarter",
+        "url": "https://eitjumpstarter.eu/",
+        "note": "Pre-acceleration for people with an idea; eligibility by citizenship of a team member; prizes.",
+        "opened": "2026-12-25"
+      },
+      {
+        "title": "Women TechEU: Active calls",
+        "url": "https://womentecheurope.eu/active-calls/",
+        "note": "The two-step process and the current guidelines.",
+        "opened": "2026-12-25"
+      },
+      {
+        "title": "Women TechEU: Guidelines for applicants, eligibility strand",
+        "url": "https://womentecheurope.eu/wp-content/uploads/2026/09/WomenTechEU_Guidelines_Eligibility-V9.0.pdf",
+        "note": "Definitions of deep tech, woman founder and women-led company, technology levels, the eligibility letter. The file is replaced with each version: start from the active calls page.",
+        "opened": "2026-12-25"
+      },
+      {
+        "title": "NLnet: Apply for a grant",
+        "url": "https://nlnet.nl/propose/",
+        "note": "Open funds, who can apply, licence requirement, disclosure of AI.",
+        "opened": "2026-12-25"
+      },
+      {
+        "title": "NLnet: FAQ",
+        "url": "https://nlnet.nl/commonsfund/faq/",
+        "note": "Milestone payment, memorandum of understanding, European dimension, what companies may keep closed.",
+        "opened": "2026-12-25"
+      },
+      {
+        "title": "NLnet: Policy on generative AI",
+        "url": "https://nlnet.nl/foundation/policies/generativeAI/2.0/",
+        "note": "No generative AI in proposals or in funded results, the accessibility exception, read-only use, disclosure.",
+        "opened": "2026-12-25"
+      },
+      {
+        "title": "Sovereign Tech Agency: Sovereign Tech Fund",
+        "url": "https://www.sovereign.tech/programs/fund",
+        "note": "Scope, selection criteria, service agreement, what is not funded.",
+        "opened": "2026-12-25"
+      },
+      {
+        "title": "GitHub: Secure Open Source Fund",
+        "url": "https://github.com/open-source/github-secure-open-source-fund",
+        "note": "Money and security training for maintainers.",
+        "opened": "2026-12-25"
+      },
+      {
+        "title": "ESA: Business Incubation Centres",
+        "url": "https://commercialisation.esa.int/esa-business-incubation-centres/",
+        "note": "Incubation through local centres for companies using or building space technology.",
+        "opened": "2026-12-25"
+      },
+      {
+        "title": "Erasmus for Young Entrepreneurs",
+        "url": "https://www.erasmus-entrepreneurs.eu/",
+        "note": "A stay with an experienced entrepreneur abroad for new entrepreneurs.",
+        "opened": "2026-12-25"
+      }
+    ]
+  },
+  {
+    "topic": "Germany",
+    "sources": [
+      {
+        "title": "EXIST: Gründungsstipendium, Antragstellung",
+        "url": "https://exist.de/programm/gruendungsstipendium/antragsstellung/",
+        "note": "The university applies, continuous review, what the application must show, company only after funding starts.",
+        "opened": "2026-12-25"
+      },
+      {
+        "title": "BAFA: INVEST, Zuschuss für Wagniskapital",
+        "url": "https://www.bafa.de/DE/Wirtschaft/Beratung_Finanzierung/Invest/invest_node.html",
+        "note": "Order of the two applications, conditions for company and investor.",
+        "opened": "2026-12-25"
+      },
+      {
+        "title": "KfW: ERP-Gründerkredit StartGeld",
+        "url": "https://www.kfw.de/inlandsfoerderung/Unternehmen/Gr%C3%BCnden-Nachfolgen/F%C3%B6rderprodukte/ERP-Gr%C3%BCnderkredit-Startgeld-(067)/",
+        "note": "Loan through a bank before the project starts, risk release for the bank, exclusions.",
+        "opened": "2026-12-25"
+      },
+      {
+        "title": "Bundesagentur für Arbeit: Gründungszuschuss",
+        "url": "https://www.arbeitsagentur.de/arbeitslos-arbeit-finden/arbeitslosengeld/gruendungszuschuss-beantragen",
+        "note": "Two phases, discretionary nature, documents required.",
+        "opened": "2026-12-25"
+      },
+      {
+        "title": "Gründungsstipendium NRW",
+        "url": "https://www.gruendungsstipendium.nrw/",
+        "note": "Stipend with coaching, network jury.",
+        "opened": "2026-12-25"
+      },
+      {
+        "title": "IBB Business Team: GründungsBONUS Plus",
+        "url": "https://www.ibb-business-team.de/gruendungsbonus-plus/",
+        "note": "Grant for very young Berlin companies, ownership condition, excluded sectors, technology not required.",
+        "opened": "2026-12-25"
+      },
+      {
+        "title": "High-Tech Gründerfonds",
+        "url": "https://www.htgf.de/en/",
+        "note": "A venture fund that takes equity.",
+        "opened": "2026-12-25"
+      }
+    ]
+  },
+  {
+    "topic": "France",
+    "sources": [
+      {
+        "title": "Les-aides.fr (chambers of commerce): Bourse French Tech Emergence",
+        "url": "https://les-aides.fr/aide/VCEv3w/bpifrance/bourse-french-tech-emergence.html",
+        "note": "Deep tech condition, company age limit, share of costs, regional Bpifrance office.",
+        "opened": "2026-12-25"
+      },
+      {
+        "title": "Les-aides.fr: Concours d'innovation i-Lab",
+        "url": "https://les-aides.fr/aide/Uk_f/bpifrance/concours-d-innovation-i-lab.html",
+        "note": "The candidate is a natural person, company age rules, eligible costs.",
+        "opened": "2026-12-25"
+      },
+      {
+        "title": "Service Public: jeune entreprise innovante",
+        "url": "https://entreprendre.service-public.gouv.fr/vosdroits/F31188",
+        "note": "Conditions, variants, contributions and taxes reduced.",
+        "opened": "2026-12-25"
+      },
+      {
+        "title": "Service Public: Acre",
+        "url": "https://entreprendre.service-public.gouv.fr/vosdroits/F11677",
+        "note": "Groups entitled, application around registration.",
+        "opened": "2026-12-25"
+      },
+      {
+        "title": "Service Public: Arce",
+        "url": "https://entreprendre.service-public.gouv.fr/vosdroits/F15252",
+        "note": "Remaining benefit as capital in two parts, conditions for the second.",
+        "opened": "2026-12-25"
+      },
+      {
+        "title": "Initiative France",
+        "url": "https://initiative-france.fr/",
+        "note": "Interest-free personal loans through local associations.",
+        "opened": "2026-12-25"
+      },
+      {
+        "title": "Station F: programmes",
+        "url": "https://stationf.co/programs",
+        "note": "Own and partners' programmes on the campus.",
+        "opened": "2026-12-25"
+      }
+    ]
+  },
+  {
+    "topic": "Netherlands",
+    "sources": [
+      {
+        "title": "RVO: WBSO",
+        "url": "https://www.rvo.nl/subsidies-financiering/wbso",
+        "note": "What counts as R&D, future work only, records, yearly parameters.",
+        "opened": "2026-12-25"
+      },
+      {
+        "title": "RVO: Vroegefasefinanciering",
+        "url": "https://www.rvo.nl/subsidies-financiering/vroegefasefinanciering",
+        "note": "A loan with interest, target groups, national and provincial desks, selection by order of receipt.",
+        "opened": "2026-12-25"
+      },
+      {
+        "title": "UNIIQ",
+        "url": "https://uniiq.nl/en/",
+        "note": "Convertible loans in South Holland.",
+        "opened": "2026-12-25"
+      },
+      {
+        "title": "Qredits",
+        "url": "https://qredits.nl/",
+        "note": "Business loans and coaching from a non-profit lender.",
+        "opened": "2026-12-25"
+      },
+      {
+        "title": "YES!Delft",
+        "url": "https://yesdelft.com/",
+        "note": "Validation and accelerator programmes for deep tech, no equity by its own statement.",
+        "opened": "2026-12-25"
+      },
+      {
+        "title": "IND: start-up residence permit",
+        "url": "https://ind.nl/en/residence-permits/work/start-up",
+        "note": "Permit with a facilitator.",
+        "opened": "2026-12-25"
+      }
+    ]
+  },
+  {
+    "topic": "Estonia and the Baltics",
+    "sources": [
+      {
+        "title": "EIS: Development Grant",
+        "url": "https://eis.ee/en/services/development-grant/",
+        "note": "Eligible activities and providers, own share, de minimis, applications in Estonian.",
+        "opened": "2026-12-25"
+      },
+      {
+        "title": "EIS: Start-up Grant",
+        "url": "https://eis.ee/en/services/start-up-grant/",
+        "note": "Rounds, prior consultation, targets.",
+        "opened": "2026-12-25"
+      },
+      {
+        "title": "Startup Estonia",
+        "url": "https://startupestonia.ee/",
+        "note": "Startup visa and ecosystem support; states that it does not fund startups.",
+        "opened": "2026-12-25"
+      },
+      {
+        "title": "Startup Estonia: startup visa",
+        "url": "https://startupestonia.ee/startup-visa/",
+        "note": "What is judged, the self-test.",
+        "opened": "2026-12-25"
+      },
+      {
+        "title": "Tehnopol",
+        "url": "https://tehnopol.ee/en/",
+        "note": "Accelerator tracks, ESA BIC Estonia.",
+        "opened": "2026-12-25"
+      },
+      {
+        "title": "e-Residency of Estonia",
+        "url": "https://www.e-resident.gov.ee/",
+        "note": "What the digital identity gives and does not give.",
+        "opened": "2026-12-25"
+      },
+      {
+        "title": "LIAA: support for ideas and start-ups",
+        "url": "https://liaa.business.gov.lv/en/support-opportunities/ideas-and-start-ups",
+        "note": "Latvia's programmes from Idea Cup to science-intensive start-ups.",
+        "opened": "2026-12-25"
+      },
+      {
+        "title": "Altum, Latvia",
+        "url": "https://www.altum.lv/en/",
+        "note": "State development bank with loans for new businesses.",
+        "opened": "2026-12-25"
+      },
+      {
+        "title": "Startup Lithuania",
+        "url": "https://www.startuplithuania.com/",
+        "note": "National facilitator, news on programmes.",
+        "opened": "2026-12-25"
+      },
+      {
+        "title": "Startup Visa Lithuania",
+        "url": "https://startupvisalithuania.com/",
+        "note": "Free assessment, online interview, fraud warning.",
+        "opened": "2026-12-25"
+      }
+    ]
+  },
+  {
+    "topic": "United Kingdom",
+    "sources": [
+      {
+        "title": "UKRI: Velocity, long-term support for innovative businesses",
+        "url": "https://www.ukri.org/councils/innovate-uk/velocity-long-term-support-for-innovative-businesses/",
+        "note": "The new model of a single application for a package of support in priority sectors.",
+        "opened": "2026-12-25"
+      },
+      {
+        "title": "Innovate UK: Innovation Funding Service",
+        "url": "https://apply-for-innovation-funding.service.gov.uk/competition/search",
+        "note": "Open competitions and who can lead them.",
+        "opened": "2026-12-25"
+      },
+      {
+        "title": "GOV.UK: Seed Enterprise Investment Scheme",
+        "url": "https://www.gov.uk/guidance/venture-capital-schemes-apply-to-use-the-seed-enterprise-investment-scheme",
+        "note": "Limits, effect of earlier de minimis aid, order against EIS, compliance statement.",
+        "opened": "2026-12-25"
+      },
+      {
+        "title": "GOV.UK: Enterprise Investment Scheme",
+        "url": "https://www.gov.uk/guidance/venture-capital-schemes-apply-for-the-enterprise-investment-scheme",
+        "note": "Conditions for the company and the shares.",
+        "opened": "2026-12-25"
+      },
+      {
+        "title": "GOV.UK: tax relief for investors",
+        "url": "https://www.gov.uk/guidance/venture-capital-schemes-tax-relief-for-investors",
+        "note": "What investors claim under each scheme.",
+        "opened": "2026-12-25"
+      },
+      {
+        "title": "GOV.UK: advance assurance",
+        "url": "https://www.gov.uk/guidance/venture-capital-schemes-apply-for-advance-assurance",
+        "note": "What HMRC needs before it gives an opinion.",
+        "opened": "2026-12-25"
+      },
+      {
+        "title": "GOV.UK: Start Up Loan",
+        "url": "https://www.gov.uk/apply-start-up-loan",
+        "note": "A personal loan with mentoring.",
+        "opened": "2026-12-25"
+      },
+      {
+        "title": "GOV.UK: R&D tax relief",
+        "url": "https://www.gov.uk/guidance/corporation-tax-research-and-development-rd-relief",
+        "note": "What counts as R&D for tax.",
+        "opened": "2026-12-25"
+      },
+      {
+        "title": "GOV.UK: Innovator Founder visa",
+        "url": "https://www.gov.uk/innovator-founder-visa",
+        "note": "Endorsement and conditions.",
+        "opened": "2026-12-25"
+      },
+      {
+        "title": "GOV.UK: Global Talent visa",
+        "url": "https://www.gov.uk/global-talent",
+        "note": "Who can apply.",
+        "opened": "2026-12-25"
+      }
+    ]
+  },
+  {
+    "topic": "Poland",
+    "sources": [
+      {
+        "title": "NCBR: INNOSTART",
+        "url": "https://www.gov.pl/web/innostart",
+        "note": "Innovation Coach recommendation required, formal and scored criteria, own share, de minimis.",
+        "opened": "2026-12-25"
+      },
+      {
+        "title": "Innovation Coach",
+        "url": "https://www.innovationcoach.pl/",
+        "note": "Free advice for a first research project.",
+        "opened": "2026-12-25"
+      },
+      {
+        "title": "Zielona Linia: Dotacja na otwarcie działalności gospodarczej z urzędu pracy",
+        "url": "https://zielonalinia.gov.pl/dotacja-na-otwarcie-dzialalnosci-gospodarczej-z-urzedu-pracy/",
+        "note": "Who can receive the grant, how the ceiling is set, obligations, legal basis.",
+        "opened": "2026-12-25"
+      },
+      {
+        "title": "Zielona Linia: Pożyczka na podjęcie działalności gospodarczej",
+        "url": "https://zielonalinia.gov.pl/pozyczka-na-podjecie-dzialalnosci-gospodarczej-46371/",
+        "note": "Who can receive the loan, application, intermediaries, advice.",
+        "opened": "2026-12-25"
+      },
+      {
+        "title": "BGK: Pierwszy biznes, Wsparcie w starcie",
+        "url": "https://www.bgk.pl/programy-i-fundusze/programy/program-pierwszy-biznes-wsparcie-w-starcie/",
+        "note": "The older programme no longer takes applications; the page points to loans for self-employment.",
+        "opened": "2026-12-25"
+      },
+      {
+        "title": "Platforma startowa Start in...",
+        "url": "https://startin.pl/",
+        "note": "Incubation services in Podkarpackie and Świętokrzyskie.",
+        "opened": "2026-12-25"
+      },
+      {
+        "title": "PARP: call announcement for the SMART path",
+        "url": "https://www.parp.gov.pl/storage/grants/documents/1432/20261217_N11_OGLOSZENIE_NABORU.pdf",
+        "note": "Structure of one call: a mandatory module on implementing R&D results, optional modules, eligible costs. Each call differs: read the current announcement.",
+        "opened": "2026-12-24"
+      },
+      {
+        "title": "PARP: selection rules, Start-up Platforms, component IIa",
+        "url": "https://www.parp.gov.pl/storage/grants/documents/772/Regulamin-Wyboru-Projektow-IIa-VII-nabor.pdf",
+        "note": "Recommendation from a platform, scored criteria with minimums, protest.",
+        "opened": "2026-12-24"
+      },
+      {
+        "title": "PARP: call announcement, Start-ups Are Us IT/ICT",
+        "url": "https://www.parp.gov.pl/storage/grants/documents/1490/Ogloszenie-o-naborze-IT_ICT.pdf",
+        "note": "Support in services and not in cash, limited places, early closing.",
+        "opened": "2026-12-24"
+      },
+      {
+        "title": "University of Warsaw Incubator",
+        "url": "https://inkubator.uw.edu.pl/",
+        "note": "Free offer for students, doctoral students and staff.",
+        "opened": "2026-12-25"
+      },
+      {
+        "title": "Rawa.Ink, Katowice",
+        "url": "https://rawaink.katowice.eu/",
+        "note": "City incubator: desks, fab lab, training.",
+        "opened": "2026-12-25"
+      },
+      {
+        "title": "Kopalnia Start-upów (City of Katowice)",
+        "url": "https://kopalniastartupow.katowice.eu/",
+        "note": "Contest, bootcamp, judging criteria.",
+        "opened": "2026-12-25"
+      }
+    ]
+  },
+  {
+    "topic": "Rest of Europe",
+    "sources": [
+      {
+        "title": "ENISA, Spain",
+        "url": "https://www.enisa.es/",
+        "note": "Loans and startup certification.",
+        "opened": "2026-12-25"
+      },
+      {
+        "title": "Invitalia: Smart&Start Italia",
+        "url": "https://www.invitalia.it/incentivi-e-strumenti/smartstart-italia",
+        "note": "Interest-free loan for innovative startups, order of arrival.",
+        "opened": "2026-12-25"
+      },
+      {
+        "title": "Enterprise Ireland: Pre-Seed Start Fund",
+        "url": "https://www.enterprise-ireland.com/en/supports/pre-seed-start-fund",
+        "note": "Early investment with mentoring.",
+        "opened": "2026-12-25"
+      },
+      {
+        "title": "Local Enterprise Offices, Ireland",
+        "url": "https://www.localenterprise.ie/",
+        "note": "Feasibility and priming grants.",
+        "opened": "2026-12-25"
+      },
+      {
+        "title": "Vinnova: Innovative Startups",
+        "url": "https://www.vinnova.se/en/calls-for-proposals/innovative-startups/",
+        "note": "Periodic calls for young limited companies.",
+        "opened": "2026-12-25"
+      },
+      {
+        "title": "Innovation Fund Denmark: Innofounder",
+        "url": "https://danmarksinnovationsfond.dk/en/programmes/innofounder/",
+        "note": "Conditions, criteria, pitch.",
+        "opened": "2026-12-25"
+      },
+      {
+        "title": "aws Preseed, Innovative Solutions, Austria",
+        "url": "https://www.aws.at/en/aws-preseed-innovative-solutions/",
+        "note": "Social or ecological impact, outside deep tech, tranches after milestones.",
+        "opened": "2026-12-25"
+      },
+      {
+        "title": "Technologická inkubace, Czechia",
+        "url": "https://technologickainkubace.org/",
+        "note": "Thematic hubs run by CzechInvest.",
+        "opened": "2026-12-25"
+      },
+      {
+        "title": "VLAIO: innovatieve starterssteun, Flanders",
+        "url": "https://www.vlaio.be/nl/subsidies-financiering/innovatieve-starterssteun",
+        "note": "Entry through partners, jury pitch.",
+        "opened": "2026-12-25"
+      },
+      {
+        "title": "Innosuisse: Initial Coaching",
+        "url": "https://www.innosuisse.admin.ch/en/initial-coaching-for-start-up",
+        "note": "Coaching voucher for science-based start-ups.",
+        "opened": "2026-12-25"
+      }
+    ]
+  },
+  {
+    "topic": "Method",
+    "sources": [
+      {
+        "title": "Y Combinator: How to apply successfully",
+        "url": "https://www.ycombinator.com/howtoapply",
+        "note": "Lead with the key point, describe the product plainly, one concrete achievement per founder, name your own weaknesses.",
+        "opened": "2026-12-24"
+      },
+      {
+        "title": "Paul Graham: Default Alive or Default Dead?",
+        "url": "https://www.paulgraham.com/aord.html",
+        "note": "The survival question asked before any funding plan.",
+        "opened": "2026-12-24"
+      }
+    ]
+  }
+]

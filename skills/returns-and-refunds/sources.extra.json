@@ -1,0 +1,425 @@
+[
+  {
+    "topic": "EU law: withdrawal and refunds",
+    "sources": [
+      {
+        "title": "Directive 2011/83/EU on consumer rights, consolidated 27 September 2026",
+        "url": "https://eur-lex.europa.eu/eli/dir/2011/83/2026-09-27",
+        "note": "Arts 2, 3, 6, 6a, 9 to 16, 18 and Annex I: periods, function, refund, exceptions, model form.",
+        "opened": "2026-12-25"
+      },
+      {
+        "title": "Directive (EU) 2023/2673: online withdrawal function",
+        "url": "https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:32023L2673",
+        "note": "New Art. 11a, recital 37 on scope, application from 19 June 2026.",
+        "opened": "2026-12-25"
+      },
+      {
+        "title": "Commission guidance on Directive 2011/83/EU (2021/C 525/01)",
+        "url": "https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:52021XC1229(04)",
+        "note": "Weekend rule, digital content against digital service, refund method, vouchers, partial withdrawal, mixed contracts. Older than Art. 11a.",
+        "opened": "2026-12-25"
+      },
+      {
+        "title": "Regulation (EEC, Euratom) No 1182/71 on periods, dates and time limits",
+        "url": "https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:31971R1182",
+        "note": "Art. 3: how days and months are counted and when the last day moves.",
+        "opened": "2026-12-25"
+      },
+      {
+        "title": "Court of Justice, C-565/22 Sofatutor",
+        "url": "https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:62022CJ0565",
+        "note": "One withdrawal right for a trial that turns into a paid plan, if the price was made clear.",
+        "opened": "2026-12-25"
+      },
+      {
+        "title": "Court of Justice, C-641/19 PE Digital",
+        "url": "https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:62019CJ0641",
+        "note": "Pro rata by time on the total price; separate price for a part; a generated report is not digital content.",
+        "opened": "2026-12-25"
+      },
+      {
+        "title": "Court of Justice, C-400/22 Conny",
+        "url": "https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:62022CJ0400",
+        "note": "The order button must state the duty to pay even when payment depends on a later condition.",
+        "opened": "2026-12-25"
+      },
+      {
+        "title": "Directive 2005/29/EC on unfair commercial practices, consolidated",
+        "url": "https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02005L0029-20220528",
+        "note": "Annex I point 10: legal rights presented as a special feature.",
+        "opened": "2026-12-25"
+      },
+      {
+        "title": "Your Europe: guarantees and returns for consumers",
+        "url": "https://europa.eu/youreurope/citizens/consumers/shopping/returns/index_en.htm",
+        "note": "Plain explanation to link for customers.",
+        "opened": "2026-12-25"
+      },
+      {
+        "title": "Your Europe: distance selling for businesses",
+        "url": "https://europa.eu/youreurope/business/selling-in-eu/selling-goods-services/ecommerce-distance-selling/index_en.htm",
+        "note": "Overview of a seller's duties.",
+        "opened": "2026-12-25"
+      }
+    ]
+  },
+  {
+    "topic": "EU law: faults, disputes, payment and VAT",
+    "sources": [
+      {
+        "title": "Directive (EU) 2019/770 on digital content and digital services",
+        "url": "https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:32019L0770",
+        "note": "Arts 11 to 19 and 22: liability, remedies, refund, changes.",
+        "opened": "2026-12-25"
+      },
+      {
+        "title": "Directive (EU) 2019/771 on the sale of goods",
+        "url": "https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:32019L0771",
+        "note": "Arts 10 to 16: guarantee, presumption, repair, replacement, end of the contract.",
+        "opened": "2026-12-25"
+      },
+      {
+        "title": "Directive (EU) 2024/1799 on repair",
+        "url": "https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:32024L1799",
+        "note": "Art. 16: one 12-month extension after repair, application from 31 July 2026.",
+        "opened": "2026-12-25"
+      },
+      {
+        "title": "Implementing Regulation (EU) 2025/1960: harmonised notice and label",
+        "url": "https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:32025R1960",
+        "note": "Design of the notice on the legal guarantee, from 27 September 2026.",
+        "opened": "2026-12-25"
+      },
+      {
+        "title": "Directive 2013/11/EU on alternative dispute resolution",
+        "url": "https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:32013L0011",
+        "note": "Art. 13: what traders tell consumers about dispute bodies.",
+        "opened": "2026-12-25"
+      },
+      {
+        "title": "Directive (EU) 2025/2647 changing the dispute resolution rules",
+        "url": "https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:32025L2647",
+        "note": "New Art. 13, application from 20 September 2028.",
+        "opened": "2026-12-25"
+      },
+      {
+        "title": "Regulation (EU) 2024/3228: end of the ODR platform",
+        "url": "https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:32024R3228",
+        "note": "Repeal from 20 July 2025.",
+        "opened": "2026-12-25"
+      },
+      {
+        "title": "European Commission: Consumer Redress in the EU",
+        "url": "https://consumer-redress.ec.europa.eu/index_en",
+        "note": "Information tool and list of dispute bodies.",
+        "opened": "2026-12-25"
+      },
+      {
+        "title": "Directive (EU) 2015/2366 on payment services",
+        "url": "https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:32015L2366",
+        "note": "Arts 76 and 77: refund of direct debits within eight weeks.",
+        "opened": "2026-12-25"
+      },
+      {
+        "title": "Directive 2006/112/EC on VAT",
+        "url": "https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:32006L0112",
+        "note": "Art. 90: taxable amount after cancellation or price reduction.",
+        "opened": "2026-12-25"
+      },
+      {
+        "title": "European Commission: Declare and pay in the One Stop Shop",
+        "url": "https://vat-one-stop-shop.ec.europa.eu/one-stop-shop/declare-and-pay-oss_en",
+        "note": "How corrections of earlier periods are declared.",
+        "opened": "2026-12-25"
+      }
+    ]
+  },
+  {
+    "topic": "Poland",
+    "sources": [
+      {
+        "title": "Ustawa o prawach konsumenta, Dz.U. 2026 poz. 1244",
+        "url": "https://api.sejm.gov.pl/eli/acts/DU/2026/1244/text.pdf",
+        "note": "Arts 7a, 7aa, 27 to 38, 43a to 43q, annex 2.",
+        "opened": "2026-12-25"
+      },
+      {
+        "title": "Kodeks cywilny, Dz.U. 2026 poz. 795",
+        "url": "https://api.sejm.gov.pl/eli/acts/DU/2026/795/text.pdf",
+        "note": "Art. 115 on the last day of a period.",
+        "opened": "2026-12-25"
+      },
+      {
+        "title": "Amending act, Dz.U. 2026 poz. 1353",
+        "url": "https://api.sejm.gov.pl/eli/acts/DU/2026/1353/text/O/D20261353.pdf",
+        "note": "Checked for a withdrawal function: it has none.",
+        "opened": "2026-12-25"
+      }
+    ]
+  },
+  {
+    "topic": "Germany",
+    "sources": [
+      {
+        "title": "BGB § 312k: cancellation button",
+        "url": "https://www.gesetze-im-internet.de/bgb/__312k.html",
+        "note": "Two steps, labels, consequence of a missing button.",
+        "opened": "2026-12-25"
+      },
+      {
+        "title": "BGB § 356a: electronic withdrawal function",
+        "url": "https://www.gesetze-im-internet.de/bgb/__356a.html",
+        "note": "Labels and receipt.",
+        "opened": "2026-12-25"
+      },
+      {
+        "title": "BGB § 356: withdrawal in distance contracts",
+        "url": "https://www.gesetze-im-internet.de/bgb/__356.html",
+        "note": "Start and end of the period, services, digital content.",
+        "opened": "2026-12-25"
+      },
+      {
+        "title": "BGB § 357: consequences of withdrawal",
+        "url": "https://www.gesetze-im-internet.de/bgb/__357.html",
+        "note": "Refund, delivery cost, hold, return cost.",
+        "opened": "2026-12-25"
+      },
+      {
+        "title": "BGB § 357a: compensation for value",
+        "url": "https://www.gesetze-im-internet.de/bgb/__357a.html",
+        "note": "Goods, services, digital content.",
+        "opened": "2026-12-25"
+      },
+      {
+        "title": "BGB § 309: prohibited clauses",
+        "url": "https://www.gesetze-im-internet.de/bgb/__309.html",
+        "note": "Nr. 9 on term and renewal.",
+        "opened": "2026-12-25"
+      },
+      {
+        "title": "BGB § 327i: remedies for digital products",
+        "url": "https://www.gesetze-im-internet.de/bgb/__327i.html",
+        "note": "Repair, end of contract, reduction, damages.",
+        "opened": "2026-12-25"
+      },
+      {
+        "title": "BGB § 475: consumer sales",
+        "url": "https://www.gesetze-im-internet.de/bgb/__475.html",
+        "note": "Information on the choice and extension after repair.",
+        "opened": "2026-12-25"
+      },
+      {
+        "title": "BGB § 477: burden of proof",
+        "url": "https://www.gesetze-im-internet.de/bgb/__477.html",
+        "note": "Presumption of one year.",
+        "opened": "2026-12-25"
+      },
+      {
+        "title": "VSBG § 36: general information duty",
+        "url": "https://www.gesetze-im-internet.de/vsbg/__36.html",
+        "note": "Statement on arbitration and the size exemption.",
+        "opened": "2026-12-25"
+      },
+      {
+        "title": "VSBG § 37: information after a dispute",
+        "url": "https://www.gesetze-im-internet.de/vsbg/__37.html",
+        "note": "Naming the body in text form.",
+        "opened": "2026-12-25"
+      }
+    ]
+  },
+  {
+    "topic": "France",
+    "sources": [
+      {
+        "title": "Ordonnance n° 2026-2 du 5 janvier 2026, copy of the official journal",
+        "url": "https://www.dalloz-actualite.fr/document/ord-n-2026-2-5-janv-2026-jo-6-janv",
+        "note": "Art. 3 (L. 221-21) and art. 26 (start date). Legifrance could not be opened.",
+        "opened": "2026-12-25"
+      },
+      {
+        "title": "Service-Public: droit de rétractation",
+        "url": "https://www.service-public.gouv.fr/particuliers/vosdroits/F10485",
+        "note": "Period, weekend rule, refund, surcharges for delay.",
+        "opened": "2026-12-25"
+      },
+      {
+        "title": "Service-Public: tacit renewal and online cancellation",
+        "url": "https://www.service-public.gouv.fr/particuliers/vosdroits/F33991",
+        "note": "Reminder window and consequences.",
+        "opened": "2026-12-25"
+      },
+      {
+        "title": "Service-Public: garantie légale de conformité",
+        "url": "https://www.service-public.gouv.fr/particuliers/vosdroits/F11094",
+        "note": "Guarantee for goods and digital services, repair in 30 days.",
+        "opened": "2026-12-25"
+      },
+      {
+        "title": "Entreprendre.Service-Public: médiation de la consommation",
+        "url": "https://entreprendre.service-public.gouv.fr/vosdroits/F33338",
+        "note": "Duty to join a mediator and what to publish.",
+        "opened": "2026-12-25"
+      }
+    ]
+  },
+  {
+    "topic": "Netherlands and Estonia",
+    "sources": [
+      {
+        "title": "Burgerlijk Wetboek Boek 6, official repository, version of 9 December 2026",
+        "url": "https://repository.officiele-overheidspublicaties.nl/bwb/BWBR0005289/2026-12-09_0/xml/BWBR0005289_2026-12-09_0.xml",
+        "note": "Arts 6:230o to 6:230s and 6:236.",
+        "opened": "2026-12-25"
+      },
+      {
+        "title": "Ondernemersplein: bedenktijd bij verkoop",
+        "url": "https://ondernemersplein.overheid.nl/wetten-en-regels/bedenktijd-bij-verkoop/",
+        "note": "Plain explanation for businesses, with the withdrawal button.",
+        "opened": "2026-12-25"
+      },
+      {
+        "title": "Ondernemersplein: abonnement stilzwijgend verlengen",
+        "url": "https://ondernemersplein.overheid.nl/wetten-en-regels/abonnement-stilzwijgend-verlengen/",
+        "note": "Renewal rules and the business exception.",
+        "opened": "2026-12-25"
+      },
+      {
+        "title": "Võlaõigusseadus, English text",
+        "url": "https://www.riigiteataja.ee/public-api/api/v1/en/akt/525112025001/blob-html",
+        "note": "Withdrawal, guarantee for goods and digital services.",
+        "opened": "2026-12-25"
+      },
+      {
+        "title": "Act amending the Law of Obligations Act, RT I, 27.05.2026, 2",
+        "url": "https://www.riigiteataja.ee/public-api/api/v1/akt/127052026002/blob-html",
+        "note": "Withdrawal function, labels, start on 1 September 2026.",
+        "opened": "2026-12-25"
+      },
+      {
+        "title": "Tarbijakaitseseadus, English text",
+        "url": "https://www.riigiteataja.ee/public-api/api/v1/en/akt/526072023003/blob-html",
+        "note": "§ 24: complaint answer within 15 days.",
+        "opened": "2026-12-25"
+      },
+      {
+        "title": "TTJA: Consumer Disputes Committee",
+        "url": "https://ttja.ee/en/consumer-disputes-committee",
+        "note": "Who can use it.",
+        "opened": "2026-12-25"
+      }
+    ]
+  },
+  {
+    "topic": "United Kingdom",
+    "sources": [
+      {
+        "title": "Consumer Contracts Regulations 2013, Part 3",
+        "url": "https://www.legislation.gov.uk/uksi/2013/3134/part/3",
+        "note": "Right to cancel, refund, services, digital content.",
+        "opened": "2026-12-25"
+      },
+      {
+        "title": "Digital Markets, Competition and Consumers Act 2024, Part 4 Chapter 2",
+        "url": "https://www.legislation.gov.uk/ukpga/2024/13/part/4/chapter/2",
+        "note": "Subscription contracts, cooling-off, reminders, exit.",
+        "opened": "2026-12-25"
+      },
+      {
+        "title": "SI 2026/1275 on subscription contracts",
+        "url": "https://www.legislation.gov.uk/uksi/2026/1275/made",
+        "note": "In force on 1 January 2027, refunds and payment rules.",
+        "opened": "2026-12-25"
+      },
+      {
+        "title": "Consumer Rights Act 2015",
+        "url": "https://www.legislation.gov.uk/ukpga/2015/15",
+        "note": "Remedies for goods, digital content and services.",
+        "opened": "2026-12-25"
+      },
+      {
+        "title": "GOV.UK: accepting returns and giving refunds",
+        "url": "https://www.gov.uk/accepting-returns-and-giving-refunds",
+        "note": "Guidance for sellers.",
+        "opened": "2026-12-25"
+      }
+    ]
+  },
+  {
+    "topic": "App stores",
+    "sources": [
+      {
+        "title": "Apple: request a refund for apps or content",
+        "url": "https://support.apple.com/en-us/118223",
+        "note": "Customers ask Apple; note on purchases not billed through Apple. Changes: read it again.",
+        "opened": "2026-12-25"
+      },
+      {
+        "title": "Google Play: refund policies",
+        "url": "https://support.google.com/googleplay/answer/2479637?hl=en",
+        "note": "Google and developers can both refund. Changes: read it again.",
+        "opened": "2026-12-25"
+      }
+    ]
+  },
+  {
+    "topic": "Online withdrawal function: national state",
+    "sources": [
+      {
+        "title": "RCL: draft act changing the Consumer Rights Act (UC169)",
+        "url": "https://legislacja.rcl.gov.pl/projekt/12414453",
+        "note": "Stages reached: agreement, consultation, opinions. Not in the Sejm on 25 December 2026.",
+        "opened": "2026-12-25"
+      },
+      {
+        "title": "Government work list: UC169",
+        "url": "https://www.gov.pl/web/premier/projekt-ustawy-o-zmianie-ustawy-o-prawach-konsumenta-oraz-ustawy-o-konsumenckiej-pozyczce-lombardowej",
+        "note": "Applicant, scope (all distance contracts), planned adoption in the first quarter of 2027.",
+        "opened": "2026-12-25"
+      },
+      {
+        "title": "Text of the draft act",
+        "url": "https://legislacja.rcl.gov.pl/docs//2/12414453/13225561/13225562/dokument796521.docm",
+        "note": "Draft Art. 30a and 30b, labels, start 30 days after publication. A draft, not law.",
+        "opened": "2026-12-25"
+      },
+      {
+        "title": "Government work list: UC82, withdrawn",
+        "url": "https://www.gov.pl/web/premier/projekt-ustawy-o-kredycie-konsumenckim-oraz-o-zmianie-ustawy-o-prawach-konsumenta",
+        "note": "The earlier draft, taken off the list.",
+        "opened": "2026-12-25"
+      },
+      {
+        "title": "Court of Justice, C-91/92, Faccini Dori",
+        "url": "https://publications.europa.eu/resource/celex/61992CJ0091",
+        "note": "Paras 20 to 30: effect of a directive that was not carried out between private parties.",
+        "opened": "2026-12-25"
+      },
+      {
+        "title": "Directive (EU) 2023/2673, language versions",
+        "url": "https://publications.europa.eu/resource/celex/32023L2673",
+        "note": "Labels in English, Polish, French and Dutch; recital 37.",
+        "opened": "2026-12-25"
+      },
+      {
+        "title": "Staatsblad 2026, 153",
+        "url": "https://zoek.officielebekendmakingen.nl/stb-2026-153.html",
+        "note": "Dutch act: art. 6:230oa BW, in force 25 June 2026.",
+        "opened": "2026-12-25"
+      },
+      {
+        "title": "Service-Public: fonction de rétractation en ligne",
+        "url": "https://www.service-public.gouv.fr/particuliers/actualites/A18754",
+        "note": "French label for online financial contracts, from 19 June 2026.",
+        "opened": "2026-12-25"
+      },
+      {
+        "title": "Village de la Justice: fonction de rétractation en ligne",
+        "url": "https://www.village-justice.com/articles/fonction-retractation-ligne-entre-vigueur-juin-2026-que-change-ordonnance-2026,57910.html",
+        "note": "Secondary source for L. 221-21, D. 221-5 and L. 242-13; Legifrance could not be opened.",
+        "opened": "2026-12-25"
+      }
+    ]
+  }
+]

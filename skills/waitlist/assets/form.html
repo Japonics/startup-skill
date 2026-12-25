@@ -1,0 +1,120 @@
+<!--
+  Waitlist form and the three small pages around it. No JavaScript needed.
+  The class names match the landing-page starter's stylesheet; without it the
+  form still works unstyled. Replace every [[placeholder]] and every word in CAPITALS.
+
+  Consent texts: take them from assets/texts.md, in the page's language, and
+  record their version (the value of consent_version below) with every sign-up.
+  Changing a word of the consent text means a new version.
+-->
+
+<!-- 1. THE FORM: paste into the page -->
+<form class="waitlist" method="post" action="[[/waitlist/subscribe]]" novalidate>
+  <div class="field">
+    <label for="wl-email">[[Your email address]]</label>
+    <input id="wl-email" name="email" type="email" required
+           autocomplete="email" inputmode="email" spellcheck="false"
+           aria-describedby="wl-what">
+  </div>
+
+  <!-- One open question about the past. Optional to answer: say so. -->
+  <div class="field">
+    <label for="wl-answer">[[How do you handle this today?]] <span class="hint">[[(optional)]]</span></label>
+    <textarea id="wl-answer" name="answer" rows="3" maxlength="1000"></textarea>
+  </div>
+
+  <!-- Consent 1: needed to join. Not pre-ticked. Says exactly what will arrive. -->
+  <div class="field check">
+    <input id="wl-consent" name="consent_waitlist" type="checkbox" value="on" required>
+    <label for="wl-consent">[[I want COMPANY to email me when PRODUCT opens, and once to ask how I handle this today.]]</label>
+  </div>
+
+  <!-- Consent 2: separate and optional. Delete the block if there is no newsletter. -->
+  <div class="field check">
+    <input id="wl-news" name="consent_newsletter" type="checkbox" value="on">
+    <label for="wl-news">[[I also want the COMPANY newsletter: about one email a month on TOPIC. Optional.]]</label>
+  </div>
+
+  <!-- Bot trap. Hidden from people and assistive technology; a filled field means a bot. -->
+  <div class="trap" aria-hidden="true">
+    <label for="wl-website">Leave this field empty</label>
+    <input id="wl-website" name="website" type="text" tabindex="-1" autocomplete="off">
+  </div>
+
+  <!-- Filled in by the server when it renders the page: the campaign parameters of the
+       page address and the path. No cookie and no script. Leave empty on a static page;
+       the handler then reads the Referer header only. -->
+  <input type="hidden" name="utm_source" value="">
+  <input type="hidden" name="utm_medium" value="">
+  <input type="hidden" name="utm_campaign" value="">
+  <input type="hidden" name="landing_path" value="">
+  <input type="hidden" name="locale" value="[[en]]">
+
+  <p id="wl-what" class="hint">
+    [[We send one email with a link to confirm. Without your confirmation we send nothing
+    else and delete your details after 7 days. Your data is handled by FULL COMPANY NAME;
+    you can leave at any time with the link in every email. Details:]]
+    <a href="[[/privacy#waitlist]]">[[privacy policy]]</a>.
+  </p>
+
+  <p class="actions"><button class="button" type="submit">[[Join the waitlist]]</button></p>
+</form>
+
+<!-- Server-side error, shown above the form with the field kept filled:
+<p class="error" role="alert">[[Please enter a valid email address.]]</p>
+<p class="error" role="alert">[[Please tick the box so we may email you.]]</p>
+<p class="error" role="alert">[[Too many attempts. Please try again in an hour.]]</p>
+-->
+
+
+<!-- 2. AFTER THE FORM: the same page for every valid sign-up, whether or not the
+     address was already on the list -->
+<main id="main" class="prose">
+  <h1>[[Check your inbox]]</h1>
+  <p>[[If this address is not on the list yet, we have sent an email with a link to
+  confirm it. It can take a few minutes. Look in the spam folder too.]]</p>
+  <p>[[Nothing else happens until you confirm. Unconfirmed sign-ups are deleted after 7 days.]]</p>
+</main>
+
+
+<!-- 3. THE CONFIRMATION PAGE: what the link in the email opens (GET).
+     Opening it changes nothing. The button sends the POST that confirms. This keeps
+     mail scanners, which open links, from confirming for anyone. -->
+<main id="main" class="prose">
+  <h1>[[Confirm your place on the list]]</h1>
+  <p>[[Press the button to confirm that this address is yours and that you want to hear
+  from us when PRODUCT opens.]]</p>
+  <form method="post" action="[[/waitlist/confirm]]">
+    <input type="hidden" name="t" value="[[token from the link]]">
+    <p class="actions"><button class="button" type="submit">[[Yes, confirm]]</button></p>
+  </form>
+  <p class="hint">[[Not you? Close this page. We will delete the sign-up after 7 days.]]</p>
+</main>
+
+<!-- After the POST -->
+<main id="main" class="prose">
+  <h1>[[You are on the list]]</h1>
+  <p>[[Thank you. FIRST NAME will write to you personally in the next few days.]]</p>
+</main>
+
+<!-- If the link is invalid or expired -->
+<main id="main" class="prose">
+  <h1>[[This link no longer works]]</h1>
+  <p>[[Links are valid for 7 days and only the newest one counts.]] <a href="[[/#start]]">[[Sign up again]]</a>.</p>
+</main>
+
+
+<!-- 4. THE UNSUBSCRIBE PAGE: what the link in every email opens (GET). The buttons
+     POST. The one-click header of mailing tools POSTs to the same address directly. -->
+<main id="main" class="prose">
+  <h1>[[Leave the list]]</h1>
+  <form method="post" action="[[/waitlist/unsubscribe]]">
+    <input type="hidden" name="t" value="[[token from the link]]">
+    <p class="actions">
+      <button class="button" type="submit" name="purpose" value="all">[[Remove me from everything]]</button>
+    </p>
+    <p><button type="submit" name="purpose" value="newsletter">[[Only stop the newsletter]]</button></p>
+  </form>
+  <p class="hint">[[It takes effect at once. We keep a record that you agreed and when you
+  left, for 3 years, so that we can show we wrote to you with your consent.]]</p>
+</main>

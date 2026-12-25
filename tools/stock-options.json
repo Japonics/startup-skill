@@ -1,0 +1,189 @@
+{
+  "id": "stock-options",
+  "type": "decision",
+  "title": {
+    "pl": "Który model pasuje do Twojej firmy",
+    "en": "Which model fits your company"
+  },
+  "questions": [
+    {
+      "id": "goal",
+      "text": {
+        "pl": "Co ma dostać ta osoba?",
+        "en": "What should this person get?"
+      },
+      "answers": [
+        {
+          "text": {
+            "pl": "Prawdziwy udział w firmie",
+            "en": "Real ownership"
+          },
+          "next": "person"
+        },
+        {
+          "text": {
+            "pl": "Pieniądze, jeśli firma zostanie sprzedana",
+            "en": "Money if the company is sold"
+          },
+          "next": "virtual"
+        },
+        {
+          "text": {
+            "pl": "Nagrodę za wynik w tym roku",
+            "en": "A reward for this year's results"
+          },
+          "next": "bonus"
+        }
+      ]
+    },
+    {
+      "id": "person",
+      "text": {
+        "pl": "Kim jest ta osoba dla firmy?",
+        "en": "What is this person to the company?"
+      },
+      "answers": [
+        {
+          "text": {
+            "pl": "Pracuje na etacie lub zasiada w zarządzie",
+            "en": "An employee or a board member"
+          },
+          "next": "scheme"
+        },
+        {
+          "text": {
+            "pl": "Wystawia faktury jako własna firma",
+            "en": "A contractor who invoices you"
+          },
+          "next": "contractor"
+        },
+        {
+          "text": {
+            "pl": "Ma być jak wspólnik i razem z Tobą decydować",
+            "en": "A near co-founder who decides with you"
+          },
+          "next": "partner"
+        }
+      ]
+    },
+    {
+      "id": "scheme",
+      "text": {
+        "pl": "Czy Twój kraj ma program z podatkiem dopiero przy sprzedaży, a firma spełnia warunki?",
+        "en": "Does your country have a scheme taxed only on sale, and does your company meet its conditions?"
+      },
+      "answers": [
+        {
+          "text": {
+            "pl": "Tak, warunki są sprawdzone",
+            "en": "Yes, we have checked the conditions"
+          },
+          "next": "plan"
+        },
+        {
+          "text": {
+            "pl": "Nie wiem",
+            "en": "I do not know"
+          },
+          "next": "check"
+        },
+        {
+          "text": {
+            "pl": "Nie",
+            "en": "No"
+          },
+          "next": "virtual"
+        }
+      ]
+    }
+  ],
+  "results": [
+    {
+      "id": "virtual",
+      "title": {
+        "pl": "Wirtualne akcje",
+        "en": "Virtual shares"
+      },
+      "body": {
+        "pl": "Podpisujecie umowę o wypłatę zależną od ceny sprzedaży firmy. Nikt nie zostaje wspólnikiem. Podatek powstaje przy wypłacie, zwykle jak od wynagrodzenia. Zapisz, co się dzieje, gdy ta osoba odejdzie wcześniej.",
+        "en": "You sign an agreement for a payout tied to the sale price of the company. Nobody becomes a shareholder. Tax arises on payout, usually as on pay. Write down what happens if the person leaves earlier."
+      }
+    },
+    {
+      "id": "bonus",
+      "title": {
+        "pl": "Zwykła premia",
+        "en": "A plain bonus"
+      },
+      "body": {
+        "pl": "Ustal jeden mierzalny cel, kwotę i datę wypłaty. Podatek i składki są takie jak od wynagrodzenia. To najprostsza droga i łatwo ją zmienić za rok.",
+        "en": "Set one measurable goal, an amount and a payment date. Tax and contributions are the same as on pay. It is the simplest route and easy to change next year."
+      }
+    },
+    {
+      "id": "plan",
+      "title": {
+        "pl": "Program z podatkiem przy sprzedaży",
+        "en": "A scheme taxed on sale"
+      },
+      "body": {
+        "pl": "Przygotuj uchwały, wycenę i umowy, zanim ktokolwiek dostanie opcje. Sprawdź, czy trzeba zgłosić program do urzędu i do kiedy. Spóźnione zgłoszenie może odebrać ulgę. Dokumenty zleć prawnikowi i doradcy podatkowemu.",
+        "en": "Prepare the resolutions, valuation and agreements before anyone receives options. Check whether the scheme has to be reported and by when. A late report can cost you the relief. Have a lawyer and a tax adviser prepare the documents."
+      }
+    },
+    {
+      "id": "check",
+      "title": {
+        "pl": "Najpierw jedno pytanie do doradcy",
+        "en": "One question for an adviser first"
+      },
+      "body": {
+        "pl": "Otwórz sekcję swojego kraju pod tym narzędziem. Potem zapytaj doradcę podatkowego: kiedy ta osoba zapłaci podatek i składki, jeśli dostanie opcje w naszej spółce? Do tego czasu niczego nie obiecuj.",
+        "en": "Open the section for your country below this tool. Then ask a tax adviser: when will this person pay tax and contributions if they get options in our company? Promise nothing until you know."
+      }
+    },
+    {
+      "id": "contractor",
+      "title": {
+        "pl": "Sprawdź podatek osoby na fakturze",
+        "en": "Check the tax for a contractor"
+      },
+      "body": {
+        "pl": "Ulgi dla zespołu często obejmują tylko etat i zarząd. Osoba na fakturze może zapłacić podatek już przy otrzymaniu akcji, a potem drugi raz przy sprzedaży. Rozważ wirtualne akcje albo inną umowę.",
+        "en": "Reliefs for team members often cover only employees and the board. A contractor may be taxed on receiving the shares and again on selling them. Consider virtual shares or a different contract."
+      },
+      "articles": [
+        "contractor-or-employee"
+      ]
+    },
+    {
+      "id": "partner",
+      "title": {
+        "pl": "Udziały jak dla wspólnika",
+        "en": "Shares, as for a co-founder"
+      },
+      "body": {
+        "pl": "Jedna ważna osoba może wejść do spółki jak wspólnik, z vestingiem. Udziały za darmo lub poniżej wartości mogą oznaczać podatek od razu, więc najpierw ustal wycenę z doradcą.",
+        "en": "One important person can join the company like a co-founder, with vesting. Shares given free or below value can mean tax straight away, so agree a valuation with an adviser first."
+      },
+      "articles": [
+        "vesting",
+        "cap-table"
+      ]
+    }
+  ],
+  "article": {
+    "title": {
+      "pl": "Udziały i opcje dla zespołu",
+      "en": "Stock options for your team"
+    },
+    "url": {
+      "en": "https://japonics.io/startups/cookbook/stock-options",
+      "pl": "https://japonics.io/startupy/cookbook/opcje-dla-zespolu"
+    },
+    "chapter": "team",
+    "checkedOn": "2026-12-22",
+    "validUntil": "2027-04-05",
+    "review": "tax"
+  }
+}

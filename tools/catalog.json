@@ -1,0 +1,1292 @@
+[
+  {
+    "id": "accelerator-red-flags",
+    "type": "scorecard",
+    "chapter": "programmes",
+    "title": {
+      "pl": "Sprawdź swoją umowę",
+      "en": "Check your contract"
+    },
+    "validUntil": "2027-06-20"
+  },
+  {
+    "id": "accessibility",
+    "type": "scorecard",
+    "chapter": "website",
+    "title": {
+      "pl": "Oceń swoją stronę",
+      "en": "Score your own site"
+    },
+    "validUntil": "2027-06-20"
+  },
+  {
+    "id": "accounts",
+    "type": "checklist",
+    "chapter": "product",
+    "title": {
+      "pl": "Zaznacz to, co już należy do firmy",
+      "en": "Tick what the company already owns"
+    },
+    "validUntil": "2027-06-20"
+  },
+  {
+    "id": "agents-and-skills",
+    "type": "builder",
+    "chapter": "ai",
+    "title": {
+      "pl": "Napisz pierwszy skill",
+      "en": "Write your first skill"
+    },
+    "validUntil": "2027-06-20"
+  },
+  {
+    "id": "ai-act-for-small-companies",
+    "type": "decision",
+    "chapter": "product-law",
+    "title": {
+      "pl": "Co z AI Act Cię dotyczy",
+      "en": "Which part of the AI Act applies to you"
+    },
+    "validUntil": "2027-06-20"
+  },
+  {
+    "id": "ai-code-before-launch",
+    "type": "scorecard",
+    "chapter": "product",
+    "title": {
+      "pl": "Czy aplikacja jest gotowa na klientów",
+      "en": "Is the app ready for customers"
+    },
+    "validUntil": "2027-06-20"
+  },
+  {
+    "id": "ai-starter-toolset",
+    "type": "calculator",
+    "chapter": "ai",
+    "title": {
+      "pl": "Czy abonament się zwraca",
+      "en": "Does the subscription pay off"
+    },
+    "validUntil": "2027-03-22"
+  },
+  {
+    "id": "analytics",
+    "type": "decision",
+    "chapter": "website",
+    "title": {
+      "pl": "Wybierz narzędzie",
+      "en": "Choose a tool"
+    },
+    "validUntil": "2027-03-22"
+  },
+  {
+    "id": "app-from-an-ai-builder",
+    "type": "builder",
+    "chapter": "product",
+    "title": {
+      "pl": "Napisz pierwsze polecenie",
+      "en": "Write your first prompt"
+    },
+    "validUntil": "2027-03-22"
+  },
+  {
+    "id": "application-answer-bank",
+    "type": "builder",
+    "chapter": "funding",
+    "title": {
+      "pl": "Zbuduj swój bank odpowiedzi",
+      "en": "Build your answer bank"
+    },
+    "validUntil": "2027-12-20"
+  },
+  {
+    "id": "asking-for-help",
+    "type": "builder",
+    "chapter": "funding",
+    "title": {
+      "pl": "Napisz prośbę o radę",
+      "en": "Write a request for advice"
+    },
+    "validUntil": "2027-12-20"
+  },
+  {
+    "id": "backups",
+    "type": "calculator",
+    "chapter": "product",
+    "title": {
+      "pl": "Ile kosztuje najgorszy dzień",
+      "en": "What the worst day costs"
+    },
+    "validUntil": "2027-06-20"
+  },
+  {
+    "id": "burnout-or-tiredness",
+    "type": "builder",
+    "chapter": "founder",
+    "title": {
+      "pl": "Notatka na wizytę",
+      "en": "A note for your appointment"
+    },
+    "validUntil": "2027-12-22"
+  },
+  {
+    "id": "cap-table",
+    "type": "calculator",
+    "chapter": "funding",
+    "title": {
+      "pl": "Ile zostanie Ci po rundach",
+      "en": "What you keep after the rounds"
+    },
+    "validUntil": "2027-12-20"
+  },
+  {
+    "id": "checking-ai-answers",
+    "type": "checklist",
+    "chapter": "ai",
+    "title": {
+      "pl": "Kontrola jednej ważnej odpowiedzi",
+      "en": "Checking one important answer"
+    },
+    "validUntil": "2027-12-22"
+  },
+  {
+    "id": "choosing-a-software-house",
+    "type": "scorecard",
+    "chapter": "product",
+    "title": {
+      "pl": "Oceń ofertę",
+      "en": "Score an offer"
+    },
+    "validUntil": "2027-06-20"
+  },
+  {
+    "id": "closing-a-company",
+    "type": "decision",
+    "chapter": "founder",
+    "title": {
+      "pl": "Co zrobić najpierw",
+      "en": "What to do first"
+    },
+    "validUntil": "2027-03-22"
+  },
+  {
+    "id": "cloud-credits",
+    "type": "decision",
+    "chapter": "funding",
+    "title": {
+      "pl": "O które kredyty wystąpić najpierw",
+      "en": "Which credits to apply for first"
+    },
+    "validUntil": "2027-03-22"
+  },
+  {
+    "id": "co-founder-conflict",
+    "type": "builder",
+    "chapter": "cofounders",
+    "title": {
+      "pl": "Przygotuj trudną rozmowę",
+      "en": "Prepare the hard conversation"
+    },
+    "validUntil": "2027-06-20"
+  },
+  {
+    "id": "company-and-founder-brand",
+    "type": "scorecard",
+    "chapter": "sales",
+    "title": {
+      "pl": "Czy marka firmy przetrwa miesiąc bez Ciebie",
+      "en": "Would the company brand survive a month without you"
+    },
+    "validUntil": "2027-06-20"
+  },
+  {
+    "id": "company-knowledge-base",
+    "type": "checklist",
+    "chapter": "team",
+    "title": {
+      "pl": "Baza wiedzy w pierwszym tygodniu",
+      "en": "A knowledge base in the first week"
+    },
+    "validUntil": "2027-12-22"
+  },
+  {
+    "id": "company-taxes",
+    "type": "calculator",
+    "chapter": "money",
+    "title": {
+      "pl": "Podatek spółki i podatek od dywidendy",
+      "en": "Company tax and dividend tax"
+    },
+    "validUntil": "2027-06-20"
+  },
+  {
+    "id": "contractor-or-employee",
+    "type": "scorecard",
+    "chapter": "team",
+    "title": {
+      "pl": "Czy to naprawdę niezależna współpraca",
+      "en": "Is this really a contractor"
+    },
+    "validUntil": "2027-03-31"
+  },
+  {
+    "id": "cookies-and-consent",
+    "type": "decision",
+    "chapter": "product-law",
+    "title": {
+      "pl": "Czy potrzebujesz banera",
+      "en": "Do you need a banner"
+    },
+    "validUntil": "2027-06-20"
+  },
+  {
+    "id": "customer-conversations",
+    "type": "builder",
+    "chapter": "idea",
+    "title": {
+      "pl": "Ułóż scenariusz rozmowy",
+      "en": "Build your conversation script"
+    },
+    "validUntil": "2027-06-20"
+  },
+  {
+    "id": "customer-data-in-ai",
+    "type": "decision",
+    "chapter": "ai",
+    "title": {
+      "pl": "Czy mogę to wkleić",
+      "en": "Can I paste this"
+    },
+    "validUntil": "2027-06-20"
+  },
+  {
+    "id": "delaware-flip",
+    "type": "scorecard",
+    "chapter": "company",
+    "title": {
+      "pl": "Czy to dobry moment na flip",
+      "en": "Is this the right time to flip"
+    },
+    "validUntil": "2027-06-20"
+  },
+  {
+    "id": "do-you-need-funding",
+    "type": "decision",
+    "chapter": "funding",
+    "title": {
+      "pl": "Czego naprawdę Ci brakuje",
+      "en": "What you are really short of"
+    },
+    "validUntil": "2027-12-20"
+  },
+  {
+    "id": "documents-your-site-needs",
+    "type": "checklist",
+    "chapter": "product-law",
+    "title": {
+      "pl": "Dokumenty przed startem",
+      "en": "Documents before launch"
+    },
+    "validUntil": "2027-06-20"
+  },
+  {
+    "id": "domain",
+    "type": "calculator",
+    "chapter": "website",
+    "title": {
+      "pl": "Policz domeny na kilka lat",
+      "en": "Work out several years of domains"
+    },
+    "validUntil": "2027-06-20"
+  },
+  {
+    "id": "eic-accelerator",
+    "type": "scorecard",
+    "chapter": "programmes",
+    "title": {
+      "pl": "Czy warto zaczynać teraz",
+      "en": "Should you start now"
+    },
+    "validUntil": "2027-03-17"
+  },
+  {
+    "id": "eic-pre-accelerator",
+    "type": "calculator",
+    "chapter": "programmes",
+    "title": {
+      "pl": "Policz budżet i wkład własny",
+      "en": "Work out the budget and your share"
+    },
+    "validUntil": "2027-05-05"
+  },
+  {
+    "id": "eit",
+    "type": "decision",
+    "chapter": "programmes",
+    "title": {
+      "pl": "Który program EIT jest dla Ciebie",
+      "en": "Which EIT programme is for you"
+    },
+    "validUntil": "2027-01-14"
+  },
+  {
+    "id": "email-on-your-domain",
+    "type": "calculator",
+    "chapter": "website",
+    "title": {
+      "pl": "Policz koszt poczty",
+      "en": "Work out what email costs"
+    },
+    "validUntil": "2027-03-22"
+  },
+  {
+    "id": "employment-office-grant",
+    "type": "calculator",
+    "chapter": "programmes",
+    "title": {
+      "pl": "Ile dostaniesz i ile zwrócisz z VAT",
+      "en": "What you get and what VAT you return"
+    },
+    "validUntil": "2027-02-15"
+  },
+  {
+    "id": "estonia-and-baltics-programmes",
+    "type": "decision",
+    "chapter": "programmes",
+    "title": {
+      "pl": "E-rezydencja, przeprowadzka czy jeszcze nic",
+      "en": "E-Residency, a move or nothing yet"
+    },
+    "validUntil": "2027-06-20"
+  },
+  {
+    "id": "eu-inc",
+    "type": "decision",
+    "chapter": "company",
+    "title": {
+      "pl": "Czekać na EU Inc czy zakładać teraz",
+      "en": "Wait for EU Inc or register now"
+    },
+    "validUntil": "2027-01-31"
+  },
+  {
+    "id": "european-funds-and-angels",
+    "type": "builder",
+    "chapter": "programmes",
+    "title": {
+      "pl": "Napisz pierwszą wiadomość",
+      "en": "Write the first message"
+    },
+    "validUntil": "2027-06-20"
+  },
+  {
+    "id": "feedback-and-letting-go",
+    "type": "builder",
+    "chapter": "team",
+    "title": {
+      "pl": "Plan rozmowy o problemie w pracy",
+      "en": "A plan for talking about a problem at work"
+    },
+    "validUntil": "2027-06-20"
+  },
+  {
+    "id": "first-10-customers",
+    "type": "decision",
+    "chapter": "sales",
+    "title": {
+      "pl": "Czy mogę się odezwać z ofertą?",
+      "en": "Can I contact this person with an offer?"
+    },
+    "validUntil": "2027-06-20"
+  },
+  {
+    "id": "first-30-days-of-a-company",
+    "type": "checklist",
+    "chapter": "company",
+    "title": {
+      "pl": "Kalendarz pierwszego miesiąca",
+      "en": "First-month calendar"
+    },
+    "validUntil": "2027-06-20"
+  },
+  {
+    "id": "first-crm",
+    "type": "decision",
+    "chapter": "sales",
+    "title": {
+      "pl": "Arkusz czy CRM",
+      "en": "Spreadsheet or CRM"
+    },
+    "validUntil": "2027-06-20"
+  },
+  {
+    "id": "first-hire",
+    "type": "builder",
+    "chapter": "team",
+    "title": {
+      "pl": "Ogłoszenie, które opisuje pracę",
+      "en": "A job ad that describes the work"
+    },
+    "validUntil": "2027-04-01"
+  },
+  {
+    "id": "first-metrics",
+    "type": "calculator",
+    "chapter": "sales",
+    "title": {
+      "pl": "Czy dotrwasz do rentowności",
+      "en": "Will you make it to break-even"
+    },
+    "validUntil": "2027-12-20"
+  },
+  {
+    "id": "first-partner",
+    "type": "builder",
+    "chapter": "sales",
+    "title": {
+      "pl": "Propozycja współpracy na jedną stronę",
+      "en": "A one-page partnership proposal"
+    },
+    "validUntil": "2027-06-20"
+  },
+  {
+    "id": "first-price",
+    "type": "calculator",
+    "chapter": "sales",
+    "title": {
+      "pl": "Sprawdź swoją cenę",
+      "en": "Check your price"
+    },
+    "validUntil": "2027-12-20"
+  },
+  {
+    "id": "founder-mental-health",
+    "type": "checklist",
+    "chapter": "founder",
+    "title": {
+      "pl": "Plan wsparcia, zanim będzie trudno",
+      "en": "A support plan before things get hard"
+    },
+    "validUntil": "2027-12-22"
+  },
+  {
+    "id": "founder-social-insurance",
+    "type": "calculator",
+    "chapter": "money",
+    "title": {
+      "pl": "Ile kosztują Twoje składki",
+      "en": "What your contributions cost"
+    },
+    "validUntil": "2027-04-05"
+  },
+  {
+    "id": "founder-video",
+    "type": "builder",
+    "chapter": "funding",
+    "title": {
+      "pl": "Punkty do nagrania",
+      "en": "Talking points for the recording"
+    },
+    "validUntil": "2027-12-20"
+  },
+  {
+    "id": "founders-agreement",
+    "type": "builder",
+    "chapter": "cofounders",
+    "title": {
+      "pl": "Notatka dla prawnika na jedną stronę",
+      "en": "A one-page note for your lawyer"
+    },
+    "validUntil": "2027-06-20"
+  },
+  {
+    "id": "france-programmes",
+    "type": "calculator",
+    "chapter": "programmes",
+    "title": {
+      "pl": "Ile dołożysz do Bourse French Tech Emergence",
+      "en": "What you add to a Bourse French Tech Emergence"
+    },
+    "validUntil": "2027-01-28"
+  },
+  {
+    "id": "germany-programmes",
+    "type": "decision",
+    "chapter": "programmes",
+    "title": {
+      "pl": "Od czego zacząć w Niemczech",
+      "en": "Where to start in Germany"
+    },
+    "validUntil": "2026-12-31"
+  },
+  {
+    "id": "grant-adviser",
+    "type": "scorecard",
+    "chapter": "funding",
+    "title": {
+      "pl": "Oceń ofertę doradcy",
+      "en": "Score the adviser's offer"
+    },
+    "validUntil": "2027-06-20"
+  },
+  {
+    "id": "grant-glossary",
+    "type": "calculator",
+    "chapter": "programmes",
+    "title": {
+      "pl": "Ile zostało Ci limitu de minimis",
+      "en": "How much de minimis limit you have left"
+    },
+    "validUntil": "2027-06-20"
+  },
+  {
+    "id": "headline",
+    "type": "builder",
+    "chapter": "website",
+    "title": {
+      "pl": "Ułóż pięć wersji nagłówka",
+      "en": "Draft five versions of the headline"
+    },
+    "validUntil": "2027-12-22"
+  },
+  {
+    "id": "honest-validation",
+    "type": "calculator",
+    "chapter": "idea",
+    "title": {
+      "pl": "Policz próg swojego testu",
+      "en": "Work out your test threshold"
+    },
+    "validUntil": "2027-12-22"
+  },
+  {
+    "id": "hosting",
+    "type": "decision",
+    "chapter": "website",
+    "title": {
+      "pl": "Wybierz miejsce na stronę",
+      "en": "Choose where your site lives"
+    },
+    "validUntil": "2027-03-22"
+  },
+  {
+    "id": "how-to-split-equity",
+    "type": "calculator",
+    "chapter": "cofounders",
+    "title": {
+      "pl": "Policz wkład dwóch wspólników",
+      "en": "Work out two co-founders' contributions"
+    },
+    "validUntil": "2027-06-20"
+  },
+  {
+    "id": "how-you-work",
+    "type": "builder",
+    "chapter": "team",
+    "title": {
+      "pl": "Zasady pracy na jednej stronie",
+      "en": "Working rules on one page"
+    },
+    "validUntil": "2027-12-22"
+  },
+  {
+    "id": "interface-copy",
+    "type": "builder",
+    "chapter": "website",
+    "title": {
+      "pl": "Napisz komunikat błędu",
+      "en": "Write an error message"
+    },
+    "validUntil": "2027-06-20"
+  },
+  {
+    "id": "interview",
+    "type": "checklist",
+    "chapter": "funding",
+    "title": {
+      "pl": "Pytania, na które odpowiadasz bez namysłu",
+      "en": "Questions you can answer without thinking"
+    },
+    "validUntil": "2027-12-20"
+  },
+  {
+    "id": "katowice-and-silesia",
+    "type": "decision",
+    "chapter": "programmes",
+    "title": {
+      "pl": "Dokąd pójść najpierw",
+      "en": "Where to go first"
+    },
+    "validUntil": "2027-04-15"
+  },
+  {
+    "id": "legal-form",
+    "type": "decision",
+    "chapter": "company",
+    "title": {
+      "pl": "Znajdź formę na start",
+      "en": "Find a form to start with"
+    },
+    "validUntil": "2027-06-20"
+  },
+  {
+    "id": "logo-and-icons",
+    "type": "decision",
+    "chapter": "website",
+    "title": {
+      "pl": "Jakiego znaku teraz potrzebujesz",
+      "en": "Which mark you need now"
+    },
+    "validUntil": "2027-12-22"
+  },
+  {
+    "id": "merchant-of-record",
+    "type": "calculator",
+    "chapter": "product",
+    "title": {
+      "pl": "Czy wyższa prowizja się opłaca",
+      "en": "Does the higher fee pay off"
+    },
+    "validUntil": "2027-03-22"
+  },
+  {
+    "id": "money-map",
+    "type": "calculator",
+    "chapter": "funding",
+    "title": {
+      "pl": "Ile kosztują te same pieniądze",
+      "en": "What the same money costs"
+    },
+    "validUntil": "2027-06-20"
+  },
+  {
+    "id": "mvp",
+    "type": "decision",
+    "chapter": "product",
+    "title": {
+      "pl": "Znajdź swoją drogę do MVP",
+      "en": "Find your route to an MVP"
+    },
+    "validUntil": "2027-06-20"
+  },
+  {
+    "id": "netherlands-programmes",
+    "type": "scorecard",
+    "chapter": "programmes",
+    "title": {
+      "pl": "Czy możesz iść po pożyczkę VFF",
+      "en": "Are you ready for the VFF loan"
+    },
+    "validUntil": "2027-01-31"
+  },
+  {
+    "id": "one-marketing-channel",
+    "type": "calculator",
+    "chapter": "sales",
+    "title": {
+      "pl": "Ile kosztuje klient z tego kanału",
+      "en": "What a customer from this channel costs"
+    },
+    "validUntil": "2027-12-20"
+  },
+  {
+    "id": "open-source-grants",
+    "type": "builder",
+    "chapter": "programmes",
+    "title": {
+      "pl": "Przygotuj szkic wniosku",
+      "en": "Prepare a draft application"
+    },
+    "validUntil": "2027-01-04"
+  },
+  {
+    "id": "open-source-in-your-product",
+    "type": "decision",
+    "chapter": "product-law",
+    "title": {
+      "pl": "Czy mogę użyć tej biblioteki",
+      "en": "Can I use this library"
+    },
+    "validUntil": "2027-06-20"
+  },
+  {
+    "id": "payments",
+    "type": "calculator",
+    "chapter": "product",
+    "title": {
+      "pl": "Porównaj dwie stawki",
+      "en": "Compare two sets of fees"
+    },
+    "validUntil": "2027-03-22"
+  },
+  {
+    "id": "pitch-deck",
+    "type": "scorecard",
+    "chapter": "funding",
+    "title": {
+      "pl": "Oceń swój deck",
+      "en": "Score your deck"
+    },
+    "validUntil": "2027-12-20"
+  },
+  {
+    "id": "pivot-or-stop",
+    "type": "decision",
+    "chapter": "idea",
+    "title": {
+      "pl": "Zmienić, zostać czy skończyć",
+      "en": "Change, stay or finish"
+    },
+    "validUntil": "2027-06-22"
+  },
+  {
+    "id": "platform-dependency",
+    "type": "builder",
+    "chapter": "product",
+    "title": {
+      "pl": "Plan wyjścia na jednej stronie",
+      "en": "A one-page exit plan"
+    },
+    "validUntil": "2027-06-20"
+  },
+  {
+    "id": "poland-idea-stage",
+    "type": "decision",
+    "chapter": "programmes",
+    "title": {
+      "pl": "Od czego zacząć z samym pomysłem",
+      "en": "Where to start with just an idea"
+    },
+    "validUntil": "2027-02-02"
+  },
+  {
+    "id": "positioning",
+    "type": "builder",
+    "chapter": "sales",
+    "title": {
+      "pl": "Notatka o pozycjonowaniu",
+      "en": "Your positioning note"
+    },
+    "validUntil": "2027-12-20"
+  },
+  {
+    "id": "pr-without-an-agency",
+    "type": "builder",
+    "chapter": "sales",
+    "title": {
+      "pl": "Notka prasowa na jedną stronę",
+      "en": "A one-page press note"
+    },
+    "validUntil": "2027-12-20"
+  },
+  {
+    "id": "privacy-policy",
+    "type": "builder",
+    "chapter": "product-law",
+    "title": {
+      "pl": "Szkic informacji o prywatności",
+      "en": "Draft privacy notice"
+    },
+    "validUntil": "2027-06-20"
+  },
+  {
+    "id": "product-market-fit",
+    "type": "calculator",
+    "chapter": "sales",
+    "title": {
+      "pl": "Ile mówi Twoja ankieta",
+      "en": "What your survey tells you"
+    },
+    "validUntil": "2027-12-20"
+  },
+  {
+    "id": "programmes-for-women-founders",
+    "type": "scorecard",
+    "chapter": "programmes",
+    "title": {
+      "pl": "Czy Twoja firma pasuje do Women TechEU",
+      "en": "Does your company fit Women TechEU"
+    },
+    "validUntil": "2027-01-15"
+  },
+  {
+    "id": "regulated-industries",
+    "type": "builder",
+    "chapter": "product-law",
+    "title": {
+      "pl": "Opis produktu dla urzędu lub prawnika",
+      "en": "Product description for a regulator or lawyer"
+    },
+    "validUntil": "2027-03-22"
+  },
+  {
+    "id": "rejected-what-next",
+    "type": "decision",
+    "chapter": "funding",
+    "title": {
+      "pl": "Co zrobić z tą odmową",
+      "en": "What to do with this rejection"
+    },
+    "validUntil": "2027-06-20"
+  },
+  {
+    "id": "rest-of-europe-programmes",
+    "type": "builder",
+    "chapter": "programmes",
+    "title": {
+      "pl": "List do agencji w innym kraju",
+      "en": "A letter to an agency in another country"
+    },
+    "validUntil": "2027-01-12"
+  },
+  {
+    "id": "runway",
+    "type": "calculator",
+    "chapter": "money",
+    "title": {
+      "pl": "Dwa runwaye naraz",
+      "en": "Two runways at once"
+    },
+    "validUntil": "2027-12-22"
+  },
+  {
+    "id": "safe-and-convertible-loan",
+    "type": "calculator",
+    "chapter": "funding",
+    "title": {
+      "pl": "Ile oddasz przy zamianie na udziały",
+      "en": "What you give up on conversion"
+    },
+    "validUntil": "2027-06-20"
+  },
+  {
+    "id": "second-market",
+    "type": "scorecard",
+    "chapter": "sales",
+    "title": {
+      "pl": "Czy to już czas na drugi kraj",
+      "en": "Is it time for a second country"
+    },
+    "validUntil": "2027-06-20"
+  },
+  {
+    "id": "security",
+    "type": "checklist",
+    "chapter": "product",
+    "title": {
+      "pl": "Lista na jedno popołudnie",
+      "en": "One afternoon's list"
+    },
+    "validUntil": "2027-06-20"
+  },
+  {
+    "id": "selling-a-company",
+    "type": "calculator",
+    "chapter": "funding",
+    "title": {
+      "pl": "Ile zostanie Ci ze sprzedaży",
+      "en": "What you keep from the sale"
+    },
+    "validUntil": "2027-06-20"
+  },
+  {
+    "id": "selling-to-consumers",
+    "type": "calculator",
+    "chapter": "product-law",
+    "title": {
+      "pl": "Ile oddać po odstąpieniu od subskrypcji",
+      "en": "How much to refund when a subscriber withdraws"
+    },
+    "validUntil": "2027-06-20"
+  },
+  {
+    "id": "selling-when-you-dislike-it",
+    "type": "builder",
+    "chapter": "sales",
+    "title": {
+      "pl": "Karta na jedną rozmowę",
+      "en": "A card for one conversation"
+    },
+    "validUntil": "2027-12-20"
+  },
+  {
+    "id": "seo-first-90-days",
+    "type": "checklist",
+    "chapter": "website",
+    "title": {
+      "pl": "Plan na 90 dni",
+      "en": "The 90-day plan"
+    },
+    "validUntil": "2027-06-20"
+  },
+  {
+    "id": "sleep-and-working-hours",
+    "type": "calculator",
+    "chapter": "founder",
+    "title": {
+      "pl": "Zaplanuj swój tydzień",
+      "en": "Plan your week"
+    },
+    "validUntil": "2027-12-22"
+  },
+  {
+    "id": "smart-path",
+    "type": "calculator",
+    "chapter": "programmes",
+    "title": {
+      "pl": "Ile własnych pieniędzy potrzebujesz",
+      "en": "How much of your own money you need"
+    },
+    "validUntil": "2027-03-16"
+  },
+  {
+    "id": "solo-or-co-founder",
+    "type": "decision",
+    "chapter": "cofounders",
+    "title": {
+      "pl": "Czy potrzebujesz wspólnika teraz",
+      "en": "Do you need a co-founder now"
+    },
+    "validUntil": "2027-12-20"
+  },
+  {
+    "id": "spf-dkim-dmarc",
+    "type": "builder",
+    "chapter": "website",
+    "title": {
+      "pl": "Przygotuj trzy rekordy",
+      "en": "Prepare the three records"
+    },
+    "validUntil": "2027-06-20"
+  },
+  {
+    "id": "stage-quiz",
+    "type": "decision",
+    "chapter": "start",
+    "title": {
+      "en": "Which stage are you at",
+      "pl": "Na jakim jesteś etapie"
+    },
+    "validUntil": null
+  },
+  {
+    "id": "startup-booster-poland",
+    "type": "builder",
+    "chapter": "programmes",
+    "title": {
+      "pl": "Napisz do operatora",
+      "en": "Write to an operator"
+    },
+    "validUntil": "2027-01-06"
+  },
+  {
+    "id": "startup-websites-taken-apart",
+    "type": "builder",
+    "chapter": "website",
+    "title": {
+      "pl": "Karta rozbiórki strony",
+      "en": "A site teardown card"
+    },
+    "validUntil": "2027-06-20"
+  },
+  {
+    "id": "stock-options",
+    "type": "decision",
+    "chapter": "team",
+    "title": {
+      "pl": "Który model pasuje do Twojej firmy",
+      "en": "Which model fits your company"
+    },
+    "validUntil": "2027-04-05"
+  },
+  {
+    "id": "talking-to-family",
+    "type": "builder",
+    "chapter": "founder",
+    "title": {
+      "pl": "Karta ustaleń",
+      "en": "Agreement card"
+    },
+    "validUntil": "2027-06-20"
+  },
+  {
+    "id": "technical-co-founder",
+    "type": "scorecard",
+    "chapter": "cofounders",
+    "title": {
+      "pl": "Karta oceny po miesiącu próby",
+      "en": "Scorecard after a month of trial"
+    },
+    "validUntil": "2027-12-20"
+  },
+  {
+    "id": "technology-costs",
+    "type": "calculator",
+    "chapter": "money",
+    "title": {
+      "pl": "Miesięczny rachunek za technologię",
+      "en": "Your monthly technology bill"
+    },
+    "validUntil": "2027-03-22"
+  },
+  {
+    "id": "template-library",
+    "type": "builder",
+    "chapter": "product-law",
+    "title": {
+      "pl": "Zlecenie dla prawnika: dostosuj ten wzór",
+      "en": "Brief for a lawyer: adapt this template"
+    },
+    "validUntil": "2027-06-20"
+  },
+  {
+    "id": "term-sheet",
+    "type": "calculator",
+    "chapter": "funding",
+    "title": {
+      "pl": "Kto ile dostanie przy sprzedaży firmy",
+      "en": "Who gets what when the company is sold"
+    },
+    "validUntil": "2027-06-20"
+  },
+  {
+    "id": "testing-a-skill",
+    "type": "calculator",
+    "chapter": "ai",
+    "title": {
+      "pl": "Wynik próby",
+      "en": "Test result"
+    },
+    "validUntil": "2027-12-22"
+  },
+  {
+    "id": "time-to-build-mvp",
+    "type": "scorecard",
+    "chapter": "idea",
+    "title": {
+      "pl": "Czy masz dowody, żeby budować",
+      "en": "Do you have the evidence to build"
+    },
+    "validUntil": "2027-12-22"
+  },
+  {
+    "id": "trademarks",
+    "type": "calculator",
+    "chapter": "product-law",
+    "title": {
+      "pl": "Jeden kraj czy cała Unia: opłaty urzędowe",
+      "en": "One country or the whole EU: official fees"
+    },
+    "validUntil": "2027-03-22"
+  },
+  {
+    "id": "uk-estonia-taxes",
+    "type": "calculator",
+    "chapter": "company",
+    "title": {
+      "pl": "Ile zapłaci spółka",
+      "en": "What the company pays"
+    },
+    "validUntil": "2027-06-20"
+  },
+  {
+    "id": "uk-programmes",
+    "type": "calculator",
+    "chapter": "programmes",
+    "title": {
+      "pl": "Ile naprawdę ryzykują Twoi inwestorzy",
+      "en": "What your investors really risk"
+    },
+    "validUntil": "2027-04-05"
+  },
+  {
+    "id": "unit-economics",
+    "type": "calculator",
+    "chapter": "money",
+    "title": {
+      "pl": "Czy zarabiasz na jednym kliencie",
+      "en": "Do you make money on one customer"
+    },
+    "validUntil": "2027-12-22"
+  },
+  {
+    "id": "us-fellowships",
+    "type": "decision",
+    "chapter": "programmes",
+    "title": {
+      "pl": "Który fellowship pasuje do Ciebie",
+      "en": "Which fellowship fits you"
+    },
+    "validUntil": "2027-04-22"
+  },
+  {
+    "id": "using-cookbook-skills",
+    "type": "scorecard",
+    "chapter": "ai",
+    "title": {
+      "pl": "Czy zainstalować ten skill",
+      "en": "Should I install this skill"
+    },
+    "validUntil": "2027-03-22"
+  },
+  {
+    "id": "vat-and-oss",
+    "type": "decision",
+    "chapter": "money",
+    "title": {
+      "pl": "Jaka faktura i jaki VAT",
+      "en": "Which invoice and which VAT"
+    },
+    "validUntil": "2027-06-20"
+  },
+  {
+    "id": "vesting",
+    "type": "calculator",
+    "chapter": "cofounders",
+    "title": {
+      "pl": "Ile zostaje po odejściu",
+      "en": "What stays after someone leaves"
+    },
+    "validUntil": "2027-06-20"
+  },
+  {
+    "id": "visibility-in-ai-search",
+    "type": "scorecard",
+    "chapter": "website",
+    "title": {
+      "pl": "Czy AI może Cię zacytować",
+      "en": "Can AI quote you"
+    },
+    "validUntil": "2027-03-22"
+  },
+  {
+    "id": "waitlist",
+    "type": "calculator",
+    "chapter": "website",
+    "title": {
+      "pl": "Co naprawdę mówi Twoja lista",
+      "en": "What your list really tells you"
+    },
+    "validUntil": "2027-06-20"
+  },
+  {
+    "id": "warsaw",
+    "type": "checklist",
+    "chapter": "programmes",
+    "title": {
+      "pl": "Twój pierwszy miesiąc w Warszawie",
+      "en": "Your first month in Warsaw"
+    },
+    "validUntil": "2027-01-15"
+  },
+  {
+    "id": "website",
+    "type": "checklist",
+    "chapter": "website",
+    "title": {
+      "pl": "Sprawdź swoją stronę",
+      "en": "Check your own site"
+    },
+    "validUntil": "2027-06-20"
+  },
+  {
+    "id": "what-if-it-works",
+    "type": "calculator",
+    "chapter": "idea",
+    "title": {
+      "pl": "Twój tydzień, gdy się uda",
+      "en": "Your week when it works"
+    },
+    "validUntil": "2027-12-22"
+  },
+  {
+    "id": "what-to-delegate-to-ai",
+    "type": "decision",
+    "chapter": "ai",
+    "title": {
+      "pl": "Czy oddać to zadanie AI",
+      "en": "Should AI do this task"
+    },
+    "validUntil": "2027-12-22"
+  },
+  {
+    "id": "what-you-give-up",
+    "type": "calculator",
+    "chapter": "programmes",
+    "title": {
+      "pl": "Policz, ile oddasz",
+      "en": "Work out what you give up"
+    },
+    "validUntil": "2027-06-20"
+  },
+  {
+    "id": "when-a-founder-leaves",
+    "type": "checklist",
+    "chapter": "cofounders",
+    "title": {
+      "pl": "Lista na odejście foundera",
+      "en": "Founder exit checklist"
+    },
+    "validUntil": "2027-06-20"
+  },
+  {
+    "id": "where-ideas-come-from",
+    "type": "scorecard",
+    "chapter": "idea",
+    "title": {
+      "pl": "Oceń jeden problem",
+      "en": "Score one problem"
+    },
+    "validUntil": "2027-12-22"
+  },
+  {
+    "id": "where-to-get-help",
+    "type": "decision",
+    "chapter": "founder",
+    "title": {
+      "pl": "Do kogo zadzwonić",
+      "en": "Who to call"
+    },
+    "validUntil": "2027-03-22"
+  },
+  {
+    "id": "who-owns-ai-output",
+    "type": "builder",
+    "chapter": "ai",
+    "title": {
+      "pl": "Karta pochodzenia projektu",
+      "en": "A record of how it was made"
+    },
+    "validUntil": "2027-06-20"
+  },
+  {
+    "id": "who-owns-the-code",
+    "type": "scorecard",
+    "chapter": "product-law",
+    "title": {
+      "pl": "Audyt praw do kodu",
+      "en": "Code ownership audit"
+    },
+    "validUntil": "2027-06-20"
+  },
+  {
+    "id": "y-combinator-application",
+    "type": "builder",
+    "chapter": "programmes",
+    "title": {
+      "pl": "Ułóż szkic zgłoszenia",
+      "en": "Draft your application"
+    },
+    "validUntil": "2027-02-15"
+  },
+  {
+    "id": "y-combinator-from-europe",
+    "type": "decision",
+    "chapter": "programmes",
+    "title": {
+      "pl": "Co zrobić przed zgłoszeniem",
+      "en": "What to do before you apply"
+    },
+    "validUntil": "2027-06-20"
+  }
+]

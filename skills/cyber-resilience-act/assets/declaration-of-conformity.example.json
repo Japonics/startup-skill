@@ -1,0 +1,22 @@
+{
+  "_status": {"reviewed_by": null, "reviewed_on": null},
+  "_note": "Invented company and product. Shows a complete data file.",
+  "number": "DoC-2027-01",
+  "product": {"name": "Tidewick, app for shared household lists", "version": "versions 5.x for Android and iOS", "identifier": "package eu.example.tidewick"},
+  "manufacturer": {"name": "Tidewick Example OÜ", "address": "Example street 1, Tallinn, Estonia"},
+  "representative": false,
+  "representative_name": "none",
+  "representative_address": "none",
+  "object": "Mobile application with its synchronisation service, installed by users from app stores and used for shared lists and reminders.",
+  "has_other_acts": false,
+  "other_acts": [{"title": "Invented act", "reference": "OJ L 0, 1.1.2000, p. 1"}],
+  "has_standards": false,
+  "standards": [{"reference": "EN 00000:2027 (invented)", "extent": "applied in full"}],
+  "route": "self",
+  "body_name": "none", "body_number": "none", "body_procedure": "none", "body_certificate": "none",
+  "support_end": "December 2032",
+  "security_contact": "security@tidewick.example",
+  "sign_place": "Tallinn",
+  "signatory_name": "Ada Example",
+  "signatory_role": "CEO"
+}

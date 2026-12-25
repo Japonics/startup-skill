@@ -1,0 +1,70 @@
+{
+  "_note": "Invented people. A co-founder leaves after 20 months with a written vesting rule.",
+  "_status": { "reviewed_by": null, "reviewed_on": null },
+  "company": "Northlamp sp. z o.o., Poland",
+  "date": "20 December 2026",
+  "written_with": "both sides present",
+  "leaver": "Bo",
+  "stayers": "Ada",
+  "vesting_applies": true,
+  "buyback": true,
+  "keeps_shares": true,
+  "has_money": true,
+  "has_guarantees": true,
+  "has_open": true,
+  "roles": [
+    { "role": "Day-to-day work", "ends": "31 January 2027", "how": "end of the contract by agreement" },
+    { "role": "Member of the board", "ends": "15 January 2027", "how": "written resignation" },
+    { "role": "Shareholder", "ends": "stays with fewer shares", "how": "sale of the unearned part" }
+  ],
+  "shares": {
+    "stake": "45%",
+    "vesting": "48 months, cliff 12 months, from 1 May 2025",
+    "earned": "18.75%",
+    "unearned": "26.25%",
+    "leaver_kind": "neutral leaver, clause 7 of the founders' agreement",
+    "bought": "26.25%",
+    "buyer": "Ada",
+    "price": "the price paid when the company was formed",
+    "payment": "at once",
+    "deadline": "31 March 2027",
+    "form": "written form with notarised signatures",
+    "kept": "18.75%",
+    "voting": "open",
+    "first_refusal": "Ada may buy first within 30 days at the price offered by the third party",
+    "tag_drag": "as in the founders' agreement"
+  },
+  "money_items": [
+    { "item": "travel expenses October to December", "from": "the company", "to": "Bo", "amount": "PLN 1,240", "when": "15 January 2027" }
+  ],
+  "guarantees": [
+    { "item": "guarantee for the office lease", "party": "landlord", "action": "replaced by a deposit of the company, landlord's consent needed", "by": "31 January 2027" }
+  ],
+  "rights": {
+    "state": "transferred on 3 June 2025; a confirming list for the time since then by 15 January 2027",
+    "handover": "22 January 2027",
+    "access": "31 January 2027",
+    "property": "31 January 2027"
+  },
+  "after": { "secret": "customer data, prices and source code, for three years", "competition": "no approach to current customers for six months, unpaid" },
+  "say": {
+    "team_date": "4 January 2027",
+    "team": "Bo leaves at the end of January, Ada takes over product until we hire",
+    "customers_date": "11 January 2027",
+    "customers": "Bo is leaving us, your contact from now on is Ada",
+    "public": "Bo left in January 2027 and remains a shareholder"
+  },
+  "later": { "first": "mediation with a mediator proposed by the local chamber of commerce", "then": "the court of the company's seat" },
+  "filings": [
+    { "what": "Change of the board", "where": "KRS", "due": "from the script, confirmed in the current law", "who": "Ada" },
+    { "what": "New list of shareholders", "where": "KRS", "due": "from the script, confirmed in the current law", "who": "Ada" }
+  ],
+  "open_points": [
+    { "point": "Shares", "question": "How does Bo vote if the company is sold?", "who": "Ada and Bo", "by": "8 January 2027" }
+  ],
+  "extra_question": "Does the unpaid ban on approaching customers hold here?",
+  "status": {
+    "roles": "agreed", "shares": "open", "money": "agreed", "guarantees": "for the lawyer", "rights": "agreed",
+    "after": "for the lawyer", "messages": "agreed", "later": "agreed"
+  }
+}

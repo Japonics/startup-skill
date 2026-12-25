@@ -1,0 +1,18 @@
+{
+  "brand": "Example Plants",
+  "listings": {
+    "en": {
+      "apple.name": "Example Plants: Watering",
+      "apple.subtitle": "Reminders for every pot",
+      "apple.promotional_text": "New: share a watering plan with the neighbour who looks after your plants.",
+      "apple.keywords": "houseplant,garden,schedule,fertiliser,repotting,balcony,herbs",
+      "apple.description": "Example Plants reminds you when each plant needs water.\n\nAdd a plant, say where it stands, and get a plan. Change it whenever the weather changes.\n\nThe plan for three plants costs nothing. More plants need a yearly subscription. The price for your country is shown in the app before you buy. It renews every year until you cancel in your account settings.\n\nPrivacy policy: https://example.com/privacy\nTerms: https://example.com/terms",
+      "apple.whats_new": "You can now share a watering plan. We also fixed a reminder that came an hour late after the clocks changed.",
+      "apple.review_notes": "No account is needed. To see the paid part, open Settings, then Yearly plan. Reminders use local notifications only.",
+      "google.title": "Example Plants: Watering",
+      "google.short_description": "Watering reminders and a simple care plan for each plant",
+      "google.full_description": "Example Plants reminds you when each plant needs water.\n\nAdd a plant, say where it stands, and get a plan. Change it whenever the weather changes.\n\nThe plan for three plants costs nothing. More plants need a yearly subscription. The price is shown in the app before you buy.",
+      "google.release_notes": "You can now share a watering plan. Reminders are on time again after the clocks change."
+    }
+  }
+}

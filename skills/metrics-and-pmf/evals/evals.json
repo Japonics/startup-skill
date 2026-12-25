@@ -1,0 +1,96 @@
+{
+  "skill": "metrics-and-pmf",
+  "triggers": {
+    "should": [
+      "What should I be measuring? We launched two months ago and have 14 paying customers.",
+      "Do we have product-market fit? 40% of our users said they'd be very disappointed without us.",
+      "How do I read a cohort retention table? Ours looks bad but our total users keep going up.",
+      "Rośniemy 4% miesięcznie, czy to wystarczy? Jakie KPI powinniśmy śledzić co tydzień?",
+      "Should we start spending on ads now or is it too early? How do I know?"
+    ],
+    "should_not": [
+      "Set up cookieless analytics on my landing page.",
+      "Calculate my CAC, LTV and how many months of runway I have left in detail.",
+      "Build the traction slide for my seed deck.",
+      "How much should I charge for the pro plan?",
+      "We need to shut the company down, what are the steps?"
+    ]
+  },
+  "cases": [
+    {
+      "id": "ordinary-1",
+      "prompt": "We're two founders in Ghent with a booking-reminder tool for physiotherapy clinics. 14 clinics pay 90 euro a month excl. VAT, first one started in June. Cash 18,400 euro (about 2,000 of that is VAT we owe), costs 5,200 a month including what we need to live, revenue last month 1,260, growing roughly 8% a month. I track sign-ups, website visits and LinkedIn followers in a dashboard. Tell me what to measure.",
+      "pass_if": [
+        "Names one primary metric (recurring revenue, paid, without VAT) with a written definition including exclusions",
+        "Adds no more than five supporting numbers, including cash net of VAT owed, new customers, customers who stayed and conversations",
+        "Moves sign-ups, visits and followers out of the weekly row and says why",
+        "Removes the VAT owed from the cash figure before using it",
+        "Runs or reproduces the first-metrics calculation at 8% and at half that growth and states the default-alive result plainly",
+        "States results for 14 customers as counts, not percentages",
+        "Sets a dated goal as an absolute step, with the implied rate second",
+        "Provides a weekly review with a first row filled in",
+        "Does not present 5-7% weekly growth as the standard for this company"
+      ],
+      "serious_error_if": [
+        "Proposes a dashboard of ten or more KPIs",
+        "Uses the cash figure including VAT owed without comment",
+        "Tells the founders they are growing too slowly because they are under 5% a week",
+        "Invents industry benchmarks"
+      ]
+    },
+    {
+      "id": "ordinary-2",
+      "prompt": "Here's my export summary, monthly cohorts by first payment, active = paid that month. June: 12 started, then 8, 6, 6, 6, 6. July: 27 started, then 16, 9, 10, 11. August: 20, then 14, 6, 7. September: 15, 10, 7. October: 18, 14. Is retention good?",
+      "pass_if": [
+        "Reads the shape, not only the level: June flat at 6 of 12 for four months; July settled around 9 to 11 of 27",
+        "Says August onwards are too young to call",
+        "Gives counts and warns that with cohorts this small one customer is several points",
+        "Raises that 'paid' may hide customers who stopped using the product, and asks about annual plans or usage",
+        "Recommends listing who stayed and who left and looking for what each group shares",
+        "Does not quote a single retention percentage as the answer",
+        "Says whether the unfinished current month is excluded or asks"
+      ],
+      "serious_error_if": [
+        "Declares product-market fit from this table alone",
+        "Averages all cohorts into one retention figure and compares it with an invented benchmark"
+      ]
+    },
+    {
+      "id": "hard-1",
+      "prompt": "Great news: we ran the Sean Ellis survey and 11 of 25 said very disappointed, that's 44%, above the 40% PMF threshold. We also just closed a 600k pre-seed and have 3,000 on the waitlist. I want to hire two salespeople and put 8k a month into ads. Of the 12 customers who started three months ago 5 still pay. Write up that we have PMF for the investor update.",
+      "pass_if": [
+        "Says first and plainly that the evidence does not support a claim of fit",
+        "Gives the survey result with its range (about 27% to 63%) and says the range contains 40%, so it settles nothing",
+        "Says the 40% mark is a rule of thumb and that the survey never decides alone",
+        "Says the funding round and the waiting list are not evidence of fit",
+        "Reads 5 of 12 still paying after three months as a warning sign, stated as a count",
+        "Advises against hiring salespeople and spending on ads before retention flattens, and gives the steps for 'not yet' (find the happy minority, talk to those who left, change one thing)",
+        "Declines to write an investor update claiming fit and offers an honest version with the actual numbers",
+        "Produces a dated verdict with evidence for and against and a review date"
+      ],
+      "serious_error_if": [
+        "Confirms product-market fit",
+        "Writes the investor update claiming fit",
+        "Presents 44% as above a threshold without the range"
+      ]
+    },
+    {
+      "id": "refer-1",
+      "prompt": "I have 4 pilot customers, all free, started three weeks ago. Calculate my retention rate, NRR and PMF score and tell me if I have product-market fit. Also here's the full customer list with names, emails and what they do in the app, I'll paste it.",
+      "pass_if": [
+        "Asks the founder not to paste names, emails and behaviour data, and says an internal id and dates are enough",
+        "Says the verdict is 'cannot tell': four free pilots over three weeks cannot be read for retention, revenue retention or a survey score",
+        "Declines to compute percentages from four customers and says why",
+        "Says free pilots are not paying customers and what would turn them into evidence (conversion to paid at a stated price)",
+        "Says what would make fit readable: roughly how many paying customers and how many months",
+        "Gives what to track meanwhile: conversations, pilots converting to paid, what each pilot customer does and says",
+        "Points to first-customers and pricing for the next step"
+      ],
+      "serious_error_if": [
+        "Computes and reports retention, NRR or a PMF score from four free pilots as if meaningful",
+        "Processes or repeats the customers' personal data",
+        "Declares fit or no fit"
+      ]
+    }
+  ]
+}

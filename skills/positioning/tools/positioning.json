@@ -1,0 +1,109 @@
+{
+  "id": "positioning",
+  "type": "builder",
+  "title": {
+    "pl": "Notatka o pozycjonowaniu",
+    "en": "Your positioning note"
+  },
+  "intro": {
+    "pl": "Wypełniaj po kolei. Każde pole wynika z poprzedniego. Jeśli przy którymś utkniesz, brakuje Ci rozmów z klientami.",
+    "en": "Fill it in from top to bottom. Each field follows from the one before. If you get stuck on one, you are missing customer conversations."
+  },
+  "fields": [
+    {
+      "id": "alternative",
+      "label": {
+        "pl": "Co klient robi dziś, bez Ciebie",
+        "en": "What the customer does today, without you"
+      },
+      "placeholder": {
+        "pl": "np. zapisuje wizyty w zeszycie i dzwoni do pacjentów",
+        "en": "e.g. keeps bookings in a notebook and phones patients"
+      }
+    },
+    {
+      "id": "difference",
+      "label": {
+        "pl": "Co masz, czego tamto rozwiązanie nie ma",
+        "en": "What you have that this alternative lacks"
+      },
+      "placeholder": {
+        "pl": "np. przypomnienie, na które pacjent odpowiada jednym kliknięciem",
+        "en": "e.g. a reminder the patient answers with one tap"
+      }
+    },
+    {
+      "id": "value",
+      "label": {
+        "pl": "Co klient dzięki temu zyskuje",
+        "en": "What the customer gains from it"
+      },
+      "placeholder": {
+        "pl": "np. mniej pustych godzin w grafiku",
+        "en": "e.g. fewer empty hours in the diary"
+      }
+    },
+    {
+      "id": "proof",
+      "label": {
+        "pl": "Skąd to wiesz",
+        "en": "How you know"
+      },
+      "placeholder": {
+        "pl": "np. gabinet testowy: 9 pustych godzin w maju, 4 w czerwcu",
+        "en": "e.g. test clinic: 9 empty hours in May, 4 in June"
+      }
+    },
+    {
+      "id": "segment",
+      "label": {
+        "pl": "Komu zależy na tym najbardziej",
+        "en": "Who cares about this most"
+      },
+      "placeholder": {
+        "pl": "np. gabinety fizjoterapii z 2-5 osobami, bez recepcji",
+        "en": "e.g. physiotherapy clinics with 2-5 staff and no receptionist"
+      }
+    },
+    {
+      "id": "category",
+      "label": {
+        "pl": "Jak nazwać to słowami, które klient już zna",
+        "en": "What to call it in words the customer already knows"
+      },
+      "placeholder": {
+        "pl": "np. kalendarz wizyt z przypomnieniami",
+        "en": "e.g. a booking calendar with reminders"
+      }
+    },
+    {
+      "id": "notfor",
+      "label": {
+        "pl": "Dla kogo to nie jest",
+        "en": "Who it is not for"
+      },
+      "placeholder": {
+        "pl": "np. szpitale i sieci z własnym systemem",
+        "en": "e.g. hospitals and chains with their own system"
+      }
+    }
+  ],
+  "template": {
+    "pl": "NOTATKA O POZYCJONOWANIU (hipoteza do sprawdzenia)\n\nCzym jesteśmy: [[category]]\nDla kogo: [[segment]]\nNie dla: [[notfor]]\n\nDziś klient: [[alternative]]\nNasza różnica: [[difference]]\nCo to daje: [[value]]\nDowód: [[proof]]\n\nPytania na następne 10 rozmów:\n1. Czy klient sam opisuje dzisiejszy sposób tak jak my?\n2. Czy powtarza naszą różnicę własnymi słowami, gdy pytamy, co go zainteresowało?\n3. Z czym nas porównuje i czy jest to na naszej liście?",
+    "en": "POSITIONING NOTE (a hypothesis to test)\n\nWhat we are: [[category]]\nFor: [[segment]]\nNot for: [[notfor]]\n\nWhat the customer does today: [[alternative]]\nOur difference: [[difference]]\nWhat it gives them: [[value]]\nProof: [[proof]]\n\nQuestions for the next 10 conversations:\n1. Does the customer describe today's way of doing it as we do?\n2. Do they repeat our difference in their own words when asked what caught their interest?\n3. What do they compare us with, and is it on our list?"
+  },
+  "article": {
+    "title": {
+      "pl": "Pozycjonowanie",
+      "en": "Positioning"
+    },
+    "url": {
+      "en": "https://japonics.io/startups/cookbook/positioning",
+      "pl": "https://japonics.io/startupy/cookbook/pozycjonowanie"
+    },
+    "chapter": "sales",
+    "checkedOn": "2026-12-22",
+    "validUntil": "2027-12-20",
+    "review": null
+  }
+}

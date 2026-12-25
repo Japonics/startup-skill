@@ -1,0 +1,375 @@
+[
+  {
+    "topic": "Finding a specialist: Europe",
+    "sources": [
+      {
+        "title": "European e-Justice Portal: find a lawyer",
+        "url": "https://e-justice.europa.eu/topics/find-legal-professional/lawyers/general-information-and-terms-and-conditions_en",
+        "note": "Search run with the national bars.",
+        "opened": "2026-12-25"
+      },
+      {
+        "title": "European e-Justice Portal: find a legal professional",
+        "url": "https://e-justice.europa.eu/topics/find-legal-professional_en",
+        "note": "Entry page, also for notaries.",
+        "opened": "2026-12-25"
+      },
+      {
+        "title": "EIOPA: registers of insurance intermediaries",
+        "url": "https://register.eiopa.europa.eu/registers/register-of-insurance-intermediaries",
+        "note": "Leads to national registers.",
+        "opened": "2026-12-25"
+      },
+      {
+        "title": "EDPB: data protection officer, guide for small business",
+        "url": "https://www.edpb.europa.eu/sme-data-protection-guide/data-protection-officer_en",
+        "note": "When an officer is mandatory.",
+        "opened": "2026-12-25"
+      }
+    ]
+  },
+  {
+    "topic": "Registers by country",
+    "sources": [
+      {
+        "title": "Poland: register of advocates",
+        "url": "https://rejestradwokatow.pl/",
+        "note": "Official register of the bar.",
+        "opened": "2026-12-25"
+      },
+      {
+        "title": "Poland: search for legal advisers (radcowie prawni)",
+        "url": "https://szukajradcy.pl/",
+        "note": "Run by the chamber.",
+        "opened": "2026-12-25"
+      },
+      {
+        "title": "Poland: list of legal advisers",
+        "url": "https://kirp.pl/krajowa-wyszukiwarka-radcow-prawnych/",
+        "note": "National chamber.",
+        "opened": "2026-12-25"
+      },
+      {
+        "title": "Poland: list of tax advisers",
+        "url": "https://kidp.pl/wyszukaj-doradce-podatkowego",
+        "note": "Official list.",
+        "opened": "2026-12-25"
+      },
+      {
+        "title": "Poland: National Council of Notaries",
+        "url": "https://krn.org.pl/",
+        "note": "Home page.",
+        "opened": "2026-12-25"
+      },
+      {
+        "title": "Poland: Chamber of Patent Attorneys",
+        "url": "https://rzecznikpatentowy.org.pl/",
+        "note": "Home page.",
+        "opened": "2026-12-25"
+      },
+      {
+        "title": "Germany: register of lawyers",
+        "url": "https://www.bea-brak.de/bravsearch/",
+        "note": "Federal Bar.",
+        "opened": "2026-12-25"
+      },
+      {
+        "title": "Germany: register of tax advisers",
+        "url": "https://steuerberaterverzeichnis.berufs-org.de/",
+        "opened": "2026-12-25"
+      },
+      {
+        "title": "Germany: search for notaries",
+        "url": "https://www.notar.de/notarsuche",
+        "opened": "2026-12-25"
+      },
+      {
+        "title": "Germany: patent attorneys",
+        "url": "https://www.patentanwalt.de/de/",
+        "note": "Site of the chamber.",
+        "opened": "2026-12-25"
+      },
+      {
+        "title": "Germany: register of insurance intermediaries",
+        "url": "https://www.vermittlerregister.info/",
+        "opened": "2026-12-25"
+      },
+      {
+        "title": "France: directory of lawyers",
+        "url": "https://www.cnb.avocat.fr/annuaire-des-avocats-de-france",
+        "note": "National bar council.",
+        "opened": "2026-12-25"
+      },
+      {
+        "title": "France: directory of accountants",
+        "url": "https://annuaire.experts-comptables.org/",
+        "opened": "2026-12-25"
+      },
+      {
+        "title": "France: industrial property attorneys",
+        "url": "https://www.cncpi.fr/annuaire/rechercher_un_cpi/",
+        "opened": "2026-12-25"
+      },
+      {
+        "title": "France: Orias",
+        "url": "https://www.orias.fr/",
+        "note": "Register of intermediaries in insurance and finance.",
+        "opened": "2026-12-25"
+      },
+      {
+        "title": "Netherlands: find an advocate",
+        "url": "https://zoekeenadvocaat.advocatenorde.nl/",
+        "note": "Bar of the Netherlands.",
+        "opened": "2026-12-25"
+      },
+      {
+        "title": "Netherlands: Register Belastingadviseurs",
+        "url": "https://rb.nl/vind-een-register-belastingadviseur/",
+        "note": "Professional body of tax advisers.",
+        "opened": "2026-12-25"
+      },
+      {
+        "title": "Netherlands: NOB member search",
+        "url": "https://www.nob.net/ledenzoeker/",
+        "note": "Professional body of tax advisers.",
+        "opened": "2026-12-25"
+      },
+      {
+        "title": "Netherlands: NBA",
+        "url": "https://www.nba.nl/",
+        "note": "Professional body of accountants, home page.",
+        "opened": "2026-12-25"
+      },
+      {
+        "title": "Netherlands: notaries",
+        "url": "https://www.notaris.nl/",
+        "note": "Site for clients.",
+        "opened": "2026-12-25"
+      },
+      {
+        "title": "Estonia: find an advocate",
+        "url": "https://advokatuur.ee/en/find-advocates/advocates",
+        "note": "Estonian Bar Association.",
+        "opened": "2026-12-25"
+      },
+      {
+        "title": "Estonia: find a notary",
+        "url": "https://www.notar.ee/en/notaries",
+        "note": "Chamber of Notaries.",
+        "opened": "2026-12-25"
+      },
+      {
+        "title": "England and Wales: Solicitors Register",
+        "url": "https://www.sra.org.uk/consumers/register/",
+        "note": "Solicitors Regulation Authority.",
+        "opened": "2026-12-25"
+      },
+      {
+        "title": "England and Wales: barristers' record",
+        "url": "https://www.barstandardsboard.org.uk/for-the-public/search-a-barristers-record.html",
+        "note": "Bar Standards Board.",
+        "opened": "2026-12-25"
+      },
+      {
+        "title": "UK: register of patent and trade mark attorneys",
+        "url": "https://ipreg.org.uk/register",
+        "note": "IPReg.",
+        "opened": "2026-12-25"
+      },
+      {
+        "title": "UK: Chartered Institute of Taxation",
+        "url": "https://www.tax.org.uk/",
+        "note": "Home page.",
+        "opened": "2026-12-25"
+      }
+    ]
+  },
+  {
+    "topic": "Free and cheaper help",
+    "sources": [
+      {
+        "title": "Your Europe Advice",
+        "url": "https://europa.eu/youreurope/advice/index_en.htm",
+        "note": "Free answers on EU rights.",
+        "opened": "2026-12-25"
+      },
+      {
+        "title": "European IP Helpdesk",
+        "url": "https://intellectual-property-helpdesk.ec.europa.eu/regional-helpdesks/european-ip-helpdesk_en",
+        "note": "Free first line help.",
+        "opened": "2026-12-25"
+      },
+      {
+        "title": "e-Justice Portal: legal aid",
+        "url": "https://e-justice.europa.eu/topics/taking-legal-action/legal-aid_en",
+        "note": "Overview.",
+        "opened": "2026-12-25"
+      },
+      {
+        "title": "Poland: act on free legal help",
+        "url": "https://api.sejm.gov.pl/eli/acts/DU/2024/1534/text/U/D20241534Lj.pdf",
+        "note": "Arts 3 and 4.",
+        "opened": "2026-12-25"
+      },
+      {
+        "title": "Poland: free legal help points",
+        "url": "https://www.gov.pl/web/nieodplatna-pomoc",
+        "note": "Ministry of Justice.",
+        "opened": "2026-12-25"
+      },
+      {
+        "title": "Germany: lawyer's hour of IHK Berlin",
+        "url": "https://www.ihk.de/berlin/service-und-beratung/recht-und-steuern/ihk-sprechstunden-recht/rechtssprechstunde-fuer-unternehmer-5476048",
+        "note": "Example of a chamber's offer.",
+        "opened": "2026-12-25"
+      },
+      {
+        "title": "Germany: founder advice of IHK Rhein-Neckar",
+        "url": "https://www.ihk.de/rhein-neckar/sprechstunden-startercenter",
+        "note": "Example of a chamber's offer.",
+        "opened": "2026-12-25"
+      },
+      {
+        "title": "France: consulting a lawyer free of charge",
+        "url": "https://www.service-public.fr/particuliers/vosdroits/F20706",
+        "note": "Official guide.",
+        "opened": "2026-12-25"
+      },
+      {
+        "title": "France: free sessions of patent attorneys",
+        "url": "https://www.cncpi.fr/annuaire/consultations_gratuites_paris_et_regions/",
+        "opened": "2026-12-25"
+      },
+      {
+        "title": "Netherlands: Juridisch Loket",
+        "url": "https://www.juridischloket.nl/",
+        "note": "For people with a low income.",
+        "opened": "2026-12-25"
+      },
+      {
+        "title": "Netherlands: Clinic",
+        "url": "https://clinic.nl/",
+        "note": "Student clinic for media, IP, IT and privacy law.",
+        "opened": "2026-12-25"
+      },
+      {
+        "title": "Estonia: legal consultations of the Chamber of Commerce",
+        "url": "https://koda.ee/en/services/legal-consultations",
+        "note": "One free hour a year for members.",
+        "opened": "2026-12-25"
+      },
+      {
+        "title": "Estonia: state-supported legal advice",
+        "url": "https://www.juristaitab.ee/",
+        "opened": "2026-12-25"
+      },
+      {
+        "title": "UK: LawWorks clinics",
+        "url": "https://www.lawworks.org.uk/legal-advice-individuals/find-legal-advice-clinic-near-you",
+        "note": "Search by place and field.",
+        "opened": "2026-12-25"
+      },
+      {
+        "title": "UK: qLegal",
+        "url": "https://www.qmul.ac.uk/qlegal/",
+        "note": "University clinic for start-ups.",
+        "opened": "2026-12-25"
+      }
+    ]
+  },
+  {
+    "topic": "Secrecy, privilege, fees",
+    "sources": [
+      {
+        "title": "Poland: Law on the bar, Art. 6",
+        "url": "https://api.sejm.gov.pl/eli/acts/DU/2024/1564/text.pdf",
+        "note": "Secrecy of advocates.",
+        "opened": "2026-12-25"
+      },
+      {
+        "title": "Poland: act on legal advisers, Art. 3",
+        "url": "https://api.sejm.gov.pl/eli/acts/DU/2024/499/text.pdf",
+        "note": "Secrecy of legal advisers.",
+        "opened": "2026-12-25"
+      },
+      {
+        "title": "Poland: act on tax advice, Art. 37",
+        "url": "https://api.sejm.gov.pl/eli/acts/DU/2021/2117/text.pdf",
+        "note": "Secrecy of tax advisers.",
+        "opened": "2026-12-25"
+      },
+      {
+        "title": "Germany: BRAO § 43a",
+        "url": "https://www.gesetze-im-internet.de/brao/__43a.html",
+        "note": "Duties of lawyers.",
+        "opened": "2026-12-25"
+      },
+      {
+        "title": "Germany: StBerG § 57",
+        "url": "https://www.gesetze-im-internet.de/stberg/__57.html",
+        "note": "Duties of tax advisers.",
+        "opened": "2026-12-25"
+      },
+      {
+        "title": "Germany: StGB § 203",
+        "url": "https://www.gesetze-im-internet.de/stgb/__203.html",
+        "note": "Breach of private secrets.",
+        "opened": "2026-12-25"
+      },
+      {
+        "title": "Germany: StPO § 53",
+        "url": "https://www.gesetze-im-internet.de/stpo/__53.html",
+        "note": "Right to refuse testimony.",
+        "opened": "2026-12-25"
+      },
+      {
+        "title": "Germany: RDG § 3",
+        "url": "https://www.gesetze-im-internet.de/rdg/__3.html",
+        "note": "Who may give legal services.",
+        "opened": "2026-12-25"
+      },
+      {
+        "title": "Germany: RVG § 34",
+        "url": "https://www.gesetze-im-internet.de/rvg/__34.html",
+        "note": "Fee for advice.",
+        "opened": "2026-12-25"
+      },
+      {
+        "title": "Germany: RVG § 3a",
+        "url": "https://www.gesetze-im-internet.de/rvg/__3a.html",
+        "note": "Form of the fee agreement.",
+        "opened": "2026-12-25"
+      },
+      {
+        "title": "Netherlands: Advocatenwet",
+        "url": "https://repository.officiele-overheidspublicaties.nl/bwb/BWBR0002093/2026-01-01_0/xml/BWBR0002093_2026-01-01_0.xml",
+        "note": "Arts 8a, 10a, 11a.",
+        "opened": "2026-12-25"
+      },
+      {
+        "title": "France: how a lawyer is paid",
+        "url": "https://www.service-public.fr/particuliers/vosdroits/F15018",
+        "note": "Official guide on the fee agreement and disputes.",
+        "opened": "2026-12-25"
+      },
+      {
+        "title": "England and Wales: SRA on costs",
+        "url": "https://www.sra.org.uk/consumers/instructing/costs-legal-aid/",
+        "note": "What a solicitor must tell about costs.",
+        "opened": "2026-12-25"
+      },
+      {
+        "title": "R (Prudential plc) v Special Commissioner of Income Tax [2013] UKSC 1",
+        "url": "https://caselaw.nationalarchives.gov.uk/uksc/2013/1",
+        "note": "No legal advice privilege for accountants' tax advice.",
+        "opened": "2026-12-25"
+      },
+      {
+        "title": "Upper Tribunal, [2026] UKUT 81 (IAC)",
+        "url": "https://caselaw.nationalarchives.gov.uk/ukut/iac/2026/81",
+        "note": "Paragraph 21: confidential documents in open AI tools.",
+        "opened": "2026-12-25"
+      }
+    ]
+  }
+]

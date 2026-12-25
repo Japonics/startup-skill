@@ -1,0 +1,186 @@
+{
+  "id": "selling-to-consumers",
+  "type": "calculator",
+  "title": {
+    "pl": "Ile oddać po odstąpieniu od subskrypcji",
+    "en": "How much to refund when a subscriber withdraws"
+  },
+  "intro": {
+    "pl": "Dla usługi cyfrowej, na przykład aplikacji z abonamentem. Nie dotyczy plików do pobrania ani towarów.",
+    "en": "For a digital service, such as a subscription app. It does not cover downloads or goods."
+  },
+  "inputs": [
+    {
+      "id": "price",
+      "label": {
+        "pl": "Zapłacona cena",
+        "en": "Price paid"
+      },
+      "unit": {
+        "pl": "euro",
+        "en": "EUR"
+      },
+      "value": 120,
+      "min": 0,
+      "max": 5000,
+      "step": 5
+    },
+    {
+      "id": "period",
+      "label": {
+        "pl": "Opłacony okres",
+        "en": "Period paid for"
+      },
+      "unit": {
+        "pl": "dni",
+        "en": "days"
+      },
+      "value": 365,
+      "min": 1,
+      "max": 1095,
+      "step": 1
+    },
+    {
+      "id": "used",
+      "label": {
+        "pl": "Dni od zawarcia umowy",
+        "en": "Days since the contract"
+      },
+      "unit": {
+        "pl": "dni",
+        "en": "days"
+      },
+      "value": 10,
+      "min": 0,
+      "max": 365,
+      "step": 1
+    },
+    {
+      "id": "informed",
+      "label": {
+        "pl": "Czy klient dostał pouczenie o odstąpieniu?",
+        "en": "Did the customer get the withdrawal notice?"
+      },
+      "value": 1,
+      "options": [
+        {
+          "label": {
+            "pl": "Tak",
+            "en": "Yes"
+          },
+          "value": 1
+        },
+        {
+          "label": {
+            "pl": "Nie",
+            "en": "No"
+          },
+          "value": 0
+        }
+      ]
+    },
+    {
+      "id": "asked",
+      "label": {
+        "pl": "Czy wyraźnie zażądał startu przed upływem 14 dni?",
+        "en": "Did they expressly ask to start within the 14 days?"
+      },
+      "value": 1,
+      "options": [
+        {
+          "label": {
+            "pl": "Tak, mam zapis",
+            "en": "Yes, it is on record"
+          },
+          "value": 1
+        },
+        {
+          "label": {
+            "pl": "Nie",
+            "en": "No"
+          },
+          "value": 0
+        }
+      ]
+    }
+  ],
+  "outputs": [
+    {
+      "id": "refund",
+      "label": {
+        "pl": "Do zwrotu",
+        "en": "To refund"
+      },
+      "formula": "used <= 14 || informed == 0 ? price - (informed == 1 && asked == 1 ? price * min(used, period) / period : 0) : 0",
+      "format": "money",
+      "currency": "EUR",
+      "primary": true
+    },
+    {
+      "id": "kept",
+      "label": {
+        "pl": "Zostaje u Ciebie",
+        "en": "You keep"
+      },
+      "formula": "price - refund",
+      "format": "money",
+      "currency": "EUR"
+    }
+  ],
+  "bars": [
+    "refund",
+    "kept"
+  ],
+  "verdicts": [
+    {
+      "when": "informed == 0",
+      "tone": "bad",
+      "text": {
+        "pl": "Bez pouczenia klient może odstąpić nawet przez 12 miesięcy dłużej i nie płaci za wykorzystany czas.",
+        "en": "Without the notice the customer can withdraw for up to 12 months longer and pays nothing for the time used."
+      }
+    },
+    {
+      "when": "used > 14",
+      "tone": "neutral",
+      "text": {
+        "pl": "Ustawowe 14 dni minęło. Zwrot zależy już od Twojego regulaminu albo od reklamacji.",
+        "en": "The statutory 14 days have passed. A refund now depends on your own terms or on a complaint."
+      }
+    },
+    {
+      "when": "asked == 0",
+      "tone": "warn",
+      "text": {
+        "pl": "Bez wyraźnego żądania startu oddajesz całość. Dodaj osobne pole przy zakupie.",
+        "en": "Without an express request to start you refund everything. Add a separate box at checkout."
+      }
+    },
+    {
+      "when": "true",
+      "tone": "good",
+      "text": {
+        "pl": "Oddajesz cenę pomniejszoną o wykorzystane dni.",
+        "en": "You refund the price less the days used."
+      }
+    }
+  ],
+  "note": {
+    "pl": "Rachunek według dyrektywy o prawach konsumentów 2011/83, takiej samej logiki używa prawo brytyjskie. Zakłada równą cenę za każdy dzień. Twój regulamin może dawać klientowi więcej.",
+    "en": "Based on the Consumer Rights Directive 2011/83, and UK law uses the same logic. It assumes the same price for every day. Your own terms may give the customer more."
+  },
+  "article": {
+    "title": {
+      "pl": "Sprzedaż konsumentom",
+      "en": "Selling to consumers"
+    },
+    "url": {
+      "en": "https://japonics.io/startups/cookbook/selling-to-consumers",
+      "pl": "https://japonics.io/startupy/cookbook/sprzedaz-konsumentom"
+    },
+    "chapter": "product-law",
+    "checkedOn": "2026-12-22",
+    "validUntil": "2027-06-20",
+    "review": "lawyer"
+  }
+}

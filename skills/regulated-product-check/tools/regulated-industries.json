@@ -1,0 +1,123 @@
+{
+  "id": "regulated-industries",
+  "type": "builder",
+  "title": {
+    "pl": "Opis produktu dla urzędu lub prawnika",
+    "en": "Product description for a regulator or lawyer"
+  },
+  "intro": {
+    "pl": "Jedna strona, bez języka reklamy. Taki opis przyda się też inwestorowi.",
+    "en": "One page, without advertising language. An investor will find it useful too."
+  },
+  "fields": [
+    {
+      "id": "company",
+      "label": {
+        "pl": "Firma i kontakt",
+        "en": "Company and contact"
+      },
+      "placeholder": {
+        "pl": "Przykład GmbH, Wiedeń, numer w rejestrze, e-mail",
+        "en": "Example GmbH, Vienna, register number, email"
+      }
+    },
+    {
+      "id": "countries",
+      "label": {
+        "pl": "Kraj firmy i kraje klientów",
+        "en": "Company's country and customers' countries"
+      },
+      "placeholder": {
+        "pl": "Austria, a od przyszłego roku także Czechy",
+        "en": "Austria, and Czechia from next year"
+      }
+    },
+    {
+      "id": "does",
+      "label": {
+        "pl": "Co robi produkt, krok po kroku",
+        "en": "What the product does, step by step"
+      },
+      "placeholder": {
+        "pl": "Klient płaci w aplikacji. Pieniądze trafiają na nasze konto. Po wizycie przekazujemy je gabinetowi.",
+        "en": "The customer pays in the app. The money reaches our account. After the visit we pass it on to the clinic."
+      },
+      "multiline": true
+    },
+    {
+      "id": "who",
+      "label": {
+        "pl": "Kto używa wyniku i co z nim robi",
+        "en": "Who uses the result and what they do with it"
+      },
+      "placeholder": {
+        "pl": "recepcja gabinetu, potwierdza wizytę",
+        "en": "the clinic's front desk, to confirm the visit"
+      }
+    },
+    {
+      "id": "claims",
+      "label": {
+        "pl": "Co obiecujemy klientom",
+        "en": "What we promise customers"
+      },
+      "placeholder": {
+        "pl": "zwrot pieniędzy, gdy wizyta się nie odbędzie",
+        "en": "a refund if the visit does not take place"
+      },
+      "multiline": true
+    },
+    {
+      "id": "touch",
+      "label": {
+        "pl": "Czyje pieniądze, zdrowie lub dane są w grze",
+        "en": "Whose money, health or data is involved"
+      },
+      "placeholder": {
+        "pl": "pieniądze pacjentów, dane kontaktowe",
+        "en": "patients' money, contact details"
+      }
+    },
+    {
+      "id": "view",
+      "label": {
+        "pl": "Nasze stanowisko",
+        "en": "Our position"
+      },
+      "placeholder": {
+        "pl": "Uważamy, że przekazywanie pieniędzy jest usługą płatniczą, i chcemy powierzyć je licencjonowanemu operatorowi.",
+        "en": "We believe that passing the money on is a payment service, and we want a licensed provider to handle it."
+      },
+      "multiline": true
+    },
+    {
+      "id": "question",
+      "label": {
+        "pl": "Jedno pytanie",
+        "en": "One question"
+      },
+      "placeholder": {
+        "pl": "Czy w tym modelu sami potrzebujemy wpisu do rejestru?",
+        "en": "In this model, do we need to be registered ourselves?"
+      }
+    }
+  ],
+  "template": {
+    "pl": "Opis produktu i pytanie\n\nFirma: [[company]]\nKraje: [[countries]]\n\n1. Co robi produkt\n[[does]]\n\n2. Kto korzysta z wyniku\n[[who]]\n\n3. Co obiecujemy klientom\n[[claims]]\n\n4. Co jest w grze\n[[touch]]\n\n5. Nasze stanowisko\n[[view]]\n\n6. Pytanie\n[[question]]\n\nEtap: produkt nie jest jeszcze dostępny dla klientów / jest w testach (skreśl niepotrzebne).\nZałączniki: schemat przepływu, zrzuty ekranu, treść strony.",
+    "en": "Product description and question\n\nCompany: [[company]]\nCountries: [[countries]]\n\n1. What the product does\n[[does]]\n\n2. Who uses the result\n[[who]]\n\n3. What we promise customers\n[[claims]]\n\n4. What is at stake\n[[touch]]\n\n5. Our position\n[[view]]\n\n6. Question\n[[question]]\n\nStage: the product is not yet available to customers / is being tested (delete as appropriate).\nAttachments: flow diagram, screenshots, website copy."
+  },
+  "article": {
+    "title": {
+      "pl": "Produkt w branży regulowanej",
+      "en": "Products in regulated industries"
+    },
+    "url": {
+      "en": "https://japonics.io/startups/cookbook/regulated-industries",
+      "pl": "https://japonics.io/startupy/cookbook/produkt-w-branzy-regulowanej"
+    },
+    "chapter": "product-law",
+    "checkedOn": "2026-12-22",
+    "validUntil": "2027-03-22",
+    "review": "lawyer"
+  }
+}

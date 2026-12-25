@@ -1,0 +1,134 @@
+{
+  "id": "security",
+  "type": "checklist",
+  "title": {
+    "pl": "Lista na jedno popołudnie",
+    "en": "One afternoon's list"
+  },
+  "groups": [
+    {
+      "title": {
+        "pl": "Dziś",
+        "en": "Today"
+      },
+      "items": [
+        {
+          "text": {
+            "pl": "Dwuskładnikowe logowanie do poczty",
+            "en": "Two-factor sign-in for email"
+          },
+          "hint": {
+            "pl": "Najlepiej klucz dostępu (passkey) lub klucz sprzętowy, potem aplikacja. Kod z SMS zostaw na koniec.",
+            "en": "Ideally a passkey or a hardware key, then an app. Leave text message codes for last."
+          }
+        },
+        {
+          "text": {
+            "pl": "Menedżer haseł i inne hasło do każdej usługi",
+            "en": "A password manager and a different password for every service"
+          },
+          "hint": {
+            "pl": "Do logowania do menedżera wystarczą trzy lub więcej przypadkowych słów. Resztę haseł wylosuje program.",
+            "en": "For the manager itself use three or more random words. Let the program generate the rest."
+          }
+        },
+        {
+          "text": {
+            "pl": "Dwóch administratorów każdej ważnej usługi",
+            "en": "Two administrators for every important service"
+          },
+          "hint": {
+            "pl": "Działasz w pojedynkę? Przechowaj kody zapasowe w bezpiecznym miejscu poza komputerem.",
+            "en": "Working alone? Keep recovery codes somewhere safe, away from your computer."
+          }
+        },
+        {
+          "text": {
+            "pl": "Automatyczne aktualizacje i szyfrowanie dysków",
+            "en": "Automatic updates and disk encryption"
+          }
+        },
+        {
+          "text": {
+            "pl": "Klucze API poza kodem i poza rozmową z AI",
+            "en": "API keys kept out of the code and out of AI chats"
+          },
+          "hint": {
+            "pl": "Klucz, który już tam trafił, wymień na nowy.",
+            "en": "If a key has already ended up there, replace it."
+          }
+        },
+        {
+          "text": {
+            "pl": "Środowisko testowe bez prawdziwych danych klientów",
+            "en": "A test environment without real customer data"
+          }
+        },
+        {
+          "text": {
+            "pl": "Lista kont do zamknięcia, gdy ktoś odchodzi",
+            "en": "A list of accounts to close when someone leaves"
+          }
+        }
+      ]
+    },
+    {
+      "title": {
+        "pl": "Przed pierwszym klientem",
+        "en": "Before the first customer"
+      },
+      "items": [
+        {
+          "text": {
+            "pl": "Test: jeden użytkownik nie widzi danych drugiego",
+            "en": "Test: one user cannot see another user's data"
+          }
+        },
+        {
+          "text": {
+            "pl": "Limit prób logowania",
+            "en": "A limit on sign-in attempts"
+          }
+        },
+        {
+          "text": {
+            "pl": "Rejestr błędów, który ktoś czyta",
+            "en": "An error log that somebody reads"
+          }
+        },
+        {
+          "text": {
+            "pl": "Alert kosztów w chmurze",
+            "en": "A cloud cost alert"
+          }
+        },
+        {
+          "text": {
+            "pl": "Kopia danych, którą udało się odtworzyć",
+            "en": "A data backup you have managed to restore"
+          }
+        },
+        {
+          "text": {
+            "pl": "Ustalone, kto reaguje i kogo zawiadamia, gdy coś się stanie",
+            "en": "Agreed who responds and who they notify when something happens"
+          }
+        }
+      ]
+    }
+  ],
+  "article": {
+    "title": {
+      "pl": "Bezpieczeństwo w jedno popołudnie",
+      "en": "Security in one afternoon"
+    },
+    "url": {
+      "en": "https://japonics.io/startups/cookbook/security-in-one-afternoon",
+      "pl": "https://japonics.io/startupy/cookbook/bezpieczenstwo-w-jedno-popoludnie"
+    },
+    "chapter": "product",
+    "checkedOn": "2026-12-22",
+    "validUntil": "2027-06-20",
+    "review": "lawyer"
+  }
+}

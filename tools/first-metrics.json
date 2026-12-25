@@ -1,0 +1,185 @@
+{
+  "id": "first-metrics",
+  "type": "calculator",
+  "title": {
+    "pl": "Czy dotrwasz do rentowności",
+    "en": "Will you make it to break-even"
+  },
+  "intro": {
+    "pl": "Zakładamy stałe koszty i równy wzrost przychodu co miesiąc. Kwoty netto.",
+    "en": "This assumes constant costs and the same revenue growth every month. Amounts without VAT."
+  },
+  "inputs": [
+    {
+      "id": "cash",
+      "label": {
+        "pl": "Pieniądze na koncie firmy",
+        "en": "Cash in the company account"
+      },
+      "hint": {
+        "pl": "Bez kwot odłożonych na VAT i podatki.",
+        "en": "Without money set aside for VAT and taxes."
+      },
+      "unit": {
+        "pl": "€",
+        "en": "€"
+      },
+      "value": 30000,
+      "min": 0,
+      "max": 2000000,
+      "step": 500
+    },
+    {
+      "id": "costs",
+      "label": {
+        "pl": "Koszty miesięczne",
+        "en": "Monthly costs"
+      },
+      "hint": {
+        "pl": "Razem z Twoją wypłatą. Jeśli jej nie bierzesz, wpisz kwotę, której potrzebujesz.",
+        "en": "Including your own pay. If you take none, enter the amount you need."
+      },
+      "unit": {
+        "pl": "€",
+        "en": "€"
+      },
+      "value": 6000,
+      "min": 0,
+      "max": 300000,
+      "step": 100
+    },
+    {
+      "id": "revenue",
+      "label": {
+        "pl": "Przychód w ostatnim miesiącu",
+        "en": "Revenue last month"
+      },
+      "unit": {
+        "pl": "€",
+        "en": "€"
+      },
+      "value": 2200,
+      "min": 100,
+      "max": 300000,
+      "step": 50
+    },
+    {
+      "id": "growth",
+      "label": {
+        "pl": "Wzrost przychodu z miesiąca na miesiąc",
+        "en": "Revenue growth month on month"
+      },
+      "hint": {
+        "pl": "Średnia z ostatnich trzech miesięcy.",
+        "en": "The average of the last three months."
+      },
+      "unit": {
+        "pl": "%",
+        "en": "%"
+      },
+      "value": 10,
+      "min": 0.5,
+      "max": 50,
+      "step": 0.5
+    }
+  ],
+  "outputs": [
+    {
+      "id": "months",
+      "label": {
+        "pl": "Miesiące do rentowności",
+        "en": "Months to break-even"
+      },
+      "formula": "revenue >= costs ? 0 : ceil(((pow(costs / max(revenue, 1), 0.000001) - 1) * 1000000) / ((pow(1 + max(growth, 0.5) / 100, 0.000001) - 1) * 1000000) - 0.0001)",
+      "format": "number",
+      "digits": 0
+    },
+    {
+      "id": "need",
+      "label": {
+        "pl": "Pieniądze potrzebne po drodze",
+        "en": "Cash needed on the way"
+      },
+      "formula": "months > 0 ? costs * (months - 1) - revenue * (pow(1 + max(growth, 0.5) / 100, months) - (1 + max(growth, 0.5) / 100)) / (max(growth, 0.5) / 100) : 0",
+      "format": "money",
+      "currency": "EUR"
+    },
+    {
+      "id": "left",
+      "label": {
+        "pl": "Zostanie w najtrudniejszym momencie",
+        "en": "Left at the lowest point"
+      },
+      "formula": "cash - need",
+      "format": "money",
+      "currency": "EUR",
+      "primary": true
+    },
+    {
+      "id": "flat",
+      "label": {
+        "pl": "Na ile miesięcy starczy bez wzrostu",
+        "en": "Months of cash with no growth"
+      },
+      "formula": "costs > revenue ? cash / (costs - revenue) : 0",
+      "format": "number",
+      "digits": 1
+    }
+  ],
+  "bars": [
+    "need",
+    "left"
+  ],
+  "verdicts": [
+    {
+      "when": "revenue >= costs",
+      "tone": "good",
+      "text": {
+        "pl": "Przychód pokrywa koszty. Pilnuj, by żaden klient nie odpowiadał za większość tej kwoty.",
+        "en": "Revenue covers your costs. Make sure no single customer accounts for most of it."
+      }
+    },
+    {
+      "when": "left < 0",
+      "tone": "bad",
+      "text": {
+        "pl": "Przy tym wzroście pieniądze skończą się przed rentownością. Zmień koszty lub cenę teraz, bo szukanie finansowania trwa miesiącami.",
+        "en": "At this growth the money runs out before break-even. Change costs or price now, because raising money takes months."
+      }
+    },
+    {
+      "when": "left < costs * 2",
+      "tone": "bad",
+      "text": {
+        "pl": "Dotrwasz, ale z zapasem mniejszym niż dwa miesiące kosztów. Jeden spóźniony przelew może to zmienić.",
+        "en": "You make it, with less than two months of costs in reserve. One late payment could change that."
+      }
+    },
+    {
+      "when": "true",
+      "tone": "good",
+      "text": {
+        "pl": "Przy obecnym wzroście dotrwasz do rentowności z zapasem. Sprawdź jeszcze wynik dla połowy tego wzrostu.",
+        "en": "At today's growth you reach break-even with a reserve. Now check the result at half that growth."
+      }
+    }
+  ],
+  "note": {
+    "pl": "Model jest uproszczony. Nie uwzględnia podatków, sezonowości, opóźnionych płatności ani kosztów rosnących z liczbą klientów. Dwa miesiące zapasu to nasza orientacyjna granica.",
+    "en": "A simplified model. It leaves out taxes, seasonality, late payments and costs that rise with the number of customers. The two-month reserve is our rough guide."
+  },
+  "article": {
+    "title": {
+      "pl": "Metryki na start",
+      "en": "Metrics to begin with"
+    },
+    "url": {
+      "en": "https://japonics.io/startups/cookbook/first-metrics",
+      "pl": "https://japonics.io/startupy/cookbook/metryki-na-start"
+    },
+    "chapter": "sales",
+    "checkedOn": "2026-12-22",
+    "validUntil": "2027-12-20",
+    "review": null
+  }
+}

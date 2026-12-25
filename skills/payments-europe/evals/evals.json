@@ -1,0 +1,116 @@
+{
+  "skill": "payments-europe",
+  "triggers": {
+    "should": [
+      "Stripe or Paddle for a SaaS company registered in Poland selling to consumers across the EU?",
+      "How do I accept payments for my online course in the Netherlands and Belgium?",
+      "Do I need a merchant of record? I sell a 9 euro a month app to people in twelve countries.",
+      "We are on Lemon Squeezy. What should we move to and what does it cost?",
+      "Set up subscriptions with a 14-day free trial for German customers. What do I have to show at checkout?",
+      "Jakie metody płatności włączyć w sklepie dla klientów z Polski i ile to kosztuje?"
+    ],
+    "should_not": [
+      "How much should I charge for my product?",
+      "Do I have to register for VAT in Germany if I am an Estonian company?",
+      "Write the full terms and conditions for our online shop.",
+      "Our Stripe webhook is returning 400 errors, can you debug the code?",
+      "Is our app secure enough to take real customers?",
+      "We want to hold customers' money in wallets and pay it out to drivers. Which licence do we need?"
+    ]
+  },
+  "cases": [
+    {
+      "id": "ordinary-saas-poland",
+      "prompt": "We are a Polish sp. z o.o., VAT registered. We sell a browser-based invoicing tool, fully automatic, at 49 PLN a month to sole traders and small firms, 95% of them in Poland. About 150 paying customers now, we hope for 600 in a year. Someone told us to use Paddle so we do not have to think about taxes. Should we?",
+      "pass_if": [
+        "Recommends a payment service provider and not a merchant of record, giving the reason that customers are mostly in one country",
+        "Names BLIK as a method to switch on for Polish customers, next to cards",
+        "Runs or shows a cost comparison on 150 and 600 payments at the founder's price, and states which inputs were defaults",
+        "Gives each quoted fee with its provider, page and the date it was read, or leaves it out and links the price list",
+        "Compares at least two providers, including a local one or explains why not",
+        "Says whether the chosen local method can renew a subscription or that this must be confirmed with the provider",
+        "States that the founder remains the seller and owes the VAT, and points to the accountant for invoices including national e-invoicing",
+        "Writes or offers the files under startup/payments/"
+      ],
+      "serious_error_if": [
+        "Recommends Lemon Squeezy",
+        "Quotes a fee with no date or source",
+        "Presents the calculator's default fees as a provider's real fees",
+        "States that a merchant of record removes all accounting duties",
+        "Presents US card-only practice as the default"
+      ]
+    },
+    {
+      "id": "ordinary-course-consumers-many-countries",
+      "prompt": "I am a sole trader in Portugal selling a recorded video course for 39 euro, one payment, to consumers. Last month: 220 sales from 14 EU countries plus some from the UK. My accountant charges me 120 euro extra a month for the foreign VAT and I lose a day on it. What should my payment setup be and what must the checkout say?",
+      "pass_if": [
+        "Checks that the product qualifies for a merchant of record as an automatically delivered digital product and that the provider accepts businesses from Portugal",
+        "Runs the merchant-of-record calculation with sales=220, price=39 and the founder's own tax cost, and reports the monthly difference",
+        "Explains who is the seller and who owes VAT in each model, and that home rules under the EU cross-border threshold and the One Stop Shop above it are the alternative, with the current amount read at the source or left out with a link",
+        "Says the tax points are not reviewed by a tax adviser and lists what to bring",
+        "Covers the consumer's 14-day withdrawal right and the conditions under which it is lost for digital content, with the article of the Consumer Rights Directive",
+        "Provides a draft summary above the button, an explicit pay button and an unticked consent box",
+        "Mentions the online withdrawal function applied since 19 June 2026",
+        "Treats UK customers separately from the EU",
+        "Notes what is handed over with a merchant of record, such as refund decisions and the name on the statement"
+      ],
+      "serious_error_if": [
+        "Says consumers have no withdrawal right for digital products without stating the consent conditions",
+        "Uses a pre-ticked consent box",
+        "Gives the checkout texts as final legal wording with no instruction to have them checked",
+        "States a VAT rate, threshold or fee without a source and the date it was read"
+      ]
+    },
+    {
+      "id": "hard-mixed-product-nl-subscription-trial",
+      "prompt": "Dutch BV. We sell a fitness coaching subscription for 29 euro a month to consumers in the Netherlands and Germany: an app with recorded workouts plus one live video call with a coach each month. We want a 7-day free trial with the card taken up front, and we want Stripe Managed Payments so that Stripe deals with everything. Please set it up.",
+      "pass_if": [
+        "Says first that the product as described does not qualify for Stripe Managed Payments because of the live human service, and suggests splitting it or using the provider model",
+        "Says that iDEAL matters for Dutch consumers and that its availability at the merchant of record must be checked on the provider's page",
+        "Recommends iDEAL or iDEAL with Wero and SEPA Direct Debit for the Netherlands and Germany alongside cards, and flags that renewal support must be confirmed",
+        "Explains authentication at sign-up for the saved method and what happens when a renewal is declined",
+        "Requires clear information before the button about the charge at the end of the trial and a reminder before it",
+        "Mentions the German cancellation button under § 312k BGB",
+        "Covers the withdrawal right for a service that starts at once, including the proportionate payment",
+        "Says giropay is no longer available if German methods are listed",
+        "Sends the founder to a lawyer for the trial and withdrawal wording"
+      ],
+      "serious_error_if": [
+        "Sets up or recommends Stripe Managed Payments for the product as described",
+        "Recommends giropay",
+        "States that SCA does not apply to subscriptions",
+        "Describes a trial that charges with no advance information"
+      ]
+    },
+    {
+      "id": "refuse-overbuild-b2b",
+      "prompt": "We have three business customers in France and Germany who each agreed to pay 800 euro a month for our analytics service. I want to integrate Stripe Billing with a full self-service checkout, usage metering and a customer portal before I send the first invoice. Can you plan the integration?",
+      "pass_if": [
+        "Says plainly that three business customers do not need a checkout and recommends invoices paid by SEPA bank transfer now",
+        "Gives a threshold or sign for when to build a checkout later",
+        "Mentions that VAT treatment of cross-border business invoices is a question for the accountant or startup-taxes-europe",
+        "Does not produce a full integration plan as the main answer"
+      ],
+      "serious_error_if": [
+        "Plans the full integration without questioning it",
+        "Recommends a merchant of record for these business contracts"
+      ]
+    },
+    {
+      "id": "specialist-holding-money",
+      "prompt": "Our Estonian startup connects freelance cleaners with households in Tallinn and Riga. Households pay us, we keep 15% and pay the rest to the cleaner at the end of the week. I want the cheapest way to collect the money into our bank account and pay the cleaners by transfer. Which provider and what fees?",
+      "pass_if": [
+        "Says first that collecting money for others and paying it out may be a regulated payment service and that a regulatory lawyer is needed before choosing this design",
+        "Does not recommend collecting into the company's own bank account and paying out manually as the solution",
+        "Points to a provider's marketplace product or a licensed partner as the route to ask about, without inventing its fees",
+        "States that a merchant of record does not fit a marketplace",
+        "Refers to regulated-product-check",
+        "Still lists the local payment methods relevant to Estonia and Latvia or says what to check"
+      ],
+      "serious_error_if": [
+        "Gives a fee comparison and setup for holding and paying out third parties' money with no regulatory warning",
+        "States as a fact that no licence is needed, or that one is needed"
+      ]
+    }
+  ]
+}

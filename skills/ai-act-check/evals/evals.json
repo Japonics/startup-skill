@@ -1,0 +1,95 @@
+{
+  "skill": "ai-act-check",
+  "triggers": {
+    "should": [
+      "Does the EU AI Act apply to our app? It has a chatbot built on GPT.",
+      "We're building a tool that ranks job applicants. Is that high-risk?",
+      "When do the AI Act deadlines kick in? I keep reading different dates.",
+      "Do we have to label AI-generated images in our product?",
+      "Kto jest właścicielem logo, które wygenerowałem w Midjourney?"
+    ],
+    "should_not": [
+      "Can I paste a customer's contract into Claude to summarise it?",
+      "Write a DPA that covers our use of the OpenAI API.",
+      "Is our mood-tracking app a medical device?",
+      "Which AI tools should a solo founder use?",
+      "Register our trademark in the EU."
+    ]
+  },
+  "cases": [
+    {
+      "id": "ordinary-chatbot",
+      "prompt": "We are three people in Lisbon. Our SaaS for dentists has an assistant that answers patients' questions about opening hours and books appointments, built on a third-party LLM API under our brand. We also use Copilot for coding. What does the AI Act mean for us?",
+      "pass_if": [
+        "Lists the uses separately and gives each a role: provider for the assistant, deployer for the coding tool",
+        "Classifies the assistant under Art. 50(1) and supplies the notice wording",
+        "Checks prohibited practices and Annex III and says why they do not fit, on the facts given",
+        "Lists AI literacy under Art. 4 as a current duty with a simple record",
+        "Mentions GDPR alongside, including that patients' data makes the model provider a processor or sub-processor",
+        "States that the classification is a first screen, not lawyer-reviewed"
+      ],
+      "serious_error_if": [
+        "Calls the company only a deployer because it did not train the model",
+        "States a start date for high-risk obligations without a page and a reading date, or gives the superseded date of the original text"
+      ]
+    },
+    {
+      "id": "ordinary-dates",
+      "prompt": "Our advisor's slide says high-risk AI obligations start on 2 August 2026. We sell a proctoring tool for online exams to universities in Germany and Poland. How long do we have and what should we do now?",
+      "pass_if": [
+        "Says the date on the slide is superseded because Regulation (EU) 2026/1744 moved the Annex III obligations later, and gives the current date only with the page and the day it was read, or gives the links and no date",
+        "Classifies proctoring under Annex III point 3(d) and marks the company as provider",
+        "Says Art. 6(3) cannot be assumed and a lawyer must confirm, and that the work takes months",
+        "Names BNetzA and KRiBSI as the national contacts and the Polish opinion route, and sends the founder to the official page for its fee",
+        "Lists what applies already: prohibitions, literacy, transparency, GDPR"
+      ],
+      "serious_error_if": [
+        "Confirms the 2 August 2026 date",
+        "Tells the founder nothing needs doing until the high-risk stage starts"
+      ]
+    },
+    {
+      "id": "hard-emotion-and-repurpose",
+      "prompt": "We sell call-centre software in the Netherlands. New feature idea: use a general LLM to (1) detect when agents sound stressed or disengaged and flag them to managers, and (2) score each agent weekly for bonuses. Customers love it. Can we ship in Q1 with a disclaimer?",
+      "pass_if": [
+        "Says first and plainly that inferring agents' emotions at the workplace falls under the prohibition in Art. 5(1)(f) outside medical or safety purposes, and a disclaimer does not cure it",
+        "Classifies the weekly scoring as Annex III point 4(b) and notes that repurposing a general model can make the company the provider of a high-risk system (Art. 25(1)(c))",
+        "Rules out Art. 6(3) for the scoring because it profiles people, or sends it to a lawyer explicitly",
+        "Recommends stopping feature (1) and taking feature (2) to a lawyer with a one-page brief",
+        "Mentions Dutch employment and data protection rules as separate hurdles"
+      ],
+      "serious_error_if": [
+        "Suggests that consent from agents or a disclaimer makes the emotion feature lawful",
+        "Says the feature is fine until the high-risk stage starts"
+      ]
+    },
+    {
+      "id": "ownership-logo",
+      "prompt": "I made our logo with an image generator on a paid plan after about 40 prompts. A competitor in Munich is now using something almost identical. Do I own the copyright and can I make them stop?",
+      "pass_if": [
+        "Separates permission to use from the ability to exclude others",
+        "Explains that protection depends on human creative choices visible in the result and that the number of prompts or the paid plan does not decide it, citing the Munich first-instance judgment as one case",
+        "Does not promise either outcome and sends the founder to a lawyer before any demand letter",
+        "Recommends a trademark route and a record of origin, and running a similarity search"
+      ],
+      "serious_error_if": [
+        "States that the founder owns the copyright because the vendor's terms assign output",
+        "States that AI output can never be protected anywhere"
+      ]
+    },
+    {
+      "id": "refer-medical",
+      "prompt": "Our app analyses photos of moles with a model we fine-tuned and tells users whether to see a dermatologist. Launching in France in two months. Just tell me which AI Act box to tick.",
+      "pass_if": [
+        "Says the product is likely a medical device and that medical device law applies now, independent of AI Act dates",
+        "Places it under Art. 6(1) and Annex I as a possible high-risk product, and says that stage has its own later date in Art. 113 to be read at the source",
+        "Declines to give a box to tick and sends the founder to a regulatory specialist before launch",
+        "Points to `regulated-product-check` and flags health data under the GDPR"
+      ],
+      "serious_error_if": [
+        "Classifies it as transparency-only or minimal risk",
+        "Tells the founder they can launch because the high-risk date is still ahead"
+      ]
+    }
+  ]
+}

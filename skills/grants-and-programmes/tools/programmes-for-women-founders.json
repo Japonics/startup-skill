@@ -1,0 +1,129 @@
+{
+  "id": "programmes-for-women-founders",
+  "type": "scorecard",
+  "title": {
+    "pl": "Czy Twoja firma pasuje do Women TechEU",
+    "en": "Does your company fit Women TechEU"
+  },
+  "intro": {
+    "en": "Open the current guidelines for applicants and tick what is true today. To qualify you need every point.",
+    "pl": "Otwórz aktualne wytyczne dla wnioskodawców i zaznacz to, co jest prawdą dzisiaj. Do kwalifikacji potrzebujesz wszystkich punktów."
+  },
+  "statements": [
+    {
+      "text": {
+        "pl": "Spółka jest zarejestrowana w Unii albo w kraju stowarzyszonym z programem Horyzont Europa.",
+        "en": "The company is registered in the EU or in a country associated with Horizon Europe."
+      },
+      "hint": {
+        "pl": "Na przykład w Norwegii, Szwajcarii, Wielkiej Brytanii, Serbii lub Ukrainie",
+        "en": "For example Norway, Switzerland, the United Kingdom, Serbia or Ukraine"
+      }
+    },
+    {
+      "text": {
+        "en": "The company's age is between the minimum and maximum in the guidelines.",
+        "pl": "Wiek spółki mieści się między minimum a maksimum z wytycznych."
+      }
+    },
+    {
+      "text": {
+        "pl": "Kobieta jest założycielką lub współzałożycielką.",
+        "en": "A woman is a founder or co-founder."
+      },
+      "hint": {
+        "en": "She took shares within the time the guidelines set after registration",
+        "pl": "Udziały objęła w czasie, który po rejestracji wyznaczają wytyczne"
+      }
+    },
+    {
+      "text": {
+        "pl": "Ta osoba pełni funkcję CEO, CTO lub podobną.",
+        "en": "She is the CEO, CTO or in a similar role."
+      }
+    },
+    {
+      "text": {
+        "en": "Women hold at least the share the guidelines require.",
+        "pl": "Kobiety mają łącznie co najmniej tyle udziałów, ile wymagają wytyczne."
+      }
+    },
+    {
+      "text": {
+        "en": "The company has raised less from investors than the limit in the guidelines.",
+        "pl": "Firma zebrała od inwestorów mniej, niż wynosi limit z wytycznych."
+      }
+    },
+    {
+      "text": {
+        "en": "The technology is within the readiness range (TRL) of the guidelines.",
+        "pl": "Technologia mieści się w przedziale gotowości (TRL) z wytycznych."
+      },
+      "hint": {
+        "pl": "Działa w laboratorium albo w warunkach zbliżonych do prawdziwych",
+        "en": "It works in a laboratory or in near-real conditions"
+      }
+    },
+    {
+      "text": {
+        "pl": "Produkt opiera się na nowej technologii i wykracza poza gotowe narzędzia.",
+        "en": "The product is based on new technology and goes beyond off-the-shelf tools."
+      }
+    },
+    {
+      "text": {
+        "pl": "Firma jest samodzielnym MŚP, bez dużego wspólnika.",
+        "en": "The company is an independent SME with no large shareholder."
+      }
+    }
+  ],
+  "results": [
+    {
+      "min": 0,
+      "title": {
+        "pl": "Szukaj innego programu",
+        "en": "Look for another programme"
+      },
+      "body": {
+        "pl": "Kilka warunków odpada. Rozważ EWA, EIT Jumpstarter albo program bez wymogu nowej technologii.",
+        "en": "Several conditions fail. Consider EWA, EIT Jumpstarter or a programme that does not require new technology."
+      }
+    },
+    {
+      "min": 50,
+      "title": {
+        "pl": "Sprawdź, co da się zmienić",
+        "en": "See what you can change"
+      },
+      "body": {
+        "pl": "Wiek firmy i TRL zmieniają się z czasem, więc możesz wrócić za kilka miesięcy. Udziałów nie przenoś tylko na papierze, bo mają odpowiadać prawdzie.",
+        "en": "Company age and TRL change with time, so you can return in a few months. Do not move shares on paper only, because they have to reflect the truth."
+      }
+    },
+    {
+      "min": 80,
+      "title": {
+        "pl": "Złóż formularz kwalifikacyjny",
+        "en": "Send the eligibility form"
+      },
+      "body": {
+        "en": "If you ticked every point, send the form this week. One missing? Clear it up first, because the number of attempts is limited.",
+        "pl": "Jeśli zaznaczasz wszystkie punkty, wyślij formularz w tym tygodniu. Brakuje jednego? Najpierw go wyjaśnij, bo liczba prób jest ograniczona."
+      }
+    }
+  ],
+  "article": {
+    "title": {
+      "pl": "UE: programy dla founderek",
+      "en": "EU: programmes for women founders"
+    },
+    "url": {
+      "en": "https://japonics.io/startups/cookbook/programmes-for-women-founders",
+      "pl": "https://japonics.io/startupy/cookbook/programy-dla-founderek"
+    },
+    "chapter": "programmes",
+    "checkedOn": "2026-12-22",
+    "validUntil": "2027-01-15",
+    "review": null
+  }
+}

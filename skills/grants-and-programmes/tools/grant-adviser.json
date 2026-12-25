@@ -1,0 +1,127 @@
+{
+  "id": "grant-adviser",
+  "type": "scorecard",
+  "title": {
+    "pl": "Oceń ofertę doradcy",
+    "en": "Score the adviser's offer"
+  },
+  "statements": [
+    {
+      "text": {
+        "pl": "Doradca zadał pytania o projekt, zanim podał cenę",
+        "en": "The adviser asked about the project before giving a price"
+      }
+    },
+    {
+      "text": {
+        "pl": "Wskazał konkretny nabór i kryteria, na których możemy stracić punkty",
+        "en": "They named a specific call and the criteria where we may lose points"
+      }
+    },
+    {
+      "text": {
+        "pl": "Mówi o szansach i ryzyku, nie gwarantuje wyniku",
+        "en": "They talk about chances and risk and do not guarantee the result"
+      }
+    },
+    {
+      "text": {
+        "pl": "Podał klientów z podobnym projektem, do których można zadzwonić",
+        "en": "They named clients with a similar project whom we can call"
+      },
+      "hint": {
+        "pl": "Zapytaj ich także o rozliczenie dotacji",
+        "en": "Ask them about settling the grant too"
+      }
+    },
+    {
+      "text": {
+        "pl": "Wiemy, kto z imienia i nazwiska napisze wniosek",
+        "en": "We know by name who will write the application"
+      }
+    },
+    {
+      "text": {
+        "pl": "Prowizja liczy się od kwoty wypłaconej, a nie przyznanej",
+        "en": "The commission is based on money paid out, not awarded"
+      }
+    },
+    {
+      "text": {
+        "pl": "Umowa mówi, ile zapłacimy, gdy zrezygnujemy lub nie dostaniemy dotacji",
+        "en": "The contract says what we pay if we withdraw or do not get the grant"
+      }
+    },
+    {
+      "text": {
+        "pl": "Mamy własne konto w systemie wniosków i kopię wszystkiego, co wysłano",
+        "en": "We have our own account in the application system and a copy of everything sent"
+      }
+    },
+    {
+      "text": {
+        "pl": "Doradca ani jego spółka nie są wykonawcą w naszym projekcie",
+        "en": "Neither the adviser nor their company is a contractor in our project"
+      },
+      "hint": {
+        "pl": "Jeśli są, sprawdź w regulaminie zasady konfliktu interesów",
+        "en": "If they are, check the conflict of interest rules of the call"
+      }
+    },
+    {
+      "text": {
+        "pl": "Umowa obejmuje poufność i ochronę danych",
+        "en": "The contract covers confidentiality and data protection"
+      }
+    }
+  ],
+  "results": [
+    {
+      "min": 0,
+      "title": {
+        "pl": "Nie podpisuj",
+        "en": "Do not sign"
+      },
+      "body": {
+        "pl": "Brakuje podstaw. Poproś o ofertę na piśmie z brakującymi punktami i porównaj ją z dwiema innymi.",
+        "en": "The basics are missing. Ask for a written offer that covers the gaps and compare it with two others."
+      }
+    },
+    {
+      "min": 50,
+      "title": {
+        "pl": "Negocjuj umowę",
+        "en": "Negotiate the contract"
+      },
+      "body": {
+        "pl": "Doradca może być dobry, ale warunki są niejasne. Zacznij od prowizji, kosztu rezygnacji i dostępu do systemu.",
+        "en": "The adviser may be good, but the terms are unclear. Start with the commission, the cost of withdrawing and access to the system."
+      }
+    },
+    {
+      "min": 80,
+      "title": {
+        "pl": "Rozsądna oferta",
+        "en": "A sensible offer"
+      },
+      "body": {
+        "pl": "Możesz iść dalej. Przed wysłaniem i tak przeczytaj cały wniosek, bo to Ty odpowiadasz za obietnice, które zawiera.",
+        "en": "You can go ahead. Still read the whole application before it is sent, because you answer for the promises in it."
+      }
+    }
+  ],
+  "article": {
+    "title": {
+      "pl": "Jak wybrać doradcę dotacyjnego",
+      "en": "How to choose a grant adviser"
+    },
+    "url": {
+      "en": "https://japonics.io/startups/cookbook/grant-adviser",
+      "pl": "https://japonics.io/startupy/cookbook/jak-wybrac-doradce-dotacyjnego"
+    },
+    "chapter": "funding",
+    "checkedOn": "2026-12-22",
+    "validUntil": "2027-06-20",
+    "review": "lawyer"
+  }
+}

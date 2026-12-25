@@ -1,0 +1,287 @@
+{
+  "id": "how-to-split-equity",
+  "type": "calculator",
+  "title": {
+    "pl": "Policz wkład dwóch wspólników",
+    "en": "Work out two co-founders' contributions"
+  },
+  "intro": {
+    "pl": "Liczymy to, co każda osoba włoży bez zapłaty: czas według stawki rynkowej minus pensja z firmy, plus gotówka.",
+    "en": "We count what each person puts in unpaid: time at a market rate minus pay from the company, plus cash."
+  },
+  "inputs": [
+    {
+      "id": "months",
+      "label": {
+        "pl": "Okres, który liczymy",
+        "en": "Period we count"
+      },
+      "unit": {
+        "pl": "mies.",
+        "en": "months"
+      },
+      "value": 24,
+      "min": 6,
+      "max": 48,
+      "step": 6
+    },
+    {
+      "id": "hoursa",
+      "label": {
+        "pl": "Osoba A: godziny w tygodniu",
+        "en": "Person A: hours a week"
+      },
+      "unit": {
+        "pl": "h",
+        "en": "h"
+      },
+      "value": 40,
+      "min": 0,
+      "max": 60,
+      "step": 5
+    },
+    {
+      "id": "ratea",
+      "label": {
+        "pl": "Osoba A: stawka rynkowa",
+        "en": "Person A: market rate"
+      },
+      "hint": {
+        "pl": "Ile kosztowałoby zatrudnienie kogoś do tej pracy.",
+        "en": "What it would cost to hire someone for this work."
+      },
+      "unit": {
+        "pl": "€/h",
+        "en": "€/h"
+      },
+      "value": 45,
+      "min": 10,
+      "max": 200,
+      "step": 5
+    },
+    {
+      "id": "paya",
+      "label": {
+        "pl": "Osoba A: pensja z firmy",
+        "en": "Person A: pay from the company"
+      },
+      "unit": {
+        "pl": "€/mies.",
+        "en": "€/month"
+      },
+      "value": 0,
+      "min": 0,
+      "max": 15000,
+      "step": 250
+    },
+    {
+      "id": "casha",
+      "label": {
+        "pl": "Osoba A: gotówka",
+        "en": "Person A: cash"
+      },
+      "unit": {
+        "pl": "€",
+        "en": "€"
+      },
+      "value": 10000,
+      "min": 0,
+      "max": 200000,
+      "step": 1000
+    },
+    {
+      "id": "hoursb",
+      "label": {
+        "pl": "Osoba B: godziny w tygodniu",
+        "en": "Person B: hours a week"
+      },
+      "unit": {
+        "pl": "h",
+        "en": "h"
+      },
+      "value": 25,
+      "min": 0,
+      "max": 60,
+      "step": 5
+    },
+    {
+      "id": "rateb",
+      "label": {
+        "pl": "Osoba B: stawka rynkowa",
+        "en": "Person B: market rate"
+      },
+      "unit": {
+        "pl": "€/h",
+        "en": "€/h"
+      },
+      "value": 60,
+      "min": 10,
+      "max": 200,
+      "step": 5
+    },
+    {
+      "id": "payb",
+      "label": {
+        "pl": "Osoba B: pensja z firmy",
+        "en": "Person B: pay from the company"
+      },
+      "unit": {
+        "pl": "€/mies.",
+        "en": "€/month"
+      },
+      "value": 0,
+      "min": 0,
+      "max": 15000,
+      "step": 250
+    },
+    {
+      "id": "cashb",
+      "label": {
+        "pl": "Osoba B: gotówka",
+        "en": "Person B: cash"
+      },
+      "unit": {
+        "pl": "€",
+        "en": "€"
+      },
+      "value": 0,
+      "min": 0,
+      "max": 200000,
+      "step": 1000
+    },
+    {
+      "id": "weight",
+      "label": {
+        "pl": "Waga gotówki",
+        "en": "Weight of cash"
+      },
+      "hint": {
+        "pl": "Pieniądze na starcie są ryzykowne i trudne do zdobycia, więc często liczy się je podwójnie. To Wasza decyzja.",
+        "en": "Early cash is risky and hard to find, so people often count it double. It is your decision."
+      },
+      "value": 2,
+      "options": [
+        {
+          "label": {
+            "pl": "1x",
+            "en": "1x"
+          },
+          "value": 1
+        },
+        {
+          "label": {
+            "pl": "2x",
+            "en": "2x"
+          },
+          "value": 2
+        },
+        {
+          "label": {
+            "pl": "4x",
+            "en": "4x"
+          },
+          "value": 4
+        }
+      ]
+    }
+  ],
+  "outputs": [
+    {
+      "id": "vala",
+      "label": {
+        "pl": "Wkład osoby A",
+        "en": "Person A's contribution"
+      },
+      "formula": "max(0, hoursa * 4.33 * ratea - paya) * months + casha * weight",
+      "format": "money",
+      "currency": "EUR"
+    },
+    {
+      "id": "valb",
+      "label": {
+        "pl": "Wkład osoby B",
+        "en": "Person B's contribution"
+      },
+      "formula": "max(0, hoursb * 4.33 * rateb - payb) * months + cashb * weight",
+      "format": "money",
+      "currency": "EUR"
+    },
+    {
+      "id": "sharea",
+      "label": {
+        "pl": "Osoba A według wkładu",
+        "en": "Person A by contribution"
+      },
+      "formula": "vala + valb > 0 ? 100 * vala / (vala + valb) : 50",
+      "format": "percent",
+      "digits": 0,
+      "primary": true
+    },
+    {
+      "id": "shareb",
+      "label": {
+        "pl": "Osoba B według wkładu",
+        "en": "Person B by contribution"
+      },
+      "formula": "100 - sharea",
+      "format": "percent",
+      "digits": 0
+    }
+  ],
+  "bars": [
+    "sharea",
+    "shareb"
+  ],
+  "verdicts": [
+    {
+      "when": "vala + valb <= 0",
+      "tone": "warn",
+      "text": {
+        "pl": "Nie ma jeszcze wkładu do porównania. Wpisz godziny lub gotówkę.",
+        "en": "There is no contribution to compare yet. Enter hours or cash."
+      }
+    },
+    {
+      "when": "sharea >= 45 && sharea <= 55",
+      "tone": "good",
+      "text": {
+        "pl": "Wkład jest prawie równy. Równy podział z vestingiem i zasadą na wypadek pata będzie prostszy niż spór o kilka punktów.",
+        "en": "The contributions are almost equal. An equal split with vesting and a deadlock rule is simpler than arguing over a few points."
+      }
+    },
+    {
+      "when": "sharea >= 30 && sharea <= 70",
+      "tone": "warn",
+      "text": {
+        "pl": "Różnica jest wyraźna. Sprawdźcie, czy zostanie po roku. Jeśli wynika z części etatu, vesting zależny od czasu pracy może być lepszy niż stały procent.",
+        "en": "The gap is clear. Check whether it will still be there in a year. If it comes from part-time work, vesting tied to time worked may be better than a fixed percentage."
+      }
+    },
+    {
+      "when": "true",
+      "tone": "bad",
+      "text": {
+        "pl": "Jedna osoba wnosi zdecydowanie więcej. Zastanówcie się, czy druga jest współzałożycielem, czy raczej pierwszym pracownikiem lub doradcą z mniejszym udziałem.",
+        "en": "One person contributes far more. Ask whether the other is a co-founder, or rather a first employee or adviser with a smaller stake."
+      }
+    }
+  ],
+  "note": {
+    "pl": "To punkt wyjścia do rozmowy. Kalkulator nie wycenia odpowiedzialności, kontaktów ani tego, kogo trudniej zastąpić.",
+    "en": "A starting point for a conversation. The calculator does not price responsibility, contacts or who is harder to replace."
+  },
+  "article": {
+    "title": {
+      "pl": "Jak podzielić udziały",
+      "en": "How to split equity"
+    },
+    "url": {
+      "en": "https://japonics.io/startups/cookbook/how-to-split-equity",
+      "pl": "https://japonics.io/startupy/cookbook/jak-podzielic-udzialy"
+    },
+    "chapter": "cofounders",
+    "checkedOn": "2026-12-22",
+    "validUntil": "2027-06-20",
+    "review": "lawyer"
+  }
+}

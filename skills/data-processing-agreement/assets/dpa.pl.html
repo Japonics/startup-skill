@@ -1,0 +1,198 @@
+<!doctype html>
+<html lang="pl">
+<head>
+<meta charset="utf-8">
+<meta name="review" content="lawyer">
+<title>Umowa powierzenia przetwarzania danych osobowych</title>
+</head>
+<body>
+<h1>Umowa powierzenia przetwarzania danych osobowych</h1>
+<p class="meta">Data zawarcia: {{date|data ostatniego podpisu}}. Wersja: {{version|numer, na przykład 1.0}}</p>
+
+<aside class="note">Najpierw sprawdź, czy ta umowa jest potrzebna. Komisja Europejska ogłosiła gotowe klauzule między administratorem a podmiotem przetwarzającym (decyzja wykonawcza (UE) 2021/915), także po polsku. Spełniają one wymogi art. 28 ust. 3 i 4 RODO, ale ich treści nie wolno zmieniać. Wybierz je, gdy sprzedajesz wielu klientom na jednym wzorze albo gdy prawnik klienta chce czegoś, co już zna. Tę umowę wybierz, gdy klient negocjuje warunki albo chce mieć osobne zasady dotyczące AI. Nie łącz obu tekstów: zmienione klauzule Komisji tracą swój szczególny skutek.</aside>
+
+<table>
+<thead><tr><th>Rola</th><th>Firma i numer w rejestrze</th><th>Adres</th><th>Reprezentacja</th><th>Kontakt w sprawach danych</th></tr></thead>
+<tbody>
+<tr data-if="our_role=processor" data-label="rola naszej firmy w tym przetwarzaniu"><td><strong>Administrator</strong><br>{{theirs.short|krótka nazwa drugiej firmy}}</td><td>{{theirs.name|pełna nazwa}}, {{theirs.register|KRS lub CEIDG, NIP}}</td><td>{{theirs.address|adres siedziby}}</td><td>{{theirs.signatory|imię, nazwisko i funkcja}}</td><td>{{theirs.privacy_contact|adres e-mail czytany codziennie}}</td></tr>
+<tr data-if="our_role=processor"><td><strong>Procesor</strong><br>{{ours.short|krótka nazwa naszej firmy}}</td><td>{{ours.name|pełna nazwa}}, {{ours.register|KRS lub CEIDG, NIP}}</td><td>{{ours.address|adres siedziby}}</td><td>{{ours.signatory|imię, nazwisko i funkcja}}</td><td>{{ours.privacy_contact|adres e-mail czytany codziennie}}</td></tr>
+<tr data-if="our_role=controller"><td><strong>Administrator</strong><br>{{ours.short|krótka nazwa naszej firmy}}</td><td>{{ours.name|pełna nazwa}}, {{ours.register|KRS lub CEIDG, NIP}}</td><td>{{ours.address|adres siedziby}}</td><td>{{ours.signatory|imię, nazwisko i funkcja}}</td><td>{{ours.privacy_contact|adres e-mail czytany codziennie}}</td></tr>
+<tr data-if="our_role=controller"><td><strong>Procesor</strong><br>{{theirs.short|krótka nazwa drugiej firmy}}</td><td>{{theirs.name|pełna nazwa}}, {{theirs.register|KRS lub CEIDG, NIP}}</td><td>{{theirs.address|adres siedziby}}</td><td>{{theirs.signatory|imię, nazwisko i funkcja}}</td><td>{{theirs.privacy_contact|adres e-mail czytany codziennie}}</td></tr>
+</tbody>
+</table>
+
+<section class="clause" id="scope">
+<h2>Przedmiot umowy</h2>
+<p>Strony łączy umowa: {{main_contract|tytuł i data umowy, na przykład: umowa o korzystanie z usługi z dnia 20 grudnia 2026 roku}} (<strong>Umowa Główna</strong>). Na jej podstawie Procesor świadczy na rzecz Administratora usługę: {{service|nazwa usługi i jedno zdanie o tym, co robi}} (<strong>Usługa</strong>).</p>
+<p>Administrator powierza Procesorowi przetwarzanie danych osobowych potrzebnych do świadczenia Usługi (<strong>Dane</strong>). O celach i sposobach przetwarzania decyduje Administrator. Procesor przetwarza Dane w jego imieniu.</p>
+<p>Załącznik nr <a data-ref="processing"></a> określa przedmiot, czas trwania, charakter i cel przetwarzania, rodzaj Danych oraz kategorie osób, których Dane dotyczą.</p>
+<p><strong>RODO</strong> oznacza rozporządzenie Parlamentu Europejskiego i Rady (UE) 2016/679. Pojęcia zdefiniowane w RODO mają w tej umowie to samo znaczenie. Procesor jest podmiotem przetwarzającym w rozumieniu RODO.</p>
+<p>Jeżeli ta umowa i Umowa Główna regulują sprawę Danych odmiennie, stosuje się tę umowę.</p>
+<aside class="note">O roli decydują fakty, a nie nazwa. Jeżeli Procesor sam ustala cel wykorzystania Danych, staje się w tym zakresie administratorem (art. 28 ust. 10 RODO), a ta umowa tego nie obejmuje.</aside>
+</section>
+
+<section class="clause" id="instructions">
+<h2>Polecenia Administratora</h2>
+<p>Procesor przetwarza Dane wyłącznie na udokumentowane polecenie Administratora. Dotyczy to także przekazywania Danych do państwa trzeciego. Poleceniem są: Umowa Główna, ta umowa, ustawienia konta Administratora oraz działania jego użytkowników w Usłudze. Dalsze polecenia Administrator wysyła na adres kontaktowy Procesora w sprawach danych, wystarczy e-mail.</p>
+<p>Bez polecenia Procesor może przetwarzać Dane tylko wtedy, gdy wymaga tego prawo Unii albo prawo państwa członkowskiego, któremu podlega. Przed rozpoczęciem takiego przetwarzania informuje Administratora o tym obowiązku, chyba że prawo zabrania udzielenia tej informacji z uwagi na ważny interes publiczny.</p>
+<p>Jeżeli zdaniem Procesora polecenie narusza przepisy o ochronie danych, Procesor niezwłocznie informuje o tym Administratora. Może wstrzymać wykonanie tego polecenia do czasu, aż Administrator je potwierdzi albo zmieni.</p>
+<p>Administrator zapewnia podstawę prawną przetwarzania, przekazuje osobom, których Dane dotyczą, wymagane informacje i nie wprowadza do Usługi danych, które wyłącza załącznik nr <a data-ref="processing"></a>.</p>
+<aside class="note">Sformułowanie "chyba że wymagają tego przepisy prawa" jest za szerokie. Art. 28 ust. 3 lit. a RODO mówi tylko o prawie Unii i państwa członkowskiego.</aside>
+</section>
+
+<section class="clause" id="people">
+<h2>Osoby z dostępem do Danych</h2>
+<p>Procesor dopuszcza do Danych tylko osoby, które potrzebują ich do świadczenia Usługi i które zobowiązały się do zachowania tajemnicy albo podlegają takiemu obowiązkowi z ustawy. Obowiązek tajemnicy trwa także po zakończeniu ich pracy dla Procesora.</p>
+</section>
+
+<section class="clause" id="security">
+<h2>Bezpieczeństwo</h2>
+<p>Procesor stosuje środki opisane w załączniku nr <a data-ref="measures"></a> oraz wszelkie inne środki, których dla tego przetwarzania wymaga art. 32 RODO.</p>
+<p>Procesor może zastąpić środek innym, który chroni Dane co najmniej tak samo dobrze. Aktualizuje wtedy załącznik nr <a data-ref="measures"></a>, a o istotnej zmianie informuje Administratora.</p>
+<aside class="note">Do załącznika wpisz tylko to, co działa dziś. Zabezpieczenie dopiero planowane oznacza naruszenie umowy od dnia podpisu.</aside>
+</section>
+
+<section class="clause" id="subprocessors">
+<h2>Podprocesorzy</h2>
+<p data-if="authorisation=general" data-label="jaką zgodę na podprocesorów daje Administrator: general (ogólna) albo specific (szczegółowa)">Administrator wyraża ogólną zgodę na korzystanie przez Procesora z usług innych podmiotów przetwarzających (<strong>Podprocesorzy</strong>). Podprocesorów, z których Procesor korzysta w dniu zawarcia umowy, wymienia załącznik nr <a data-ref="sublist"></a>.</p>
+<p data-if="authorisation=general">O zamiarze dodania albo zastąpienia Podprocesora Procesor informuje Administratora co najmniej {{subprocessor_notice_days|liczba, często od 14 do 30}} dni przed udostępnieniem mu Danych. W tym czasie Administrator może wyrazić sprzeciw z przyczyny związanej z ochroną danych.</p>
+<p data-if="authorisation=general">Po sprzeciwie strony szukają rozwiązania, na przykład innego dostawcy albo ustawienia bez nowego Podprocesora. Do czasu rozwiązania sprawy Procesor nie przekazuje nowemu Podprocesorowi Danych Administratora. Jeżeli strony nie znajdą rozwiązania przed końcem terminu na sprzeciw, każda z nich może wypowiedzieć Umowę Główną w części, której dotyczy zmiana, ze skutkiem na dzień zmiany. Procesor zwraca wtedy opłaty zapłacone z góry za czas po tym dniu.</p>
+<p data-if="authorisation=specific">Procesor korzysta wyłącznie z podmiotów przetwarzających wymienionych w załączniku nr <a data-ref="sublist"></a> (<strong>Podprocesorzy</strong>). O zgodę na dodanie albo zastąpienie Podprocesora występuje co najmniej {{subprocessor_notice_days|liczba, często od 14 do 30}} dni przed planowaną zmianą i czeka na pisemną zgodę Administratora, udzieloną choćby e-mailem. Brak odpowiedzi nie jest zgodą.</p>
+<p>Procesor zawiera z każdym Podprocesorem umowę, która nakłada na niego te same obowiązki ochrony danych co ta umowa. Na żądanie pokazuje ją Administratorowi. Może przy tym zakryć ceny i tajemnice przedsiębiorstwa.</p>
+<p>Za niewykonanie obowiązków ochrony danych przez Podprocesora Procesor odpowiada wobec Administratora w pełni, jak za własne działanie.</p>
+<p data-if="customer_integrations" data-label="klient może podłączyć własne konta u innych dostawców">Dostawca, którego usługę Administrator sam łączy z Usługą, na podstawie własnego konta i własnej umowy, nie jest Podprocesorem. Procesor wysyła tam Dane na polecenie Administratora.</p>
+<aside class="note">Przy jednym produkcie i wielu klientach wybierz zgodę ogólną. Przy zgodzie szczegółowej jeden klient może zablokować zmianę dostawcy poczty dla wszystkich. Banki, szpitale i sektor publiczny często żądają zgody szczegółowej. Po sprzeciwie Dane tego klienta nie mogą trafić do nowego dostawcy, więc sprawdź, czy umiesz to technicznie zapewnić.</aside>
+</section>
+
+<section class="clause" id="transfers">
+<h2>Miejsce przetwarzania</h2>
+<p data-if="transfers=eea_only" data-label="czy dane trafiają poza EOG: eea_only (nie) albo allowed (tak)">Procesor i Podprocesorzy przechowują Dane w Europejskim Obszarze Gospodarczym i nie uzyskują do nich dostępu spoza niego. Zmiana wymaga uprzedniej zgody Administratora, udzielonej na piśmie albo e-mailem.</p>
+<p data-if="transfers=allowed">Procesor przekazuje Dane poza Europejski Obszar Gospodarczy, w tym umożliwia dostęp do nich stamtąd, tylko na polecenie Administratora i tylko po spełnieniu warunków rozdziału V RODO. Oznacza to, że odbiorcę obejmuje decyzja stwierdzająca odpowiedni stopień ochrony albo że strony transferu stosują odpowiednie zabezpieczenia, na przykład standardowe klauzule umowne Komisji, a Procesor ocenił ich skuteczność w danym państwie.</p>
+<p data-if="transfers=allowed">Państwo i podstawę przekazania dla każdego Podprocesora podaje załącznik nr <a data-ref="sublist"></a>. Przekazania tam wymienione są objęte poleceniem Administratora. Jeżeli podstawa przestanie obowiązywać, Procesor wstrzymuje przekazywanie albo zapewnia inną ważną podstawę i informuje o tym Administratora.</p>
+<aside class="note">Zdalny dostęp serwisu z innego kontynentu też jest przekazaniem. Obiecaj "tylko EOG" dopiero wtedy, gdy każdy dostawca odpowie, skąd pracuje jego wsparcie techniczne.</aside>
+</section>
+
+<section class="clause" id="requests">
+<h2>Żądania osób, których Dane dotyczą</h2>
+<p>Jeżeli osoba, której Dane dotyczą, zwróci się do Procesora z żądaniem na podstawie RODO, Procesor przekazuje je Administratorowi w ciągu {{request_forward_days|liczba, na przykład 3}} dni roboczych. Nie odpowiada na nie sam, może tylko poinformować o przekazaniu.</p>
+<p>Procesor pomaga Administratorowi odpowiadać na takie żądania, przede wszystkim przez funkcje Usługi, które pozwalają Dane odnaleźć, sprostować, wyeksportować i usunąć.</p>
+</section>
+
+<section class="clause" id="assistance">
+<h2>Pomoc w innych obowiązkach</h2>
+<p>Procesor, uwzględniając charakter przetwarzania i dostępne mu informacje, pomaga Administratorowi wywiązać się z obowiązków z art. 32 do 36 RODO. Chodzi o bezpieczeństwo, zgłaszanie naruszeń, zawiadamianie osób, ocenę skutków dla ochrony danych i uprzednie konsultacje.</p>
+<p>Jeżeli organ albo sąd zażąda od Procesora Danych, Procesor najpierw informuje o tym Administratora, chyba że prawo tego zabrania. Wydaje tylko to, czego wymaga prawo.</p>
+<p data-if="assistance_fee" data-label="opłata za pomoc ponad zwykły zakres">Pomoc, która wykracza poza funkcje Usługi i przekracza {{free_hours|liczba}} godzin w roku, kosztuje {{hourly_rate|kwota netto i waluta}} za godzinę. Procesor podaje wcześniej szacowany koszt. Pomoc po naruszeniu obowiązków przez Procesora albo Podprocesora jest bezpłatna.</p>
+</section>
+
+<section class="clause" id="breach">
+<h2>Naruszenie ochrony Danych</h2>
+<p>Po stwierdzeniu naruszenia ochrony Danych Procesor zgłasza je Administratorowi bez zbędnej zwłoki, nie później niż w ciągu {{breach_hours|liczba, często od 24 do 48}} godzin od stwierdzenia. Zgłoszenie wysyła na adres kontaktowy Administratora w sprawach danych.</p>
+<p>Zgłoszenie zawiera znane w tym momencie informacje:</p>
+<ol>
+<li>co się stało, kiedy i czy naruszenie nadal trwa;</li>
+<li>których kategorii osób i Danych dotyczy naruszenie oraz jaka jest przybliżona liczba osób i wpisów;</li>
+<li>jakie są możliwe konsekwencje;</li>
+<li>co Procesor już zrobił i co proponuje;</li>
+<li>kto udziela dalszych informacji.</li>
+</ol>
+<p>Brakujące informacje Procesor przekazuje kolejno, gdy tylko je ustali. Od razu działa tak, aby zatrzymać naruszenie i ograniczyć szkody, dokumentuje jego przebieg i pomaga Administratorowi w zgłoszeniu oraz w zawiadomieniu osób.</p>
+<p>O zgłoszeniu naruszenia organowi nadzorczemu i o zawiadomieniu osób decyduje Administrator. Procesor nie wymienia publicznie Administratora bez jego zgody, chyba że wymaga tego prawo.</p>
+<aside class="note">RODO nie podaje dla procesora liczby godzin, tylko "bez zbędnej zwłoki" (art. 33 ust. 2). Administrator ma na zgłoszenie do organu w miarę możliwości 72 godziny od stwierdzenia naruszenia (art. 33 ust. 1), dlatego poprosi o krótki termin. Zgódź się na taki, którego dotrzymasz w niedzielę w nocy.</aside>
+</section>
+
+<section class="clause" id="ai">
+<h2>Sztuczna inteligencja</h2>
+<p>Procesor nie używa Danych do trenowania, testowania ani ulepszania modeli AI, ani własnych, ani cudzych. Nie pozwala na to także Podprocesorom.</p>
+<p data-if="ai=features" data-label="czy usługa przetwarza dane przy użyciu AI: features (tak) albo none (nie)">Następujące funkcje Usługi wysyłają Dane do modelu AI: {{ai_functions|nazwy funkcji i informacja, czy można je wyłączyć}}. Dostawca modelu jest Podprocesorem i wymienia go załącznik nr <a data-ref="sublist"></a>.</p>
+<p data-if="ai=features">Procesor korzysta z modelu tylko na warunkach, które zabraniają dostawcy używania Danych do jego własnych celów i ograniczają czas przechowywania zapytań i odpowiedzi. Ten czas wynosi: {{ai_retention|na przykład 30 dni albo: brak przechowywania}}.</p>
+<p data-if="ai=features &amp; ai_optional" data-label="klient sam włącza funkcje AI">Funkcje AI są wyłączone, dopóki Administrator nie włączy ich na swoim koncie. Ich włączenie jest poleceniem.</p>
+<p data-if="ai=none">Procesor nie wysyła Danych do modelu AI. Jeżeli chce wprowadzić funkcję, która to robi, do dostawcy modelu stosuje się pkt <a data-ref="subprocessors"></a>.</p>
+<aside class="note">Przed podpisem przeczytaj aktualne warunki biznesowe dostawcy modelu i sprawdź ustawienia konta. Plany dla konsumentów często pozwalają na trenowanie. Jeżeli chcesz ulepszać własne modele na danych klientów, potrzebujesz własnej podstawy prawnej jako administrator.</aside>
+</section>
+
+<section class="clause" id="audits">
+<h2>Wykazanie zgodności i audyty</h2>
+<p>Procesor udostępnia Administratorowi wszystkie informacje potrzebne do wykazania, że obowiązki z art. 28 RODO są spełnione. Na pisemne pytania odpowiada w ciągu {{audit_answer_days|liczba, na przykład 14}} dni. Udostępnia też posiadane raporty i certyfikaty.</p>
+<p>Jeżeli to nie wystarcza, Administrator może przeprowadzić u Procesora audyt, w tym inspekcję, na miejscu albo zdalnie. Robi to sam albo przez upoważnionego audytora zobowiązanego do zachowania tajemnicy. Zapowiada audyt {{audit_notice_days|liczba, na przykład 21}} dni wcześniej. Audyt odbywa się w godzinach pracy i nie obejmuje danych innych klientów. Procesor współpracuje przy audycie.</p>
+<p>Administrator przeprowadza audyt nie częściej niż raz na 12 miesięcy. To ograniczenie i termin zapowiedzi nie obowiązują po naruszeniu ochrony Danych, przy konkretnych oznakach naruszenia tej umowy oraz wtedy, gdy audytu żąda organ.</p>
+<p>Każda strona ponosi własne koszty audytu. Jeżeli audyt wykaże poważne naruszenie po stronie Procesora, Procesor pokrywa uzasadnione koszty obu stron.</p>
+<aside class="note">Prawo do audytu można uporządkować, ale nie można go usunąć (art. 28 ust. 3 lit. h RODO). Zdanie "certyfikat zastępuje każdy audyt" oznacza, że umowa jest niekompletna.</aside>
+</section>
+
+<section class="clause" id="end">
+<h2>Zakończenie przetwarzania</h2>
+<p>Po zakończeniu Umowy Głównej Administrator decyduje, czy Procesor zwróci Dane, czy je usunie. Przez {{export_days|liczba, na przykład 30}} dni po jej zakończeniu Administrator może wyeksportować Dane w formacie: {{export_format|na przykład CSV i JSON}}. Jeżeli w tym czasie nie zdecyduje inaczej, Procesor usuwa Dane.</p>
+<p>Procesor usuwa Dane i ich kopie z działających systemów w ciągu {{deletion_days|liczba}} dni po upływie czasu na eksport, a z kopii zapasowych w ciągu kolejnych {{backup_days|liczba, rzeczywisty czas życia kopii}} dni. Do tego czasu chroni je zgodnie z tą umową i nie używa ich do niczego innego.</p>
+<p>Procesor może zachować Dane, których przechowywania wymaga od niego prawo Unii albo prawo państwa członkowskiego, wyłącznie w tym celu. Na żądanie potwierdza usunięcie Danych na piśmie albo e-mailem.</p>
+</section>
+
+<section class="clause" id="liability">
+<h2>Odpowiedzialność</h2>
+<p data-if="liability=main_contract" data-label="granice odpowiedzialności: main_contract (jak w Umowie Głównej), separate_cap (osobny limit), statutory (zasady ustawowe)">Między stronami ograniczenia odpowiedzialności z Umowy Głównej obejmują także tę umowę.</p>
+<p data-if="liability=separate_cap">Między stronami limit łącznej odpowiedzialności każdej z nich za naruszenie tej umowy w jednym roku jej obowiązywania wynosi: {{data_cap|kwota i waluta albo wielokrotność rocznej opłaty}}. Ten limit jest niezależny od limitów w Umowie Głównej.</p>
+<p data-if="liability=statutory">Każda strona odpowiada wobec drugiej za naruszenie tej umowy na zasadach ogólnych Kodeksu cywilnego.</p>
+<p>Żaden limit nie obejmuje szkody wyrządzonej umyślnie ani przypadków, w których prawo nie pozwala ograniczyć odpowiedzialności. Umowa nie ogranicza roszczeń, które osoba, której Dane dotyczą, ma wobec każdej ze stron na podstawie art. 82 RODO.</p>
+<aside class="note">Nie można z góry wyłączyć odpowiedzialności za szkodę umyślną (art. 473 § 2 Kodeksu cywilnego). Duzi klienci proszą o osobny, wyższy limit dla danych. Zanim się zgodzisz, sprawdź, co obejmuje Twoje ubezpieczenie. Jeżeli klient żąda kary umownej, uważaj: należy się niezależnie od wysokości szkody (art. 484 § 1 KC). Kwotę i jej relację do limitu ustala prawnik.</aside>
+</section>
+
+<section class="clause" id="final">
+<h2>Czas trwania, zmiany i prawo właściwe</h2>
+<p>Umowa wchodzi w życie w dniu zawarcia i obowiązuje, dopóki Procesor posiada Dane. Nie można jej wypowiedzieć osobno, gdy przetwarzanie trwa.</p>
+<p>Jeżeli Procesor poważnie albo wielokrotnie narusza tę umowę i nie usunie naruszenia w rozsądnym terminie wskazanym przez Administratora, Administrator może wstrzymać powierzanie Danych i wypowiedzieć Umowę Główną ze skutkiem natychmiastowym.</p>
+<p>Zmiana umowy wymaga takiej formy, w jakiej strony ją zawarły. Aktualizacja załączników przewidziana w pkt <a data-ref="security"></a> i <a data-ref="subprocessors"></a> następuje w trybie tam opisanym.</p>
+<p>Stosuje się prawo polskie. Spory rozstrzyga {{courts|na przykład: sąd powszechny właściwy dla siedziby Administratora}}.</p>
+<p>Umowę zawarto w formie: {{signature_form|pisemna, podpisy odręczne; albo elektroniczna, kwalifikowane podpisy elektroniczne}}.</p>
+<aside class="note">Art. 28 ust. 9 RODO wymaga formy pisemnej, w tym formy elektronicznej, ale nie wspomina o podpisie kwalifikowanym. W Kodeksie cywilnym forma elektroniczna oznacza podpis kwalifikowany (art. 78[1]). Podpis odręczny albo kwalifikowany zamyka to pytanie. Jeżeli klienci mają akceptować umowę kliknięciem lub zwykłym podpisem elektronicznym, zapytaj prawnika, i zawsze zachowaj dowód, kto, kiedy i jaką wersję zaakceptował.</aside>
+</section>
+
+<table class="signatures">
+<tr><td><strong>{{ours.short|krótka nazwa naszej firmy}}</strong></td><td><strong>{{theirs.short|krótka nazwa drugiej firmy}}</strong></td></tr>
+<tr><td>{{ours.signatory|imię, nazwisko i funkcja}}<br><br><span class="blank"></span></td><td>{{theirs.signatory|imię, nazwisko i funkcja}}<br><br><span class="blank"></span></td></tr>
+</table>
+
+<section class="annex" id="processing">
+<h2>Opis przetwarzania</h2>
+<table>
+<tbody>
+<tr><th>Przedmiot</th><td>{{processing.subject|co usługa robi z danymi}}</td></tr>
+<tr><th>Cel</th><td>{{processing.purpose|po co Administrator zleca przetwarzanie}}</td></tr>
+<tr><th>Charakter</th><td>{{processing.nature|przechowywanie, wyświetlanie, wysyłanie, kopie zapasowe, usuwanie i podobne}}</td></tr>
+<tr><th>Czas trwania</th><td>{{processing.duration|na przykład: czas trwania Umowy Głównej i terminy po jej zakończeniu}}</td></tr>
+</tbody>
+</table>
+<h3>Osoby i dane</h3>
+<table>
+<thead><tr><th>Kategoria osób</th><th>Rodzaj danych osobowych</th></tr></thead>
+<tbody>
+<tr data-each="data_groups"><td>{{.people|na przykład klienci Administratora}}</td><td>{{.data|pola, które produkt rzeczywiście ma}}</td></tr>
+</tbody>
+</table>
+<p data-if="sensitive" data-label="produkt ma przechowywać dane o zdrowiu lub inne dane wrażliwe">Szczególne kategorie danych i dane o wyrokach (art. 9 i 10 RODO): {{sensitive_data|jakie dane i w których polach}}. Dodatkowa ochrona: {{sensitive_measures|na przykład ograniczone role, rejestr dostępu, wyłączenie z funkcji AI}}.</p>
+<p data-if="!sensitive">Usługa nie służy do przetwarzania szczególnych kategorii danych ani danych o wyrokach (art. 9 i 10 RODO). Administrator ich nie wprowadza, także w polach na dowolny tekst.</p>
+<aside class="note">"Dane kontaktowe i dane o korzystaniu" to za mało. Wymień pola. Jeżeli produkt ma pole na notatki, a klientem jest gabinet lub szkoła, dane wrażliwe się tam pojawią. Napisz o tym i je zabezpiecz. Informacja o chorobie w grafiku pracy jest daną o zdrowiu.</aside>
+</section>
+
+<section class="annex" id="measures">
+<h2>Środki bezpieczeństwa</h2>
+<table>
+<thead><tr><th>Obszar</th><th>Stosowany środek</th></tr></thead>
+<tbody>
+<tr data-each="security_measures"><td>{{.area|na przykład kontrola dostępu}}</td><td>{{.measure|co się robi, jak często i kto}}</td></tr>
+</tbody>
+</table>
+<aside class="note">Opisz co najmniej: szyfrowanie w transmisji i w spoczynku, oddzielenie klientów, kontrolę dostępu i logowanie dwuskładnikowe, rejestry zdarzeń, kopie zapasowe i ostatni test odtworzenia, aktualizacje, przyjmowanie i odchodzenie pracowników, incydenty, dostawców. Strona o bezpieczeństwie i odpowiedzi w ankietach klientów muszą mówić to samo.</aside>
+</section>
+
+<section class="annex" id="sublist">
+<h2>Podprocesorzy</h2>
+<table>
+<thead><tr><th>Firma i państwo</th><th>Usługa</th><th>Otrzymywane dane</th><th>Miejsce przetwarzania i dostępu</th><th>Podstawa przekazania poza EOG</th></tr></thead>
+<tbody>
+<tr data-each="sub_processors"><td>{{.company|nazwa, adres, państwo}}</td><td>{{.service|co robi}}</td><td>{{.data|które dane z opisu przetwarzania}}</td><td>{{.place|gdzie są serwery i skąd działa wsparcie}}</td><td>{{.transfer|nie dotyczy, decyzja o odpowiednim stopniu ochrony albo standardowe klauzule umowne}}</td></tr>
+</tbody>
+</table>
+<p data-if="authorisation=general">Aktualna lista jest pod adresem: {{sublist_url|adres publicznej listy}}. Informację z pkt <a data-ref="subprocessors"></a> Procesor wysyła na adres kontaktowy Administratora w sprawach danych. Sama zmiana listy na stronie nie wystarcza.</p>
+</section>
+</body>
+</html>

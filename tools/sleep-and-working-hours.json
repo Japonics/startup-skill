@@ -1,0 +1,242 @@
+{
+  "id": "sleep-and-working-hours",
+  "type": "calculator",
+  "title": {
+    "pl": "Zaplanuj swój tydzień",
+    "en": "Plan your week"
+  },
+  "intro": {
+    "pl": "Wpisz zwykły tydzień, taki, jaki jest. Potem zmieniaj liczby, aż zostanie trochę wolnego.",
+    "en": "Enter an ordinary week as it really is. Then change the numbers until some free time is left."
+  },
+  "inputs": [
+    {
+      "id": "sleep",
+      "label": {
+        "pl": "Sen w ciągu doby",
+        "en": "Sleep per night"
+      },
+      "unit": {
+        "pl": "godz.",
+        "en": "h"
+      },
+      "value": 7,
+      "min": 3,
+      "max": 11,
+      "step": 0.5
+    },
+    {
+      "id": "work",
+      "label": {
+        "pl": "Praca w tygodniu, z wieczorami i weekendem",
+        "en": "Work per week, evenings and weekend included"
+      },
+      "unit": {
+        "pl": "godz.",
+        "en": "h"
+      },
+      "value": 50,
+      "min": 0,
+      "max": 110,
+      "step": 1
+    },
+    {
+      "id": "travel",
+      "label": {
+        "pl": "Dojazdy w tygodniu",
+        "en": "Travel per week"
+      },
+      "unit": {
+        "pl": "godz.",
+        "en": "h"
+      },
+      "value": 4,
+      "min": 0,
+      "max": 40,
+      "step": 1
+    },
+    {
+      "id": "care",
+      "label": {
+        "pl": "Dzieci, bliscy i dom w tygodniu",
+        "en": "Children, relatives and home per week"
+      },
+      "unit": {
+        "pl": "godz.",
+        "en": "h"
+      },
+      "value": 18,
+      "min": 0,
+      "max": 100,
+      "step": 1
+    },
+    {
+      "id": "basics",
+      "label": {
+        "pl": "Jedzenie i higiena w ciągu dnia",
+        "en": "Meals and hygiene per day"
+      },
+      "unit": {
+        "pl": "godz.",
+        "en": "h"
+      },
+      "value": 2.5,
+      "min": 1,
+      "max": 6,
+      "step": 0.5
+    },
+    {
+      "id": "move",
+      "label": {
+        "pl": "Ruch w tygodniu",
+        "en": "Exercise per week"
+      },
+      "unit": {
+        "pl": "godz.",
+        "en": "h"
+      },
+      "value": 3,
+      "min": 0,
+      "max": 30,
+      "step": 0.5
+    }
+  ],
+  "outputs": [
+    {
+      "id": "night",
+      "label": {
+        "pl": "Sen w tygodniu",
+        "en": "Sleep per week"
+      },
+      "formula": "sleep * 7",
+      "format": "number",
+      "digits": 0,
+      "unit": {
+        "pl": "godz.",
+        "en": "h"
+      }
+    },
+    {
+      "id": "job",
+      "label": {
+        "pl": "Praca i dojazdy",
+        "en": "Work and travel"
+      },
+      "formula": "work + travel",
+      "format": "number",
+      "digits": 0,
+      "unit": {
+        "pl": "godz.",
+        "en": "h"
+      }
+    },
+    {
+      "id": "life",
+      "label": {
+        "pl": "Dom, jedzenie i ruch",
+        "en": "Home, meals and exercise"
+      },
+      "formula": "care + basics * 7 + move",
+      "format": "number",
+      "digits": 0,
+      "unit": {
+        "pl": "godz.",
+        "en": "h"
+      }
+    },
+    {
+      "id": "free",
+      "label": {
+        "pl": "Zostaje na wszystko inne",
+        "en": "Left for everything else"
+      },
+      "formula": "168 - night - job - life",
+      "format": "number",
+      "digits": 0,
+      "unit": {
+        "pl": "godz.",
+        "en": "h"
+      },
+      "primary": true
+    },
+    {
+      "id": "daily",
+      "label": {
+        "pl": "Czyli dziennie",
+        "en": "Which per day is"
+      },
+      "formula": "free / 7",
+      "format": "number",
+      "digits": 1,
+      "unit": {
+        "pl": "godz.",
+        "en": "h"
+      }
+    }
+  ],
+  "bars": [
+    "night",
+    "job",
+    "life"
+  ],
+  "verdicts": [
+    {
+      "when": "free < 0",
+      "tone": "bad",
+      "text": {
+        "pl": "Ten plan nie mieści się w tygodniu. W praktyce zabraknie snu albo czasu dla bliskich. Zdecyduj teraz, z czego rezygnujesz.",
+        "en": "This plan does not fit into a week. In practice sleep or time with others will go. Decide now what you give up."
+      }
+    },
+    {
+      "when": "work >= 55",
+      "tone": "bad",
+      "text": {
+        "pl": "55 godzin pracy to poziom, od którego WHO opisuje wyższe ryzyko udaru i chorób serca. Jeśli to okres przejściowy, wpisz datę końca.",
+        "en": "55 hours is the level from which the WHO describes a higher risk of stroke and heart disease. If this is temporary, write down the end date."
+      }
+    },
+    {
+      "when": "sleep < 7",
+      "tone": "bad",
+      "text": {
+        "pl": "W planie jest mniej niż siedem godzin snu. Sprawdź, które zadanie można skrócić o pół godziny dziennie.",
+        "en": "The plan has less than seven hours of sleep. See which task can lose half an hour a day."
+      }
+    },
+    {
+      "when": "free < 7",
+      "tone": "bad",
+      "text": {
+        "pl": "Zostaje mniej niż godzina dziennie. Pierwsza choroba dziecka lub awaria serwera rozbije ten plan.",
+        "en": "Less than an hour a day is left. The first sick child or server failure will break this plan."
+      }
+    },
+    {
+      "when": "true",
+      "tone": "good",
+      "text": {
+        "pl": "Plan się mieści i ma zapas. Wpisz sen oraz wolny czas do kalendarza, zanim zajmą go spotkania.",
+        "en": "The plan fits and has some slack. Put sleep and free time in the calendar before meetings take them."
+      }
+    }
+  ],
+  "note": {
+    "pl": "To sam rachunek godzin. O Twoim zdrowiu nic nie mówi.",
+    "en": "This is a sum of hours and says nothing about your health."
+  },
+  "article": {
+    "title": {
+      "pl": "Sen i godziny pracy",
+      "en": "Sleep and working hours"
+    },
+    "url": {
+      "en": "https://japonics.io/startups/cookbook/sleep-and-working-hours",
+      "pl": "https://japonics.io/startupy/cookbook/sen-i-godziny-pracy"
+    },
+    "chapter": "founder",
+    "checkedOn": "2026-12-22",
+    "validUntil": "2027-12-22",
+    "review": "psychologist"
+  }
+}

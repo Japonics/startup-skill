@@ -1,0 +1,345 @@
+[
+  {
+    "topic": "EU law",
+    "sources": [
+      {
+        "title": "Directive (EU) 2022/2555 (NIS2)",
+        "url": "https://eur-lex.europa.eu/eli/dir/2022/2555/oj",
+        "note": "Art. 21: measures, supply chain security with direct suppliers, proportionality. Text read through the Publications Office.",
+        "opened": "2026-12-25"
+      },
+      {
+        "title": "Implementing Regulation (EU) 2024/2690",
+        "url": "https://eur-lex.europa.eu/eli/reg_impl/2024/2690/oj",
+        "note": "Annex, point 5.1: supplier policy and contract content for certain digital providers.",
+        "opened": "2026-12-25"
+      },
+      {
+        "title": "Regulation (EU) 2022/2554 (DORA)",
+        "url": "https://eur-lex.europa.eu/eli/reg/2022/2554/oj",
+        "note": "Art. 3(22), 28, 30: critical functions, register, contract terms, exit.",
+        "opened": "2026-12-25"
+      },
+      {
+        "title": "Delegated Regulation (EU) 2024/1773",
+        "url": "https://eur-lex.europa.eu/eli/reg_del/2024/1773/oj",
+        "note": "Art. 8: use of certificates and pooled audits, not alone over time.",
+        "opened": "2026-12-25"
+      },
+      {
+        "title": "Delegated Regulation (EU) 2025/532",
+        "url": "https://eur-lex.europa.eu/eli/reg_del/2025/532/oj",
+        "note": "Art. 4 and 5: subcontracting of services for critical or important functions.",
+        "opened": "2026-12-25"
+      },
+      {
+        "title": "Regulation (EU) 2016/679 (GDPR)",
+        "url": "https://eur-lex.europa.eu/eli/reg/2016/679/oj",
+        "note": "Art. 28, 32, 33: processors, security, breach notice.",
+        "opened": "2026-12-25"
+      },
+      {
+        "title": "EIOPA: Digital Operational Resilience Act",
+        "url": "https://www.eiopa.europa.eu/digital-operational-resilience-act-dora_en",
+        "note": "Date of application and who is covered.",
+        "opened": "2026-12-25"
+      },
+      {
+        "title": "European Parliament: summary of the proposal to amend NIS2",
+        "url": "https://oeil.europarl.europa.eu/oeil/en/document-summary?id=1884097",
+        "note": "Proposal of January 2026; planned guidelines on supply chain requirements.",
+        "opened": "2026-12-25"
+      },
+      {
+        "title": "European Parliament: procedure 2026/0012(COD)",
+        "url": "https://oeil.europarl.europa.eu/oeil/en/procedure-file?reference=2026/0012(COD)",
+        "note": "State of the proposal: awaiting committee decision.",
+        "opened": "2026-12-25"
+      },
+      {
+        "title": "Commission: questions and answers on the cybersecurity package",
+        "url": "https://digital-strategy.ec.europa.eu/en/faqs/cybersecurity-package-questions-answers",
+        "note": "State of the EU certification schemes.",
+        "opened": "2026-12-25"
+      }
+    ]
+  },
+  {
+    "topic": "National cybersecurity law",
+    "sources": [
+      {
+        "title": "Poland, Ministry of Digital Affairs: the amended KSC act enters into force",
+        "url": "https://www.gov.pl/web/cyfryzacja/nowelizacja-ustawy-o-krajowym-systemie-cyberbezpieczenstwa-zaczyna-obowiazywac",
+        "note": "In force since 3 April 2026.",
+        "opened": "2026-12-25"
+      },
+      {
+        "title": "Poland, Ministry of Digital Affairs: duties of essential and important entities",
+        "url": "https://www.gov.pl/web/cyfryzacja/nowelizacja-ustawy-o-krajowym-systemie-cyberbezpieczenstwa-ksc---obowiazki-podmiotow-kluczowych-i-waznych",
+        "note": "Transitional period to 3 April 2027.",
+        "opened": "2026-12-25"
+      },
+      {
+        "title": "Germany: BSI Act § 30",
+        "url": "https://www.gesetze-im-internet.de/bsig_2025/__30.html",
+        "note": "Paragraph 2 no. 4: supply chain security.",
+        "opened": "2026-12-25"
+      },
+      {
+        "title": "Germany, BSI: companies regulated by NIS2",
+        "url": "https://www.bsi.bund.de/DE/Themen/Regulierte-Wirtschaft/NIS-2-regulierte-Unternehmen/nis-2-regulierte-unternehmen_node.html",
+        "note": "Start date and who is covered.",
+        "opened": "2026-12-25"
+      },
+      {
+        "title": "Germany: Social Code V § 393",
+        "url": "https://www.gesetze-im-internet.de/sgb_5/__393.html",
+        "note": "Cloud services with health and social data: current C5 report, type 1 and type 2.",
+        "opened": "2026-12-25"
+      },
+      {
+        "title": "Netherlands, NCTV: Cyberbeveiligingswet",
+        "url": "https://www.nctv.nl/onderwerpen/c/cyberbeveiligingswet",
+        "note": "Applies since 15 August 2026.",
+        "opened": "2026-12-25"
+      },
+      {
+        "title": "France, Senate: file on the critical infrastructure and cybersecurity law",
+        "url": "https://www.senat.fr/dossier-legislatif/pjl24-033.html",
+        "note": "Law no. 2026-1234 of 23 December 2026. Start of each duty and decrees not read.",
+        "opened": "2026-12-25"
+      },
+      {
+        "title": "France, Agence du numérique en santé: scope of the health data hosting rules",
+        "url": "https://esante.gouv.fr/faq/quel-est-le-champ-dapplication-de-la-legislation-relative-lhebergement-de-donnees-de-sante-caractere-personnel",
+        "note": "Who needs a certificate under art. L.1111-8.",
+        "opened": "2026-12-25"
+      },
+      {
+        "title": "Estonia: Cybersecurity Act, English text",
+        "url": "https://www.riigiteataja.ee/public-api/api/v1/en/akt/528012026003/blob-html",
+        "note": "Version in force from January 2026, valid to 30 September 2026.",
+        "opened": "2026-12-25"
+      },
+      {
+        "title": "United Kingdom, Parliament: Cyber Security and Resilience Bill record",
+        "url": "https://bills-api.parliament.uk/api/v1/Bills/4035",
+        "note": "Stage on 18 December 2026: Royal Assent pending.",
+        "opened": "2026-12-25"
+      },
+      {
+        "title": "United Kingdom: factsheet on relevant managed service providers",
+        "url": "https://www.gov.uk/government/publications/cyber-security-and-resilience-network-and-information-systems-bill-factsheets/relevant-managed-service-providers",
+        "note": "Small and micro providers outside the planned group.",
+        "opened": "2026-12-25"
+      }
+    ]
+  },
+  {
+    "topic": "Consequences of a false answer",
+    "sources": [
+      {
+        "title": "United Kingdom: Misrepresentation Act 1967",
+        "url": "https://www.legislation.gov.uk/ukpga/1967/7",
+        "note": "Section 2(1) damages, section 3 exclusion clauses.",
+        "opened": "2026-12-25"
+      },
+      {
+        "title": "Poland: Civil Code, consolidated text",
+        "url": "https://api.sejm.gov.pl/eli/acts/DU/1964/93/text/U/D19640093Lj.pdf",
+        "note": "Art. 86: declaration made under deceit.",
+        "opened": "2026-12-25"
+      },
+      {
+        "title": "Germany: Civil Code (BGB), English translation",
+        "url": "https://www.gesetze-im-internet.de/englisch_bgb/englisch_bgb.html",
+        "note": "§ 123: avoidance because of deceit.",
+        "opened": "2026-12-25"
+      },
+      {
+        "title": "France: Code civil, consolidated text of 25 December 2026 (codes.droit.org, unofficial copy)",
+        "url": "https://codes.droit.org/PDF/Code%20civil.pdf",
+        "note": "Art. 1137: deceit, including intentional silence. Légifrance did not open for an automated reader: compare there.",
+        "opened": "2026-12-25"
+      }
+    ]
+  },
+  {
+    "topic": "Certificates and reports",
+    "sources": [
+      {
+        "title": "AICPA: SOC suite of services",
+        "url": "https://www.aicpa-cima.com/resources/landing/system-and-organization-controls-soc-suite-of-services",
+        "note": "What SOC reports are; warnings about tool vendors; drafts of new criteria.",
+        "opened": "2026-12-25"
+      },
+      {
+        "title": "Microsoft Learn: SOC 2",
+        "url": "https://learn.microsoft.com/en-us/compliance/regulatory/offering-soc-2",
+        "note": "Type 2 and the five categories, as a provider explains them.",
+        "opened": "2026-12-25"
+      },
+      {
+        "title": "Microsoft Learn: ISO/IEC 27001",
+        "url": "https://learn.microsoft.com/en-us/compliance/regulatory/offering-iso-27001",
+        "note": "Certification body and yearly audits. The ISO site itself did not open.",
+        "opened": "2026-12-25"
+      },
+      {
+        "title": "AWS: SOC questions and answers",
+        "url": "https://aws.amazon.com/compliance/soc-faqs/",
+        "note": "How a provider shares its reports.",
+        "opened": "2026-12-25"
+      },
+      {
+        "title": "BSI: C5 criteria catalogue",
+        "url": "https://www.bsi.bund.de/EN/Themen/Unternehmen-und-Organisationen/Informationen-und-Empfehlungen/Empfehlungen-nach-Angriffszielen/Cloud-Computing/Kriterienkatalog-C5/kriterienkatalog-c5_node.html",
+        "note": "Purpose and kinds of report.",
+        "opened": "2026-12-25"
+      },
+      {
+        "title": "BSI: CyberRisikoCheck",
+        "url": "https://www.bsi.bund.de/DE/Themen/Unternehmen-und-Organisationen/Informationen-und-Empfehlungen/KMU/CyberRisikoCheck/CyberRisikoCheck_node.html",
+        "note": "Interview under DIN SPEC 27076 for small companies.",
+        "opened": "2026-12-25"
+      },
+      {
+        "title": "ENX: TISAX",
+        "url": "https://enx.com/en-US/TISAX/",
+        "note": "Assessment and exchange in the car industry.",
+        "opened": "2026-12-25"
+      },
+      {
+        "title": "NCSC: Cyber Essentials overview",
+        "url": "https://www.ncsc.gov.uk/cyberessentials/overview",
+        "note": "Five controls, two levels.",
+        "opened": "2026-12-25"
+      },
+      {
+        "title": "NCSC: Cyber Essentials requirements for IT infrastructure v3.3",
+        "url": "https://www.ncsc.gov.uk/files/cyber-essentials-requirements-for-it-infrastructure-v3-3.pdf",
+        "note": "Second factor for cloud services and update periods.",
+        "opened": "2026-12-25"
+      },
+      {
+        "title": "UK Cabinet Office: PPN 014 Cyber Essentials",
+        "url": "https://www.gov.uk/government/publications/ppn-014-cyber-essentials-scheme/ppn-014-cyber-essentials-scheme-html",
+        "note": "When public buyers ask for it.",
+        "opened": "2026-12-25"
+      },
+      {
+        "title": "Belgium, Centre for Cybersecurity: CyberFundamentals",
+        "url": "https://atwork.safeonweb.be/tools-resources/cyberfundamentals-framework",
+        "note": "Levels and versions.",
+        "opened": "2026-12-25"
+      },
+      {
+        "title": "Estonia, RIA: E-ITS",
+        "url": "https://www.ria.ee/en/cyber-security/management-state-information-security-measures",
+        "note": "National standard and its relation to ISO/IEC 27001.",
+        "opened": "2026-12-25"
+      },
+      {
+        "title": "Netherlands, NEN: NEN 7510",
+        "url": "https://www.nen.nl/zorg-welzijn/ict-in-de-zorg/informatiebeveiliging-in-de-zorg",
+        "note": "Information security in care.",
+        "opened": "2026-12-25"
+      },
+      {
+        "title": "Cloud Security Alliance: STAR",
+        "url": "https://cloudsecurityalliance.org/star",
+        "note": "Self-assessment and third-party levels.",
+        "opened": "2026-12-25"
+      },
+      {
+        "title": "Cloud Security Alliance: Cloud Controls Matrix and CAIQ",
+        "url": "https://cloudsecurityalliance.org/artifacts/cloud-controls-matrix-v4",
+        "note": "Questionnaire and controls. Check for the newest version.",
+        "opened": "2026-12-25"
+      }
+    ]
+  },
+  {
+    "topic": "Practice",
+    "sources": [
+      {
+        "title": "ENISA: cybersecurity guide for SMEs",
+        "url": "https://www.enisa.europa.eu/publications/cybersecurity-guide-for-smes",
+        "note": "Basic steps for small companies.",
+        "opened": "2026-12-25"
+      },
+      {
+        "title": "ENISA: NIS2 technical implementation guidance",
+        "url": "https://www.enisa.europa.eu/publications/nis2-technical-implementation-guidance",
+        "note": "Examples of evidence for Regulation 2024/2690.",
+        "opened": "2026-12-25"
+      },
+      {
+        "title": "NCSC: small organisations guide",
+        "url": "https://www.ncsc.gov.uk/collection/small-organisations-guide-to-cyber-security",
+        "note": "Basic steps.",
+        "opened": "2026-12-25"
+      },
+      {
+        "title": "NCSC: supply chain security",
+        "url": "https://www.ncsc.gov.uk/collection/supply-chain-security",
+        "note": "How customers are told to look at suppliers.",
+        "opened": "2026-12-25"
+      },
+      {
+        "title": "NCSC: penetration testing",
+        "url": "https://www.ncsc.gov.uk/guidance/penetration-testing",
+        "note": "What a test proves and what it does not.",
+        "opened": "2026-12-25"
+      },
+      {
+        "title": "NCSC: understanding cyber insurance policies",
+        "url": "https://www.ncsc.gov.uk/collection/cyber-insurance-what-you-need-to-know/understanding-cyber-insurance-policies",
+        "note": "Own losses, claims by others, exclusions.",
+        "opened": "2026-12-25"
+      },
+      {
+        "title": "ANSSI: guide to digital hygiene",
+        "url": "https://messervices.cyber.gouv.fr/guides/guide-dhygiene-informatique",
+        "note": "Page of the guide; the PDF was not read.",
+        "opened": "2026-12-25"
+      },
+      {
+        "title": "NCSC Netherlands: basic principles",
+        "url": "https://www.ncsc.nl/basisprincipes",
+        "note": "Basic principles for every organisation.",
+        "opened": "2026-12-25"
+      },
+      {
+        "title": "CERT Polska: moje.cert.pl",
+        "url": "https://moje.cert.pl/",
+        "note": "Free scan of your own domains.",
+        "opened": "2026-12-25"
+      },
+      {
+        "title": "internet.nl",
+        "url": "https://internet.nl/",
+        "note": "Free test of a website and email domain.",
+        "opened": "2026-12-25"
+      },
+      {
+        "title": "AWS: shared responsibility model",
+        "url": "https://aws.amazon.com/compliance/shared-responsibility-model/",
+        "note": "Who secures what in cloud hosting.",
+        "opened": "2026-12-25"
+      },
+      {
+        "title": "RFC 9116: security.txt",
+        "url": "https://www.rfc-editor.org/rfc/rfc9116.txt",
+        "note": "Required fields Contact and Expires.",
+        "opened": "2026-12-25"
+      },
+      {
+        "title": "GitHub Docs: preventing data leaks",
+        "url": "https://docs.github.com/en/code-security/tutorials/secure-your-organization/prevent-data-leaks",
+        "note": "Secret scanning and access in an organisation.",
+        "opened": "2026-12-25"
+      }
+    ]
+  }
+]

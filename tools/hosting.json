@@ -1,0 +1,182 @@
+{
+  "id": "hosting",
+  "type": "decision",
+  "title": {
+    "pl": "Wybierz miejsce na stronę",
+    "en": "Choose where your site lives"
+  },
+  "questions": [
+    {
+      "id": "developer",
+      "text": {
+        "pl": "Czy w zespole jest programista, który zajmie się stroną?",
+        "en": "Is there a developer on the team who will look after the site?"
+      },
+      "answers": [
+        {
+          "text": {
+            "pl": "Tak",
+            "en": "Yes"
+          },
+          "next": "what"
+        },
+        {
+          "text": {
+            "pl": "Nie",
+            "en": "No"
+          },
+          "next": "purpose"
+        }
+      ]
+    },
+    {
+      "id": "purpose",
+      "text": {
+        "pl": "Co strona ma zrobić w najbliższym miesiącu?",
+        "en": "What should the site do in the next month?"
+      },
+      "answers": [
+        {
+          "text": {
+            "pl": "Sprawdzić pomysł jedną podstroną",
+            "en": "Test an idea with a single page"
+          },
+          "next": "carrd"
+        },
+        {
+          "text": {
+            "pl": "Pokazać i sprzedać produkt",
+            "en": "Present and sell a product"
+          },
+          "next": "framer"
+        },
+        {
+          "text": {
+            "pl": "Publikować artykuły kilku autorów",
+            "en": "Publish articles by several authors"
+          },
+          "next": "wordpress"
+        }
+      ]
+    },
+    {
+      "id": "what",
+      "text": {
+        "pl": "Co uruchamiasz?",
+        "en": "What are you launching?"
+      },
+      "answers": [
+        {
+          "text": {
+            "pl": "Stronę informacyjną",
+            "en": "A marketing site"
+          },
+          "next": "cloudflare"
+        },
+        {
+          "text": {
+            "pl": "Aplikację w Next.js",
+            "en": "A Next.js application"
+          },
+          "next": "vercel"
+        },
+        {
+          "text": {
+            "pl": "Blog, który poprowadzi marketing",
+            "en": "A blog run by marketing"
+          },
+          "next": "wordpress"
+        }
+      ]
+    }
+  ],
+  "results": [
+    {
+      "id": "carrd",
+      "title": {
+        "pl": "Carrd",
+        "en": "Carrd"
+      },
+      "body": {
+        "en": "A simple builder for one page. Check on the price page which plan includes your own domain and forms. You can build the page in an evening.",
+        "pl": "Prosty kreator jednej strony. Sprawdź w cenniku, który plan obejmuje własną domenę i formularze. Stronę zbudujesz w jeden wieczór."
+      },
+      "articles": [
+        "waitlist",
+        "domain"
+      ]
+    },
+    {
+      "id": "framer",
+      "title": {
+        "pl": "Framer",
+        "en": "Framer"
+      },
+      "body": {
+        "en": "A visual builder for a product site. Work out the price with every person who needs to edit, because editors are often charged separately. Once you have a lot of content, compare Framer with Webflow.",
+        "pl": "Wizualny kreator strony produktu. Policz cenę z każdą osobą, która ma edytować, bo redaktorzy bywają płatni osobno. Gdy treści będzie dużo, porównaj Framera z Webflow."
+      },
+      "articles": [
+        "website",
+        "headline"
+      ]
+    },
+    {
+      "id": "wordpress",
+      "title": {
+        "pl": "WordPress.com",
+        "en": "WordPress.com"
+      },
+      "body": {
+        "en": "Most content people know the editor, and the service handles hosting and updates. Compare plans on three points: your own domain, plug-ins and restoring a backup.",
+        "pl": "Edytor zna większość osób od treści, a hosting i aktualizacje są po stronie usługi. Porównaj plany w trzech punktach: własna domena, wtyczki i przywracanie kopii."
+      },
+      "articles": [
+        "seo-first-90-days"
+      ]
+    },
+    {
+      "id": "cloudflare",
+      "title": {
+        "pl": "Statyczna strona na Cloudflare",
+        "en": "A static site on Cloudflare"
+      },
+      "body": {
+        "en": "Works well with a site generator such as Astro, and the code stays with you. Check in the documentation which Cloudflare product is recommended for new projects and what the free plan allows a business.",
+        "pl": "Dobrze działa z generatorem stron takim jak Astro, a kod zostaje u Ciebie. Sprawdź w dokumentacji, który produkt Cloudflare jest zalecany dla nowych projektów i na co darmowy plan pozwala firmie."
+      },
+      "articles": [
+        "website",
+        "accessibility"
+      ]
+    },
+    {
+      "id": "vercel",
+      "title": {
+        "pl": "Vercel Pro",
+        "en": "Vercel Pro"
+      },
+      "body": {
+        "en": "Budget for a paid plan from the start: read whether the free plan allows commercial use. Set a spending limit, because usage above the plan is charged.",
+        "pl": "Od razu wpisz płatny plan w budżet: sprawdź, czy darmowy pozwala na użytek komercyjny. Ustaw limit wydatków, bo użycie ponad plan jest płatne."
+      },
+      "articles": [
+        "technology-costs"
+      ]
+    }
+  ],
+  "article": {
+    "title": {
+      "pl": "Gdzie uruchomić stronę startupu",
+      "en": "Where to host your startup website"
+    },
+    "url": {
+      "en": "https://japonics.io/startups/cookbook/where-to-host-your-website",
+      "pl": "https://japonics.io/startupy/cookbook/gdzie-uruchomic-strone"
+    },
+    "chapter": "website",
+    "checkedOn": "2026-12-22",
+    "validUntil": "2027-03-22",
+    "review": null
+  }
+}

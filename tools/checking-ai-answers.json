@@ -1,0 +1,124 @@
+{
+  "id": "checking-ai-answers",
+  "type": "checklist",
+  "title": {
+    "pl": "Kontrola jednej ważnej odpowiedzi",
+    "en": "Checking one important answer"
+  },
+  "intro": {
+    "pl": "Dla tekstu, który trafi do klienta, urzędu, banku lub umowy.",
+    "en": "For a text that will go to a customer, an authority, a bank or into a contract."
+  },
+  "groups": [
+    {
+      "title": {
+        "pl": "Źródła",
+        "en": "Sources"
+      },
+      "items": [
+        {
+          "text": {
+            "pl": "Każde źródło otwiera się i istnieje",
+            "en": "Every source opens and exists"
+          }
+        },
+        {
+          "text": {
+            "pl": "W źródle jest zdanie, na które powołuje się AI",
+            "en": "The source contains the sentence the AI relies on"
+          },
+          "hint": {
+            "pl": "Wyszukaj je na stronie. Prawdziwy link do złej treści to częsty błąd.",
+            "en": "Search for it on the page. A real link with the wrong content is a common error."
+          }
+        },
+        {
+          "text": {
+            "pl": "Źródło jest pierwotne: ustawa, urząd, producent, badanie",
+            "en": "The source is primary: an act, an authority, a manufacturer, a study"
+          }
+        },
+        {
+          "text": {
+            "pl": "Data źródła pasuje do pytania",
+            "en": "The date of the source fits the question"
+          }
+        }
+      ]
+    },
+    {
+      "title": {
+        "pl": "Liczby i fakty",
+        "en": "Numbers and facts"
+      },
+      "items": [
+        {
+          "text": {
+            "pl": "Sumy i procenty policzone osobno w arkuszu",
+            "en": "Totals and percentages recalculated in a spreadsheet"
+          }
+        },
+        {
+          "text": {
+            "pl": "Jednostki, waluta i podatek się zgadzają",
+            "en": "Units, currency and tax are right"
+          },
+          "hint": {
+            "pl": "Netto czy brutto, miesięcznie czy rocznie.",
+            "en": "Before or after tax, monthly or yearly."
+          }
+        },
+        {
+          "text": {
+            "pl": "Nazwy, nazwiska i numery przepisane ze źródła",
+            "en": "Names and numbers copied from the source"
+          }
+        }
+      ]
+    },
+    {
+      "title": {
+        "pl": "Przed wysłaniem",
+        "en": "Before sending"
+      },
+      "items": [
+        {
+          "text": {
+            "pl": "Odpowiedź dotyczy Twojego kraju",
+            "en": "The answer is about your country"
+          },
+          "hint": {
+            "pl": "Asystenci często mieszają prawo i zwyczaje różnych krajów.",
+            "en": "Assistants often mix the law and customs of different countries."
+          }
+        },
+        {
+          "text": {
+            "pl": "Usunięte obietnice, których firma nie składa",
+            "en": "Promises the company does not make are removed"
+          }
+        },
+        {
+          "text": {
+            "pl": "Zapisane, kto i kiedy zatwierdził tekst",
+            "en": "It is recorded who approved the text and when"
+          }
+        }
+      ]
+    }
+  ],
+  "article": {
+    "title": {
+      "pl": "Jak sprawdzić odpowiedź AI",
+      "en": "How to check an AI answer"
+    },
+    "url": {
+      "en": "https://japonics.io/startups/cookbook/checking-ai-answers",
+      "pl": "https://japonics.io/startupy/cookbook/jak-sprawdzic-odpowiedz-ai"
+    },
+    "chapter": "ai",
+    "checkedOn": "2026-12-22",
+    "validUntil": "2027-12-22",
+    "review": null
+  }
+}

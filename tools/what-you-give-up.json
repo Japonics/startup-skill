@@ -1,0 +1,210 @@
+{
+  "id": "what-you-give-up",
+  "type": "calculator",
+  "title": {
+    "en": "Work out what you give up",
+    "pl": "Policz, co oddajesz"
+  },
+  "intro": {
+    "en": "Copy the terms from the programme's own page or contract. All amounts in one currency. Many programmes have two parts: a fixed share now and money that converts later.",
+    "pl": "Przepisz warunki ze strony lub umowy programu. Wszystkie kwoty w jednej walucie. Wiele programów ma dwie części: stały udział teraz i pieniądze, które zamienią się na udziały później."
+  },
+  "inputs": [
+    {
+      "id": "equity",
+      "label": {
+        "en": "Share given at once",
+        "pl": "Udział oddawany od razu"
+      },
+      "hint": {
+        "en": "Invented example. Enter the current figure from the official page.",
+        "pl": "Zmyślony przykład. Wpisz aktualną wartość z oficjalnej strony."
+      },
+      "unit": {
+        "en": "%",
+        "pl": "%"
+      },
+      "value": 6,
+      "min": 0,
+      "max": 50,
+      "step": 0.1
+    },
+    {
+      "id": "cash",
+      "label": {
+        "en": "Money for that share, in thousands",
+        "pl": "Pieniądze za ten udział, w tysiącach"
+      },
+      "hint": {
+        "en": "Invented example. Enter the current figure from the official page.",
+        "pl": "Zmyślony przykład. Wpisz aktualną wartość z oficjalnej strony."
+      },
+      "unit": {
+        "en": "thousand",
+        "pl": "tys."
+      },
+      "value": 100,
+      "min": 0,
+      "max": 10000,
+      "step": 5
+    },
+    {
+      "id": "safe",
+      "label": {
+        "en": "Money that converts later, in thousands",
+        "pl": "Pieniądze zamieniane na udziały później, w tysiącach"
+      },
+      "hint": {
+        "en": "Invented example. The part paid as a SAFE or convertible loan. Enter 0 if there is none.",
+        "pl": "Zmyślony przykład. Część wypłacana jako SAFE lub pożyczka konwertowana. Wpisz 0, jeśli jej nie ma."
+      },
+      "unit": {
+        "en": "thousand",
+        "pl": "tys."
+      },
+      "value": 200,
+      "min": 0,
+      "max": 10000,
+      "step": 5
+    },
+    {
+      "id": "cap",
+      "label": {
+        "en": "Valuation cap in your next SAFE",
+        "pl": "Limit wyceny w Twoim następnym SAFE"
+      },
+      "hint": {
+        "en": "The lowest valuation the next investor accepts",
+        "pl": "Najniższa wycena, na którą zgodzi się następny inwestor"
+      },
+      "unit": {
+        "en": "m",
+        "pl": "mln"
+      },
+      "value": 10,
+      "min": 0.5,
+      "max": 200,
+      "step": 0.5
+    },
+    {
+      "id": "sold",
+      "label": {
+        "en": "Share bought by investors in the next round",
+        "pl": "Udział sprzedany inwestorom w następnej rundzie"
+      },
+      "unit": {
+        "en": "%",
+        "pl": "%"
+      },
+      "value": 20,
+      "min": 0,
+      "max": 60,
+      "step": 1
+    }
+  ],
+  "outputs": [
+    {
+      "id": "fixed",
+      "label": {
+        "en": "You give up at once",
+        "pl": "Oddajesz od razu"
+      },
+      "formula": "equity",
+      "format": "percent",
+      "digits": 1
+    },
+    {
+      "id": "later",
+      "label": {
+        "en": "You give up later, for the second part",
+        "pl": "Oddajesz później, za drugą część"
+      },
+      "formula": "safe / (cap * 1000) * 100",
+      "format": "percent",
+      "digits": 1
+    },
+    {
+      "id": "total",
+      "label": {
+        "en": "Total for the programme",
+        "pl": "Razem za program"
+      },
+      "formula": "fixed + later",
+      "format": "percent",
+      "digits": 1,
+      "primary": true
+    },
+    {
+      "id": "left",
+      "label": {
+        "en": "Left for the team after the next round",
+        "pl": "Zostaje zespołowi po następnej rundzie"
+      },
+      "formula": "(100 - total) * (1 - sold / 100)",
+      "format": "percent",
+      "digits": 1
+    },
+    {
+      "id": "money",
+      "label": {
+        "en": "Money from both parts, in thousands",
+        "pl": "Pieniądze z obu części, w tysiącach"
+      },
+      "formula": "cash + safe",
+      "format": "number"
+    },
+    {
+      "id": "price",
+      "label": {
+        "en": "Company value implied by the first part, in thousands",
+        "pl": "Wycena firmy wynikająca z pierwszej części, w tysiącach"
+      },
+      "formula": "equity > 0 ? cash / equity * 100 : 0",
+      "format": "number"
+    }
+  ],
+  "verdicts": [
+    {
+      "when": "total > 13",
+      "tone": "bad",
+      "text": {
+        "en": "A lot for a first cheque. At a low valuation the second part gets expensive. Check whether you could do without it.",
+        "pl": "Dużo jak na pierwszy czek. Przy niskiej wycenie druga część robi się droga. Sprawdź, czy dasz radę bez niej."
+      }
+    },
+    {
+      "when": "total > 9",
+      "tone": "warn",
+      "text": {
+        "en": "A noticeable price. The question is whether the programme lifts the company's value by more than it costs.",
+        "pl": "Odczuwalna cena. Pytanie, czy program podniesie wartość firmy bardziej, niż kosztuje."
+      }
+    },
+    {
+      "when": "true",
+      "tone": "good",
+      "text": {
+        "en": "A small share. Now check how much money and how much of people's time you get.",
+        "pl": "Niewielki udział. Sprawdź teraz, ile dostajesz pieniędzy i ile czasu konkretnych ludzi."
+      }
+    }
+  ],
+  "note": {
+    "en": "Simplified: the cap is treated as post-money, and the option pool, fees and further payments are left out. The 9% and 13% thresholds are our rule of thumb.",
+    "pl": "Uproszczenie: limit traktujemy jako wycenę po inwestycji, a pulę opcji, opłaty i dalsze wpłaty pomijamy. Progi 9% i 13% to nasza zasada orientacyjna."
+  },
+  "article": {
+    "title": {
+      "pl": "Ile naprawdę oddajesz: YC, Techstars, EF, Antler",
+      "en": "What you really give up: YC, Techstars, EF, Antler"
+    },
+    "url": {
+      "en": "https://japonics.io/startups/cookbook/what-you-give-up",
+      "pl": "https://japonics.io/startupy/cookbook/ile-naprawde-oddajesz"
+    },
+    "chapter": "programmes",
+    "checkedOn": "2026-12-22",
+    "validUntil": "2027-06-20",
+    "review": null
+  }
+}

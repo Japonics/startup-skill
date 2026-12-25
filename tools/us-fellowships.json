@@ -1,0 +1,195 @@
+{
+  "id": "us-fellowships",
+  "type": "decision",
+  "title": {
+    "pl": "Który fellowship pasuje do Ciebie",
+    "en": "Which fellowship fits you"
+  },
+  "questions": [
+    {
+      "id": "goal",
+      "text": {
+        "pl": "Czego szukasz?",
+        "en": "What are you looking for?"
+      },
+      "answers": [
+        {
+          "text": {
+            "pl": "Pieniędzy bez oddawania udziałów",
+            "en": "Money without giving up equity"
+          },
+          "next": "school"
+        },
+        {
+          "text": {
+            "pl": "Ludzi i sprawdzenia się w krótkim czasie",
+            "en": "People and a short test of myself"
+          },
+          "next": "week"
+        },
+        {
+          "text": {
+            "pl": "Inwestycji i przeprowadzki do USA",
+            "en": "Investment and a move to the US"
+          },
+          "next": "student"
+        }
+      ]
+    },
+    {
+      "id": "school",
+      "text": {
+        "en": "Are you within the age limit of the Thiel Fellowship and able to leave university?",
+        "pl": "Czy mieścisz się w limicie wieku Thiel Fellowship i możesz zostawić studia?"
+      },
+      "answers": [
+        {
+          "text": {
+            "pl": "Tak",
+            "en": "Yes"
+          },
+          "next": "thiel"
+        },
+        {
+          "text": {
+            "pl": "Nie",
+            "en": "No"
+          },
+          "next": "emergent"
+        }
+      ]
+    },
+    {
+      "id": "week",
+      "text": {
+        "pl": "Czy tworzysz technologię własnymi rękami?",
+        "en": "Do you build technology with your own hands?"
+      },
+      "answers": [
+        {
+          "text": {
+            "pl": "Tak",
+            "en": "Yes"
+          },
+          "next": "zf"
+        },
+        {
+          "text": {
+            "pl": "Nie",
+            "en": "No"
+          },
+          "next": "emergent"
+        }
+      ]
+    },
+    {
+      "id": "student",
+      "text": {
+        "pl": "Studiujesz lub masz dyplom od niedawna?",
+        "en": "Are you a student or a recent graduate?"
+      },
+      "answers": [
+        {
+          "text": {
+            "pl": "Tak, na kierunku technicznym",
+            "en": "Yes, in a technical field"
+          },
+          "next": "alpha"
+        },
+        {
+          "text": {
+            "pl": "Nie",
+            "en": "No"
+          },
+          "next": "spc"
+        }
+      ]
+    }
+  ],
+  "results": [
+    {
+      "id": "thiel",
+      "title": {
+        "pl": "Thiel Fellowship",
+        "en": "Thiel Fellowship"
+      },
+      "body": {
+        "en": "A grant paid over time, no equity. Applications are open all year and you can live in any country. You have to show real progress on your project. Check the age limit on the page.",
+        "pl": "Grant wypłacany w częściach, bez udziałów. Zgłoszenia trwają cały rok, a mieszkać możesz w dowolnym kraju. Trzeba pokazać realny postęp nad projektem. Limit wieku sprawdź na stronie."
+      },
+      "articles": [
+        "application-answer-bank"
+      ]
+    },
+    {
+      "id": "emergent",
+      "title": {
+        "pl": "Emergent Ventures",
+        "en": "Emergent Ventures"
+      },
+      "body": {
+        "en": "A grant for people anywhere, including teenagers; the page gives the minimum age. Write the short application yourself: the programme rejects AI-written text.",
+        "pl": "Grant dla osób z całego świata, także nastolatków; minimalny wiek podaje strona. Krótki wniosek napisz samodzielnie: program odrzuca teksty stworzone przez AI."
+      },
+      "articles": [
+        "application-answer-bank"
+      ]
+    },
+    {
+      "id": "zf",
+      "title": {
+        "pl": "Z Fellows",
+        "en": "Z Fellows"
+      },
+      "body": {
+        "en": "One week, mostly online. You do not have to leave your job or studies, and the money offered is optional.",
+        "pl": "Tydzień, w większości online. Nie musisz rzucać pracy ani studiów, a proponowane pieniądze są opcjonalne."
+      },
+      "articles": [
+        "asking-for-help"
+      ]
+    },
+    {
+      "id": "alpha",
+      "title": {
+        "pl": "a16z Alpha Fellowship",
+        "en": "a16z Alpha Fellowship"
+      },
+      "body": {
+        "en": "An investment for equity, before you have a company. It runs in cohorts: read the current terms, see whether a call is open and prepare your application.",
+        "pl": "Inwestycja za udziały, jeszcze przed założeniem firmy. Program działa w edycjach: przeczytaj aktualne warunki, sprawdź, czy trwa nabór, i przygotuj zgłoszenie."
+      },
+      "articles": [
+        "what-you-give-up"
+      ]
+    },
+    {
+      "id": "spc",
+      "title": {
+        "pl": "South Park Commons",
+        "en": "South Park Commons"
+      },
+      "body": {
+        "en": "An investment in two parts, the first for a fixed share, the second in your next round. There is also a residency with no cost and no equity. Check the site for the terms and the next call.",
+        "pl": "Inwestycja w dwóch częściach: pierwsza za stały udział, druga w następnej rundzie. Istnieje też rezydencja bez opłat i bez udziałów. Warunki i datę naboru sprawdź na stronie."
+      },
+      "articles": [
+        "what-you-give-up"
+      ]
+    }
+  ],
+  "article": {
+    "title": {
+      "pl": "USA: fellowshipy dla młodych",
+      "en": "US: fellowships for young founders"
+    },
+    "url": {
+      "en": "https://japonics.io/startups/cookbook/us-fellowships",
+      "pl": "https://japonics.io/startupy/cookbook/fellowshipy-w-usa"
+    },
+    "chapter": "programmes",
+    "checkedOn": "2026-12-22",
+    "validUntil": "2027-04-22",
+    "review": null
+  }
+}

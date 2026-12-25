@@ -1,0 +1,44 @@
+{
+  "_note": "Invented people and companies. A Polish founder transfers work made before and after formation.",
+  "_status": { "reviewed_by": null, "reviewed_on": null },
+  "date": "20 December 2026",
+  "law": "pl",
+  "author_role": "founder",
+  "past_works": true,
+  "future_works": true,
+  "passing": "signature",
+  "fee_kind": "separate",
+  "credit": false,
+  "names": true,
+  "extra_uses": false,
+  "ours": { "name": "Northlamp sp. z o.o.", "register": "KRS 000", "address": "Kraków, Poland", "signatory": "Ada Example, proxy appointed by the shareholders" },
+  "theirs": { "name": "Bo Example", "register": "PESEL 000", "address": "Kraków, Poland", "signatory": "Bo Example" },
+  "project": "Northlamp Rota, an online tool that plans staff shifts",
+  "company_registered": "1 September 2026",
+  "service_contract": "none",
+  "cutoff": "20 December 2026, commit 0a1b2c3",
+  "future_scope": "the planning engine, the web application and their documentation, as listed in the product plan of December 2026",
+  "future_until": "the day the Author stops working for the Company",
+  "repository": "git.northlamp.example/rota",
+  "record_period": "quarter",
+  "withdraw_after": 30,
+  "fee_amount": "PLN 5,000",
+  "fee_date": "31 January 2027",
+  "third_party_claims": "none",
+  "handover_days": 14,
+  "names_list": "the name Northlamp and the domain northlamp.example",
+  "governing_law": "Poland",
+  "courts": "Kraków",
+  "signature_form": "with qualified electronic signatures",
+  "existing_works": [
+    { "work": "Rota web application, source code", "place": "git.northlamp.example/rota, up to commit 0a1b2c3", "period": "March to December 2026", "others": "none" },
+    { "work": "Logo and interface design", "place": "design file Rota-UI", "period": "April 2026", "others": "Cy Example, separate transfer of 18 December 2026" }
+  ],
+  "outside_parts": [
+    { "part": "date-tools 3.2", "owner": "open-source project", "licence": "MIT", "used_in": "planning engine" },
+    { "part": "Bo's form helper", "owner": "author's own earlier work", "licence": "licence in this agreement", "used_in": "web application" }
+  ],
+  "ai_tools": [
+    { "tool": "Example Assistant, business plan", "used_for": "tests and parts of the import module", "human_part": "structure, review and rewriting by the Author" }
+  ]
+}

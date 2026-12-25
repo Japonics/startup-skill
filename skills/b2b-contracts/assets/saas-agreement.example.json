@@ -1,0 +1,89 @@
+{
+  "_status": {
+    "reviewed_by": null,
+    "reviewed_on": null
+  },
+  "_note": "Invented companies and numbers. Shows a complete data file, not a recommendation.",
+  "affiliates": false,
+  "sla": "yes",
+  "training": "never",
+  "usage_statistics": true,
+  "ai_features": true,
+  "ai_switch": true,
+  "reference": "ask",
+  "law": "ee",
+  "gross_unlimited": true,
+  "raised_cap": true,
+  "data_act": true,
+  "early_exit": "refund",
+  "export_exempt": true,
+  "agreement_version": "2027-01",
+  "agreement_date": "1 February 2027",
+  "ours": {
+    "short": "Northlamp",
+    "name": "Northlamp OÜ",
+    "register": "Estonian register 000",
+    "address": "Tallinn, Example Street 1",
+    "email": "contracts@northlamp.example",
+    "signatory": "Ada Example, member of the board"
+  },
+  "theirs": {
+    "short": "Bigco",
+    "name": "Bigco GmbH & Co. KG",
+    "register": "HRB 000, Berlin",
+    "address": "Berlin, Musterweg 2",
+    "email": "purchasing@bigco.example",
+    "signatory": "Bo Example, managing director"
+  },
+  "service_name": "Northlamp Planner",
+  "service_description": "an online tool that plans shifts for warehouse teams and sends the plan to the people on it",
+  "change_notice_days": 60,
+  "docs_url": "https://docs.northlamp.example",
+  "maintenance_notice": "two working days",
+  "support_channel": "support@northlamp.example",
+  "support_hours": "9:00 to 17:00 Central European Time, Monday to Friday",
+  "payment_days": 30,
+  "price_increase_limit": "5 percent",
+  "price_notice_days": 90,
+  "price_exit_days": 30,
+  "jurisdiction_url": "https://northlamp.example/data-location",
+  "ai_functions": "the draft plan and the answers of the help chat",
+  "ai_list_url": "https://northlamp.example/ai",
+  "security_document": "Security measures, version 2027-01",
+  "incident_hours": 48,
+  "audit_days": 2,
+  "confidentiality_period": "3 years",
+  "liability_cap": "100 percent of the fees for that contract year, and at least EUR 25,000",
+  "raised_cap_text": "EUR 100,000",
+  "cure_days": 30,
+  "unpaid_end_days": 60,
+  "suspend_days": 30,
+  "switch_notice": "30 days",
+  "register_url": "https://northlamp.example/export",
+  "early_exit_share": "30 percent",
+  "retrieval_days": 30,
+  "backup_days": 35,
+  "transfer_exit_days": 30,
+  "force_majeure_days": 30,
+  "governing_law": "Estonian",
+  "talks_days": 30,
+  "courts": "Tallinn",
+  "exempt_data": "internal scores of the planning engine",
+  "export_data": [
+    {
+      "data": "Shift plans, teams and working times",
+      "format": "CSV and JSON",
+      "how": "button in the settings, or API"
+    },
+    {
+      "data": "Users, roles and settings",
+      "format": "JSON",
+      "how": "button in the settings, or API"
+    },
+    {
+      "data": "Comments and change history",
+      "format": "JSON",
+      "how": "API"
+    }
+  ]
+}

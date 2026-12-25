@@ -1,0 +1,103 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="review" content="lawyer">
+<title>Terms of a trial project</title>
+</head>
+<body>
+<h1>Terms of a trial project</h1>
+<p class="meta">Date: {{date|date of the last signature}}. Prepared for a lawyer in {{country|country}} to check before anyone signs.</p>
+
+<aside class="note">Two people who want to test working together fill this in and send it to a lawyer. The lawyer answers three things: does joint work like this count as a partnership here, what form does the transfer of rights need, and can it be signed remotely. Keep it to this length. If you need more, you need a company, not a trial.</aside>
+
+<table>
+<thead><tr><th>Person</th><th>Address</th><th>Hours a week</th><th>Mainly does</th></tr></thead>
+<tbody>
+<tr><td><strong>{{a.name|full name of the first person}}</strong></td><td>{{a.address|address}}</td><td>{{a.hours|number}}</td><td>{{a.area|for example customers and sales}}</td></tr>
+<tr><td><strong>{{b.name|full name of the second person}}</strong></td><td>{{b.address|address}}</td><td>{{b.hours|number}}</td><td>{{b.area|for example product and code}}</td></tr>
+</tbody>
+</table>
+
+<section class="clause" id="what">
+<h2>What this is</h2>
+<p>We test whether we work well together. We do not found a company or a partnership, and neither of us may act for the other.</p>
+<p>Nothing here gives either of us a right to shares, now or later. We talk about shares only after the review in clause <a data-ref="review"></a>.</p>
+<aside class="note">The first sentence helps between the two of you. It may not bind outsiders: in Germany a partnership can arise from acting together for a common purpose, without a document (BGB § 705), and its partners are liable in person (§ 721). In the United Kingdom carrying on a business in common with a view of profit is enough (Partnership Act 1890 s. 1). The clause on money below matters more than this one.</aside>
+</section>
+
+<section class="clause" id="goal">
+<h2>Goal and dates</h2>
+<p>By {{end|date, about 30 days after the start}} this will exist or be true: {{goal|one sentence that a third person could check}}.</p>
+<p>We start on {{start|date}}, meet every {{weekly_session|day and time}}, and decide on {{decision_date|date within 7 days of the end}}.</p>
+</section>
+
+<section class="clause" id="money">
+<h2>Money</h2>
+<p data-if="pay=none" data-label="does one person pay the other">Neither of us pays the other for work in the trial.</p>
+<p data-if="pay=fixed">{{payer|name}} pays {{payee|name}} {{pay_amount|amount and currency}} on {{pay_date|date}} for the work and the rights in this document.</p>
+<p>Each of us may spend up to {{spend_limit|amount and currency}} on the project without asking. More needs the other's written yes. We bear the costs {{cost_split|for example half each}} and settle them within 14 days after the end.</p>
+<p>We use no joint business name, bank account or invoices. Neither of us signs a contract, takes money or borrows for the project without the other's written yes.</p>
+<p>If a customer pays during the trial, the money goes to {{invoice_party|one person or an existing company}}, who issues the invoice and records it.</p>
+</section>
+
+<section class="clause" id="rights">
+<h2>Who owns what we make</h2>
+<p>Everything we make for the project in the trial (code, designs, texts, data, customer notes, the name) belongs to {{owner|one person or an existing company}} (the <strong>Owner</strong>).</p>
+<p data-if="law!=de" data-label="country whose copyright law applies: pl de fr nl ee uk other">The other person hereby transfers to the Owner all economic rights in what they make, exclusively, worldwide and for the full legal term, for each use in the list below.</p>
+<p data-if="law=de">The other person hereby grants the Owner exclusive rights of use in what they make, unlimited in time, territory and content, for each use in the list below, and agrees that the Owner may pass these rights on.</p>
+<p data-if="law=pl">The transfer includes the exclusive right to permit the use of adaptations.</p>
+<p>The uses are:</p>
+<ol>
+<li>copying it, permanently or temporarily, by any means, including loading, running and storing it;</li>
+<li>translating, adapting and changing it, and using the result in the same ways;</li>
+<li>distributing it, including sale and rental;</li>
+<li>making it available on the internet, in apps and as a service;</li>
+<li>showing it in public, also in advertising and to investors.</li>
+</ol>
+<p>{{rights_price|what is paid for the rights, for example: nothing is paid for them, or: the sum in the clause on money covers them}}.</p>
+<p>What one of us had before the trial stays theirs: {{own_material|list, or none}}. The Owner may keep using it as part of the project, without exclusivity and without payment.</p>
+<p>Each of us confirms that no employer, client or university has rights in what we make here. {{employment_check|who has a job, and that they have read their contract on side work and inventions}}.</p>
+<aside class="note">Choose one owner. "Jointly until we decide" means that neither can use the work without the other. Poland needs written form or a qualified electronic signature, or the transfer is void (Copyright Act Art. 53). France wants extent, purpose, place and duration for each right. If the trial goes well and a company is formed, the Owner signs a transfer to the company: see the template in the <strong>ip-and-open-source</strong> skill.</aside>
+</section>
+
+<section class="clause" id="accounts">
+<h2>Accounts</h2>
+<p>These accounts belong to the Owner. Both of us are administrators from the first day.</p>
+<table>
+<thead><tr><th>Account</th><th>Registered to</th><th>Administrators</th></tr></thead>
+<tbody>
+<tr data-each="accounts"><td>{{.account|repository, domain, hosting, design files}}</td><td>{{.holder|the Owner}}</td><td>{{.admins|both names}}</td></tr>
+</tbody>
+</table>
+</section>
+
+<section class="clause" id="secret">
+<h2>Confidentiality and other work</h2>
+<p>What customers and each of us share stays between us, until {{secret_until|date, for example two years after the end}}. We store customer data only in the accounts above.</p>
+<p>Each of us may keep a job and other projects. During the trial neither of us works on a project that competes directly with the goal in clause <a data-ref="goal"></a>.</p>
+</section>
+
+<section class="clause" id="stop">
+<h2>If we stop</h2>
+<p>Either of us may end the trial with {{notice_days|number, for example 3}} days' written notice, without a reason.</p>
+<p>Within {{handover_days|number, for example 7}} days the other person hands over what they hold and keeps no copies of customer data. They may keep and reuse: {{reuse|for example general code without connection to the product, or nothing}}.</p>
+<p>We remove a person's access only after the other administrator has confirmed that theirs works. Clauses <a data-ref="rights"></a> and <a data-ref="secret"></a> stay in force.</p>
+</section>
+
+<section class="clause" id="review">
+<h2>Review</h2>
+<p>On the decision date each of us writes down separately what worked, what did not and whether we want to go on. Then we swap.</p>
+<p>We then choose one of three: prepare a founders' agreement, extend the trial once by up to {{extension|for example one month}} with two named points to improve, or part.</p>
+</section>
+
+<section class="clause" id="form">
+<h2>Law and form</h2>
+<p>The law of {{country|country}} applies. We sign {{signature_form|by hand on paper, or with qualified electronic signatures}}.</p>
+</section>
+
+<table class="signatures">
+<tr><td><strong>{{a.name|first person}}</strong><br><br><span class="blank"></span></td><td><strong>{{b.name|second person}}</strong><br><br><span class="blank"></span></td></tr>
+</table>
+</body>
+</html>

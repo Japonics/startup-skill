@@ -1,0 +1,36 @@
+[
+  {
+    "topic": "Order of work at the earliest stages (US venture view, used as one opinion and translated to Europe)",
+    "sources": [
+      {
+        "title": "Paul Graham: Do Things that Don't Scale",
+        "url": "https://www.paulgraham.com/ds.html",
+        "note": "first users by hand, a narrow first market, no reliance on a big launch",
+        "opened": "2026-12-24"
+      },
+      {
+        "title": "Paul Graham: The 18 Mistakes That Kill Startups",
+        "url": "https://www.paulgraham.com/startupmistakes.html",
+        "note": "failure as not making something users want; the list behind 'how founders misplace themselves'",
+        "opened": "2026-12-24"
+      },
+      {
+        "title": "Sam Altman: Startup Playbook",
+        "url": "https://playbook.samaltman.com/",
+        "note": "idea, team, product, execution, money, fundraising in that order; test before code",
+        "opened": "2026-12-24"
+      }
+    ]
+  },
+  {
+    "topic": "Use of Y Combinator material",
+    "sources": [
+      {
+        "title": "Y Combinator: Legal (Terms of Use)",
+        "url": "https://www.ycombinator.com/legal/",
+        "note": "why this collection links and paraphrases instead of copying",
+        "opened": "2026-12-24"
+      }
+    ]
+  }
+]

@@ -1,0 +1,125 @@
+{
+  "id": "technical-co-founder",
+  "type": "scorecard",
+  "title": {
+    "pl": "Karta oceny po miesiącu próby",
+    "en": "Scorecard after a month of trial"
+  },
+  "intro": {
+    "pl": "Wypełnij ją po wspólnym projekcie. Oceniasz zachowania, które widać bez znajomości kodu.",
+    "en": "Fill it in after a joint project. You are rating behaviour you can see without reading code."
+  },
+  "statements": [
+    {
+      "text": {
+        "pl": "Padła propozycja prostszej wersji niż ta, o którą chodziło mi na początku.",
+        "en": "They proposed a simpler version than the one I asked for."
+      },
+      "hint": {
+        "pl": "Na przykład formularz zamiast aplikacji.",
+        "en": "For example a form in place of an app."
+      }
+    },
+    {
+      "text": {
+        "pl": "Pytania o klienta padały przed pytaniami o technologię.",
+        "en": "Questions about the customer came before questions about technology."
+      }
+    },
+    {
+      "text": {
+        "pl": "Rozumiem, dlaczego wybraliśmy te narzędzia i co z tego wynika dla kosztów.",
+        "en": "I understand why we chose these tools and what that means for costs."
+      }
+    },
+    {
+      "text": {
+        "pl": "Coś działającego można było zobaczyć co najmniej raz w tygodniu.",
+        "en": "There was something working to look at at least once a week."
+      }
+    },
+    {
+      "text": {
+        "pl": "O każdym opóźnieniu dowiaduję się przed terminem.",
+        "en": "I hear about every delay before the deadline."
+      }
+    },
+    {
+      "text": {
+        "pl": "Mam dostęp do kodu, serwera i wszystkich kont.",
+        "en": "I have access to the code, the server and every account."
+      }
+    },
+    {
+      "text": {
+        "pl": "Ma za sobą rozmowę z co najmniej jednym klientem i nie trzeba było do niej namawiać.",
+        "en": "They talked to at least one customer and did not need persuading."
+      }
+    },
+    {
+      "text": {
+        "pl": "Potrafiliśmy się nie zgodzić i po rozmowie podjąć decyzję.",
+        "en": "We managed to disagree, talk and then decide."
+      }
+    },
+    {
+      "text": {
+        "pl": "Doświadczona osoba z zewnątrz obejrzała efekt i nie widzi poważnych błędów.",
+        "en": "An experienced outsider looked at the result and sees no serious mistakes."
+      },
+      "hint": {
+        "pl": "Wystarczą dwie płatne godziny niezależnego programisty.",
+        "en": "Two paid hours of an independent developer are enough."
+      }
+    }
+  ],
+  "results": [
+    {
+      "min": 0,
+      "title": {
+        "pl": "Nie dziel się udziałami",
+        "en": "Do not share equity"
+      },
+      "body": {
+        "pl": "Rozliczcie próbę zgodnie z ustaleniami i rozstańcie się dobrze. Te braki po podpisaniu umowy zwykle się powiększają.",
+        "en": "Settle the trial as agreed and part on good terms. These gaps usually grow once the contract is signed."
+      }
+    },
+    {
+      "min": 50,
+      "title": {
+        "pl": "Przedłuż próbę o miesiąc",
+        "en": "Extend the trial by a month"
+      },
+      "body": {
+        "pl": "Wybierz dwa punkty z odpowiedzią „nie” i powiedz o nich wprost. Zobacz, co się zmieni. Umowę podpiszcie dopiero po tym miesiącu.",
+        "en": "Pick two of the points marked \"no\" and raise them directly. See what changes. Sign only after that month."
+      }
+    },
+    {
+      "min": 80,
+      "title": {
+        "pl": "Przejdźcie do warunków",
+        "en": "Move on to terms"
+      },
+      "body": {
+        "pl": "Umiecie razem pracować. Teraz podział udziałów, vesting i przeniesienie praw do tego, co już powstało.",
+        "en": "You can work together. Now settle the split, vesting and the transfer of rights to what already exists."
+      }
+    }
+  ],
+  "article": {
+    "title": {
+      "pl": "Techniczny współzałożyciel",
+      "en": "The technical co-founder"
+    },
+    "url": {
+      "en": "https://japonics.io/startups/cookbook/technical-co-founder",
+      "pl": "https://japonics.io/startupy/cookbook/techniczny-wspolnik"
+    },
+    "chapter": "cofounders",
+    "checkedOn": "2026-12-22",
+    "validUntil": "2027-12-20",
+    "review": null
+  }
+}

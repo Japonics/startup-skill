@@ -1,0 +1,98 @@
+{
+  "id": "interface-copy",
+  "type": "builder",
+  "title": {
+    "pl": "Napisz komunikat błędu",
+    "en": "Write an error message"
+  },
+  "intro": {
+    "pl": "Weź jeden prawdziwy błąd ze swojej aplikacji. Zacznij od tego, który widzi najwięcej osób.",
+    "en": "Take one real error from your app. Start with the one most people see."
+  },
+  "fields": [
+    {
+      "id": "action",
+      "label": {
+        "pl": "Czego nie udało się zrobić",
+        "en": "What could not be done"
+      },
+      "placeholder": {
+        "pl": "wysłać faktury",
+        "en": "send the invoice"
+      }
+    },
+    {
+      "id": "reason",
+      "label": {
+        "pl": "Dlaczego, bez żargonu",
+        "en": "Why, without jargon"
+      },
+      "placeholder": {
+        "pl": "Bank nie odpowiedział na czas.",
+        "en": "The bank did not answer in time."
+      }
+    },
+    {
+      "id": "data",
+      "label": {
+        "pl": "Co się stało z danymi lub pieniędzmi",
+        "en": "What happened to the data or money"
+      },
+      "placeholder": {
+        "pl": "Faktura jest zapisana, a z konta nic nie zeszło.",
+        "en": "The invoice is saved and nothing left your account."
+      }
+    },
+    {
+      "id": "next",
+      "label": {
+        "pl": "Co zrobić teraz",
+        "en": "What to do now"
+      },
+      "placeholder": {
+        "pl": "Spróbuj ponownie za kilka minut.",
+        "en": "Try again in a few minutes."
+      }
+    },
+    {
+      "id": "button",
+      "label": {
+        "pl": "Napis na przycisku",
+        "en": "Text on the button"
+      },
+      "placeholder": {
+        "pl": "Wyślij ponownie",
+        "en": "Send again"
+      }
+    },
+    {
+      "id": "help",
+      "label": {
+        "pl": "Gdzie szukać pomocy",
+        "en": "Where to find help"
+      },
+      "placeholder": {
+        "pl": "pomoc@twojafirma.com",
+        "en": "help@yourcompany.com"
+      }
+    }
+  ],
+  "template": {
+    "pl": "Nie udało się [[action]]\n\n[[reason]] [[data]]\n[[next]]\n\nPrzycisk: [[button]]\nDrobny tekst: Problem się powtarza? Napisz: [[help]]",
+    "en": "We could not [[action]]\n\n[[reason]] [[data]]\n[[next]]\n\nButton: [[button]]\nSmall text: Does it keep happening? Write to [[help]]"
+  },
+  "article": {
+    "title": {
+      "pl": "Teksty w interfejsie",
+      "en": "Interface copy"
+    },
+    "url": {
+      "en": "https://japonics.io/startups/cookbook/interface-copy",
+      "pl": "https://japonics.io/startupy/cookbook/teksty-w-interfejsie"
+    },
+    "chapter": "website",
+    "checkedOn": "2026-12-22",
+    "validUntil": "2027-06-20",
+    "review": "lawyer"
+  }
+}

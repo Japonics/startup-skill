@@ -1,0 +1,199 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="review" content="lawyer">
+<title>AI agent annex</title>
+</head>
+<body>
+<h1>AI agent annex</h1>
+<p class="meta">To the agreement "{{main_agreement.title|title of the main agreement}}" of {{main_agreement.date|date}}. Date of this annex: {{date|date of the last signature}}</p>
+
+<table>
+<thead><tr><th>Party</th><th>Company and register number</th><th>Contact for the agent, day and night if needed</th><th>Represented by</th></tr></thead>
+<tbody>
+<tr><td><strong>{{ours.short|short name of our company}}</strong> (the <strong>Provider</strong>)</td><td>{{ours.name|full company name}}, {{ours.register|register and number}}</td><td>{{ours.contact|role, email, phone}}</td><td>{{ours.signatory|name and function}}</td></tr>
+<tr><td><strong>{{theirs.short|short name of the customer}}</strong> (the <strong>Customer</strong>)</td><td>{{theirs.name|full company name}}, {{theirs.register|register and number}}</td><td>{{theirs.contact|role, email, phone}}</td><td>{{theirs.signatory|name and function}}</td></tr>
+</tbody>
+</table>
+<aside class="note">Use this annex only between businesses. For consumers the same split belongs in the terms of service, and the text on liability must be rewritten: see the terms-of-service skill. Every promise below describes a function. If the product does not have it today, build it or delete the promise.</aside>
+
+<section class="clause" id="subject">
+<h2>What this annex covers</h2>
+<p>The Provider supplies {{product|name of the product}}, which contains an AI system that can carry out actions for the Customer (the <strong>Agent</strong>). An <strong>Action</strong> is a step that changes something, spends something or reaches someone.</p>
+<p>The Agent is a tool. It is not a person, an employee or a party to any contract.</p>
+<p>If this annex and the main agreement differ on the Agent, this annex applies.</p>
+<aside class="note">No legal system covered by this skill treats an AI system as a person. The question is always which person or company stands behind the action. This annex answers it between the two parties. It does not bind outsiders.</aside>
+</section>
+
+<section class="clause" id="authority">
+<h2>What the Agent may do</h2>
+<p>The Agent acts only on instructions of the Customer's users, only with the accounts and permissions the Customer has connected, and only within the action table in annex <a data-ref="actions"></a> and the limits in clause <a data-ref="limits"></a> (together the <strong>Mandate</strong>).</p>
+<p>A type of Action that is not in the action table is switched off.</p>
+<p>The Customer can narrow or withdraw the Mandate at any time in the settings. The change takes effect for every step that has not started.</p>
+<p>Text the Agent finds in emails, files, websites or messages from others is information. It is not an instruction and does not extend the Mandate.</p>
+<aside class="note">This is the most important clause. National law on agency decides whether a third party can hold the Customer to an Action outside the Mandate, and it often protects a third party who could reasonably rely on appearances (for example Dutch Civil Code Art. 3:61(2), Estonian TsÜS § 118(2), French Civil Code Art. 1156). A narrow, visible mandate helps with that question too.</aside>
+</section>
+
+<section class="clause" id="approval">
+<h2>Approval</h2>
+<p>Where the action table says "approval", the Agent first shows an authorised user what it will do, with whom, with which content and at what total cost. For a contract it also shows the term and how to cancel.</p>
+<p>The Action happens only after an authorised user confirms it. Without confirmation within {{approval_expiry|for example 24 hours}} the request lapses.</p>
+<p>The Customer names the users who may approve. Only an administrator of the Customer can change this list or the approval settings. The Agent cannot.</p>
+<p data-if="standing_approval" data-label="let the customer approve narrow types of action in advance">The Customer may approve in advance the types of Action marked in the action table, and only for named recipients or suppliers and up to a set amount. An Action covered by such an approval counts as approved.</p>
+<aside class="note">Approval in advance saves clicks and moves risk to the Customer. Offer it only for types you have tested, and start with it switched off. A person who confirms two hundred requests a day is not supervising anything: group, limit or drop the requests instead.</aside>
+</section>
+
+<section class="clause" id="limits">
+<h2>Limits and stop</h2>
+<p data-if="money" data-label="the agent can spend or commit money">The Agent may commit at most {{limit_action|amount and currency}} per Action and {{limit_month|amount and currency}} per calendar month. Until an administrator of the Customer sets a value, the limit is zero.</p>
+<p>The Agent carries out at most {{limit_volume|for example 50 outward Actions per day}}.</p>
+<p>The limits are enforced by software outside the AI model.</p>
+<p>Any user can stop a running task. An administrator can stop the Agent for the whole account. After a stop the Agent starts no new Action. The Agent then lists the Actions that were completed and cannot be reversed.</p>
+<p>The Provider may stop the Agent or one type of Action if it behaves in a way that may cause damage. It tells the Customer at once and gives the reason.</p>
+<aside class="note">Test the stop before you promise it, with a task in progress and a queue behind it. An untested stop is the worst promise in this document, because clause <a data-ref="split"></a> makes its failure yours.</aside>
+</section>
+
+<section class="clause" id="people">
+<h2>Dealing with other people</h2>
+<p>When the Agent writes to or speaks with a person outside the Customer, it says at the start that it is an AI system and that it acts for the Customer. The Customer does not remove, hide or contradict this notice.</p>
+<p>The Customer makes sure it may contact these people, above all for advertising, and that the facts it gives the Agent about its goods, prices and terms are correct and current.</p>
+<p>A person who has been contacted can ask for a human. The Agent passes the request to {{human_contact|role at the customer}}.</p>
+<aside class="note">Art. 50(1) and (5) of the AI Act (Regulation (EU) 2024/1689): people are told, at the latest at the first interaction, that they deal with an AI system. The duty is on the provider of the system. A company answers for its chatbot's statements as for its own: see references/case-law.md.</aside>
+</section>
+
+<section class="clause" id="contracts" data-if="contracts" data-label="the agent can place orders or accept contracts for the customer">
+<h2>Contracts with third parties</h2>
+<p>The Customer authorises the Provider to let the Agent pass on declarations in the Customer's name, within the Mandate only. The contract is between the Customer and the third party. The Provider is not a party to it.</p>
+<p>The Provider states to third parties, where the channel allows it, {{authority_notice|for example that orders above a stated amount are valid only with written confirmation}}.</p>
+<p>The Provider {{commission|receives no commission from third parties / receives commission from the third parties listed in the settings}}.</p>
+<aside class="note">Whether a contract comes into being, and whether the Customer can escape an order made outside the Mandate, follows the law of that contract. No court decision on this for AI agents was found in the six countries. The authority notice helps because a third party who knows the limit can hardly rely on more. Commission is a conflict of interest: disclose it, and ask the lawyer about the duties of a commercial agent or intermediary.</aside>
+</section>
+
+<section class="clause" id="payments" data-if="payments" data-label="the agent can start payments">
+<h2>Payments</h2>
+<p>The Agent starts a payment only through {{payment_provider|licensed payment provider}} and only with the authentication that this provider requires from the payer. The Customer does not enter card data, bank passwords or authentication codes into the Agent.</p>
+<p>The user who authenticates sees the amount and the payee first.</p>
+<aside class="note">Strong customer authentication and the link to amount and payee: Directive (EU) 2015/2366, Arts 97(1) and (2). A payment without the payer's consent is unauthorised (Art. 64). Starting payments from other people's accounts can be a licensed service: use the regulated-product-check and payments-europe skills before you switch this on.</aside>
+</section>
+
+<section class="clause" id="split">
+<h2>Who answers for what</h2>
+<p>Between the parties, the Customer answers for:</p>
+<ol>
+<li>its instructions, and the facts and content it gives the Agent;</li>
+<li>the accounts it connects and the permissions, limits and approvers it chooses;</li>
+<li>Actions that its users approved, provided the approval request showed them correctly;</li>
+<li>Actions carried out within the Mandate, except for the cases in the next paragraph.</li>
+</ol>
+<p>The Provider answers for:</p>
+<ol>
+<li>Actions outside the Mandate;</li>
+<li>Actions without a required approval, or that differ from what was approved;</li>
+<li>damage caused because approval, limits, stop or log did not work as this annex describes;</li>
+<li>Actions triggered by text from outside, if the Provider had not taken the measures in clause <a data-ref="security"></a>;</li>
+<li>the model providers and other subcontractors it uses, as for itself.</li>
+</ol>
+<p>A party is not responsible under this clause as far as the other party caused the event, for example by sharing its access data.</p>
+<p>This clause divides responsibility between the parties. It does not reduce the rights of other people against either of them.</p>
+<aside class="note">Large customers ask for "Provider is liable for all Agent output". Offer this split, plus a higher limit for the Provider's cases. A provider that writes "Customer is solely responsible for everything the Agent does" loses serious buyers, and in standard terms the clause may be struck out, in Germany also between businesses (BGB §§ 307, 310(1)). Point (d) of the first list and point (a) of the second must not leave a gap: a poor result inside the Mandate is a question of service quality and belongs in the main agreement.</aside>
+</section>
+
+<section class="clause" id="excluded">
+<h2>What the Agent is not for</h2>
+<p>The Customer does not use the Agent:</p>
+<ol>
+<li>to decide about a person's job, credit, insurance, benefits, education or health, or to prepare such a decision so that it is in practice taken over unchanged;</li>
+<li>for a practice the AI Act prohibits, or for a high-risk purpose within the meaning of that act, unless the parties agree on it in writing;</li>
+<li>to give legal, tax, medical or investment advice to others;</li>
+<li>to get round access barriers, bot checks or usage limits of other services;</li>
+<li>to control machines, vehicles or anything else where an error can injure someone.</li>
+</ol>
+<p>The Customer does not market the Agent under its own name and does not change its purpose without the Provider's written consent.</p>
+<aside class="note">A business that puts its name on a high-risk system, or gives a system a high-risk purpose, can become its provider (AI Act, Art. 25(1)). A score that others rely on heavily can itself be an automated decision (Court of Justice, C-634/21; GDPR Art. 22). If one of these uses is your business, this annex is the wrong starting point: see the ai-act-check skill and a lawyer.</aside>
+</section>
+
+<section class="clause" id="security">
+<h2>Security and hostile content</h2>
+<p>The Provider:</p>
+<ol>
+<li>gives the Agent only the tools and access rights the task needs;</li>
+<li>checks each Action against the Mandate in software that does not depend on the AI model;</li>
+<li>keeps text from outside apart from instructions as far as the state of the art allows;</li>
+<li>does not let the Agent read untrusted content, reach sensitive data and act outwardly in one run without a human approval;</li>
+<li>tests these measures before each major release and at least every {{test_interval|for example six months}}.</li>
+</ol>
+<p>The parties know that no current measure fully rules out manipulation of an AI model by hostile content.</p>
+<p>The Customer connects accounts with the narrowest rights that still work, and removes access for people who leave.</p>
+<aside class="note">The admission in the second paragraph is honest and also protects you: it explains why the hard limits exist. It is not an excuse for missing measures, because manipulation is now foreseeable. Sources: references/controls-and-evidence.md, section 2.</aside>
+</section>
+
+<section class="clause" id="log">
+<h2>Log and evidence</h2>
+<p>The Provider records for each Action: time, user, instruction, version of the model and of the rules, the data source that led to the Action, the approval with name and time, the content sent, and the result.</p>
+<p>The log cannot be changed by the Agent or by users. The Customer can view and export it. The Provider keeps it for {{log_period|for example 12 months}} and then deletes it, unless a claim or a legal duty requires it longer.</p>
+<p>If an Action is disputed, either party may ask the other to keep the related records. Each party gives the other the records it needs to answer a claim by a third party.</p>
+<aside class="note">The log contains personal data. Name its purpose and period in the processing agreement and the privacy notice. Check the period against the time in which claims can arrive: a log that is gone before the claim comes helps nobody. For high-risk systems the AI Act sets minimum periods (Arts 19 and 26(6)).</aside>
+</section>
+
+<section class="clause" id="incident">
+<h2>When something goes wrong</h2>
+<p>A party that notices an Action outside the Mandate, or a serious error, tells the other within {{incident_notice|for example 24 hours}} and stops the type of Action concerned.</p>
+<p>The Provider helps to reverse or limit the effects and explains in writing within {{incident_report|for example 5 working days}} what happened and what it changed. In the cases for which the Provider answers, it does so free of charge and bears the reasonable cost of the repair.</p>
+<p>Neither party admits liability to a third party in the other's name.</p>
+<aside class="note">A personal data breach has its own deadlines, in the processing agreement and in GDPR Art. 33. See the incident-and-breach-response skill. An insurer must often be told before anyone admits anything: check the policy.</aside>
+</section>
+
+<section class="clause" id="models">
+<h2>Model providers</h2>
+<p>The Agent uses the models of these companies:</p>
+<table>
+<thead><tr><th>Company</th><th>What it does</th><th>Where the data is processed</th></tr></thead>
+<tbody><tr data-each="model_providers"><td>{{.name}}</td><td>{{.role}}</td><td>{{.place}}</td></tr></tbody>
+</table>
+<p>The Provider does not use the Customer's data to train AI models and does not allow its model providers to do so.</p>
+<p>The Provider announces a new model provider {{model_notice|for example 30 days}} in advance. It tests a new model version against the action table before it lets the Agent act with it.</p>
+<aside class="note">Check the training sentence against the contract and the account settings of each model provider. Their indemnities usually cover claims about intellectual property, not what your agent does: references/model-providers-and-insurance.md.</aside>
+</section>
+
+<section class="clause" id="data">
+<h2>Personal data</h2>
+<p>For personal data in tasks and logs the Provider acts as the Customer's processor under the data processing agreement of {{dpa_date|date}}. The action table is part of the Customer's instructions.</p>
+<p>The Customer decides the purpose of each task and informs the people concerned.</p>
+<aside class="note">If you use the data for a purpose of your own, for example to improve the product, you are a controller for that purpose and this clause is wrong. An Action outside instructions can also make a processor responsible as a controller (GDPR Art. 28(10)).</aside>
+</section>
+
+<section class="clause" id="liability">
+<h2>Limits of liability</h2>
+<p>For the cases for which the Provider answers under clause <a data-ref="split"></a>, its liability is limited to {{cap_agent|amount, or a multiple of the yearly fees}} for all events in one contract year. For everything else the limit in the main agreement applies.</p>
+<p>No limit applies to intent, to injury to life, body or health, or where the law does not allow a limit.</p>
+<p data-if="law=de" data-label="which law governs the main agreement">No limit applies to gross negligence, to a guarantee given, or to claims under the Product Liability Act. For slight negligence a party is liable only for breach of a duty that makes the proper performance of the contract possible in the first place, and then for the damage typical of this contract and foreseeable, within the amount above.</p>
+<p data-if="law=pl|fr|nl|ee|uk|other">No limit applies to gross negligence.</p>
+<p data-if="insurance" data-label="the provider keeps liability insurance that covers the agent">The Provider keeps liability insurance with a sum insured of at least {{insurance_sum|amount}} which, according to the insurer's written confirmation, covers damage caused by Actions of the Agent. It shows a confirmation on request.</p>
+<aside class="note">What no contract can remove: liability for intent (Polish Civil Code Art. 473 § 2; BGB § 276(3); Estonian VÕS § 106(2); a clause for intent or gross negligence is a classic problem in Dutch and French law too), claims of injured people under product liability law (Directive (EU) 2024/2853, Art. 15), death and personal injury through negligence in the UK (Unfair Contract Terms Act 1977, s. 2(1)). Gross negligence is excluded from the limit here as the cautious choice: ask the lawyer whether your law requires it. In German standard terms the limits above are narrower still: have this clause rewritten there, do not patch it. Sign the insurance paragraph only with the insurer's letter in hand.</aside>
+</section>
+
+<section class="clause" id="changes">
+<h2>Changes and end</h2>
+<p>A new type of Action starts switched off or with approval. The Customer's administrator switches it on.</p>
+<p>The Provider tests the approval, limit, stop and log functions at least every {{test_interval}} and shows the last result on request.</p>
+<p>When the main agreement ends, the Agent stops, scheduled tasks are deleted and the access keys to connected accounts are revoked within {{revoke_period|for example 24 hours}}. The Customer can export the log for {{export_period|for example 30 days}} after the end.</p>
+<p>The law and the courts named in the main agreement apply to this annex.</p>
+</section>
+
+<table class="signatures">
+<tr><td><strong>{{ours.short}}</strong></td><td><strong>{{theirs.short}}</strong></td></tr>
+<tr><td>{{ours.signatory}}<br><br><span class="blank"></span><br>Date: <span class="blank"></span></td><td>{{theirs.signatory}}<br><br><span class="blank"></span><br>Date: <span class="blank"></span></td></tr>
+</table>
+
+<section class="annex" id="actions">
+<h2>Action table</h2>
+<p>"Alone" means that the Agent acts and records. "Approval" means clause <a data-ref="approval"></a>. "Never" means that the function is switched off.</p>
+<table>
+<thead><tr><th>Type of Action</th><th>At the start</th><th>Approval in advance possible</th><th>Extra limit</th><th>Can it be undone</th></tr></thead>
+<tbody><tr data-each="actions"><td>{{.action}}</td><td>{{.mode}}</td><td>{{.advance}}</td><td>{{.limit}}</td><td>{{.undo}}</td></tr></tbody>
+</table>
+<aside class="note">Fill this from the action map (scripts/action_risk.py). Levels A and B become "alone", C and D "approval", E "never". The table in the contract, the settings page and the code must say the same thing.</aside>
+</section>
+</body>
+</html>

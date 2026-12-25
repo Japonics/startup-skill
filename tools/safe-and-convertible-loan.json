@@ -1,0 +1,265 @@
+{
+  "id": "safe-and-convertible-loan",
+  "type": "calculator",
+  "title": {
+    "pl": "Ile oddasz przy zamianie na udziały",
+    "en": "What you give up on conversion"
+  },
+  "inputs": [
+    {
+      "id": "kind",
+      "label": {
+        "pl": "Rodzaj umowy",
+        "en": "Type of agreement"
+      },
+      "value": 1,
+      "options": [
+        {
+          "label": {
+            "pl": "SAFE post-money",
+            "en": "Post-money SAFE"
+          },
+          "value": 1
+        },
+        {
+          "label": {
+            "pl": "Pożyczka z limitem pre-money",
+            "en": "Loan with a pre-money cap"
+          },
+          "value": 2
+        }
+      ]
+    },
+    {
+      "id": "sum",
+      "label": {
+        "pl": "Kwota od inwestora",
+        "en": "Amount from the investor"
+      },
+      "unit": {
+        "pl": "€",
+        "en": "€"
+      },
+      "value": 200000,
+      "min": 10000,
+      "max": 5000000,
+      "step": 10000
+    },
+    {
+      "id": "cap",
+      "label": {
+        "pl": "Limit wyceny (cap)",
+        "en": "Valuation cap"
+      },
+      "hint": {
+        "pl": "Wpisz 0, jeśli go nie ma",
+        "en": "Enter 0 if there is none"
+      },
+      "unit": {
+        "pl": "€",
+        "en": "€"
+      },
+      "value": 2000000,
+      "min": 0,
+      "max": 50000000,
+      "step": 100000
+    },
+    {
+      "id": "disc",
+      "label": {
+        "pl": "Dyskonto",
+        "en": "Discount"
+      },
+      "unit": {
+        "pl": "%",
+        "en": "%"
+      },
+      "value": 20,
+      "min": 0,
+      "max": 50,
+      "step": 5
+    },
+    {
+      "id": "rate",
+      "label": {
+        "pl": "Odsetki, tylko przy pożyczce",
+        "en": "Interest, loan only"
+      },
+      "unit": {
+        "pl": "% rocznie",
+        "en": "% a year"
+      },
+      "value": 8,
+      "min": 0,
+      "max": 20,
+      "step": 0.5
+    },
+    {
+      "id": "wait",
+      "label": {
+        "pl": "Czas do rundy",
+        "en": "Time until the round"
+      },
+      "unit": {
+        "pl": "miesięcy",
+        "en": "months"
+      },
+      "value": 18,
+      "min": 0,
+      "max": 60,
+      "step": 1
+    },
+    {
+      "id": "pre",
+      "label": {
+        "pl": "Wycena w rundzie (pre-money)",
+        "en": "Valuation in the round (pre-money)"
+      },
+      "unit": {
+        "pl": "€",
+        "en": "€"
+      },
+      "value": 4000000,
+      "min": 500000,
+      "max": 100000000,
+      "step": 500000
+    },
+    {
+      "id": "fresh",
+      "label": {
+        "pl": "Nowe pieniądze w rundzie",
+        "en": "New money in the round"
+      },
+      "unit": {
+        "pl": "€",
+        "en": "€"
+      },
+      "value": 1000000,
+      "min": 0,
+      "max": 50000000,
+      "step": 100000
+    }
+  ],
+  "outputs": [
+    {
+      "id": "owed",
+      "label": {
+        "pl": "Kwota zamieniana na udziały",
+        "en": "Amount converted into shares"
+      },
+      "formula": "kind == 2 ? sum * (1 + rate / 100 * wait / 12) : sum",
+      "format": "money",
+      "currency": "EUR"
+    },
+    {
+      "id": "bycap",
+      "label": {
+        "pl": "Udział według limitu, przed rundą",
+        "en": "Share by the cap, before the round"
+      },
+      "formula": "cap > 0 ? (kind == 2 ? owed / (cap + owed) * 100 : owed / cap * 100) : 0",
+      "format": "percent",
+      "digits": 2
+    },
+    {
+      "id": "bydisc",
+      "label": {
+        "pl": "Udział według dyskonta, przed rundą",
+        "en": "Share by the discount, before the round"
+      },
+      "formula": "owed / (pre * (100 - disc) / 100) * 100",
+      "format": "percent",
+      "digits": 2
+    },
+    {
+      "id": "before",
+      "label": {
+        "pl": "Korzystniejszy dla inwestora",
+        "en": "The better one for the investor"
+      },
+      "formula": "min(100, max(bycap, bydisc))",
+      "format": "percent",
+      "digits": 2
+    },
+    {
+      "id": "holder",
+      "label": {
+        "pl": "Udział inwestora po rundzie",
+        "en": "Investor's share after the round"
+      },
+      "formula": "before * pre / (pre + fresh)",
+      "format": "percent",
+      "digits": 2,
+      "primary": true
+    },
+    {
+      "id": "newone",
+      "label": {
+        "pl": "Nowy inwestor po rundzie",
+        "en": "New investor after the round"
+      },
+      "formula": "fresh / (pre + fresh) * 100",
+      "format": "percent",
+      "digits": 2
+    },
+    {
+      "id": "rest",
+      "label": {
+        "pl": "Dotychczasowi wspólnicy po rundzie",
+        "en": "Existing holders after the round"
+      },
+      "formula": "100 - holder - newone",
+      "format": "percent",
+      "digits": 2
+    }
+  ],
+  "bars": [
+    "holder",
+    "newone",
+    "rest"
+  ],
+  "verdicts": [
+    {
+      "when": "before >= 100",
+      "tone": "bad",
+      "text": {
+        "pl": "Przy tych danych zamiana zabrałaby całą spółkę. Limit jest za niski wobec kwoty.",
+        "en": "With these figures the conversion would take the whole company. The cap is too low for the amount."
+      }
+    },
+    {
+      "when": "before > 20",
+      "tone": "warn",
+      "text": {
+        "pl": "Ponad 20% spółki, zanim przyjdzie nowy inwestor. Podnieś limit albo weź mniejszą kwotę.",
+        "en": "Over 20% of the company before the new investor arrives. Raise the cap or take less."
+      }
+    },
+    {
+      "when": "true",
+      "tone": "good",
+      "text": {
+        "pl": "Udział jest umiarkowany. Dodaj teraz wszystkie inne takie umowy, bo ich udziały się sumują.",
+        "en": "The share is moderate. Now add every other agreement of this kind, because their shares add up."
+      }
+    }
+  ],
+  "note": {
+    "pl": "Założenia: wycena w rundzie obejmuje udziały z zamiany, odsetki są proste, inwestor dostaje lepszy z dwóch wariantów, nie powstaje nowa pula dla zespołu.",
+    "en": "Assumptions: the round valuation includes the converted shares, interest is simple, the investor gets the better of the two variants, no new option pool is created."
+  },
+  "article": {
+    "title": {
+      "pl": "SAFE i pożyczka konwertowalna",
+      "en": "SAFEs and convertible loans"
+    },
+    "url": {
+      "en": "https://japonics.io/startups/cookbook/safe-and-convertible-loan",
+      "pl": "https://japonics.io/startupy/cookbook/safe-i-pozyczka-konwertowalna"
+    },
+    "chapter": "funding",
+    "checkedOn": "2026-12-22",
+    "validUntil": "2027-06-20",
+    "review": "lawyer"
+  }
+}

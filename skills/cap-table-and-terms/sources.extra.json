@@ -1,0 +1,114 @@
+[
+  {
+    "topic": "Method: Y Combinator, Paul Graham and Venture Hacks",
+    "sources": [
+      {
+        "title": "Y Combinator: SAFE Financing Documents",
+        "url": "https://www.ycombinator.com/documents",
+        "note": "The three post-money SAFE forms and the pro rata side letter, what 'post-money' counts, the jurisdictions covered and the instruction to use a local lawyer elsewhere. Linked, not reproduced.",
+        "opened": "2026-12-25"
+      },
+      {
+        "title": "Y Combinator: The YC Deal",
+        "url": "https://www.ycombinator.com/deal",
+        "note": "The standard deal as a worked case of a fixed-percentage SAFE plus an uncapped SAFE with a most-favoured-nation right.",
+        "opened": "2026-12-25"
+      },
+      {
+        "title": "Y Combinator (Jason Kwon): A standard and clean Series A term sheet",
+        "url": "https://www.ycombinator.com/blog/a-standard-and-clean-series-a-term-sheet",
+        "note": "A US reference for what is clean for founders: 1x non-participating preference, no cumulative dividends or warrants, which vetoes are usual, board balance.",
+        "opened": "2026-12-24"
+      },
+      {
+        "title": "Y Combinator (Geoff Ralston): A Guide to Seed Fundraising",
+        "url": "https://www.ycombinator.com/library/4A-a-guide-to-seed-fundraising",
+        "note": "Convertible note and SAFE terms, the priced-round share arithmetic, seed dilution ranges.",
+        "opened": "2026-12-24"
+      },
+      {
+        "title": "Paul Graham: How to Raise Money",
+        "url": "https://paulgraham.com/fr.html",
+        "note": "Dilution reference points per phase, the uncapped note with an MFN right, exclusivity only after commitment.",
+        "opened": "2026-12-24"
+      },
+      {
+        "title": "Paul Graham: The Equity Equation",
+        "url": "https://paulgraham.com/equity.html",
+        "note": "The 1/(1-n) test for whether giving up a share is worth it.",
+        "opened": "2026-12-24"
+      },
+      {
+        "title": "Venture Hacks (Nivi): The Option Pool Shuffle",
+        "url": "https://venturehacks.com/option-pool-shuffle",
+        "note": "How a pool inside the pre-money lowers the effective valuation, and sizing the pool from a hiring plan.",
+        "opened": "2026-12-24"
+      }
+    ]
+  },
+  {
+    "topic": "National standard documents and practice",
+    "sources": [
+      {
+        "title": "Startup Poland: Term Sheet Template",
+        "url": "https://startuppoland.org/wp-content/uploads/2021/06/Term-Sheet-Template-by-Startup-Poland.pdf",
+        "note": "Read in full (8 pages): structure, defaults and the Polish footnotes; used as a reference point clause by clause.",
+        "opened": "2026-12-24"
+      },
+      {
+        "title": "Schoenherr: SAFE agreements in Poland, neither simple nor particularly safe",
+        "url": "https://schoenherr.eu/content/safe-agreements-in-poland-neither-simple-nor-particularly-safe",
+        "note": "The four risks of a SAFE under Polish law, as the firm saw them in February 2025.",
+        "opened": "2026-12-24"
+      },
+      {
+        "title": "German Standards Setting Institute: Standardverträge",
+        "url": "https://www.standardsinstitute.de/standardvertraege",
+        "note": "Contents of the convertible loan, term sheet and financing round sets and what must be notarised.",
+        "opened": "2026-12-24"
+      },
+      {
+        "title": "Rödl & Partner: Wandeldarlehen rechtssicher gestalten",
+        "url": "https://www.roedl.com/insights/wandeldarlehen-rechtssicher-gestalten-formfragen-praxisempfehlungen/",
+        "note": "Notarial form for convertible loans in a GmbH: the Zweibrücken decision, the question left open by the Federal Court, consequences of a form defect, three practical routes. Written in May 2025.",
+        "opened": "2026-12-24"
+      },
+      {
+        "title": "Village de la Justice (Pauline Koch): BSA Air",
+        "url": "https://www.village-justice.com/articles/bsa-air-outil-rapide-souple-pour-financer-start,54464.html",
+        "note": "How a BSA AIR is set up and its terms; what the article leaves open is listed for the lawyer.",
+        "opened": "2026-12-24"
+      },
+      {
+        "title": "Capital Waters: Investment documents",
+        "url": "https://www.capitalwaters.nl/investment-documents",
+        "note": "Dutch-law SAFE variants, convertible loan, share documents and their conditions of use.",
+        "opened": "2026-12-25"
+      },
+      {
+        "title": "Startup Estonia: Model documents",
+        "url": "https://startupestonia.ee/resources/model-documents/",
+        "note": "Estonian SAFE, convertible loans, term sheets, shareholders' agreements, cap table.",
+        "opened": "2026-12-24"
+      },
+      {
+        "title": "UK Private Capital: Model documents for early-stage investments",
+        "url": "https://www.ukprivatecapital.co.uk/policy/industry-guidance-standardised-documents/model-documents-for-early-stage-investments.html",
+        "note": "What the set contains, and the publisher's statement that it is for Series A and not seed.",
+        "opened": "2026-12-24"
+      },
+      {
+        "title": "HMRC Venture Capital Schemes Manual: VCM33025, advance subscription agreements",
+        "url": "https://www.gov.uk/hmrc-internal-manuals/venture-capital-schemes-manual/vcm33025",
+        "note": "Conditions for an advance subscription agreement under SEIS and the longstop date.",
+        "opened": "2026-12-24"
+      },
+      {
+        "title": "BAFA: INVEST, Zuschuss für Wagniskapital",
+        "url": "https://www.bafa.de/DE/Wirtschaft/Beratung_Finanzierung/Invest/invest_node.html",
+        "note": "That a convertible loan qualifies for the German angel grant and is paid after conversion.",
+        "opened": "2026-12-25"
+      }
+    ]
+  }
+]

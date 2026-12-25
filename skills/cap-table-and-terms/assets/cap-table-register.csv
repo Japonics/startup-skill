@@ -1,0 +1,4 @@
+holder,what_they_hold,number,percent_today,percent_fully_diluted,price_paid_per_share,date,vesting_total_months,vesting_earned_months,leaves_what_is_lost,document_link,matches_official_register
+EXAMPLE Founder A (made up),ordinary shares,500000,,,0.05,2025-03-01,48,21,unvested part at nominal value,link-to-founders-agreement,yes
+EXAMPLE Angel 1 (made up),SAFE-style agreement,100000 EUR at 2.5m post-money cap,,,,2026-05-10,,,,link-to-signed-agreement,not applicable until conversion
+EXAMPLE Spoken promise to first developer (made up),promise of 2%,,,,,2025-11-01,,,,NONE - clear it up now,no

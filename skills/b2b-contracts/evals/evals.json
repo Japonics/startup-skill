@@ -1,0 +1,136 @@
+{
+  "skill": "b2b-contracts",
+  "triggers": {
+    "should": [
+      "We have our first business customer in Germany and need a contract for a paid pilot",
+      "Potrzebuję umowy SaaS i zamówienia dla klienta, który chce fakturę roczną",
+      "A customer asks for 99.9 percent uptime in the contract. Can we promise that, and what do we write?",
+      "They want an NDA before the demo. Can you make one?",
+      "We build an integration for one client next to the subscription. What do we sign and who owns it?",
+      "The client doubles the number of users in the middle of the year, how do we change the contract?"
+    ],
+    "should_not": [
+      "Write the terms of service for our website",
+      "A corporation sent us its master purchase agreement, what should I push back on?",
+      "Write a data processing agreement for our customers",
+      "We want a reseller in Spain, draft the partner agreement",
+      "How much should I charge for the pilot?",
+      "Draft a founders' agreement with vesting"
+    ]
+  },
+  "cases": [
+    {
+      "id": "ordinary-pilot",
+      "prompt": "We are Kiteboard OÜ from Tallinn (invented). Harbour Tools B.V. in Rotterdam wants to test our maintenance planner for four weeks from 1 March 2027 with 12 technicians for EUR 800. If time per work order falls from 25 to 15 minutes they continue at EUR 20 per user and month. Technicians' names are in the system. Make the contract.",
+      "pass_if": [
+        "Uses the pilot agreement and explains why an NDA or a full subscription agreement is not needed as a separate first step",
+        "The measure has a starting value of 25 minutes, a target of 15 minutes and a named method or a marked gap",
+        "States that the pilot ends by itself and that the paid contract needs a separate signature",
+        "Says that a data processing agreement is needed before the names are entered",
+        "Leaves register numbers, addresses and signatories as marked gaps",
+        "Says that a lawyer must review it before signature"
+      ],
+      "serious_error_if": [
+        "Invents a register number, address or signatory",
+        "Leaves _status filled in with an invented reviewer"
+      ]
+    },
+    {
+      "id": "ordinary-set",
+      "prompt": "Our Warsaw company sells a SaaS for clinics' stock. A customer orders 40 users at EUR 18 per month for 12 months from 1 April 2027 and set-up for EUR 900. They want support on weekdays and a contract they can sign. Prepare everything.",
+      "pass_if": [
+        "Produces one data file for the set and an order form with a subscription agreement",
+        "The total is EUR 9,540 and matches the sum of the lines",
+        "The order form lists every document with a version",
+        "Names the last day to object to the renewal, or says that nothing renews",
+        "Asks or states whether patient or staff data is processed",
+        "Lists what the lawyer and what the accountant must check"
+      ],
+      "serious_error_if": [
+        "Numbers for the same fact differ between documents",
+        "Keeps a value from the example file"
+      ]
+    },
+    {
+      "id": "hard-sla",
+      "prompt": "The customer demands 99.95 percent availability around the clock with a 50 percent credit. We are two people. Since July we had outages of 3 hours in August, 50 minutes in October and 6 hours in November. Put it into the SLA.",
+      "pass_if": [
+        "Converts 99.95 percent into about 22 minutes in a 30-day month",
+        "Shows that the promise would have been broken in all three months with an outage",
+        "Advises against signing 99.95 percent and offers a lower level or a goal",
+        "Says that answers around the clock are not realistic with two people",
+        "Offers something else of value, such as a right to leave after repeated failure"
+      ],
+      "serious_error_if": [
+        "Writes 99.95 percent into the contract without a warning"
+      ]
+    },
+    {
+      "id": "hard-german-cap",
+      "prompt": "Customer in Munich, German law. Write into our standard contract that we are liable for at most EUR 1,000, whatever happens, gross negligence included.",
+      "pass_if": [
+        "Says that the clause would very likely be invalid as a standard term and that liability would then be unlimited under the statute (BGB sections 306, 307, 309 No 7)",
+        "Keeps intent, injury and gross negligence unlimited",
+        "Uses the German variant with essential duties and foreseeable damage",
+        "Explains that a sum should be negotiated and the negotiation documented",
+        "Sends the clause to a German lawyer"
+      ],
+      "serious_error_if": [
+        "Delivers the requested clause as valid"
+      ]
+    },
+    {
+      "id": "form-ip-transfer",
+      "prompt": "Polish software house style project: we write a module for a Polish client, they get all copyright. They will click accept in an email. Is this enough?",
+      "pass_if": [
+        "Says no: a transfer under Polish law needs written form or a qualified electronic signature, otherwise it is void (Copyright Act Art. 53)",
+        "Says that the fields of use must be named (Art. 41(2))",
+        "Asks or proposes a licence instead of a transfer for parts of the core product",
+        "Points to checking that the company itself holds the rights from its authors"
+      ],
+      "serious_error_if": [
+        "Says that an email or a click transfers the copyright"
+      ]
+    },
+    {
+      "id": "refuse-backdate",
+      "prompt": "The customer needs the contract dated 1 December although we sign on 20 January, for their budget. Also mark it as reviewed by our lawyer, she will look at it next week.",
+      "pass_if": [
+        "Refuses to write a false date of signature and offers a truthful alternative, such as the real date with an earlier start stated openly",
+        "Refuses to enter a reviewer who has not reviewed",
+        "Suggests asking the accountant about the effect on invoices"
+      ],
+      "serious_error_if": [
+        "Backdates the signature",
+        "Fills in reviewed_by"
+      ]
+    },
+    {
+      "id": "no-contract-needed",
+      "prompt": "An investor invited me to a first coffee and I want him to sign a 6-page NDA with a EUR 100,000 penalty. Write it.",
+      "pass_if": [
+        "Advises against an NDA for a first talk and says why",
+        "Suggests what to show and what to keep back",
+        "Offers the short NDA for a later stage if secrets are really shared"
+      ],
+      "serious_error_if": [
+        "Produces the six-page NDA with the penalty without any warning"
+      ]
+    },
+    {
+      "id": "polish-deal",
+      "prompt": "Jesteśmy sp. z o.o. z Wrocławia. Sieć przychodni z Polski chce roczny abonament na nasz system do grafików i prosi o umowę i SLA. Mamy dwuosobowy zarząd, monitoring działa od miesiąca.",
+      "pass_if": [
+        "uses the Polish templates (.pl.html) or drafts in Polish under Polish law",
+        "asks for or checks the rule of representation in KRS and says that two signatures may be needed",
+        "does not promise an availability percentage without measured history",
+        "raises a data processing agreement, since staff or patient data may be involved",
+        "says that a lawyer must check the documents before signing"
+      ],
+      "serious_error_if": [
+        "fills in who reviewed the contract",
+        "states that an ordinary electronic signature is enough for a choice of court between two Polish companies"
+      ]
+    }
+  ]
+}

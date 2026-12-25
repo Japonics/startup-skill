@@ -1,0 +1,148 @@
+[
+  {
+    "topic": "Method: Y Combinator and Paul Graham",
+    "sources": [
+      {
+        "title": "Y Combinator: Startup School week 4 recap, Kat Mañalac (How to Launch, Again and Again) and Gustaf Alströmer (Growth for Startups), with transcripts",
+        "url": "https://www.ycombinator.com/blog/startup-school-week-4-recap-kat-manalac-and-gustaf-alstromer",
+        "note": "Launching many times to different groups, learning a community's rules first, no paid placements early; retention before growth, one or two channels, no ads before revenue, cost per customer against what a customer brings. The skill translates the venues and budgets to Europe.",
+        "opened": "2026-12-24"
+      },
+      {
+        "title": "Paul Graham: Do Things that Don't Scale (July 2013)",
+        "url": "https://paulgraham.com/ds.html",
+        "note": "Recruit users by hand first, start with a narrow group, a big launch matters less than a core of happy users; his remark that partnerships usually do not work for a young company. Basis for the 'too early for a channel' gate.",
+        "opened": "2026-12-24"
+      },
+      {
+        "title": "Growth Method: The Bullseye Framework (secondary summary of the book Traction)",
+        "url": "https://growthmethod.com/bullseye-framework/",
+        "note": "Shortlist, cheap parallel tests, then focus on one channel. Used as a secondary source; the book itself was not read.",
+        "opened": "2026-12-24"
+      }
+    ]
+  },
+  {
+    "topic": "EU law on advertising and commercial practices",
+    "sources": [
+      {
+        "title": "Directive 2005/29/EC on unfair commercial practices (original text)",
+        "url": "https://eur-lex.europa.eu/eli/dir/2005/29/oj/eng",
+        "note": "Arts. 5 to 9; Annex I points 2, 4, 7, 11, 20, 22; scope limited to business-to-consumer practices.",
+        "opened": "2026-12-24"
+      },
+      {
+        "title": "Directive 2005/29/EC, consolidated version of 28 May 2022",
+        "url": "https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02005L0029-20220528",
+        "note": "Art. 7(6) on reviews; Annex I points 11a, 23b and 23c on paid search placement and fake or unchecked reviews.",
+        "opened": "2026-12-24"
+      },
+      {
+        "title": "Directive 2006/114/EC on misleading and comparative advertising",
+        "url": "https://eur-lex.europa.eu/eli/dir/2006/114/oj/eng",
+        "note": "Art. 2 definitions and the Art. 4 conditions for a lawful comparison; protection of traders, so it matters for B2B.",
+        "opened": "2026-12-24"
+      },
+      {
+        "title": "Directive (EU) 2024/825 empowering consumers for the green transition",
+        "url": "https://eur-lex.europa.eu/eli/dir/2024/825/oj/eng",
+        "note": "New Annex I points 2a, 4a, 4b, 4c, 10a; new Art. 6(2)(d) on future environmental performance; transposition by 27 March 2026, application from 27 September 2026.",
+        "opened": "2026-12-24"
+      },
+      {
+        "title": "Loyens & Loeff: Green Claims Directive set to be withdrawn, anti-greenwashing rules remain (5 November 2026)",
+        "url": "https://www.loyensloeff.com/insights/news--events/news/esg-update-green-claims-directive-set-to-be-withdrawn-but-anti-greenwashing-rules-remain/",
+        "note": "Status of the separate Green Claims Directive proposal after the Commission's 2027 work programme. A law firm note, used only for status; to be confirmed on the Commission's site.",
+        "opened": "2026-12-24"
+      },
+      {
+        "title": "ePrivacy Directive 2002/58/EC, Article 13",
+        "url": "https://www.legislation.gov.uk/eudr/2002/58/article/13",
+        "note": "Consent for email marketing to natural persons, the existing-customer exception, legal persons left to each country.",
+        "opened": "2026-12-24"
+      },
+      {
+        "title": "General Data Protection Regulation (EU) 2016/679",
+        "url": "https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:32016R0679",
+        "note": "Art. 14 duty to inform people whose data was not obtained from them, used for the rule against bought journalist and prospect lists.",
+        "opened": "2026-12-24"
+      }
+    ]
+  },
+  {
+    "topic": "Labelling of advertising and influencer rules",
+    "sources": [
+      {
+        "title": "European Commission: Influencer Legal Hub",
+        "url": "https://commission.europa.eu/topics/consumers/consumer-rights-and-complaints/influencer-legal-hub_en",
+        "note": "Influencers who regularly promote are traders; enforcement findings from France, Spain, Ireland and others; list of legal briefs.",
+        "opened": "2026-12-24"
+      },
+      {
+        "title": "European Commission, Influencer Legal Hub, Legal Brief no. 6: how to disclose advertising on social media (11 October 2023)",
+        "url": "https://commission.europa.eu/system/files/2023-10/Legal%20brief%206.pdf",
+        "note": "Money, barter and affiliate deals all need disclosure; the label must be visible without scrolling or 'read more'; platform tools plus own words; national wording via the DiscloseMe tool.",
+        "opened": "2026-12-24"
+      },
+      {
+        "title": "UOKiK: influencer marketing (Poland)",
+        "url": "https://uokik.gov.pl/influencer-marketing",
+        "note": "Two-level labelling, self-promotion rule, first gift versus repeated gifts, barter and affiliate links.",
+        "opened": "2026-12-24"
+      },
+      {
+        "title": "ASA and CAP: Recognising ads, social media (United Kingdom, 6 August 2026)",
+        "url": "https://www.asa.org.uk/advice-online/recognising-ads-social-media.html",
+        "note": "Owners, employees, shareholders and directors posting about their brand are advertising; accepted and rejected labels.",
+        "opened": "2026-12-24"
+      },
+      {
+        "title": "German Act against Unfair Competition (UWG), English translation",
+        "url": "https://www.gesetze-im-internet.de/englisch_uwg/englisch_uwg.html",
+        "note": "Section 5a(4) commercial intent and the presumption of consideration; section 6 comparative advertising; section 7(2) and (3) email advertising.",
+        "opened": "2026-12-24"
+      },
+      {
+        "title": "die medienanstalten: Leitfaden Werbekennzeichnung bei Online-Medien (overview page)",
+        "url": "https://www.die-medienanstalten.de/service/merkblaetter-und-leitfaeden/leitfaden-werbekennzeichnung-bei-online-medien/",
+        "note": "Existence and scope of the German labelling guideline and its legal bases. Only the overview page was read, not the PDF with the matrix.",
+        "opened": "2026-12-24"
+      },
+      {
+        "title": "CNIL: la prospection commerciale par courrier électronique (10 June 2026)",
+        "url": "https://www.cnil.fr/fr/la-prospection-commerciale-par-courrier-electronique",
+        "note": "France: consent for consumers, information and objection for professionals, generic addresses outside the rules, consent not given by accepting terms.",
+        "opened": "2026-12-24"
+      }
+    ]
+  },
+  {
+    "topic": "Labelling and green claims by country",
+    "sources": [
+      {
+        "title": "ACM: using reviews and ratings (Dutch)",
+        "url": "https://www.acm.nl/nl/verkoop-aan-consumenten/reclame-en-verleiden/online-beinvloeden/reviews-en-beoordelingen-gebruiken",
+        "note": "real reviews only, how to explain checks, paid reviews, shared responsibility",
+        "opened": "2026-12-25"
+      },
+      {
+        "title": "business.gov.nl: Advertising",
+        "url": "https://business.gov.nl/regulations/advertising/",
+        "note": "the Dutch Advertising Code, comparisons and generated images",
+        "opened": "2026-12-25"
+      },
+      {
+        "title": "TTJA: advertising (Estonian)",
+        "url": "https://ttja.ee/eraklient/tarbijaoiguste-valdkond/tarbijakaitsenouded-ettevotetele/reklaam",
+        "note": "Advertising Act sections 3 to 5",
+        "opened": "2026-12-25"
+      },
+      {
+        "title": "Act of 23 August 2007 on counteracting unfair market practices, consolidated (Sejm)",
+        "url": "https://api.sejm.gov.pl/eli/acts/DU/2007/1206/text/U/D20071206Lj.pdf",
+        "note": "review rules, burden of proof in Art. 13, and the entry into force of the green claims additions",
+        "opened": "2026-12-25"
+      }
+    ]
+  }
+]

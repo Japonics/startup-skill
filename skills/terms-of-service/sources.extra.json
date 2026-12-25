@@ -1,0 +1,518 @@
+[
+  {
+    "topic": "EU consumer law",
+    "sources": [
+      {
+        "title": "Directive 2011/83/EU on consumer rights, consolidated 27 September 2026",
+        "url": "https://eur-lex.europa.eu/eli/dir/2011/83/2026-09-27",
+        "note": "Pre-contract information letter by letter, the order button, withdrawal and its exceptions with exact conditions, Art. 11a, Annex I.",
+        "opened": "2026-12-24"
+      },
+      {
+        "title": "Directive (EU) 2023/2673: online withdrawal function",
+        "url": "https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:32023L2673",
+        "note": "Art. 11a requirements and the application date of 19 June 2026.",
+        "opened": "2026-12-24"
+      },
+      {
+        "title": "Directive (EU) 2019/770 on digital content and digital services",
+        "url": "https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:32019L0770",
+        "note": "Conformity, updates, burden of proof, remedies, duties on termination, the modification rule of Art. 19.",
+        "opened": "2026-12-24"
+      },
+      {
+        "title": "Directive 93/13/EEC on unfair terms, consolidated",
+        "url": "https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:01993L0013-20220528",
+        "note": "The fairness test, plain language rule and the indicative list (a) to (q).",
+        "opened": "2026-12-24"
+      },
+      {
+        "title": "Directive (EU) 2019/2161 (Omnibus)",
+        "url": "https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:32019L2161",
+        "note": "Prior price for reductions, review verification, ranking and paid placement.",
+        "opened": "2026-12-24"
+      },
+      {
+        "title": "Directive (EU) 2024/825",
+        "url": "https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:32024L0825",
+        "note": "New pre-contract items since 27 September 2026 and the caution on environmental claims.",
+        "opened": "2026-12-24"
+      },
+      {
+        "title": "Regulation (EU) 2024/3228: end of the ODR platform",
+        "url": "https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:32024R3228",
+        "note": "Repeal with effect from 20 July 2025; what the regulation does and does not order.",
+        "opened": "2026-12-24"
+      },
+      {
+        "title": "Directive (EU) 2025/2647: revised ADR rules",
+        "url": "https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:32025L2647",
+        "note": "Adopted, to be applied from 20 September 2028.",
+        "opened": "2026-12-24"
+      },
+      {
+        "title": "Directive 2013/11/EU, Art. 13 (ADR information)",
+        "url": "https://www.legislation.gov.uk/eudr/2013/11/article/13",
+        "note": "The current duty to name a dispute resolution body where one applies.",
+        "opened": "2026-12-24"
+      },
+      {
+        "title": "Regulation (EU) 2018/302 on geo-blocking",
+        "url": "https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:32018R0302",
+        "note": "No different access conditions for electronically supplied services; who is protected.",
+        "opened": "2026-12-24"
+      },
+      {
+        "title": "Regulation (EC) 593/2008 (Rome I)",
+        "url": "https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:32008R0593",
+        "note": "Art. 6: the consumer keeps the mandatory protection of their country.",
+        "opened": "2026-12-24"
+      },
+      {
+        "title": "Regulation (EU) 1215/2012 (Brussels I bis)",
+        "url": "https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:32012R1215",
+        "note": "Arts 17 to 19 and 25: where consumers and businesses can be sued.",
+        "opened": "2026-12-24"
+      },
+      {
+        "title": "CJEU C-191/15, VKI v Amazon EU",
+        "url": "https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:62015CJ0191",
+        "note": "A choice-of-law clause is unfair if it hides the consumer's home protection.",
+        "opened": "2026-12-24"
+      },
+      {
+        "title": "Directive 2000/31/EC on electronic commerce",
+        "url": "https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:32000L0031",
+        "note": "General information duties, pre-order information, storable terms, order acknowledgement.",
+        "opened": "2026-12-24"
+      },
+      {
+        "title": "Your Europe: B2C e-commerce, distance and off-premises selling",
+        "url": "https://europa.eu/youreurope/business/selling-in-eu/selling-goods-services/ecommerce-distance-selling/index_en.htm",
+        "note": "The Commission's summary for traders, used as a cross-check.",
+        "opened": "2026-12-24"
+      }
+    ]
+  },
+  {
+    "topic": "Platforms and AI",
+    "sources": [
+      {
+        "title": "Regulation (EU) 2022/2065 (Digital Services Act)",
+        "url": "https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:32022R2065",
+        "note": "Which duties bind every hosting service, notice and action, statement of reasons, the small-enterprise exclusions.",
+        "opened": "2026-12-24"
+      },
+      {
+        "title": "Recommendation 2003/361/EC",
+        "url": "https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:32003H0361",
+        "note": "Definition of micro and small enterprise.",
+        "opened": "2026-12-24"
+      },
+      {
+        "title": "European Commission: Digital Services Coordinators",
+        "url": "https://digital-strategy.ec.europa.eu/en/policies/dsa-dscs",
+        "note": "National supervisors; Poland blank on the check date.",
+        "opened": "2026-12-24"
+      },
+      {
+        "title": "Regulation (EU) 2019/1150 (P2B)",
+        "url": "https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:32019R1150",
+        "note": "What terms for business users of an intermediation platform must contain.",
+        "opened": "2026-12-24"
+      },
+      {
+        "title": "Regulation (EU) 2024/1689 (AI Act)",
+        "url": "https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:32024R1689",
+        "note": "Art. 50 transparency duties for the AI clause.",
+        "opened": "2026-12-24"
+      },
+      {
+        "title": "Regulation (EU) 2026/1744",
+        "url": "https://eur-lex.europa.eu/eli/reg/2026/1744/oj/eng",
+        "note": "Which AI Act dates moved and which did not.",
+        "opened": "2026-12-24"
+      },
+      {
+        "title": "GOV.UK: Online Safety Act explainer",
+        "url": "https://www.gov.uk/government/publications/online-safety-act-explainer/online-safety-act-explainer",
+        "note": "UK duties for user-to-user services in headline form.",
+        "opened": "2026-12-24"
+      }
+    ]
+  },
+  {
+    "topic": "Germany",
+    "sources": [
+      {
+        "title": "§ 312k BGB",
+        "url": "https://www.gesetze-im-internet.de/bgb/__312k.html",
+        "note": "The cancellation button, its two steps and the consequence of leaving it out.",
+        "opened": "2026-12-24"
+      },
+      {
+        "title": "§ 356a BGB",
+        "url": "https://www.gesetze-im-internet.de/bgb/__356a.html",
+        "note": "The withdrawal function and its labels.",
+        "opened": "2026-12-24"
+      },
+      {
+        "title": "§ 312j BGB",
+        "url": "https://www.gesetze-im-internet.de/bgb/__312j.html",
+        "note": "Order button wording.",
+        "opened": "2026-12-24"
+      },
+      {
+        "title": "§ 309 BGB",
+        "url": "https://www.gesetze-im-internet.de/bgb/__309.html",
+        "note": "Liability clauses and contract terms that are void in standard terms.",
+        "opened": "2026-12-24"
+      },
+      {
+        "title": "§ 307 BGB",
+        "url": "https://www.gesetze-im-internet.de/bgb/__307.html",
+        "note": "The general fairness test, which also reaches B2B.",
+        "opened": "2026-12-24"
+      },
+      {
+        "title": "§ 310 BGB",
+        "url": "https://www.gesetze-im-internet.de/bgb/__310.html",
+        "note": "How standard-terms control applies between businesses.",
+        "opened": "2026-12-24"
+      },
+      {
+        "title": "§ 308 BGB",
+        "url": "https://www.gesetze-im-internet.de/bgb/__308.html",
+        "note": "Deemed consent to changes.",
+        "opened": "2026-12-24"
+      },
+      {
+        "title": "§ 305c BGB",
+        "url": "https://www.gesetze-im-internet.de/bgb/__305c.html",
+        "note": "Surprising and ambiguous clauses.",
+        "opened": "2026-12-24"
+      },
+      {
+        "title": "§ 276 BGB",
+        "url": "https://www.gesetze-im-internet.de/bgb/__276.html",
+        "note": "No advance exclusion of liability for intent.",
+        "opened": "2026-12-24"
+      },
+      {
+        "title": "§ 5 DDG",
+        "url": "https://www.gesetze-im-internet.de/ddg/__5.html",
+        "note": "Contents of the Impressum.",
+        "opened": "2026-12-24"
+      },
+      {
+        "title": "§ 36 VSBG",
+        "url": "https://www.gesetze-im-internet.de/vsbg/__36.html",
+        "note": "Statement on consumer dispute resolution and the ten-employee exemption.",
+        "opened": "2026-12-24"
+      }
+    ]
+  },
+  {
+    "topic": "France",
+    "sources": [
+      {
+        "title": "Entreprendre.Service-Public: mentions obligatoires sur un site internet",
+        "url": "https://entreprendre.service-public.gouv.fr/vosdroits/F37351",
+        "note": "Mentions légales and the online termination function.",
+        "opened": "2026-12-24"
+      },
+      {
+        "title": "Entreprendre.Service-Public: clauses abusives",
+        "url": "https://entreprendre.service-public.gouv.fr/vosdroits/F33338",
+        "note": "Unfair terms and the mediator duty for professionals.",
+        "opened": "2026-12-24"
+      },
+      {
+        "title": "Commission des clauses abusives: textes de référence",
+        "url": "https://www.clauses-abusives.fr/textes-de-reference/",
+        "note": "Text of L212-1 and the black and grey lists R212-1 and R212-2.",
+        "opened": "2026-12-24"
+      },
+      {
+        "title": "Service-Public: reconduction tacite d'un contrat",
+        "url": "https://www.service-public.gouv.fr/particuliers/vosdroits/F33991",
+        "note": "Reminder window before tacit renewal.",
+        "opened": "2026-12-24"
+      },
+      {
+        "title": "Service-Public: droit de rétractation",
+        "url": "https://www.service-public.gouv.fr/particuliers/vosdroits/F10485",
+        "note": "French state of the withdrawal function from 19 June 2026.",
+        "opened": "2026-12-24"
+      }
+    ]
+  },
+  {
+    "topic": "Poland",
+    "sources": [
+      {
+        "title": "Ustawa o świadczeniu usług drogą elektroniczną, Dz.U. 2024 poz. 1513",
+        "url": "https://api.sejm.gov.pl/eli/acts/DU/2024/1513/text.html",
+        "note": "Arts 5 and 8: information duties and the mandatory content of a regulamin.",
+        "opened": "2026-12-24"
+      },
+      {
+        "title": "Kodeks cywilny, Dz.U. 2026 poz. 795",
+        "url": "https://api.sejm.gov.pl/eli/acts/DU/2026/795/text.pdf",
+        "note": "Unfair terms, the grey list, protected sole traders, intent, changing terms.",
+        "opened": "2026-12-24"
+      },
+      {
+        "title": "Ustawa o prawach konsumenta, Dz.U. 2026 poz. 1244",
+        "url": "https://api.sejm.gov.pl/eli/acts/DU/2026/1244/text.pdf",
+        "note": "Complaint deadline, quasi-consumers, withdrawal exceptions; no withdrawal function yet.",
+        "opened": "2026-12-24"
+      },
+      {
+        "title": "Kodeks spółek handlowych, Dz.U. 2024 poz. 18",
+        "url": "https://api.sejm.gov.pl/eli/acts/DU/2024/18/text.pdf",
+        "note": "What a company website must show.",
+        "opened": "2026-12-24"
+      }
+    ]
+  },
+  {
+    "topic": "Netherlands and Estonia",
+    "sources": [
+      {
+        "title": "Ondernemersplein: abonnement stilzwijgend verlengen",
+        "url": "https://ondernemersplein.overheid.nl/wetten-en-regels/abonnement-stilzwijgend-verlengen/",
+        "note": "Dutch rules on tacit renewal and cancellation.",
+        "opened": "2026-12-24"
+      },
+      {
+        "title": "Burgerlijk Wetboek Boek 6 (official repository)",
+        "url": "https://repository.officiele-overheidspublicaties.nl/bwb/BWBR0005289/2026-12-09_0",
+        "note": "Arts 6:233 to 6:237 and the new 6:230oa.",
+        "opened": "2026-12-24"
+      },
+      {
+        "title": "Estonia: Law of Obligations Act (English)",
+        "url": "https://www.riigiteataja.ee/public-api/api/v1/en/akt/525112025001/blob-html",
+        "note": "Standard terms rules, the B2B presumption, liability for intent.",
+        "opened": "2026-12-24"
+      }
+    ]
+  },
+  {
+    "topic": "United Kingdom",
+    "sources": [
+      {
+        "title": "Consumer Rights Act 2015",
+        "url": "https://www.legislation.gov.uk/ukpga/2015/15",
+        "note": "Unfair terms, non-excludable rights for services and digital content.",
+        "opened": "2026-12-24"
+      },
+      {
+        "title": "Consumer Contracts Regulations 2013",
+        "url": "https://www.legislation.gov.uk/uksi/2013/3134",
+        "note": "Information, cancellation periods, express request and consent.",
+        "opened": "2026-12-24"
+      },
+      {
+        "title": "Digital Markets, Competition and Consumers Act 2024",
+        "url": "https://www.legislation.gov.uk/ukpga/2024/13",
+        "note": "Subscription contract duties and CMA fining powers.",
+        "opened": "2026-12-24"
+      },
+      {
+        "title": "SI 2026/1275: Consumer Subscription Contracts Regulations 2026",
+        "url": "https://www.legislation.gov.uk/uksi/2026/1275",
+        "note": "Start date of 1 January 2027.",
+        "opened": "2026-12-24"
+      },
+      {
+        "title": "Unfair Contract Terms Act 1977",
+        "url": "https://www.legislation.gov.uk/ukpga/1977/50",
+        "note": "Reasonableness control of B2B exclusions.",
+        "opened": "2026-12-24"
+      },
+      {
+        "title": "Electronic Commerce (EC Directive) Regulations 2002, reg. 6",
+        "url": "https://www.legislation.gov.uk/uksi/2002/2013/regulation/6",
+        "note": "Information an online service gives.",
+        "opened": "2026-12-24"
+      },
+      {
+        "title": "Companies (Trading Disclosures) Regulations 2015",
+        "url": "https://www.legislation.gov.uk/uksi/2015/17",
+        "note": "Company details on a website.",
+        "opened": "2026-12-24"
+      }
+    ]
+  },
+  {
+    "topic": "Method and examples",
+    "sources": [
+      {
+        "title": "Y Combinator: Startup legal mechanics (Carolynn Levy, Jon Levy, Jason Kwon)",
+        "url": "https://www.ycombinator.com/library/7R-startup-legal-mechanics",
+        "note": "One US view from 2018 on templates versus lawyers for terms; translated here into a specific draft plus a short lawyer list.",
+        "opened": "2026-12-24"
+      }
+    ]
+  },
+  {
+    "topic": "Cloud services and data",
+    "sources": [
+      {
+        "title": "Regulation (EU) 2023/2854 (Data Act)",
+        "url": "https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:32023R2854",
+        "note": "Switching and exit clauses for cloud services (Arts 23 to 31), unfair data terms between businesses (Art. 13).",
+        "opened": "2026-12-25"
+      },
+      {
+        "title": "Commission Recommendation (EU) 2026/2394: model contractual terms and standard contractual clauses",
+        "url": "https://eur-lex.europa.eu/eli/reco/2026/2394/oj/eng",
+        "note": "Optional model clauses for cloud contracts, with explanations on SaaS switching.",
+        "opened": "2026-12-25"
+      },
+      {
+        "title": "European Commission: Data Act explained",
+        "url": "https://digital-strategy.ec.europa.eu/en/factpages/data-act-explained",
+        "note": "Plain overview of switching rules and charges.",
+        "opened": "2026-12-25"
+      },
+      {
+        "title": "Proposal COM(2025) 837 (digital omnibus)",
+        "url": "https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:52025PC0837",
+        "note": "Pending: changes to the Data Act and repeal of the P2B Regulation. Check its state before relying on either.",
+        "opened": "2026-12-25"
+      },
+      {
+        "title": "European Commission: platform-to-business trading practices",
+        "url": "https://digital-strategy.ec.europa.eu/en/policies/platform-business-trading-practices",
+        "note": "State of the P2B Regulation and the proposed repeal.",
+        "opened": "2026-12-25"
+      }
+    ]
+  },
+  {
+    "topic": "AI products and agents",
+    "sources": [
+      {
+        "title": "European Commission: guidelines on transparency obligations under Art. 50 AI Act",
+        "url": "https://digital-strategy.ec.europa.eu/en/library/guidelines-transparency-obligations-providers-and-deployers-ai-systems",
+        "note": "Paragraph 31 on AI agents: disclose the AI and the person it acts for. Page and the English text C(2026) 7702 opened.",
+        "opened": "2026-12-25"
+      },
+      {
+        "title": "Regulation (EU) 2016/679 (GDPR)",
+        "url": "https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:32016R0679",
+        "note": "Arts 5, 6, 7, 8, 22, 25, 28, 32 where they shape terms.",
+        "opened": "2026-12-25"
+      },
+      {
+        "title": "Directive (EU) 2024/2853 on liability for defective products",
+        "url": "https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:32024L2853",
+        "note": "Software and AI as products, damage to private data, no exclusion by contract.",
+        "opened": "2026-12-25"
+      }
+    ]
+  },
+  {
+    "topic": "Case law and interoperability",
+    "sources": [
+      {
+        "title": "CJEU C-565/22, Verein für Konsumenteninformation v Sofatutor",
+        "url": "https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:62022CJ0565",
+        "note": "One right of withdrawal for a free trial that converts, if the consumer was clearly informed at the start.",
+        "opened": "2026-12-25"
+      },
+      {
+        "title": "CJEU C-400/22, Conny",
+        "url": "https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:62022CJ0400",
+        "note": "The order button duty applies to conditional payment too.",
+        "opened": "2026-12-25"
+      },
+      {
+        "title": "CJEU C-49/11, Content Services",
+        "url": "https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:62011CJ0049",
+        "note": "A link to a website is not a durable medium.",
+        "opened": "2026-12-25"
+      },
+      {
+        "title": "CJEU C-149/15, Wathelet",
+        "url": "https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:62015CJ0149",
+        "note": "An intermediary can be treated as the seller if it does not say that the owner is a private person.",
+        "opened": "2026-12-25"
+      },
+      {
+        "title": "Directive 2009/24/EC on computer programs",
+        "url": "https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:32009L0024",
+        "note": "Observation, testing and decompilation for interoperability cannot be excluded by contract.",
+        "opened": "2026-12-25"
+      },
+      {
+        "title": "Directive (EU) 2015/2366 on payment services",
+        "url": "https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:32015L2366",
+        "note": "Art. 3(b): the commercial agent exclusion covers acting for only one side.",
+        "opened": "2026-12-25"
+      }
+    ]
+  },
+  {
+    "topic": "Online withdrawal function: national state",
+    "sources": [
+      {
+        "title": "RCL: draft act changing the Consumer Rights Act (UC169)",
+        "url": "https://legislacja.rcl.gov.pl/projekt/12414453",
+        "note": "Stages reached: agreement, consultation, opinions. Not in the Sejm on 25 December 2026.",
+        "opened": "2026-12-25"
+      },
+      {
+        "title": "Government work list: UC169",
+        "url": "https://www.gov.pl/web/premier/projekt-ustawy-o-zmianie-ustawy-o-prawach-konsumenta-oraz-ustawy-o-konsumenckiej-pozyczce-lombardowej",
+        "note": "Applicant, scope (all distance contracts), planned adoption in the first quarter of 2027.",
+        "opened": "2026-12-25"
+      },
+      {
+        "title": "Text of the draft act",
+        "url": "https://legislacja.rcl.gov.pl/docs//2/12414453/13225561/13225562/dokument796521.docm",
+        "note": "Draft Art. 30a and 30b, labels, start 30 days after publication. A draft, not law.",
+        "opened": "2026-12-25"
+      },
+      {
+        "title": "Government work list: UC82, withdrawn",
+        "url": "https://www.gov.pl/web/premier/projekt-ustawy-o-kredycie-konsumenckim-oraz-o-zmianie-ustawy-o-prawach-konsumenta",
+        "note": "The earlier draft, taken off the list.",
+        "opened": "2026-12-25"
+      },
+      {
+        "title": "Court of Justice, C-91/92, Faccini Dori",
+        "url": "https://publications.europa.eu/resource/celex/61992CJ0091",
+        "note": "Paras 20 to 30: effect of a directive that was not carried out between private parties.",
+        "opened": "2026-12-25"
+      },
+      {
+        "title": "Directive (EU) 2023/2673, language versions",
+        "url": "https://publications.europa.eu/resource/celex/32023L2673",
+        "note": "Labels in English, Polish, French and Dutch; recital 37.",
+        "opened": "2026-12-25"
+      },
+      {
+        "title": "Staatsblad 2026, 153",
+        "url": "https://zoek.officielebekendmakingen.nl/stb-2026-153.html",
+        "note": "Dutch act: art. 6:230oa BW, in force 25 June 2026.",
+        "opened": "2026-12-25"
+      },
+      {
+        "title": "Service-Public: fonction de rétractation en ligne",
+        "url": "https://www.service-public.gouv.fr/particuliers/actualites/A18754",
+        "note": "French label for online financial contracts, from 19 June 2026.",
+        "opened": "2026-12-25"
+      },
+      {
+        "title": "Village de la Justice: fonction de rétractation en ligne",
+        "url": "https://www.village-justice.com/articles/fonction-retractation-ligne-entre-vigueur-juin-2026-que-change-ordonnance-2026,57910.html",
+        "note": "Secondary source for L. 221-21, D. 221-5 and L. 242-13; Legifrance could not be opened.",
+        "opened": "2026-12-25"
+      }
+    ]
+  }
+]

@@ -1,0 +1,128 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="review" content="lawyer">
+<title>Pilot agreement</title>
+</head>
+<body>
+<h1>Pilot agreement</h1>
+<p class="meta">Date: {{date|date of the last signature}}</p>
+
+<table>
+<thead><tr><th>Party</th><th>Company and register number</th><th>Address and email for notices</th><th>Represented by</th></tr></thead>
+<tbody>
+<tr><td><strong>{{ours.short|short name of our company}}</strong><br>supplier</td><td>{{ours.name|full company name}}, {{ours.register|register and number}}</td><td>{{ours.address|registered address}}<br>{{ours.email|email that is read every working day}}</td><td>{{ours.signatory|name and function}}</td></tr>
+<tr><td><strong>{{theirs.short|short name of the other company}}</strong><br>customer</td><td>{{theirs.name|full company name}}, {{theirs.register|register and number}}</td><td>{{theirs.address|registered address}}<br>{{theirs.email|email of the other side for notices}}</td><td>{{theirs.signatory|name and function}}</td></tr>
+</tbody>
+</table>
+<aside class="note">Copy the names and numbers from the register, not from an email footer. Check there who may sign and whether one signature is enough: references/form-and-signature.md, section 4.</aside>
+
+<section class="clause" id="purpose">
+<h2>What the pilot is for</h2>
+<p>{{theirs.short}} wants to find out whether {{service_name|name of the product}} {{pilot_question|what it should achieve, for example cuts the time to plan a shift}} for {{pilot_group|which team, site or process}}. This agreement covers the pilot only.</p>
+<p>Included: {{scope_in|features, users, sites, data set}}. Not included: {{scope_out|what is left out on purpose}}.</p>
+<aside class="note">One question, one team. The customer will ask to add "just one more site". Answer: gladly, in the contract after the pilot.</aside>
+</section>
+
+<section class="clause" id="time">
+<h2>Time</h2>
+<p>The pilot starts on {{start_date|date}} and ends on {{end_date|date}}. If {{theirs.short}} is late with something listed in clause <a data-ref="inputs"></a>, the end moves by the same number of days.</p>
+<p>The parties meet on {{review_date|date, before the end}} to look at the results. {{decision_maker|name and function of the person who can approve the purchase}} takes part.</p>
+<aside class="note">Rule of thumb: two to six weeks. Put the review into both calendars on the day you sign, with the person who can say yes to the purchase. A pilot without that person ends with "we will discuss it internally".</aside>
+</section>
+
+<section class="clause" id="success">
+<h2>How success is measured</h2>
+<p>The pilot is successful if it reaches {{success_rule|for example all targets, or two of the three}} in this table:</p>
+<table>
+<thead><tr><th>Measure</th><th>Today</th><th>Target</th><th>Who measures, and how</th></tr></thead>
+<tbody><tr data-each="criteria"><td>{{.measure|what is measured}}</td><td>{{.today|value before the pilot}}</td><td>{{.target|value to reach}}</td><td>{{.method|person and method}}</td></tr></tbody>
+</table>
+<p>The figures are measured from use during the pilot. A target counts as reached if it could not be measured because {{theirs.short}} did not provide what clause <a data-ref="inputs"></a> asks for.</p>
+<aside class="note">Two or three measures, each a number somebody can read from a system. Fill "Today" before the start, otherwise there is nothing to compare with. If they strike the last sentence, accept it when the inputs are few and in your hands.</aside>
+</section>
+
+<section class="clause" id="inputs">
+<h2>What each side does</h2>
+<p>{{ours.short}} sets up the service by {{setup_date|date}}, trains the users, answers questions within {{reply_time|for example one working day}} and sends the figures every {{report_rhythm|for example week}}.</p>
+<p>{{theirs.short}} provides:</p>
+<table>
+<thead><tr><th>What</th><th>By when</th></tr></thead>
+<tbody><tr data-each="inputs"><td>{{.what|data, access, person and hours}}</td><td>{{.when|date}}</td></tr></tbody>
+</table>
+</section>
+
+<section class="clause" id="fee">
+<h2>Fee</h2>
+<p>The pilot costs {{pilot_fee|amount and currency}} plus VAT where it applies. {{ours.short}} sends the invoice on {{invoice_date|date}}, payable within {{payment_days|number}} days of receipt. Statutory interest and compensation for late payment apply.</p>
+<p data-if="fee_credited" data-label="credit the pilot fee against the first contract">If {{theirs.short}} signs the contract in clause <a data-ref="after"></a> by {{decision_date|date}}, {{ours.short}} credits the pilot fee against the first invoice.</p>
+<aside class="note">Ask for payment at the start. A fee below the limit your contact may approve alone saves you the purchasing process. A customer who asks for a free pilot can have a smaller one, or a money-back promise if the targets are missed: that costs you less than silence.</aside>
+</section>
+
+<section class="clause" id="after">
+<h2>After the pilot</h2>
+<p>By {{decision_date|date, a few days after the end}} {{theirs.short}} tells {{ours.short}} by email whether it continues or stops. If it says nothing, that means it stops.</p>
+<p>Before {{end_date}} {{theirs.short}} may extend the pilot once by {{extension|for example two weeks}} for {{extension_fee|amount or "no fee"}} plus VAT. All later dates in this agreement then move by the same time.</p>
+<p>If {{theirs.short}} continues, the price is {{price_after|amount per unit and period}} plus VAT for {{term_after|for example 12 months}}, on the terms of {{agreement_name|name and version of the main agreement}}, which {{theirs.short}} has received. This offer is valid until {{decision_date}}.</p>
+<p>Nothing starts by itself. The paid contract begins only when both parties sign an order form.</p>
+<aside class="note">The price after success belongs here, before success. Attach the main agreement now, so that its review runs while the pilot runs. The other side may ask you to commit to the price without them committing to buy. That is what this clause does, and the short deadline is your side of the trade. If you want an automatic start, it must be a separate sentence that they sign on purpose, and a lawyer should word it.</aside>
+</section>
+
+<section class="clause" id="data">
+<h2>Data</h2>
+<p>All data that {{theirs.short}} or its users put into the service, and the results the service makes from it, belong to {{theirs.short}} as between the parties. {{ours.short}} uses this data only to run, secure and support the pilot and to measure the results. It does not train AI models with it.</p>
+<p data-if="pilot_data=test" data-label="what kind of data goes into the pilot">Only invented, anonymous or test data is used. {{theirs.short}} does not enter personal data or trade secrets.</p>
+<p data-if="pilot_data=business">Real business data is used, but no personal data beyond the login details of the users.</p>
+<p data-if="pilot_data=personal">Personal data is used. The parties sign the data processing agreement dated {{dpa_date|date}} before any of it is transferred.</p>
+<p>The data is stored in {{data_location|country or region}}. {{ours.short}} protects it with {{security_measures|for example encryption in transit and at rest, individual accounts, two-factor login for staff}} and reports a security incident that affects it without undue delay and at the latest {{incident_hours|number}} hours after it became aware of it.</p>
+<p>{{ours.short}} makes the data available for download in {{export_format|for example CSV}} until {{retrieval_days|number}} days after the end, then deletes it and confirms this by email. Backups are overwritten within {{backup_days|number}} days.</p>
+<aside class="note">Test data is the fastest route. The users' names and email addresses are personal data as well, so ask your lawyer whether the login details alone need a processing agreement in your set-up; many customers will want one anyway. A test version for a limited time is outside the switching rules of the Data Act (Regulation (EU) 2023/2854, Art. 31(2)), but you must tell the customer before signing which duties do not apply (Art. 31(3)). A pilot on your normal live product is not a "non-production version". Then give at least 30 days for retrieval.</aside>
+</section>
+
+<section class="clause" id="test_version" data-if="test_version" data-label="the pilot runs on a test version, not on the live product">
+<h2>Test version</h2>
+<p>The pilot runs on a version for testing and evaluation, for a limited time. The rules on switching between data processing services in Chapter VI of Regulation (EU) 2023/2854 therefore do not apply to it. They apply to the service after the pilot where that service falls under them.</p>
+</section>
+
+<section class="clause" id="confidentiality">
+<h2>Confidentiality</h2>
+<p data-if="nda_signed" data-label="a confidentiality agreement is already in place">The confidentiality agreement dated {{nda_date|date}} covers the pilot.</p>
+<p data-if="!nda_signed">Each party keeps the other's non-public information confidential, uses it only for the pilot, shares it only with people who need it and are bound to secrecy, and does so until {{confidentiality_period|for example 3 years}} after the end. This does not cover information that is public, was already known, came lawfully from someone else or was developed independently, or that must be disclosed by law.</p>
+</section>
+
+<section class="clause" id="rights">
+<h2>Rights, feedback and reference</h2>
+<p>The service, its code and all improvements belong to {{ours.short}} or its licensors. {{theirs.short}} may use the service for the pilot. The pilot fee does not buy the product or features made during the pilot.</p>
+<p>{{ours.short}} may use feedback and suggestions freely and without payment, but not the data or confidential information of {{theirs.short}}.</p>
+<p data-if="reference=yes" data-label="permission to name the customer">{{ours.short}} may name {{theirs.short}} as a customer with its logo. If the pilot is successful, {{theirs.short}} gives a short quote or takes part in a case study. It approves the text before publication.</p>
+<p data-if="reference=ask">{{ours.short}} names {{theirs.short}} in public only after it has agreed in writing.</p>
+</section>
+
+<section class="clause" id="liability">
+<h2>Quality and liability</h2>
+<p>{{ours.short}} runs the pilot with professional care and repairs faults as fast as it reasonably can. The service is being tried out: it may be interrupted, and {{theirs.short}} does not use it as the only basis for {{not_for|decisions that must not depend on it}}. No availability is promised.</p>
+<p>Neither party limits its liability for intent, gross negligence, injury to life, body or health, or where the law does not allow a limit.</p>
+<p data-if="law!=de" data-label="which country's law applies: pl, de, fr, nl, ee, uk or other">In all other cases each party's total liability under this agreement is limited to {{liability_cap|a sum, for example twice the pilot fee}}, and neither party is liable for lost profit or indirect loss. This does not limit the duty to pay the fee.</p>
+<p data-if="law=de">For ordinary negligence a party is liable only if it breaches an essential duty, meaning a duty that makes the pilot possible in the first place and on which the other party may regularly rely. This liability is limited to the foreseeable damage that is typical for a pilot of this kind. The parties expect it not to exceed {{liability_cap|a sum}}. Liability without fault for defects that already existed at the time of signing is excluded. The duty to pay the fee is not limited.</p>
+<aside class="note">A cap close to zero looks unfair and may not hold. One to two times the fee, or a fixed sum your insurance covers, is easy to defend for a pilot. That is a rule of thumb. If they demand unlimited liability for data, offer a higher separate sum: references/liability-and-caps.md, section 4.</aside>
+</section>
+
+<section class="clause" id="end">
+<h2>Ending early</h2>
+<p>Either party may end the pilot with {{stop_days|number}} days' notice. If {{ours.short}} ends it without a serious reason caused by {{theirs.short}}, it returns the fee for the remaining days. If {{theirs.short}} ends it without a serious reason caused by {{ours.short}}, the fee stays due.</p>
+<p>Either party may end it at once if the other seriously breaches this agreement and does not put this right within {{cure_days|number}} days of a notice.</p>
+</section>
+
+<section class="clause" id="law">
+<h2>Form, law and disputes</h2>
+<p>Changes need the agreement of both parties in writing. An electronic signature or an exchange of emails that names this agreement is enough.</p>
+<p>{{governing_law|for example Polish}} law applies, without its rules that point to the law of another country. The courts of {{courts|city}} have exclusive jurisdiction.</p>
+</section>
+
+<table class="signatures">
+<tr><td><strong>{{ours.short}}</strong></td><td><strong>{{theirs.short}}</strong></td></tr>
+<tr><td>{{ours.signatory}}<br><br><span class="blank"></span><br>Date: <span class="blank"></span></td><td>{{theirs.signatory}}<br><br><span class="blank"></span><br>Date: <span class="blank"></span></td></tr>
+</table>
+</body>
+</html>

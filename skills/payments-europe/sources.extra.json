@@ -1,0 +1,61 @@
+[
+  {
+    "topic": "Provider price lists (read the current figures there)",
+    "sources": [
+      { "title": "Stripe: Pricing (euro)", "url": "https://stripe.com/ie/pricing", "note": "EEA and UK card fees, SEPA Direct Debit, Billing, Invoicing, Tax, Radar, refund fee policy", "opened": "2026-12-24" },
+      { "title": "Stripe: Local payment methods pricing", "url": "https://stripe.com/ie/pricing/local-payment-methods", "note": "iDEAL | Wero, Bancontact, BLIK, Przelewy24, EPS, Klarna by region, Pay by Bank and others; SEPA dispute and failure fees; conversion surcharge", "opened": "2026-12-24" },
+      { "title": "Mollie: Pricing", "url": "https://www.mollie.com/pricing", "note": "card tiers, Cartes Bancaires, iDEAL and Wero, Bancontact, SEPA, Pay by Bank, BLIK, Przelewy24, payout fees", "opened": "2026-12-24" },
+      { "title": "Adyen: Pricing", "url": "https://www.adyen.com/pricing", "note": "fixed processing fee plus the method's cost, interchange++ for cards", "opened": "2026-12-24" },
+      { "title": "Przelewy24: Commissions and fees", "url": "https://www.przelewy24.pl/en/offer/commissions-and-fees", "note": "structure of a local price list: transfers, BLIK, cards, activation, recurring billing priced individually", "opened": "2026-12-24" },
+      { "title": "Paddle: Pricing", "url": "https://www.paddle.com/pricing", "note": "one combined fee, what it includes, separate pricing for cheap products", "opened": "2026-12-24" },
+      { "title": "Polar: Pricing", "url": "https://polar.sh/resources/pricing", "note": "a further merchant of record with its plans and surcharges; eligible countries not stated", "opened": "2026-12-24" }
+    ]
+  },
+  {
+    "topic": "Merchants of record: status and conditions",
+    "sources": [
+      { "title": "Stripe Managed Payments", "url": "https://stripe.com/ie/managed-payments", "note": "fee on top of standard fees, what Stripe takes over", "opened": "2026-12-24" },
+      { "title": "Stripe Managed Payments: How it works", "url": "https://docs.stripe.com/payments/managed-payments/how-it-works", "note": "Link as merchant of record, statement line, supported methods and previews, refunds without the seller, disputes, trial emails (read through a fetch agent)", "opened": "2026-12-24" },
+      { "title": "Stripe Managed Payments: Eligibility", "url": "https://docs.stripe.com/payments/managed-payments/eligibility", "note": "list of business countries, eligible and ineligible products, no human intervention, no marketplaces (read through a fetch agent)", "opened": "2026-12-24" },
+      { "title": "Lemon Squeezy: Saying goodbye", "url": "https://www.lemonsqueezy.com/blog/saying-goodbye-to-lemon-squeezy", "note": "closure notice with the dates and the migration route", "opened": "2026-12-24" }
+    ]
+  },
+  {
+    "topic": "Authentication, subscriptions, direct debit, disputes, payouts",
+    "sources": [
+      { "title": "Commission Delegated Regulation (EU) 2018/389 (strong customer authentication), consolidated", "url": "https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02018R0389-20230912", "note": "exemptions in Art. 13, 14, 16, 17, 18 and the reference fraud rates in the Annex", "opened": "2026-12-24" },
+      { "title": "Stripe: Strong Customer Authentication", "url": "https://docs.stripe.com/strong-customer-authentication", "note": "when it applies, off-session and merchant-initiated payments with a mandate, liability shift, older saved cards (read through a fetch agent)", "opened": "2026-12-24" },
+      { "title": "Stripe: SEPA Direct Debit", "url": "https://docs.stripe.com/payments/sepa-debit", "note": "mandate, confirmation time, 8 weeks and 13 months, pre-notification, limits (read through a fetch agent)", "opened": "2026-12-24" },
+      { "title": "Stripe: How disputes work", "url": "https://docs.stripe.com/disputes/how-disputes-work", "note": "stages of a dispute, time to respond, fees, early fraud warnings (read through a fetch agent)", "opened": "2026-12-24" },
+      { "title": "Stripe: Subscription trials", "url": "https://docs.stripe.com/billing/subscriptions/trials", "note": "reminder and trial_will_end event, behaviour with no payment method (read through a fetch agent)", "opened": "2026-12-24" },
+      { "title": "Stripe: Activate your account", "url": "https://docs.stripe.com/get-started/account/activate", "note": "public business details, country cannot be changed after activation (read through a fetch agent)", "opened": "2026-12-24" },
+      { "title": "Stripe: Payouts", "url": "https://docs.stripe.com/payouts", "note": "first payout, negative balances; the page was read only in part (through a fetch agent)", "opened": "2026-12-24" },
+      { "title": "Stripe: giropay (deprecated)", "url": "https://docs.stripe.com/payments/giropay", "note": "no new transactions after 30 June 2024", "opened": "2026-12-24" },
+      { "title": "EPI: Wero launches e-commerce in Belgium", "url": "https://epicompany.eu/media-insights/wero-announces-launch-ecommerce-in-belgium", "note": "Wero opening for online shops country by country", "opened": "2026-12-24" }
+    ]
+  },
+  {
+    "topic": "VAT on digital sales",
+    "sources": [
+      { "title": "European Commission: One Stop Shop", "url": "https://vat-one-stop-shop.ec.europa.eu/one-stop-shop_en", "note": "the three schemes, where VAT is due, the threshold and its conditions", "opened": "2026-12-24" },
+      { "title": "European Commission: Declare and pay in OSS", "url": "https://vat-one-stop-shop.ec.europa.eu/one-stop-shop/declare-and-pay-oss_en", "note": "quarterly returns, deadlines, nil returns, corrections, exclusion", "opened": "2026-12-24" },
+      { "title": "Council Implementing Regulation (EU) No 282/2011, consolidated", "url": "https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02011R0282-20220701", "note": "Art. 7 electronically supplied services, Art. 9a presumption for intermediaries and the payment-processor exclusion, Art. 24b evidence of location", "opened": "2026-12-24" },
+      { "title": "GOV.UK: VAT rules for supplies of digital services to consumers", "url": "https://www.gov.uk/guidance/the-vat-rules-if-you-supply-digital-services-to-private-consumers", "note": "UK treatment, examples of what is and is not a digital service, platforms", "opened": "2026-12-24" }
+    ]
+  },
+  {
+    "topic": "Consumer law at checkout",
+    "sources": [
+      { "title": "Directive 2011/83/EU on consumer rights, consolidated", "url": "https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02011L0083-20220528", "note": "Art. 6(1), 8(2), 8(7), 9, 13(1), 14(3), 14(4), 16(a) and 16(m)", "opened": "2026-12-24" },
+      { "title": "Directive (EU) 2023/2673", "url": "https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:32023L2673", "note": "the online withdrawal function (Art. 11a) and its application from 19 June 2026", "opened": "2026-12-24" },
+      { "title": "Germany, BGB § 312k", "url": "https://www.gesetze-im-internet.de/bgb/__312k.html", "note": "cancellation button and confirmation page for consumer subscriptions, consequence if missing", "opened": "2026-12-24" }
+    ]
+  },
+  {
+    "topic": "Method: charge early, by hand first",
+    "sources": [
+      { "title": "Y Combinator: YC's essential startup advice", "url": "https://www.ycombinator.com/library/4D-yc-s-essential-startup-advice", "note": "first customers by any means, unit economics from the start", "opened": "2026-12-24" },
+      { "title": "Paul Graham: Do Things that Don't Scale", "url": "https://paulgraham.com/ds.html", "note": "doing by hand what is automated later, with early Stripe as the example", "opened": "2026-12-24" }
+    ]
+  }
+]

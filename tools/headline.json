@@ -1,0 +1,87 @@
+{
+  "id": "headline",
+  "type": "builder",
+  "title": {
+    "pl": "Ułóż pięć wersji nagłówka",
+    "en": "Draft five versions of the headline"
+  },
+  "intro": {
+    "pl": "Wpisz krótkie, zwykłe słowa. Potem popraw wersje ręcznie, bo gramatyka może wymagać drobnych zmian.",
+    "en": "Enter short, ordinary words. Then edit the versions by hand, as the grammar may need small changes."
+  },
+  "fields": [
+    {
+      "id": "category",
+      "label": {
+        "pl": "Co to jest, jedną zwykłą nazwą",
+        "en": "What it is, in one ordinary name"
+      },
+      "placeholder": {
+        "pl": "Program do grafiku wizyt",
+        "en": "Appointment software"
+      }
+    },
+    {
+      "id": "audience",
+      "label": {
+        "pl": "Dla kogo (dla...)",
+        "en": "Who it is for (for...)"
+      },
+      "placeholder": {
+        "pl": "gabinetów fizjoterapii",
+        "en": "physiotherapy practices"
+      }
+    },
+    {
+      "id": "result",
+      "label": {
+        "pl": "Co klient robi dzięki temu (tryb rozkazujący)",
+        "en": "What the customer does with it (an instruction)"
+      },
+      "placeholder": {
+        "pl": "Wypełnij puste godziny w grafiku",
+        "en": "Fill the empty hours in your calendar"
+      }
+    },
+    {
+      "id": "pain",
+      "label": {
+        "pl": "Czego już nie musi robić (bez...)",
+        "en": "What they no longer have to do (without...)"
+      },
+      "placeholder": {
+        "pl": "dzwonienia do pacjentów",
+        "en": "phoning patients"
+      }
+    },
+    {
+      "id": "known",
+      "label": {
+        "pl": "Czego używa dzisiaj (zamiast...)",
+        "en": "What they use today (instead of...)"
+      },
+      "placeholder": {
+        "pl": "zeszytu i arkusza",
+        "en": "a notebook and a spreadsheet"
+      }
+    }
+  ],
+  "template": {
+    "pl": "1. Kategoria i odbiorca\n[[category]] dla [[audience]]\n\n2. Efekt na początku\n[[result]]. [[category]] dla [[audience]].\n\n3. Efekt bez wysiłku\n[[result]] bez [[pain]]\n\n4. Zamiast tego, co jest dziś\n[[category]] zamiast [[known]]\n\n5. Nagłówek i zdanie pod nim\n[[category]] dla [[audience]]\n[[result]] bez [[pain]].\n\nPytanie do pięciu obcych osób, po jednym przeczytaniu i schowaniu ekranu:\nCo robi ta firma i dla kogo?",
+    "en": "1. Category and reader\n[[category]] for [[audience]]\n\n2. Outcome first\n[[result]]. [[category]] for [[audience]].\n\n3. Outcome without the effort\n[[result]] without [[pain]]\n\n4. Instead of what they use today\n[[category]] instead of [[known]]\n\n5. Headline and the sentence below\n[[category]] for [[audience]]\n[[result]] without [[pain]].\n\nA question for five strangers, after one read with the screen put away:\nWhat does this company do, and for whom?"
+  },
+  "article": {
+    "title": {
+      "pl": "Nagłówek, który mówi, co robisz",
+      "en": "A headline that says what you do"
+    },
+    "url": {
+      "en": "https://japonics.io/startups/cookbook/headline",
+      "pl": "https://japonics.io/startupy/cookbook/naglowek-ktory-mowi-co-robisz"
+    },
+    "chapter": "website",
+    "checkedOn": "2026-12-22",
+    "validUntil": "2027-12-22",
+    "review": null
+  }
+}

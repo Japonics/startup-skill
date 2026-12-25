@@ -1,0 +1,40 @@
+{
+  "_status": {"reviewed_by": null, "reviewed_on": null},
+  "_note": "Invented companies. Shows a complete data file.",
+  "agreement": "SaaS agreement no. 2027-004 of 15 January 2027",
+  "service": "Kelpboard, planning software for workshops",
+  "provider": {"name": "Kelpboard Example sp. z o.o.", "register": "KRS 0000000000", "contact": "switching@kelpboard.example", "signatory": "Ada Example, president of the board"},
+  "customer": {"name": "Werkhof Example GmbH", "register": "HRB 000000, Leipzig", "contact": "it@werkhof.example", "signatory": "Bo Example, managing director"},
+  "custom_built": false,
+  "notice_period": "30 days",
+  "confirm_days": 2,
+  "transition_days": 30,
+  "portable": [
+    {"category": "Orders with positions, status and history", "format": "CSV, UTF-8, with header", "how": "Settings, Export, or interface /v1/orders"},
+    {"category": "Contacts and customers", "format": "CSV, UTF-8, with header", "how": "Settings, Export"},
+    {"category": "Uploaded files with original names", "format": "as uploaded, list in JSON", "how": "Settings, Export, link by email"},
+    {"category": "Users and roles, without passwords", "format": "JSON", "how": "on request"},
+    {"category": "Templates, custom fields and automations", "format": "JSON", "how": "on request"}
+  ],
+  "has_excluded": true,
+  "excluded": [{"category": "Weights of the planning algorithm", "reason": "Shows how the Provider's algorithm works. Results of the planning are part of the orders and are exported."}],
+  "register_url": "https://kelpboard.example/leave",
+  "has_plan": true,
+  "plan_review": "once a year",
+  "retrieval_days": 30,
+  "backup_days": 35,
+  "early_exit": "charge",
+  "refund_days": 14,
+  "exit_charge": "25 percent of the fees for the rest of the term, at most the discount granted for the fixed term",
+  "exit_reason": "the discount for the two-year term",
+  "exit_disclosed": "order form, line 6, and the price page",
+  "egress_cost": false,
+  "egress_url": "https://kelpboard.example/prices",
+  "jurisdiction_url": "https://kelpboard.example/leave#places",
+  "plan": [
+    {"step": "Trial export and import of one workshop", "who": "Customer, Provider helps", "when": "first week of the notice period", "proof": "20 orders compared by hand"},
+    {"step": "Final export after the freeze", "who": "Provider", "when": "agreed evening in the Transition", "proof": "counters match, checksums sent"},
+    {"step": "Confirmation of success", "who": "Customer", "when": "within 5 working days after the import", "proof": "email to the Provider"}
+  ],
+  "plan_limits": "Automations are exported as a description and must be built again in the new system. During the freeze new orders are written on paper."
+}

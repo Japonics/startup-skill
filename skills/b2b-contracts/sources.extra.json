@@ -1,0 +1,473 @@
+[
+  {
+    "topic": "EU law",
+    "sources": [
+      {
+        "title": "Regulation (EU) 2023/2854 (Data Act)",
+        "url": "http://publications.europa.eu/resource/celex/32023R2854",
+        "note": "Arts 23 to 32: contract content, transition, charges, exceptions, foreign access",
+        "opened": "2026-12-25"
+      },
+      {
+        "title": "Directive 2011/7/EU on late payment",
+        "url": "http://publications.europa.eu/resource/celex/32011L0007",
+        "note": "Arts 2 to 7",
+        "opened": "2026-12-25"
+      },
+      {
+        "title": "Regulation (EU) No 910/2014 (eIDAS)",
+        "url": "http://publications.europa.eu/resource/celex/32014R0910",
+        "note": "Art. 25, effect of electronic signatures",
+        "opened": "2026-12-25"
+      },
+      {
+        "title": "Regulation (EC) No 593/2008 (Rome I)",
+        "url": "http://publications.europa.eu/resource/celex/32008R0593",
+        "note": "Arts 3 and 4",
+        "opened": "2026-12-25"
+      },
+      {
+        "title": "Regulation (EU) No 1215/2012 (Brussels I bis)",
+        "url": "http://publications.europa.eu/resource/celex/32012R1215",
+        "note": "Arts 25 and 39",
+        "opened": "2026-12-25"
+      },
+      {
+        "title": "Directive 2006/112/EC (VAT), original text",
+        "url": "http://publications.europa.eu/resource/celex/32006L0112",
+        "note": "Arts 44, 196 and 226. The consolidated text must be checked",
+        "opened": "2026-12-25"
+      },
+      {
+        "title": "Recommendation (EU) 2026/2394 on model clauses for cloud contracts",
+        "url": "http://publications.europa.eu/resource/celex/32026H2394",
+        "note": "Non-binding clauses, liability options",
+        "opened": "2026-12-25"
+      },
+      {
+        "title": "Directive (EU) 2016/943 on trade secrets, Art. 2",
+        "url": "https://www.legislation.gov.uk/eudr/2016/943/article/2",
+        "note": "Reasonable steps to keep a secret",
+        "opened": "2026-12-25"
+      },
+      {
+        "title": "Regulation (EU) 2022/2554 (DORA)",
+        "url": "http://publications.europa.eu/resource/celex/32022R2554",
+        "note": "Art. 30, contracts of financial entities",
+        "opened": "2026-12-25"
+      },
+      {
+        "title": "AI Act, Art. 50 (unofficial copy)",
+        "url": "https://artificialintelligenceact.eu/article/50/",
+        "note": "Notices to people who use AI",
+        "opened": "2026-12-25"
+      }
+    ]
+  },
+  {
+    "topic": "Official guidance",
+    "sources": [
+      {
+        "title": "Your Europe: late payment",
+        "url": "https://europa.eu/youreurope/business/finance-funding/making-receiving-payments/late-payment/index_en.htm",
+        "note": "Summary of the rules for businesses",
+        "opened": "2026-12-25"
+      },
+      {
+        "title": "Your Europe: cross-border VAT",
+        "url": "https://europa.eu/youreurope/business/taxation/vat/cross-border-vat/index_en.htm",
+        "note": "Services to businesses abroad",
+        "opened": "2026-12-25"
+      },
+      {
+        "title": "Your Europe: check a VAT number",
+        "url": "https://europa.eu/youreurope/business/taxation/vat/check-vat-number-vies/index_en.htm",
+        "note": "VIES",
+        "opened": "2026-12-25"
+      },
+      {
+        "title": "European e-Justice portal: find a company",
+        "url": "https://e-justice.europa.eu/topics/registers-business-insolvency-land/business-registers-search-company-eu_en",
+        "note": "Registers of all EU countries",
+        "opened": "2026-12-25"
+      },
+      {
+        "title": "Hague Conference: status of the 2005 Convention",
+        "url": "https://www.hcch.net/en/instruments/conventions/status-table/?cid=98",
+        "note": "Choice of court",
+        "opened": "2026-12-25"
+      },
+      {
+        "title": "Hague Conference: status of the 2019 Convention",
+        "url": "https://www.hcch.net/en/instruments/conventions/status-table/?cid=137",
+        "note": "Recognition of judgments, EU and UK dates",
+        "opened": "2026-12-25"
+      }
+    ]
+  },
+  {
+    "topic": "Poland",
+    "sources": [
+      {
+        "title": "Civil Code, consolidated text (Dz.U. 2026 item 795)",
+        "url": "https://api.sejm.gov.pl/eli/acts/DU/2026/795/text.pdf",
+        "note": "Arts 73 to 78[1], 98, 99, 119, 384 to 385[5], 473, 483, 484 Also Arts 361, 392, 395, 519, 522, 558, 638, 644, 746, 750.",
+        "opened": "2026-12-25"
+      },
+      {
+        "title": "Act on excessive delays in commercial transactions (Dz.U. 2023 item 1790)",
+        "url": "https://api.sejm.gov.pl/eli/acts/DU/2023/1790/text.html",
+        "note": "Arts 5 to 10",
+        "opened": "2026-12-25"
+      },
+      {
+        "title": "Copyright Act (Dz.U. 2025 item 24)",
+        "url": "https://api.sejm.gov.pl/eli/acts/DU/2025/24/text.pdf",
+        "note": "Arts 41, 53, 67 Also Arts 45, 46, 50, 52, 66, 68, 74 to 76.",
+        "opened": "2026-12-25"
+      },
+      {
+        "title": "Commercial Companies Code (Dz.U. 2024 item 18)",
+        "url": "https://api.sejm.gov.pl/eli/acts/DU/2024/18/text.pdf",
+        "note": "Arts 205 and 230",
+        "opened": "2026-12-25"
+      },
+      {
+        "title": "Code of Civil Procedure (Dz.U. 2026 item 468)",
+        "url": "https://api.sejm.gov.pl/eli/acts/DU/2026/468/text.pdf",
+        "note": "Arts 30, 34, 46 (choice of court in writing), 76, 84.",
+        "opened": "2026-12-25"
+      },
+      {
+        "title": "Act on combating unfair competition (Dz.U. 2026 item 85)",
+        "url": "https://api.sejm.gov.pl/eli/acts/DU/2026/85/text.pdf",
+        "note": "Art. 11, trade secrets.",
+        "opened": "2026-12-25"
+      },
+      {
+        "title": "Act on electronic services (Dz.U. 2024 item 1513)",
+        "url": "https://api.sejm.gov.pl/eli/acts/DU/2024/1513/text.pdf",
+        "note": "Art. 8, terms of an online service.",
+        "opened": "2026-12-25"
+      }
+    ]
+  },
+  {
+    "topic": "Germany",
+    "sources": [
+      {
+        "title": "BGB § 126",
+        "url": "https://www.gesetze-im-internet.de/bgb/__126.html",
+        "note": "written form",
+        "opened": "2026-12-25"
+      },
+      {
+        "title": "BGB § 126a",
+        "url": "https://www.gesetze-im-internet.de/bgb/__126a.html",
+        "note": "electronic form",
+        "opened": "2026-12-25"
+      },
+      {
+        "title": "BGB § 126b",
+        "url": "https://www.gesetze-im-internet.de/bgb/__126b.html",
+        "note": "text form",
+        "opened": "2026-12-25"
+      },
+      {
+        "title": "BGB § 127",
+        "url": "https://www.gesetze-im-internet.de/bgb/__127.html",
+        "note": "agreed form",
+        "opened": "2026-12-25"
+      },
+      {
+        "title": "BGB § 271a",
+        "url": "https://www.gesetze-im-internet.de/bgb/__271a.html",
+        "note": "payment and testing periods",
+        "opened": "2026-12-25"
+      },
+      {
+        "title": "BGB § 276",
+        "url": "https://www.gesetze-im-internet.de/bgb/__276.html",
+        "note": "intent cannot be excluded",
+        "opened": "2026-12-25"
+      },
+      {
+        "title": "BGB § 286",
+        "url": "https://www.gesetze-im-internet.de/bgb/__286.html",
+        "note": "default",
+        "opened": "2026-12-25"
+      },
+      {
+        "title": "BGB § 288",
+        "url": "https://www.gesetze-im-internet.de/bgb/__288.html",
+        "note": "interest and EUR 40",
+        "opened": "2026-12-25"
+      },
+      {
+        "title": "BGB § 305",
+        "url": "https://www.gesetze-im-internet.de/bgb/__305.html",
+        "note": "standard terms, negotiated terms",
+        "opened": "2026-12-25"
+      },
+      {
+        "title": "BGB § 305b",
+        "url": "https://www.gesetze-im-internet.de/bgb/__305b.html",
+        "note": "individual agreement first",
+        "opened": "2026-12-25"
+      },
+      {
+        "title": "BGB § 306",
+        "url": "https://www.gesetze-im-internet.de/bgb/__306.html",
+        "note": "effect of an invalid term",
+        "opened": "2026-12-25"
+      },
+      {
+        "title": "BGB § 307",
+        "url": "https://www.gesetze-im-internet.de/bgb/__307.html",
+        "note": "test of content",
+        "opened": "2026-12-25"
+      },
+      {
+        "title": "BGB § 309",
+        "url": "https://www.gesetze-im-internet.de/bgb/__309.html",
+        "note": "No 7, limits of liability",
+        "opened": "2026-12-25"
+      },
+      {
+        "title": "BGB § 310",
+        "url": "https://www.gesetze-im-internet.de/bgb/__310.html",
+        "note": "use between businesses",
+        "opened": "2026-12-25"
+      },
+      {
+        "title": "BGB § 536",
+        "url": "https://www.gesetze-im-internet.de/bgb/__536.html",
+        "note": "reduction of rent",
+        "opened": "2026-12-25"
+      },
+      {
+        "title": "BGB § 536a",
+        "url": "https://www.gesetze-im-internet.de/bgb/__536a.html",
+        "note": "liability for initial defects",
+        "opened": "2026-12-25"
+      },
+      {
+        "title": "BGB § 640",
+        "url": "https://www.gesetze-im-internet.de/bgb/__640.html",
+        "note": "acceptance",
+        "opened": "2026-12-25"
+      },
+      {
+        "title": "HGB § 348",
+        "url": "https://www.gesetze-im-internet.de/hgb/__348.html",
+        "note": "penalty promised by a merchant",
+        "opened": "2026-12-25"
+      },
+      {
+        "title": "GmbHG § 35",
+        "url": "https://www.gesetze-im-internet.de/gmbhg/__35.html",
+        "note": "who represents a GmbH",
+        "opened": "2026-12-25"
+      },
+      {
+        "title": "UrhG § 29",
+        "url": "https://www.gesetze-im-internet.de/urhg/__29.html",
+        "note": "copyright cannot be transferred",
+        "opened": "2026-12-25"
+      },
+      {
+        "title": "UrhG § 31",
+        "url": "https://www.gesetze-im-internet.de/urhg/__31.html",
+        "note": "rights of use",
+        "opened": "2026-12-25"
+      },
+      {
+        "title": "ZPO § 38",
+        "url": "https://www.gesetze-im-internet.de/zpo/__38.html",
+        "note": "agreement on the court",
+        "opened": "2026-12-25"
+      },
+      {
+        "title": "Federal Court of Justice, VIII ZR 141/06, 19 September 2007 (university copy)",
+        "url": "https://lorenz.userweb.mwn.de/urteile/viiizr141_06.htm",
+        "note": "§ 309 No 7 as an indication between businesses",
+        "opened": "2026-12-25"
+      },
+      {
+        "title": "Federal Court of Justice, XII ZR 120/04, 15 November 2006 (university copy)",
+        "url": "https://lorenz.userweb.mwn.de/urteile/xiizr120_04.htm",
+        "note": "online software as rental",
+        "opened": "2026-12-25"
+      },
+      {
+        "title": "Handelsregister",
+        "url": "https://www.handelsregister.de/rp_web/welcome.xhtml",
+        "note": "company register",
+        "opened": "2026-12-25"
+      }
+    ]
+  },
+  {
+    "topic": "France",
+    "sources": [
+      {
+        "title": "Civil Code, law of contract, English translation by the Ministry of Justice (2016 text)",
+        "url": "https://www.textes.justice.gouv.fr/art_pix/THE-LAW-OF-CONTRACT-2-5-16.pdf",
+        "note": "Arts 1170, 1171, 1174, 1231-3, 1231-5. Later changes must be checked",
+        "opened": "2026-12-25"
+      },
+      {
+        "title": "Entreprendre Service Public: payment periods between businesses",
+        "url": "https://entreprendre.service-public.gouv.fr/vosdroits/F23211",
+        "note": "30, 60 and 45 days, penalties, notices on the invoice",
+        "opened": "2026-12-25"
+      },
+      {
+        "title": "Court of Cassation, commercial chamber, 26 January 2022, No 20-16.782",
+        "url": "https://www.dalloz-actualite.fr/sites/dalloz-actualite.fr/files/resources/2022/01/20-16.782.pdf",
+        "note": "relation of Civil Code Art. 1171 to the Commercial Code",
+        "opened": "2026-12-25"
+      }
+    ]
+  },
+  {
+    "topic": "Netherlands",
+    "sources": [
+      {
+        "title": "Civil Code, Book 6",
+        "url": "https://repository.officiele-overheidspublicaties.nl/bwb/BWBR0005289/2026-12-09_0/xml/BWBR0005289_2026-12-09_0.xml",
+        "note": "Arts 94, 96, 119a, 217, 231 to 248",
+        "opened": "2026-12-25"
+      },
+      {
+        "title": "Civil Code, Book 3",
+        "url": "https://repository.officiele-overheidspublicaties.nl/bwb/BWBR0005291/2025-07-01_0/xml/BWBR0005291_2025-07-01_0.xml",
+        "note": "Arts 15a and 37",
+        "opened": "2026-12-25"
+      },
+      {
+        "title": "Civil Code, Book 2",
+        "url": "https://repository.officiele-overheidspublicaties.nl/bwb/BWBR0003045/2026-07-01_0/xml/BWBR0003045_2026-07-01_0.xml",
+        "note": "Art. 240, who represents a BV",
+        "opened": "2026-12-25"
+      },
+      {
+        "title": "Auteurswet",
+        "url": "https://repository.officiele-overheidspublicaties.nl/bwb/BWBR0001886/2026-01-01_0/xml/BWBR0001886_2026-01-01_0.xml",
+        "note": "Art. 2, deed for a transfer",
+        "opened": "2026-12-25"
+      },
+      {
+        "title": "KVK Business Register",
+        "url": "https://www.kvk.nl/en/search/",
+        "note": "company register",
+        "opened": "2026-12-25"
+      }
+    ]
+  },
+  {
+    "topic": "Estonia",
+    "sources": [
+      {
+        "title": "Law of Obligations Act (VÕS), English translation",
+        "url": "https://www.riigiteataja.ee/public-api/api/v1/en/akt/510092026001/blob-html",
+        "note": "§§ 35 to 44, 82[1], 106, 113, 159 to 162. In force until 26 November 2026: check the current text",
+        "opened": "2026-12-25"
+      },
+      {
+        "title": "General Part of the Civil Code Act, English translation",
+        "url": "https://www.riigiteataja.ee/public-api/api/v1/en/akt/503022023002/blob-html",
+        "note": "§§ 77 to 83. An older version: check the current text",
+        "opened": "2026-12-25"
+      },
+      {
+        "title": "e-Business Register",
+        "url": "https://ariregister.rik.ee/eng",
+        "note": "company register",
+        "opened": "2026-12-25"
+      }
+    ]
+  },
+  {
+    "topic": "United Kingdom",
+    "sources": [
+      {
+        "title": "Unfair Contract Terms Act 1977",
+        "url": "https://www.legislation.gov.uk/ukpga/1977/50",
+        "note": "ss. 2, 3, 11, 27, Schedule 2",
+        "opened": "2026-12-25"
+      },
+      {
+        "title": "Late Payment of Commercial Debts (Interest) Act 1998",
+        "url": "https://www.legislation.gov.uk/ukpga/1998/20",
+        "note": "ss. 4, 5A, 8, 9",
+        "opened": "2026-12-25"
+      },
+      {
+        "title": "GOV.UK: late commercial payments",
+        "url": "https://www.gov.uk/late-commercial-payments-interest-debt-recovery",
+        "note": "interest and fixed sums",
+        "opened": "2026-12-25"
+      },
+      {
+        "title": "GOV.UK: Commercial Payments Bill overview",
+        "url": "https://www.gov.uk/government/publications/commercial-payments-bill-factsheets/commercial-payments-bill-overview",
+        "note": "planned rules",
+        "opened": "2026-12-25"
+      },
+      {
+        "title": "Small Business Commissioner: progress of the Bill",
+        "url": "https://www.smallbusinesscommissioner.gov.uk/news/sbc-weekly-update/a-bill-progresses-at-pace-through-parliament/",
+        "note": "stage in Parliament in 2026",
+        "opened": "2026-12-25"
+      },
+      {
+        "title": "Electronic Communications Act 2000, s. 7",
+        "url": "https://www.legislation.gov.uk/ukpga/2000/7/section/7",
+        "note": "electronic signatures as evidence",
+        "opened": "2026-12-25"
+      },
+      {
+        "title": "Copyright, Designs and Patents Act 1988, s. 90",
+        "url": "https://www.legislation.gov.uk/ukpga/1988/48/section/90",
+        "note": "form of an assignment",
+        "opened": "2026-12-25"
+      },
+      {
+        "title": "Companies Act 2006, s. 43",
+        "url": "https://www.legislation.gov.uk/ukpga/2006/46/section/43",
+        "note": "company contracts",
+        "opened": "2026-12-25"
+      },
+      {
+        "title": "Law Commission: electronic execution of documents",
+        "url": "https://lawcom.gov.uk/document/electronic-execution-of-documents",
+        "note": "electronic signatures and deeds",
+        "opened": "2026-12-25"
+      },
+      {
+        "title": "GOV.UK: get information about a company",
+        "url": "https://www.gov.uk/get-information-about-a-company",
+        "note": "Companies House",
+        "opened": "2026-12-25"
+      }
+    ]
+  },
+  {
+    "topic": "Availability",
+    "sources": [
+      {
+        "title": "Site Reliability Engineering: availability table",
+        "url": "https://sre.google/sre-book/availability-table/",
+        "note": "percent and minutes",
+        "opened": "2026-12-25"
+      },
+      {
+        "title": "Site Reliability Engineering: embracing risk",
+        "url": "https://sre.google/sre-book/embracing-risk/",
+        "note": "why each further nine costs more",
+        "opened": "2026-12-25"
+      }
+    ]
+  }
+]

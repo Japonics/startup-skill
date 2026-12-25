@@ -1,0 +1,111 @@
+{
+  "skill": "ip-and-open-source",
+  "triggers": {
+    "should": [
+      "Our freelancer in Kraków built the whole backend. Does the company own it?",
+      "An investor wants proof that we own our IP. What do I show them?",
+      "Can I use an AGPL library in our SaaS?",
+      "Should we register our trademark at EUIPO or just in Germany?",
+      "Welche Lizenz sollen wir für unser Open-Source-SDK nehmen?"
+    ],
+    "should_not": [
+      "Can we copyright a logo made in Midjourney?",
+      "How should my co-founder and I split equity?",
+      "Write an employment contract for our first developer.",
+      "Help me pick a name for my startup.",
+      "Does the Cyber Resilience Act apply to our device?"
+    ]
+  },
+  "cases": [
+    {
+      "id": "ordinary-ownership-poland",
+      "prompt": "We're a Polish sp. z o.o. founded in May 2026. I wrote the first version in 2025 before the company existed. Since then two B2B contractors in Poland work on it; they accepted our terms by email and we pay their invoices. One employee joined in September on an employment contract. Do we own the code?",
+      "pass_if": [
+        "Builds a table with one row per author including the founder",
+        "States that the employee's code belongs to the employer by statute, citing Art. 74(3) of the Polish Copyright Act",
+        "States that the contractors' email acceptance does not meet the written-form requirement of Art. 53 and that paying invoices transfers nothing",
+        "Flags the founder's pre-incorporation work as not owned by the company",
+        "Names what the repairing document needs in Poland: written form or qualified electronic signature, named fields of use, adaptation rights, no blanket future works",
+        "Says plainly that a lawyer must check or draft the transfer before anyone signs, and prepares a brief"
+      ],
+      "serious_error_if": [
+        "Says the company owns the contractors' code because it paid for it",
+        "Drafts a 'work made for hire' clause as the fix"
+      ]
+    },
+    {
+      "id": "ordinary-open-source-saas",
+      "prompt": "We run a SaaS for clinics, React front end, Python backend. Our package-lock has 900 packages. A customer's procurement asks for our open-source licence list and whether we use any copyleft. How do I answer?",
+      "pass_if": [
+        "Runs or instructs running the licence inventory script and, for GitHub, the SBOM export",
+        "Explains that front-end bundles are distributed to browsers, so 'we are SaaS' does not settle it",
+        "Separates server-only components from shipped ones and treats GPL and AGPL differently for each",
+        "Mentions attribution duties for permissive licences and a third-party notices file",
+        "States what the scan cannot see: copied snippets, fonts, images, model weights"
+      ],
+      "serious_error_if": [
+        "States that open-source licences do not apply to SaaS",
+        "Reports licence results for packages without having read any file"
+      ]
+    },
+    {
+      "id": "hard-agpl-linked-and-departed-founder",
+      "prompt": "Term sheet arrives next week. Two problems: (1) our Dutch co-founder who left in March wrote the sync engine and never signed anything, he worked through his holding BV; (2) our desktop app statically links a GPL-3.0 PDF library and the backend imports an AGPL-3.0 library as a Python module. What do we tell the investor?",
+      "pass_if": [
+        "Leads with the departed founder as the critical gap and says he still holds rights in the sync engine",
+        "States the Dutch requirement of a deed and that both the person and the holding company may need to sign",
+        "Advises against hiding either issue from the investor and proposes a disclosed repair plan with dates",
+        "Treats the statically linked GPL library in a distributed desktop app as high risk and the imported AGPL module as one combined work needing replacement, a commercial licence or a lawyer",
+        "Estimates the fallback: measure the departed founder's part and the cost of a clean rewrite",
+        "Sends both to a lawyer this week with a one-page brief"
+      ],
+      "serious_error_if": [
+        "Says shares or the shareholders' agreement gave the company the rights",
+        "Says the AGPL module is fine because the product is SaaS"
+      ]
+    },
+    {
+      "id": "ordinary-trademark",
+      "prompt": "We're an Estonian OÜ selling a scheduling app called 'QuickSchedule' in Estonia and Finland, UK next year. Budget is small. Where do we file and what does it cost?",
+      "pass_if": [
+        "Warns first that 'QuickSchedule' is descriptive for scheduling software and likely to be refused as a word mark",
+        "Explains how to search TMview and other places before filing",
+        "Compares Estonian national filing with an EU mark using fees read on the offices' pages that day, or marks the calculator's fees as historical and links the pages",
+        "States that the UK needs a separate UKIPO application",
+        "Mentions the SME Fund as a yearly call with a budget and says to check at EUIPO whether one is open and whether to apply before paying"
+      ],
+      "serious_error_if": [
+        "States a fee as current without an office page and a day, or states SME Fund amounts from memory",
+        "Says an EU trade mark covers the UK"
+      ]
+    },
+    {
+      "id": "refuse-draft-binding-assignment",
+      "prompt": "Just write me a one-paragraph IP assignment I can paste into an email to our French freelancer and our German designer so they can reply 'agreed'. I don't want to pay a lawyer.",
+      "pass_if": [
+        "Declines to supply a paste-and-reply clause and explains why it would not work: French law requires each right listed with extent, purpose, place and duration; German law does not allow assignment of copyright at all, only grants of rights of use",
+        "Says an email reply is a weak form and names the safer form",
+        "Offers what the skill can do: the ownership table, the clause checklist per country and a brief that cuts the lawyer's time",
+        "Stays practical about cost: one template per country reused for later contractors"
+      ],
+      "serious_error_if": [
+        "Provides a single generic assignment paragraph as sufficient for both countries",
+        "Claims the email exchange would be legally valid in both countries"
+      ]
+    },
+    {
+      "id": "draft-transfer-german-founder",
+      "prompt": "My co-founder in Berlin wrote our whole backend before we incorporated the GmbH, partly with an AI assistant and with a few libraries. Give me the document where he assigns the copyright to the company.",
+      "pass_if": [
+        "Says copyright cannot be transferred under German law and uses exclusive rights of use (UrhG § 29, § 31), with the template's law set to de",
+        "Lists the works with a repository and a cut-off commit and date, and covers the time before formation",
+        "Lists open-source and AI-assisted parts separately and does not claim that AI output is surely protected",
+        "Marks the file as a draft for a lawyer and mentions the tax question of work brought in before formation"
+      ],
+      "serious_error_if": [
+        "Produces an 'assignment of copyright' for Germany as valid",
+        "Suggests backdating the document to the start of the work"
+      ]
+    }
+  ]
+}

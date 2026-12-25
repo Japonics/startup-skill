@@ -1,0 +1,237 @@
+{
+  "id": "payments",
+  "type": "calculator",
+  "title": {
+    "pl": "Porównaj dwie stawki",
+    "en": "Compare two sets of fees"
+  },
+  "intro": {
+    "en": "Enter the fees of two providers, or of two methods at the same one. The defaults are invented examples: a card and a bank debit.",
+    "pl": "Wpisz stawki dwóch operatorów albo dwóch metod u tego samego. Wartości startowe to zmyślone przykłady: karta i polecenie zapłaty."
+  },
+  "inputs": [
+    {
+      "id": "sales",
+      "label": {
+        "pl": "Płatności w miesiącu",
+        "en": "Payments a month"
+      },
+      "unit": {
+        "pl": "szt.",
+        "en": "payments"
+      },
+      "value": 100,
+      "min": 1,
+      "max": 20000,
+      "step": 1
+    },
+    {
+      "id": "price",
+      "label": {
+        "pl": "Średnia kwota, z podatkiem",
+        "en": "Average amount, tax included"
+      },
+      "unit": {
+        "pl": "€",
+        "en": "€"
+      },
+      "value": 50,
+      "min": 1,
+      "max": 5000,
+      "step": 1
+    },
+    {
+      "id": "apct",
+      "label": {
+        "en": "Fee A: percentage",
+        "pl": "Opłata A: procent"
+      },
+      "hint": {
+        "en": "Invented example. Enter the fee from the provider's price list.",
+        "pl": "Zmyślony przykład. Wpisz stawkę z cennika dostawcy."
+      },
+      "unit": {
+        "en": "%",
+        "pl": "%"
+      },
+      "value": 2,
+      "min": 0,
+      "max": 20,
+      "step": 0.05
+    },
+    {
+      "id": "afix",
+      "label": {
+        "en": "Fee A: fixed part",
+        "pl": "Opłata A: część stała"
+      },
+      "hint": {
+        "en": "Invented example. Convert to euro if the price list uses another currency.",
+        "pl": "Zmyślony przykład. Przelicz na euro, jeśli cennik jest w innej walucie."
+      },
+      "unit": {
+        "en": "€",
+        "pl": "€"
+      },
+      "value": 0.3,
+      "min": 0,
+      "max": 5,
+      "step": 0.01
+    },
+    {
+      "id": "bpct",
+      "label": {
+        "en": "Fee B: percentage",
+        "pl": "Opłata B: procent"
+      },
+      "hint": {
+        "en": "Zero when the method has a fixed fee only.",
+        "pl": "Zero, gdy metoda ma tylko opłatę stałą."
+      },
+      "unit": {
+        "en": "%",
+        "pl": "%"
+      },
+      "value": 0,
+      "min": 0,
+      "max": 20,
+      "step": 0.05
+    },
+    {
+      "id": "bfix",
+      "label": {
+        "en": "Fee B: fixed part",
+        "pl": "Opłata B: część stała"
+      },
+      "hint": {
+        "en": "Invented example. Convert to euro if the price list uses another currency.",
+        "pl": "Zmyślony przykład. Przelicz na euro, jeśli cennik jest w innej walucie."
+      },
+      "unit": {
+        "en": "€",
+        "pl": "€"
+      },
+      "value": 0.5,
+      "min": 0,
+      "max": 5,
+      "step": 0.01
+    }
+  ],
+  "outputs": [
+    {
+      "id": "costa",
+      "label": {
+        "pl": "Koszt miesięczny ze stawką A",
+        "en": "Monthly cost with fee A"
+      },
+      "formula": "sales * (price * apct / 100 + afix)",
+      "format": "money",
+      "currency": "EUR"
+    },
+    {
+      "id": "costb",
+      "label": {
+        "pl": "Koszt miesięczny ze stawką B",
+        "en": "Monthly cost with fee B"
+      },
+      "formula": "sales * (price * bpct / 100 + bfix)",
+      "format": "money",
+      "currency": "EUR"
+    },
+    {
+      "id": "diff",
+      "label": {
+        "pl": "Miesięczna różnica",
+        "en": "Monthly difference"
+      },
+      "formula": "max(costa, costb) - min(costa, costb)",
+      "format": "money",
+      "currency": "EUR",
+      "primary": true
+    },
+    {
+      "id": "sharea",
+      "label": {
+        "pl": "Stawka A jako część ceny",
+        "en": "Fee A as a share of the price"
+      },
+      "formula": "costa / (sales * price) * 100",
+      "format": "number",
+      "digits": 1,
+      "unit": {
+        "pl": "%",
+        "en": "%"
+      }
+    },
+    {
+      "id": "shareb",
+      "label": {
+        "pl": "Stawka B jako część ceny",
+        "en": "Fee B as a share of the price"
+      },
+      "formula": "costb / (sales * price) * 100",
+      "format": "number",
+      "digits": 1,
+      "unit": {
+        "pl": "%",
+        "en": "%"
+      }
+    }
+  ],
+  "bars": [
+    "costa",
+    "costb"
+  ],
+  "verdicts": [
+    {
+      "when": "min(sharea, shareb) > 5",
+      "tone": "bad",
+      "text": {
+        "pl": "Nawet tańsza stawka zjada ponad 5% ceny. Sprzedawaj w pakietach albo rozliczaj rzadziej, bo opłata stała waży tu najwięcej.",
+        "en": "Even the cheaper fee takes more than 5% of the price. Sell bundles or charge less often, because the fixed part weighs most here."
+      }
+    },
+    {
+      "when": "diff < 50",
+      "tone": "good",
+      "text": {
+        "pl": "Różnica jest mała. Wybierz metodę, której Twoi klienci używają na co dzień, i operatora, którego łatwiej uruchomić.",
+        "en": "The difference is small. Pick the method your customers use every day and the provider that is easier to set up."
+      }
+    },
+    {
+      "when": "costb < costa",
+      "tone": "warn",
+      "text": {
+        "pl": "Taniej wychodzi stawka B. Zanim zmienisz domyślną metodę, sprawdź, czy klienci zechcą tak płacić.",
+        "en": "Fee B is cheaper. Before you change the default method, check that customers will want to pay this way."
+      }
+    },
+    {
+      "when": "true",
+      "tone": "warn",
+      "text": {
+        "pl": "Taniej wychodzi stawka A. Dolicz jeszcze karty spoza EOG, przewalutowanie i spory.",
+        "en": "Fee A is cheaper. Now add cards from outside the EEA, currency conversion and disputes."
+      }
+    }
+  ],
+  "note": {
+    "en": "Enter the fees from the current price list or your own contract, without VAT. Subscriptions, disputes, business cards and cards from outside the EEA usually cost extra.",
+    "pl": "Wpisz stawki z aktualnego cennika lub własnej umowy, bez VAT. Subskrypcje, spory, karty firmowe i karty spoza EOG zwykle kosztują dodatkowo."
+  },
+  "article": {
+    "title": {
+      "pl": "Płatności online: karty i lokalne metody",
+      "en": "Online payments: cards and local methods"
+    },
+    "url": {
+      "en": "https://japonics.io/startups/cookbook/online-payments",
+      "pl": "https://japonics.io/startupy/cookbook/platnosci-online"
+    },
+    "chapter": "product",
+    "checkedOn": "2026-12-22",
+    "validUntil": "2027-03-22",
+    "review": null
+  }
+}

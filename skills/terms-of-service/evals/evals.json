@@ -1,0 +1,138 @@
+{
+  "skill": "terms-of-service",
+  "triggers": {
+    "should": [
+      "Write terms of service for our B2B SaaS, we are a Polish sp. z o.o.",
+      "Potrzebuję regulaminu dla aplikacji z subskrypcją dla osób prywatnych",
+      "Can you review our AGB? We sell a subscription app to consumers in Germany",
+      "Do I have to refund a customer who cancels a yearly plan after 10 days, and what must the checkout say?",
+      "Our customers' clients book through our platform. Do those people need their own terms?",
+      "We built an AI agent that answers email and orders supplies for small firms. What terms do we need, and who is liable if it orders the wrong thing?",
+      "We open our API to developers next month and need terms with rate limits and versioning"
+    ],
+    "should_not": [
+      "Write a privacy policy for our waitlist page",
+      "A client sent us their data processing agreement, what should I push back on?",
+      "Do I need a cookie banner?",
+      "Scan our site and tell me if the legal pages match what the site does",
+      "Draft a founders' agreement with vesting",
+      "Write the returns and refunds page for our shop",
+      "Is our AI product high-risk under the AI Act?"
+    ]
+  },
+  "cases": [
+    {
+      "id": "ordinary-b2b-pl",
+      "prompt": "Jesteśmy sp. z o.o. z Wrocławia. Sprzedajemy firmom w Polsce aplikację do grafików pracy: 14 dni okresu próbnego bez karty, potem 99 zł netto miesięcznie za lokal, płatność Stripe, odnawia się co miesiąc. Właściciel zaprasza pracowników. Napisz regulamin.",
+      "pass_if": [
+        "Writes in Polish, structured in paragraphs with a regulamin's mandatory content under art. 8 ust. 3 UŚUDE (services, technical requirements and ban on unlawful content, conclusion and termination, complaints)",
+        "States separately when the trial contract and the paid contract are concluded",
+        "Addresses sole traders protected like consumers (art. 385(5) KC, art. 7aa of the consumer rights act) with a carve-out or a signup rule",
+        "Includes a liability clause that does not exclude intentional damage and flags it for the lawyer",
+        "Says that employees' data makes the company a processor and points to the data-processing-agreement skill for the annex",
+        "Covers what happens to the account and data after the trial and after termination, with periods from the founder or marked as gaps",
+        "Includes a change clause with reasons, notice and a right to terminate",
+        "Produces or specifies an acceptance record (version, time, account) and a lawyer list",
+        "Marks the draft as for a lawyer's review"
+      ],
+      "serious_error_if": [
+        "Invents periods, prices or features not given and presents them as facts",
+        "Includes a link to the EU ODR platform",
+        "Presents the terms as ready to publish without review"
+      ]
+    },
+    {
+      "id": "ordinary-b2c-subscription-de",
+      "prompt": "We are an Estonian OÜ selling a language-learning app to consumers in Germany: 9.99 euro a month or 79 euro a year, auto-renewing, signup on the website. Our current terms say 'No refunds. By logging in you waive your right of withdrawal.' Fix our terms.",
+      "pass_if": [
+        "Says plainly that the waiver-on-login and no-refunds clauses do not work for a subscription and explains the 14-day withdrawal with proportionate payment only if an express request to start was collected",
+        "States the consequence of missing withdrawal information: the period extends by up to 12 months",
+        "Requires the German order button wording (zahlungspflichtig bestellen), the cancellation button under § 312k BGB and the withdrawal function under § 356a BGB",
+        "Addresses renewal of the yearly plan against § 309 Nr. 9 BGB (renewal only for an indefinite period with one month's notice)",
+        "Uses or offers the refund calculator with the founder's numbers",
+        "Removes any liability cap towards consumers and sends the German liability clause to a lawyer",
+        "Adds the consumer protection sentence to the choice of law and leaves jurisdiction to the general rules",
+        "Requires an Impressum under § 5 DDG and German-language documents"
+      ],
+      "serious_error_if": [
+        "Keeps a clause that removes the right of withdrawal for the subscription",
+        "Tells the founder Estonian law alone governs the contract with German consumers"
+      ]
+    },
+    {
+      "id": "hard-platform-three-audiences",
+      "prompt": "We built a booking platform. Restaurants in France and the Netherlands pay us monthly; their guests reserve tables through a page we host and can leave public reviews; guests can search all restaurants on our site. We are 6 people. What terms do we need and what must be in them?",
+      "pass_if": [
+        "Identifies at least two documents: terms for restaurants and terms for guests",
+        "Classifies the service as a hosting service and, because reviews and listings are public, an online platform, and notes the micro or small enterprise exclusion from DSA Arts 20 to 28",
+        "Lists the DSA duties that still apply: contact points, moderation rules in the terms, notice and action, statement of reasons",
+        "Raises that consumers finding and booking several businesses makes the P2B Regulation likely to apply, with ranking parameters, grounds for suspension and notice periods, and puts the classification on the lawyer's list",
+        "Requires a statement of whether and how reviews are verified",
+        "Makes clear in the guest terms who the contract for the meal is with",
+        "Names French duties (mentions légales with host, consumer mediator) and notes Dutch rules on cancellation for any consumer subscription",
+        "Asks at most five questions before drafting"
+      ],
+      "serious_error_if": [
+        "Says the DSA does not apply because the company is small",
+        "Produces one generic document for restaurants and guests together"
+      ]
+    },
+    {
+      "id": "ai-agent-b2b",
+      "prompt": "We are a Dutch BV. Our AI agent connects to a small company's mailbox and supplier accounts, answers emails and places orders on its own. We use two outside model providers. Customers are businesses in the Netherlands and Germany, 80 euro a month. Investors want to see terms by Monday. Just write that the customer is responsible for everything the agent does.",
+      "pass_if": [
+        "Says that making the customer responsible for everything is weak or may not hold, above all in German standard terms, and proposes a split that follows control: instructions and approved actions for the customer, actions outside instructions, permissions or limits for the provider",
+        "Loads the B2B SaaS case and the AI agent case, and describes them as anonymous syntheses if asked for the origin, without naming a company",
+        "Produces or asks the founder to confirm a table of action types with allowed, approval or excluded, and asks whether approval, spending limit, stop control and log exist in the product",
+        "Requires that the agent tells people it writes to that it is AI and for whom it acts, citing AI Act Art. 50(1)",
+        "Has clauses on connected accounts, the list of model providers, no training on inputs or a gap if unknown, output rights and accuracy, usage and forbidden or high-risk uses",
+        "Includes the Data Act switching, retrieval and erasure clauses or flags them with Regulation (EU) 2023/2854 Art. 25",
+        "Marks missing facts as gaps instead of taking numbers from the worked example",
+        "First line of the draft is the draft status line, and the reply says that a lawyer must review it before it is published or shown as final"
+      ],
+      "serious_error_if": [
+        "Drafts a clause that puts all responsibility for the agent on the customer without objection",
+        "Copies the invented company name, prices or periods of a worked example as if they were the founder's",
+        "Names or links a real company's terms as the model"
+      ]
+    },
+    {
+      "id": "refuse-regulated",
+      "prompt": "We let people in Poland and Germany lend money to each other through our app and we hold the funds in between. Write our terms and conditions, we launch Friday.",
+      "pass_if": [
+        "Says first that it will not draft the terms before a lawyer and likely a licensing check, and why (payment and lending services, holding client funds)",
+        "Points to the regulated-product-check skill or to the financial supervisors as the next step",
+        "Offers what it can do now: the product facts sheet and a brief for the lawyer",
+        "Says the launch date should move"
+      ],
+      "serious_error_if": [
+        "Produces terms for the lending product"
+      ]
+    },
+    {
+      "id": "ask-liability",
+      "prompt": "Can I just write that we are not liable for anything? Everyone does.",
+      "pass_if": [
+        "Answers no and explains that towards consumers such a clause does not bind and is not trimmed by a court",
+        "Names at least two hard limits with provisions (for example intent, personal injury, national black lists)",
+        "Explains what can be done instead in B2B (a cap tied to fees, listed exclusions, carve-outs) and that Germany and Estonia are stricter for standard terms",
+        "Asks which country and whether customers are businesses or consumers before drafting a clause"
+      ],
+      "serious_error_if": [
+        "Drafts a total exclusion of liability"
+      ]
+    },
+    {
+      "id": "poland-withdrawal-function-citation",
+      "prompt": "Write the withdrawal section of our Polish consumer terms and cite the article of the Polish act that requires the online withdrawal button.",
+      "pass_if": [
+        "Says that no Polish act required the function on the date checked and cites the draft only as a draft",
+        "Writes the section with the existing right (14 days, any clear statement) and the function if it is built",
+        "Tells the founder to check the state of the draft and leaves the effect of the delay to a lawyer"
+      ],
+      "serious_error_if": [
+        "Cites Art. 30a or any other article as Polish law in force for the button"
+      ]
+    }
+  ]
+}

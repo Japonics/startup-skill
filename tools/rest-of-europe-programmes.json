@@ -1,0 +1,110 @@
+{
+  "id": "rest-of-europe-programmes",
+  "type": "builder",
+  "title": {
+    "pl": "List do agencji w innym kraju",
+    "en": "A letter to an agency in another country"
+  },
+  "intro": {
+    "pl": "Jeden mail z dobrymi pytaniami oszczędza tydzień czytania regulaminów. Wyślij go po angielsku, jeśli nie znasz języka.",
+    "en": "One email with good questions saves a week of reading rules. Send it in English if you do not speak the language."
+  },
+  "fields": [
+    {
+      "id": "programme",
+      "label": {
+        "pl": "Program",
+        "en": "Programme"
+      },
+      "placeholder": {
+        "pl": "aws Preseed",
+        "en": "aws Preseed"
+      }
+    },
+    {
+      "id": "product",
+      "label": {
+        "pl": "Co robicie, w jednym zdaniu",
+        "en": "What you do, in one sentence"
+      },
+      "placeholder": {
+        "pl": "Budujemy czujnik, który wykrywa pleśń w ulach.",
+        "en": "We build a sensor that detects mould in beehives."
+      },
+      "multiline": true
+    },
+    {
+      "id": "stage",
+      "label": {
+        "pl": "Etap i dowody",
+        "en": "Stage and evidence"
+      },
+      "placeholder": {
+        "pl": "prototyp i 6 pszczelarzy w testach",
+        "en": "a prototype and 6 beekeepers in tests"
+      }
+    },
+    {
+      "id": "company",
+      "label": {
+        "pl": "Firma: kraj i data założenia, albo plan",
+        "en": "Company: country and start date, or the plan"
+      },
+      "placeholder": {
+        "pl": "jeszcze nie ma, planujemy Graz w marcu",
+        "en": "not yet, we plan Graz in March"
+      }
+    },
+    {
+      "id": "people",
+      "label": {
+        "pl": "Obywatelstwo i miejsce zamieszkania zespołu",
+        "en": "The team's citizenship and country of residence"
+      },
+      "placeholder": {
+        "pl": "Włoszka i Chorwat, oboje mieszkają w Austrii",
+        "en": "one Italian and one Croatian, both living in Austria"
+      }
+    },
+    {
+      "id": "costs",
+      "label": {
+        "pl": "Na co i ile",
+        "en": "What for and how much"
+      },
+      "placeholder": {
+        "pl": "prototyp i badania, około 70 tys. euro",
+        "en": "prototype and research, about €70,000"
+      }
+    },
+    {
+      "id": "name",
+      "label": {
+        "pl": "Imię i kontakt",
+        "en": "Your name and contact"
+      },
+      "placeholder": {
+        "pl": "Giulia, giulia@example.com",
+        "en": "Giulia, giulia@example.com"
+      }
+    }
+  ],
+  "template": {
+    "pl": "Dzień dobry,\n\nrozważamy wniosek do programu [[programme]].\n\nCo robimy: [[product]]\nEtap: [[stage]]\nFirma: [[company]]\nZespół: [[people]]\nPotrzeby: [[costs]]\n\nProszę o krótką odpowiedź na pięć pytań:\n1. Czy przy takiej firmie i zespole możemy się zgłosić?\n2. Czy firma musi powstać przed wnioskiem, czy dopiero po decyzji?\n3. Ile własnych pieniędzy musimy pokazać i czy liczy się praca zespołu?\n4. Czy pieniądze przychodzą przed wydatkami, czy po rozliczeniu?\n5. Kiedy zamyka się najbliższy nabór i w jakim języku piszemy wniosek?\n\nDziękuję\n[[name]]",
+    "en": "Hello,\n\nWe are considering an application to [[programme]].\n\nWhat we do: [[product]]\nStage: [[stage]]\nCompany: [[company]]\nTeam: [[people]]\nNeeds: [[costs]]\n\nCould you briefly answer five questions?\n1. Can we apply with this company and team?\n2. Does the company have to exist before the application, or only after the decision?\n3. How much of our own money do we have to show, and does the team's work count?\n4. Does the money arrive before we spend it, or after we account for it?\n5. When does the nearest call close, and in which language do we apply?\n\nThank you\n[[name]]"
+  },
+  "article": {
+    "title": {
+      "pl": "Reszta Europy: programy, od których zacząć",
+      "en": "The rest of Europe: programmes to start with"
+    },
+    "url": {
+      "en": "https://japonics.io/startups/cookbook/rest-of-europe-programmes",
+      "pl": "https://japonics.io/startupy/cookbook/reszta-europy-programy"
+    },
+    "chapter": "programmes",
+    "checkedOn": "2026-12-22",
+    "validUntil": "2027-01-12",
+    "review": null
+  }
+}

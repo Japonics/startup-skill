@@ -1,0 +1,136 @@
+{
+  "id": "first-30-days-of-a-company",
+  "type": "checklist",
+  "title": {
+    "pl": "Kalendarz pierwszego miesiąca",
+    "en": "First-month calendar"
+  },
+  "intro": {
+    "pl": "Dla spółki z ograniczoną odpowiedzialnością. Zapisz datę podpisania umowy i datę wpisu do rejestru, bo od nich biegną terminy.",
+    "en": "For a limited company. Write down the date the articles were signed and the date of the register entry: deadlines run from them."
+  },
+  "groups": [
+    {
+      "title": {
+        "pl": "Pierwszy tydzień",
+        "en": "The first week"
+      },
+      "items": [
+        {
+          "text": {
+            "pl": "Numer spółki i aktualny wyciąg z rejestru pobrane i zapisane w jednym miejscu",
+            "en": "Company number and a current register extract downloaded and kept in one place"
+          }
+        },
+        {
+          "text": {
+            "pl": "Rachunek firmowy otwarty, z dostępem dla drugiej osoby",
+            "en": "Business account opened, with access for a second person"
+          },
+          "hint": {
+            "pl": "Bank poprosi o wyciąg z rejestru, dokumenty wspólników i opis działalności. Zacznij wcześnie, bo weryfikacja bywa długa.",
+            "en": "The bank will ask for a register extract, shareholders' IDs and a description of the business. Start early, checks can take a while."
+          }
+        },
+        {
+          "text": {
+            "pl": "Księgowa wybrana, umowa podpisana, dzień przekazywania dokumentów ustalony",
+            "en": "Accountant chosen, contract signed, the monthly day for documents agreed"
+          }
+        },
+        {
+          "text": {
+            "pl": "Beneficjenci rzeczywiści zgłoszeni albo potwierdzenie, że zrobił to notariusz lub rejestr",
+            "en": "Beneficial owners reported, or confirmation that the notary or register did it"
+          },
+          "hint": {
+            "pl": "To osoby, które faktycznie kontrolują spółkę. Zwykle wspólnicy z pakietem powyżej 25%.",
+            "en": "The people who really control the company. Usually shareholders with more than 25%."
+          }
+        }
+      ]
+    },
+    {
+      "title": {
+        "pl": "Przed pierwszą fakturą",
+        "en": "Before the first invoice"
+      },
+      "items": [
+        {
+          "text": {
+            "pl": "Numer podatkowy nadany i zgłoszenie do urzędu skarbowego złożone",
+            "en": "Tax number issued and the tax office registration filed"
+          }
+        },
+        {
+          "text": {
+            "pl": "Decyzja o VAT podjęta z księgową, także dla sprzedaży za granicę",
+            "en": "VAT decision made with the accountant, including sales abroad"
+          },
+          "hint": {
+            "pl": "Rejestracja bywa potrzebna przed przekroczeniem krajowego progu, zwłaszcza przy sprzedaży za granicę i usługach cyfrowych.",
+            "en": "You may need to register before you reach the national threshold, especially for cross-border sales and digital services."
+          }
+        },
+        {
+          "text": {
+            "pl": "Wzór faktury z danymi spółki gotowy, a zasady e-fakturowania w kraju sprawdzone",
+            "en": "Invoice template with company details ready, and the country's e-invoicing rules checked"
+          }
+        },
+        {
+          "text": {
+            "pl": "Pensja lub inna wypłata dla osoby w zarządzie ustalona, razem ze składkami",
+            "en": "Pay for the director settled, together with social contributions"
+          }
+        }
+      ]
+    },
+    {
+      "title": {
+        "pl": "Do końca miesiąca",
+        "en": "By the end of the month"
+      },
+      "items": [
+        {
+          "text": {
+            "pl": "Prawa do kodu, nazwy i projektów przeniesione na spółkę na piśmie",
+            "en": "Rights to code, name and designs transferred to the company in writing"
+          }
+        },
+        {
+          "text": {
+            "pl": "Domena, serwer, poczta i konta w sklepach z aplikacjami przepisane na spółkę",
+            "en": "Domain, server, email and app store accounts moved to the company"
+          }
+        },
+        {
+          "text": {
+            "pl": "Lista wspólników i cap table założone",
+            "en": "List of shareholders and cap table opened"
+          }
+        },
+        {
+          "text": {
+            "pl": "Terminy roczne w kalendarzu: sprawozdanie, zeznanie, potwierdzenie danych w rejestrze",
+            "en": "Yearly deadlines in the calendar: accounts, tax return, confirming register data"
+          }
+        }
+      ]
+    }
+  ],
+  "article": {
+    "title": {
+      "pl": "Pierwsze 30 dni spółki",
+      "en": "The first 30 days of a company"
+    },
+    "url": {
+      "en": "https://japonics.io/startups/cookbook/first-30-days-of-a-company",
+      "pl": "https://japonics.io/startupy/cookbook/pierwsze-30-dni-spolki"
+    },
+    "chapter": "company",
+    "checkedOn": "2026-12-22",
+    "validUntil": "2027-06-20",
+    "review": "tax"
+  }
+}

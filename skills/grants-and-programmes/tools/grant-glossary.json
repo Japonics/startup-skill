@@ -1,0 +1,173 @@
+{
+  "id": "grant-glossary",
+  "type": "calculator",
+  "title": {
+    "en": "How much de minimis limit you have left",
+    "pl": "Ile zostało Ci limitu de minimis"
+  },
+  "intro": {
+    "en": "Add up aid counted together with linked companies. Take the ceiling and the period from the regulation in force or from the call.",
+    "pl": "Zsumuj pomoc razem z firmami powiązanymi. Limit i okres weź z obowiązującego rozporządzenia lub z dokumentów naboru."
+  },
+  "inputs": [
+    {
+      "id": "own",
+      "label": {
+        "en": "Aid your company has received",
+        "pl": "Pomoc, którą dostała Twoja firma"
+      },
+      "hint": {
+        "en": "The euro amounts are in aid decisions or certificates",
+        "pl": "Kwoty w euro są w decyzjach lub zaświadczeniach"
+      },
+      "unit": {
+        "en": "EUR",
+        "pl": "EUR"
+      },
+      "value": 40000,
+      "min": 0,
+      "max": 5000000,
+      "step": 1000
+    },
+    {
+      "id": "linked",
+      "label": {
+        "en": "Aid received by linked companies",
+        "pl": "Pomoc dla firm powiązanych"
+      },
+      "hint": {
+        "en": "For example your other company in the same country",
+        "pl": "Na przykład Twoja druga firma w tym samym kraju"
+      },
+      "unit": {
+        "en": "EUR",
+        "pl": "EUR"
+      },
+      "value": 0,
+      "min": 0,
+      "max": 5000000,
+      "step": 1000
+    },
+    {
+      "id": "plan",
+      "label": {
+        "en": "Aid you want to apply for",
+        "pl": "Pomoc, o którą chcesz wystąpić"
+      },
+      "unit": {
+        "en": "EUR",
+        "pl": "EUR"
+      },
+      "value": 75000,
+      "min": 0,
+      "max": 5000000,
+      "step": 1000
+    },
+    {
+      "id": "limit",
+      "label": {
+        "en": "Current ceiling for one company",
+        "pl": "Aktualny limit dla jednej firmy"
+      },
+      "hint": {
+        "en": "Invented example. Enter the current figure from the official page.",
+        "pl": "Zmyślony przykład. Wpisz aktualną wartość z oficjalnej strony."
+      },
+      "unit": {
+        "en": "EUR",
+        "pl": "EUR"
+      },
+      "value": 150000,
+      "min": 0,
+      "max": 5000000,
+      "step": 1000
+    }
+  ],
+  "outputs": [
+    {
+      "id": "used",
+      "label": {
+        "en": "Used",
+        "pl": "Wykorzystane"
+      },
+      "formula": "own + linked",
+      "format": "money",
+      "currency": "EUR"
+    },
+    {
+      "id": "room",
+      "label": {
+        "en": "Left before the application",
+        "pl": "Zostaje przed wnioskiem"
+      },
+      "formula": "max(0, limit - used)",
+      "format": "money",
+      "currency": "EUR",
+      "primary": true
+    },
+    {
+      "id": "after",
+      "label": {
+        "en": "Left once it is granted",
+        "pl": "Zostaje po przyznaniu"
+      },
+      "formula": "max(0, room - plan)",
+      "format": "money",
+      "currency": "EUR"
+    },
+    {
+      "id": "over",
+      "label": {
+        "en": "Over the limit",
+        "pl": "Ponad limit"
+      },
+      "formula": "max(0, used + plan - limit)",
+      "format": "money",
+      "currency": "EUR"
+    }
+  ],
+  "verdicts": [
+    {
+      "when": "over > 0",
+      "tone": "bad",
+      "text": {
+        "en": "This aid does not fit within the limit you entered. Ask the organiser about a smaller amount, or wait until the oldest aid falls out of the period.",
+        "pl": "Ta pomoc nie mieści się w podanym limicie. Zapytaj organizatora o mniejszą kwotę albo poczekaj, aż najstarsza pomoc wypadnie z okresu."
+      }
+    },
+    {
+      "when": "after < limit * 0.15",
+      "tone": "warn",
+      "text": {
+        "en": "It fits, but there will be little room for later training and services.",
+        "pl": "Mieści się, ale zostanie mało miejsca na późniejsze szkolenia i usługi."
+      }
+    },
+    {
+      "when": "true",
+      "tone": "good",
+      "text": {
+        "en": "You have room. Keep every aid certificate, because the next application will ask for it.",
+        "pl": "Masz miejsce. Zachowaj każde zaświadczenie o pomocy, bo następny wniosek o nie zapyta."
+      }
+    }
+  ],
+  "note": {
+    "en": "The EU ceiling covers aid from one member state over a rolling period of years. The United Kingdom has its own rules and its own limit in pounds.",
+    "pl": "Unijny limit obejmuje pomoc z jednego państwa w kroczącym okresie kilku lat. Wielka Brytania ma własne zasady i limit w funtach."
+  },
+  "article": {
+    "title": {
+      "pl": "Słowniczek: TRL, de minimis, MŚP",
+      "en": "Glossary: TRL, de minimis, SME"
+    },
+    "url": {
+      "en": "https://japonics.io/startups/cookbook/grant-glossary",
+      "pl": "https://japonics.io/startupy/cookbook/slowniczek-dotacji"
+    },
+    "chapter": "programmes",
+    "checkedOn": "2026-12-22",
+    "validUntil": "2027-06-20",
+    "review": null
+  }
+}

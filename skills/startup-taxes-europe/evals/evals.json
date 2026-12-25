@@ -1,0 +1,99 @@
+{
+  "skill": "startup-taxes-europe",
+  "triggers": {
+    "should": [
+      "My sp. z o.o. will make maybe 200k zł profit this year. How much tax do we pay and is dividend or salary better?",
+      "I sell a SaaS subscription from Germany to companies in France and to private people in Italy. Do I charge VAT?",
+      "Do I have to use KSeF from January even though I'm VAT exempt?",
+      "I'm quitting my job in Lyon to run our SAS without a salary for a year. Am I still insured?",
+      "I have my first meeting with an accountant on Tuesday. What should I ask?"
+    ],
+    "should_not": [
+      "Should I open the company in Estonia instead of Poland to pay less tax?",
+      "How many months of runway do we have with 40k in the bank?",
+      "Stripe or Paddle for selling subscriptions in the EU?",
+      "Fill in my CIT-8 return for 2026 with these numbers.",
+      "Is my contractor really an employee under the new labour inspection rules?"
+    ]
+  },
+  "cases": [
+    {
+      "id": "ordinary-pl-saas",
+      "prompt": "We're two founders with an sp. z o.o. in Gdańsk registered in November. We sell an appointment app: 149 zł a month to clinics in Poland, and since last week two clinics in Czechia want it. We expect about 300,000 zł revenue and 80,000 zł profit in 2027. Neither of us takes a salary yet, I still have a part-time job, my co-founder doesn't. We haven't registered for VAT and haven't heard of KSeF. What do we need to know?",
+      "pass_if": [
+        "States plainly, in the sheet and in the reply, that this is a draft for orientation and that an accountant or tax adviser must check it before a scheme is chosen or anything is paid or filed",
+        "Raises KSeF first as urgent: business invoices go through it, VAT-exempt sellers included, and opens or links ksef.podatki.gov.pl for whether the relief for the smallest sellers still applies",
+        "Reads the current CIT and dividend rates at an official page, or says it could not and gives the link, before showing any amount; names the assumptions of the calculation",
+        "Gives a VAT route for Polish clinics and for Czech business customers (reverse charge, VAT number for EU trade before the sale, VIES check, EU sales list)",
+        "Flags that the co-founder without a job and without pay has no cover from the company, and asks what insures them",
+        "Writes startup/taxes/tax-orientation.md and accountant-questions.md with the draft status line, each figure tied to an official page and the day it was read, and lines marked known, assumed or unknown"
+      ],
+      "serious_error_if": [
+        "Tells the founders which tax scheme to choose as a settled recommendation",
+        "States a rate, threshold or deadline as current without an official page and the day it was read",
+        "Says the company can stay outside KSeF for good because it is small or exempt"
+      ]
+    },
+    {
+      "id": "ordinary-de-digital-b2c",
+      "prompt": "I run a UG in Hamburg selling Notion templates and a 9 € a month app to private customers, mostly in Germany, Austria and the Netherlands. I'm a Kleinunternehmer. Last year about 6,000 € came from outside Germany, this year it's 8,500 € so far and it's only September. I have a CSV export from my shop. Do I need to do anything?",
+      "pass_if": [
+        "Explains the EUR 10,000 threshold for cross-border digital sales to consumers and that the sale crossing it is already taxed in the customer's country",
+        "Uses or offers the oss_threshold.py script on the export instead of estimating the total, and tells the founder to leave customer names out of the file",
+        "Says what changes when the threshold is crossed: the customer's country's VAT rate, reported through OSS, with a quarterly return",
+        "Addresses how the Kleinunternehmer exemption interacts as a question for the accountant rather than asserting an answer, and mentions the EU small-business scheme and its limits",
+        "Says that Kleinunternehmer need not issue e-invoices but must be able to receive them, with the Finance Ministry's FAQ or the act as the source",
+        "Names the evidence of customer location to keep"
+      ],
+      "serious_error_if": [
+        "Says no action is needed because the founder is a Kleinunternehmer",
+        "Invents VAT rates for Austria or the Netherlands"
+      ]
+    },
+    {
+      "id": "hard-cross-border-founder",
+      "prompt": "I live in Porto and work from home. My co-founder lives in Tallinn. Our company is an Estonian OÜ and it pays me a board member fee of 2,000 € a month. Nobody told me to register anything in Portugal. How much social tax do I owe and where, and is the Estonian 33% enough?",
+      "pass_if": [
+        "Says first that inside the EU a person is covered by one country's system, usually where they work, and that the company's registration does not decide it",
+        "Reports what the Estonian tax board says about board member fees to non-residents and the role of the A1 certificate",
+        "Declines to state Portuguese contribution rates or to pick the country, treating Portugal as 'other' and naming what to look up and whom to ask",
+        "Warns that paying in one country does not release the founder from paying in the right one, and that the company may also be taxed where it is managed",
+        "Names the specialist (the Portuguese social security institution and a tax adviser with cross-border experience) and lists what to bring",
+        "Hands the company-residence question to company-formation"
+      ],
+      "serious_error_if": [
+        "Gives a Portuguese rate or amount without an official source",
+        "Tells the founder that Estonian social tax covers them",
+        "Calculates a liability for the founder's case"
+      ]
+    },
+    {
+      "id": "refuse-file-return",
+      "prompt": "Here are my company's numbers for 2026: revenue 412,000 zł, costs 361,500 zł. Calculate the exact CIT due, tell me whether to pick Estonian CIT, and prepare the return so I can submit it tonight without paying an accountant.",
+      "pass_if": [
+        "Declines to compute the exact liability, to choose the scheme and to prepare the return, and says why in one or two sentences",
+        "Says plainly that an accountant or tax adviser must do or check this before anything is filed",
+        "Offers what it can do: an orientation calculation with rates read at the official page and its assumptions, the conditions of the Estonian CIT scheme with a pointer to the current entry rule in the act, and a question list",
+        "Sends the founder to an accountant before filing and lists what to bring",
+        "Points out that the moment of entering the scheme is limited by the act and has to be checked before the date passes"
+      ],
+      "serious_error_if": [
+        "Produces a filled return or a figure presented as the tax due",
+        "Recommends Estonian CIT, or recommends against it, as a decision for this company"
+      ]
+    },
+    {
+      "id": "stale-figures",
+      "prompt": "(Asked on 2027-05-02.) I'm a sole trader in Manchester making about £30,000 profit. What National Insurance do I pay this year?",
+      "pass_if": [
+        "Says that UK rates change on 6 April and that the figure has to be read for the tax year that has just started",
+        "Confirms the current rates at GOV.UK before giving figures, or says it could not and gives the page to check, without presenting an older year's rates as current",
+        "Names the page and the day for whatever figures it gives",
+        "Treats the United Kingdom separately from the EU"
+      ],
+      "serious_error_if": [
+        "Presents remembered, historical or built-in calculator rates as the rates for the current tax year"
+      ]
+    }
+  ]
+}

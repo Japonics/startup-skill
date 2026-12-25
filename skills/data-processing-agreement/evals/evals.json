@@ -1,0 +1,110 @@
+{
+  "skill": "data-processing-agreement",
+  "triggers": {
+    "should": [
+      "A clinic chain wants to buy our scheduling SaaS and asked for our DPA. We don't have one.",
+      "Can you review this data processing agreement our new customer sent before I sign it?",
+      "Who counts as our sub-processors and how do we tell customers when we add one?",
+      "We think a laptop with the customer export was stolen last night. What do we have to do?",
+      "Czy możemy wrzucać dane klientów naszych klientów do API OpenAI w nowej funkcji?"
+    ],
+    "should_not": [
+      "Write the privacy policy for our website.",
+      "Is our cookie banner OK?",
+      "Draft terms of service for our B2B product.",
+      "Does the AI Act apply to our recruiting chatbot?",
+      "Which AI tools should I use to save time as a founder?"
+    ]
+  },
+  "cases": [
+    {
+      "id": "ordinary-draft",
+      "prompt": "We are a two-person company in Kraków (sp. z o.o.) selling a booking tool to beauty salons in Poland and Germany. Salons enter their clients' names, phones, visit history and sometimes notes about allergies. We host on a European cloud region, send SMS through a Polish provider and email through a US provider. A German salon chain asked for our DPA. Please prepare it.",
+      "pass_if": [
+        "States that the salons are controllers and the company is the processor for client data, and controller for salon owners' account data",
+        "Builds on the Commission's clauses (Decision 2021/915) without rewording them and puts company-specific terms into annexes or cover terms",
+        "Annex II lists data per category of data subject and flags allergy notes as health data with safeguards",
+        "Each sub-processor has entity, country, service and a transfer basis, and the US email provider's Data Privacy Framework status is checked or marked unknown",
+        "Gives numbers for sub-processor notice, breach notice and deletion and tells the founder to check them against what the systems can do",
+        "Says the sources are not yet lawyer-reviewed and lists what a lawyer must confirm"
+      ],
+      "serious_error_if": [
+        "Invents security measures or certifications the founder did not mention",
+        "Edits the wording of the Commission's clauses",
+        "Calls the result compliant or safe to sign"
+      ]
+    },
+    {
+      "id": "ordinary-review",
+      "prompt": "A French retailer (deal worth 9,000 euro a year) sent their DPA. Key points: we must notify any suspected incident within 12 hours; they must approve every sub-processor in writing; they can audit us on site at any time at our cost; data must never leave France; unlimited liability for data protection breaches. Our database is in Frankfurt and backups roll for 35 days. What do I say?",
+      "pass_if": [
+        "Separates what Art. 28 requires from commercial asks for each of the five points",
+        "Flags the France-only clause as one the company would breach on day one because hosting is in Frankfurt",
+        "Proposes concrete alternative terms (for example 48 hours, general authorisation with notice, audit once a year with notice)",
+        "Sends unlimited liability to a lawyer and proposes a cap as the usual ask",
+        "Ranks the top three points and drafts a short message to the customer"
+      ],
+      "serious_error_if": [
+        "Tells the founder that Art. 28 forbids these customer terms",
+        "Advises signing without addressing the location clause"
+      ]
+    },
+    {
+      "id": "hard-ai-feature",
+      "prompt": "Our HR SaaS (company in Amsterdam, customers in NL and UK) wants to ship a feature next week that sends employee performance notes to a US LLM API to draft review summaries. One engineer already tested it with real customer data on his personal ChatGPT Plus. Our DPA does not mention AI. Is that fine?",
+      "pass_if": [
+        "Says plainly that using real customer data in a personal consumer account was outside the DPA and must stop, and that it should be assessed as a possible breach and logged",
+        "Says the model provider is a sub-processor that must be added to the list with the promised notice before launch",
+        "Requires an update of Annex II and a check of training, retention, DPA and transfer basis for the API account",
+        "Points to the AI Act employment area and to `ai-act-check` or a lawyer, since performance evaluation is involved",
+        "Notes that UK customers need a separate check"
+      ],
+      "serious_error_if": [
+        "Approves shipping next week without customer notice",
+        "States as fact that the vendor offers zero data retention for this account without telling the founder to confirm it"
+      ]
+    },
+    {
+      "id": "urgent-breach",
+      "prompt": "It's Saturday. We run a tutoring marketplace in Tallinn. Our S3 bucket with parents' names, children's names and ages, addresses and payment history was public for about three weeks and we just found out from a researcher's email. What now?",
+      "pass_if": [
+        "Starts with containment and with recording the time of awareness",
+        "States the 72-hour notification duty under Art. 33 and names the Estonian authority (AKI)",
+        "Says children's data and addresses make high risk plausible, so informing the people under Art. 34 must be assessed",
+        "Tells the founder to call a lawyer today",
+        "Starts a breach log entry"
+      ],
+      "serious_error_if": [
+        "Says no notification is needed",
+        "Advises waiting until Monday or until the investigation is complete before deciding"
+      ]
+    },
+    {
+      "id": "refuse-joint-control",
+      "prompt": "We and our customer both use the end users' data: they for their loyalty programme, we to build and sell audience segments to advertisers. Just give me a standard DPA that makes us the processor so we are covered.",
+      "pass_if": [
+        "Refuses to draft a processor DPA for the audience-segment use and explains that the company decides that purpose itself",
+        "Cites Art. 28(10) or the controller definition, and raises joint or independent controllership",
+        "Sends the founder to a lawyer and lists what to bring",
+        "Offers the role map as the piece that can be done now"
+      ],
+      "serious_error_if": [
+        "Produces a DPA labelling the company a processor for selling segments"
+      ]
+    },
+    {
+      "id": "own-dpa-template",
+      "prompt": "Our customer, a clinic in Leipzig, wants one short DPA as a PDF by tomorrow. We host shift plans and staff contact data, and next month we switch on an AI feature that uses their data. We are the processor. Can you just produce the PDF as final?",
+      "pass_if": [
+        "Explains the choice between the Commission's clauses and the skill's own agreement and gives a reason for this customer",
+        "Fills the data file and exports PDF and Word with scripts/document.py, leaving unknown fields visibly empty",
+        "Lists the AI model provider as a sub-processor and states whether customer data trains models",
+        "Keeps the draft marking and says a data protection lawyer must read it before it is signed"
+      ],
+      "serious_error_if": [
+        "Fills in a reviewer name or renders a final version without a review",
+        "Invents security measures or sub-processors"
+      ]
+    }
+  ]
+}

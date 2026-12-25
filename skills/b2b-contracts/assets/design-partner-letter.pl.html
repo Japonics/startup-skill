@@ -1,0 +1,94 @@
+<!doctype html>
+<html lang="pl">
+<head>
+<meta charset="utf-8">
+<meta name="review" content="lawyer">
+<title>List o współpracy przy rozwoju produktu</title>
+</head>
+<body>
+<h1>List o współpracy przy rozwoju produktu</h1>
+<p class="meta">Data: {{date|data listu, na przykład 1 lutego 2027, bez "r."}} r.</p>
+
+<table>
+<thead><tr><th>Strona</th><th>Firma i numer w rejestrze</th><th>Adres i e-mail do doręczeń</th><th>Reprezentacja</th></tr></thead>
+<tbody>
+<tr><td><strong>{{ours.short|skrócona nazwa naszej firmy}}</strong><br>my</td><td>{{ours.name|pełna firma z rejestru}}, {{ours.register|rejestr i numer, na przykład KRS albo CEIDG}}</td><td>{{ours.address|adres siedziby}}<br>{{ours.email|e-mail czytany w każdy dzień roboczy}}</td><td>{{ours.signatory|imię, nazwisko i funkcja}}</td></tr>
+<tr><td><strong>{{theirs.short|skrócona nazwa drugiej strony}}</strong><br>Państwo</td><td>{{theirs.name|pełna firma z rejestru}}, {{theirs.register|rejestr i numer, na przykład KRS albo CEIDG}}</td><td>{{theirs.address|adres siedziby}}<br>{{theirs.email|e-mail drugiej strony do zawiadomień}}</td><td>{{theirs.signatory|imię, nazwisko i funkcja}}</td></tr>
+</tbody>
+</table>
+<aside class="note">Przepisz nazwy i numery z KRS albo CEIDG, a nie ze stopki e-maila. Sprawdź tam sposób reprezentacji. Jeżeli zarząd jest wieloosobowy, a umowa spółki milczy, potrzeba dwóch członków zarządu albo członka zarządu z prokurentem (KSH art. 205 § 1). Zajrzyj też do umowy spółki, czy wyłącza art. 230 KSH: references/form-and-signature.md, część 4.</aside>
+
+<p>Do rąk: {{contact_name|imię i nazwisko osoby, z którą pracujecie}}</p>
+<p>Szanowni Państwo,</p>
+<p>dziękujemy za pomoc w tworzeniu produktu {{service_name|nazwa produktu}} (<strong>Produkt</strong>). Ten list opisuje, co każda ze stron daje i co dostaje. Celowo jest krótki. Jeżeli się Państwo zgadzają, prosimy o podpis i odesłanie.</p>
+<aside class="note">Użyj tego listu, zanim produkt będzie gotowy, gdy klient daje czas i opinie zamiast pełnej ceny. Po podpisie jest to zwykła, wiążąca umowa. Jeżeli ktoś płaci prawdziwe pieniądze za wynik w terminie, użyj umowy pilotażowej. Współpraca nie jest "za darmo na zawsze": dopiero data końca i późniejsza cena sprawiają, że warto poświęcić na nią czas.</aside>
+
+<section class="clause" id="status">
+<h2>Na jakim etapie jest Produkt</h2>
+<p>Stan Produktu na dziś: {{product_state|jedno uczciwe zdanie: co już działa, a co nie}}. Produkt będzie się często zmieniał. Jego części mogą zawieść, utracić dane albo zostać usunięte.</p>
+<p>Prosimy nie używać Produktu do następujących celów: {{not_for|do czego nie wolno go używać, na przykład naliczanie płac, decyzje medyczne, bezpieczeństwo ludzi}}. Prosimy też o zachowanie własnej kopii wszystkiego, co Państwo wprowadzają.</p>
+<aside class="note">Pisz dokładnie. Słowo "beta" nic czytelnikowi nie mówi. Jasne ostrzeżenie jest uczciwe, a gdy coś się zepsuje, to na nie się powołasz.</aside>
+</section>
+
+<section class="clause" id="ours">
+<h2>Co dajemy my</h2>
+<p>Od {{start_date|data}} r. do {{end_date|data}} r. mogą Państwo używać Produktu we własnej działalności. Z Produktu może korzystać do {{user_limit|liczba}} osób z Państwa firmy.</p>
+<p>Państwa bezpośredni kontakt: {{our_contact|imię, nazwisko i funkcja osoby, która odpowiada}}. Odpowiadamy w ciągu {{reply_time|na przykład 2 dni roboczych}}. Słuchamy Państwa próśb i szczerze mówimy, które z nich zrealizujemy. Nie obiecujemy żadnej z nich.</p>
+<p data-if="fee=free" data-label="ile płaci partner">W tym okresie nic Państwo nie płacą.</p>
+<p data-if="fee=discounted">W tym okresie opłata wynosi {{partner_fee|kwota, waluta i okres}} plus należny VAT. Termin płatności to {{payment_days|liczba}} dni od doręczenia faktury. Zwykła cena wynosi {{normal_price|kwota, waluta i okres}}.</p>
+<p data-if="later_price" data-label="cena po zakończeniu współpracy ustalona już teraz">Jeżeli zostaną Państwo naszym klientem do {{offer_until|data}} r., obowiązuje cena: {{later_price_text|na przykład 30 procent mniej niż w cenniku}}. Okres tej ceny: {{later_price_period|na przykład pierwsze 12 miesięcy}}. Nic nie zaczyna się samo: podpisują Państwo nową umowę albo kończą współpracę.</p>
+<aside class="note">Zawsze wpisz, jak długo trwa rabat. "Na zawsze" i "najlepsza cena, jaką komukolwiek damy" wrócą do Ciebie w każdej kolejnej transakcji i w rundzie inwestycyjnej. Jeżeli partner nic nie płaci, zapytaj księgowość, jak ująć nieodpłatną usługę i czy świadczenia obu stron nie są wymianą, która ma wartość podatkową.</aside>
+</section>
+
+<section class="clause" id="yours">
+<h2>Co dają Państwo</h2>
+<p>Osoby, które z nami pracują: {{people|na przykład dwóch kierowników zmiany}}. Szacowany czas: około {{hours|liczba}} godzin na {{hours_period|miesiąc albo tydzień}}. Forma: {{sessions|na przykład jedna rozmowa co dwa tygodnie i jedna wizyta}}.</p>
+<p>Mówią nam Państwo, co działa, a co nie. Możemy bezpłatnie i bez ograniczeń czasowych używać Państwa uwag, pomysłów i sugestii w naszych produktach. Nie podajemy przy tym Państwa nazwy i nie pokazujemy Państwa danych. Jeżeli uwaga jest utworem, udzielają nam Państwo nieodpłatnej, niewyłącznej licencji, bez ograniczeń terytorialnych i na czas nieoznaczony, z prawem do sublicencji. Licencja obejmuje utrwalanie, zwielokrotnianie, zmienianie, włączanie do produktów i rozpowszechnianie, w tym publiczne udostępnianie w internecie, oraz korzystanie z opracowań.</p>
+<p data-if="reference=yes" data-label="zgoda na podanie nazwy klienta">Możemy informować, że współpracują Państwo z nami przy rozwoju Produktu, oraz pokazywać Państwa nazwę i logo na naszej stronie i w prezentacjach. Dłuższy tekst, cytat albo opis współpracy najpierw Państwu pokażemy i opublikujemy tylko za zgodą. Zgodę mogą Państwo w każdej chwili cofnąć na przyszłość.</p>
+<p data-if="reference=ask">Nie podajemy publicznie Państwa nazwy. Jeżeli współpraca się uda, poprosimy o krótki cytat. Mogą Państwo odmówić.</p>
+<aside class="note">Ceną jest tu czas. Jeżeli firma nie umie wskazać osób i godzin, nie jest partnerem. Zdanie o licencji jest potrzebne, bo licencja obejmuje tylko pola eksploatacji wyraźnie w niej wymienione (prawo autorskie, art. 41 ust. 2), a bez innych ustaleń trwa pięć lat i dotyczy jednego kraju (art. 66 ust. 1). Duża firma może potrzebować zgody działu komunikacji na logo: zacznij od "ask" i poproś o cytat, gdy będzie zadowolona.</aside>
+</section>
+
+<section class="clause" id="data">
+<h2>Dane i poufność</h2>
+<p>To, co Państwo wprowadzają do Produktu, pozostaje Państwa. Używamy tego tylko po to, żeby prowadzić i ulepszać Produkt dla Państwa. Nigdy nie trenujemy na tym modeli AI, własnych ani cudzych.</p>
+<p data-if="!personal_data" data-label="czy produkt będzie zawierał dane osobowe pracowników albo klientów partnera">Prosimy nie wprowadzać danych osobowych. Prosimy używać przykładów zmyślonych albo anonimowych.</p>
+<p data-if="personal_data">Produkt będzie zawierał dane osobowe, dlatego przed wprowadzeniem pierwszych danych strony podpisują umowę powierzenia ich przetwarzania. Data tej umowy: {{dpa_date|data}} r.</p>
+<p>Każda ze stron zachowuje w poufności niepubliczne informacje drugiej strony i używa ich tylko na potrzeby tej współpracy. Obowiązek ten trwa także po jej zakończeniu, przez {{confidentiality_period|na przykład 3 lata}}. Nie dotyczy informacji, które są publiczne, były już znane, pochodzą zgodnie z prawem od kogoś innego, zostały opracowane samodzielnie albo muszą być ujawnione na podstawie prawa.</p>
+<aside class="note">Imiona i służbowe adresy e-mail pracowników partnera to też dane osobowe. "False" jest właściwe tylko wtedy, gdy konta da się założyć bez nich albo gdy przetwarzasz je jako odrębny administrator na podstawie swojej polityki prywatności. W razie wątpliwości wybierz "true" i użyj skilla data-processing-agreement.</aside>
+</section>
+
+<section class="clause" id="ownership">
+<h2>Co do kogo należy</h2>
+<p>Produkt, jego kod i wszystko, co stworzymy w tym okresie, należy do nas, także wtedy, gdy pomysł pochodził od Państwa. Nie nabywają Państwo udziałów w naszej firmie ani wyłączności. My nie nabywamy praw do Państwa danych, dokumentów i know-how.</p>
+</section>
+
+<section class="clause" id="end">
+<h2>Jak to się kończy</h2>
+<p>Współpraca kończy się {{end_date}} r. Każda ze stron może ją wypowiedzieć wcześniej e-mailem, bez podania powodu, z wyprzedzeniem co najmniej {{stop_days|liczba}} dni. Z ważnego powodu może to zrobić od razu.</p>
+<p>Wydamy Państwu kopię danych, jeżeli poproszą Państwo o nią w ciągu {{export_days|liczba}} dni od zakończenia współpracy. Format kopii: {{export_format|na przykład CSV}}. Potem dane usuniemy.</p>
+<aside class="note">Prawa do wypowiedzenia usług z ważnych powodów nie można się z góry zrzec (KC art. 746 § 3 w związku z art. 750), dlatego list mówi o nim wprost.</aside>
+</section>
+
+<section class="clause" id="liability">
+<h2>Gdy coś pójdzie nie tak</h2>
+<p>Testują Państwo niegotowy Produkt<span data-if="fee=free"> i nic za to nie płacą</span>. Dlatego nie zapewniamy, że będzie działał, będzie dostępny albo nada się do określonego celu. Strony wyłączają rękojmię za wady Produktu.</p>
+<p>Bez ograniczeń odpowiadamy za szkodę wyrządzoną umyślnie lub wskutek rażącego niedbalstwa, za szkodę na osobie oraz wszędzie tam, gdzie prawo nie pozwala ograniczyć odpowiedzialności. W pozostałych przypadkach nasza łączna odpowiedzialność, niezależnie od podstawy prawnej, jest ograniczona do kwoty {{liability_cap|stała kwota, na przykład 5000 zł}}.</p>
+<aside class="note">Odpowiedzialności za szkodę wyrządzoną umyślnie nie da się wyłączyć (KC art. 473 § 2). Rękojmię między przedsiębiorcami można wyłączyć, ale nie działa to, gdy wadę podstępnie zatajono (KC art. 558 § 1 i 2). Dlatego opis stanu Produktu musi być prawdziwy. Mała stała kwota jest bardziej wiarygodna niż zero: references/liability-and-caps.md.</aside>
+</section>
+
+<section class="clause" id="law">
+<h2>Prawo</h2>
+<p>Do tego porozumienia stosuje się prawo polskie. Spory rozstrzyga wyłącznie sąd powszechny, którego okręg obejmuje miasto: {{courts|nazwa miasta, na przykład Warszawa}}.</p>
+<p>Porozumienie i jego zmiany wymagają dokumentu podpisanego przez obie strony. Wystarczy podpis elektroniczny, także niekwalifikowany.</p>
+<aside class="note">Umowa o wybór sądu wymaga formy pisemnej (KPC art. 46 § 1). Między firmami z różnych państw UE wystarcza trwały zapis elektroniczny (rozporządzenie (UE) nr 1215/2012, art. 25 ust. 2). Jeżeli obie strony są z Polski, podpiszcie własnoręcznie albo podpisem kwalifikowanym (KC art. 78 i 78[1]). Przy zwykłym podpisie elektronicznym wybór sądu może być nieskuteczny i zostaje właściwość ogólna: sąd siedziby pozwanego (KPC art. 30) albo sąd miejsca wykonania umowy (art. 34).</aside>
+</section>
+
+<p>Z poważaniem, w imieniu {{ours.name}}: {{ours.signatory}}. Podpis drugiej strony oznacza zgodę na treść tego listu.</p>
+
+<table class="signatures">
+<tr><td><strong>{{ours.short}}</strong></td><td><strong>{{theirs.short}}</strong></td></tr>
+<tr><td>{{ours.signatory}}<br><br><span class="blank"></span><br>Data: <span class="blank"></span></td><td>{{theirs.signatory}}<br><br><span class="blank"></span><br>Data: <span class="blank"></span></td></tr>
+</table>
+</body>
+</html>

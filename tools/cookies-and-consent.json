@@ -1,0 +1,186 @@
+{
+  "id": "cookies-and-consent",
+  "type": "decision",
+  "title": {
+    "pl": "Czy potrzebujesz banera",
+    "en": "Do you need a banner"
+  },
+  "questions": [
+    {
+      "id": "scan",
+      "text": {
+        "pl": "Czy wiesz, co Twoja strona zapisuje w przeglądarce?",
+        "en": "Do you know what your site stores in the browser?"
+      },
+      "hint": {
+        "pl": "Cookies, ale też localStorage i podobne miejsca.",
+        "en": "Cookies, but also localStorage and similar places."
+      },
+      "answers": [
+        {
+          "text": {
+            "pl": "Tak, mam listę",
+            "en": "Yes, I have a list"
+          },
+          "next": "extra"
+        },
+        {
+          "text": {
+            "pl": "Nie albo nie mam pewności",
+            "en": "No, or I am not sure"
+          },
+          "next": "check"
+        }
+      ]
+    },
+    {
+      "id": "extra",
+      "text": {
+        "pl": "Czy zapisuje coś poza logowaniem, koszykiem, językiem i bezpieczeństwem?",
+        "en": "Does it store anything beyond login, cart, language and security?"
+      },
+      "answers": [
+        {
+          "text": {
+            "pl": "Tak",
+            "en": "Yes"
+          },
+          "next": "why"
+        },
+        {
+          "text": {
+            "pl": "Nie",
+            "en": "No"
+          },
+          "next": "embed"
+        }
+      ]
+    },
+    {
+      "id": "embed",
+      "text": {
+        "pl": "Czy osadzasz film, mapę, czat lub formularz innej firmy?",
+        "en": "Do you embed another company's video, map, chat or form?"
+      },
+      "answers": [
+        {
+          "text": {
+            "pl": "Tak",
+            "en": "Yes"
+          },
+          "next": "embeds"
+        },
+        {
+          "text": {
+            "pl": "Nie",
+            "en": "No"
+          },
+          "next": "none"
+        }
+      ]
+    },
+    {
+      "id": "why",
+      "text": {
+        "pl": "Do czego to służy?",
+        "en": "What is it for?"
+      },
+      "answers": [
+        {
+          "text": {
+            "pl": "Tylko statystyka odwiedzin",
+            "en": "Visitor statistics only"
+          },
+          "next": "stats"
+        },
+        {
+          "text": {
+            "pl": "Reklamy, remarketing, nagrywanie sesji",
+            "en": "Ads, remarketing, session recording"
+          },
+          "next": "ads"
+        }
+      ]
+    }
+  ],
+  "results": [
+    {
+      "id": "check",
+      "title": {
+        "pl": "Najpierw zrób sprawdzian",
+        "en": "Run the check first"
+      },
+      "body": {
+        "pl": "Otwórz stronę w oknie prywatnym i zajrzyj do narzędzi przeglądarki. Instrukcja jest niżej. Zajmie Ci to 10 minut i odpowie na resztę pytań.",
+        "en": "Open the site in a private window and look into the browser's developer tools. The steps are below. It takes 10 minutes and answers the remaining questions."
+      }
+    },
+    {
+      "id": "none",
+      "title": {
+        "pl": "Baner najpewniej nie jest potrzebny",
+        "en": "You most likely need no banner"
+      },
+      "body": {
+        "pl": "Opisz niezbędne pliki w polityce prywatności i nie dokładaj banera na zapas. Powtórz sprawdzian po każdym nowym narzędziu.",
+        "en": "Describe the necessary files in your privacy policy and do not add a banner just in case. Repeat the check after every new tool."
+      },
+      "articles": [
+        "privacy-policy"
+      ]
+    },
+    {
+      "id": "embeds",
+      "title": {
+        "pl": "Załaduj osadzoną treść dopiero po kliknięciu",
+        "en": "Load the embed only after a click"
+      },
+      "body": {
+        "pl": "Pokaż obrazek z informacją, kto dostarcza treść, i wczytaj ją po kliknięciu. Często to prostsze niż baner na całej stronie. Jeśli element ładuje się od razu, traktuj go jak narzędzie wymagające zgody.",
+        "en": "Show an image that says who provides the content and load it on click. That is often simpler than a banner across the site. If the element loads at once, treat it as a tool that needs consent."
+      }
+    },
+    {
+      "id": "stats",
+      "title": {
+        "pl": "Zgoda albo inne narzędzie",
+        "en": "Consent, or another tool"
+      },
+      "body": {
+        "pl": "To zależy od kraju. Francja, Holandia i Wielka Brytania dopuszczają prostą statystykę bez zgody, pod warunkami opisanymi niżej. Gdzie indziej masz dwie drogi: baner i pomiar tylko po zgodzie albo narzędzie, które niczego nie zapisuje i nie odczytuje w urządzeniu.",
+        "en": "It depends on the country. France, the Netherlands and the UK allow simple statistics without consent, on the conditions described below. Elsewhere you have two routes: a banner with measurement only after consent, or a tool that stores and reads nothing on the device."
+      },
+      "articles": [
+        "analytics"
+      ]
+    },
+    {
+      "id": "ads",
+      "title": {
+        "pl": "Baner jest konieczny",
+        "en": "A banner is necessary"
+      },
+      "body": {
+        "pl": "Zablokuj wszystkie takie skrypty do chwili zgody. Daj odmowę w tym samym miejscu co akceptację i zapisuj wybór. Nagrywanie sesji omów z prawnikiem, bo może objąć treść wpisywaną przez ludzi.",
+        "en": "Block all such scripts until there is consent. Put refusal in the same place as acceptance and record the choice. Discuss session recording with a lawyer, because it can capture what people type."
+      },
+      "articles": [
+        "privacy-policy"
+      ]
+    }
+  ],
+  "article": {
+    "title": {
+      "pl": "Cookies i zgody",
+      "en": "Cookies and consent"
+    },
+    "url": {
+      "en": "https://japonics.io/startups/cookbook/cookies-and-consent",
+      "pl": "https://japonics.io/startupy/cookbook/cookies-i-zgody"
+    },
+    "chapter": "product-law",
+    "checkedOn": "2026-12-22",
+    "validUntil": "2027-06-20",
+    "review": "lawyer"
+  }
+}

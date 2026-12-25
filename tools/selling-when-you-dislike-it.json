@@ -1,0 +1,98 @@
+{
+  "id": "selling-when-you-dislike-it",
+  "type": "builder",
+  "title": {
+    "pl": "Karta na jedną rozmowę",
+    "en": "A card for one conversation"
+  },
+  "intro": {
+    "pl": "Wypełnij przed spotkaniem. Zajmie to pięć minut i zmieści się na jednej kartce.",
+    "en": "Fill it in before the meeting. It takes five minutes and fits on one page."
+  },
+  "fields": [
+    {
+      "id": "who",
+      "label": {
+        "pl": "Z kim rozmawiasz",
+        "en": "Who you are talking to"
+      },
+      "placeholder": {
+        "pl": "np. Sofia, prowadzi gabinet, 4 osoby",
+        "en": "e.g. Sofia, runs a clinic, 4 people"
+      }
+    },
+    {
+      "id": "guess",
+      "label": {
+        "pl": "Jaki problem może mieć",
+        "en": "What problem they may have"
+      },
+      "placeholder": {
+        "pl": "np. puste godziny po odwołanych wizytach",
+        "en": "e.g. empty hours after cancelled visits"
+      }
+    },
+    {
+      "id": "result",
+      "label": {
+        "pl": "Jaki efekt ma dziś Twój klient",
+        "en": "What result a customer of yours has today"
+      },
+      "placeholder": {
+        "pl": "np. gabinet testowy odzyskał 5 godzin w miesiącu",
+        "en": "e.g. a test clinic won back 5 hours a month"
+      }
+    },
+    {
+      "id": "price",
+      "label": {
+        "pl": "Cena i co obejmuje",
+        "en": "The price and what it covers"
+      },
+      "placeholder": {
+        "pl": "np. 90 euro netto miesięcznie, z wdrożeniem",
+        "en": "e.g. €90 a month plus VAT, setup included"
+      }
+    },
+    {
+      "id": "notfit",
+      "label": {
+        "pl": "Kiedy powiesz: to nie dla Pani lub Pana",
+        "en": "When you will say: this is not for you"
+      },
+      "placeholder": {
+        "pl": "np. mniej niż 3 odwołania w miesiącu",
+        "en": "e.g. fewer than 3 cancellations a month"
+      }
+    },
+    {
+      "id": "next",
+      "label": {
+        "pl": "Następny krok, o który poprosisz",
+        "en": "The next step you will ask for"
+      },
+      "placeholder": {
+        "pl": "np. dwutygodniowa próba od poniedziałku",
+        "en": "e.g. a two-week trial from Monday"
+      }
+    }
+  ],
+  "template": {
+    "pl": "ROZMOWA: [[who]]\n\nNA POCZĄTEK\n„Mam kilka pytań o to, jak to dziś wygląda. Jeśli uznam, że nie pomogę, powiem to od razu. Pasuje?”\n\nPYTANIA (słucham i notuję)\n1. Jak wygląda to dzisiaj? Moje przypuszczenie: [[guess]]\n2. Kiedy ostatnio był z tym kłopot? Co się wtedy stało?\n3. Ile to kosztuje, w czasie albo w pieniądzach?\n4. Co już było próbowane?\n5. Kto jeszcze decyduje?\n\nMÓWIĘ „TO NIE DLA PAŃSTWA”, GDY\n[[notfit]]\n\nJEŚLI UMIEM POMÓC\nPowtarzam problem słowami rozmówcy.\nEfekt u innego klienta: [[result]]\nCena: [[price]]. Potem milczę.\n\nNA KONIEC\nProponuję: [[next]]\n„Czy mogę wysłać podsumowanie i ofertę e-mailem? Na jaki adres?”\n\nPO ROZMOWIE\nPowód „tak” albo „nie” jednym zdaniem:\nData następnego kroku:",
+    "en": "CONVERSATION: [[who]]\n\nOPENING\n\"I have a few questions about how this works today. If I think I cannot help, I will say so right away. Is that all right?\"\n\nQUESTIONS (listen and take notes)\n1. How does it work today? My guess: [[guess]]\n2. When did it last cause trouble? What happened?\n3. What does it cost, in time or money?\n4. What have you tried already?\n5. Who else decides?\n\nI SAY \"THIS IS NOT FOR YOU\" WHEN\n[[notfit]]\n\nIF I CAN HELP\nRepeat the problem in their words.\nResult for another customer: [[result]]\nPrice: [[price]]. Then stay quiet.\n\nCLOSING\nI suggest: [[next]]\n\"May I send a summary and an offer by email? Which address should I use?\"\n\nAFTERWARDS\nThe reason for yes or no in one sentence:\nDate of the next step:"
+  },
+  "article": {
+    "title": {
+      "pl": "Sprzedaż dla osób, które nie lubią sprzedawać",
+      "en": "Selling when you dislike selling"
+    },
+    "url": {
+      "en": "https://japonics.io/startups/cookbook/selling-when-you-dislike-it",
+      "pl": "https://japonics.io/startupy/cookbook/sprzedaz-dla-nielubiacych-sprzedawac"
+    },
+    "chapter": "sales",
+    "checkedOn": "2026-12-22",
+    "validUntil": "2027-12-20",
+    "review": null
+  }
+}

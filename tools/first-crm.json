@@ -1,0 +1,172 @@
+{
+  "id": "first-crm",
+  "type": "decision",
+  "title": {
+    "pl": "Arkusz czy CRM",
+    "en": "Spreadsheet or CRM"
+  },
+  "questions": [
+    {
+      "id": "talks",
+      "text": {
+        "pl": "Czy masz już za sobą co najmniej pięć rozmów z możliwymi klientami?",
+        "en": "Have you had at least five conversations with possible customers?"
+      },
+      "answers": [
+        {
+          "text": {
+            "pl": "Tak",
+            "en": "Yes"
+          },
+          "next": "people"
+        },
+        {
+          "text": {
+            "pl": "Jeszcze nie",
+            "en": "Not yet"
+          },
+          "next": "notes"
+        }
+      ]
+    },
+    {
+      "id": "people",
+      "text": {
+        "pl": "Czy z klientami rozmawia więcej niż jedna osoba?",
+        "en": "Does more than one person talk to customers?"
+      },
+      "answers": [
+        {
+          "text": {
+            "pl": "Tak",
+            "en": "Yes"
+          },
+          "next": "team"
+        },
+        {
+          "text": {
+            "pl": "Nie, tylko ja",
+            "en": "No, only me"
+          },
+          "next": "open"
+        }
+      ]
+    },
+    {
+      "id": "open",
+      "text": {
+        "pl": "Ile rozmów masz otwartych jednocześnie?",
+        "en": "How many conversations are open at once?"
+      },
+      "hint": {
+        "pl": "Otwarta to taka, w której ktoś czeka na Twój ruch albo Ty na jego.",
+        "en": "Open means someone is waiting for you, or you for them."
+      },
+      "answers": [
+        {
+          "text": {
+            "pl": "Do około 30",
+            "en": "Up to about 30"
+          },
+          "next": "sheet"
+        },
+        {
+          "text": {
+            "pl": "Więcej",
+            "en": "More"
+          },
+          "next": "free"
+        }
+      ]
+    },
+    {
+      "id": "team",
+      "text": {
+        "pl": "Czy potrzebujesz automatycznych zadań, raportów albo więcej niż dwóch kont?",
+        "en": "Do you need automated tasks, reports or more than two accounts?"
+      },
+      "answers": [
+        {
+          "text": {
+            "pl": "Nie",
+            "en": "No"
+          },
+          "next": "free"
+        },
+        {
+          "text": {
+            "pl": "Tak",
+            "en": "Yes"
+          },
+          "next": "paid"
+        }
+      ]
+    }
+  ],
+  "results": [
+    {
+      "id": "notes",
+      "title": {
+        "pl": "Najpierw rozmowy",
+        "en": "Conversations first"
+      },
+      "body": {
+        "pl": "Nie masz jeszcze czego porządkować. Notuj po każdej rozmowie trzy rzeczy: kto, jaki problem, co dalej.",
+        "en": "You have nothing to organise yet. After each conversation note three things: who, what problem, what happens next."
+      },
+      "articles": [
+        "customer-conversations"
+      ]
+    },
+    {
+      "id": "sheet",
+      "title": {
+        "pl": "Arkusz wystarczy",
+        "en": "A spreadsheet is enough"
+      },
+      "body": {
+        "pl": "Skopiuj kolumny z tego artykułu i ustaw w kalendarzu 20 minut w każdy poniedziałek. Wróć do tego wyboru, gdy dwa razy zapomnisz się odezwać.",
+        "en": "Copy the columns from this article and put 20 minutes in your calendar every Monday. Come back to this choice once you have forgotten to follow up twice."
+      }
+    },
+    {
+      "id": "free",
+      "title": {
+        "pl": "Darmowy CRM",
+        "en": "A free CRM"
+      },
+      "body": {
+        "en": "Start with a free plan. Compare the number of users and contacts it allows, and whether you can export everything. Move only open conversations. Old contacts you have no purpose for are better deleted.",
+        "pl": "Zacznij od darmowego planu. Porównaj dozwoloną liczbę użytkowników i kontaktów oraz to, czy wyeksportujesz wszystkie dane. Przenieś same otwarte rozmowy. Stare kontakty bez celu lepiej usunąć."
+      }
+    },
+    {
+      "id": "paid",
+      "title": {
+        "pl": "Płatny CRM, ale po próbie",
+        "en": "A paid CRM, after a trial"
+      },
+      "body": {
+        "pl": "Spisz najpierw swoje etapy sprzedaży na kartce. Potem przetestuj dwa programy na dziesięciu prawdziwych rozmowach i sprawdź, czy da się wyeksportować wszystkie dane.",
+        "en": "First write down your sales stages on paper. Then test two products on ten real conversations and check that you can export all your data."
+      },
+      "articles": [
+        "accounts"
+      ]
+    }
+  ],
+  "article": {
+    "title": {
+      "pl": "Pierwszy CRM",
+      "en": "Your first CRM"
+    },
+    "url": {
+      "en": "https://japonics.io/startups/cookbook/first-crm",
+      "pl": "https://japonics.io/startupy/cookbook/pierwszy-crm"
+    },
+    "chapter": "sales",
+    "checkedOn": "2026-12-22",
+    "validUntil": "2027-06-20",
+    "review": null
+  }
+}

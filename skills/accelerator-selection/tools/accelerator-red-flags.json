@@ -1,0 +1,127 @@
+{
+  "id": "accelerator-red-flags",
+  "type": "scorecard",
+  "title": {
+    "pl": "Sprawdź swoją umowę",
+    "en": "Check your contract"
+  },
+  "intro": {
+    "pl": "Zaznacz tylko to, co znajdziesz w dokumencie. Zapewnienia z rozmowy się nie liczą.",
+    "en": "Tick only what you can find in the document. Assurances from a call do not count."
+  },
+  "statements": [
+    {
+      "text": {
+        "pl": "Umowa podaje dokładny procent udziałów albo mówi, że ich nie bierze.",
+        "en": "The contract gives the exact percentage of equity, or says there is none."
+      }
+    },
+    {
+      "text": {
+        "pl": "W zamian za udziały dostajemy pieniądze, a kwota jest zapisana.",
+        "en": "We get money in exchange for equity, and the amount is written down."
+      },
+      "hint": {
+        "pl": "Sam mentoring i biuro to usługi",
+        "en": "Mentoring and an office alone are services"
+      }
+    },
+    {
+      "text": {
+        "pl": "Nie płacimy z góry albo znamy zasady zwrotu opłaty.",
+        "en": "We pay nothing upfront, or we know the refund rules."
+      }
+    },
+    {
+      "text": {
+        "pl": "Prawa do kodu, marki i danych zostają w naszej spółce.",
+        "en": "Rights to the code, brand and data stay with our company."
+      }
+    },
+    {
+      "text": {
+        "pl": "Program nie ma weta w codziennych sprawach: cenach, zatrudnieniu, dostawcach.",
+        "en": "The programme has no veto over daily matters: prices, hiring, suppliers."
+      }
+    },
+    {
+      "text": {
+        "pl": "Możemy rozmawiać z innymi inwestorami w trakcie programu.",
+        "en": "We can talk to other investors during the programme."
+      }
+    },
+    {
+      "text": {
+        "pl": "Umowa mówi, co się dzieje, gdy zrezygnujemy albo program się nie odbędzie.",
+        "en": "The contract says what happens if we leave or the programme is cancelled."
+      }
+    },
+    {
+      "text": {
+        "pl": "Nikt z nas nie ręczy prywatnym majątkiem.",
+        "en": "None of us gives a personal guarantee."
+      }
+    },
+    {
+      "text": {
+        "pl": "Rozmawialiśmy z dwiema firmami, które skończyły ten program.",
+        "en": "We have spoken with two companies that finished it."
+      }
+    },
+    {
+      "text": {
+        "pl": "Mamy co najmniej tydzień na decyzję i konsultację z prawnikiem.",
+        "en": "We have at least a week to decide and see a lawyer."
+      }
+    }
+  ],
+  "results": [
+    {
+      "min": 0,
+      "title": {
+        "pl": "Nie podpisuj w tej postaci",
+        "en": "Do not sign it as it stands"
+      },
+      "body": {
+        "pl": "Brakuje podstawowych zabezpieczeń. Wypisz punkty bez zaznaczenia i poproś o zmiany na piśmie. Odmowa rozmowy też jest odpowiedzią.",
+        "en": "Basic protections are missing. List the unticked points and ask for changes in writing. A refusal to talk is an answer too."
+      }
+    },
+    {
+      "min": 50,
+      "title": {
+        "pl": "Najpierw wyjaśnij braki",
+        "en": "Clear up the gaps first"
+      },
+      "body": {
+        "pl": "Umowa ma sensowne podstawy, ale kilka punktów może Cię drogo kosztować. Zacznij od praw do kodu i zasad wyjścia.",
+        "en": "The contract has a sensible base, but a few points could cost you dearly. Start with rights to the code and the exit rules."
+      }
+    },
+    {
+      "min": 80,
+      "title": {
+        "pl": "Dobra pozycja do rozmowy z prawnikiem",
+        "en": "Ready for a lawyer"
+      },
+      "body": {
+        "pl": "Nie widać typowych pułapek. Niech prawnik sprawdzi jeszcze definicje i załączniki, bo tam bywają niespodzianki.",
+        "en": "No typical traps in sight. Have a lawyer check the definitions and annexes, because surprises like to hide there."
+      }
+    }
+  ],
+  "article": {
+    "title": {
+      "pl": "Czerwone flagi w umowie z akceleratorem",
+      "en": "Red flags in an accelerator contract"
+    },
+    "url": {
+      "en": "https://japonics.io/startups/cookbook/accelerator-red-flags",
+      "pl": "https://japonics.io/startupy/cookbook/czerwone-flagi-akceleratora"
+    },
+    "chapter": "programmes",
+    "checkedOn": "2026-12-22",
+    "validUntil": "2027-06-20",
+    "review": "lawyer"
+  }
+}

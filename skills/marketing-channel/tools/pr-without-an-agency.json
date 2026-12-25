@@ -1,0 +1,111 @@
+{
+  "id": "pr-without-an-agency",
+  "type": "builder",
+  "title": {
+    "pl": "Notka prasowa na jedną stronę",
+    "en": "A one-page press note"
+  },
+  "intro": {
+    "pl": "Pisz tak, jakby ktoś miał to przeczytać w minutę między dwoma telefonami. Same fakty, które da się sprawdzić.",
+    "en": "Write as if someone will read this in a minute between two phone calls. Only facts that can be checked."
+  },
+  "fields": [
+    {
+      "id": "headline",
+      "label": {
+        "pl": "Co się wydarzyło, w jednym zdaniu",
+        "en": "What happened, in one sentence"
+      },
+      "placeholder": {
+        "pl": "np. Trzy gabinety z Porto odzyskały 40 godzin wizyt w miesiąc",
+        "en": "e.g. Three clinics in Porto won back 40 hours of visits in a month"
+      }
+    },
+    {
+      "id": "why",
+      "label": {
+        "pl": "Dlaczego to obchodzi czytelników tego medium",
+        "en": "Why this outlet's readers will care"
+      },
+      "placeholder": {
+        "pl": "np. pacjenci czekają krócej na wizytę",
+        "en": "e.g. patients wait less for a visit"
+      }
+    },
+    {
+      "id": "facts",
+      "label": {
+        "pl": "Trzy fakty z liczbą i źródłem",
+        "en": "Three facts with a number and a source"
+      },
+      "placeholder": {
+        "pl": "np. liczba odwołań przed i po, z kalendarzy gabinetów",
+        "en": "e.g. cancellations before and after, from the clinics' diaries"
+      },
+      "multiline": true
+    },
+    {
+      "id": "person",
+      "label": {
+        "pl": "Kto może o tym opowiedzieć, poza Tobą",
+        "en": "Who can talk about it, besides you"
+      },
+      "placeholder": {
+        "pl": "np. właścicielka gabinetu w Porto, zgodziła się na rozmowę",
+        "en": "e.g. a clinic owner in Porto who agreed to an interview"
+      }
+    },
+    {
+      "id": "quote",
+      "label": {
+        "pl": "Wypowiedź, którą naprawdę ktoś zaakceptował",
+        "en": "A quote that someone has really approved"
+      },
+      "placeholder": {
+        "pl": "jedno lub dwa zdania, imię, nazwisko, rola",
+        "en": "one or two sentences, name, role"
+      },
+      "multiline": true
+    },
+    {
+      "id": "media",
+      "label": {
+        "pl": "Zdjęcia: link i autor",
+        "en": "Photos: link and author"
+      },
+      "placeholder": {
+        "pl": "folder z 3 zdjęciami, zgoda na publikację",
+        "en": "a folder with 3 photos cleared for publication"
+      }
+    },
+    {
+      "id": "contact",
+      "label": {
+        "pl": "Kontakt i kiedy odbierasz",
+        "en": "Contact and when you answer"
+      },
+      "placeholder": {
+        "pl": "imię, telefon, dziś do 20:00",
+        "en": "name, phone, today until 8 pm"
+      }
+    }
+  ],
+  "template": {
+    "pl": "[[headline]]\n\nDLACZEGO TO WAŻNE DLA CZYTELNIKÓW\n[[why]]\n\nFAKTY\n[[facts]]\n\nKTO MOŻE OPOWIEDZIEĆ\n[[person]]\n\nWYPOWIEDŹ (zaakceptowana)\n[[quote]]\n\nZDJĘCIA DO PUBLIKACJI\n[[media]]\n\nKONTAKT\n[[contact]]\n\nMamy interes w tej historii: to nasz produkt. Chętnie podamy też osoby, które oceniają go krytycznie.",
+    "en": "[[headline]]\n\nWHY IT MATTERS TO READERS\n[[why]]\n\nFACTS\n[[facts]]\n\nWHO CAN TALK ABOUT IT\n[[person]]\n\nQUOTE (approved)\n[[quote]]\n\nPHOTOS FOR PUBLICATION\n[[media]]\n\nCONTACT\n[[contact]]\n\nWe have an interest in this story: it is our product. We are happy to name people who are critical of it as well."
+  },
+  "article": {
+    "title": {
+      "pl": "PR bez agencji i plan na nagły rozgłos",
+      "en": "PR without an agency, and a plan for sudden attention"
+    },
+    "url": {
+      "en": "https://japonics.io/startups/cookbook/pr-without-an-agency",
+      "pl": "https://japonics.io/startupy/cookbook/pr-bez-agencji"
+    },
+    "chapter": "sales",
+    "checkedOn": "2026-12-22",
+    "validUntil": "2027-12-20",
+    "review": null
+  }
+}

@@ -1,0 +1,102 @@
+[
+  {
+    "topic": "Method: Y Combinator and Paul Graham",
+    "sources": [
+      {
+        "title": "Y Combinator (Aaron Harris): How to build your seed round pitch deck",
+        "url": "https://www.ycombinator.com/library/2u-how-to-build-your-seed-round-pitch-deck",
+        "note": "The seed template's slide order, clarity and concision as the principle, slide sets of at most three, founders not advisers on the team slide, the ask with what it gets you. Compared with the cookbook's ten slides.",
+        "opened": "2026-12-24"
+      },
+      {
+        "title": "Y Combinator (Kevin Hale): How to Design a Better Pitch Deck",
+        "url": "https://www.ycombinator.com/blog/how-to-design-a-better-pitch-deck/",
+        "note": "Legible, simple, obvious; the stranger test; conclusion written on the slide; caution with screenshots and video; the list of distractions.",
+        "opened": "2026-12-24"
+      },
+      {
+        "title": "Y Combinator (Kevin Hale): How to Pitch Your Startup",
+        "url": "https://www.ycombinator.com/library/6q-how-to-pitch-your-startup",
+        "note": "Talk transcript, first two thirds read: a legible idea, the three nouns, what muddies a description, lead with what, conditions for 'X for Y'.",
+        "opened": "2026-12-24"
+      },
+      {
+        "title": "Y Combinator (Michael Seibel): How to Pitch Your Company",
+        "url": "https://www.ycombinator.com/blog/how-to-pitch-your-company/",
+        "note": "The seven questions, bottom-up market, progress relative to time, what an insight is, one business model, the two-sentence email test.",
+        "opened": "2026-12-24"
+      },
+      {
+        "title": "Y Combinator (Geoff Ralston): A Guide to Demo Day Presentations",
+        "url": "https://www.ycombinator.com/blog/guide-to-demo-day-pitches/",
+        "note": "Short-pitch structure, no cumulative charts, bottom-up opportunity, ending with what to remember, delivery.",
+        "opened": "2026-12-24"
+      },
+      {
+        "title": "Y Combinator (Geoff Ralston): A Guide to Seed Fundraising",
+        "url": "https://www.ycombinator.com/library/4A-a-guide-to-seed-fundraising",
+        "note": "The deck and executive summary sections of the guide, compared with the ten slides.",
+        "opened": "2026-12-24"
+      },
+      {
+        "title": "Y Combinator: Application Video Guide",
+        "url": "https://www.ycombinator.com/video",
+        "note": "One minute, all founders, no demo, no script.",
+        "opened": "2026-12-25"
+      },
+      {
+        "title": "Y Combinator (Paul Graham): How to Apply",
+        "url": "https://www.ycombinator.com/howtoapply",
+        "note": "Plain, matter-of-fact description; naming flaws yourself; video and interview odds.",
+        "opened": "2026-12-24"
+      },
+      {
+        "title": "Y Combinator (Michael Seibel): How to email early stage investors",
+        "url": "https://www.ycombinator.com/blog/how-to-email-early-stage-investors/",
+        "note": "The three-part short email the deck travels in.",
+        "opened": "2026-12-24"
+      },
+      {
+        "title": "Paul Graham: How to Present to Investors",
+        "url": "https://paulgraham.com/investors.html",
+        "note": "Say what you do first, narrow before broad, few words on slides, a few specific numbers, stories about users.",
+        "opened": "2026-12-24"
+      },
+      {
+        "title": "Paul Graham: How to Convince Investors",
+        "url": "https://paulgraham.com/convince.html",
+        "note": "Truth as the source of confidence, why now, handling rejection, not inventing interest; basis for the hard-question rules.",
+        "opened": "2026-12-24"
+      },
+      {
+        "title": "Paul Graham: How to Raise Money",
+        "url": "https://paulgraham.com/fr.html",
+        "note": "Plans for several amounts behind the ask; assume the deck will be forwarded.",
+        "opened": "2026-12-24"
+      }
+    ]
+  },
+  {
+    "topic": "Other outlines and programme rules",
+    "sources": [
+      {
+        "title": "Sequoia Capital: Writing a Business Plan",
+        "url": "https://www.sequoiacap.com/article/writing-a-business-plan/",
+        "note": "The ten-part outline including why now and vision.",
+        "opened": "2026-12-24"
+      },
+      {
+        "title": "European Innovation Council: EIC Accelerator",
+        "url": "https://eic.ec.europa.eu/eic-funding-opportunities/eic-accelerator_en",
+        "note": "The short proposal combines a form, a deck and a video; the page to read current limits on.",
+        "opened": "2026-12-25"
+      },
+      {
+        "title": "a16z speedrun: FAQ",
+        "url": "https://speedrun.a16z.com/faq",
+        "note": "Production quality is not judged; founders speak themselves, no generated voice.",
+        "opened": "2026-12-24"
+      }
+    ]
+  }
+]

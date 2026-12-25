@@ -1,0 +1,6 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 32 32" role="img" aria-label="Site icon">
+  <!-- Replace with the product's own mark. Kept to one shape so it reads at 16 px. -->
+  <rect width="32" height="32" rx="5" fill="#1f5f4a"/>
+  <rect x="9" y="8" width="5" height="16" fill="#fbfaf7"/>
+  <rect x="18" y="14" width="5" height="10" fill="#fbfaf7"/>
+</svg>

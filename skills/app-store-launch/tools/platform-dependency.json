@@ -1,0 +1,121 @@
+{
+  "id": "platform-dependency",
+  "type": "builder",
+  "title": {
+    "pl": "Plan wyjścia na jednej stronie",
+    "en": "A one-page exit plan"
+  },
+  "intro": {
+    "pl": "Zrób go dla jednej usługi, tej, której utrata zabolałaby najbardziej.",
+    "en": "Write it for one service, the one whose loss would hurt most."
+  },
+  "fields": [
+    {
+      "id": "service",
+      "label": {
+        "pl": "Usługa",
+        "en": "Service"
+      },
+      "placeholder": {
+        "pl": "operator płatności",
+        "en": "payment provider"
+      }
+    },
+    {
+      "id": "stops",
+      "label": {
+        "pl": "Co przestanie działać i po jakim czasie",
+        "en": "What stops working and how soon"
+      },
+      "placeholder": {
+        "pl": "nowe zakupy od razu, odnowienia od pierwszego dnia miesiąca",
+        "en": "new purchases at once, renewals from the first of the month"
+      }
+    },
+    {
+      "id": "share",
+      "label": {
+        "pl": "Jaka część przychodu lub klientów od niej zależy",
+        "en": "What share of revenue or customers depends on it"
+      },
+      "placeholder": {
+        "pl": "około 90% przychodu",
+        "en": "about 90% of revenue"
+      }
+    },
+    {
+      "id": "data",
+      "label": {
+        "pl": "Co musimy mieć u siebie i jak często to pobieramy",
+        "en": "What we must keep ourselves and how often we download it"
+      },
+      "placeholder": {
+        "pl": "lista klientów i subskrypcji, co tydzień",
+        "en": "list of customers and subscriptions, weekly"
+      },
+      "multiline": true
+    },
+    {
+      "id": "other",
+      "label": {
+        "pl": "Druga opcja",
+        "en": "Second option"
+      },
+      "placeholder": {
+        "pl": "drugi operator, konto założone i zweryfikowane",
+        "en": "another provider, account opened and verified"
+      }
+    },
+    {
+      "id": "time",
+      "label": {
+        "pl": "Ile potrwa przejście",
+        "en": "How long switching will take"
+      },
+      "placeholder": {
+        "pl": "5 dni pracy, sprawdzone w próbie",
+        "en": "5 working days, checked in a drill"
+      }
+    },
+    {
+      "id": "bridge",
+      "label": {
+        "pl": "Jak działamy w międzyczasie",
+        "en": "How we work in the meantime"
+      },
+      "placeholder": {
+        "pl": "faktura i przelew, wiadomość do klientów gotowa",
+        "en": "invoice and transfer, message to customers ready"
+      }
+    },
+    {
+      "id": "trigger",
+      "label": {
+        "pl": "Po czym poznamy, że trzeba odejść",
+        "en": "How we will know it is time to leave"
+      },
+      "placeholder": {
+        "pl": "podwyżka powyżej 30% albo zmiana regulaminu, która wyklucza nasz produkt",
+        "en": "a price rise above 30% or a change of terms that excludes our product"
+      }
+    }
+  ],
+  "template": {
+    "pl": "PLAN WYJŚCIA: [[service]]\n\nCo staje: [[stops]].\nSkala: [[share]].\n\nDane u nas: [[data]].\nDruga opcja: [[other]].\nCzas przejścia: [[time]].\nW międzyczasie: [[bridge]].\n\nOdchodzimy, gdy: [[trigger]].\n\nOsoba odpowiedzialna:\nData ostatniej próby:\nNastępny przegląd: za 6 miesięcy.",
+    "en": "EXIT PLAN: [[service]]\n\nWhat stops: [[stops]].\nScale: [[share]].\n\nData we hold: [[data]].\nSecond option: [[other]].\nTime to switch: [[time]].\nIn the meantime: [[bridge]].\n\nWe leave when: [[trigger]].\n\nPerson responsible:\nDate of the last drill:\nNext review: in 6 months."
+  },
+  "article": {
+    "title": {
+      "pl": "Zależność od platformy lub modelu AI",
+      "en": "Depending on a platform or an AI model"
+    },
+    "url": {
+      "en": "https://japonics.io/startups/cookbook/platform-dependency",
+      "pl": "https://japonics.io/startupy/cookbook/zaleznosc-od-platformy"
+    },
+    "chapter": "product",
+    "checkedOn": "2026-12-22",
+    "validUntil": "2027-06-20",
+    "review": null
+  }
+}

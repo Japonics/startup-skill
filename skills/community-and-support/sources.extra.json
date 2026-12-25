@@ -1,0 +1,443 @@
+[
+ {
+  "topic": "EU help for companies",
+  "sources": [
+   {
+    "title": "Your Europe Business",
+    "url": "https://europa.eu/youreurope/business/index_en.htm",
+    "note": "Rules by topic and country.",
+    "opened": "2026-12-25"
+   },
+   {
+    "title": "Your Europe Advice",
+    "url": "https://europa.eu/youreurope/advice/index_en.htm",
+    "note": "Independent lawyers on EU rights, what the team cannot do.",
+    "opened": "2026-12-25"
+   },
+   {
+    "title": "SOLVIT",
+    "url": "https://ec.europa.eu/solvit/index_en.htm",
+    "note": "Problems with an authority in another EU country. Part of the page did not load.",
+    "opened": "2026-12-25"
+   },
+   {
+    "title": "Commission Recommendation 2013/461/EU on SOLVIT",
+    "url": "https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:32013H0461",
+    "note": "What SOLVIT covers and what it leaves out.",
+    "opened": "2026-12-25"
+   },
+   {
+    "title": "Your Europe: EU support tools for SMEs",
+    "url": "https://europa.eu/youreurope/business/growing/getting-funding-and-support/eu-support-tools-sme/index_en.htm",
+    "note": "Overview with the Enterprise Europe Network, hubs, help desks.",
+    "opened": "2026-12-25"
+   },
+   {
+    "title": "European IP Helpdesk",
+    "url": "https://intellectual-property-helpdesk.ec.europa.eu/index_en",
+    "note": "Free first-line support on intellectual property.",
+    "opened": "2026-12-25"
+   },
+   {
+    "title": "EUIPO: SME corner",
+    "url": "https://www.euipo.europa.eu/en/sme-corner",
+    "note": "Trade marks and designs for small companies.",
+    "opened": "2026-12-25"
+   },
+   {
+    "title": "EDPB: guide for small business",
+    "url": "https://www.edpb.europa.eu/sme_en",
+    "note": "Data protection explained for SMEs.",
+    "opened": "2026-12-25"
+   },
+   {
+    "title": "European Digital Innovation Hubs: catalogue",
+    "url": "https://european-digital-innovation-hubs.ec.europa.eu/edih-catalogue",
+    "note": "Search hubs by country and topic.",
+    "opened": "2026-12-25"
+   },
+   {
+    "title": "European Innovation Council: communities",
+    "url": "https://eic.ec.europa.eu/eic-communities_en",
+    "note": "Who can join and what for.",
+    "opened": "2026-12-25"
+   },
+   {
+    "title": "EIC Business Acceleration Services",
+    "url": "https://eic.ec.europa.eu/eic-funding-opportunities/bas_en",
+    "note": "Coaching, and which companies may use it.",
+    "opened": "2026-12-25"
+   },
+   {
+    "title": "EIT: business creation",
+    "url": "https://www.eit.europa.eu/activities/business-creation",
+    "note": "Support through the innovation communities.",
+    "opened": "2026-12-25"
+   },
+   {
+    "title": "Startup Europe",
+    "url": "https://digital-strategy.ec.europa.eu/en/policies/startup-europe",
+    "note": "The Commission's start-up networks.",
+    "opened": "2026-12-25"
+   },
+   {
+    "title": "Erasmus for Young Entrepreneurs",
+    "url": "https://www.erasmus-entrepreneurs.eu/",
+    "note": "Stay with an experienced entrepreneur abroad.",
+    "opened": "2026-12-25"
+   },
+   {
+    "title": "Your Europe: emergency number 112",
+    "url": "https://europa.eu/youreurope/citizens/travel/security-and-emergencies/emergency/index_en.htm",
+    "note": "112 across the EU.",
+    "opened": "2026-12-25"
+   }
+  ]
+ },
+ {
+  "topic": "Communities and learning",
+  "sources": [
+   {
+    "title": "Startup Grind: chapters",
+    "url": "https://www.startupgrind.com/chapters/",
+    "note": "Local chapters.",
+    "opened": "2026-12-25"
+   },
+   {
+    "title": "Techstars: Startup Weekend",
+    "url": "https://www.techstars.com/communities/startup-weekend",
+    "note": "Three-day event for teams and ideas.",
+    "opened": "2026-12-25"
+   },
+   {
+    "title": "Hacker News: guidelines",
+    "url": "https://news.ycombinator.com/newsguidelines.html",
+    "note": "How to ask there. The Ask page was open and active.",
+    "opened": "2026-12-25"
+   },
+   {
+    "title": "DEV: about",
+    "url": "https://dev.to/about",
+    "note": "Developer community.",
+    "opened": "2026-12-25"
+   },
+   {
+    "title": "Y Combinator: Startup School",
+    "url": "https://www.startupschool.org/",
+    "note": "Free course.",
+    "opened": "2026-12-25"
+   },
+   {
+    "title": "Y Combinator: co-founder matching",
+    "url": "https://www.ycombinator.com/cofounder-matching",
+    "note": "Free matching platform.",
+    "opened": "2026-12-25"
+   },
+   {
+    "title": "Y Combinator: Startup Library",
+    "url": "https://www.ycombinator.com/library",
+    "note": "Talks and essays.",
+    "opened": "2026-12-25"
+   },
+   {
+    "title": "Find A Helpline",
+    "url": "https://findahelpline.com/",
+    "note": "Crisis lines by country.",
+    "opened": "2026-12-25"
+   },
+   {
+    "title": "EBAN",
+    "url": "https://www.eban.org/",
+    "note": "Business angel networks in Europe.",
+    "opened": "2026-12-25"
+   },
+   {
+    "title": "Eurochambres",
+    "url": "https://www.eurochambres.eu/",
+    "note": "Chambers by country.",
+    "opened": "2026-12-25"
+   },
+   {
+    "title": "EURADA",
+    "url": "https://www.eurada.org/",
+    "note": "Regional development agencies.",
+    "opened": "2026-12-25"
+   }
+  ]
+ },
+ {
+  "topic": "Women and under-represented founders",
+  "sources": [
+   {
+    "title": "WEgate",
+    "url": "https://www.wegate.eu/",
+    "note": "European network.",
+    "opened": "2026-12-25"
+   },
+   {
+    "title": "Women TechEU",
+    "url": "https://eismea.ec.europa.eu/programmes/european-innovation-ecosystems/women-techeu_en",
+    "note": "Programme page.",
+    "opened": "2026-12-25"
+   },
+   {
+    "title": "Sieć Przedsiębiorczych Kobiet",
+    "url": "https://siecprzedsiebiorczychkobiet.pl/",
+    "note": "Poland.",
+    "opened": "2026-12-25"
+   },
+   {
+    "title": "bundesweite Gründerinnenagentur",
+    "url": "https://www.gruenderinnenagentur.de/home",
+    "note": "Germany.",
+    "opened": "2026-12-25"
+   },
+   {
+    "title": "encourageventures",
+    "url": "https://encourage-ventures.com/",
+    "note": "Germany, investors and mentors.",
+    "opened": "2026-12-25"
+   },
+   {
+    "title": "Willa",
+    "url": "https://hellowilla.co/",
+    "note": "France.",
+    "opened": "2026-12-25"
+   },
+   {
+    "title": "SISTA",
+    "url": "https://wearesista.com/",
+    "note": "France, access to investors.",
+    "opened": "2026-12-25"
+   },
+   {
+    "title": "French Tech Tremplin",
+    "url": "https://lafrenchtech.gouv.fr/en/programme/french-tech-tremplin/",
+    "note": "France, equal opportunities programme.",
+    "opened": "2026-12-25"
+   }
+  ]
+ },
+ {
+  "topic": "Poland",
+  "sources": [
+   {
+    "title": "Biznes.gov.pl: help centre",
+    "url": "https://www.biznes.gov.pl/pl/portal/03175",
+    "note": "Phone, chat, form.",
+    "opened": "2026-12-25"
+   },
+   {
+    "title": "Interpretacje podatkowe",
+    "url": "https://podatki.gov.pl/interpretacje-podatkowe",
+    "note": "Binding tax answer.",
+    "opened": "2026-12-25"
+   },
+   {
+    "title": "Krajowa Informacja Skarbowa",
+    "url": "https://www.gov.pl/web/kis",
+    "note": "Tax information.",
+    "opened": "2026-12-25"
+   },
+   {
+    "title": "Nieodpłatna pomoc prawna",
+    "url": "https://www.gov.pl/web/nieodplatna-pomoc",
+    "note": "Free legal help points.",
+    "opened": "2026-12-25"
+   },
+   {
+    "title": "Startup Poland",
+    "url": "https://startuppoland.org/",
+    "note": "Start-up foundation.",
+    "opened": "2026-12-25"
+   }
+  ]
+ },
+ {
+  "topic": "Germany",
+  "sources": [
+   {
+    "title": "Existenzgründungsportal",
+    "url": "https://www.existenzgruendungsportal.de/Navigation/DE/Home/home",
+    "note": "Ministry's portal for founders.",
+    "opened": "2026-12-25"
+   },
+   {
+    "title": "§ 89 AO",
+    "url": "https://www.gesetze-im-internet.de/ao_1977/__89.html",
+    "note": "Binding tax information and its fee.",
+    "opened": "2026-12-25"
+   },
+   {
+    "title": "BAFA: Unternehmensberatung",
+    "url": "https://www.bafa.de/DE/Wirtschaft/Beratung_Finanzierung/Unternehmensberatung/unternehmensberatung_node.html",
+    "note": "Subsidised consulting.",
+    "opened": "2026-12-25"
+   },
+   {
+    "title": "Startup-Verband",
+    "url": "https://startupverband.de/",
+    "note": "Association.",
+    "opened": "2026-12-25"
+   },
+   {
+    "title": "TEAM U",
+    "url": "https://www.team-u.de/",
+    "note": "Help in a company crisis.",
+    "opened": "2026-12-25"
+   }
+  ]
+ },
+ {
+  "topic": "France",
+  "sources": [
+   {
+    "title": "Service Public Entreprendre",
+    "url": "https://entreprendre.service-public.gouv.fr/",
+    "note": "Official information for businesses.",
+    "opened": "2026-12-25"
+   },
+   {
+    "title": "Bpifrance Création",
+    "url": "https://bpifrance-creation.fr/",
+    "note": "Guides for founders.",
+    "opened": "2026-12-25"
+   },
+   {
+    "title": "Réseau Entreprendre",
+    "url": "https://www.reseau-entreprendre.org/",
+    "note": "Accompaniment by business owners.",
+    "opened": "2026-12-25"
+   },
+   {
+    "title": "CNIL: TPE-PME",
+    "url": "https://www.cnil.fr/fr/thematiques/tpe-pme",
+    "note": "Data protection for small companies.",
+    "opened": "2026-12-25"
+   },
+   {
+    "title": "APESA",
+    "url": "https://www.apesa-france.com/",
+    "note": "Psychological support for business owners.",
+    "opened": "2026-12-25"
+   },
+   {
+    "title": "3114",
+    "url": "https://3114.fr/",
+    "note": "French suicide prevention number.",
+    "opened": "2026-12-25"
+   },
+   {
+    "title": "60 000 rebonds",
+    "url": "https://60000rebonds.com/",
+    "note": "After losing a company.",
+    "opened": "2026-12-25"
+   }
+  ]
+ },
+ {
+  "topic": "The Netherlands",
+  "sources": [
+   {
+    "title": "Business.gov.nl: contact",
+    "url": "https://business.gov.nl/contact/",
+    "note": "Which office answers which question.",
+    "opened": "2026-12-25"
+   },
+   {
+    "title": "KVK",
+    "url": "https://www.kvk.nl/en/",
+    "note": "Chamber of Commerce.",
+    "opened": "2026-12-25"
+   },
+   {
+    "title": "Higherlevel",
+    "url": "https://www.higherlevel.nl/",
+    "note": "Forum for entrepreneurs, new posts on the day of opening.",
+    "opened": "2026-12-25"
+   },
+   {
+    "title": "Stichting 155",
+    "url": "https://155.nl/",
+    "note": "Hotline for business owners who are stuck.",
+    "opened": "2026-12-25"
+   }
+  ]
+ },
+ {
+  "topic": "Estonia",
+  "sources": [
+   {
+    "title": "Estonian Business and Innovation Agency",
+    "url": "https://eis.ee/en/",
+    "note": "Services for companies.",
+    "opened": "2026-12-25"
+   },
+   {
+    "title": "County Development Centres",
+    "url": "https://www.arenduskeskused.ee/meist/english/",
+    "note": "Free consultations.",
+    "opened": "2026-12-25"
+   },
+   {
+    "title": "Startup Estonia",
+    "url": "https://startupestonia.ee/",
+    "note": "Ecosystem, no funding.",
+    "opened": "2026-12-25"
+   },
+   {
+    "title": "Estonian Chamber of Commerce and Industry",
+    "url": "https://www.koda.ee/en",
+    "note": "Members' legal advice, Enterprise Europe Network.",
+    "opened": "2026-12-25"
+   },
+   {
+    "title": "Andmekaitse Inspektsioon",
+    "url": "https://www.aki.ee/en",
+    "note": "Data protection advice.",
+    "opened": "2026-12-25"
+   }
+  ]
+ },
+ {
+  "topic": "United Kingdom",
+  "sources": [
+   {
+    "title": "Business.gov.uk: business support",
+    "url": "https://www.business.gov.uk/business-support/",
+    "note": "Support by topic.",
+    "opened": "2026-12-25"
+   },
+   {
+    "title": "GOV.UK: get help and support for your business",
+    "url": "https://www.gov.uk/get-business-support",
+    "note": "Lines for each nation.",
+    "opened": "2026-12-25"
+   },
+   {
+    "title": "Business & IP Centres",
+    "url": "https://www.bl.uk/bipc",
+    "note": "Free events and information at libraries.",
+    "opened": "2026-12-25"
+   },
+   {
+    "title": "HMRC clearance",
+    "url": "https://www.gov.uk/guidance/seeking-clearance-or-approval-for-a-transaction",
+    "note": "Certainty on a planned transaction.",
+    "opened": "2026-12-25"
+   },
+   {
+    "title": "Business Debtline",
+    "url": "https://businessdebtline.org/",
+    "note": "Free debt advice.",
+    "opened": "2026-12-25"
+   },
+   {
+    "title": "LawWorks",
+    "url": "https://www.lawworks.org.uk/",
+    "note": "Who legal clinics help.",
+    "opened": "2026-12-25"
+   }
+  ]
+ }
+]

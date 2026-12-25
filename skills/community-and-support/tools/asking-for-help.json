@@ -1,0 +1,99 @@
+{
+  "id": "asking-for-help",
+  "type": "builder",
+  "title": {
+    "pl": "Napisz prośbę o radę",
+    "en": "Write a request for advice"
+  },
+  "intro": {
+    "pl": "Jedna osoba, jedno pytanie. Gotowy tekst skopiuj do maila lub wiadomości.",
+    "en": "One person, one question. Copy the finished text into an email or a message."
+  },
+  "fields": [
+    {
+      "id": "name",
+      "label": {
+        "pl": "Imię osoby",
+        "en": "The person's name"
+      },
+      "placeholder": {
+        "pl": "Anna",
+        "en": "Anna"
+      }
+    },
+    {
+      "id": "why",
+      "label": {
+        "pl": "Dlaczego piszesz właśnie do niej",
+        "en": "Why you are writing to this person"
+      },
+      "placeholder": {
+        "pl": "W podcaście mówiła Pani o sprzedaży do sieci gabinetów",
+        "en": "In a podcast you talked about selling to clinic chains"
+      }
+    },
+    {
+      "id": "context",
+      "label": {
+        "pl": "Co robisz, w jednym zdaniu",
+        "en": "What you do, in one sentence"
+      },
+      "placeholder": {
+        "pl": "Pomagamy gabinetom wypełniać odwołane wizyty, mamy 4 płacących klientów",
+        "en": "We help clinics fill cancelled visits and have 4 paying customers"
+      }
+    },
+    {
+      "id": "tried",
+      "label": {
+        "pl": "Co już wiesz lub sprawdzono",
+        "en": "What you know or have tried"
+      },
+      "placeholder": {
+        "pl": "Trzy sieci poprosiły o pilotaż, każda chce go za darmo",
+        "en": "Three chains asked for a pilot, each wants it free"
+      },
+      "multiline": true
+    },
+    {
+      "id": "question",
+      "label": {
+        "pl": "Jedno pytanie",
+        "en": "One question"
+      },
+      "placeholder": {
+        "pl": "Czy zgodzić się na darmowy pilotaż, a jeśli tak, to jak długi?",
+        "en": "Should we agree to a free pilot, and if so, for how long?"
+      }
+    },
+    {
+      "id": "me",
+      "label": {
+        "pl": "Twój podpis",
+        "en": "Your signature"
+      },
+      "placeholder": {
+        "pl": "Ines Costa, adres strony",
+        "en": "Ines Costa, website address"
+      }
+    }
+  ],
+  "template": {
+    "pl": "Temat: Jedno pytanie: [[question]]\n\nDzień dobry, [[name]],\n\npiszę do Pani/Pana z konkretnego powodu: [[why]].\n\nKrótko o nas: [[context]].\n\nCo już wiemy: [[tried]].\n\nMoje pytanie: [[question]]\n\nWystarczą dwa zdania w odpowiedzi. Jeśli wygodniej porozmawiać, zadzwonię o dowolnej porze na 10 minut. Jeśli to zły moment, zrozumiem brak odpowiedzi.\n\nDam znać, co zrobiliśmy i z jakim skutkiem.\n\n[[me]]",
+    "en": "Subject: One question: [[question]]\n\nHello [[name]],\n\nI am writing to you for a specific reason: [[why]].\n\nBriefly about us: [[context]].\n\nWhat we know so far: [[tried]].\n\nMy question: [[question]]\n\nTwo sentences would be plenty. If a call is easier, I can ring at any time that suits you, for 10 minutes. If this is a bad moment, I will understand if you do not reply.\n\nI will let you know what we did and how it turned out.\n\n[[me]]"
+  },
+  "article": {
+    "title": {
+      "pl": "Mentor, doradca, inwestor: jak prosić o pomoc",
+      "en": "Mentor, adviser, investor: how to ask for help"
+    },
+    "url": {
+      "en": "https://japonics.io/startups/cookbook/asking-for-help",
+      "pl": "https://japonics.io/startupy/cookbook/jak-prosic-o-pomoc"
+    },
+    "chapter": "funding",
+    "checkedOn": "2026-12-22",
+    "validUntil": "2027-12-20",
+    "review": null
+  }
+}

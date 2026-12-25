@@ -1,0 +1,1309 @@
+{
+ "_about": "Data for store_scan.py. Package names are exact or end with *. Data types are a first guess to confirm in the SDK maker's own disclosure page, not a statement about the maker. Checked on the date below; read the sources again before each submission.",
+ "checked": "2026-12-25",
+ "sdks": [
+  {
+   "name": "Google Analytics for Firebase",
+   "category": "analytics",
+   "packages": [
+    "@react-native-firebase/analytics",
+    "firebase_analytics",
+    "FirebaseAnalytics",
+    "FirebaseAnalytics/*",
+    "com.google.firebase:firebase-analytics*",
+    "@capacitor-firebase/analytics"
+   ],
+   "apple_data": [
+    "Identifiers (Device ID)",
+    "Usage Data (Product Interaction)"
+   ],
+   "play_data": [
+    "Device or other IDs",
+    "App activity"
+   ],
+   "tracking": "depends",
+   "note": "Whether this is tracking depends on settings and links to advertising products. Read Google's own disclosure page for the SDK."
+  },
+  {
+   "name": "Firebase Crashlytics",
+   "category": "crash reports",
+   "packages": [
+    "@react-native-firebase/crashlytics",
+    "firebase_crashlytics",
+    "FirebaseCrashlytics",
+    "com.google.firebase:firebase-crashlytics*",
+    "@capacitor-firebase/crashlytics"
+   ],
+   "apple_data": [
+    "Diagnostics (Crash Data, Performance Data)",
+    "Identifiers (Device ID)"
+   ],
+   "play_data": [
+    "App info and performance (crash logs, diagnostics)",
+    "Device or other IDs"
+   ],
+   "tracking": "no"
+  },
+  {
+   "name": "Firebase Authentication",
+   "category": "sign-in",
+   "packages": [
+    "@react-native-firebase/auth",
+    "firebase_auth",
+    "FirebaseAuth",
+    "com.google.firebase:firebase-auth*",
+    "@capacitor-firebase/authentication"
+   ],
+   "apple_data": [
+    "Contact Info (email, phone, name as used)",
+    "Identifiers (User ID)"
+   ],
+   "play_data": [
+    "Personal info",
+    "User IDs"
+   ],
+   "tracking": "no"
+  },
+  {
+   "name": "Firebase Cloud Messaging",
+   "category": "push",
+   "packages": [
+    "@react-native-firebase/messaging",
+    "firebase_messaging",
+    "FirebaseMessaging",
+    "com.google.firebase:firebase-messaging*",
+    "@capacitor-firebase/messaging"
+   ],
+   "apple_data": [
+    "Identifiers (Device ID)"
+   ],
+   "play_data": [
+    "Device or other IDs"
+   ],
+   "tracking": "no"
+  },
+  {
+   "name": "Google Mobile Ads (AdMob)",
+   "category": "advertising",
+   "packages": [
+    "react-native-google-mobile-ads",
+    "google_mobile_ads",
+    "Google-Mobile-Ads-SDK",
+    "com.google.android.gms:play-services-ads*",
+    "@capacitor-community/admob"
+   ],
+   "apple_data": [
+    "Identifiers (Device ID)",
+    "Usage Data (Advertising Data)",
+    "Usage Data (Product Interaction)",
+    "Location (Coarse, worked out from IP)"
+   ],
+   "play_data": [
+    "Device or other IDs",
+    "App activity",
+    "Location (approximate)"
+   ],
+   "tracking": "likely",
+   "note": "The library adds the advertising ID permission to the merged Android manifest."
+  },
+  {
+   "name": "Meta SDK",
+   "category": "advertising and sign-in",
+   "packages": [
+    "react-native-fbsdk-next",
+    "react-native-fbsdk",
+    "flutter_facebook_auth",
+    "facebook_app_events",
+    "FBSDKCoreKit",
+    "FBSDKCoreKit/*",
+    "FBSDKLoginKit",
+    "FBAudienceNetwork",
+    "com.facebook.android:*",
+    "@capacitor-community/facebook-login"
+   ],
+   "apple_data": [
+    "Identifiers (Device ID)",
+    "Usage Data (Product Interaction)",
+    "Usage Data (Advertising Data)"
+   ],
+   "play_data": [
+    "Device or other IDs",
+    "App activity"
+   ],
+   "tracking": "likely",
+   "note": "The sign-in kit brings the core library, which can log events automatically. Switch automatic logging and advertiser ID collection off if you only want the login."
+  },
+  {
+   "name": "AppsFlyer",
+   "category": "attribution",
+   "packages": [
+    "react-native-appsflyer",
+    "appsflyer_sdk",
+    "AppsFlyerFramework",
+    "com.appsflyer:*"
+   ],
+   "apple_data": [
+    "Identifiers (Device ID)",
+    "Usage Data (Advertising Data)",
+    "Usage Data (Product Interaction)"
+   ],
+   "play_data": [
+    "Device or other IDs",
+    "App activity"
+   ],
+   "tracking": "likely"
+  },
+  {
+   "name": "Adjust",
+   "category": "attribution",
+   "packages": [
+    "react-native-adjust",
+    "adjust_sdk",
+    "Adjust",
+    "Adjust/*",
+    "com.adjust.sdk:*"
+   ],
+   "apple_data": [
+    "Identifiers (Device ID)",
+    "Usage Data (Advertising Data)",
+    "Usage Data (Product Interaction)"
+   ],
+   "play_data": [
+    "Device or other IDs",
+    "App activity"
+   ],
+   "tracking": "likely"
+  },
+  {
+   "name": "Branch",
+   "category": "attribution and deep links",
+   "packages": [
+    "react-native-branch",
+    "flutter_branch_sdk",
+    "Branch",
+    "BranchSDK",
+    "io.branch.sdk.android:*"
+   ],
+   "apple_data": [
+    "Identifiers (Device ID)",
+    "Usage Data (Advertising Data)",
+    "Usage Data (Product Interaction)"
+   ],
+   "play_data": [
+    "Device or other IDs",
+    "App activity"
+   ],
+   "tracking": "likely",
+   "note": "Apple says third-party deferred deep links that share an identity between companies' apps for ads need the tracking prompt."
+  },
+  {
+   "name": "Singular",
+   "category": "attribution",
+   "packages": [
+    "singular-react-native",
+    "singular_flutter_sdk",
+    "Singular-SDK",
+    "com.singular.sdk:*"
+   ],
+   "apple_data": [
+    "Identifiers (Device ID)",
+    "Usage Data (Advertising Data)",
+    "Usage Data (Product Interaction)"
+   ],
+   "play_data": [
+    "Device or other IDs",
+    "App activity"
+   ],
+   "tracking": "likely"
+  },
+  {
+   "name": "Kochava",
+   "category": "attribution",
+   "packages": [
+    "react-native-kochava-tracker",
+    "kochava_tracker",
+    "KochavaTracker*",
+    "com.kochava.*"
+   ],
+   "apple_data": [
+    "Identifiers (Device ID)",
+    "Usage Data (Advertising Data)"
+   ],
+   "play_data": [
+    "Device or other IDs"
+   ],
+   "tracking": "likely"
+  },
+  {
+   "name": "AppLovin",
+   "category": "advertising",
+   "packages": [
+    "react-native-applovin-max",
+    "applovin_max",
+    "AppLovinSDK",
+    "com.applovin:*"
+   ],
+   "apple_data": [
+    "Identifiers (Device ID)",
+    "Usage Data (Advertising Data)"
+   ],
+   "play_data": [
+    "Device or other IDs"
+   ],
+   "tracking": "likely"
+  },
+  {
+   "name": "Unity Ads or ironSource",
+   "category": "advertising",
+   "packages": [
+    "react-native-unity-ads",
+    "unity_ads_plugin",
+    "UnityAds",
+    "com.unity3d.ads:*",
+    "IronSourceSDK",
+    "com.ironsource.sdk:*"
+   ],
+   "apple_data": [
+    "Identifiers (Device ID)",
+    "Usage Data (Advertising Data)"
+   ],
+   "play_data": [
+    "Device or other IDs"
+   ],
+   "tracking": "likely"
+  },
+  {
+   "name": "TikTok Business SDK",
+   "category": "advertising",
+   "packages": [
+    "TikTokBusinessSDK",
+    "com.github.tiktok:*",
+    "tiktok_events_sdk"
+   ],
+   "apple_data": [
+    "Identifiers (Device ID)",
+    "Usage Data (Advertising Data)",
+    "Usage Data (Product Interaction)"
+   ],
+   "play_data": [
+    "Device or other IDs",
+    "App activity"
+   ],
+   "tracking": "likely"
+  },
+  {
+   "name": "Amplitude",
+   "category": "analytics",
+   "packages": [
+    "@amplitude/analytics-react-native",
+    "@amplitude/react-native",
+    "amplitude_flutter",
+    "Amplitude",
+    "AmplitudeSwift",
+    "com.amplitude:*"
+   ],
+   "apple_data": [
+    "Identifiers (Device ID)",
+    "Usage Data (Product Interaction)",
+    "Identifiers (User ID, if you set one)"
+   ],
+   "play_data": [
+    "Device or other IDs",
+    "App activity"
+   ],
+   "tracking": "no"
+  },
+  {
+   "name": "Mixpanel",
+   "category": "analytics",
+   "packages": [
+    "mixpanel-react-native",
+    "mixpanel_flutter",
+    "Mixpanel",
+    "Mixpanel-swift",
+    "com.mixpanel.android:*"
+   ],
+   "apple_data": [
+    "Identifiers (Device ID)",
+    "Usage Data (Product Interaction)",
+    "Identifiers (User ID, if you set one)"
+   ],
+   "play_data": [
+    "Device or other IDs",
+    "App activity"
+   ],
+   "tracking": "no"
+  },
+  {
+   "name": "PostHog",
+   "category": "analytics and session replay",
+   "packages": [
+    "posthog-react-native",
+    "posthog_flutter",
+    "PostHog",
+    "com.posthog:*"
+   ],
+   "apple_data": [
+    "Identifiers (Device ID)",
+    "Usage Data (Product Interaction)"
+   ],
+   "play_data": [
+    "Device or other IDs",
+    "App activity"
+   ],
+   "tracking": "no",
+   "note": "If session replay is on, Apple 2.5.14 asks for consent and a visible sign while recording."
+  },
+  {
+   "name": "Segment",
+   "category": "analytics hub",
+   "packages": [
+    "@segment/analytics-react-native",
+    "analytics-react-native",
+    "flutter_segment",
+    "Analytics",
+    "SegmentAnalytics",
+    "com.segment.analytics.*"
+   ],
+   "apple_data": [
+    "Identifiers (Device ID)",
+    "Usage Data (Product Interaction)"
+   ],
+   "play_data": [
+    "Device or other IDs",
+    "App activity"
+   ],
+   "tracking": "depends",
+   "note": "Forwards to further recipients: list each destination."
+  },
+  {
+   "name": "Session replay (Smartlook, UXCam, Hotjar, Clarity, FullStory)",
+   "category": "session recording",
+   "packages": [
+    "react-native-smartlook-analytics",
+    "flutter_smartlook",
+    "Smartlook*",
+    "react-native-ux-cam",
+    "flutter_uxcam",
+    "UXCam",
+    "@microsoft/react-native-clarity",
+    "clarity_flutter",
+    "Clarity",
+    "@fullstory/react-native",
+    "fullstory_flutter",
+    "FullStory",
+    "com.uxcam:*",
+    "com.microsoft.clarity:*",
+    "com.smartlook.*"
+   ],
+   "apple_data": [
+    "Usage Data (Product Interaction)",
+    "Identifiers (Device ID)",
+    "User Content (anything on the screen)"
+   ],
+   "play_data": [
+    "App activity",
+    "Device or other IDs",
+    "possibly every data type shown on screen"
+   ],
+   "tracking": "depends",
+   "note": "Apple 2.5.14: explicit consent and a clear indication when user activity is recorded. Mask inputs."
+  },
+  {
+   "name": "Sentry",
+   "category": "crash reports",
+   "packages": [
+    "@sentry/react-native",
+    "sentry_flutter",
+    "Sentry",
+    "Sentry/*",
+    "io.sentry:*",
+    "@sentry/capacitor"
+   ],
+   "apple_data": [
+    "Diagnostics (Crash Data, Performance Data)",
+    "Identifiers (User ID, if you set one)"
+   ],
+   "play_data": [
+    "App info and performance (crash logs, diagnostics)",
+    "Device or other IDs"
+   ],
+   "tracking": "no",
+   "note": "Replay and screenshots are settings: check them."
+  },
+  {
+   "name": "Bugsnag, Datadog or New Relic",
+   "category": "crash reports",
+   "packages": [
+    "@bugsnag/react-native",
+    "bugsnag_flutter",
+    "Bugsnag",
+    "com.bugsnag:*",
+    "@datadog/mobile-react-native",
+    "datadog_flutter_plugin",
+    "Datadog*",
+    "com.datadoghq:*",
+    "newrelic-react-native-agent",
+    "NewRelicAgent"
+   ],
+   "apple_data": [
+    "Diagnostics (Crash Data, Performance Data)",
+    "Usage Data (Product Interaction)"
+   ],
+   "play_data": [
+    "App info and performance (crash logs, diagnostics)",
+    "App activity"
+   ],
+   "tracking": "no"
+  },
+  {
+   "name": "OneSignal",
+   "category": "push and marketing",
+   "packages": [
+    "react-native-onesignal",
+    "onesignal_flutter",
+    "onesignal-expo-plugin",
+    "OneSignal",
+    "OneSignalXCFramework",
+    "com.onesignal:*"
+   ],
+   "apple_data": [
+    "Identifiers (Device ID)",
+    "Usage Data (Product Interaction)"
+   ],
+   "play_data": [
+    "Device or other IDs",
+    "App activity"
+   ],
+   "tracking": "depends",
+   "note": "Marketing pushes need an opt-in in the app and an opt-out (Apple 4.5.4)."
+  },
+  {
+   "name": "Braze, CleverTap, Customer.io or Klaviyo",
+   "category": "push and marketing",
+   "packages": [
+    "@braze/react-native-sdk",
+    "braze_plugin",
+    "BrazeKit",
+    "com.braze:*",
+    "clevertap-react-native",
+    "clevertap_plugin",
+    "CleverTap-iOS-SDK",
+    "com.clevertap.android:*",
+    "customerio-reactnative",
+    "klaviyo-react-native-sdk"
+   ],
+   "apple_data": [
+    "Identifiers (Device ID)",
+    "Usage Data (Product Interaction)",
+    "Contact Info"
+   ],
+   "play_data": [
+    "Device or other IDs",
+    "App activity",
+    "Personal info"
+   ],
+   "tracking": "depends"
+  },
+  {
+   "name": "Intercom, Zendesk or Crisp chat",
+   "category": "support chat",
+   "packages": [
+    "@intercom/intercom-react-native",
+    "intercom_flutter",
+    "Intercom",
+    "io.intercom.android:*",
+    "react-native-zendesk-messaging",
+    "zendesk_messaging",
+    "ZendeskSDKMessaging",
+    "zendesk.messaging:*",
+    "react-native-crisp-chat-sdk",
+    "crisp_chat",
+    "Crisp"
+   ],
+   "apple_data": [
+    "User Content (Customer Support)",
+    "Contact Info",
+    "Identifiers (Device ID)"
+   ],
+   "play_data": [
+    "Messages",
+    "Personal info",
+    "Device or other IDs"
+   ],
+   "tracking": "no"
+  },
+  {
+   "name": "Google Sign-In",
+   "category": "third-party sign-in",
+   "packages": [
+    "@react-native-google-signin/google-signin",
+    "google_sign_in",
+    "GoogleSignIn",
+    "com.google.android.gms:play-services-auth*",
+    "expo-google-sign-in",
+    "@codetrix-studio/capacitor-google-auth"
+   ],
+   "apple_data": [
+    "Contact Info (Name, Email)",
+    "Identifiers (User ID)"
+   ],
+   "play_data": [
+    "Personal info",
+    "User IDs"
+   ],
+   "tracking": "no"
+  },
+  {
+   "name": "Other social sign-in",
+   "category": "third-party sign-in",
+   "packages": [
+    "com.linkedin.*",
+    "react-native-linkedin",
+    "twitter_login",
+    "react-native-twitter-signin",
+    "react-native-kakao-login"
+   ],
+   "apple_data": [
+    "Contact Info (Name, Email)",
+    "Identifiers (User ID)"
+   ],
+   "play_data": [
+    "Personal info",
+    "User IDs"
+   ],
+   "tracking": "no"
+  },
+  {
+   "name": "Hosted sign-in (Auth0, Clerk, Supabase, Cognito, Descope)",
+   "category": "sign-in",
+   "packages": [
+    "react-native-auth0",
+    "auth0_flutter",
+    "Auth0",
+    "com.auth0.android:*",
+    "@clerk/clerk-expo",
+    "@clerk/expo",
+    "@supabase/supabase-js",
+    "supabase_flutter",
+    "Supabase",
+    "supabase-swift",
+    "io.github.jan-tennert.supabase:*",
+    "aws-amplify",
+    "amplify_auth_cognito",
+    "Amplify",
+    "@descope/react-native-sdk"
+   ],
+   "apple_data": [
+    "Contact Info",
+    "Identifiers (User ID)"
+   ],
+   "play_data": [
+    "Personal info",
+    "User IDs"
+   ],
+   "tracking": "no",
+   "note": "Social logins may be switched on in its console, which no file shows. Check."
+  },
+  {
+   "name": "RevenueCat",
+   "category": "in-app purchase",
+   "packages": [
+    "react-native-purchases",
+    "purchases_flutter",
+    "RevenueCat",
+    "RevenueCat/*",
+    "com.revenuecat.purchases:*",
+    "@revenuecat/purchases-capacitor"
+   ],
+   "apple_data": [
+    "Purchases (Purchase History)",
+    "Identifiers (User ID)"
+   ],
+   "play_data": [
+    "Financial info (purchase history)",
+    "User IDs"
+   ],
+   "tracking": "no"
+  },
+  {
+   "name": "Store billing library",
+   "category": "in-app purchase",
+   "packages": [
+    "react-native-iap",
+    "expo-iap",
+    "in_app_purchase",
+    "flutter_inapp_purchase",
+    "expo-in-app-purchases",
+    "com.android.billingclient:*",
+    "cordova-plugin-purchase"
+   ],
+   "apple_data": [
+    "Purchases (if your server keeps them)"
+   ],
+   "play_data": [
+    "Financial info (purchase history, if your server keeps it)"
+   ],
+   "tracking": "no"
+  },
+  {
+   "name": "Superwall, Adapty or Qonversion",
+   "category": "in-app purchase and paywall",
+   "packages": [
+    "@superwall/react-native-superwall",
+    "superwallkit_flutter",
+    "SuperwallKit",
+    "com.superwall.sdk:*",
+    "react-native-adapty",
+    "adapty_flutter",
+    "Adapty",
+    "io.adapty:*",
+    "react-native-qonversion",
+    "qonversion_flutter",
+    "Qonversion",
+    "io.qonversion.*"
+   ],
+   "apple_data": [
+    "Purchases (Purchase History)",
+    "Usage Data (Product Interaction)",
+    "Identifiers (Device ID)"
+   ],
+   "play_data": [
+    "Financial info (purchase history)",
+    "App activity",
+    "Device or other IDs"
+   ],
+   "tracking": "depends"
+  },
+  {
+   "name": "Stripe",
+   "category": "own payment",
+   "packages": [
+    "@stripe/stripe-react-native",
+    "flutter_stripe",
+    "Stripe",
+    "StripePaymentSheet",
+    "stripe-ios",
+    "com.stripe:*",
+    "@capacitor-community/stripe"
+   ],
+   "apple_data": [
+    "Financial Info, unless entered with the provider and never reachable by you"
+   ],
+   "play_data": [
+    "Financial info (as handled)"
+   ],
+   "tracking": "no",
+   "note": "Right for goods and services used outside the app. For digital content see the payment finding."
+  },
+  {
+   "name": "Other payment provider",
+   "category": "own payment",
+   "packages": [
+    "react-native-braintree-dropin-ui",
+    "flutter_braintree",
+    "Braintree",
+    "com.braintreepayments.api:*",
+    "PayPalCheckout",
+    "com.paypal.*",
+    "react-native-razorpay",
+    "razorpay_flutter",
+    "react-native-adyen",
+    "Adyen",
+    "com.adyen.checkout:*",
+    "Klarna*",
+    "com.klarna.*",
+    "przelewy24*",
+    "com.payu.*",
+    "mollie*"
+   ],
+   "apple_data": [
+    "Financial Info, unless entered with the provider and never reachable by you"
+   ],
+   "play_data": [
+    "Financial info (as handled)"
+   ],
+   "tracking": "no"
+  },
+  {
+   "name": "Google Maps or Mapbox",
+   "category": "maps",
+   "packages": [
+    "react-native-maps",
+    "google_maps_flutter",
+    "GoogleMaps",
+    "com.google.android.gms:play-services-maps*",
+    "@rnmapbox/maps",
+    "mapbox_maps_flutter",
+    "MapboxMaps",
+    "com.mapbox.maps:*",
+    "@capacitor/google-maps"
+   ],
+   "apple_data": [
+    "Location (as sent)",
+    "Identifiers (Device ID)"
+   ],
+   "play_data": [
+    "Location",
+    "Device or other IDs"
+   ],
+   "tracking": "no"
+  },
+  {
+   "name": "Location library",
+   "category": "location",
+   "packages": [
+    "expo-location",
+    "geolocator",
+    "location",
+    "react-native-geolocation-service",
+    "@react-native-community/geolocation",
+    "@capacitor/geolocation",
+    "react-native-background-geolocation",
+    "flutter_background_geolocation",
+    "com.google.android.gms:play-services-location*"
+   ],
+   "apple_data": [
+    "Location (Precise or Coarse), if it leaves the device"
+   ],
+   "play_data": [
+    "Location, if it leaves the device"
+   ],
+   "tracking": "no",
+   "ios_keys": [
+    "NSLocationWhenInUseUsageDescription"
+   ]
+  },
+  {
+   "name": "Camera library",
+   "category": "camera",
+   "packages": [
+    "expo-camera",
+    "camera",
+    "react-native-vision-camera",
+    "react-native-camera",
+    "mobile_scanner",
+    "expo-barcode-scanner",
+    "@capacitor/camera"
+   ],
+   "apple_data": [
+    "Photos or Videos, if they leave the device"
+   ],
+   "play_data": [
+    "Photos and videos, if they leave the device"
+   ],
+   "tracking": "no",
+   "ios_keys": [
+    "NSCameraUsageDescription"
+   ]
+  },
+  {
+   "name": "Photo picker library",
+   "category": "photos",
+   "packages": [
+    "expo-image-picker",
+    "image_picker",
+    "react-native-image-picker",
+    "react-native-image-crop-picker",
+    "expo-media-library",
+    "photo_manager"
+   ],
+   "apple_data": [
+    "Photos or Videos, if they leave the device"
+   ],
+   "play_data": [
+    "Photos and videos, if they leave the device"
+   ],
+   "tracking": "no",
+   "ios_keys": [
+    "NSPhotoLibraryUsageDescription"
+   ]
+  },
+  {
+   "name": "Audio recording or speech",
+   "category": "microphone",
+   "packages": [
+    "expo-av",
+    "expo-audio",
+    "record",
+    "flutter_sound",
+    "react-native-audio-recorder-player",
+    "speech_to_text",
+    "@react-native-voice/voice",
+    "expo-speech-recognition"
+   ],
+   "apple_data": [
+    "Audio Data, if it leaves the device"
+   ],
+   "play_data": [
+    "Audio, if it leaves the device"
+   ],
+   "tracking": "no",
+   "note": "expo-av and expo-audio also only play sound: then no microphone text is needed.",
+   "ios_keys": [
+    "NSMicrophoneUsageDescription"
+   ]
+  },
+  {
+   "name": "Contacts library",
+   "category": "contacts",
+   "packages": [
+    "expo-contacts",
+    "flutter_contacts",
+    "contacts_service",
+    "react-native-contacts",
+    "@capacitor-community/contacts"
+   ],
+   "apple_data": [
+    "Contacts, if they leave the device"
+   ],
+   "play_data": [
+    "Contacts, if they leave the device"
+   ],
+   "tracking": "no",
+   "note": "These are other people's data. Prefer the system contact picker.",
+   "ios_keys": [
+    "NSContactsUsageDescription"
+   ]
+  },
+  {
+   "name": "Health data library",
+   "category": "health",
+   "packages": [
+    "react-native-health",
+    "@kingstinct/react-native-healthkit",
+    "health",
+    "flutter_health_connect",
+    "react-native-health-connect",
+    "androidx.health.connect:*"
+   ],
+   "apple_data": [
+    "Health & Fitness, if it leaves the device"
+   ],
+   "play_data": [
+    "Health and fitness, if it leaves the device"
+   ],
+   "tracking": "no",
+   "note": "No advertising use, no storage in iCloud, organisation account on Google Play.",
+   "ios_keys": [
+    "NSHealthShareUsageDescription"
+   ]
+  },
+  {
+   "name": "Bluetooth library",
+   "category": "bluetooth",
+   "packages": [
+    "react-native-ble-plx",
+    "react-native-ble-manager",
+    "flutter_blue_plus",
+    "flutter_reactive_ble",
+    "@capacitor-community/bluetooth-le"
+   ],
+   "apple_data": [],
+   "play_data": [],
+   "tracking": "no",
+   "ios_keys": [
+    "NSBluetoothAlwaysUsageDescription"
+   ]
+  },
+  {
+   "name": "Face ID library",
+   "category": "biometrics",
+   "packages": [
+    "expo-local-authentication",
+    "local_auth",
+    "react-native-biometrics",
+    "react-native-keychain"
+   ],
+   "apple_data": [],
+   "play_data": [],
+   "tracking": "no",
+   "note": "The check stays on the device: usually nothing to declare.",
+   "ios_keys": [
+    "NSFaceIDUsageDescription"
+   ]
+  },
+  {
+   "name": "Calendar library",
+   "category": "calendar",
+   "packages": [
+    "expo-calendar",
+    "device_calendar",
+    "react-native-calendar-events"
+   ],
+   "apple_data": [
+    "Other data, if it leaves the device"
+   ],
+   "play_data": [
+    "Calendar, if it leaves the device"
+   ],
+   "tracking": "no",
+   "ios_keys": [
+    "NSCalendarsFullAccessUsageDescription"
+   ]
+  },
+  {
+   "name": "Motion sensors",
+   "category": "motion",
+   "packages": [
+    "expo-sensors",
+    "sensors_plus",
+    "pedometer",
+    "react-native-sensors"
+   ],
+   "apple_data": [
+    "Health & Fitness (Fitness), if it leaves the device"
+   ],
+   "play_data": [
+    "Health and fitness, if it leaves the device"
+   ],
+   "tracking": "no",
+   "note": "Raw accelerometer data may need no text; the pedometer does. Confirm.",
+   "ios_keys": [
+    "NSMotionUsageDescription"
+   ]
+  },
+  {
+   "name": "AI model called straight from the app",
+   "category": "third-party AI",
+   "packages": [
+    "openai",
+    "openai-react-native",
+    "dart_openai",
+    "chat_gpt_sdk",
+    "@anthropic-ai/sdk",
+    "@google/generative-ai",
+    "@google/genai",
+    "google_generative_ai",
+    "firebase_ai",
+    "@react-native-firebase/ai",
+    "com.aallam.openai:*",
+    "com.google.ai.client.generativeai:*",
+    "ai-sdk-rn",
+    "@ai-sdk/*"
+   ],
+   "apple_data": [
+    "User Content (what people type, say or upload)"
+   ],
+   "play_data": [
+    "whatever people type, say or upload",
+    "possibly Messages, Photos, Audio"
+   ],
+   "tracking": "no",
+   "note": "A key inside an app can be read out by anyone: call the model from your server."
+  },
+  {
+   "name": "Tracking prompt helper",
+   "category": "tracking prompt",
+   "packages": [
+    "expo-tracking-transparency",
+    "app_tracking_transparency",
+    "react-native-tracking-transparency",
+    "capacitor-plugin-app-tracking-transparency"
+   ],
+   "apple_data": [],
+   "play_data": [],
+   "tracking": "asks",
+   "note": "Present means somebody planned to track. Confirm what for, or remove it."
+  },
+  {
+   "name": "Over-the-air update tool",
+   "category": "code updates",
+   "packages": [
+    "expo-updates",
+    "react-native-code-push",
+    "@capgo/capacitor-updater",
+    "shorebird_code_push",
+    "@capawesome/capacitor-live-update"
+   ],
+   "apple_data": [],
+   "play_data": [],
+   "tracking": "no",
+   "note": "Use for fixes only. Apple 2.5.2 bars downloaded code that changes features. Google bars self-updates outside Play, allows interpreted code such as JavaScript, and holds you to its policies for it."
+  }
+ ],
+ "android_permissions": [
+  {
+   "permission": "ACCESS_BACKGROUND_LOCATION",
+   "level": "declare",
+   "why": "Background location is reviewed: only for a core feature that benefits the user, never for ads or analytics alone.",
+   "do": "Try foreground location first. Otherwise file the declaration with a video, and show the prominent disclosure before the prompt.",
+   "source": "https://support.google.com/googleplay/android-developer/answer/16558241"
+  },
+  {
+   "permission": "ACCESS_FINE_LOCATION",
+   "level": "justify",
+   "why": "Google announced a declaration for precise location and a location button for apps aimed at newer Android versions.",
+   "do": "Ask whether approximate location is enough. Read the current rule for your target level.",
+   "source": "https://support.google.com/googleplay/android-developer/answer/16558241"
+  },
+  {
+   "permission": "READ_MEDIA_IMAGES",
+   "level": "declare",
+   "why": "Broad photo access only if the system picker is not enough for the core feature.",
+   "do": "Use the Android photo picker and remove the permission, or file the declaration.",
+   "source": "https://support.google.com/googleplay/android-developer/answer/16558241"
+  },
+  {
+   "permission": "READ_MEDIA_VIDEO",
+   "level": "declare",
+   "why": "Same rule as for photos.",
+   "do": "Use the photo picker and remove it, or file the declaration.",
+   "source": "https://support.google.com/googleplay/android-developer/answer/16558241"
+  },
+  {
+   "permission": "READ_EXTERNAL_STORAGE",
+   "level": "justify",
+   "why": "Old broad storage permission.",
+   "do": "Limit it with maxSdkVersion or remove it.",
+   "source": "https://support.google.com/googleplay/android-developer/answer/16558241"
+  },
+  {
+   "permission": "MANAGE_EXTERNAL_STORAGE",
+   "level": "declare",
+   "why": "All-files access, only for file managers and similar.",
+   "do": "Use the storage access framework.",
+   "source": "https://support.google.com/googleplay/android-developer/answer/16558241"
+  },
+  {
+   "permission": "QUERY_ALL_PACKAGES",
+   "level": "declare",
+   "why": "Shows every installed app, which counts as sensitive data.",
+   "do": "Name the packages you need in <queries>.",
+   "source": "https://support.google.com/googleplay/android-developer/answer/16558241"
+  },
+  {
+   "permission": "READ_SMS",
+   "level": "declare",
+   "why": "SMS and call log permissions are for the default SMS, phone or assistant app and a few listed exceptions.",
+   "do": "Remove it. For codes use the SMS Retriever API.",
+   "source": "https://support.google.com/googleplay/android-developer/answer/16558241"
+  },
+  {
+   "permission": "SEND_SMS",
+   "level": "declare",
+   "why": "SMS and call log permissions are for the default SMS, phone or assistant app and a few listed exceptions.",
+   "do": "Remove it. For codes use the SMS Retriever API.",
+   "source": "https://support.google.com/googleplay/android-developer/answer/16558241"
+  },
+  {
+   "permission": "RECEIVE_SMS",
+   "level": "declare",
+   "why": "SMS and call log permissions are for the default SMS, phone or assistant app and a few listed exceptions.",
+   "do": "Remove it. For codes use the SMS Retriever API.",
+   "source": "https://support.google.com/googleplay/android-developer/answer/16558241"
+  },
+  {
+   "permission": "WRITE_SMS",
+   "level": "declare",
+   "why": "SMS and call log permissions are for the default SMS, phone or assistant app and a few listed exceptions.",
+   "do": "Remove it. For codes use the SMS Retriever API.",
+   "source": "https://support.google.com/googleplay/android-developer/answer/16558241"
+  },
+  {
+   "permission": "RECEIVE_MMS",
+   "level": "declare",
+   "why": "SMS and call log permissions are for the default SMS, phone or assistant app and a few listed exceptions.",
+   "do": "Remove it. For codes use the SMS Retriever API.",
+   "source": "https://support.google.com/googleplay/android-developer/answer/16558241"
+  },
+  {
+   "permission": "RECEIVE_WAP_PUSH",
+   "level": "declare",
+   "why": "SMS and call log permissions are for the default SMS, phone or assistant app and a few listed exceptions.",
+   "do": "Remove it. For codes use the SMS Retriever API.",
+   "source": "https://support.google.com/googleplay/android-developer/answer/16558241"
+  },
+  {
+   "permission": "READ_CALL_LOG",
+   "level": "declare",
+   "why": "SMS and call log permissions are for the default SMS, phone or assistant app and a few listed exceptions.",
+   "do": "Remove it. For codes use the SMS Retriever API.",
+   "source": "https://support.google.com/googleplay/android-developer/answer/16558241"
+  },
+  {
+   "permission": "WRITE_CALL_LOG",
+   "level": "declare",
+   "why": "SMS and call log permissions are for the default SMS, phone or assistant app and a few listed exceptions.",
+   "do": "Remove it. For codes use the SMS Retriever API.",
+   "source": "https://support.google.com/googleplay/android-developer/answer/16558241"
+  },
+  {
+   "permission": "PROCESS_OUTGOING_CALLS",
+   "level": "declare",
+   "why": "SMS and call log permissions are for the default SMS, phone or assistant app and a few listed exceptions.",
+   "do": "Remove it. For codes use the SMS Retriever API.",
+   "source": "https://support.google.com/googleplay/android-developer/answer/16558241"
+  },
+  {
+   "permission": "READ_CONTACTS",
+   "level": "justify",
+   "why": "Google announced that broad contact access is limited in favour of a system contact picker. Contacts are other people's data.",
+   "do": "Use the picker unless contacts are the core of the app.",
+   "source": "https://support.google.com/googleplay/android-developer/answer/16558241"
+  },
+  {
+   "permission": "WRITE_CONTACTS",
+   "level": "justify",
+   "why": "Google announced a declaration for managing contacts from a later target level.",
+   "do": "Use a system intent.",
+   "source": "https://support.google.com/googleplay/android-developer/answer/16558241"
+  },
+  {
+   "permission": "REQUEST_INSTALL_PACKAGES",
+   "level": "declare",
+   "why": "Only where installing packages is the core purpose. Never for updating yourself.",
+   "do": "Remove it.",
+   "source": "https://support.google.com/googleplay/android-developer/answer/16558241"
+  },
+  {
+   "permission": "BIND_ACCESSIBILITY_SERVICE",
+   "level": "declare",
+   "why": "Accessibility services are reviewed closely, with a declaration and a video.",
+   "do": "Use a narrower API unless the app helps people with disabilities.",
+   "source": "https://support.google.com/googleplay/android-developer/answer/16558241"
+  },
+  {
+   "permission": "BIND_VPN_SERVICE",
+   "level": "declare",
+   "why": "VPN declaration, organisation account and a description in the listing.",
+   "do": "Remove it unless VPN is the core of the app.",
+   "source": "https://support.google.com/googleplay/android-developer/answer/12564964"
+  },
+  {
+   "permission": "USE_EXACT_ALARM",
+   "level": "declare",
+   "why": "Only for alarm, timer and calendar apps.",
+   "do": "Use SCHEDULE_EXACT_ALARM, which the user grants, or an inexact reminder.",
+   "source": "https://support.google.com/googleplay/android-developer/answer/16558241"
+  },
+  {
+   "permission": "USE_FULL_SCREEN_INTENT",
+   "level": "declare",
+   "why": "Full-screen notifications have their own rule: mainly alarms and calls.",
+   "do": "Use a normal notification.",
+   "source": "https://support.google.com/googleplay/android-developer/answer/13392821"
+  },
+  {
+   "permission": "FOREGROUND_SERVICE*",
+   "level": "declare",
+   "why": "Each foreground service type needs a declaration with a description, a video and a use case.",
+   "do": "Check which library adds it and whether you need it.",
+   "source": "https://support.google.com/googleplay/android-developer/answer/13392821"
+  },
+  {
+   "permission": "BODY_SENSORS*",
+   "level": "declare",
+   "why": "Health permission: health apps declaration, strict limits on use.",
+   "do": "Newer target levels use the finer android.permission.health permissions.",
+   "source": "https://support.google.com/googleplay/android-developer/answer/16558241"
+  },
+  {
+   "permission": "health.*",
+   "level": "declare",
+   "why": "Health permission: health apps declaration, strict limits on use.",
+   "do": "Ask only for the types the screen shows.",
+   "source": "https://support.google.com/googleplay/android-developer/answer/16679511"
+  },
+  {
+   "permission": "AD_ID",
+   "level": "form",
+   "why": "The advertising ID is a device identifier for the Data safety form, and there is a separate advertising ID question.",
+   "do": "If you show no ads, remove it from the merged manifest.",
+   "source": "https://support.google.com/googleplay/android-developer/answer/10787469"
+  },
+  {
+   "permission": "SYSTEM_ALERT_WINDOW",
+   "level": "justify",
+   "why": "Draws over other apps. Users grant it in settings.",
+   "do": "Remove it unless it is the core feature. React Native adds it to debug builds only.",
+   "source": "https://support.google.com/googleplay/android-developer/answer/16558241"
+  },
+  {
+   "permission": "RECORD_AUDIO",
+   "level": "justify",
+   "why": "Microphone. Users must see why.",
+   "do": "Remove it if a library added it and nothing records.",
+   "source": "https://support.google.com/googleplay/android-developer/answer/16558241"
+  },
+  {
+   "permission": "CAMERA",
+   "level": "justify",
+   "why": "Camera. Users must see why.",
+   "do": "Remove it if the system camera or picker does the job.",
+   "source": "https://support.google.com/googleplay/android-developer/answer/16558241"
+  },
+  {
+   "permission": "READ_PHONE_STATE",
+   "level": "justify",
+   "why": "Gives phone identifiers. They may not be linked to resettable identifiers.",
+   "do": "Remove it.",
+   "source": "https://support.google.com/googleplay/android-developer/answer/10144311"
+  },
+  {
+   "permission": "PACKAGE_USAGE_STATS",
+   "level": "justify",
+   "why": "Shows which apps a person uses.",
+   "do": "Remove it unless it is the core feature.",
+   "source": "https://support.google.com/googleplay/android-developer/answer/16558241"
+  },
+  {
+   "permission": "ACCESS_LOCAL_NETWORK",
+   "level": "justify",
+   "why": "Google announced a declaration for apps aimed at newer Android versions.",
+   "do": "Use a device picker where possible.",
+   "source": "https://support.google.com/googleplay/android-developer/answer/16558241"
+  },
+  {
+   "permission": "NEARBY_WIFI_DEVICES",
+   "level": "justify",
+   "why": "Local network access.",
+   "do": "Use a device picker where possible.",
+   "source": "https://support.google.com/googleplay/android-developer/answer/16558241"
+  }
+ ],
+ "ios_usage_key_pattern": "^(NS[A-Za-z]+UsageDescription(Dictionary)?|NFCReaderUsageDescription)$",
+ "ios_usage_source": "https://developer.apple.com/documentation/bundleresources/protected-resources",
+ "ios_background_modes": {
+  "location": "Position while the app is closed. Reviewers want to see the feature. Say in the review notes where it starts and stops.",
+  "audio": "Audible content that goes on in the background. Silent audio to stay alive is refused.",
+  "voip": "Internet calls only.",
+  "fetch": "Short refreshes. Often switched on by default and unused: remove it if nothing uses it.",
+  "remote-notification": "Silent pushes that wake the app. Remove it if you only send visible ones.",
+  "processing": "Longer tasks under the task scheduler.",
+  "bluetooth-central": "Talks to a Bluetooth device while closed. The reviewer needs the device or a video.",
+  "bluetooth-peripheral": "Acts as a Bluetooth device while closed. The reviewer needs a video.",
+  "external-accessory": "Talks to a registered accessory. The reviewer needs the device or a video.",
+  "nearby-interaction": "Ultra-wideband sessions in the background."
+ },
+ "ios_background_source": "https://developer.apple.com/app-store/review/guidelines/#software-requirements",
+ "ios_entitlements": {
+  "com.apple.developer.healthkit": "HealthKit: disclose the exact health data, no advertising use, no iCloud storage (5.1.3).",
+  "com.apple.developer.networking.networkextension": "Network extension: VPN apps need an organisation account and a statement before use (5.4).",
+  "com.apple.developer.networking.vpn.api": "VPN: organisation account and a statement before use (5.4).",
+  "com.apple.developer.family-controls": "Screen Time controls: needs Apple's approval for distribution.",
+  "com.apple.developer.usernotifications.critical-alerts": "Critical alerts: needs Apple's approval.",
+  "com.apple.developer.storekit.custom-purchase-link.allowed-regions": "External purchase link: needs the terms, a reporting routine and the disclosure sheet. See references/payments-and-subscriptions.md.",
+  "com.apple.developer.storekit.external-purchase-link": "External purchase link: check that this form is still the current one. See references/payments-and-subscriptions.md.",
+  "com.apple.developer.in-app-payments": "Apple Pay: for goods and services used outside the app."
+ },
+ "required_reason_packages": [
+  "@react-native-async-storage/async-storage",
+  "shared_preferences",
+  "@capacitor/preferences",
+  "@capacitor/filesystem",
+  "react-native-mmkv",
+  "expo-file-system",
+  "expo-constants",
+  "react-native-device-info",
+  "device_info_plus",
+  "path_provider"
+ ],
+ "required_reason_code": {
+  "NSPrivacyAccessedAPICategoryUserDefaults": "\\bUserDefaults\\b|\\bNSUserDefaults\\b|@AppStorage\\b",
+  "NSPrivacyAccessedAPICategorySystemBootTime": "\\bsystemUptime\\b|\\bmach_absolute_time\\b",
+  "NSPrivacyAccessedAPICategoryDiskSpace": "volumeAvailableCapacity|\\bsystemFreeSize\\b|NSFileSystemFreeSize|\\bstatfs\\b",
+  "NSPrivacyAccessedAPICategoryFileTimestamp": "\\bcreationDateKey\\b|contentModificationDateKey|NSFileModificationDate|\\.modificationDate\\b",
+  "NSPrivacyAccessedAPICategoryActiveKeyboards": "\\bactiveInputModes\\b"
+ }
+}

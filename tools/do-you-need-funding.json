@@ -1,0 +1,219 @@
+{
+  "id": "do-you-need-funding",
+  "type": "decision",
+  "title": {
+    "pl": "Czego naprawdę Ci brakuje",
+    "en": "What you are really short of"
+  },
+  "questions": [
+    {
+      "id": "need",
+      "text": {
+        "pl": "Na co dziś brakuje pieniędzy?",
+        "en": "What are you short of money for today?"
+      },
+      "answers": [
+        {
+          "text": {
+            "pl": "Na zdobycie pierwszych klientów",
+            "en": "Winning the first customers"
+          },
+          "next": "paid"
+        },
+        {
+          "text": {
+            "pl": "Na zbudowanie pierwszej wersji",
+            "en": "Building the first version"
+          },
+          "next": "manual"
+        },
+        {
+          "text": {
+            "pl": "Na wzrost, bo chętnych jest więcej, niż możemy obsłużyć",
+            "en": "Growth, because demand is above what we can serve"
+          },
+          "next": "scale"
+        },
+        {
+          "text": {
+            "pl": "Na moje życie, zanim firma zacznie zarabiać",
+            "en": "My own living costs until the company earns"
+          },
+          "next": "home"
+        }
+      ]
+    },
+    {
+      "id": "paid",
+      "text": {
+        "pl": "Czy ktoś już zapłacił?",
+        "en": "Has anyone paid yet?"
+      },
+      "hint": {
+        "pl": "Liczy się przelew, umowa lub zaliczka. Deklaracja się nie liczy.",
+        "en": "A transfer, a contract or a deposit counts. A promise does not."
+      },
+      "answers": [
+        {
+          "text": {
+            "pl": "Tak",
+            "en": "Yes"
+          },
+          "next": "scale"
+        },
+        {
+          "text": {
+            "pl": "Jeszcze nie",
+            "en": "Not yet"
+          },
+          "next": "sell"
+        }
+      ]
+    },
+    {
+      "id": "manual",
+      "text": {
+        "pl": "Czy ten sam efekt da się dostarczyć pierwszym klientom ręcznie?",
+        "en": "Could you deliver the same result to the first customers by hand?"
+      },
+      "hint": {
+        "pl": "Na przykład jako usługę, w arkuszu albo gotowym narzędziem.",
+        "en": "For example as a service, in a spreadsheet or with an off-the-shelf tool."
+      },
+      "answers": [
+        {
+          "text": {
+            "pl": "Tak, przynajmniej kilku",
+            "en": "Yes, at least for a few"
+          },
+          "next": "sell"
+        },
+        {
+          "text": {
+            "pl": "Nie, potrzebne są badania, sprzęt lub certyfikat",
+            "en": "No, it takes research, hardware or a certificate"
+          },
+          "next": "grant"
+        }
+      ]
+    },
+    {
+      "id": "scale",
+      "text": {
+        "pl": "Czy firma może urosnąć wielokrotnie i czy chcesz ją kiedyś sprzedać?",
+        "en": "Could the company grow many times over, and do you want to sell it one day?"
+      },
+      "hint": {
+        "pl": "Fundusz zarabia na sprzedaży udziałów. Bez niej nie odzyska pieniędzy.",
+        "en": "A fund earns by selling its shares. Without a sale it does not get its money back."
+      },
+      "answers": [
+        {
+          "text": {
+            "pl": "Tak, na oba pytania",
+            "en": "Yes to both"
+          },
+          "next": "investor"
+        },
+        {
+          "text": {
+            "pl": "Nie. Chcę zyskownej firmy, którą kontroluję",
+            "en": "No. I want a profitable company that I control"
+          },
+          "next": "own"
+        }
+      ]
+    }
+  ],
+  "results": [
+    {
+      "id": "sell",
+      "title": {
+        "pl": "Najpierw sprzedaż",
+        "en": "Sales first"
+      },
+      "body": {
+        "pl": "Znajdź trzy osoby lub firmy, które zapłacą za ręczną wersję. Ich pieniądze będą małe, za to dowód będzie duży: pokażesz go potem każdemu inwestorowi.",
+        "en": "Find three people or companies who will pay for a manual version. The money will be small, but the proof will be big: you can show it to any investor later."
+      },
+      "articles": [
+        "first-10-customers",
+        "first-price"
+      ]
+    },
+    {
+      "id": "grant",
+      "title": {
+        "pl": "Dotacja lub program badawczy",
+        "en": "A grant or a research programme"
+      },
+      "body": {
+        "pl": "Koszt badań trudno pokryć z pierwszej sprzedaży. Sprawdź granty dla projektów technologicznych i policz, czy masz gotówkę na wkład własny i czas do refundacji.",
+        "en": "First sales rarely cover the cost of research. Look at grants for technology projects and check that you have cash for your own contribution and for the wait until reimbursement."
+      },
+      "articles": [
+        "money-map",
+        "grant-glossary"
+      ]
+    },
+    {
+      "id": "investor",
+      "title": {
+        "pl": "Inwestor ma sens",
+        "en": "An investor makes sense"
+      },
+      "body": {
+        "pl": "Zacznij od tabeli udziałów, żeby wiedzieć, ile oddajesz. Potem przygotuj deck i listę funduszy, które wchodzą na Twoim etapie.",
+        "en": "Start with the cap table so that you know what you give up. Then prepare the deck and a list of funds that invest at your stage."
+      },
+      "articles": [
+        "cap-table",
+        "pitch-deck"
+      ]
+    },
+    {
+      "id": "own",
+      "title": {
+        "pl": "Klienci i ewentualnie dług",
+        "en": "Customers and perhaps debt"
+      },
+      "body": {
+        "pl": "Rośnij z przedpłat i zysku. Pożyczkę rozważ, gdy masz podpisane zamówienia i wiesz, z czego ją spłacisz.",
+        "en": "Grow on prepayments and profit. Consider a loan when you have signed orders and know what will repay it."
+      },
+      "articles": [
+        "money-map",
+        "unit-economics"
+      ]
+    },
+    {
+      "id": "home",
+      "title": {
+        "pl": "To problem domowego budżetu",
+        "en": "This is a household budget problem"
+      },
+      "body": {
+        "pl": "Inwestor rzadko chce płacić za sam czas do namysłu. Policz, na ile miesięcy starczy Ci oszczędności, i ustal, czy możesz budować po godzinach albo na część etatu.",
+        "en": "Investors rarely pay for time to think. Work out how many months your savings last, and whether you can build after hours or alongside a part-time job."
+      },
+      "articles": [
+        "runway",
+        "talking-to-family"
+      ]
+    }
+  ],
+  "article": {
+    "title": {
+      "pl": "Czy w ogóle potrzebujesz finansowania",
+      "en": "Do you need funding at all"
+    },
+    "url": {
+      "en": "https://japonics.io/startups/cookbook/do-you-need-funding",
+      "pl": "https://japonics.io/startupy/cookbook/czy-potrzebujesz-finansowania"
+    },
+    "chapter": "funding",
+    "checkedOn": "2026-12-22",
+    "validUntil": "2027-12-20",
+    "review": null
+  }
+}

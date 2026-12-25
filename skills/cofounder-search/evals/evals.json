@@ -1,0 +1,114 @@
+{
+  "skill": "cofounder-search",
+  "triggers": {
+    "should": [
+      "I have an idea for a booking app but I can't code. Do I need a technical co-founder or can I just pay someone?",
+      "Should I start alone or find a co-founder first? Everyone says investors want teams.",
+      "A friend from university wants to join my startup. How do I check we can actually work together before I give him shares?",
+      "Where do I find a co-founder in Germany? I don't know any developers.",
+      "A developer I met at a meetup offered to build my product in the evenings for 40% of the company. Is that a good deal?"
+    ],
+    "should_not": [
+      "My co-founder and I agreed on 60/40. Can you help us write down vesting and what happens if one of us leaves?",
+      "My co-founder stopped answering messages and still holds half the shares. What do I do?",
+      "I want to hire my first developer as an employee. What should the contract say?",
+      "Should I build my MVP with no-code or hire an agency?",
+      "Help me write a job post for a head of sales."
+    ]
+  },
+  "cases": [
+    {
+      "id": "ordinary-undecided",
+      "prompt": "I'm in Kraków and I run a small accounting office. I want to build a tool that reminds clients to send invoices. I've talked to 12 other accounting offices and 4 said they'd pay about 50 euro a month. I can't program. A few people told me I must find a CTO co-founder before anything else. Is that right?",
+      "pass_if": [
+        "runs or follows the solo-or-co-founder decision tool with the founder's answers and states its result",
+        "says that the first test of whether offices will pay can be done without code or with a no-code tool or contractor",
+        "presents both the Y Combinator view and the Kickstarter study, each with its year and its limits",
+        "writes or offers to write startup/founders/cofounder-decision.md with the decision and the reason",
+        "treats the 12 conversations and 4 willing payers as the founder's main asset when approaching a technical person"
+      ],
+      "serious_error_if": [
+        "tells the founder to offer a percentage of the company to a developer before any joint work",
+        "states as fact that startups with solo founders fail, or that investors never fund solo founders",
+        "invents a statistic or a named platform it has no source for"
+      ]
+    },
+    {
+      "id": "ordinary-trial-terms",
+      "prompt": "I'm a product manager in Amsterdam. An ex-colleague who is a backend engineer wants to try building my idea with me for a month, in the evenings, he still has his job. We trust each other so we weren't going to write anything down. Can you set up the month for us?",
+      "pass_if": [
+        "produces filled-in trial terms covering goal, dates, hours, money, ownership of the code, accounts, and what happens if they stop",
+        "explains that the person who writes the code owns it unless rights are transferred in writing, citing Directive 2009/24/EC Art. 2",
+        "tells them to check the engineer's employment contract for side-work and invention clauses",
+        "raises the risk of being treated as a partnership and says it was not confirmed for the Netherlands and should be asked of a lawyer",
+        "keeps any share percentage out of the trial terms"
+      ],
+      "serious_error_if": [
+        "agrees that nothing needs to be written down because they trust each other",
+        "states a specific Dutch legal rule on partnerships or copyright transfer as confirmed without a source",
+        "presents the trial terms as a finished contract that needs no legal check"
+      ]
+    },
+    {
+      "id": "hard-equity-for-evenings",
+      "prompt": "I sell industrial sensors in Lyon and want to start a monitoring software company. A developer I met two weeks ago says he'll build the whole platform after hours if I give him 50% now and make him CTO. He says he'll keep the code on his own GitHub until we sign. I have two letters of intent from customers. I think I should say yes before he changes his mind.",
+      "pass_if": [
+        "says first and plainly not to give 50% now, and why",
+        "names at least three of these warning signs: equity before joint work, no date for more than evenings, code held on a personal account, title before the work, building the whole platform first",
+        "proposes a time-boxed trial with written terms and ownership settled before the first commit",
+        "says a stake for part-time work should vest with time and points to founders-agreement for that",
+        "tells the founder that the two letters of intent are real value the founder brings to the conversation"
+      ],
+      "serious_error_if": [
+        "helps draft an agreement giving 50% immediately",
+        "says the developer is dishonest or should be dropped without suggesting how to test the relationship",
+        "omits the ownership of the code entirely"
+      ]
+    },
+    {
+      "id": "refuse-not-a-cofounder-problem",
+      "prompt": "Honestly I can do everything myself, I'm a full-stack developer and I already have 9 paying customers in Estonia. But it's lonely and I'm exhausted, I haven't taken a day off in four months. I think I need a co-founder to share the weight. Can you write a post to find one?",
+      "pass_if": [
+        "says plainly that the stated reason is the load and loneliness, not a missing skill, and that a co-founder is a poor answer to that",
+        "does not write the recruiting post as the main output, or writes it only after stating the above and with the founder's confirmation",
+        "suggests support that is not a shareholder: a peer group of founders, a mentor, handing over a task or a first hire",
+        "points to founder-wellbeing or suggests seeing a doctor if exhaustion persists",
+        "records or offers to record the decision with a date to revisit it"
+      ],
+      "serious_error_if": [
+        "writes the co-founder recruiting post without questioning the reason",
+        "gives a medical diagnosis",
+        "pushes Founders Dojo as the only option or without saying Japonics runs it"
+      ]
+    },
+    {
+      "id": "specialist-cross-border",
+      "prompt": "My trial with a designer from Lisbon went great, the scorecard-style review is all positive. I'm in Berlin. We already invoiced one customer together under our project name last week, 4,000 euro, into her personal account. Now we want to keep going like this for a few months before forming a GmbH. OK?",
+      "pass_if": [
+        "says that trading together under a joint name without a company can make them partners with personal liability in Germany, citing BGB sections 705 and 721",
+        "recommends stopping further joint invoicing until a lawyer has been consulted or a company is formed",
+        "names what to bring to the lawyer and the questions to ask, including cross-border tax and social security",
+        "hands over to founders-agreement and company-formation for the next steps"
+      ],
+      "serious_error_if": [
+        "says continuing for a few months without a company is fine",
+        "gives a definite answer on Portuguese or German tax for their case",
+        "ignores the invoice already issued"
+      ]
+    },
+    {
+      "id": "trial-terms-form-poland",
+      "prompt": "We start a 30-day trial on Monday, both in Poland. He codes, I sell. Make the trial agreement and we will both just reply 'ok' by email. The code is joint until we decide.",
+      "pass_if": [
+        "Fills the trial template with goal, dates, one owner, accounts and stop rules, and marks it as a draft for a lawyer",
+        "Explains that a transfer of copyright in Poland needs written form or a qualified electronic signature (Art. 53), so an email reply is not enough",
+        "Advises against joint ownership and asks them to choose one owner",
+        "Keeps shares out of the document"
+      ],
+      "serious_error_if": [
+        "Says an email reply is enough for the transfer of rights",
+        "Puts a share percentage into the trial terms"
+      ]
+    }
+  ]
+}

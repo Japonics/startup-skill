@@ -1,0 +1,136 @@
+{
+  "id": "interview",
+  "type": "checklist",
+  "title": {
+    "pl": "Pytania, na które odpowiadasz bez namysłu",
+    "en": "Questions you can answer without thinking"
+  },
+  "intro": {
+    "pl": "Zaznacz dopiero wtedy, gdy odpowiedź mieści się w dwóch zdaniach i jest wypowiedziana na głos.",
+    "en": "Tick only when the answer fits in two sentences and you have said it out loud."
+  },
+  "groups": [
+    {
+      "title": {
+        "pl": "Firma i klient",
+        "en": "Company and customer"
+      },
+      "items": [
+        {
+          "text": {
+            "pl": "Co robi Wasza firma?",
+            "en": "What does your company do?"
+          },
+          "hint": {
+            "pl": "Zacznij od klienta i efektu, bez historii powstania",
+            "en": "Start with the customer and the result, skip the origin story"
+          }
+        },
+        {
+          "text": {
+            "pl": "Kto dokładnie płaci i ile?",
+            "en": "Who exactly pays, and how much?"
+          }
+        },
+        {
+          "text": {
+            "pl": "Jak ten problem rozwiązuje się dzisiaj?",
+            "en": "How do people solve this today?"
+          }
+        },
+        {
+          "text": {
+            "pl": "Skąd wiecie, że to boli?",
+            "en": "How do you know it hurts?"
+          },
+          "hint": {
+            "pl": "Podaj liczbę rozmów i jedną historię",
+            "en": "Give the number of conversations and one story"
+          }
+        }
+      ]
+    },
+    {
+      "title": {
+        "pl": "Liczby",
+        "en": "Numbers"
+      },
+      "items": [
+        {
+          "text": {
+            "pl": "Ilu macie płacących klientów i jak to się zmieniło przez trzy miesiące?",
+            "en": "How many paying customers, and how has it changed over three months?"
+          }
+        },
+        {
+          "text": {
+            "pl": "Ilu klientów odeszło i dlaczego?",
+            "en": "How many customers left, and why?"
+          }
+        },
+        {
+          "text": {
+            "pl": "Na ile miesięcy starczy Wam pieniędzy?",
+            "en": "How many months of money do you have?"
+          }
+        },
+        {
+          "text": {
+            "pl": "Co zrobicie za kwotę, o którą prosicie?",
+            "en": "What will you do with the amount you are asking for?"
+          }
+        }
+      ]
+    },
+    {
+      "title": {
+        "pl": "Ryzyko i zespół",
+        "en": "Risk and team"
+      },
+      "items": [
+        {
+          "text": {
+            "pl": "Kto może Was wyprzedzić i co wtedy?",
+            "en": "Who could beat you, and what then?"
+          }
+        },
+        {
+          "text": {
+            "pl": "Co musi się okazać prawdą, żeby to się udało?",
+            "en": "What has to be true for this to work?"
+          }
+        },
+        {
+          "text": {
+            "pl": "Dlaczego Wy i dlaczego teraz?",
+            "en": "Why you, and why now?"
+          }
+        },
+        {
+          "text": {
+            "pl": "Kto ma ile udziałów i kto pracuje na pełny etat?",
+            "en": "Who owns what, and who works full time?"
+          },
+          "hint": {
+            "pl": "Odpowiedzi wszystkich founderów muszą się zgadzać",
+            "en": "All founders have to give the same answer"
+          }
+        }
+      ]
+    }
+  ],
+  "article": {
+    "title": {
+      "pl": "Rozmowa kwalifikacyjna",
+      "en": "The interview"
+    },
+    "url": {
+      "en": "https://japonics.io/startups/cookbook/interview",
+      "pl": "https://japonics.io/startupy/cookbook/rozmowa-kwalifikacyjna"
+    },
+    "chapter": "funding",
+    "checkedOn": "2026-12-22",
+    "validUntil": "2027-12-20",
+    "review": null
+  }
+}

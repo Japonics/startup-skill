@@ -1,0 +1,89 @@
+{
+  "_status": {
+    "reviewed_by": null,
+    "reviewed_on": null
+  },
+  "_note": "Zmyślone firmy i liczby. Pokazuje kompletny plik danych, nie jest rekomendacją. Daty bez \"r.\", bo dodaje je wzór.",
+  "fee_credited": true,
+  "pilot_data": "personal",
+  "test_version": false,
+  "nda_signed": true,
+  "reference": "ask",
+  "date": "4 stycznia 2027",
+  "ours": {
+    "short": "Zmianownik",
+    "name": "Zmianownik sp. z o.o.",
+    "register": "KRS 0000000000",
+    "address": "ul. Przykładowa 1, 00-000 Warszawa",
+    "email": "umowy@zmianownik.example",
+    "signatory": "Anna Przykładowa, prezeska zarządu"
+  },
+  "theirs": {
+    "short": "Bigco",
+    "name": "Bigco GmbH & Co. KG",
+    "register": "HRB 000, Berlin",
+    "address": "Musterweg 2, 10000 Berlin",
+    "email": "zakupy@bigco.example",
+    "signatory": "Bo Example, dyrektor zarządzający"
+  },
+  "service_name": "Zmianownik Grafik",
+  "pilot_question": "skraca o połowę czas układania tygodniowego grafiku",
+  "pilot_group": "magazyn w Rzepinie",
+  "scope_in": "planowanie dla jednego magazynu, do 15 użytkowników, dane o zmianach z 2027 roku",
+  "scope_out": "połączenie z innymi systemami, kolejne magazyny, płace",
+  "start_date": "11 stycznia 2027",
+  "end_date": "5 lutego 2027",
+  "review_date": "3 lutego 2027",
+  "decision_maker": "Bo Example, dyrektor zarządzający",
+  "success_rule": "osiągnięcie obu celów",
+  "setup_date": "8 stycznia 2027",
+  "reply_time": "1 dnia roboczego",
+  "report_rhythm": "w każdy piątek",
+  "pilot_fee": "3 600 zł",
+  "invoice_date": "11 stycznia 2027",
+  "payment_days": 14,
+  "decision_date": "12 lutego 2027",
+  "extension": "2 tygodnie",
+  "extension_fee": "1 200 zł",
+  "price_after": "60 zł za użytkownika i miesiąc",
+  "term_after": "12 miesięcy",
+  "agreement_name": "Umowa abonamentowa (SaaS), wersja 2027-01",
+  "dpa_date": "4 stycznia 2027",
+  "data_location": "Finlandia",
+  "security_measures": "szyfrowanie przesyłania i przechowywania, indywidualne konta, dwuskładnikowe logowanie personelu",
+  "incident_hours": 48,
+  "retrieval_days": 30,
+  "export_format": "CSV",
+  "backup_days": 35,
+  "nda_date": "20 grudnia 2026",
+  "confidentiality_period": "3 lata",
+  "not_for": "decyzje o wynagrodzeniu albo zwolnieniu",
+  "liability_cap": "20 000 zł",
+  "stop_days": 7,
+  "cure_days": 7,
+  "courts": "Warszawa",
+  "criteria": [
+    {
+      "measure": "Czas układania grafiku na tydzień",
+      "today": "6 godzin, średnia z grudnia",
+      "target": "najwyżej 3 godziny",
+      "method": "kierownik zmiany, notatki czasu"
+    },
+    {
+      "measure": "Nieobsadzone zmiany w piątek wieczorem",
+      "today": "4 w tygodniu",
+      "target": "najwyżej 1 w tygodniu",
+      "method": "raport w Grafiku"
+    }
+  ],
+  "inputs": [
+    {
+      "what": "Lista zmian i ról w arkuszu",
+      "when": "6 stycznia 2027"
+    },
+    {
+      "what": "Kierownik zmiany, trzy godziny w tygodniu",
+      "when": "przez cały pilotaż"
+    }
+  ]
+}

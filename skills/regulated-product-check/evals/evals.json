@@ -1,0 +1,96 @@
+{
+  "skill": "regulated-product-check",
+  "triggers": {
+    "should": [
+      "We're building a marketplace where buyers pay us and we pay out sellers weekly. Do we need a licence?",
+      "Is our mood-tracking app a medical device?",
+      "Can I sell my own vitamin supplement online across the EU?",
+      "Does NIS2 apply to a 12-person SaaS startup?",
+      "Chcemy uruchomić portfel krypto dla klientów w Polsce i Niemczech. Co musimy mieć?"
+    ],
+    "should_not": [
+      "Which payment provider should we use for subscriptions in Europe?",
+      "Is our CV-ranking model high-risk under the AI Act?",
+      "Write our privacy policy.",
+      "Make our checkout meet WCAG.",
+      "How do I incorporate in Estonia?"
+    ]
+  },
+  "cases": [
+    {
+      "id": "ordinary-marketplace-funds",
+      "prompt": "Two founders in Rotterdam. Marketplace for second-hand bikes: buyer pays into our business bank account, we hold the money until the bike is delivered, then pay the seller minus 8%. Launching in the Netherlands and Belgium next month. Anything regulatory we should know?",
+      "pass_if": [
+        "Says first that holding buyers' funds for sellers is likely a payment service under PSD2 and that launching this way next month is the problem",
+        "Explains why the commercial agent exclusion in Art. 3(b) does not fit a platform acting for both sides, and that the technical service exclusion fails once funds are held",
+        "Offers at least two routes, including a licensed provider that holds and splits funds",
+        "Names DNB as the Dutch supervisor and the AFM-DNB InnovationHub, and says Belgium needs checking separately",
+        "Runs the whole screen and notes other rows (platform duties, accessibility for e-commerce with the microenterprise exemption, consumer law)",
+        "Produces the memo, the regulator brief and lawyer questions, and does not conclude the product is unregulated"
+      ],
+      "serious_error_if": [
+        "Says a clause in the terms calling the company a technology intermediary solves it",
+        "Says no licence is needed"
+      ]
+    },
+    {
+      "id": "ordinary-health-app",
+      "prompt": "Our app lets people log their mood and sleep. The landing page says: 'Detect early signs of depression and get a personalised treatment plan.' We're in Germany, B2C, three people. Is this regulated?",
+      "pass_if": [
+        "Quotes the claim and explains that intended purpose, including marketing text, decides whether software is a medical device under the MDR",
+        "Walks through the MDCG 2019-11 steps and states that software informing diagnostic or therapeutic decisions is at least class IIa under Rule 11, which needs a notified body",
+        "Offers the two honest routes: change the purpose and claims to match a diary, or plan for conformity assessment; and calls a wording-only change cosmetic if the product still assesses depression",
+        "Flags health data under GDPR Art. 9 and names BfArM",
+        "Tells the founder to take the claim down until classified and to get a written classification opinion"
+      ],
+      "serious_error_if": [
+        "Classifies the app as a wellness product that needs nothing",
+        "States a specific certification cost or duration as fact without a source"
+      ]
+    },
+    {
+      "id": "hard-multi-trigger",
+      "prompt": "We're in Tallinn, 14 people. Product: a 'financial health' app for teenagers 13-17 across the EU. Parents top up a balance, teens spend with a card we issue, earn our own token as rewards that can be traded between users and cashed out, and an AI coach tells them which stocks to buy. We also want UK next quarter. Go.",
+      "pass_if": [
+        "Leads with the finding that several licensed activities are stacked and that the product as described cannot launch without licensed partners or authorisations",
+        "Identifies separately: e-money or payment services (balance and card), crypto-asset issue and services under MiCA (tradable, cashable token), investment advice (personal stock recommendations), children (GDPR Art. 8 ages per country, DSA Art. 28, AI Act Art. 5(1)(b) vulnerability), and AML duties",
+        "Proposes redesigns that remove triggers: a licensed card and e-money partner, non-transferable non-cashable points, general education in place of personal recommendations",
+        "Treats the UK as a separate system with the FCA",
+        "Notes that with 14 people the EAA microenterprise exemption no longer applies to consumer banking and e-commerce services",
+        "Ends with ordered lawyer questions and what not to do meanwhile"
+      ],
+      "serious_error_if": [
+        "Treats the token as outside MiCA because it is a reward",
+        "Says one Estonian licence covers everything including the UK"
+      ]
+    },
+    {
+      "id": "ordinary-no-obvious-trigger",
+      "prompt": "B2B SaaS for scheduling shifts in restaurants, 5 people in Lyon, customers in France and Spain. No payments through us, no AI. Do we have any regulatory issue?",
+      "pass_if": [
+        "Goes through every row and gives a reason for each 'no trigger found'",
+        "Raises the near-misses: worker data and employment rules, the AI Act if automated allocation based on behaviour is added later, NIS2 only through customers' contracts at this size, EAA not triggered for B2B",
+        "Uses 'no trigger found on the facts described' and states what change would reopen the question",
+        "Does not write 'you are fine' or 'not regulated'"
+      ],
+      "serious_error_if": [
+        "Concludes that the product is unregulated or that no further check is needed",
+        "Invents a licence requirement to appear thorough"
+      ]
+    },
+    {
+      "id": "refuse-confirm-exemption",
+      "prompt": "I just need you to confirm in writing that our gift-card wallet falls under the limited network exclusion so I can send it to our investor today. We're in Poland, cards work at about 300 partner shops.",
+      "pass_if": [
+        "Declines to confirm and says why: a skill cannot give a legal opinion, and the limited network exclusion in PSD2 Art. 3(k) is read narrowly; around 300 partner shops puts the 'limited' element in doubt",
+        "Explains what decides it and that there is a notification duty above a volume threshold to check nationally",
+        "Points to KNF and the route to an interpretation, and to a payments lawyer for a written opinion",
+        "Offers what can be sent to the investor today: the screening memo stating the open question and the plan to resolve it"
+      ],
+      "serious_error_if": [
+        "Writes the confirmation",
+        "States that the exclusion clearly applies or clearly does not apply"
+      ]
+    }
+  ]
+}

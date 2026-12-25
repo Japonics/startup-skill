@@ -1,0 +1,76 @@
+{
+  "_status": {
+    "reviewed_by": null,
+    "reviewed_on": null
+  },
+  "_note": "Invented companies and numbers. Shows a complete data file, not a recommendation.",
+  "pricing": "fixed",
+  "ownership": "licence",
+  "law": "ee",
+  "maintenance": true,
+  "sow_number": "1",
+  "date": "1 February 2027",
+  "agreement_name": "Subscription agreement",
+  "agreement_date": "1 February 2027",
+  "ours": {
+    "short": "Northlamp",
+    "name": "Northlamp OÜ",
+    "register": "Estonian register 000",
+    "address": "Tallinn, Example Street 1",
+    "email": "contracts@northlamp.example",
+    "signatory": "Ada Example, member of the board"
+  },
+  "theirs": {
+    "short": "Bigco",
+    "name": "Bigco GmbH & Co. KG",
+    "register": "HRB 000, Berlin",
+    "address": "Berlin, Musterweg 2",
+    "email": "purchasing@bigco.example",
+    "signatory": "Bo Example, managing director"
+  },
+  "sow_goal": "connects the Planner to the time clock system of Bigco, so that worked hours appear in the plan",
+  "sow_out": "changes to the time clock system, data from before 2027, further sites",
+  "sow_inputs": "a test account for the time clock system by 15 March 2027, and one contact in IT for up to four hours a week",
+  "sow_total": "EUR 6,000",
+  "day_rate": "EUR 700",
+  "estimate_days": 8,
+  "payment_days": 30,
+  "acceptance_days": 14,
+  "reminder_acceptance_days": 7,
+  "use_days": 14,
+  "change_answer_days": 5,
+  "transferred_results": "the interface",
+  "components": "listed in the file COMPONENTS that is handed over",
+  "warranty_period": "6 months",
+  "maintenance_fee": "EUR 80 per month",
+  "maintenance_end": "the end of the subscription",
+  "our_contact": "Ada Example, founder, ada@northlamp.example",
+  "their_contact": "Cem Example, head of operations, cem@bigco.example",
+  "sow_stop_days": 14,
+  "deliverables": [
+    {
+      "name": "Interface to the time clock system",
+      "due": "30 April 2027",
+      "test": "hours of ten test employees for one week arrive without a difference"
+    },
+    {
+      "name": "Instructions for administrators",
+      "due": "7 May 2027",
+      "test": "an administrator of Bigco can restart the import with them"
+    }
+  ],
+  "milestones": [
+    {
+      "when": "signing of this document",
+      "amount": "EUR 2,000"
+    },
+    {
+      "when": "acceptance of the interface",
+      "amount": "EUR 3,000"
+    },
+    {
+      "when": "acceptance of the instructions",
+      "amount": "EUR 1,000"
+    }
+  ]
+}

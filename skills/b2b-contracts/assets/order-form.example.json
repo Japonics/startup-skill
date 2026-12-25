@@ -1,0 +1,90 @@
+{
+  "_status": {
+    "reviewed_by": null,
+    "reviewed_on": null
+  },
+  "_note": "Invented companies and numbers. Shows a complete data file, not a recommendation.",
+  "discount": true,
+  "renewal": "auto",
+  "purchase_order": true,
+  "data_act": true,
+  "early_exit": "refund",
+  "personal_data": true,
+  "special_terms": false,
+  "order_number": "2027-001",
+  "date": "1 February 2027",
+  "ours": {
+    "short": "Northlamp",
+    "name": "Northlamp OÜ",
+    "register": "Estonian register 000",
+    "vat": "EE000",
+    "address": "Tallinn, Example Street 1",
+    "email": "contracts@northlamp.example",
+    "signatory": "Ada Example, member of the board"
+  },
+  "theirs": {
+    "short": "Bigco",
+    "name": "Bigco GmbH & Co. KG",
+    "register": "HRB 000, Berlin",
+    "vat": "DE000",
+    "address": "Berlin, Musterweg 2",
+    "email": "purchasing@bigco.example",
+    "signatory": "Bo Example, managing director"
+  },
+  "service_name": "Northlamp Planner",
+  "agreement_name": "Subscription agreement",
+  "agreement_date": "1 February 2027",
+  "agreement_version": "2027-01",
+  "contract_total": "EUR 12,000",
+  "discount_text": "EUR 3 per user and month",
+  "discount_reason": "Bigco takes part in a case study",
+  "discount_end": "29 February 2028",
+  "list_price": "EUR 18 per user and month",
+  "overage": "charges the same unit price for the rest of the term after telling Bigco",
+  "start_date": "1 March 2027",
+  "end_date": "29 February 2028",
+  "renewal_period": "12 months",
+  "renewal_notice_days": 60,
+  "reminder_days": 30,
+  "billing": "the whole first term on the start date",
+  "invoice_address": "invoices@bigco.example",
+  "payment_days": 30,
+  "po_number": "PO-000",
+  "vat_treatment": "reverse charge, to be confirmed by the accountant",
+  "early_exit_share": "30 percent",
+  "our_contact": "Ada Example, founder, ada@northlamp.example",
+  "their_contact": "Cem Example, head of operations, cem@bigco.example",
+  "special_terms_text": "none",
+  "contract_documents": [
+    {
+      "name": "Subscription agreement",
+      "version": "2027-01"
+    },
+    {
+      "name": "Service level agreement",
+      "version": "2027-01"
+    },
+    {
+      "name": "Data processing agreement",
+      "version": "1 February 2027"
+    },
+    {
+      "name": "Security measures",
+      "version": "2027-01"
+    }
+  ],
+  "items": [
+    {
+      "item": "Planner, team plan",
+      "quantity": "60 users",
+      "price": "EUR 15 per user and month",
+      "total": "EUR 10,800"
+    },
+    {
+      "item": "Set-up and import",
+      "quantity": "once",
+      "price": "EUR 1,200",
+      "total": "EUR 1,200"
+    }
+  ]
+}

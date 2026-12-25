@@ -1,0 +1,280 @@
+{
+  "id": "eic-pre-accelerator",
+  "type": "calculator",
+  "title": {
+    "en": "Work out the budget and your share",
+    "pl": "Policz budżet i wkład własny"
+  },
+  "intro": {
+    "en": "Take the rate, the limits and the list of countries from the current call on the EIC page. The tool does not know them.",
+    "pl": "Stawkę, limity i listę krajów weź z aktualnego naboru na stronie EIC. Narzędzie ich nie zna."
+  },
+  "inputs": [
+    {
+      "id": "eligible",
+      "label": {
+        "en": "Is your country on the list of the call?",
+        "pl": "Czy Twój kraj jest na liście naboru?"
+      },
+      "hint": {
+        "en": "The programme is open only to selected countries.",
+        "pl": "Program jest otwarty tylko dla wybranych krajów."
+      },
+      "value": 1,
+      "options": [
+        {
+          "label": {
+            "en": "Yes, it is on the list",
+            "pl": "Tak, jest na liście"
+          },
+          "value": 1
+        },
+        {
+          "label": {
+            "en": "No",
+            "pl": "Nie"
+          },
+          "value": 0
+        }
+      ]
+    },
+    {
+      "id": "cost",
+      "label": {
+        "en": "Total project cost",
+        "pl": "Koszt całego projektu"
+      },
+      "unit": {
+        "en": "EUR",
+        "pl": "EUR"
+      },
+      "value": 900000,
+      "min": 0,
+      "max": 10000000,
+      "step": 10000
+    },
+    {
+      "id": "months",
+      "label": {
+        "en": "Project length",
+        "pl": "Długość projektu"
+      },
+      "unit": {
+        "en": "months",
+        "pl": "mies."
+      },
+      "value": 20,
+      "min": 1,
+      "max": 60,
+      "step": 1
+    },
+    {
+      "id": "have",
+      "label": {
+        "en": "Money you already have for the project",
+        "pl": "Pieniądze, które już masz na projekt"
+      },
+      "hint": {
+        "en": "From founders, an investor or sales",
+        "pl": "Od wspólników, inwestora albo ze sprzedaży"
+      },
+      "unit": {
+        "en": "EUR",
+        "pl": "EUR"
+      },
+      "value": 150000,
+      "min": 0,
+      "max": 10000000,
+      "step": 10000
+    },
+    {
+      "id": "rate",
+      "label": {
+        "en": "Share of costs covered by the grant",
+        "pl": "Część kosztów pokrywana przez dotację"
+      },
+      "hint": {
+        "en": "Invented example. Enter the current figure from the official page.",
+        "pl": "Zmyślony przykład. Wpisz aktualną wartość z oficjalnej strony."
+      },
+      "unit": {
+        "en": "%",
+        "pl": "%"
+      },
+      "value": 60,
+      "min": 1,
+      "max": 100,
+      "step": 1
+    },
+    {
+      "id": "cap",
+      "label": {
+        "en": "Highest grant in the call",
+        "pl": "Najwyższa dotacja w naborze"
+      },
+      "hint": {
+        "en": "Invented example. Enter the current figure from the official page.",
+        "pl": "Zmyślony przykład. Wpisz aktualną wartość z oficjalnej strony."
+      },
+      "unit": {
+        "en": "EUR",
+        "pl": "EUR"
+      },
+      "value": 800000,
+      "min": 0,
+      "max": 10000000,
+      "step": 10000
+    },
+    {
+      "id": "floor",
+      "label": {
+        "en": "Lowest grant in the call",
+        "pl": "Najniższa dotacja w naborze"
+      },
+      "hint": {
+        "en": "Invented example. Enter the current figure from the official page.",
+        "pl": "Zmyślony przykład. Wpisz aktualną wartość z oficjalnej strony."
+      },
+      "unit": {
+        "en": "EUR",
+        "pl": "EUR"
+      },
+      "value": 300000,
+      "min": 0,
+      "max": 10000000,
+      "step": 10000
+    },
+    {
+      "id": "advance",
+      "label": {
+        "en": "Part of the grant paid at the start",
+        "pl": "Część dotacji wypłacana na początku"
+      },
+      "hint": {
+        "en": "Invented example. Enter the current figure from the official page.",
+        "pl": "Zmyślony przykład. Wpisz aktualną wartość z oficjalnej strony."
+      },
+      "unit": {
+        "en": "%",
+        "pl": "%"
+      },
+      "value": 50,
+      "min": 0,
+      "max": 100,
+      "step": 1
+    }
+  ],
+  "outputs": [
+    {
+      "id": "grant",
+      "label": {
+        "en": "Grant",
+        "pl": "Dotacja"
+      },
+      "formula": "min(cost * rate / 100, cap)",
+      "format": "money",
+      "currency": "EUR",
+      "primary": true
+    },
+    {
+      "id": "own",
+      "label": {
+        "en": "Your share",
+        "pl": "Twój wkład"
+      },
+      "formula": "cost - grant",
+      "format": "money",
+      "currency": "EUR"
+    },
+    {
+      "id": "missing",
+      "label": {
+        "en": "Still missing",
+        "pl": "Brakuje jeszcze"
+      },
+      "formula": "max(0, own - have)",
+      "format": "money",
+      "currency": "EUR"
+    },
+    {
+      "id": "wait",
+      "label": {
+        "en": "Part of the grant you wait for",
+        "pl": "Część dotacji, na którą czekasz"
+      },
+      "formula": "grant * (100 - advance) / 100",
+      "format": "money",
+      "currency": "EUR"
+    },
+    {
+      "id": "monthly",
+      "label": {
+        "en": "Project cost per month",
+        "pl": "Koszt projektu na miesiąc"
+      },
+      "formula": "cost / months",
+      "format": "money",
+      "currency": "EUR"
+    }
+  ],
+  "verdicts": [
+    {
+      "when": "eligible == 0",
+      "tone": "bad",
+      "text": {
+        "en": "A company in this country cannot apply. Treat the numbers as practice and look at EIC Accelerator and national programmes.",
+        "pl": "Firma z tego kraju nie może złożyć wniosku. Liczby zostaw jako ćwiczenie i sprawdź EIC Accelerator oraz programy krajowe."
+      }
+    },
+    {
+      "when": "grant < floor",
+      "tone": "bad",
+      "text": {
+        "en": "The grant comes out below the lowest amount in the call. The project is too small for this programme, or important work is missing from it.",
+        "pl": "Dotacja wychodzi poniżej minimum naboru. Projekt jest za mały na ten program albo brakuje w nim ważnych prac."
+      }
+    },
+    {
+      "when": "cost * rate / 100 > cap",
+      "tone": "warn",
+      "text": {
+        "en": "The project exceeds the grant's upper limit. You cover every euro above it, so consider a narrower scope.",
+        "pl": "Projekt przekracza górny limit dotacji. Każde euro powyżej płacisz z własnych pieniędzy, więc rozważ węższy zakres."
+      }
+    },
+    {
+      "when": "missing > 0",
+      "tone": "warn",
+      "text": {
+        "en": "The budget fits the programme, but your own share is short. Find its source before you start writing.",
+        "pl": "Budżet pasuje do programu, ale brakuje wkładu własnego. Znajdź jego źródło, zanim zaczniesz pisać wniosek."
+      }
+    },
+    {
+      "when": "true",
+      "tone": "good",
+      "text": {
+        "en": "The budget is within the limits you entered and you can cover your share. What matters most now is evidence that the technology works.",
+        "pl": "Budżet mieści się w podanych limitach i masz na wkład własny. Teraz najważniejsze są dowody, że technologia działa."
+      }
+    }
+  ],
+  "note": {
+    "en": "Your own share and the part of the grant paid later have to come from elsewhere in the meantime. The result is only as current as the terms you entered.",
+    "pl": "Wkład własny i część dotacji wypłacaną później musisz w tym czasie sfinansować z innych źródeł. Wynik jest tak aktualny jak warunki, które wpiszesz."
+  },
+  "article": {
+    "title": {
+      "pl": "UE: EIC Pre-Accelerator",
+      "en": "EU: EIC Pre-Accelerator"
+    },
+    "url": {
+      "en": "https://japonics.io/startups/cookbook/eic-pre-accelerator",
+      "pl": "https://japonics.io/startupy/cookbook/eic-pre-accelerator"
+    },
+    "chapter": "programmes",
+    "checkedOn": "2026-12-22",
+    "validUntil": "2027-05-05",
+    "review": null
+  }
+}

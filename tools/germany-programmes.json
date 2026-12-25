@@ -1,0 +1,243 @@
+{
+  "id": "germany-programmes",
+  "type": "decision",
+  "title": {
+    "pl": "Od czego zacząć w Niemczech",
+    "en": "Where to start in Germany"
+  },
+  "intro": {
+    "pl": "Cztery pytania, jeden pierwszy krok.",
+    "en": "Four questions, one first step."
+  },
+  "questions": [
+    {
+      "id": "company",
+      "text": {
+        "pl": "Czy masz już zarejestrowaną firmę?",
+        "en": "Is your company already registered?"
+      },
+      "answers": [
+        {
+          "text": {
+            "pl": "Nie",
+            "en": "No"
+          },
+          "next": "uni"
+        },
+        {
+          "text": {
+            "pl": "Tak, w Niemczech",
+            "en": "Yes, in Germany"
+          },
+          "next": "need"
+        },
+        {
+          "text": {
+            "pl": "Tak, poza Niemcami",
+            "en": "Yes, outside Germany"
+          },
+          "next": "abroad"
+        }
+      ]
+    },
+    {
+      "id": "uni",
+      "text": {
+        "pl": "Czy ktoś w zespole studiuje, ma dyplom albo pracuje na uczelni?",
+        "en": "Is anyone in the team a student, graduate or researcher?"
+      },
+      "hint": {
+        "pl": "Potrzebna będzie uczelnia lub instytut w Niemczech, który złoży wniosek.",
+        "en": "You will need a university or institute in Germany to file the application."
+      },
+      "answers": [
+        {
+          "text": {
+            "pl": "Tak, a produkt jest innowacyjny",
+            "en": "Yes, and the product is innovative"
+          },
+          "next": "exist"
+        },
+        {
+          "text": {
+            "pl": "Nie",
+            "en": "No"
+          },
+          "next": "benefit"
+        }
+      ]
+    },
+    {
+      "id": "benefit",
+      "text": {
+        "pl": "Czy dostajesz niemiecki zasiłek dla bezrobotnych (ALG I)?",
+        "en": "Do you receive German unemployment benefit (ALG I)?"
+      },
+      "answers": [
+        {
+          "text": {
+            "en": "Yes, with enough benefit days left",
+            "pl": "Tak, i mam dość dni zasiłku"
+          },
+          "next": "gz"
+        },
+        {
+          "text": {
+            "pl": "Nie",
+            "en": "No"
+          },
+          "next": "region"
+        }
+      ]
+    },
+    {
+      "id": "need",
+      "text": {
+        "pl": "Na co potrzebujesz pieniędzy?",
+        "en": "What do you need the money for?"
+      },
+      "answers": [
+        {
+          "text": {
+            "pl": "Na rozwój trudnej technologii",
+            "en": "To develop difficult technology"
+          },
+          "next": "htgf"
+        },
+        {
+          "text": {
+            "pl": "Na sprzęt, lokal i pierwsze miesiące",
+            "en": "Equipment, premises and the first months"
+          },
+          "next": "kfw"
+        },
+        {
+          "text": {
+            "pl": "Mam prywatną osobę, która chce zainwestować",
+            "en": "I have a private person who wants to invest"
+          },
+          "next": "invest"
+        }
+      ]
+    }
+  ],
+  "results": [
+    {
+      "id": "exist",
+      "title": {
+        "pl": "Stypendium EXIST",
+        "en": "The EXIST start-up grant"
+      },
+      "body": {
+        "en": "Write to the university's start-up office before you register a company. The programme pays each team member a monthly living grant; the university applies for you.",
+        "pl": "Napisz do biura startupów na uczelni, zanim zarejestrujesz firmę. Program wypłaca każdej osobie w zespole miesięczne stypendium, a wniosek składa uczelnia."
+      },
+      "articles": [
+        "application-answer-bank",
+        "honest-validation"
+      ]
+    },
+    {
+      "id": "gz",
+      "title": {
+        "pl": "Gründungszuschuss",
+        "en": "Gründungszuschuss"
+      },
+      "body": {
+        "en": "Book a meeting at the employment agency before you start trading and ask how many benefit days you must still have. The decision is discretionary, so bring a solid plan and an opinion from a chamber or bank.",
+        "pl": "Umów rozmowę w urzędzie pracy, zanim zaczniesz działalność, i zapytaj, ile dni zasiłku musi Ci zostać. Decyzja jest uznaniowa, więc przygotuj dobry plan i opinię izby lub banku."
+      },
+      "articles": [
+        "runway"
+      ]
+    },
+    {
+      "id": "region",
+      "title": {
+        "pl": "Program kraju związkowego",
+        "en": "A programme of your federal state"
+      },
+      "body": {
+        "pl": "Sprawdź bank wspierający swojego landu. Przykłady: stypendium w Nadrenii Północnej-Westfalii i GründungsBONUS Plus w Berlinie.",
+        "en": "Check your state's development bank. Examples: the start-up grant in North Rhine-Westphalia and GründungsBONUS Plus in Berlin."
+      },
+      "articles": [
+        "accelerator-or-incubator"
+      ]
+    },
+    {
+      "id": "htgf",
+      "title": {
+        "pl": "High-Tech Gründerfonds",
+        "en": "High-Tech Gründerfonds"
+      },
+      "body": {
+        "en": "This is a fund, so you give up equity. It invests in young technology companies: check the age limit and the usual first cheque on its page.",
+        "pl": "To fundusz, więc oddajesz udziały. Inwestuje w młode firmy technologiczne: limit wieku i typową pierwszą inwestycję sprawdź na stronie."
+      },
+      "articles": [
+        "pitch-deck",
+        "term-sheet"
+      ]
+    },
+    {
+      "id": "kfw",
+      "title": {
+        "pl": "Kredyt KfW StartGeld",
+        "en": "The KfW StartGeld loan"
+      },
+      "body": {
+        "en": "A loan through an ordinary bank, with part of the bank's risk taken over by KfW. It is debt, so work out the instalments first.",
+        "pl": "Pożyczka przez zwykły bank, z częścią ryzyka po stronie KfW. To dług, więc najpierw policz raty."
+      },
+      "articles": [
+        "runway",
+        "money-map"
+      ]
+    },
+    {
+      "id": "invest",
+      "title": {
+        "pl": "INVEST dla prywatnego inwestora",
+        "en": "INVEST for a private investor"
+      },
+      "body": {
+        "en": "The state refunds part of the investor's money if you both apply before signing. Check with BAFA whether the guideline is still in force and at what rate.",
+        "pl": "Państwo zwraca inwestorowi część wpłaty, jeśli oboje złożycie wnioski przed podpisaniem umowy. Sprawdź w BAFA, czy wytyczne nadal obowiązują i jaka jest stawka."
+      },
+      "articles": [
+        "safe-and-convertible-loan",
+        "cap-table"
+      ]
+    },
+    {
+      "id": "abroad",
+      "title": {
+        "pl": "Najpierw oddział albo inny program",
+        "en": "A German branch first, or another programme"
+      },
+      "body": {
+        "pl": "Większość pieniędzy wymaga siedziby lub oddziału w Niemczech. Jeśli nie masz tam klientów ani zespołu, zacznij od programów unijnych i swojego kraju.",
+        "en": "Most of the money needs a seat or branch in Germany. If you have no customers or team there, start with EU programmes and your own country."
+      },
+      "articles": [
+        "eic-pre-accelerator",
+        "european-funds-and-angels"
+      ]
+    }
+  ],
+  "article": {
+    "title": {
+      "pl": "Niemcy: programy i pieniądze na start",
+      "en": "Germany: programmes and early money"
+    },
+    "url": {
+      "en": "https://japonics.io/startups/cookbook/germany-programmes",
+      "pl": "https://japonics.io/startupy/cookbook/niemcy-programy"
+    },
+    "chapter": "programmes",
+    "checkedOn": "2026-12-22",
+    "validUntil": "2026-12-31",
+    "review": null
+  }
+}

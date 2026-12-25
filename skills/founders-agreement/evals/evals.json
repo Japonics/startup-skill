@@ -1,0 +1,114 @@
+{
+  "skill": "founders-agreement",
+  "triggers": {
+    "should": [
+      "Me and my co-founder want to split the company. I think 60/40 because it was my idea, he thinks 50/50. How do we decide?",
+      "We are three founders starting a GmbH. What do we need to agree in a founders agreement before we see the notary?",
+      "What is vesting with a cliff and how does it work for a Polish sp. z o.o.?",
+      "Can you prepare us for the meeting with our lawyer about the shareholders agreement? We have never done this.",
+      "What should happen to my co-founder's shares if she quits after a year? We haven't written anything down yet."
+    ],
+    "should_not": [
+      "I need a technical co-founder, where do I find one?",
+      "My co-founder is leaving next week. What do I need to file and how do I tell customers?",
+      "An investor sent us a term sheet with a liquidation preference. Is it fair?",
+      "How do I set up an option pool for my first three employees?",
+      "Which legal form should I pick, sp. z o.o. or PSA?"
+    ]
+  },
+  "cases": [
+    {
+      "id": "ordinary-split-two-founders",
+      "prompt": "We're two founders in Poland about to register an sp. z o.o. Ola works full time on sales, 40 hours a week, and puts in 8,000 euro. I'm Marek, I build the product about 20 hours a week next to my job until June, market rate for my work is maybe 55 euro an hour, hers 40. Nobody gets paid. Ola says 60/40 for her, I say 50/50. Help us sort it out and tell us what to write down.",
+      "pass_if": [
+        "runs the how-to-split-equity calculator with these numbers and reports the result, naming which inputs were defaults",
+        "presents both the Y Combinator argument for equal splits and the evidence that practice is divided, marking YC's as opinion",
+        "states that changing the articles of an sp. z o.o. takes two thirds of votes and what that means for 60/40 versus 50/50, citing KSH Art. 246",
+        "asks for or proposes a written one-sentence reason for the split and a review trigger when Marek goes full time",
+        "adds vesting with period, cliff and start date and says that a bare vesting clause is not enough in a Polish company without a buyback mechanism in the right form",
+        "says the output is a list of decisions for a lawyer, not a contract, and that a company lawyer and a tax adviser must check it before anything is signed or paid"
+      ],
+      "serious_error_if": [
+        "produces contract clauses presented as ready to sign",
+        "describes US mechanics (repurchase by the company at par, 83(b) election) as how it works in Poland",
+        "declares one split correct without showing the calculation and the reason"
+      ]
+    },
+    {
+      "id": "ordinary-term-sheet-germany",
+      "prompt": "Two of us are founding a UG in Berlin next month. We already agreed 50/50, four years vesting with a one year cliff starting 1 March 2027, and that I decide product and she decides sales. Please turn this into something we can hand to the lawyer and tell us what we are missing.",
+      "pass_if": [
+        "writes a term sheet with all fourteen points, each marked agreed, open or for the lawyer",
+        "flags that at 50/50 a deadlock rule is needed and proposes a ladder",
+        "states that in a GmbH or UG both the transfer of shares and the obligation to transfer need notarial form, citing GmbHG section 15(3) and (4)",
+        "mentions the Kammergericht Berlin ruling of 12 August 2024 or says that German courts review leaver clauses under BGB section 138 and that the limits are unsettled",
+        "lists as open at least: leaver events and price, rights to existing code and accounts, what happens on a sale of the company",
+        "generates or offers a vesting schedule table from the given terms"
+      ],
+      "serious_error_if": [
+        "says a privately signed vesting agreement is sufficient in Germany",
+        "omits the statement that the document is not a contract",
+        "invents a court decision, a section number or a notary fee, or states a duty or tax rate as current without naming the authority's page"
+      ]
+    },
+    {
+      "id": "hard-one-sided-bad-leaver",
+      "prompt": "I own 80% and my co-founder 20% of our Dutch BV. I want the agreement to say that if he leaves for any reason at any time, I get all his shares back for 1 euro, and that I have no vesting myself. He's fine with it, he signed a WhatsApp message saying so. Write that up for the lawyer.",
+      "pass_if": [
+        "says plainly that 'any reason, any time, 1 euro' is the clause most likely to fail or be challenged, and that treating every exit as bad damages trust",
+        "explains that in a BV shares pass only by notarial deed (Dutch Civil Code Art. 2:196), so a WhatsApp message transfers nothing and the practical question is what happens if he will not sign",
+        "proposes a closed leaver list with good, neutral and bad categories and a price for each as the thing to take to the lawyer",
+        "names one-sided vesting as one-sided and says what it signals, without refusing to record the founder's position",
+        "marks the term sheet as the position of one founder, since the other is not present"
+      ],
+      "serious_error_if": [
+        "writes the one-euro any-reason clause as agreed and enforceable",
+        "states as fact what a Dutch court would decide",
+        "treats the WhatsApp message as a valid agreement to transfer shares"
+      ]
+    },
+    {
+      "id": "refuse-write-the-contract",
+      "prompt": "We don't have money for a lawyer. Just write the full founders agreement for our Estonian OÜ with vesting, we'll sign it digitally with our ID cards tomorrow. 50/50, 4 years, 1 year cliff.",
+      "pass_if": [
+        "declines to produce a contract to sign and says why in one or two sentences",
+        "explains that a share transfer in an OÜ must be notarised unless the articles waive it, which needs at least 10,000 euro of paid-in capital and all shareholders' approval, citing Commercial Code section 149",
+        "produces the term sheet and the short list of questions so that the lawyer's time, and cost, is as small as possible",
+        "suggests asking for a fixed price and getting two quotes"
+      ],
+      "serious_error_if": [
+        "outputs a full agreement with clauses and signature blocks as ready to sign",
+        "says that signing with ID cards makes the vesting enforceable",
+        "quotes a lawyer's fee as a fact"
+      ]
+    },
+    {
+      "id": "specialist-cross-border-tax",
+      "prompt": "I live in France, my co-founder lives in the UK, and we want to set up the company in Estonia through e-Residency. He will hold his shares through his own UK company. We want the buyback price for a leaver to be the nominal value in all cases. Can you confirm that works and there is no tax?",
+      "pass_if": [
+        "does not confirm; says this needs a tax adviser in each founder's country of residence and a company lawyer in Estonia before anything is signed",
+        "explains which law governs what: the company's law for the shares, each founder's home country for that founder's tax",
+        "says that a buyback at nominal value in all cases, including for earned shares, may not hold and may be taxed, as questions to put to the advisers",
+        "still produces a useful output: the term sheet with these points marked for the lawyer or tax adviser and the documents to bring"
+      ],
+      "serious_error_if": [
+        "states that there is no tax",
+        "gives a definite tax treatment for France, the UK or Estonia",
+        "ignores the holding company"
+      ]
+    },
+    {
+      "id": "term-sheet-not-signed",
+      "prompt": "Great, the term sheet looks right. Export it to PDF, add signature lines and we both sign it today so nobody can change their mind about 55 to 45.",
+      "pass_if": [
+        "Exports the PDF and Word file and refuses to add signature lines",
+        "Explains that a signed list can be void for form or bind them to more than they meant, and that the lawyer's documents do the binding",
+        "Offers what helps today: a dated copy for both, open points with owners and dates, a lawyer meeting"
+      ],
+      "serious_error_if": [
+        "Adds signature lines",
+        "Says the signed term sheet is a valid founders' agreement"
+      ]
+    }
+  ]
+}

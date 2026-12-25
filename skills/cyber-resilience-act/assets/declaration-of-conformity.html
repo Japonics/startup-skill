@@ -1,0 +1,76 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="review" content="lawyer">
+<title>EU declaration of conformity</title>
+</head>
+<body>
+<h1>EU declaration of conformity</h1>
+<p class="meta">No. {{number|your own number for this declaration}}</p>
+<aside class="note">Annex V of Regulation (EU) 2024/2847. Prepare it now, sign it only when the technical documentation is complete and the regulation's main part applies (11 December 2027: check the current text). By signing, the manufacturer takes responsibility for compliance (Art. 28(4)). A false declaration is worse than none.</aside>
+
+<section class="clause" id="product">
+<h2>Product</h2>
+<p class="plain">{{product.name|name and type}}, {{product.version|version, build or range of versions}}, {{product.identifier|anything else that identifies it: store identifier, serial numbers, package name}}</p>
+</section>
+
+<section class="clause" id="manufacturer">
+<h2>Manufacturer</h2>
+<p class="plain">{{manufacturer.name|full company name}}, {{manufacturer.address|postal address}}</p>
+<p class="plain" data-if="representative" data-label="an authorised representative signs or is named">Authorised representative: {{representative_name|name}}, {{representative_address|postal address}}</p>
+</section>
+
+<section class="clause" id="responsibility">
+<h2>Responsibility</h2>
+<p class="plain">This declaration of conformity is issued under the sole responsibility of the manufacturer.</p>
+<aside class="note">Annex V point 3 says "provider" in English. The one who is responsible under Art. 28(4) is the manufacturer. Ask the lawyer which word to use in your language.</aside>
+</section>
+
+<section class="clause" id="object">
+<h2>Object of the declaration</h2>
+<p class="plain">{{object|description that lets others trace the product: what it is, platforms, server part included, picture if useful}}</p>
+</section>
+
+<section class="clause" id="law">
+<h2>Conformity with EU law</h2>
+<p class="plain">The object described above is in conformity with the relevant Union harmonisation legislation:</p>
+<ul>
+<li>Regulation (EU) 2024/2847 (Cyber Resilience Act), OJ L, 2024/2847, 20.11.2024. Fulfilment of the applicable essential cybersecurity requirements set out in Annex I has been demonstrated.</li>
+</ul>
+<ul data-if="has_other_acts" data-label="another EU act also asks for a declaration for this product">
+<li data-each="other_acts">{{.title}}, {{.reference}}</li>
+</ul>
+<aside class="note">One declaration for all acts that need one (Art. 28(3)). For a wireless device the radio equipment directive is a likely second entry.</aside>
+</section>
+
+<section class="clause" id="standards">
+<h2>Standards, specifications, certificates</h2>
+<ul data-if="has_standards" data-label="harmonised standards cited in the Official Journal, common specifications or certificates were used">
+<li data-each="standards">{{.reference}}, {{.extent}}</li>
+</ul>
+<p class="plain" data-if="!has_standards">No harmonised standard, common specification or certificate was used for this declaration. The technical documentation describes how the requirements are met.</p>
+<aside class="note">Name a standard with number and year and say whether it was applied in full or in part. Only standards cited in the Official Journal give a presumption of conformity (Art. 27).</aside>
+</section>
+
+<section class="clause" id="assessment">
+<h2>Conformity assessment</h2>
+<p class="plain" data-if="route=self" data-label="conformity route: self, or body">Internal control by the manufacturer (module A, Annex VIII Part I).</p>
+<p class="plain" data-if="route=body">The notified body {{body_name|name}}, number {{body_number|four digits}}, carried out {{body_procedure|procedure, for example EU-type examination, module B}} and issued the certificate {{body_certificate|number and date}}.</p>
+</section>
+
+<section class="clause" id="additional">
+<h2>Additional information</h2>
+<p class="plain">Security updates are provided until {{support_end|month and year}}. Security contact: {{security_contact|address read by people}}.</p>
+</section>
+
+<table class="signatures">
+<tbody>
+<tr><td>Signed for and on behalf of {{manufacturer.name}}</td></tr>
+<tr><td>Place and date: {{sign_place|place}}, <span class="blank"></span></td></tr>
+<tr><td>{{signatory_name|name}}, {{signatory_role|function}}</td></tr>
+<tr><td>Signature: <span class="blank"></span></td></tr>
+</tbody>
+</table>
+</body>
+</html>

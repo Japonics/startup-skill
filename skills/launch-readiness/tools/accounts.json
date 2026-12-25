@@ -1,0 +1,104 @@
+{
+  "id": "accounts",
+  "type": "checklist",
+  "title": {
+    "pl": "Zaznacz to, co już należy do firmy",
+    "en": "Tick what the company already owns"
+  },
+  "intro": {
+    "pl": "Zaznacz konto, jeśli ma firmowy adres, firmową płatność i dwóch administratorów.",
+    "en": "Tick an account if it has a company address, a company payment method and two administrators."
+  },
+  "groups": [
+    {
+      "title": {
+        "pl": "Bez tego firma staje",
+        "en": "The business stops without these"
+      },
+      "items": [
+        {
+          "text": {
+            "pl": "Domena i DNS",
+            "en": "Domain and DNS"
+          }
+        },
+        {
+          "text": {
+            "pl": "Poczta firmowa",
+            "en": "Company email"
+          }
+        },
+        {
+          "text": {
+            "pl": "Repozytorium kodu",
+            "en": "Code repository"
+          }
+        },
+        {
+          "text": {
+            "pl": "Chmura i hosting",
+            "en": "Cloud and hosting"
+          }
+        },
+        {
+          "text": {
+            "pl": "Operator płatności",
+            "en": "Payment provider"
+          }
+        }
+      ]
+    },
+    {
+      "title": {
+        "pl": "To trudno odzyskać",
+        "en": "These are hard to recover"
+      },
+      "items": [
+        {
+          "text": {
+            "pl": "Konta deweloperskie w sklepach z aplikacjami",
+            "en": "Developer accounts in the app stores"
+          }
+        },
+        {
+          "text": {
+            "pl": "Profile społecznościowe",
+            "en": "Social media profiles"
+          }
+        },
+        {
+          "text": {
+            "pl": "Analityka i konta reklamowe",
+            "en": "Analytics and ad accounts"
+          }
+        },
+        {
+          "text": {
+            "pl": "Pliki projektu graficznego",
+            "en": "Design files"
+          }
+        },
+        {
+          "text": {
+            "pl": "Klucze i konta w usługach AI",
+            "en": "Keys and accounts in AI services"
+          }
+        }
+      ]
+    }
+  ],
+  "article": {
+    "title": {
+      "pl": "Konta, które powinny należeć do firmy",
+      "en": "Accounts your company should own"
+    },
+    "url": {
+      "en": "https://japonics.io/startups/cookbook/accounts-your-company-should-own",
+      "pl": "https://japonics.io/startupy/cookbook/konta-nalezace-do-firmy"
+    },
+    "chapter": "product",
+    "checkedOn": "2026-12-22",
+    "validUntil": "2027-06-20",
+    "review": "lawyer"
+  }
+}
