@@ -1,0 +1,98 @@
+{
+  "_note": "Zmyślone osoby, firmy i numery. Pokazuje kompletny plik danych, a nie zalecenie.",
+  "_status": {
+    "reviewed_by": null,
+    "reviewed_on": null
+  },
+  "company": {
+    "name": "Zimna Lampa sp. z o.o.",
+    "register": "KRS 0000000000, NIP 0000000000"
+  },
+  "date": "20 grudnia 2026",
+  "keeper": "Ewa Przykładowa",
+  "has_marks": true,
+  "has_designs": false,
+  "has_in": true,
+  "has_out": false,
+  "has_gaps": true,
+  "marks": [
+    {
+      "mark": "ZIMNA LAMPA (słowny)",
+      "number": "Urząd Patentowy RP, zgłoszenie Z.000000",
+      "owner": "Jan Przykładowy, umowa przeniesienia na spółkę z 20 grudnia 2026",
+      "classes": "9, 42",
+      "status": "termin sprzeciwu do 2 lutego 2027"
+    }
+  ],
+  "unregistered": "nie dotyczy",
+  "domains": [
+    {
+      "name": "zimnalampa.example",
+      "holder": "Zimna Lampa sp. z o.o.",
+      "renewal": "1 lipca 2027",
+      "access": "prezeska i główny programista"
+    }
+  ],
+  "works": [
+    {
+      "work": "Grafik, aplikacja webowa",
+      "place": "git.zimnalampa.example/grafik",
+      "authors": "Jan Przykładowy, jeden pracownik",
+      "document": "umowa przeniesienia z 18 grudnia 2026, podpisy kwalifikowane; umowa o pracę z 1 września 2026",
+      "state": "pokryte"
+    },
+    {
+      "work": "Moduł importu",
+      "place": "git.zimnalampa.example/import",
+      "authors": "współpracowniczka Ola Wzorcowa",
+      "document": "tylko faktura",
+      "state": "luka"
+    }
+  ],
+  "ownership_table": "ownership-table, 19 grudnia 2026",
+  "oss_inventory": "open-source-inventory, 19 grudnia 2026",
+  "designs": [
+    {
+      "right": "ikona aplikacji",
+      "number": "brak",
+      "owner": "brak",
+      "status": "brak"
+    }
+  ],
+  "unregistered_designs": "nowa ikona aplikacji, od 1 października 2026",
+  "licences_in": [
+    {
+      "what": "Dane map",
+      "from": "Przykład Mapy S.A.",
+      "contract": "warunki z 1 maja 2026, wypowiedzenie miesięczne",
+      "change": "tak"
+    }
+  ],
+  "licences_out": [
+    {
+      "what": "brak",
+      "to": "brak",
+      "exclusive": "nie",
+      "contract": "brak"
+    }
+  ],
+  "secrets": [
+    {
+      "name": "Model prognozy absencji",
+      "who": "prezeska, główny programista",
+      "how": "osobne repozytorium, rejestr dostępu, zobowiązania w umowach"
+    }
+  ],
+  "disputes": "Brak znanych",
+  "gaps": [
+    {
+      "gap": "Brak przeniesienia praw do modułu importu",
+      "risk": "wysokie: część sprzedawanego produktu",
+      "repair": "umowa przeniesienia praw albo napisanie modułu od nowa",
+      "owner": "Ewa Przykładowa, 31 stycznia 2027"
+    }
+  ],
+  "confirmed_by": "Ewa Przykładowa, prezeska zarządu",
+  "checked_on": "20 grudnia 2026",
+  "unchecked": "warunki licencji dwóch zestawów ikon"
+}

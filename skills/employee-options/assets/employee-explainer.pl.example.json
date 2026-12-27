@@ -1,0 +1,55 @@
+{
+  "_note": "PRZYKŁAD ZMYŚLONY. Spółka, osoby i liczby nie istnieją.",
+  "participant": {
+    "name": "Jan Wzorcowy"
+  },
+  "company": {
+    "name": "Notatnik P.S.A."
+  },
+  "explainer_date": "19 lutego 2027",
+  "instrument": "option",
+  "breach_rule": true,
+  "scenarios": [
+    {
+      "price": "5 600 000",
+      "after": "4 000 000",
+      "unit": "0,00",
+      "gain": "0"
+    },
+    {
+      "price": "12 000 000",
+      "after": "10 400 000",
+      "unit": "7,58",
+      "gain": "18 953"
+    },
+    {
+      "price": "80 000 000",
+      "after": "78 400 000",
+      "unit": "71,32",
+      "gain": "783 825"
+    }
+  ],
+  "scenario_date": "1 września 2030 r.",
+  "scenario_units": "12 000",
+  "units": "12 000",
+  "percent": "1,00%",
+  "fully_diluted": "1 200 000",
+  "strike": "6,00 zł",
+  "strike_total": "72 000 zł",
+  "vesting_start": "1 września 2026",
+  "vesting_end": "1 września 2030",
+  "cliff_date": "1 września 2027",
+  "cliff_units": "3000",
+  "vesting_step": "miesiąc",
+  "keep_rule": "do 1 marca 2037 r.",
+  "preferences_total": "4 000 000 zł",
+  "currency": "PLN",
+  "tax_plain": "Spodziewamy się podatku dopiero przy sprzedaży akcji. Potwierdziła to interpretacja, którą sprawdziło Doradztwo Przykład",
+  "decide_by": "15 marca 2027",
+  "contact": "Anna Przykładowa, opcje@notatnik.example",
+  "exercise_rule": "w każdym czasie po nabyciu praw",
+  "_status": {
+    "reviewed_by": null,
+    "reviewed_on": null
+  }
+}

@@ -24,8 +24,8 @@ Load at step 8. The aim: the lawyer spends their hours drafting and warning, not
 
 One email, five working days ahead:
 
-1. The term sheet (`term-sheet.docx` for the lawyer to edit, `term-sheet.pdf` to read), with the header note left in.
-2. `equity-split.md` and `vesting-schedule.md`.
+1. The term sheet (`term-sheet.md`, or the format the lawyer asks for), with the header note left in.
+2. `equity-split.md`, `vesting-schedule.md` and, if it was made, the draft agreement: `founders-agreement.md`, or the format they want to edit in, plus the copy with notes, marked internal, which shows why each clause says what it says. Tell the lawyer it is a draft from a template and that they are free to replace it with their own.
 3. The articles of association, or the draft, and a current register extract if the company exists.
 4. The inventory of code, domains, brand, designs and accounts, with any contracts with designers, developers and agencies.
 5. Earlier documents between the founders: trial terms, emails promising shares, loan notes.

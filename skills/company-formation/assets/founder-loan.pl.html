@@ -1,0 +1,85 @@
+<!doctype html>
+<html lang="pl">
+<head>
+<meta charset="utf-8">
+<meta name="review" content="both">
+<title>Umowa pożyczki od wspólnika</title>
+</head>
+<body>
+<h1>Umowa pożyczki od wspólnika</h1>
+<p class="meta">Data: {{date|data ostatniego podpisu}}</p>
+<table>
+<thead><tr><th>Strona</th><th>Dane</th><th>Reprezentacja</th></tr></thead>
+<tbody>
+<tr><td><strong>Spółka</strong></td><td>{{company.name|firma}}, {{company.register|numer KRS}}, {{company.address|adres}}</td><td>{{company.signatory|pełnomocnik powołany uchwałą wspólników, nie pożyczkodawca}}</td></tr>
+<tr><td><strong>Pożyczkodawca</strong></td><td>{{lender.name|imię i nazwisko}}, {{lender.address|adres}}, {{lender.role|wspólnik, członek zarządu albo obie role}}</td><td>{{lender.signatory|osobiście}}</td></tr>
+</tbody>
+</table>
+<aside class="note"><strong>Forma.</strong> Pożyczka powyżej 1000 zł wymaga formy dokumentowej (art. 720 § 2 KC); zalecana jest pisemna. Jeżeli pożyczkodawca jest członkiem zarządu, potrzebne są dwie uchwały: zgoda na pożyczkę (art. 15 § 1 KSH) i powołanie pełnomocnika (art. 210 § 1 KSH). Jeżeli jest jedynym wspólnikiem i jedynym członkiem zarządu, umowa wymaga aktu notarialnego (art. 210 § 2 KSH). Jedyny wspólnik niebędący w zarządzie składa oświadczenie spółce na piśmie pod rygorem nieważności (art. 173 § 1 KSH).</aside>
+<aside class="note"><strong>Pożyczka czy dopłata?</strong> W upadłości należności wspólnika z pożyczki udzielonej w ciągu 5 lat przed jej ogłoszeniem zaspokaja się w ostatniej, czwartej kategorii, z wyjątkami (art. 342 ust. 1 pkt 4 i ust. 5 prawa upadłościowego).</aside>
+<section class="clause" id="loan">
+<h2>Przedmiot umowy</h2>
+<p>Pożyczkodawca zobowiązuje się przenieść na własność Spółki {{amount|kwota}}, a Spółka zobowiązuje się zwrócić tę kwotę na zasadach określonych w umowie. Spółka przeznaczy pożyczkę na {{purpose|cel}}.</p>
+<p data-if="payout=once" data-label="jednorazowo czy w transzach">Pożyczkodawca wypłaci całą kwotę w terminie {{payout_days|liczba}} dni od podpisania umowy na rachunek Spółki {{account|numer rachunku}}.</p>
+<p data-if="payout=parts">Pożyczkodawca wypłaca pożyczkę w transzach na pisemne wezwanie Spółki, każda w kwocie co najmniej {{minimum_part|kwota}}, do dnia {{available_until|data}}, na rachunek Spółki {{account|numer rachunku}}.</p>
+<p data-if="past_expenses" data-label="zaliczenie wydatków poniesionych wcześniej">Strony zgodnie potwierdzają, że Pożyczkodawca pokrył za Spółkę wydatki w kwocie {{past_amount|kwota}}, wymienione w załączniku <a data-ref="costs"></a>. Należność z tego tytułu strony zaliczają na poczet kwoty pożyczki.</p>
+<aside class="note">Wypłata tylko przelewem, z tytułem „pożyczka, umowa z dnia…”. Pożyczka udzielona przez wspólnika spółce kapitałowej jest zwolniona z PCC (art. 9 pkt 10 lit. i ustawy o PCC); pożyczka od członka zarządu, który nie jest wspólnikiem, z tego zwolnienia nie korzysta. Zaliczenie wydatków sprawdza księgowy: znaczenie ma, na kogo wystawiono faktury.</aside>
+</section>
+
+<section class="clause" id="interest">
+<h2>Odsetki</h2>
+<p data-if="interest=none" data-label="z odsetkami czy bez">Pożyczka jest nieoprocentowana.</p>
+<p data-if="interest=fixed">Pożyczka jest oprocentowana według stałej stopy {{rate|procent}} w skali roku, liczonej za rzeczywistą liczbę dni korzystania z kapitału. Odsetki są płatne {{interest_when|np. łącznie ze zwrotem pożyczki}}.</p>
+<aside class="note">Odsetki nie mogą przekraczać odsetek maksymalnych (art. 359 § 2¹ KC). Spółka może być płatnikiem podatku od odsetek wypłacanych osobie fizycznej, a warunki między podmiotami powiązanymi powinny być rynkowe. Stopę i jej uzasadnienie ustala księgowy.</aside>
+</section>
+
+<section class="clause" id="repayment">
+<h2>Zwrot pożyczki</h2>
+<p data-if="repayment=date" data-label="termin zwrotu">Spółka zwróci pożyczkę do dnia {{repay_by|data}}.</p>
+<p data-if="repayment=instalments">Spółka zwróci pożyczkę w {{instalments|liczba}} równych ratach miesięcznych; pierwsza rata jest płatna dnia {{first_instalment|data}}.</p>
+<p data-if="repayment=notice">Każda ze stron może wypowiedzieć umowę z zachowaniem okresu wypowiedzenia: {{notice_period|np. 6 miesięcy}}. Zwrot następuje w ostatnim dniu tego okresu.</p>
+<p>Spółka może zwrócić pożyczkę przed terminem, w całości lub w części, bez dodatkowych kosztów.</p>
+<p>Termin zwrotu ulega zawieszeniu na czas, w którym zwrot pozbawiłby Spółkę zdolności do wykonywania wymagalnych zobowiązań pieniężnych wobec innych wierzycieli.</p>
+<aside class="note">Bez terminu zwrotu obowiązuje sześć tygodni od wypowiedzenia (art. 723 KC). Spłata wspólnika przed innymi wierzycielami, gdy spółka jest zagrożona niewypłacalnością, naraża zarząd na odpowiedzialność i może być bezskuteczna w upadłości.</aside>
+</section>
+
+<section class="clause" id="investor" data-if="on_round" data-label="skutek wejścia inwestora">
+<h2>Runda inwestycyjna</h2>
+<p data-if="round_effect=repay" data-label="zwrot, konwersja czy podporządkowanie">Po dokapitalizowaniu Spółki kwotą co najmniej {{round_minimum|kwota}} Spółka zwróci pożyczkę w terminie {{round_days|liczba}} dni, o ile umowa inwestycyjna na to pozwala.</p>
+<p data-if="round_effect=convert">Przy dokapitalizowaniu Spółki kwotą co najmniej {{round_minimum|kwota}} strony podejmą w dobrej wierze rozmowy o objęciu przez Pożyczkodawcę nowych udziałów i rozliczeniu pożyczki. Postanowienie wyraża zamiar i nie tworzy roszczenia o objęcie udziałów.</p>
+<p data-if="round_effect=subordinate">Na uzasadnione żądanie inwestora lub banku Pożyczkodawca podpisze umowę podporządkowania swojej wierzytelności.</p>
+<aside class="note">Wspólnik nie może sam potrącić wierzytelności z pożyczki z wkładem na udziały (art. 14 § 4 KSH); możliwe jest potrącenie umowne albo aport wierzytelności. Sposób i skutki podatkowe ustala prawnik z doradcą podatkowym.</aside>
+</section>
+
+<section class="clause" id="default">
+<h2>Natychmiastowy zwrot</h2>
+<p>Pożyczkodawca może wypowiedzieć umowę ze skutkiem natychmiastowym, jeżeli Spółka mimo pisemnego wezwania opóźnia się z płatnością o więcej niż {{late_days|liczba}} dni, zaprzestała działalności albo podała nieprawdziwe informacje o swojej sytuacji finansowej.</p>
+<p>Pożyczka nie jest zabezpieczona. Pożyczkodawca nie poręcza za inne zobowiązania Spółki.</p>
+</section>
+
+<section class="clause" id="transfer">
+<h2>Przeniesienie praw</h2>
+<p>Przeniesienie praw lub obowiązków z umowy wymaga pisemnej zgody drugiej strony.</p>
+</section>
+
+<section class="clause" id="law">
+<h2>Postanowienia końcowe</h2>
+<p>Prawem właściwym dla umowy jest prawo {{governing_law|np. polskie}}. Zmiana umowy wymaga formy, w jakiej ją zawarto, oraz zgody zgromadzenia wspólników w przypadkach wskazanych w ustawie.</p>
+<p>Do umowy dołącza się uchwałę wspólników z dnia {{consent_date|data uchwały}}.</p>
+</section>
+
+<table class="signatures">
+<tr><td><strong>Spółka</strong><br>{{company.signatory}}<br><br><span class="blank"></span></td><td><strong>Pożyczkodawca</strong><br>{{lender.signatory}}<br><br><span class="blank"></span></td></tr>
+</table>
+<section class="annex" id="costs" data-if="past_expenses">
+<h2>Wydatki poniesione przed zawarciem umowy</h2>
+<table>
+<thead><tr><th>Data</th><th>Za co</th><th>Dla kogo</th><th>Kwota</th></tr></thead>
+<tbody>
+<tr data-each="expenses"><td>{{.date|data}}</td><td>{{.what|przedmiot}}</td><td>{{.to|dostawca}}</td><td>{{.amount|kwota}}</td></tr>
+</tbody>
+</table>
+</section>
+
+</body>
+</html>

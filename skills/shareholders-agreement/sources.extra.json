@@ -1,0 +1,217 @@
+[
+  {
+    "topic": "Poland: statutes",
+    "sources": [
+      {
+        "title": "Kodeks spółek handlowych (consolidated text)",
+        "url": "https://api.sejm.gov.pl/eli/acts/DU/2000/1037/text/U/D20001037Lj.pdf",
+        "note": "Forms of transfer and subscription, majorities, privileged shares, redemption, boards, conflict of interest and liquidation split in the sp. z o.o. and the PSA, including the wording of Art. 300[34] § 3 in force from 18 February 2027.",
+        "opened": "2026-12-27"
+      },
+      {
+        "title": "Kodeks cywilny (consolidated text)",
+        "url": "https://api.sejm.gov.pl/eli/acts/DU/1964/93/text/U/D19640093Lj.pdf",
+        "note": "Offers, preliminary agreements, bad-faith negotiation, powers of attorney, form, contractual penalties, notice of continuing duties.",
+        "opened": "2026-12-27"
+      },
+      {
+        "title": "Kodeks postępowania cywilnego (consolidated text)",
+        "url": "https://api.sejm.gov.pl/eli/acts/DU/1964/296/text/U/D19640296Lj.pdf",
+        "note": "Art. 46: a choice of court is agreed in writing.",
+        "opened": "2026-12-27"
+      },
+      {
+        "title": "Kodeks pracy (consolidated text)",
+        "url": "https://api.sejm.gov.pl/eli/acts/DU/1974/141/text/U/D19740141Lj.pdf",
+        "note": "Art. 101[2]: a ban on competition after employment.",
+        "opened": "2026-12-27"
+      },
+      {
+        "title": "Ustawa o prawie autorskim i prawach pokrewnych (consolidated text)",
+        "url": "https://api.sejm.gov.pl/eli/acts/DU/1994/83/text/U/D19940083Lj.pdf",
+        "note": "Art. 41 and 53: written form, named fields of use, no assignment of all future works.",
+        "opened": "2026-12-27"
+      }
+    ]
+  },
+  {
+    "topic": "Germany",
+    "sources": [
+      {
+        "title": "GmbHG, Act on Limited Liability Companies",
+        "url": "https://www.gesetze-im-internet.de/englisch_gmbhg/englisch_gmbhg.html",
+        "note": "Transfer and promise to transfer, redemption, information right, change of articles, subscription, liquidation split.",
+        "opened": "2026-12-27"
+      },
+      {
+        "title": "BGB § 138",
+        "url": "https://www.gesetze-im-internet.de/bgb/__138.html",
+        "note": "Good morals as the test for leaver clauses.",
+        "opened": "2026-12-27"
+      },
+      {
+        "title": "Haufe: Beurkundungsfragen im Gesellschaftsrecht",
+        "url": "https://www.haufe.de/id/beitrag/22-beurkundungsfragen-im-gesellschaftsrecht-1-beispielsfaelle-HI16422269.html",
+        "note": "Which agreements with a conditional duty to transfer shares need a notary, and the effect of a break-up payment.",
+        "opened": "2026-12-27"
+      },
+      {
+        "title": "German Standards Setting Institute: standard contracts",
+        "url": "https://www.standardsinstitute.de/standardvertraege",
+        "note": "What the financing set holds and that its shareholders' agreement is built to need no notary.",
+        "opened": "2026-12-27"
+      }
+    ]
+  },
+  {
+    "topic": "Netherlands",
+    "sources": [
+      {
+        "title": "Civil Code 2:192, obligations of shareholders",
+        "url": "https://wetboekplus.nl/burgerlijk-wetboek-boek-2-artikel-192-verplichtingen-aandeelhouders/",
+        "note": "Duty to offer shares, price by experts, suspension of rights, power of the company to transfer.",
+        "opened": "2026-12-27"
+      },
+      {
+        "title": "Civil Code 2:195, limits on transfers",
+        "url": "https://wetboekplus.nl/burgerlijk-wetboek-boek-2-artikel-195-blokkeringsregelingen/",
+        "note": "Default duty to offer, lock-up, effect of a breach.",
+        "opened": "2026-12-27"
+      },
+      {
+        "title": "Civil Code 2:196, issue and transfer",
+        "url": "https://wetboekplus.nl/burgerlijk-wetboek-boek-2-artikel-196-uitgifte-en-levering/",
+        "note": "Notarial deed.",
+        "opened": "2026-12-27"
+      },
+      {
+        "title": "Civil Code 2:201, equal rights and classes",
+        "url": "https://wetboekplus.nl/burgerlijk-wetboek-boek-2-artikel-201-gelijke-rechten-en-verplichtingen/",
+        "note": "Class rights stand in the articles.",
+        "opened": "2026-12-27"
+      },
+      {
+        "title": "Civil Code 2:228, votes",
+        "url": "https://wetboekplus.nl/burgerlijk-wetboek-boek-2-artikel-228-stemrecht/",
+        "note": "Different votes and shares without votes.",
+        "opened": "2026-12-27"
+      },
+      {
+        "title": "Civil Code 2:242, appointment of directors",
+        "url": "https://wetboekplus.nl/burgerlijk-wetboek-boek-2-artikel-242-benoeming-van-bestuurders/",
+        "note": "A class may appoint a director under a condition.",
+        "opened": "2026-12-27"
+      },
+      {
+        "title": "Civil Code 2:231, change of articles",
+        "url": "https://wetboekplus.nl/burgerlijk-wetboek-boek-2-artikel-231-wijzigen-statuten/",
+        "note": "Majority, deed and the class concerned.",
+        "opened": "2026-12-27"
+      },
+      {
+        "title": "Capital Waters: investment documents",
+        "url": "https://www.capitalwaters.nl/investment-documents",
+        "note": "Dutch sets for ordinary and preferred shares and their conditions of use.",
+        "opened": "2026-12-27"
+      }
+    ]
+  },
+  {
+    "topic": "Estonia",
+    "sources": [
+      {
+        "title": "Commercial Code (English text, Riigi Teataja)",
+        "url": "https://www.riigiteataja.ee/public-api/api/v1/en/akt/527022024004/blob-html",
+        "note": "Classes, form and limits of transfers, waiver of the notarised form, majorities, pre-emption, liquidation split.",
+        "opened": "2026-12-27"
+      },
+      {
+        "title": "Startup Estonia: model documents",
+        "url": "https://startupestonia.ee/resources/model-documents/",
+        "note": "Shareholders' agreements with and without a supervisory board, matching articles, equity term sheet.",
+        "opened": "2026-12-27"
+      }
+    ]
+  },
+  {
+    "topic": "United Kingdom",
+    "sources": [
+      {
+        "title": "Companies Act 2006 s.283",
+        "url": "https://www.legislation.gov.uk/ukpga/2006/46/section/283",
+        "note": "Special resolution, 75 percent.",
+        "opened": "2026-12-27"
+      },
+      {
+        "title": "Companies Act 2006 s.168",
+        "url": "https://www.legislation.gov.uk/ukpga/2006/46/section/168",
+        "note": "Removal of a director.",
+        "opened": "2026-12-27"
+      },
+      {
+        "title": "Companies Act 2006 s.22",
+        "url": "https://www.legislation.gov.uk/ukpga/2006/46/section/22",
+        "note": "Entrenched provisions.",
+        "opened": "2026-12-27"
+      },
+      {
+        "title": "Companies Act 2006 s.630",
+        "url": "https://www.legislation.gov.uk/ukpga/2006/46/section/630",
+        "note": "Change of class rights.",
+        "opened": "2026-12-27"
+      },
+      {
+        "title": "Kingsley Napley: articles, shareholders' agreements and investors' agreements",
+        "url": "https://www.kingsleynapley.co.uk/insights/blogs/corporate-and-commercial-law-blog/articles-of-association-shareholders-agreements-and-investors-agreements-whats-the-difference",
+        "note": "What belongs in which document. A law firm's view.",
+        "opened": "2026-12-27"
+      },
+      {
+        "title": "UK Private Capital: model documents for early-stage investments",
+        "url": "https://www.ukprivatecapital.co.uk/policy/industry-guidance-standardised-documents/model-documents-for-early-stage-investments.html",
+        "note": "Contents of the set and the publisher's statement that it is not for seed rounds.",
+        "opened": "2026-12-27"
+      }
+    ]
+  },
+  {
+    "topic": "France",
+    "sources": [
+      {
+        "title": "Service Public Entreprendre: SAS shares and clauses in the statuts",
+        "url": "https://entreprendre.service-public.gouv.fr/vosdroits/F37366",
+        "note": "Approval, pre-emption, ban on transfers for at most ten years, majority set by the statuts.",
+        "opened": "2026-12-27"
+      },
+      {
+        "title": "Legalstart: clause d'agrément in an SAS",
+        "url": "https://www.legalstart.fr/fiches-pratiques/cession-de-titres/clause-agrement-sas/",
+        "note": "Effect of a breach of the statuts against a breach of the pact. A commercial site; the Code itself could not be opened.",
+        "opened": "2026-12-27"
+      },
+      {
+        "title": "Legal 500: France, Venture Capital",
+        "url": "https://www.legal500.com/guides/chapter/france-venture-capital/",
+        "note": "Usual terms and the Galion Project templates as a starting point. Written by practising lawyers.",
+        "opened": "2026-12-27"
+      }
+    ]
+  },
+  {
+    "topic": "European practice and EU law",
+    "sources": [
+      {
+        "title": "Orrick: Deal Flow 6.0, European deal terms in 2025",
+        "url": "https://www.orrick.com/en/insights/2026/03/deal-flow-6-5-things-we-learned-about-european-tech-deal-terms-in-2025",
+        "note": "Preference and anti-dilution in the firm's own European deals. Historical, one firm's clients.",
+        "opened": "2026-12-27"
+      },
+      {
+        "title": "European Commission: revised foreign investment screening framework",
+        "url": "https://policy.trade.ec.europa.eu/news/eu-strengthens-its-foreign-investment-screening-framework-2026-06-26_en",
+        "note": "Publication and transition period of Regulation (EU) 2026/1386.",
+        "opened": "2026-12-27"
+      }
+    ]
+  }
+]

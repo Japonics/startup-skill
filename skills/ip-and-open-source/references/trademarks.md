@@ -16,6 +16,7 @@ Office fees, the refund scheme and processing times change, so this file explain
 10. Fake invoices
 11. When to file, and when to bring an attorney
 12. Worked example (made up)
+13. After the mark exists: owner, licence, letters
 
 ## 1. What a registered mark gives, and what does not replace it
 
@@ -99,7 +100,11 @@ Rules of thumb:
 
 The EU mark is unitary: one right in 27 member states, and one earlier right in any member state can block it. If that happens, conversion into national applications is possible for a further fee per country.
 
-**Priority.** Within six months of a first filing, later filings in other countries for the same mark and goods can claim the first filing date (Paris Convention, Art. 4). A founder can file nationally first and extend within six months without losing the date.
+**Madrid.** One international application, based on a home application or registration, can cover chosen countries. It depends on the home mark for five years (Madrid Protocol, Art. 6), so a shaky home mark makes a shaky set. It suits a company that knows its export countries; for one or two countries a direct filing can be simpler. The EU can be chosen as one of the targets.
+
+**Languages.** An EU application may be filed in any official language of the EU and names a second one out of English, French, German, Italian and Spanish (Regulation (EU) 2017/1001, Art. 146). The second one can become the language of an opposition: choose one you or your attorney can work in.
+
+**Priority.** Within six months of a first filing, later filings in other countries for the same mark and goods can claim the first filing date (Paris Convention, Art. 4; for the EU mark Regulation (EU) 2017/1001, Art. 34). Claim it together with the EU application (Art. 35(1)). A founder can file nationally first and extend within six months without losing the date.
 
 ## 6. Fees by office
 
@@ -147,6 +152,8 @@ The Ideas Powered for Business SME Fund, run by EUIPO with the Commission, reimb
 
 - **Yearly calls with a budget.** Whether a call is open, what share of a fee is refunded and up to what amount is decided each year, and a budget can run out months before the call ends. Read the current terms at euipo.europa.eu, SME corner, "SME Fund".
 - **Order matters:** the support comes as a voucher. Read in the call whether only fees paid after the grant decision count; if so, apply first and file second.
+- **How it ran in 2026**, as the German office (DPMA) described it: register, apply, wait for the voucher, activate it, then file, then claim the money back. In November 2026 it reported that all vouchers were available again.
+- **After that:** the author found no published call for 2027 on 27 December 2026, and EUIPO's own page could not be read automatically. Open it yourself before you plan with the money.
 - UK companies are not eligible.
 
 If the name is already public, do not hold the filing for a refund.
@@ -176,3 +183,13 @@ A team in Lyon makes an app for dog sitters and wants class 9 and class 42.
 | Calendar | Payment within a month; opposition ends 3 months after publication; renewal in 10 years |
 
 The team and the name are invented (the example follows the cookbook's).
+
+## 13. After the mark exists: owner, licence, letters
+
+- **Owner.** Look into the register, not into memory. A mark in a founder's or agency's name is moved with `assets/trademark-assignment.html`, in writing and signed by both sides, and the change is entered in the register. Until then the company cannot enforce an EU mark (Regulation (EU) 2017/1001, Art. 20(11)).
+- **Licence.** If the owner stays outside the company, the company needs a written licence that survives the founder's departure: `assets/trademark-licence.html`.
+- **Use.** Keep one folder of dated proof for each class and country, from the first day. After five years without real use the mark can be revoked (Art. 58), and in an opposition the owner of an older mark can be asked to prove use (Art. 47(2)).
+- **The sign (R).** Only for a registered mark, and only for the goods and countries it covers. For an application use nothing or TM, which has no legal meaning in most of Europe.
+- **Watching.** Offices do not refuse a later similar mark for you. Search your own name twice a year. The time to oppose is short (section 6), and an owner who knowingly tolerates a later registered mark for five years can lose the right to attack it (Art. 61).
+- **Letters.** A warning letter goes to a lawyer the same day: `assets/warning-letter-plan.md`.
+- **Design.** An icon, a screen or packaging can also be protected as a design, sometimes faster than a mark. Rules and dates: `trademark-documents-by-country.md`, section 6.

@@ -1,0 +1,4 @@
+id,person,contract,units,strike,granted_on,board_approved_on,accepted_on,vesting_start,vesting_months,cliff_months,paused_months,left_on,leave_reason,exercised
+G-001,dev-1,employee,12000,1.5,2027-02-01,2027-01-28,2027-02-01,2026-09-01,,,,,,
+G-002,sales-1,employee,6000,1.5,2027-02-01,2027-01-28,2027-02-03,,,,,2028-08-31,ordinary,
+G-003,design-1,board,9000,1.5,2027-06-01,2027-05-20,2027-06-01,,,,2,,,

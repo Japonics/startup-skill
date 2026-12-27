@@ -1,0 +1,61 @@
+{
+  "_note": "Invented people, companies and numbers. Shows a complete data file, not a recommendation.",
+  "_status": {
+    "reviewed_by": null,
+    "reviewed_on": null
+  },
+  "mark": "NORTHLAMP",
+  "date": "18 December 2026",
+  "searched_by": "Bo Example",
+  "has_hits": true,
+  "decision": "ask",
+  "variants": "North Lamp, Nordlamp, Noordlamp, Northlamps, Norlamp; dominant part: north",
+  "goods": "software for planning staff shifts, as an app and as an online service",
+  "classes": "9, 42, neighbours 35, 38 and 41",
+  "countries": "Netherlands, Belgium, Germany",
+  "searches": [
+    {
+      "day": "17 December 2026",
+      "source": "TMview",
+      "query": "northlamp, exact and similar, all EU offices, classes 9, 35, 38, 41, 42",
+      "hits": "14, two kept"
+    },
+    {
+      "day": "18 December 2026",
+      "source": "Company registers NL, BE, DE",
+      "query": "northlamp, noordlamp, nordlamp",
+      "hits": "1, kept"
+    },
+    {
+      "day": "18 December 2026",
+      "source": "Two app stores and a search engine",
+      "query": "northlamp",
+      "hits": "0 relevant"
+    }
+  ],
+  "hits": [
+    {
+      "mark": "NORDLAMP",
+      "owner": "Example Leuchten GmbH, Germany",
+      "status": "registered, EUIPO 000000001",
+      "goods": "class 11, lamps",
+      "close": "similar look and sound",
+      "reading": "low: distant goods; attorney to confirm"
+    },
+    {
+      "mark": "NORTHLAMB",
+      "owner": "Sample Foods Ltd, Ireland",
+      "status": "registered, EUIPO 000000002",
+      "goods": "class 9, recipe app",
+      "close": "one letter differs",
+      "reading": "medium: same class, other purpose"
+    }
+  ],
+  "gaps": "no image search for the logo; no search in France",
+  "ask_about": "NORTHLAMB",
+  "next_name": "not used",
+  "reason": "The nearest mark differs by one letter and covers an app. The purpose is different, but we are not able to judge that ourselves",
+  "decided_by": "Bo Example, director",
+  "repeat_by": "1 March 2027",
+  "opinion": "not asked yet"
+}

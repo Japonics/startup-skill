@@ -1,10 +1,12 @@
 #!/usr/bin/env python3
-"""Turns a contract or policy template into a finished document: HTML, PDF and Word.
+"""Turns a contract or policy template into a document: Markdown, and on request HTML, PDF or Word.
 
     python3 scripts/document.py start   assets/nda.html startup/contracts/acme-nda.json
     python3 scripts/document.py fields  assets/nda.html
     python3 scripts/document.py check   assets/nda.html startup/contracts/acme-nda.json
-    python3 scripts/document.py render  assets/nda.html startup/contracts/acme-nda.json --out startup/contracts/acme-nda --pdf --docx
+    python3 scripts/document.py render  assets/nda.html startup/contracts/acme-nda.json --out startup/contracts/acme-nda --md
+    python3 scripts/document.py render  assets/nda.html --out nda-blank --md
+    python3 scripts/document.py render  assets/nda.html startup/contracts/acme-nda.json --out startup/contracts/acme-nda --pdf
     python3 scripts/document.py render  startup/legal/terms.md --out startup/legal/terms --pdf
     python3 scripts/document.py compare startup/contracts/acme-nda.html returned-by-customer.docx
     python3 scripts/document.py doctor
@@ -12,7 +14,8 @@
 start    writes a JSON file with every field and decision of the template, for you to fill in
 fields   lists the fields and decisions with their meaning
 check    says what is missing, undecided or broken; exit code 1 if anything is
-render   writes the document. A draft stays marked as a draft. --final refuses while a field is empty,
+render   writes the document: --md Markdown (without a data file: the blank template), --pdf, --docx; HTML
+         comes with PDF and Word, and alone when nothing is chosen. A draft stays marked as a draft. --final refuses while a field is empty,
          a decision is open or nobody is named as the reviewer
 compare  shows what changed between two versions (.html .docx .md .txt .pdf), tracked in Word or not
 doctor   says which PDF engine this computer has
@@ -223,7 +226,9 @@ def inline_md(text):
     out = re.sub(r"(?<![\w*])\*(?!\s)([^*]+?)\*(?!\w)", r"<em>\1</em>", out)
     out = re.sub(r"(?<!\w)_(?!\s)([^_]+?)_(?!\w)", r"<em>\1</em>", out)
     out = re.sub(r"\[(?![ xX]?\]|\d+\])((?:[^\[\]\n]|\[[^\[\]\n]*\]){1,600})\](?!\()", r'<mark class="gap">[\1]</mark>', out)
+    out = out.replace("&lt;br&gt;", "<br>")
     out = re.sub(r"&lt;(?!https?:|/)([^&\n]{2,80})&gt;", r'<mark class="gap">&lt;\1&gt;</mark>', out)
+    out = out.replace("\\*", "*")
     return re.sub(r"\0(\d+)\0", lambda m: keep[int(m.group(1))], out)
 
 
@@ -793,6 +798,56 @@ def flat(items):
             yield plain(block)
 
 
+# ---------------------------------------------------------------- output: Markdown
+
+def md_text(block, bold=False):
+    out = ""
+    for text, style in block["runs"]:
+        text = text.replace("*", "\\*") if "c" not in style else text
+        lead, core, tail = re.fullmatch(r"(\s*)(.*?)(\s*)", text, re.S).groups()
+        if core and "c" in style:
+            core = f"`{core}`"
+        elif core and ("b" in style or bold):
+            core = f"**{core}**"
+        elif core and "i" in style:
+            core = f"*{core}*"
+        out += lead + core + tail
+    return out.replace("****", "").replace("\n", "<br>")
+
+
+def md(doc, notes):
+    """The same document as Markdown: clause numbers and references are written out."""
+    words, out = doc["words"], []
+    if notes:
+        out.append(f"**{words['notes']}**")
+    if not doc["reviewed"] and not doc["own_status"]:
+        text = words["status"].format(who=words[doc["review"]])
+        out.append("Status: draft. " + text.removeprefix("Draft. "))  # the form every Markdown document here starts with
+    listed = False
+    for block in blocks(doc["body"]):
+        kind, num = block["kind"], block.get("num") or ""
+        if kind == "table":
+            columns = max((len(r) for r in block["rows"]), default=1) or 1
+            rows = [["<br>".join(md_text(b) for b in cell if b["kind"] != "table").replace("|", "\\|") for cell in row] for row in block["rows"]]
+            rows = [row + [""] * (columns - len(row)) for row in rows]
+            head = rows.pop(0) if rows and block["heads"][0] else [""] * columns
+            text = "\n".join("| " + " | ".join(row) + " |" for row in [head, ["---"] * columns, *rows])
+        elif kind == "hr":
+            text = "---"
+        elif kind == "li":
+            text = "  " * max(block["depth"] - 1, 0) + (f"{num} " if re.fullmatch(r"\d+\.", num) else "- " if num == "•" else f"- {num} ") + md_text(block)
+        elif kind[0] == "h":
+            text = "#" * int(kind[1]) + " " + (num + " " if num else "") + md_text(block)
+        else:
+            text = ("> " if kind == "note" else "") + (num + " " if num else "") + md_text(block)
+        if kind == "li" and listed:
+            out[-1] += "\n" + text
+        else:
+            out.append(text)
+        listed = kind == "li"
+    return "\n\n".join(out) + "\n"
+
+
 # ---------------------------------------------------------------- output: Word
 
 NS = 'xmlns:w="http://schemas.openxmlformats.org/wordprocessingml/2006/main" xmlns:r="http://schemas.openxmlformats.org/officeDocument/2006/relationships"'
@@ -1088,8 +1143,9 @@ def main():
             sub.add_argument("--lang", help="language of the labels, for Markdown files: en pl de fr nl et")
         if name == "render":
             sub.add_argument("--out", required=True, help="path without extension")
-            sub.add_argument("--pdf", action="store_true")
-            sub.add_argument("--docx", action="store_true")
+            sub.add_argument("--md", action="store_true", help="Markdown, to read and correct")
+            sub.add_argument("--pdf", action="store_true", help="PDF, to sign or send")
+            sub.add_argument("--docx", action="store_true", help="Word, when the other side asks for it")
             sub.add_argument("--final", action="store_true", help="refuse unless complete, decided and reviewed")
             sub.add_argument("--notes", action="store_true", help="keep the drafting notes, for your own reading or your lawyer")
             sub.add_argument("--reviewed-by", help="name of the reviewer (or put it in the data file under _status)")
@@ -1161,15 +1217,19 @@ def main():
     out = Path(args.out)
     if out.is_dir():
         raise Problem(f"--out needs a file name without extension, and {out} is a folder")
-    if out.suffix.lower() in (".html", ".pdf", ".docx"):
+    if out.suffix.lower() in (".html", ".pdf", ".docx", ".md"):
         out = out.with_suffix("")
     out.parent.mkdir(parents=True, exist_ok=True)
     target = lambda kind: out.with_name(out.name + kind)
-    if target(".html").resolve() == Path(args.template).resolve():
+    if Path(args.template).resolve() in (target(".html").resolve(), target(".md").resolve() if args.md else None):
         raise Problem("--out would overwrite the template")
-    target(".html").write_text(page_html(doc, args.notes, args.accent, args.logo), encoding="utf-8")
-    print(f"wrote {target('.html')}")
-    word = docx(doc, args.notes, args.accent)
+    if args.md:
+        target(".md").write_text(md(doc, args.notes), encoding="utf-8")
+        print(f"wrote {target('.md')}")
+    if args.pdf or args.docx or not args.md:
+        target(".html").write_text(page_html(doc, args.notes, args.accent, args.logo), encoding="utf-8")
+        print(f"wrote {target('.html')}")
+    word = docx(doc, args.notes, args.accent) if args.docx or args.pdf else b""
     if args.docx:
         target(".docx").write_bytes(word)
         print(f"wrote {target('.docx')}")

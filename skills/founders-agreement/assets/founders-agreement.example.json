@@ -1,0 +1,324 @@
+{
+  "_note": "Invented people and companies. Three facts to notice: the company exists, one founder still has a job, and the exit rules stand in the articles too. The company is Dutch, so shares pass before a notary.",
+  "_status": {
+    "reviewed_by": null,
+    "reviewed_on": null
+  },
+  "law": "nl",
+  "governing_law": "the Netherlands",
+  "date": "15 January 2027",
+  "company_stage": "exists",
+  "founders": [
+    {
+      "name": "Ada Example",
+      "id": "born 3 March 1990",
+      "address": "Utrecht, Netherlands",
+      "email": "ada@example.org"
+    },
+    {
+      "name": "Bo Example",
+      "id": "born 9 June 1988",
+      "address": "Arnhem, Netherlands",
+      "email": "bo@example.org"
+    }
+  ],
+  "firm": {
+    "name": "Northlamp B.V.",
+    "seat": "Utrecht, Netherlands",
+    "register": "KVK 00000000",
+    "signatory": "Ada Example and Bo Example, directors, jointly"
+  },
+  "formation": {
+    "deadline": "1 March 2027",
+    "costs": "in proportion to the shares",
+    "confirm_days": 14
+  },
+  "project": "an online tool that plans staff shifts for dental practices",
+  "goals": {
+    "aim": "500 dental practices use the tool and the Company lives from its customers",
+    "profit": "reinvested until twelve months of costs are in the bank",
+    "investors": "only if all founders decide to enter a second country"
+  },
+  "areas": [
+    {
+      "area": "Product and code",
+      "owner": "Bo",
+      "alone": "technology, order of the backlog",
+      "together": "stopping a product line"
+    },
+    {
+      "area": "Customers and sales",
+      "owner": "Ada",
+      "alone": "discounts up to 20%",
+      "together": "contracts longer than two years"
+    },
+    {
+      "area": "Money and legal",
+      "owner": "Ada",
+      "alone": "payments in the budget",
+      "together": "loans, guarantees"
+    }
+  ],
+  "roles": {
+    "board": "Ada and Bo",
+    "signing": "each alone up to the spending limit inside the Company, both together towards others"
+  },
+  "time": [
+    {
+      "founder": "Ada",
+      "hours": 40,
+      "full_time": "now",
+      "otherwise": "not applicable"
+    },
+    {
+      "founder": "Bo",
+      "hours": 20,
+      "full_time": "1 April 2027",
+      "otherwise": "clause on leaving, after 60 more days"
+    }
+  ],
+  "outside": {
+    "allowed": "Bo's present job until 31 March 2027",
+    "ties": "none",
+    "secret": "customer data, code, prices, finances and plans",
+    "forbidden": "software that plans shifts for medical and dental practices"
+  },
+  "pay": {
+    "salary": "none until monthly income has covered costs for three months in a row, then equal pay",
+    "expenses": "above the spending limit the other founder approves first"
+  },
+  "has_loans": true,
+  "loans": [
+    {
+      "lender": "Ada",
+      "amount": "EUR 6,000",
+      "terms": "loan agreement of 10 January 2027, repaid by 31 December 2028, no interest"
+    }
+  ],
+  "equity": [
+    {
+      "holder": "Ada",
+      "shares": 5500,
+      "stake": 55,
+      "price": "EUR 55"
+    },
+    {
+      "holder": "Bo",
+      "shares": 4500,
+      "stake": 45,
+      "price": "EUR 45"
+    }
+  ],
+  "split": {
+    "reason": "Ada has worked on this full time for six months longer and Bo joins full time in April",
+    "review": "Bo does not start full time by 31 May 2027",
+    "dilution": "a pool of 10% when the first employee joins"
+  },
+  "has_contributions": true,
+  "contributions": [
+    {
+      "founder": "Bo",
+      "what": "two test servers",
+      "when": "1 February 2027",
+      "as": "contribution without repayment"
+    }
+  ],
+  "ip_mode": "promise",
+  "ip_days": 14,
+  "ip_from": "signature of this agreement",
+  "assets": [
+    {
+      "item": "Code repository",
+      "maker": "Bo",
+      "holder": "Bo's private account",
+      "contract": "none",
+      "action": "transfer to the Company by 29 January 2027"
+    },
+    {
+      "item": "Domain",
+      "maker": "Ada",
+      "holder": "Ada",
+      "contract": "none",
+      "action": "transfer to the Company by 29 January 2027"
+    },
+    {
+      "item": "Logo",
+      "maker": "Cy, freelancer",
+      "holder": "Ada",
+      "contract": "order of 5 November 2026",
+      "action": "written transfer from Cy by 29 January 2027"
+    }
+  ],
+  "vesting": {
+    "period": 48,
+    "cliff": 12,
+    "start": "1 February 2027",
+    "steps": "monthly"
+  },
+  "has_credit": true,
+  "credits": [
+    {
+      "founder": "Ada",
+      "months": 6
+    },
+    {
+      "founder": "Bo",
+      "months": 0
+    }
+  ],
+  "pause_hours": 15,
+  "leave_months": 6,
+  "acceleration": "double",
+  "acceleration_months": 12,
+  "illness_months": 6,
+  "cure_days": 21,
+  "late_full_time": "neutral",
+  "late_days": 60,
+  "category_days": 30,
+  "objection_days": 21,
+  "difference": "paid into a notary's escrow account until the decision",
+  "reclassify": true,
+  "reclassify_months": 12,
+  "unearned_price": "lower",
+  "good_earned": "keep",
+  "neutral_earned": "keep",
+  "bad_earned": "discount",
+  "bad_discount": 30,
+  "round_months": 12,
+  "agree_days": 21,
+  "expert_body": "the president of the Dutch professional body of accountants",
+  "cost_shift": 20,
+  "buyer_order": "founders",
+  "leaving": {
+    "window": 90
+  },
+  "mechanism": "option",
+  "option_end": "30 June 2031",
+  "transfer_days": 30,
+  "attorney": true,
+  "attorney_name": "each civil-law notary of the office named in the articles, and a substitute",
+  "in_articles": true,
+  "payment": "instalments",
+  "instalments": 12,
+  "interest": "the statutory rate",
+  "security": "a pledge of the transferred shares",
+  "top_up": true,
+  "top_up_months": 12,
+  "handover_days": 14,
+  "settle_days": 30,
+  "loan_months": 12,
+  "kept_votes": true,
+  "secrecy_years": 3,
+  "holding_percent": 2,
+  "nc_after": true,
+  "nc_months": 6,
+  "nc_territory": "the Netherlands and Belgium",
+  "nc_pay": "paid",
+  "nc_amount": "half of the average monthly pay of the last year",
+  "nc_release": 30,
+  "nonsolicit_months": 12,
+  "penalty": true,
+  "penalty_amount": "EUR 5,000",
+  "joint": "all",
+  "joint_percent": 75,
+  "debt_limit": "EUR 5,000",
+  "contract_limit": "EUR 10,000",
+  "has_extra_decision": true,
+  "extra_decision": "opening an office or hiring outside the Netherlands",
+  "decisions": {
+    "limit": "EUR 500 for each item"
+  },
+  "answer_days": 7,
+  "pause_days": 7,
+  "mediator": "a mediator proposed by the national mediation register",
+  "mediation_days": 21,
+  "casting": "owner",
+  "casting_person": "Di Example",
+  "buyout": "expert",
+  "choice_days": 45,
+  "no_buyout_months": 24,
+  "sale": {
+    "lock": "1 February 2031"
+  },
+  "preempt_days": 30,
+  "sell_days": 90,
+  "tag": true,
+  "tag_percent": 25,
+  "drag": true,
+  "drag_percent": 75,
+  "drag_from": "1 February 2029",
+  "drag_floor": "EUR 1,000,000",
+  "heirs": "buy",
+  "life": {
+    "spouse": "the spouse's written consent to this agreement",
+    "spouse_date": "29 January 2027"
+  },
+  "dispute_route": "court",
+  "courts": "Utrecht",
+  "arbitration": "an arbitration institute in the country of the Company, under its rules",
+  "arbitrators": "one",
+  "arbitration_place": "Utrecht",
+  "arbitration_language": "English",
+  "term_end": "31 December 2036",
+  "review": {
+    "date": "1 February",
+    "events": "a new role, a new shareholder, Bo's move to full time"
+  },
+  "form": "on paper by hand",
+  "schedule": [
+    {
+      "founder": "Ada",
+      "date": "1 August 2027",
+      "earned": 1375,
+      "unearned": 4125
+    },
+    {
+      "founder": "Ada",
+      "date": "1 February 2028",
+      "earned": 2062,
+      "unearned": 3438
+    },
+    {
+      "founder": "Ada",
+      "date": "1 February 2029",
+      "earned": 3437,
+      "unearned": 2063
+    },
+    {
+      "founder": "Ada",
+      "date": "1 February 2030",
+      "earned": 4812,
+      "unearned": 688
+    },
+    {
+      "founder": "Ada",
+      "date": "1 August 2030",
+      "earned": 5500,
+      "unearned": 0
+    },
+    {
+      "founder": "Bo",
+      "date": "1 February 2028",
+      "earned": 1125,
+      "unearned": 3375
+    },
+    {
+      "founder": "Bo",
+      "date": "1 February 2029",
+      "earned": 2250,
+      "unearned": 2250
+    },
+    {
+      "founder": "Bo",
+      "date": "1 February 2030",
+      "earned": 3375,
+      "unearned": 1125
+    },
+    {
+      "founder": "Bo",
+      "date": "1 February 2031",
+      "earned": 4500,
+      "unearned": 0
+    }
+  ]
+}

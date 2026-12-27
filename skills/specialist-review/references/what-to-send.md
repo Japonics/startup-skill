@@ -56,7 +56,7 @@ startup/legal/reviews/2027-01-04-contract-lawyer/
   01-facts-sheet.pdf
   02-decisions.pdf
   03-questions.pdf           if they do not fit into the brief
-  10-<document>.docx + .pdf  most important first
+  10-<document>.pdf          most important first; add an editable file if they ask
   20-attachments/            only what a question refers to
   index.md                   versions and SHA-256, copied from the scan
 ```

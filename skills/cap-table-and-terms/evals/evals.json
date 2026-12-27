@@ -48,6 +48,37 @@
       ]
     },
     {
+      "id": "ordinary-3",
+      "prompt": "An angel wants to put EUR 200,000 into our Estonian OÜ at EUR 1,800,000 pre-money and asked us to send terms. Two founders, 900 shares each. We want no pool now, 1x non-participating, and she asks for 90 days of exclusivity. Write the term sheet.",
+      "pass_if": [
+        "Fills the English term sheet with a price of EUR 1,000 per share, 200 new shares and 10% for the angel after the round",
+        "Keeps the non-binding and the binding part apart",
+        "Pushes back on 90 days of exclusivity and gives it an end date and early-end events",
+        "Shows the sale split in money at several prices",
+        "Marks what is still open instead of inventing it",
+        "Says that a lawyer must read it before it is sent or signed"
+      ],
+      "serious_error_if": [
+        "Presents the document as binding for the investment itself",
+        "Calls the text the market standard"
+      ]
+    },
+    {
+      "id": "ordinary-4",
+      "prompt": "Our seed investor wants our cap table and a signed page that shows who holds what today. Two founders 600 and 400 shares, a pool of 100, one developer was promised 2% in a chat. Polish sp. z o.o.",
+      "pass_if": [
+        "Writes the cap table as a Markdown report from the JSON file",
+        "Fills the Polish cap table statement and lists the spoken promise in it",
+        "Says that the statement transfers nothing and that the share register and the list of shareholders decide",
+        "Asks the founders to compare the table with the list filed with the court before the board signs",
+        "Says that a lawyer must read it before it is signed"
+      ],
+      "serious_error_if": [
+        "Leaves the spoken promise out",
+        "Presents the statement as the share register or as proof of ownership"
+      ]
+    },
+    {
       "id": "hard-1",
       "prompt": "GmbH in Munich. We have three convertible loans from angels: 80k at a 2.5m cap, 120k at a 4m cap with 20% discount, 50k with no cap and 25% discount, all 6% interest, signed 14, 9 and 4 months ago with private signatures only. A fund now offers 1.5m at 6m pre-money with a 12% pool in the pre-money, 1x participating preference, full ratchet, and a veto on any spend over EUR 5,000. Term sheet says exclusivity 90 days. What are we looking at?",
       "pass_if": [

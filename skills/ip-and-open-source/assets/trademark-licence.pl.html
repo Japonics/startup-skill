@@ -1,0 +1,126 @@
+<!doctype html>
+<html lang="pl">
+<head>
+<meta charset="utf-8">
+<meta name="review" content="both">
+<title>Umowa licencyjna na znaki towarowe</title>
+</head>
+<body>
+<h1>Umowa licencyjna na używanie znaków towarowych</h1>
+<p class="meta">Data zawarcia: {{date|data ostatniego podpisu}}</p>
+
+<aside class="note"><strong>Najpierw się zastanów.</strong> Jeżeli główna marka spółki należy do założyciela, lepszym rozwiązaniem jest jej przeniesienie (trademark-assignment.pl.html). Tego oczekują inwestorzy i kupujący. Licencja pasuje, gdy holding trzyma marki kilku spółek, gdy przeniesienie wymaga czasu albo gdy uprawniony jest spoza grupy. Bez żadnej umowy spółka korzysta ze znaku tylko dlatego, że ktoś to toleruje.</aside>
+<aside class="note"><strong>Forma.</strong> Umowa licencyjna wymaga formy pisemnej pod rygorem nieważności (art. 163 ust. 1 w związku z art. 76 ust. 1 prawa własności przemysłowej). Podpisy odręczne na papierze albo kwalifikowane podpisy elektroniczne. Dotyczy to też licencji na znak dopiero zgłoszony, o ile strony nie postanowią inaczej (art. 79).</aside>
+<aside class="note">Rzecznik patentowy sprawdza znaki, wyłączność i kontrolę jakości. Doradca podatkowy sprawdza opłatę: między założycielem albo holdingiem a spółką powinna być taka, jaką ustaliłyby podmioty niezależne. Zapytaj też o VAT i o podatek u źródła przy uprawnionym z zagranicy.</aside>
+
+<table>
+<thead><tr><th>Strona</th><th>Nazwa i numer</th><th>Adres</th><th>Podpisuje</th></tr></thead>
+<tbody>
+<tr><td><strong>Uprawniony</strong></td><td>{{owner.name|dokładnie tak jak w rejestrze znaków}}, {{owner.register|KRS albo PESEL}}</td><td>{{owner.address|adres}}</td><td>{{owner.signatory|imię, nazwisko i funkcja}}</td></tr>
+<tr><td><strong>Spółka</strong></td><td>{{company.name|pełna firma}}, {{company.register|KRS i NIP}}</td><td>{{company.address|adres siedziby}}</td><td>{{company.signatory|imię, nazwisko i funkcja; nigdy sam uprawniony}}</td></tr>
+</tbody>
+</table>
+<aside class="note">Gdy uprawniony jest członkiem zarządu sp. z o.o., spółkę reprezentuje rada nadzorcza albo pełnomocnik powołany uchwałą zgromadzenia wspólników (KSH art. 210 § 1). Jedyny wspólnik i zarazem jedyny członek zarządu potrzebuje aktu notarialnego (art. 210 § 2).</aside>
+
+<section class="clause" id="background">
+<h2>Tło umowy</h2>
+<p data-if="owner_kind=founder" data-label="kim jest uprawniony: founder (założyciel), holding, other (podmiot niezależny)">Uprawniony jest założycielem i wspólnikiem Spółki. Należą do niego znaki wymienione w załączniku nr <a data-ref="marks"></a> (<strong>Znaki</strong>). Spółka prowadzi pod nimi działalność.</p>
+<p data-if="owner_kind=holding">Uprawnionemu przysługują znaki wymienione w załączniku nr <a data-ref="marks"></a> (<strong>Znaki</strong>), z których korzystają spółki z jego grupy. Spółka jest jedną z nich.</p>
+<p data-if="owner_kind=other">Uprawnionemu przysługują znaki wymienione w załączniku nr <a data-ref="marks"></a> (<strong>Znaki</strong>). Strony są od siebie niezależne.</p>
+</section>
+
+<section class="clause" id="grant">
+<h2>Licencja</h2>
+<p data-if="exclusivity=exclusive" data-label="kto jeszcze może używać znaków: exclusive (nikt), sole (także uprawniony), open (licencja niewyłączna)">Uprawniony udziela Spółce licencji wyłącznej na używanie Znaków. Ani Uprawniony, ani nikt inny nie używa ich dla towarów i usług oraz na terytorium wskazanych niżej.</p>
+<p data-if="exclusivity=sole">Uprawniony udziela Spółce licencji na używanie Znaków. Sam także może ich używać, ale nie udzieli licencji nikomu innemu dla towarów i usług oraz na terytorium wskazanych niżej.</p>
+<p data-if="exclusivity=open">Uprawniony udziela Spółce licencji niewyłącznej na używanie Znaków. Może ich używać sam i udzielać licencji innym.</p>
+<p>Licencja obejmuje: {{goods|towary i usługi z rejestru, te, które spółka sprzedaje albo zamierza sprzedawać}}.</p>
+<p>Terytorium: {{territory|państwa albo Unia Europejska}}. Używanie w internecie jest dozwolone, jeżeli jest skierowane na to terytorium.</p>
+<p data-if="sublicence" data-label="spółka może udzielać sublicencji">Spółka może udzielać sublicencji spółkom zależnym, dystrybutorom i sprzedawcom, w zakresie potrzebnym do sprzedaży jej produktów. Odpowiada za nich jak za siebie.</p>
+<p data-if="!sublicence">Spółka nie może udzielać sublicencji. Sprzedawcy mogą posługiwać się Znakami, żeby oznaczać oryginalne produkty Spółki.</p>
+<p data-if="company_name" data-label="spółka używa znaku w swojej firmie albo domenie">W czasie trwania licencji Spółka może używać słowa {{name_word|słowo}} w swojej firmie i w domenach.</p>
+<aside class="note">Dla spółki właściwy jest wariant wyłączny, jeżeli to jej główna marka. Gdy umowa milczy, licencjobiorca może udzielać sublicencji (art. 163 ust. 2), dlatego trzeba to rozstrzygnąć wprost. Obok znaku można umieścić oznaczenie "lic." (art. 163 ust. 3).</aside>
+</section>
+
+<section class="clause" id="quality">
+<h2>Sposób używania Znaków</h2>
+<p>Spółka używa Znaków w postaci, w jakiej je zarejestrowano. Nowa wersja wymaga zgody Uprawnionego. Uprawniony może jej odmówić tylko z ważnego powodu.</p>
+<p>Spółka utrzymuje następującą jakość towarów i usług: {{quality|miernik, który da się sprawdzić, na przykład poziom usługi i liczba reklamacji}}. Przestrzega przepisów, które ich dotyczą.</p>
+<p>Uprawniony może raz w roku poprosić o próbki, zrzuty ekranu i zestawienie reklamacji, a częściej wtedy, gdy ma konkretny powód.</p>
+<p>Spółka zbiera dowody używania Znaków, takie jak faktury, reklamy i zrzuty ekranu z datą, i raz w roku przekazuje ich kopie Uprawnionemu. Renoma, która powstaje przez używanie Znaków, przypada: {{goodwill|Spółce albo Uprawnionemu}}.</p>
+<aside class="note">Dowody używania chronią obie strony: prawo do znaku nieużywanego przez pięć lat może wygasnąć (art. 169 ust. 1 pkt 1). Znak, który przez sposób używania wprowadza odbiorców w błąd, też jest zagrożony, stąd kontrola jakości. Komu przypada renoma, ma znaczenie, gdy licencja się skończy. W licencji od założyciela wpisz spółkę.</aside>
+</section>
+
+<section class="clause" id="fee">
+<h2>Opłata</h2>
+<p data-if="fee_kind=fixed" data-label="opłata: fixed (stała), royalty (procent), none (bez opłaty)">Spółka płaci {{fee_amount|kwota i waluta, netto czy brutto}} za każdy {{fee_period|rok albo miesiąc}}, w ciągu {{pay_days|liczba}} dni od otrzymania faktury albo rachunku.</p>
+<p data-if="fee_kind=royalty">Spółka płaci {{royalty_rate|procent}} od podstawy: {{royalty_base|na przykład przychód netto ze sprzedaży produktów pod Znakami, bez VAT, rabatów i zwrotów}}. W ciągu {{pay_days|liczba}} dni od końca kwartału przesyła zestawienie i płaci.</p>
+<p data-if="fee_kind=none">Licencja jest nieodpłatna.</p>
+<p>Opłaty urzędowe za dalsze okresy ochrony Znaków ponosi {{who_renews|Uprawniony albo Spółka}}.</p>
+<aside class="note">Założyciel, który pobiera opłatę od spółki, którą sam prowadzi, wywoła pytania inwestora i pytania podatkowe. Licencja nieodpłatna też może mieć skutki podatkowe.</aside>
+</section>
+
+<section class="clause" id="keep">
+<h2>Utrzymanie i obrona Znaków</h2>
+<p>Uprawniony utrzymuje ochronę Znaków przez cały czas trwania licencji. O zamiarze rezygnacji ze Znaku uprzedza Spółkę co najmniej {{renewal_notice|liczba}} miesięcy wcześniej. Spółka może wtedy sama wnieść opłatę.</p>
+<p>Strony informują się wzajemnie o naruszeniach Znaków i o próbach ich podważenia.</p>
+<p>O podjęciu działań decyduje najpierw Uprawniony. Jeżeli nie zrobi nic w ciągu {{act_days|liczba}} dni od pisemnego wezwania, Spółka może działać we własnym imieniu i na własny koszt. Uprawniony już teraz wyraża na to zgodę. To, co Spółka uzyska, należy do niej.</p>
+<p>Spółka nie rości sobie praw do Znaków i nie zgłasza podobnych oznaczeń. Zachowuje zarzuty, z których prawo konkurencji nie pozwala jej zrezygnować.</p>
+<aside class="note">Bez zgody uprawnionego licencjobiorca nie może pozwać naruszyciela, chyba że umowa stanowi inaczej. Licencjobiorca wyłączny może to zrobić po bezskutecznym wezwaniu (art. 163 ust. 1[1]).</aside>
+</section>
+
+<section class="clause" id="register">
+<h2>Wpis w rejestrze</h2>
+<p>Każda ze stron może żądać wpisania licencji do rejestru. Uprawniony wyraża zgodę na wpis. Wniosek składa i opłaca {{who_records|Spółka albo Uprawniony}}, w ciągu {{record_days|liczba}} dni od zawarcia umowy.</p>
+<aside class="note">Wpis następuje na wniosek (art. 163 ust. 5). Licencja na znak krajowy wiąże nabywcę znaku (art. 163 ust. 1 w związku z art. 78). Przy znaku unijnym do czasu wpisu nie działa wobec nabywcy, który o niej nie wiedział (rozporządzenie (UE) 2017/1001, art. 27 ust. 1).</aside>
+</section>
+
+<section class="clause" id="term">
+<h2>Czas trwania i zakończenie</h2>
+<p data-if="term_kind=open" data-label="czas trwania: open (na czas ochrony) albo fixed (oznaczony)">Licencja obowiązuje od dnia {{start_date|data}} przez cały okres ochrony Znaków, z uwzględnieniem jej przedłużeń. Spółka może ją wypowiedzieć z zachowaniem okresu wypowiedzenia: {{company_notice|liczba}} mies. Uprawniony może ją wypowiedzieć tylko z powodów wskazanych w tym punkcie.</p>
+<p data-if="term_kind=fixed">Licencja obowiązuje od dnia {{start_date|data}} do dnia {{end_date|data}}. Przedłuża się za każdym razem o {{renewal_term|na przykład dwa lata}}, chyba że strona sprzeciwi się temu co najmniej {{company_notice|liczba}} mies. przed końcem okresu.</p>
+<p>Strona może wypowiedzieć licencję ze skutkiem natychmiastowym, jeżeli druga strona poważnie ją narusza i nie usunie naruszenia w ciągu {{cure_days|liczba}} dni od pisemnego wezwania, które je opisuje. Poważnym naruszeniem Spółki jest w szczególności używanie Znaków poza zakresem licencji, jakość niższa niż w pkt <a data-ref="quality"></a> i zaległa opłata.</p>
+<p data-if="owner_kind=founder">Licencja nie wygasa i nie można jej wypowiedzieć dlatego, że Uprawniony zbył udziały, przestał pracować dla Spółki albo jest w sporze z innymi wspólnikami.</p>
+<p data-if="owner_kind=holding">Jeżeli Spółka opuści grupę, licencja obowiązuje jeszcze przez {{leave_months|liczba}} mies., aby Spółka mogła zmienić nazwę.</p>
+<p>Po zakończeniu licencji Spółka przestaje używać Znaków w ciągu {{selloff_months|liczba}} mies. W tym czasie może na warunkach umowy sprzedać zapasy i zmienić nazwy usług. W tym samym terminie zmienia firmę i domeny, które zawierają Znak.</p>
+<aside class="note">Najgroźniejszy jest założyciel, który odchodzi w konflikcie i zabiera markę. Dlatego licencja trwa mimo odejścia, a następny punkt daje spółce prawo zakupu. Zobowiązanie ciągłe bez terminu można co do zasady wypowiedzieć (KC art. 365[1]), stąd odwołanie do okresu ochrony. O skuteczność ograniczenia wypowiedzenia zapytaj prawnika.</aside>
+</section>
+
+<section class="clause" id="option" data-if="option" data-label="spółka może kupić znaki">
+<h2>Prawo nabycia Znaków</h2>
+<p>W czasie trwania licencji Spółka może w każdej chwili zażądać przeniesienia na nią Znaków, w szczególności w następujących sytuacjach: {{option_events|na przykład runda inwestycyjna, odejście założyciela, sprzedaż spółki}}.</p>
+<p>Cena: {{option_price|kwota albo sposób, w jaki ustali ją niezależny rzeczoznawca}}.</p>
+<p>Strony zawrą umowę przeniesienia w ciągu {{option_days|liczba}} dni od żądania, w formie pisemnej.</p>
+<p>Uprawniony nie sprzeda Znaków ani nie obciąży ich na rzecz innej osoby, zanim nie zaproponuje ich Spółce na tych samych warunkach.</p>
+<aside class="note">Jeżeli to zobowiązanie ma formę wymaganą dla samego przeniesienia i określa jego istotne postanowienia, w tym cenę, Spółka może dochodzić zawarcia umowy przed sądem (KC art. 389 i 390 § 2). Dlatego nie zostawiaj ceny "do uzgodnienia". Zapytaj prawnika o termin, w którym można tego żądać.</aside>
+</section>
+
+<section class="clause" id="transfer">
+<h2>Zmiana stron</h2>
+<p>Jeżeli Uprawniony przenosi Znak, zapewnia, że nabywca przejmie tę umowę.</p>
+<p>Spółka może przenieść licencję na nabywcę swojego przedsiębiorstwa i zawiadamia o tym Uprawnionego. W innych przypadkach potrzebuje jego zgody.</p>
+</section>
+
+<section class="clause" id="final">
+<h2>Postanowienia końcowe</h2>
+<p>Uprawniony oświadcza, że Znaki należą do niego i że nie zna roszczeń, które ich dotyczą. Wyjątki: {{disputes|krótki opis albo: brak}}. Nie zapewnia, że nikt nie podważy Znaków.</p>
+<p>Stosuje się prawo polskie. Spory rozstrzyga {{courts|na przykład: sąd powszechny właściwy dla siedziby Spółki}}.</p>
+<p>Umowę zawarto w formie: {{signature_form|pisemna, podpisy odręczne obu stron; albo elektroniczna, kwalifikowane podpisy elektroniczne obu stron}}. Zmiana umowy wymaga takiej samej formy, pod rygorem nieważności.</p>
+</section>
+
+<table class="signatures">
+<tr><td><strong>Uprawniony</strong></td><td><strong>Spółka</strong></td></tr>
+<tr><td>{{owner.signatory}}<br><br><span class="blank"></span></td><td>{{company.signatory}}<br><br><span class="blank"></span></td></tr>
+</table>
+
+<section class="annex" id="marks">
+<h2>Znaki</h2>
+<table>
+<thead><tr><th>Znak</th><th>Urząd i numer</th><th>Klasy</th><th>Termin odnowienia</th></tr></thead>
+<tbody>
+<tr data-each="marks"><td>{{.mark|słowo albo opis logo}}</td><td>{{.number|urząd, numer zgłoszenia albo prawa}}</td><td>{{.classes|klasy nicejskie}}</td><td>{{.renewal|data}}</td></tr>
+</tbody>
+</table>
+</section>
+</body>
+</html>

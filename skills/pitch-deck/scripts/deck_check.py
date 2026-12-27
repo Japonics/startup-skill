@@ -11,9 +11,17 @@ Expected format (see assets/deck-outline-template.md):
     ## Slide 1: Heading written as a full sentence
     On the slide:
     - short line
+    Only when sent:
+    - explanation left out on stage (optional)
     Speaker notes:
     What you say or what the reader needs to know.
     Evidence: where each number comes from
+
+In Polish: "## Slajd 1:", "Na slajdzie:", "Tylko w wersji do wysłania:",
+"Notatki:", "Źródła:". A table under "## Customers named in this deck"
+("## Klienci wymienieni w decku") records who agreed to be named: a customer
+without a name and a date there must not appear on a slide. Other forms of a
+name go into the same cell after " / ".
 
 Usage:
   deck_check.py startup/funding/pitch/deck-outline.md
@@ -40,41 +48,48 @@ MONTHS = ("january february march april may june july august september october n
           "janvier février mars avril juin juillet août septembre octobre novembre décembre").split()
 NUMBER = re.compile(r"(?:[€$£]\s?\d|\d[\d.,\s]*\s?(?:%|eur|usd|gbp|pln|zł|k\b|m\b|tys|mln|customers|clients|users|klient))", re.I)
 MONEY = re.compile(r"(?:[€$£]\s?\d|\d[\d.,\s]*\s?(?:eur|usd|gbp|pln|zł|k\b|m\b|tys|mln|million|thousand))", re.I)
-DURATION = re.compile(r"\d+\s*(?:months?|years?|miesi|lat|monate|jahre|mois|ans)\b", re.I)
+DURATION = re.compile(r"\d+\s*(?:months?|years?|miesi\w*|lat|monate|jahre|mois|ans)\b", re.I)
+
+
+# Markers of an outline in English and in Polish.
+SLIDE = re.compile(r"^##\s+(?:Slide|Slajd)\s+(\d+)\s*[:.]\s*(.*)$", re.I)
+PARTS = [("slide", ("on the slide", "na slajdzie")), ("sent", ("only when sent", "tylko w wersji do wysłania")),
+         ("notes", ("speaker notes", "notatki")), ("evidence", ("evidence", "źródła"))]
+CUSTOMERS = ("customers named in this deck", "klienci wymienieni w decku")
 
 
 def parse(text):
     slides, cur, part = [], None, None
     for line in text.splitlines():
-        m = re.match(r"^##\s+Slide\s+(\d+)\s*[:.]\s*(.*)$", line.strip(), re.I)
+        line = line.strip()
+        m = SLIDE.match(line)
         if m:
-            cur = {"n": int(m.group(1)), "heading": m.group(2).strip(), "slide": [], "notes": [], "evidence": []}
+            cur, part = {"n": int(m.group(1)), "heading": m.group(2).strip(), "slide": [], "sent": [], "notes": [], "evidence": []}, None
             slides.append(cur)
-            part = None
             continue
-        if cur is None:
-            continue
-        low = line.strip().lower()
-        if low.startswith("on the slide"):
-            part = "slide"
-            rest = line.split(":", 1)[1].strip() if ":" in line else ""
-            if rest:
-                cur["slide"].append(rest)
-        elif low.startswith("speaker notes"):
-            part = "notes"
-            rest = line.split(":", 1)[1].strip() if ":" in line else ""
-            if rest:
-                cur["notes"].append(rest)
-        elif low.startswith("evidence"):
-            part = "evidence"
-            rest = line.split(":", 1)[1].strip() if ":" in line else ""
-            if rest:
-                cur["evidence"].append(rest)
-        elif line.startswith("# ") or line.startswith("## "):
+        if re.match(r"##?\s", line):
             cur, part = None, None
-        elif part and line.strip():
-            cur[part].append(line.strip())
+        if cur is None or not line or re.fullmatch(r"\|[\s:|-]+\|", line):
+            continue
+        name = next((key for key, starts in PARTS if ":" in line and line.lower().startswith(starts)), None)
+        if name:
+            part, line = name, line.split(":", 1)[1].strip()
+        if part and line:
+            cur[part].append(line)
     return slides
+
+
+def customers(text):
+    """Rows of the table of named customers: (name, who agreed, when)."""
+    rows, inside = [], False
+    for line in text.splitlines():
+        if line.startswith("#"):
+            inside = line.strip("# ").lower() in CUSTOMERS
+        elif inside and line.strip().startswith("|"):
+            cells = [c.strip() for c in line.strip().strip("|").split("|")]
+            if len(cells) >= 4 and cells[0] and not cells[0].startswith("(") and set(cells[0]) - set("-: "):
+                rows.append((cells[0], cells[2], cells[3]))
+    return rows[1:] if rows else []
 
 
 def words(lines):
@@ -118,7 +133,7 @@ def main(argv=None):
             fails.append(f"{tag}: heading '{h}' is a label. Write the conclusion as a sentence.")
         elif hw > 16:
             warns.append(f"{tag}: heading has {hw} words. Aim for one line.")
-        n = words(s["slide"])
+        n = words([x for x in s["slide"] if not x.startswith("|")])  # tables are judged by eye
         if n > limit:
             warns.append(f"{tag}: {n} words on the slide (limit {limit}). One idea per slide; move detail to the notes.")
         if not s["slide"]:
@@ -137,8 +152,15 @@ def main(argv=None):
             fails.append(f"{tag}: 'no competition'. Name what customers use today, including a spreadsheet or doing nothing.")
         if re.search(r"\b\d+(?:[.,]\d+)?\s?% of (?:the |a )?(?:[\w$€£.,]+ ){0,4}market", low):
             warns.append(f"{tag}: a per cent of a large market. Count customers you can name times price.")
-        if re.search(r"\[[^\]]*\]|\bTODO\b|\bTBD\b|\.\.\.|…", h + " " + on + " " + " ".join(s["notes"])):
+        if re.search(r"\[[^\]\d][^\]]*\]|\[\]|\bTODO\b|\bTBD\b|\.\.\.|…", h + " " + on + " " + " ".join(s["notes"])):
             warns.append(f"{tag}: a placeholder is left in the text.")
+    for name, who, when in customers(text):
+        if who.strip("-") and re.search(r"\d{4}", when):
+            continue
+        for s in slides:
+            text_of = " ".join([s["heading"], *s["slide"], *s["sent"], *s["notes"]]).lower()
+            if any(form.strip().lower() in text_of for form in name.split(" / ") if form.strip()):
+                fails.append(f"slide {s['n']}: '{name.split(' / ')[0]}' is named without a recorded permission. Use the other wording or get the permission first.")
     first, last = slides[0], slides[-1]
     if words([first["heading"]]) < 5:
         warns.append("slide 1: the title should say what the company does and for whom, in one sentence.")

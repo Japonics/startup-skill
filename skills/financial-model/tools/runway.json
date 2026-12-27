@@ -1,0 +1,312 @@
+{
+  "id": "runway",
+  "type": "calculator",
+  "title": {
+    "pl": "Dwa runwaye naraz",
+    "en": "Two runways at once"
+  },
+  "inputs": [
+    {
+      "id": "cash",
+      "label": {
+        "pl": "Gotówka firmy",
+        "en": "Company cash"
+      },
+      "unit": {
+        "pl": "€",
+        "en": "€"
+      },
+      "value": 40000,
+      "min": 0,
+      "max": 5000000,
+      "step": 1000
+    },
+    {
+      "id": "owed",
+      "label": {
+        "pl": "Z tego należny VAT, podatki i składki",
+        "en": "Of which VAT, tax and contributions owed"
+      },
+      "hint": {
+        "pl": "Te pieniądze już nie są Twoje.",
+        "en": "This money is no longer yours."
+      },
+      "unit": {
+        "pl": "€",
+        "en": "€"
+      },
+      "value": 5000,
+      "min": 0,
+      "max": 2000000,
+      "step": 100
+    },
+    {
+      "id": "costs",
+      "label": {
+        "pl": "Koszty firmy miesięcznie",
+        "en": "Company costs a month"
+      },
+      "hint": {
+        "pl": "Bez Twojej wypłaty.",
+        "en": "Without your own pay."
+      },
+      "unit": {
+        "pl": "€",
+        "en": "€"
+      },
+      "value": 6500,
+      "min": 0,
+      "max": 500000,
+      "step": 100
+    },
+    {
+      "id": "pay",
+      "label": {
+        "pl": "Twoja wypłata z firmy miesięcznie",
+        "en": "Your pay from the company a month"
+      },
+      "hint": {
+        "pl": "Na rękę. Podatek i składki dolicz do kosztów firmy.",
+        "en": "Take-home. Add tax and contributions to company costs."
+      },
+      "unit": {
+        "pl": "€",
+        "en": "€"
+      },
+      "value": 1500,
+      "min": 0,
+      "max": 50000,
+      "step": 50
+    },
+    {
+      "id": "income",
+      "label": {
+        "pl": "Wpływy od klientów miesięcznie",
+        "en": "Customer payments a month"
+      },
+      "hint": {
+        "pl": "Pieniądze na koncie, bez VAT. Niezapłaconych faktur nie licz.",
+        "en": "Money received, without VAT. Do not count unpaid invoices."
+      },
+      "unit": {
+        "pl": "€",
+        "en": "€"
+      },
+      "value": 3000,
+      "min": 0,
+      "max": 500000,
+      "step": 100
+    },
+    {
+      "id": "savings",
+      "label": {
+        "pl": "Oszczędności domowe na ten projekt",
+        "en": "Household savings for this project"
+      },
+      "hint": {
+        "pl": "Bez poduszki na chorobę i awarie.",
+        "en": "Leave out the emergency fund."
+      },
+      "unit": {
+        "pl": "€",
+        "en": "€"
+      },
+      "value": 7200,
+      "min": 0,
+      "max": 1000000,
+      "step": 100
+    },
+    {
+      "id": "living",
+      "label": {
+        "pl": "Koszty życia miesięcznie",
+        "en": "Living costs a month"
+      },
+      "hint": {
+        "pl": "Twoja część albo całe gospodarstwo, byle konsekwentnie.",
+        "en": "Your share or the whole household, as long as you are consistent."
+      },
+      "unit": {
+        "pl": "€",
+        "en": "€"
+      },
+      "value": 2800,
+      "min": 0,
+      "max": 50000,
+      "step": 50
+    },
+    {
+      "id": "other",
+      "label": {
+        "pl": "Pewne dochody domowe",
+        "en": "Reliable household income"
+      },
+      "hint": {
+        "pl": "Pensja partnera, część etatu, najem.",
+        "en": "A partner's salary, a part-time job, rent."
+      },
+      "unit": {
+        "pl": "€",
+        "en": "€"
+      },
+      "value": 700,
+      "min": 0,
+      "max": 50000,
+      "step": 50
+    },
+    {
+      "id": "reserve",
+      "label": {
+        "pl": "Zapas na plan B",
+        "en": "Reserve for plan B"
+      },
+      "hint": {
+        "pl": "Tyle miesięcy potrzebujesz, żeby spokojnie znaleźć pracę lub zamknąć sprawy.",
+        "en": "How long you need to find a job or wind things down calmly."
+      },
+      "unit": {
+        "pl": "mies.",
+        "en": "months"
+      },
+      "value": 3,
+      "min": 1,
+      "max": 12,
+      "step": 1
+    }
+  ],
+  "outputs": [
+    {
+      "id": "burn",
+      "label": {
+        "pl": "Firma wydaje netto miesięcznie",
+        "en": "Company net burn a month"
+      },
+      "formula": "max(costs + pay - income, 0)",
+      "format": "money",
+      "currency": "EUR"
+    },
+    {
+      "id": "company",
+      "label": {
+        "pl": "Runway firmy",
+        "en": "Company runway"
+      },
+      "formula": "burn > 0 ? min(max(cash - owed, 0) / burn, 60) : 60",
+      "format": "number",
+      "digits": 1,
+      "unit": {
+        "pl": "mies.",
+        "en": "months"
+      }
+    },
+    {
+      "id": "gap",
+      "label": {
+        "pl": "Brakuje w domu miesięcznie",
+        "en": "Household shortfall a month"
+      },
+      "formula": "max(living - other - pay, 0)",
+      "format": "money",
+      "currency": "EUR"
+    },
+    {
+      "id": "home",
+      "label": {
+        "pl": "Runway domu",
+        "en": "Household runway"
+      },
+      "formula": "gap > 0 ? min(savings / gap, 60) : 60",
+      "format": "number",
+      "digits": 1,
+      "unit": {
+        "pl": "mies.",
+        "en": "months"
+      }
+    },
+    {
+      "id": "both",
+      "label": {
+        "pl": "Masz czasu",
+        "en": "Time you have"
+      },
+      "formula": "min(company, home)",
+      "format": "number",
+      "digits": 1,
+      "unit": {
+        "pl": "mies.",
+        "en": "months"
+      },
+      "primary": true
+    },
+    {
+      "id": "switch",
+      "label": {
+        "pl": "Plan B włącz za",
+        "en": "Switch to plan B in"
+      },
+      "formula": "max(both - reserve, 0)",
+      "format": "number",
+      "digits": 1,
+      "unit": {
+        "pl": "mies.",
+        "en": "months"
+      }
+    }
+  ],
+  "bars": [
+    "company",
+    "home"
+  ],
+  "verdicts": [
+    {
+      "when": "both <= reserve",
+      "tone": "bad",
+      "text": {
+        "pl": "Czas na plan B jest teraz. Jeśli firma może nie zapłacić rachunków w terminie, porozmawiaj z prawnikiem w tym tygodniu.",
+        "en": "The time for plan B is now. If the company may not be able to pay its bills on time, talk to a lawyer this week."
+      }
+    },
+    {
+      "when": "home < company",
+      "tone": "bad",
+      "text": {
+        "pl": "Pierwszy skończy się dom. Wydłuży go część etatu, wyższa wypłata z firmy albo niższe koszty życia. Porozmawiaj o tym z bliskimi.",
+        "en": "Your household runs out first. A part-time job, higher pay from the company or lower living costs will stretch it. Talk about it at home."
+      }
+    },
+    {
+      "when": "both < 6",
+      "tone": "bad",
+      "text": {
+        "pl": "Masz mniej niż pół roku. Szukanie inwestora lub dużego klienta trwa zwykle dłużej, niż zakładasz, więc zacznij od kosztów.",
+        "en": "You have less than half a year. Finding an investor or a big customer usually takes longer than planned, so start with costs."
+      }
+    },
+    {
+      "when": "true",
+      "tone": "good",
+      "text": {
+        "pl": "Masz czas na spokojne decyzje. Wpisz do kalendarza datę planu B i policz to znowu za miesiąc.",
+        "en": "You have time to decide calmly. Put the plan B date in your calendar and run the numbers again in a month."
+      }
+    }
+  ],
+  "note": {
+    "pl": "60 miesięcy oznacza pięć lat lub więcej: wydatki nie przekraczają wpływów. Kalkulator zakłada, że kwoty się nie zmieniają.",
+    "en": "60 months means five years or more: spending does not exceed income. The calculator assumes the amounts stay the same."
+  },
+  "article": {
+    "title": {
+      "pl": "Runway firmy i domu",
+      "en": "Runway for the company and for home"
+    },
+    "url": {
+      "en": "https://japonics.io/startups/cookbook/runway",
+      "pl": "https://japonics.io/startupy/cookbook/runway-firmy-i-domu"
+    },
+    "chapter": "money",
+    "checkedOn": "2026-12-22",
+    "validUntil": "2027-12-22",
+    "review": null
+  }
+}

@@ -112,7 +112,7 @@ Every other skill ships its own tools. `references/skill-map.md` lists which.
 
 ## Related skills
 
-All of them: see `references/skill-map.md`. The usual first hand-overs are `idea-validation`, `customer-interviews`, `founders-agreement`, `mvp-scope`, `landing-page`, `waitlist`, `privacy-policy`, `launch-compliance-check`, `first-customers` and `fundraising-strategy`. When the founder needs a person and not a document, `community-and-support`.
+All of them: see `references/skill-map.md`. The usual first hand-overs are `idea-validation`, `customer-interviews`, `founders-agreement`, `mvp-scope`, `landing-page`, `waitlist`, `privacy-policy`, `launch-compliance-check`, `first-customers` and `fundraising-strategy`. When the question is which paper is missing, `company-documents`. When the founder needs a person and not a document, `community-and-support`.
 
 ## Sources
 

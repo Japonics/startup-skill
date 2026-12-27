@@ -1,0 +1,73 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="review" content="both">
+<title>Board resolution on grants</title>
+</head>
+<body>
+<h1>Resolution of the management of {{company.name|full company name}}</h1>
+<p class="meta">{{company.register|register and number}}, {{company.address|registered address}}. {{resolution_date|date}}. Resolution no. {{resolution_number|number}}. Taking part: {{present|names of the members who decide}}.</p>
+<aside class="note">One resolution for each round of grants, before anybody signs a grant agreement and never with an earlier date. Form: ordinary writing or minutes. The date matters for tax: Estonia, the Netherlands, the UK and France all count from the grant.</aside>
+
+<section class="clause" id="basis">
+<h2>Basis</h2>
+<p>The shareholders approved {{plan_name|name of the plan}}, version {{plan_version|version}}, with a pool of {{pool_units|number}} units on {{approved_on|date of the shareholders' resolution}}.</p>
+<p data-if="register_entry_needed" data-label="the capital step had to be entered in the register first">The capital step for the plan was entered in the register on {{register_entry_date|date}}, before this resolution.</p>
+<p>Before this resolution {{pool_used|number}} units are used and {{pool_free|number}} are free. This resolution uses {{pool_now|number}}. After it {{pool_left|number}} remain.</p>
+</section>
+
+<section class="clause" id="opening" data-if="first_grants" data-label="this is the first resolution under the plan">
+<h2>Start of the plan</h2>
+<p>Management puts the plan into effect. {{plan_manager|name and function}} keeps the register of grants, the valuation records and the calendar of reports, and answers questions of the team.</p>
+</section>
+
+<section class="clause" id="price">
+<h2>Value and price</h2>
+<p>Management sets the value of one ordinary share at {{share_value|amount, with currency}} on {{valuation_date|date}}. Method and documents: {{valuation_method|for example report of an independent valuer, or last round less the value of the preference}}. Since that day nothing has happened that changes the value.</p>
+<p>The price for the grants below is {{strike|amount, with currency}} for one unit.</p>
+<aside class="note">Ask the tax adviser which method your tax office accepts and whether it can be agreed in advance. The price of the last round is the price of a share with a preference, so it is usually more than an ordinary share is worth. Attach the record: a buyer will ask for it years later.</aside>
+</section>
+
+<section class="clause" id="grants">
+<h2>Grants</h2>
+<p>Management approves these grants on the terms of the plan:</p>
+<table>
+<thead><tr><th>Grant</th><th>Person and contract</th><th>Units</th><th>Fully diluted</th><th>Vesting starts</th><th>Reason</th></tr></thead>
+<tbody>
+<tr data-each="grants"><td>{{.id|number of the grant}}</td><td>{{.person|name, role, kind of contract}}</td><td>{{.units|number}}</td><td>{{.percent|percent}}</td><td>{{.start|date}}</td><td>{{.reason|why this person and this number}}</td></tr>
+</tbody>
+</table>
+<p>Each grant takes effect on {{grant_date|date of the grant agreements}}, if the person has signed the grant agreement by {{accept_by|date}}. An offer that is not signed by then lapses and the units stay in the pool.</p>
+<p data-if="departures" data-label="some grants depart from the plan">Departures from the plan: {{departures_text|which grant, what and why}}.</p>
+</section>
+
+<section class="clause" id="checks">
+<h2>Checks before signing</h2>
+<table>
+<thead><tr><th>Question</th><th>Answer and who confirmed it</th></tr></thead>
+<tbody>
+<tr data-each="checks"><td>{{.question|what was checked}}</td><td>{{.answer|result, name of the adviser, date}}</td></tr>
+</tbody>
+</table>
+<aside class="note">At least: conditions of the tax scheme today, exception from the prospectus for each person, works council, minimum pay, reports with dates. A line without a name is not a check.</aside>
+</section>
+
+<section class="clause" id="conflicts">
+<h2>Conflicts of interest</h2>
+<p>No member of the management receives a grant by this resolution. Members with a personal interest did not vote: {{conflicts|names, or "none"}}.</p>
+</section>
+
+<section class="clause" id="tasks">
+<h2>What happens next</h2>
+<p>{{responsible|name}} prepares the grant agreements, hands every person the plan and the plain explanation with scenarios, updates the option book and the cap table on the day of signing, and makes these reports: {{reports|authority, report and date, or "none required, confirmed by the tax adviser"}}.</p>
+</section>
+
+<table class="signatures">
+<tr><th>Member of the management</th><th>Member of the management</th></tr>
+<tr><td>{{signatory_a|name and function}}</td><td>{{signatory_b|name and function, or a dash}}</td></tr>
+<tr><td>Date: <span class="blank"></span></td><td>Date: <span class="blank"></span></td></tr>
+<tr><td>Signature: <span class="blank"></span></td><td>Signature: <span class="blank"></span></td></tr>
+</table>
+</body>
+</html>

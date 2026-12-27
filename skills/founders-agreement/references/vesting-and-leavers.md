@@ -91,7 +91,7 @@ Points to settle:
 
 - **Who.** The remaining founders in proportion, a person they name, or the company where the law allows it. Name the order.
 - **Money.** Founders rarely have cash for a fair-value purchase. Allow instalments (for example over 12 to 36 months), and decide what secures them.
-- **Deadline to use the right.** For example 90 days from the leaving date. A right with no deadline can lapse or become unenforceable, and a right that expires too soon gets missed. In Poland a preliminary agreement with no deadline for the final contract lapses if no deadline is set within a year (civil code, Art. 389): with four-year vesting that is a trap, so the deadline must outlast the whole period.
+- **Deadline to use the right.** For example 90 days from the leaving date. A right with no deadline can lapse or become unenforceable, and a right that expires too soon gets missed. In Poland a preliminary agreement with no deadline for the final contract lapses if no deadline is set within a year (civil code, Art. 389): with four-year vesting that is a trap, so the deadline must outlast the whole period. For a promise that depends on a condition the Supreme Court counted the year from the day the condition is met (I CSK 161/15, see `exit-clause-by-country.md`). Write an end date anyway.
 - **Votes of a leaver who keeps shares.** A voting commitment or proxy on a sale of the company, and tag and drag rights, so that a stake held outside does not block decisions.
 - **The question to put to the lawyer in these words:** what happens when the leaver stops answering the phone?
 
@@ -105,7 +105,7 @@ The cookbook describes three. Each has weak points. The lawyer chooses; the foun
 | Preliminary agreement or promise to sell | a promise to conclude the sale later; in the right form, a court can often enforce it | without the form, usually only damages; deadlines may lapse |
 | Redemption or cancellation by the company | the company cancels the shares | usually only if the articles provided for it before the founder acquired the shares; statutory minimum price; capital rules |
 
-Variants a lawyer may raise, which we name only so the founders recognise them: a power of attorney to sign the transfer for the leaver, shares held through a vehicle, a separate class of shares that converts, or a legal form in which transfers are simpler. None of these is recommended here.
+Variants a lawyer may raise, which we name only so the founders recognise them: a power of attorney to sign the transfer for the leaver, shares held through a vehicle, a separate class of shares that converts, or a legal form in which transfers are simpler. None of these is recommended here. The draft agreement contains the first as an option (`attorney`). What each route needs in each country is in `exit-clause-by-country.md`.
 
 ## 8. Using the calculator and the schedule script
 

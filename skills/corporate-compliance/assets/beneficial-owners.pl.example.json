@@ -1,0 +1,73 @@
+{
+  "_status": {
+    "reviewed_by": null,
+    "reviewed_on": null
+  },
+  "_note": "Zmyślona spółka, osoby i liczby. Pokazuje kompletny plik danych, nie jest rekomendacją.",
+  "as_of": "26 stycznia 2027 r.",
+  "prepared_by": "Jan Wzorcowy",
+  "holders": [
+    {
+      "name": "Anna Przykład",
+      "capital": "60%",
+      "votes": "60%",
+      "behind": "osoba fizyczna"
+    },
+    {
+      "name": "Jan Wzorcowy",
+      "capital": "40%",
+      "votes": "40%",
+      "behind": "osoba fizyczna"
+    }
+  ],
+  "chart": false,
+  "chart_file": "nie dotyczy",
+  "found": "owners",
+  "owners": [
+    {
+      "name": "Anna Przykład",
+      "born": "4 maja 1993 r.",
+      "citizenship": "Polska",
+      "residence": "Polska",
+      "why": "60% udziałów i głosów",
+      "since": "22 stycznia 2027 r."
+    },
+    {
+      "name": "Jan Wzorcowy",
+      "born": "3 marca 1995 r.",
+      "citizenship": "Polska",
+      "residence": "Polska",
+      "why": "40% udziałów i głosów",
+      "since": "22 stycznia 2027 r."
+    }
+  ],
+  "managers": "nie dotyczy",
+  "steps": "nie dotyczy",
+  "tell_days": 7,
+  "filings": [
+    {
+      "date": "5 lutego 2027 r.",
+      "what": "pierwsze zgłoszenie do CRBR",
+      "by": "Anna Przykład i Jan Wzorcowy",
+      "proof": "numer potwierdzenia"
+    },
+    {
+      "date": "10 lipca 2027 r.",
+      "what": "przegląd według nowego progu",
+      "by": "Jan Wzorcowy",
+      "proof": "niniejsza karta"
+    }
+  ],
+  "confirmations": [
+    {
+      "name": "Anna Przykład"
+    },
+    {
+      "name": "Jan Wzorcowy"
+    }
+  ],
+  "company": {
+    "name": "Łąka Labs sp. z o.o.",
+    "register": "KRS 0000000000"
+  }
+}

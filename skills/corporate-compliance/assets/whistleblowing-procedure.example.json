@@ -1,0 +1,38 @@
+{
+  "_status": {
+    "reviewed_by": null,
+    "reviewed_on": null
+  },
+  "_note": "Invented company, people and numbers. Shows a complete data file, not a recommendation.",
+  "from": "1 March 2027",
+  "approved_by": "the management board on 15 February 2027",
+  "areas": "data protection and network security, consumer protection, public procurement, tax",
+  "wider": false,
+  "oral": true,
+  "anonymous": true,
+  "outsourced": false,
+  "meeting_days": 14,
+  "wider_areas": "none",
+  "grievance_contact": "Cleo Example, people lead",
+  "receiver": {
+    "name": "Dora Example",
+    "role": "in-house lawyer"
+  },
+  "substitute": "Emil Example, finance lead",
+  "channel": {
+    "written": "reports.quaymark.example, or by post marked \"report\"",
+    "phone": "+372 000 0000"
+  },
+  "provider": "none",
+  "decision_maker": "Ada Example",
+  "alternative_decision_maker": "the chair of the supervisory body",
+  "authorised": "Dora Example, Emil Example",
+  "retention": "three years from the end of follow-up, to be confirmed under the national act",
+  "authorities": "list from the national act, linked on the intranet page",
+  "register_keeper": "Dora Example",
+  "review": "1 March 2028",
+  "board_name": "Ada Example",
+  "company": {
+    "name": "Quaymark OÜ"
+  }
+}

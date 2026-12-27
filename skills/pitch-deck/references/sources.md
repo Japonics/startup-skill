@@ -25,6 +25,28 @@ How to read this page: a source under "Opened for this skill" was opened by the 
 - [European Innovation Council: EIC Accelerator](https://eic.ec.europa.eu/eic-funding-opportunities/eic-accelerator_en) — The short proposal combines a form, a deck and a video; the page to read current limits on. (opened 2026-12-25)
 - [a16z speedrun: FAQ](https://speedrun.a16z.com/faq) — Production quality is not judged; founders speak themselves, no generated voice. (opened 2026-12-24)
 
+### European investors and panels
+- [SeedBlink: how to create your pitch deck](https://seedblink.com/fundraising-academy/how-to-create-your-pitch-deck) — European platform: cross-border plan, EU rules, careful use of capital, path to profit, use of funds tied to milestones. (opened 2026-12-27)
+- [Speedinvest: your pitch deck](https://www.speedinvest.com/blog/your-pitch-deck-is-your-tinder-profile) — European fund: 10 to 15 slides, one or two points for each. (opened 2026-12-27)
+- [European Innovation Council: EIC Accelerator](https://eic.ec.europa.eu/eic-funding-opportunities/eic-accelerator_en) — What the short application asks for; read again on the day. (opened 2026-12-27)
+
+### Law around a deck: provisions read
+- [Regulation (EU) 2017/1129 on prospectuses](http://publications.europa.eu/resource/celex/32017R1129) — Arts 1(4), 2(d), 3: offer to the public and exemptions. (opened 2026-12-27)
+- [Regulation (EU) 2024/2809 amending the prospectus rules](http://publications.europa.eu/resource/celex/32024R2809) — New thresholds for small offers and national choices. (opened 2026-12-27)
+- [Regulation (EU) 2020/1503 on crowdfunding](http://publications.europa.eu/resource/celex/32020R1503) — Arts 1(2), 3, 12, 23: scope, authorisation, key investment information sheet and responsibility. (opened 2026-12-27)
+- [Poland: Kodeks spółek handlowych, consolidated text](https://api.sejm.gov.pl/eli/acts/DU/2000/1037/text/U/D20001037Lj.pdf) — Arts 182[1], 257[1], 595[1], 595[2]: no offer or promotion of sp. z o.o. shares to an unspecified audience, and the penalty. (opened 2026-12-27)
+- [Poland: Act on public offering, consolidated text](https://api.sejm.gov.pl/eli/acts/DU/2005/1539/text/U/D20051539Lj.pdf) — Arts 37a and 37b: documents for small public offers. (opened 2026-12-27)
+- [Poland: Kodeks karny, consolidated text](https://api.sejm.gov.pl/eli/acts/DU/1997/553/text/U/D19970553Lj.pdf) — Arts 286, 297, 311: fraud, false statements for public money, false information on securities. (opened 2026-12-27)
+- [Germany: StGB section 264a](https://www.gesetze-im-internet.de/stgb/__264a.html) — False statements to a larger group about shares and investments. (opened 2026-12-27)
+- [Germany: StGB section 264](https://www.gesetze-im-internet.de/stgb/__264.html) — False statements for subsidies. (opened 2026-12-27)
+- [Germany: StGB section 263](https://www.gesetze-im-internet.de/stgb/__263.html) — Fraud. (opened 2026-12-27)
+- [Germany: KunstUrhG section 22](https://www.gesetze-im-internet.de/kunsturhg/__22.html) — Consent to publishing a picture of a person. (opened 2026-12-27)
+- [UK: Financial Services and Markets Act 2000, section 21](https://www.legislation.gov.uk/ukpga/2000/8/section/21) — Restriction on financial promotion. (opened 2026-12-27)
+- [UK: Misrepresentation Act 1967, section 2](https://www.legislation.gov.uk/ukpga/1967/7/section/2) — Damages for a false statement before a contract. (opened 2026-12-27)
+- [Directive (EU) 2016/943 on trade secrets](http://publications.europa.eu/resource/celex/32016L0943) — Art. 1(3), 2(1), 3(1), 5: definition, experience and skills, reverse engineering, whistleblowing. (opened 2026-12-27)
+- [Poland: Kodeks cywilny, consolidated text](https://api.sejm.gov.pl/eli/acts/DU/1964/93/text/U/D19640093Lj.pdf) — Arts 72[1], 365[1], 389, 390: confidential negotiations, ending a permanent obligation, preliminary contract. (opened 2026-12-27)
+- [Poland: Copyright Act, consolidated text](https://api.sejm.gov.pl/eli/acts/DU/1994/83/text/U/D19940083Lj.pdf) — Art. 81: permission of the person shown. (opened 2026-12-27)
+
 ## From the Startup Cookbook
 
 ### [A 10-slide deck](https://japonics.io/startups/cookbook/pitch-deck)

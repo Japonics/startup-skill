@@ -19,12 +19,15 @@ Usage:
   cap_table.py startup/funding/cap-table.json
   cap_table.py cap-table.json --out startup/funding/cap-table.md
   cap_table.py cap-table.json --exit 3000000 --exit 8000000
+  cap_table.py cap-table.json --lang pl      the report in Polish; the JSON file keeps its English codes
 
 Input keys:
   currency      "EUR"
-  holders       [{"name", "class", "shares"}]
+  holders       [{"name", "class", "shares", "document", "in_register"}]
                 class: founder | investor | employee | adviser | options | pool
                 "options" = granted options, "pool" = unallocated option pool
+                document: the signed paper behind the line; in_register: yes | no |
+                  not needed. Both optional: when given, they appear in the report
   convertibles  [{"name", "type", "amount", "cap", "discount", "rate", "months", "mfn"}]
                 type "safe_post": cap is post-money in the Y Combinator sense
                   (ownership = amount / cap, measured after all convertibles
@@ -37,12 +40,50 @@ Input keys:
                 pool_post_pct: unallocated pool wanted after the round, in per
                   cent of all shares; pool_in_pre true = created before the
                   price is set (the "option pool shuffle")
+  promises      [{"to", "what", "said_on", "document"}]: said, not signed, or without
+                a number of shares. Listed in the report, not in the arithmetic
   exit          {"prices": [..], "pref_multiple": 1, "participating": false,
                  "convertibles_preferred": true}
 """
 import argparse
 import json
 import sys
+
+# The report in other languages; the English text is the key. tests/test_models.py finds a missing one.
+PL = {
+    "digits": str.maketrans({",": "\u00a0", ".": ","}),
+    "Status: draft. A model, not a legal record. Ownership follows from signed documents and the official register.": "Status: draft (projekt). To model, a nie dokument prawny. O własności decydują podpisane dokumenty, księga udziałów i rejestr.",
+    "Cap table model": "Model tabeli kapitalizacyjnej", "Today, fully diluted": "Dziś, pełne rozwodnienie", "Total": "Razem",
+    "Holder": "Uprawniony", "Class": "Rodzaj", "Shares": "Udziały", "Share": "Część", "Document": "Dokument", "Matches the register": "Zgodne z rejestrem",
+    "yes": "tak", "no": "nie", "not needed": "nie trzeba", "**none**": "**brak**",
+    "founder": "założyciel", "investor": "inwestor", "employee": "pracownik", "adviser": "doradca", "options": "opcje", "pool": "pula", "converted": "z konwersji", "new investor": "nowy inwestor",
+    "Fully diluted means granted options and the unallocated pool are counted as if they were shares. Convertibles are not in this table yet.":
+        "Pełne rozwodnienie: opcje przyznane i nieprzyznana pula liczą się tak, jakby były udziałami. Tej tabeli nie zmieniają jeszcze SAFE ani pożyczki konwertowalne.",
+    "Promised, not in the calculation": "Obiecane, poza obliczeniami", "To": "Komu", "What": "Co", "Said on": "Kiedy", "Settle each one in writing before a round.": "Przed rundą każdą z tych pozycji ureguluj na piśmie.",
+    "Convertible instruments": "Instrumenty konwertowalne", "Instrument": "Instrument", "Type": "Typ", "Paid in": "Wpłacono", "Converts": "Kwota konwersji", "Cap": "Limit wyceny", "Discount": "Dyskonto",
+    "Converts by": "Podstawa konwersji", "Price per share": "Cena za udział", "none": "brak", "SAFE (post-money)": "SAFE (post-money)", "convertible loan (pre-money cap)": "pożyczka konwertowalna (limit pre-money)",
+    "cap": "limit wyceny", "discount": "dyskonto", "round price": "cena z rundy", "no cap and no round: cannot be converted yet": "bez limitu i bez rundy: konwersja jeszcze niemożliwa",
+    "{0}: most-favoured-nation right resolved to the lowest other SAFE cap, {1}.": "{0}: prawo do najlepszych warunków (MFN) daje najniższy limit z pozostałych SAFE, {1}.",
+    "{0}: most-favoured-nation right with no other capped SAFE: converts at the round price.": "{0}: prawo do najlepszych warunków (MFN), ale żaden inny SAFE nie ma limitu: konwersja po cenie z rundy.",
+    "No priced round in the input: instruments with a cap are shown as if converted at the cap today. Discounts need a round price.": "W danych nie ma rundy z wyceną: instrumenty z limitem pokazano tak, jakby konwertowały dziś po limicie. Dyskonto wymaga ceny z rundy.",
+    "After conversion": "Po konwersji", "After conversion and the round": "Po konwersji i rundzie",
+    "Round: {0} {1} at {2} {1} pre-money.": "Runda: {0} {1} przy wycenie pre-money {2} {1}.", "No new option pool.": "Bez nowej puli opcji.",
+    "Pool target {0}% after the round, created inside the pre-money valuation: existing holders pay for it.": "Pula po rundzie: {0}%, tworzona w ramach wyceny pre-money: płacą za nią dotychczasowi wspólnicy.",
+    "Pool target {0}% after the round, created after the round: everyone pays for it, the new investor included.": "Pula po rundzie: {0}%, tworzona po rundzie: płacą za nią wszyscy, także nowy inwestor.",
+    "Price per share: {0} {1}": "Cena za udział: {0} {1}", "Post-money valuation (price x all shares): {0} {1}": "Wycena post-money (cena x wszystkie udziały): {0} {1}",
+    "What the shares existing today are worth at this price: {0} {1} (the headline pre-money is {2}; the difference is the new pool and the convertibles)": "Wartość dzisiejszych udziałów po tej cenie: {0} {1} (ogłoszona wycena pre-money to {2}; różnica to nowa pula i konwersje)",
+    "New pool shares created: {0}": "Nowe udziały w puli: {0}", "Share before": "Część przed", "Paid per share": "Zapłacono za udział", "Option pool, unallocated": "Pula opcji, część nieprzyznana",
+    "Founders together: {0} today, {1} afterwards.": "Założyciele razem: {0} dziś, {1} potem.",
+    "If the company is sold": "Gdyby spółkę sprzedano", "Liquidation preference {0}x, participating, all preferred holders rank equally.": "Preferencja likwidacyjna {0}x, z udziałem w reszcie (participating), wszyscy uprzywilejowani są zaspokajani równorzędnie.",
+    "Liquidation preference {0}x, non-participating, all preferred holders rank equally.": "Preferencja likwidacyjna {0}x, bez udziału w reszcie (non-participating), wszyscy uprzywilejowani są zaspokajani równorzędnie.",
+    "Converted instruments carry a preference equal to the money converted.": "Udziały z konwersji mają preferencję równą kwocie konwersji.", "Converted instruments carry no preference.": "Udziały z konwersji nie mają preferencji.",
+    "Granted options are treated as exercised at no cost; the unallocated pool gets nothing. No debts, deal costs or taxes.": "Opcje przyznane liczą się jak wykonane bez kosztu, nieprzyznana pula nie dostaje nic. Bez długów, kosztów transakcji i podatków.",
+    "Sale price {0} {1}": "Cena sprzedaży {0} {1}", "Receives": "Otrzymuje", "Of the price": "Część ceny", "Share of the company": "Część spółki",
+    "Assumptions: one class of new shares, simple interest, fractional shares allowed, no rounding to nominal value, no anti-dilution adjustment, no pro rata purchases. Show the input file and this output to the lawyer.":
+        "Założenia: jeden rodzaj nowych udziałów, odsetki proste, ułamki udziałów, bez zaokrąglania do wartości nominalnej, bez ochrony przed rozwodnieniem i bez prawa dokupienia udziałów (pro rata). Pokaż prawnikowi plik z danymi i ten wynik.",
+}
+LANGUAGES = {"en": {}, "pl": PL}
+CLASSES = ("founder", "investor", "employee", "adviser", "options", "pool")
 
 
 def fail(msg):
@@ -64,7 +105,8 @@ def load(path):
     for h in holders:
         if not isinstance(h.get("shares"), (int, float)) or h["shares"] < 0:
             fail(f"holder {h.get('name')!r}: shares must be a number, zero or more")
-        h.setdefault("class", "founder")
+        if h.setdefault("class", "founder") not in CLASSES:
+            fail(f"holder {h.get('name')!r}: class must be one of {', '.join(CLASSES)}")
     for c in data.get("convertibles") or []:
         if c.get("type") not in ("safe_post", "loan_pre"):
             fail(f"convertible {c.get('name')!r}: type must be safe_post or loan_pre")
@@ -84,19 +126,22 @@ def load(path):
         rnd.setdefault("investor", "New investor")
         if not 0 <= rnd["pool_post_pct"] < 60:
             fail("round.pool_post_pct must be between 0 and 60")
+    names = [str(x.get("name")) for x in holders + (data.get("convertibles") or [])] + ([str(rnd["investor"])] if rnd else [])
+    if len(set(names)) < len(names):
+        fail("two entries have the same name: tell them apart, for example 'Angel 1, second loan'")
     return data
 
 
-def resolve_mfn(convs):
+def resolve_mfn(convs, t=lambda text, *values: text.format(*values)):
     caps = [c["cap"] for c in convs if c["type"] == "safe_post" and c["cap"] and not c.get("mfn")]
     notes = []
     for c in convs:
         if c.get("mfn"):
             if caps:
                 c["cap"] = min(caps)
-                notes.append(f"{c['name']}: most-favoured-nation right resolved to the lowest other SAFE cap, {c['cap']:,.0f}.")
+                notes.append(t("{0}: most-favoured-nation right resolved to the lowest other SAFE cap, {1}.", c["name"], format(c["cap"], ",.0f")))
             else:
-                notes.append(f"{c['name']}: most-favoured-nation right with no other capped SAFE: converts at the round price.")
+                notes.append(t("{0}: most-favoured-nation right with no other capped SAFE: converts at the round price.", c["name"]))
     return notes
 
 
@@ -203,127 +248,114 @@ def waterfall(rows, price, multiple, participating):
     return out
 
 
-def main(argv=None):
-    ap = argparse.ArgumentParser(description=__doc__, formatter_class=argparse.RawDescriptionHelpFormatter)
-    ap.add_argument("json_file", help="cap table input, see assets/cap-table.example.json")
-    ap.add_argument("--exit", type=float, action="append", help="sale price to split (repeatable); overrides exit.prices")
-    ap.add_argument("--out", help="also write the report to this file")
-    a = ap.parse_args(argv)
-    data = load(a.json_file)
-    cur = data.get("currency", "EUR")
-    convs = data.get("convertibles") or []
-    rnd = data.get("round")
-    notes = resolve_mfn(convs)
+def row(*cells):
+    return "| " + " | ".join(str(c).replace("|", "/").replace("\n", " ") for c in cells) + " |"
+
+
+def table(head, rows):
+    return [row(*head), "|" + "---|" * len(head)] + [row(*r) for r in rows] + [""]
+
+
+def report(data, prices=None, lang="en"):
+    words = LANGUAGES[lang]
+
+    def t(text, *values):
+        found = words.get(text, text)
+        return found.format(*values) if values else found
+
+    def num(value, form=",.0f"):
+        return format(value, form).translate(words.get("digits", {}))
+
+    def part_of(value, whole):
+        return pct(value, whole).translate(words.get("digits", {}))
+
+    cur, convs, rnd = data.get("currency", "EUR"), data.get("convertibles") or [], data.get("round")
+    notes = resolve_mfn(convs, lambda text, *v: t(text, v[0], *(x.translate(words.get("digits", {})) for x in v[1:])))
     r = solve(data)
     existing, price = r["existing"], r["price"]
+    holders, part = data["holders"], iter(range(1, 9))
 
-    L = []
-    L.append("# Cap table model")
-    L.append("")
-    L.append("A model, not a legal record. Ownership follows from signed documents and the official register.")
-    L.append("")
-    L.append("## 1. Today, fully diluted")
-    L.append("")
-    L.append("| Holder | Class | Shares | Share |")
-    L.append("|---|---|---|---|")
-    for h in data["holders"]:
-        L.append(f"| {h['name']} | {h['class']} | {h['shares']:,.0f} | {pct(h['shares'], existing)} |")
-    L.append(f"| **Total** | | **{existing:,.0f}** | 100.00% |")
-    L.append("")
-    L.append("Fully diluted means granted options and the unallocated pool are counted as if they were shares. Convertibles are not in this table yet.")
+    def heading(text):
+        return [f"## {next(part)}. {t(text)}", ""]
+
+    L = [t("Status: draft. A model, not a legal record. Ownership follows from signed documents and the official register."), "", "# " + t("Cap table model"), ""]
+    L += heading("Today, fully diluted")
+    papers = any(h.get("document") or h.get("in_register") for h in holders)
+    head = ["Holder", "Class", "Shares", "Share"] + (["Document", "Matches the register"] if papers else [])
+    rows = [[h["name"], t(h["class"]), num(h["shares"]), part_of(h["shares"], existing)] + ([h.get("document") or t("**none**"), t(h.get("in_register") or "-")] if papers else []) for h in holders]
+    rows.append([f"**{t('Total')}**", "", f"**{num(existing)}**", part_of(1, 1)] + ["", ""] * papers)
+    L += table([t(x) for x in head], rows)
+    L += [t("Fully diluted means granted options and the unallocated pool are counted as if they were shares. Convertibles are not in this table yet."), ""]
+
+    if data.get("promises"):
+        L += heading("Promised, not in the calculation")
+        L += table([t(x) for x in ("To", "What", "Said on", "Document")], [[p.get("to") or "-", p.get("what") or "-", p.get("said_on") or "-", p.get("document") or t("**none**")] for p in data["promises"]])
+        L += [t("Settle each one in writing before a round."), ""]
 
     if convs:
-        L.append("")
-        L.append("## 2. Convertible instruments")
-        L.append("")
-        L.append("| Instrument | Type | Paid in | Converts | Cap | Discount | Converts by | Price per share | Shares |")
-        L.append("|---|---|---|---|---|---|---|---|---|")
+        L += heading("Convertible instruments")
+        rows = []
         for c, s, how in zip(convs, r["conv_shares"], r["how"]):
-            amt = principal(c)
-            pps = f"{amt / s:,.4f}" if s else "-"
-            kind = "SAFE (post-money)" if c["type"] == "safe_post" else "convertible loan (pre-money cap)"
-            L.append(f"| {c['name']} | {kind} | {c['amount']:,.0f} | {amt:,.0f} | "
-                     f"{(format(c['cap'], ',.0f') if c['cap'] else 'none')} | {c['discount']:g}% | {how} | {pps} | {s:,.0f} |")
+            rows.append([c["name"], t("SAFE (post-money)" if c["type"] == "safe_post" else "convertible loan (pre-money cap)"), num(c["amount"]), num(principal(c)),
+                         num(c["cap"]) if c["cap"] else t("none"), num(c["discount"], "g") + "%", t(how), num(principal(c) / s, ",.4f") if s else "-", num(s)])
+        L += table([t(x) for x in ("Instrument", "Type", "Paid in", "Converts", "Cap", "Discount", "Converts by", "Price per share", "Shares")], rows)
         for n in notes:
-            L.append("")
-            L.append(n)
+            L += [n, ""]
         if not rnd:
-            L.append("")
-            L.append("No priced round in the input: instruments with a cap are shown as if converted at the cap today. Discounts need a round price.")
+            L += [t("No priced round in the input: instruments with a cap are shown as if converted at the cap today. Discounts need a round price."), ""]
 
-    after = []  # (name, class, shares, paid)
-    for h in data["holders"]:
-        if h["class"] == "pool":
-            continue
-        after.append((h["name"], h["class"], float(h["shares"]), None))
-    for c, s in zip(convs, r["conv_shares"]):
-        after.append((c["name"], "converted", s, principal(c)))
+    after = [(h["name"], h["class"], float(h["shares"]), None) for h in holders if h["class"] != "pool"]  # name, class, shares, paid
+    after += [(c["name"], "converted", s, principal(c)) for c, s in zip(convs, r["conv_shares"])]
     if rnd and r["new_inv"]:
         after.append((rnd["investor"], "new investor", r["new_inv"], float(rnd["new_money"])))
     pool_total = r["pool_now"] + r["new_pool"]
     total = sum(x[2] for x in after) + pool_total
 
-    L.append("")
-    L.append("## 3. After conversion" + (" and the round" if rnd else ""))
-    L.append("")
+    L += heading("After conversion and the round" if rnd else "After conversion")
     if rnd:
-        where = "inside the pre-money valuation: existing holders pay for it" if rnd["pool_in_pre"] else "after the round: everyone pays for it, the new investor included"
-        pool_txt = (f"Pool target {rnd['pool_post_pct']:g}% after the round, created {where}."
-                    if rnd["pool_post_pct"] else "No new option pool.")
-        L.append(f"Round: {rnd['new_money']:,.0f} {cur} at {rnd['pre_money']:,.0f} {cur} pre-money. " + pool_txt)
-        L.append("")
-        L.append(f"- Price per share: {price:,.4f} {cur}")
-        L.append(f"- Post-money valuation (price x all shares): {price * total:,.0f} {cur}")
-        L.append(f"- What the shares existing today are worth at this price: {price * existing:,.0f} {cur} "
-                 f"(the headline pre-money is {rnd['pre_money']:,.0f}; the difference is the new pool and the convertibles)")
-        L.append(f"- New pool shares created: {r['new_pool']:,.0f}")
-        L.append("")
-    L.append("| Holder | Class | Shares | Share | Share before | Paid per share |")
-    L.append("|---|---|---|---|---|---|")
-    before = {h["name"]: h["shares"] for h in data["holders"]}
-    for name, cls, s, paid in after:
-        b = pct(before[name], existing) if name in before else "-"
-        pps = f"{paid / s:,.4f}" if paid and s else "-"
-        L.append(f"| {name} | {cls} | {s:,.0f} | {pct(s, total)} | {b} | {pps} |")
-    L.append(f"| Option pool, unallocated | pool | {pool_total:,.0f} | {pct(pool_total, total)} | {pct(r['pool_now'], existing)} | - |")
-    L.append(f"| **Total** | | **{total:,.0f}** | 100.00% | | |")
-    founders_before = sum(h["shares"] for h in data["holders"] if h["class"] == "founder")
-    if founders_before:
-        L.append("")
-        L.append(f"Founders together: {pct(founders_before, existing)} today, {pct(founders_before, total)} afterwards.")
+        text = "No new option pool."
+        if rnd["pool_post_pct"]:
+            text = ("Pool target {0}% after the round, created inside the pre-money valuation: existing holders pay for it." if rnd["pool_in_pre"]
+                    else "Pool target {0}% after the round, created after the round: everyone pays for it, the new investor included.")
+        L += [t("Round: {0} {1} at {2} {1} pre-money.", num(rnd["new_money"]), cur, num(rnd["pre_money"])) + " " + t(text, num(rnd["pool_post_pct"], "g")), "",
+              "- " + t("Price per share: {0} {1}", num(price, ",.4f"), cur),
+              "- " + t("Post-money valuation (price x all shares): {0} {1}", num(price * total), cur),
+              "- " + t("What the shares existing today are worth at this price: {0} {1} (the headline pre-money is {2}; the difference is the new pool and the convertibles)", num(price * existing), cur, num(rnd["pre_money"])),
+              "- " + t("New pool shares created: {0}", num(r["new_pool"])), ""]
+    before = {h["name"]: h["shares"] for h in holders}
+    rows = [[name, t(cls), num(s), part_of(s, total), part_of(before[name], existing) if name in before else "-", num(paid / s, ",.4f") if paid and s else "-"] for name, cls, s, paid in after]
+    rows += [[t("Option pool, unallocated"), t("pool"), num(pool_total), part_of(pool_total, total), part_of(r["pool_now"], existing), "-"], [f"**{t('Total')}**", "", f"**{num(total)}**", part_of(1, 1), "", ""]]
+    L += table([t(x) for x in ("Holder", "Class", "Shares", "Share", "Share before", "Paid per share")], rows)
+    founders = sum(h["shares"] for h in holders if h["class"] == "founder")
+    if founders:
+        L += [t("Founders together: {0} today, {1} afterwards.", part_of(founders, existing), part_of(founders, total)), ""]
 
     exit_cfg = data.get("exit") or {}
-    prices = a.exit or exit_cfg.get("prices") or []
+    prices = prices or exit_cfg.get("prices") or []
     if prices:
-        mult = float(exit_cfg.get("pref_multiple", 1))
-        part = bool(exit_cfg.get("participating", False))
-        conv_pref = bool(exit_cfg.get("convertibles_preferred", True))
-        rows = []
-        for name, cls, s, paid in after:
-            pref = 0.0
-            if cls == "new investor" or (cls == "converted" and conv_pref):
-                pref = paid or 0.0
-            rows.append((name, s, pref))
-        L.append("")
-        L.append("## 4. If the company is sold")
-        L.append("")
-        L.append(f"Liquidation preference {mult:g}x, {'participating' if part else 'non-participating'}, all preferred holders rank equally. "
-                 f"{'Converted instruments carry a preference equal to the money converted.' if conv_pref else 'Converted instruments carry no preference.'} "
-                 "Granted options are treated as exercised at no cost; the unallocated pool gets nothing. No debts, deal costs or taxes.")
+        mult, joins, conv_pref = float(exit_cfg.get("pref_multiple", 1)), bool(exit_cfg.get("participating", False)), bool(exit_cfg.get("convertibles_preferred", True))
+        rows = [(name, s, (paid or 0.0) if cls == "new investor" or (cls == "converted" and conv_pref) else 0.0) for name, cls, s, paid in after]
+        L += heading("If the company is sold")
+        L += [" ".join([t("Liquidation preference {0}x, participating, all preferred holders rank equally." if joins else "Liquidation preference {0}x, non-participating, all preferred holders rank equally.", num(mult, "g")),
+                        t("Converted instruments carry a preference equal to the money converted." if conv_pref else "Converted instruments carry no preference."),
+                        t("Granted options are treated as exercised at no cost; the unallocated pool gets nothing. No debts, deal costs or taxes.")]), ""]
+        issued = sum(s for _, s, _ in rows)
         for pr in prices:
-            res = waterfall(rows, pr, mult, part)
-            L.append("")
-            L.append(f"### Sale price {pr:,.0f} {cur}")
-            L.append("")
-            L.append("| Holder | Receives | Of the price | Share of the company |")
-            L.append("|---|---|---|---|")
-            issued = sum(s for _, s, _ in rows)
-            for name, s, _ in rows:
-                L.append(f"| {name} | {res[name]:,.0f} | {pct(res[name], pr)} | {pct(s, issued)} |")
-    L.append("")
-    L.append("Assumptions: one class of new shares, simple interest, fractional shares allowed, no rounding to nominal value, "
-             "no anti-dilution adjustment, no pro rata purchases. Show the input file and this output to the lawyer.")
-    text = "\n".join(L) + "\n"
+            res = waterfall(rows, pr, mult, joins)
+            L += ["### " + t("Sale price {0} {1}", num(pr), cur), ""]
+            L += table([t(x) for x in ("Holder", "Receives", "Of the price", "Share of the company")], [[name, num(res[name]), part_of(res[name], pr), part_of(s, issued)] for name, s, _ in rows])
+    L.append(t("Assumptions: one class of new shares, simple interest, fractional shares allowed, no rounding to nominal value, no anti-dilution adjustment, no pro rata purchases. Show the input file and this output to the lawyer."))
+    return "\n".join(L) + "\n"
+
+
+def main(argv=None):
+    ap = argparse.ArgumentParser(description=__doc__, formatter_class=argparse.RawDescriptionHelpFormatter)
+    ap.add_argument("json_file", help="cap table input, see assets/cap-table.example.json")
+    ap.add_argument("--exit", type=float, action="append", help="sale price to split (repeatable); overrides exit.prices")
+    ap.add_argument("--out", help="also write the report to this Markdown file")
+    ap.add_argument("--lang", choices=sorted(LANGUAGES), default="en", help="language of the report, en")
+    a = ap.parse_args(argv)
+    text = report(load(a.json_file), a.exit, a.lang)
     sys.stdout.write(text)
     if a.out:
         with open(a.out, "w", encoding="utf-8") as fh:

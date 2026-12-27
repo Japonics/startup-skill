@@ -1,0 +1,70 @@
+{
+  "_note": "Zmyślone osoby, firmy i numery. Pokazuje kompletny plik danych, a nie zalecenie.",
+  "_status": {
+    "reviewed_by": null,
+    "reviewed_on": null
+  },
+  "date": "20 grudnia 2026",
+  "prepared_by": "Ewa Przykładowa, ewa@zimnalampa.example",
+  "applicant_kind": "company",
+  "mark_kind": "both",
+  "first_filing": "national",
+  "priority": false,
+  "sme_fund": true,
+  "applicant": {
+    "name": "Zimna Lampa sp. z o.o.",
+    "register": "KRS 0000000000, NIP 0000000000",
+    "address": "ul. Przykładowa 1, 60-000 Poznań"
+  },
+  "transfer_by": "nie dotyczy",
+  "licence_document": "nie dotyczy",
+  "mark": "ZIMNA LAMPA",
+  "logo_file": "zimna-lampa-logo-v3.svg",
+  "meaning": "dwa polskie słowa, bez związku z grafikami pracy",
+  "creator": "Jan Przykładowy (nazwa) i Ola Wzorcowa (logo), umowy z 18 grudnia 2026",
+  "used_since": "lipiec 2026, Polska",
+  "goods": [
+    {
+      "class": "9",
+      "words": "aplikacja, w której pracownik widzi swój grafik",
+      "when": "w sprzedaży",
+      "term": "wybierze rzecznik"
+    },
+    {
+      "class": "42",
+      "words": "usługa online, w której kierownik układa grafik",
+      "when": "w sprzedaży",
+      "term": "wybierze rzecznik"
+    }
+  ],
+  "left_out": "obsługa płac i praca tymczasowa",
+  "countries": [
+    {
+      "country": "Polska",
+      "sales": "obecnie",
+      "route": "Urząd Patentowy RP"
+    },
+    {
+      "country": "Czechy",
+      "sales": "planowana na jesień 2027",
+      "route": "znak unijny, z pierwszeństwem zgłoszenia polskiego"
+    }
+  ],
+  "language_one": "nie dotyczy",
+  "language_two": "nie dotyczy",
+  "national_office": "Urząd Patentowy RP",
+  "priority_number": "nie dotyczy",
+  "priority_date": "nie dotyczy",
+  "priority_office": "nie dotyczy",
+  "priority_end": "nie dotyczy",
+  "search_record": "trademark-clearance-zimna-lampa, 18 grudnia 2026",
+  "search_result": "jeden podobny znak dla lamp, oceniony jako odległy; do potwierdzenia przez rzecznika",
+  "fees": "do odczytania na stronie Urzędu Patentowego w dniu zgłoszenia",
+  "attorney": "Daria Przykładowa, wycena do 5 stycznia 2027",
+  "sme_status": "do odczytania na stronie EUIPO przed złożeniem wniosku o voucher",
+  "sme_reason": "nie dotyczy",
+  "file_before": "1 marca 2027",
+  "file_reason": "premiera nowej wersji w marcu",
+  "own_question": "Czy ikonę aplikacji zgłosić jako znak, czy jako wzór?",
+  "approver": "Ewa Przykładowa, prezeska zarządu"
+}

@@ -1,0 +1,31 @@
+{
+  "_status": {
+    "reviewed_by": null,
+    "reviewed_on": null
+  },
+  "_note": "Invented company, people and numbers. Shows a complete data file, not a recommendation.",
+  "company": {
+    "name": "Quaymark OÜ"
+  },
+  "date": "25 January 2027",
+  "member": {
+    "name": "Bo Example",
+    "birth": "3 March 1995 in Tartu",
+    "role": "member of the board",
+    "address": "Example Street 9, Tartu",
+    "email": "bo@quaymark.example"
+  },
+  "from": "25 January 2027",
+  "outside_eu": false,
+  "agent": {
+    "country": "Estonia",
+    "name": "none",
+    "address": "none"
+  },
+  "country": "Estonia",
+  "exceptions": false,
+  "exceptions_text": "none",
+  "interests": "10 percent of Harbour Print OÜ",
+  "noncompete": true,
+  "noncompete_consent": "the shareholders"
+}

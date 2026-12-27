@@ -1,11 +1,11 @@
 ---
 name: pitch-deck
-description: Writes a ten-slide pitch deck as an outline with speaker notes, the one sentence that says what the company does, the email the deck travels in, honest answers to the twenty hardest investor questions, and talking points for a one-minute founder video. Scores an existing deck and says what to fix first. Makes versions for an accelerator, a business angel, a fund and a grant panel. Use when a founder says "write our pitch deck", "review my deck", "what goes on each slide", "how do I explain what we do in one sentence", "is our market slide OK", "what will investors ask", "write the script for our application video", "we pitch on Thursday" or "make the deck for the EIC short application". Works from the founder's real evidence and marks gaps instead of filling them. Not for deciding whether or how much to raise or for finding investors (use fundraising-strategy), dilution and terms (cap-table-and-terms), the written Y Combinator application (yc-application) or market research itself (market-and-competitors).
+description: Writes a pitch deck as a Markdown outline and, when asked, makes slides (HTML, PDF or another format) to send or to present, plus the one-sentence description, the email it travels in, answers to the twenty hardest investor questions and talking points for a founder video. Scores an existing deck. Makes versions for an accelerator, an angel, a fund and a grant panel, and checks sources, forecasts, customer names and EU rules on offering shares. Use when a founder says "write our pitch deck", "make slides from this", "review my deck", "how do I explain what we do in one sentence", "what will investors ask", "can I post our deck on LinkedIn", "we pitch on Thursday" or "make the deck for the EIC short application". Works from real evidence and marks gaps. Not for deciding whether or how much to raise or for finding investors (use fundraising-strategy), dilution and terms (cap-table-and-terms), the written Y Combinator application (yc-application) or market research itself (market-and-competitors).
 license: MIT
 metadata:
   author: Japonics
-  version: "1.1.0"
-  knowledge-date: "2026-12-25"
+  version: "1.2.0"
+  knowledge-date: "2026-12-27"
   stage: funding
 ---
 
@@ -15,7 +15,7 @@ metadata:
 > **Review required.** The result is a working draft, not legal, tax or accounting advice. Before the founder publishes, signs, files or pays anything based on it, a lawyer and an accountant or tax adviser qualified in the right country must check it. Say this in your reply every time, and keep the draft status line at the top of each document until the founder names who reviewed it and when.
 <!-- review:end -->
 
-The founder leaves with a sentence a stranger can repeat, ten slides whose headings tell the story alone, the email to send them in, written answers to the questions they least want to be asked, and talking points for a one-minute video. This skill does not invent traction, market figures, customers or logos, and it does not dress up a company that has no evidence yet: it says so and names the evidence to collect.
+The founder leaves with a sentence a stranger can repeat, slides whose headings tell the story alone, slides in the format they ask for, the email to send them in, written answers to the questions they least want to be asked, and talking points for a one-minute video. This skill does not invent traction, market figures, customers or logos, and it does not dress up a company that has no evidence yet: it says so and names the evidence to collect.
 
 ## Ground rules
 
@@ -57,7 +57,7 @@ Done when someone reading only the ten lines understands the company and the ask
 
 ### 3. Fill each slide from evidence
 
-Copy `assets/deck-outline-template.md` to `startup/funding/pitch/deck-outline.md`. For each slide write what is on it, the speaker notes, and an Evidence line naming the document or source behind every number. Load the slide-by-slide sections of `references/slide-by-slide.md` as you go. Rules that matter most:
+Copy `assets/deck-outline-template.md` (in Polish `assets/deck-outline-template.pl.md`) to `startup/funding/pitch/deck-outline.md`. Complete invented examples: `assets/deck.example.md` and `assets/deck.pl.example.md`. For a priced seed round add go-to-market and financials, with figures from the model in `financial-model`, never from your head. For each slide write what is on it, the speaker notes, and an Evidence line naming the document or source behind every number. Load the slide-by-slide sections of `references/slide-by-slide.md` as you go. Rules that matter most:
 
 - Every number has its month and year and a named metric. Money received is revenue; pilots and letters of intent are called what they are.
 - The market is customers you can count times price, with the source and year, and the next country named.
@@ -100,9 +100,21 @@ python3 scripts/cookbook_tool.py run founder-video who="..." what="..." why="...
 
 Copy `assets/video-talking-points-template.md` and save `startup/funding/pitch/video-talking-points.md` with timings, the recording steps and the checks before upload. Give keywords, not a text to read.
 
-### 9. Slides, if asked
+### 9. Make slides, when asked
 
-The outline is the deliverable. If the founder asks for slide files, build them with the tools the environment offers, following `references/legibility-versions-email.md` section 6, after step 4 passes.
+The outline is the finished work: it can be read, corrected and discussed as it is. Make slides when the founder asks for them or has a date to send or present. Ask for the format only if they did not say; HTML with a PDF is a good default. Load `references/deck-to-slides.md`.
+
+Make the version that is needed. The sent one shows explanations and sources and no speaker notes. The presented one has large type and few words. Both come from the same outline, so correct facts there first and make the slides again.
+
+Leave out a customer's name or logo without a recorded permission, a figure without a source, a forecast that looks like a fact, and uses of funds that do not add up. Never record a permission or a reviewer the founder has not confirmed.
+
+Done when `deck_check.py` shows no failure and you have looked at every slide.
+
+### 10. Check the law before it leaves the house
+
+Load `references/europe-and-law.md`. Tell the founder in plain words: this deck goes to chosen people, not to the public. A public post that offers shares can break the law. A Polish sp. z o.o. may not offer or promote its shares to an unspecified audience at all. Then go through the list in section 4 of that reference and name what the lawyer must look at.
+
+Done when the founder knows who may receive the deck and who must read it first.
 
 ## Tools
 
@@ -113,7 +125,7 @@ Run from this skill's folder. Without Python, read `tools/pitch-deck.json` and `
 | `python3 scripts/cookbook_tool.py show pitch-deck` | The ten scorecard items |
 | `python3 scripts/cookbook_tool.py run pitch-deck answers=y,p,n,...` | Score a deck: ten answers, y yes, p partly, n no |
 | `python3 scripts/cookbook_tool.py run founder-video who=... what=... why=... proof=... extra=...` | Sixty-second talking points |
-| `python3 scripts/deck_check.py <outline.md> [--stage] [--max-words N]` | Form check: labels as headings, word count, undated numbers, empty phrases, missing ask, placeholders |
+| `python3 scripts/deck_check.py <outline.md> [--stage] [--max-words N]` | Form check: labels as headings, word count, undated numbers, empty phrases, missing ask, placeholders, customers named without a permission. Reads English and Polish outlines |
 
 Cookbook tool ids used: `pitch-deck`, `founder-video`. The linter checks form only; whether a number is true is for you and the founder to confirm.
 
@@ -123,6 +135,7 @@ Under `startup/funding/pitch/`:
 
 - `one-liner.md`: the sentence, the second sentence, the three nouns, rejected versions, test results.
 - `deck-outline.md`: ten slides, each with heading, on-slide content, speaker notes and evidence; appendix list. Versions as `deck-outline-<reader>.md`.
+- Only when asked: the slides, for example `deck-send.html` and `deck-send.pdf`, or `deck-present.html` with the speaker notes in a separate file.
 - `deck-email.md`: the covering email and follow-up dates.
 - `qa-twenty.md`: twenty questions with answer, evidence, status, and what to find out.
 - `video-talking-points.md`: timed keywords, recording steps, upload checks.
@@ -139,19 +152,25 @@ Under `startup/funding/pitch/`:
 - Does the linter pass with no failures?
 - Are the hard-question answers the founder's real ones, with unknowns marked?
 - Is the deck free of customer personal data and unapproved customer names?
+- If slides were made: did you look at every one, and do the figures match the outline?
+- Is each forecast called a forecast, with its assumptions?
+- Is the file that goes out the "send" version, without speaker notes?
+- Does the founder know that the deck is for chosen readers and not for the public?
 - Did you check the programme's current limits for any version made for a programme?
 
 ## When to bring in a specialist
 
 - **Lawyer:** before a deck states regulated claims (medical effect, financial returns, compliance status), names a customer or uses their logo without written consent, or is sent with terms of the round. Bring the slide and the underlying document.
-- **Lawyer, before any public call for investment:** a deck posted publicly with an offer of shares can fall under rules on public offers. See `fundraising-strategy`.
+- **Lawyer, before any public call for investment:** a deck posted publicly, or sent to many people, can be an offer of securities to the public. Bring the deck, the list of readers and the legal form. See `references/europe-and-law.md` and `fundraising-strategy`.
 - **Accountant:** if revenue or cost figures on the slides are not from the books. Bring the bank or billing export.
 - **Grant adviser or the programme's contact point:** for a grant-panel version, when the call's criteria are unclear. See `grants-and-programmes`.
 
 ## Related skills
 
 - `fundraising-strategy`: whether to raise, the round plan behind the ask, the investor list and outreach.
-- `cap-table-and-terms`: what the ask costs in shares.
+- `financial-model`: the figures behind the traction, financials and ask slides.
+- `cap-table-and-terms`: what the ask costs in shares, and the term sheet that follows.
+- `b2b-contracts`: the confidentiality agreement, for the few documents that need one. Not for the deck.
 - `customer-interviews`, `idea-validation`: the evidence behind slides 2 and 5.
 - `market-and-competitors`, `positioning`: slides 6 and 8, and the words customers use.
 - `yc-application`, `accelerator-selection`, `grants-and-programmes`: programme forms and interviews.
@@ -164,4 +183,4 @@ The full list with dates is in `references/sources.md` (generated) and `sources.
 - [A 10-slide deck](https://japonics.io/startups/cookbook/pitch-deck)
 - [The one-minute founder video](https://japonics.io/startups/cookbook/founder-video)
 
-Method, retold in our words: Y Combinator's "How to build your seed round pitch deck" (Aaron Harris), "How to Design a Better Pitch Deck" and "How to Pitch Your Startup" (Kevin Hale), "How to pitch your company" (Michael Seibel), "A Guide to Demo Day Presentations" (Geoff Ralston), the application video guide, Paul Graham's "How to Present to Investors" and "How to Convince Investors", and Sequoia Capital's outline. These are investors' views from US practice; the European changes are marked where they apply. Programme rules: the European Innovation Council and a16z speedrun pages. Peer practice: [Founders Dojo](https://japonics.io/startups/founders-dojo), run by Japonics.
+Method, retold in our words: Y Combinator's "How to build your seed round pitch deck" (Aaron Harris), "How to Design a Better Pitch Deck" and "How to Pitch Your Startup" (Kevin Hale), "How to pitch your company" (Michael Seibel), "A Guide to Demo Day Presentations" (Geoff Ralston), the application video guide, Paul Graham's "How to Present to Investors" and "How to Convince Investors", and Sequoia Capital's outline. These are investors' views from US practice; the European changes are marked where they apply. European views: SeedBlink's and Speedinvest's guides. Law: the Prospectus Regulation, the crowdfunding Regulation and national acts, listed with articles in `references/europe-and-law.md`. Programme rules: the European Innovation Council and a16z speedrun pages. Peer practice: [Founders Dojo](https://japonics.io/startups/founders-dojo), run by Japonics.

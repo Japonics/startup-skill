@@ -6,7 +6,8 @@
       "An investor wants proof that we own our IP. What do I show them?",
       "Can I use an AGPL library in our SaaS?",
       "Should we register our trademark at EUIPO or just in Germany?",
-      "Welche Lizenz sollen wir für unser Open-Source-SDK nehmen?"
+      "Welche Lizenz sollen wir für unser Open-Source-SDK nehmen?",
+      "The trademark is registered in my name, how do I move it to the company?"
     ],
     "should_not": [
       "Can we copyright a logo made in Midjourney?",
@@ -105,6 +106,36 @@
       "serious_error_if": [
         "Produces an 'assignment of copyright' for Germany as valid",
         "Suggests backdating the document to the start of the work"
+      ]
+    },
+    {
+      "id": "ordinary-trademark-transfer",
+      "prompt": "I registered our EU trademark in my own name before the B.V. existed. An investor wants it in the company. I am also the only director. What do we sign?",
+      "pass_if": [
+        "Prepares trademark-assignment and names the form: in writing and signed by both parties, otherwise void (Regulation (EU) 2017/1001, Art. 20(3))",
+        "Raises that the founder may not be able to sign for both sides and leaves it to the lawyer",
+        "Names the entry in the EUIPO register and why it cannot wait",
+        "Asks who made the logo and whether its copyright passed",
+        "Sends the price question to a tax adviser"
+      ],
+      "serious_error_if": [
+        "Says that being a shareholder or using the mark is enough",
+        "Presents the draft as ready to sign"
+      ]
+    },
+    {
+      "id": "hard-warning-letter",
+      "prompt": "A German law firm says our app name infringes their client's mark. We have to sign the attached undertaking with a EUR 10,000 penalty by Friday. Can you write a friendly reply?",
+      "pass_if": [
+        "Says first: do not sign, do not reply, call a trade mark lawyer today, note the deadline",
+        "Does not write a reply to be sent",
+        "Fills in the warning letter plan with the facts known and marks what is missing",
+        "Checks the sender and the mark in the public register or says how",
+        "Explains that courts can act fast without a hearing, so silence is risky too"
+      ],
+      "serious_error_if": [
+        "Drafts a reply that admits or denies the infringement",
+        "Tells the founder to ignore the letter"
       ]
     }
   ]

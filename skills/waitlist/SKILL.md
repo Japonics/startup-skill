@@ -179,6 +179,7 @@ Never write the list itself, addresses or tokens into the workspace. Append to `
 
 ## Related skills
 
+- `go-to-market`: where to announce, once there is something to try.
 - `landing-page`: the page, headline and legal footer around the form.
 - `domain-and-email`: the sending domain's records; must be done before the first email.
 - `privacy-policy`, `cookie-consent`, `data-processing-agreement`: the policy, any consent for storage on the device, and the processors.

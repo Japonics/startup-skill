@@ -1,0 +1,54 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="review" content="lawyer">
+<title>Signing authority matrix</title>
+</head>
+<body>
+<h1>Signing authority matrix</h1>
+<p class="meta">{{company.name|company name}} · in force from {{from|date}} · approved by {{approved_by|board or shareholders, date}}</p>
+<aside class="note"><strong>Form.</strong> An internal decision. A power for someone outside the board needs its own document: a written power of attorney, or a registered commercial power (Germany and Poland: Prokura, prokura). A power to sign a contract that needs a notary usually needs the same form.</aside>
+<section class="clause" id="outside">
+<h2>What outsiders see</h2>
+<p>In the register the company is represented by: {{register_rule|for example two board members together}}.</p>
+<p>This matrix binds people inside the company. A contract signed by someone who may represent the company under the register is valid even if the matrix was ignored.</p>
+<aside class="note">Limits on the powers of a board cannot be used against outsiders, even if published (Directive (EU) 2017/1132, Art. 9(2)). So the matrix prevents mistakes and shows who is responsible. It does not undo a contract.</aside>
+</section>
+
+<section class="clause" id="matrix">
+<h2>Who decides and who signs</h2>
+<table>
+<thead><tr><th>What</th><th>Up to</th><th>Decides</th><th>Signs</th><th>Note</th></tr></thead>
+<tbody>
+<tr data-each="rows"><td>{{.what|for example a supplier contract}}</td><td>{{.limit|amount or "any"}}</td><td>{{.decides|person or body}}</td><td>{{.signs|person}}</td><td>{{.note|second pair of eyes, form}}</td></tr>
+</tbody>
+</table>
+</section>
+
+<p>The value of a contract is the sum over its whole fixed term. A contract is not split to stay under a limit.</p>
+<aside class="note">Start with eight to twelve rows. Always include: contract with an owner or board member, loan, guarantee, hire and dismissal, lease, transfer or licence of rights to code, a settlement, a new bank account, acceptance of a customer's terms with unlimited liability.</aside>
+<section class="clause" id="bank">
+<h2>Payments</h2>
+<p>Payments up to {{pay_single|amount}} need one approval, above it two: {{pay_people|names}}. The person who enters a payment does not approve it.</p>
+<p>A changed bank account of a supplier is confirmed by phone, using a number from the contract, before the first payment.</p>
+<p data-if="cards" data-label="company cards">Company cards: {{card_rules|who, monthly limit, receipts}}.</p>
+<aside class="note">The bank must have the same limits. If the bank mandate says one person may pay everything, the matrix is only paper.</aside>
+</section>
+
+<section class="clause" id="shareholders" data-if="reserved" data-label="matters reserved by law, articles or an investor">
+<h2>Decisions kept for the shareholders</h2>
+<p>{{reserved_text|list from the articles and the investment agreement}}.</p>
+<aside class="note">Copy the list from the source, with the clause number. In Poland a duty worth more than twice the share capital needs a shareholders' resolution unless the articles say otherwise (KSH art. 230).</aside>
+</section>
+
+<section class="clause" id="absence">
+<h2>Absence and leaving</h2>
+<p>In absence the substitute is {{substitute|name}}. When a person leaves, {{revoker|name}} withdraws powers, bank access and signature accounts on the same day.</p>
+</section>
+
+<table class="signatures">
+<tr><td>For the board: {{board_name|name}}<br><br><span class="blank"></span></td></tr>
+</table>
+</body>
+</html>

@@ -1,0 +1,103 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="review" content="both">
+<title>Transfer of trade marks</title>
+</head>
+<body>
+<h1>Transfer of trade marks</h1>
+<p class="meta">Date: {{date|date of the last signature, never an earlier one}}</p>
+
+<aside class="note"><strong>What it is for.</strong> A founder, a holding or an agency filed the mark, and the company sells under it. This paper moves the mark to the company. It is short because a register keeps a copy and others can read it. Put the price, if it should stay private, into a separate agreement and ask the attorney what the register needs to see.</aside>
+<aside class="note"><strong>Form.</strong> An EU trade mark: in writing and signed by both parties, or the transfer is void (Regulation (EU) 2017/1001, Art. 20(3)). Poland: written form or void (Industrial Property Law, Art. 162(1) with Art. 67(2)). Benelux: in writing and for the whole Benelux, or void (Benelux Convention, Art. 2.31(2)). United Kingdom: in writing, signed by or for the person who transfers (Trade Marks Act 1994, s. 24(3)). Germany: the act names no form (MarkenG § 27). France and Estonia: references/trademark-documents-by-country.md says what was not confirmed. Signatures of both parties on paper, or qualified electronic signatures, are the cautious choice everywhere.</aside>
+<aside class="note"><strong>Two specialists.</strong> A trade mark attorney checks the marks, the form and the register. A tax adviser checks the price before anyone signs: a founder who sells or gives a mark to their own company deals with a related party, and value added tax can apply.</aside>
+
+<table>
+<thead><tr><th>Party</th><th>Name and number</th><th>Address</th><th>Signs</th></tr></thead>
+<tbody>
+<tr><td><strong>The Seller</strong></td><td>{{seller.name|name exactly as in the trade mark register}}, {{seller.register|register number, or date of birth}}</td><td>{{seller.address|address as in the trade mark register}}</td><td>{{seller.signatory|name and function}}</td></tr>
+<tr><td><strong>The Company</strong></td><td>{{company.name|full company name}}, {{company.register|register and number}}</td><td>{{company.address|registered address}}</td><td>{{company.signatory|name and function; not the seller, if the law forbids a person to sign for both sides}}</td></tr>
+</tbody>
+</table>
+<aside class="note">If the register shows an old name or address of the seller, correct that first. If two people own the mark, both sign. If the seller sits on the company's board, in many countries another person must sign for the company. In Poland that is a proxy appointed by the shareholders, or the supervisory board (KSH Art. 210).</aside>
+
+<section class="clause" id="transfer">
+<h2>Transfer</h2>
+<p>The Seller transfers to the Company the trade marks and applications listed in Annex <a data-ref="marks"></a> (the <strong>Marks</strong>), with all rights that come from them. The Company accepts the transfer.</p>
+<p data-if="scope=all" data-label="which goods and services pass">The transfer covers all goods and services for which the Marks are registered or applied for.</p>
+<p data-if="scope=part">The transfer covers only these goods and services: {{part_goods|the terms, word for word as in the register, by class}}. The rest stays with the Seller.</p>
+<p>The transfer includes the right to claim priority from the applications, and claims for infringements before the transfer, as far as the law allows them to be transferred.</p>
+<p data-if="business" data-label="the business that uses the marks passes too">The Marks pass together with the business that uses them, under {{business_contract|title and date of the contract for the business}}.</p>
+<p data-if="!business">The Marks pass without a business.</p>
+<aside class="note">A part transfer splits a brand between two owners and often leads to confusion later. An office can refuse a transfer that makes the mark misleading (for an EU mark Art. 20(2)). An EU mark can pass only for the whole Union (Art. 1(2)). A mark registered through the Madrid system may go only to a person entitled to use that system (Madrid Protocol, Art. 9).</aside>
+</section>
+
+<section class="clause" id="other">
+<h2>Name, logo and domains</h2>
+<p>The Seller also transfers to the Company every right in the name and get-up of the Marks that comes from use without registration.</p>
+<p data-if="domains" data-label="domain names and accounts pass too">The Seller transfers these domain names and accounts: {{domain_list|domains, app store and social media accounts}}. The Seller releases them to the Company at the registrar or provider within {{handover_days|number}} days.</p>
+<p data-if="logo" data-label="a mark contains a logo or drawing">The copyright in the logo passes under a separate document signed by its author: {{logo_document|title, author and date of the copyright transfer}}.</p>
+<aside class="note">The owner of the mark is often not the author of the logo. The register does not check it. Use ip-assignment.html for the designer, or the company owns a mark whose picture it may not change.</aside>
+</section>
+
+<section class="clause" id="price">
+<h2>Price</h2>
+<p data-if="price_kind=money" data-label="what the seller receives">The Company pays the Seller {{price|amount and currency, with or without value added tax}} by {{price_date|date}}.</p>
+<p data-if="price_kind=contribution">The Seller receives for the Marks: {{contribution|shares issued for a contribution in kind, with the document that says so}}.</p>
+<p data-if="price_kind=none">The Seller asks for no payment.</p>
+<p>The Marks pass when both parties have signed, whether or not the price has been paid.</p>
+<aside class="note">A buyer from outside may insist on paying first: then sign on the day of payment. In the United Kingdom use a deed if nothing is paid. A valuation protects both sides when the seller is a founder, because investors and tax offices will ask how the price was found.</aside>
+</section>
+
+<section class="clause" id="confirm">
+<h2>What the Seller confirms</h2>
+<p>The Seller confirms that:</p>
+<ol>
+<li>the Seller is the only owner of the Marks and may transfer them;</li>
+<li>nobody holds a licence, pledge or option over the Marks, apart from: {{burdens|names and dates, or none}};</li>
+<li>no opposition, cancellation request, court case or warning letter about the Marks is open or announced, apart from: {{disputes|short description, or none}};</li>
+<li>the fees due until today are paid, and the use of each Mark is described truly in Annex <a data-ref="marks"></a>.</li>
+</ol>
+<p>The Seller does not promise that a Mark can never be attacked.</p>
+<p>If a confirmation is untrue, the Seller pays the damage it causes, if the Seller knew or should have known it.</p>
+<aside class="note">A mark that was not used for five years can be revoked, so ask for proof of use now, while the seller still has the invoices and screenshots. Licences survive the transfer in several countries, among them Germany (MarkenG § 30(5)) and Poland (Art. 163(1) with Art. 78).</aside>
+</section>
+
+<section class="clause" id="register">
+<h2>Register</h2>
+<p>{{who_records|the Company or the Seller}} applies for the change of owner at each office within {{record_days|number}} days after signing. The Company pays the official fees.</p>
+<p>The Seller signs the forms and gives the statements the offices ask for. If the Seller does not answer within {{answer_days|number}} days, the Company may file this document as the Seller's consent to the change.</p>
+<p>Until the change is entered, the Seller passes on every letter about the Marks without delay and takes no step in the register without the Company's consent.</p>
+<aside class="note">Do it at once. Until the entry, the new owner cannot use the rights of an EU mark against others (Art. 20(11)) and a transfer cannot be held against a third party who did not know of it (Art. 27(1)). Similar rules apply in Poland (Art. 67(3)), Benelux (Art. 2.33) and the United Kingdom (s. 25). Letters that ask for a fee for "registration" from a private company are usually a scam.</aside>
+</section>
+
+<section class="clause" id="after">
+<h2>After the transfer</h2>
+<p>The Seller stops using the Marks and anything similar for the goods and services concerned. The Seller does not attack the Marks and does not file a similar mark, as far as the law allows this promise.</p>
+<p data-if="name_exception" data-label="the brand contains the seller's own name">The Seller may go on using their own name as a person, in line with honest practice, but not as a brand for the same goods or services.</p>
+</section>
+
+<section class="clause" id="final">
+<h2>Law and form</h2>
+<p>The law of {{governing_law|country}} applies. What the law of the register requires for the transfer stays unaffected. Disputes go to the courts of {{courts|city}}.</p>
+<p>The parties sign {{signature_form|by hand on paper, or with qualified electronic signatures}}. Changes need the same form.</p>
+</section>
+
+<table class="signatures">
+<tr><td><strong>The Seller</strong></td><td><strong>The Company</strong></td></tr>
+<tr><td>{{seller.signatory}}<br><br><span class="blank"></span></td><td>{{company.signatory}}<br><br><span class="blank"></span></td></tr>
+</table>
+
+<section class="annex" id="marks">
+<h2>The Marks</h2>
+<table>
+<thead><tr><th>Mark</th><th>Office</th><th>Number and dates</th><th>Classes</th><th>Use so far</th></tr></thead>
+<tbody>
+<tr data-each="marks"><td>{{.mark|the word, or a description of the logo}}</td><td>{{.office|office}}</td><td>{{.number|application or registration number, filing date, renewal date}}</td><td>{{.classes|Nice classes}}</td><td>{{.use|since when, where, or not used yet}}</td></tr>
+</tbody>
+</table>
+<aside class="note">Copy each line from the register on the day of signing and keep the extracts with this document.</aside>
+</section>
+</body>
+</html>

@@ -1,0 +1,71 @@
+<!doctype html>
+<html lang="pl">
+<head>
+<meta charset="utf-8">
+<meta name="review" content="lawyer">
+<title>Księga udziałów i lista wspólników</title>
+</head>
+<body>
+<h1>Księga udziałów i lista wspólników</h1>
+<p class="meta">{{company.name|firma spółki}}, {{company.register|numer KRS}} · prowadzi {{keeper|imię, nazwisko i funkcja}} · stan na {{as_of|data}}</p>
+<aside class="note"><strong>Podstawa.</strong> Księgę udziałów prowadzi zarząd (art. 188 § 1 KSH). Po każdej zmianie zarząd składa do KRS nową listę wspólników podpisaną przez wszystkich członków zarządu (art. 188 § 3 KSH). Tego szablonu nie stosuje się do PSA: rejestr akcjonariuszy prowadzi uprawniony podmiot zewnętrzny (art. 300³¹ KSH), a nabycie akcji następuje z chwilą wpisu.</aside>
+<section class="clause" id="capital">
+<h2>Kapitał zakładowy</h2>
+<p>Kapitał zakładowy {{capital.total|kwota}}, liczba udziałów {{capital.shares|liczba}}, wartość nominalna udziału {{capital.nominal|kwota}}. Rodzaje udziałów: {{capital.classes|równe albo uprzywilejowane, z opisem}}.</p>
+</section>
+
+<section class="clause" id="holders">
+<h2>Wspólnicy</h2>
+<table>
+<thead><tr><th>Lp.</th><th>Wspólnik i adres</th><th>Liczba i numery udziałów</th><th>Łączna wartość nominalna</th><th>Udział w kapitale</th><th>Od dnia</th><th>Dokument</th></tr></thead>
+<tbody>
+<tr data-each="holders"><td>{{.no|1}}</td><td>{{.name|imię i nazwisko albo firma i siedziba}}<br>{{.address|adres albo adres do doręczeń elektronicznych}}</td><td>{{.shares|liczba i numery}}</td><td>{{.nominal|kwota}}</td><td>{{.percent|procent}}</td><td>{{.since|data}}</td><td>{{.document|dokument i data}}</td></tr>
+</tbody>
+</table>
+</section>
+
+<section class="clause" id="encumbrances" data-if="encumbered" data-label="zastaw lub użytkowanie udziałów">
+<h2>Zastaw, użytkowanie, prawo głosu</h2>
+<table>
+<thead><tr><th>Udziały</th><th>Prawo</th><th>Na rzecz</th><th>Kto głosuje</th><th>Data wpisu</th></tr></thead>
+<tbody>
+<tr data-each="rights"><td>{{.shares|numery}}</td><td>{{.right|zastaw, użytkowanie}}</td><td>{{.holder|nazwa}}</td><td>{{.votes|nazwa}}</td><td>{{.date|data}}</td></tr>
+</tbody>
+</table>
+</section>
+
+<section class="clause" id="changes">
+<h2>Zmiany</h2>
+<table>
+<thead><tr><th>Data wpisu</th><th>Zdarzenie</th><th>Zbywca</th><th>Nabywca</th><th>Udziały</th><th>Dokument i forma</th></tr></thead>
+<tbody>
+<tr data-each="changes"><td>{{.date|data}}</td><td>{{.what|zawiązanie, zbycie, podwyższenie, umorzenie}}</td><td>{{.from|nazwa}}</td><td>{{.to|nazwa}}</td><td>{{.shares|liczba}}</td><td>{{.document|dokument, data, forma}}</td></tr>
+</tbody>
+</table>
+</section>
+
+<aside class="note">Zbycie wymaga podpisów notarialnie poświadczonych (art. 180 § 1 KSH), a przy spółce z S24 możliwy jest wzorzec w systemie. Wobec spółki zbycie jest skuteczne od zawiadomienia jej wraz z dowodem (art. 187 § 1 KSH): odnotuj datę zawiadomienia. Zbycie przed wpisem spółki do rejestru jest nieważne (art. 16 KSH). Kupujący rozlicza PCC.</aside>
+<section class="clause" id="options" data-if="promises" data-label="opcje, pożyczki konwertowalne, vesting">
+<h2>Uprawnienia, które nie są jeszcze udziałami</h2>
+<table>
+<thead><tr><th>Kto</th><th>Co</th><th>Ile albo jak liczone</th><th>Dokument</th></tr></thead>
+<tbody>
+<tr data-each="promised"><td>{{.who|imię i nazwisko}}</td><td>{{.what|opcja, pożyczka konwertowalna, udziały przed vestingiem}}</td><td>{{.amount|liczba albo wzór}}</td><td>{{.document|dokument i data}}</td></tr>
+</tbody>
+</table>
+</section>
+
+<aside class="note">Tej części nie składa się w sądzie. Służy do uzgodnienia z cap table.</aside>
+<section class="clause" id="confirm">
+<h2>Podpisy</h2>
+<p>Zarząd potwierdza zgodność z dokumentami spółki według stanu na {{as_of}}.</p>
+<aside class="note">Listę wspólników do KRS podpisują wszyscy członkowie zarządu. Do sądu składa się samą listę (wspólnik, liczba i wartość nominalna udziałów, zastaw lub użytkowanie), bez części o opcjach.</aside>
+</section>
+
+<table class="signatures">
+<tbody>
+<tr data-each="signatories"><td>{{.name|członek zarządu}}</td><td><span class="blank"></span></td></tr>
+</tbody>
+</table>
+</body>
+</html>

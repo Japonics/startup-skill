@@ -144,8 +144,10 @@ The trial terms:
 ```bash
 python3 scripts/document.py start assets/trial-agreement.html startup/founders/trial-terms.json     # empty data file with every field
 python3 scripts/document.py check assets/trial-agreement.html startup/founders/trial-terms.json     # what is missing
-python3 scripts/document.py render assets/trial-agreement.html startup/founders/trial-terms.json --out startup/founders/trial-terms --pdf --docx
+python3 scripts/document.py render assets/trial-agreement.html startup/founders/trial-terms.json --out startup/founders/trial-terms --md
 ```
+
+Markdown is enough to read, correct and discuss. When the founder asks for a file to sign or send, use `--pdf` in place of `--md`; `--docx` makes a Word file if the other side wants one.
 
 Set `law` to the country of the person who writes the code: the ownership clause changes with it. The filled example next to the template shows every field; its companies are invented. Take values from the founder, leave unknown ones null, and never fill in `_status.reviewed_by` yourself. `--notes` prints an internal copy with the explanations: it does not go to the other side.
 
@@ -160,7 +162,7 @@ All files go in `startup/founders/`.
 | `cofounder-decision.md` | the decision (solo, buy, search), the tool's result, the reason in one paragraph, evidence for and against, date of the next check |
 | `cofounder-profile.md` | the gap as work to be done, skills needed, principles that must match, what the founder brings (evidence only), what is on offer and what is not yet |
 | `search-plan.md` | ten named contacts, channels, first message, time limit and fallback |
-| `trial-terms.json`, `.html`, `.pdf`, `.docx` | goal, dates, hours, money, ownership of the work, accounts, confidentiality, decision date, exit; signature lines |
+| `trial-terms.json`, `.md` | goal, dates, hours, money, ownership of the work, accounts, confidentiality, decision date, exit; signature lines |
 | `hard-questions.md` | both people's answers by theme, each marked aligned, workable or stop |
 | `trial-review.md` | both written reviews, scorecard result, outcome and next step |
 

@@ -2,7 +2,7 @@
 """Makes all contracts of one deal from one JSON file and checks that they fit together.
 
     python3 scripts/deal_pack.py check   startup/contracts/acme/deal.json
-    python3 scripts/deal_pack.py render  startup/contracts/acme/deal.json --out startup/contracts/acme/pack --pdf --docx
+    python3 scripts/deal_pack.py render  startup/contracts/acme/deal.json --out startup/contracts/acme/pack --md
     python3 scripts/deal_pack.py compare startup/contracts/acme/nda.json startup/contracts/acme/deal.json
 
 The JSON file holds the fields of the templates once, under the names that `document.py fields` shows, plus:
@@ -523,6 +523,7 @@ def main():
         sub.add_argument("deal", help="JSON file of the deal")
         if name == "render":
             sub.add_argument("--out", required=True, help="folder for the documents")
+            sub.add_argument("--md", action="store_true")
             sub.add_argument("--pdf", action="store_true")
             sub.add_argument("--docx", action="store_true")
             sub.add_argument("--notes", action="store_true", help="keep the drafting notes, for you and your lawyer only")
@@ -540,7 +541,7 @@ def main():
         return 1 if deal.errors else 0
     if args.final and args.notes:
         raise Problem("--final and --notes do not go together: the notes are internal")
-    failed = deal.render(args.out, [f"--{o}" for o in ("pdf", "docx", "notes") if getattr(args, o)], args.final)
+    failed = deal.render(args.out, [f"--{o}" for o in ("md", "pdf", "docx", "notes") if getattr(args, o)], args.final)
     deal.show()
     return 1 if failed or deal.errors else 0
 

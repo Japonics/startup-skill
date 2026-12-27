@@ -1,0 +1,271 @@
+{
+  "checked": "2026-12-26",
+  "_note": "No prices or audience figures on purpose: they change. Open the rules page before you act.",
+  "venues": [
+    {
+      "id": "hacker-news",
+      "name": "Hacker News (Show HN)",
+      "url": "https://news.ycombinator.com/show",
+      "rules": "https://news.ycombinator.com/showhn.html",
+      "audience": [
+        "technical"
+      ],
+      "role": "main",
+      "needs": [
+        "live",
+        "try_free",
+        "software",
+        "english"
+      ],
+      "prefers": [
+        "member"
+      ],
+      "text": "The founder writes every word. The guidelines ban generated and AI-edited text.",
+      "verdict": "Use it when technical people can try the thing today. One post, one day of answering.",
+      "checked": "rules opened"
+    },
+    {
+      "id": "reddit-niche",
+      "name": "Reddit, the subreddit of your customer's topic",
+      "url": "https://www.reddit.com",
+      "rules": "https://redditinc.com/policies/reddit-rules",
+      "audience": [
+        "technical",
+        "makers",
+        "software-buyers",
+        "consumers"
+      ],
+      "role": "main",
+      "needs": [
+        "english",
+        "member"
+      ],
+      "prefers": [],
+      "text": "Draft notes, the founder writes. Each subreddit has its own rules on promotion and on AI text.",
+      "verdict": "The place on this list most likely to hold real customers. Works for members, not for visitors who drop a link.",
+      "checked": "site-wide rules opened, subreddit rules differ and must be read each time"
+    },
+    {
+      "id": "r-sideproject",
+      "name": "Reddit r/SideProject",
+      "url": "https://www.reddit.com/r/SideProject/",
+      "rules": "https://www.reddit.com/r/SideProject/about/rules",
+      "audience": [
+        "makers"
+      ],
+      "role": "practice",
+      "needs": [
+        "english"
+      ],
+      "prefers": [
+        "member"
+      ],
+      "text": "Draft notes, the founder writes.",
+      "verdict": "Good for a first reaction and for bugs. Readers are other builders, so do not count them as demand.",
+      "checked": "not opened: Reddit asks for a login. Guides disagree about its rules, read the sidebar"
+    },
+    {
+      "id": "product-hunt",
+      "name": "Product Hunt",
+      "url": "https://www.producthunt.com",
+      "rules": "https://help.producthunt.com/en/articles/17734384-5-how-to-promote-your-launch-and-what-to-avoid",
+      "audience": [
+        "makers",
+        "technical"
+      ],
+      "role": "main",
+      "needs": [
+        "live",
+        "english"
+      ],
+      "prefers": [
+        "member"
+      ],
+      "text": "A draft of the page is fine, the founder edits it and answers comments in person.",
+      "verdict": "Use it once the main flow works and someone can answer for a whole day. Being featured is an editorial choice.",
+      "checked": "rules opened"
+    },
+    {
+      "id": "betalist",
+      "name": "BetaList",
+      "url": "https://betalist.com",
+      "rules": "https://betalist.com/criteria",
+      "audience": [
+        "makers"
+      ],
+      "role": "optional",
+      "needs": [
+        "own_domain",
+        "software",
+        "english",
+        "budget"
+      ],
+      "prefers": [],
+      "text": "A draft is fine. BetaList edits every listing and lets an agent prepare one, the founder confirms and pays.",
+      "verdict": "The one place here that takes a waiting list. Every submission is paid, with a refund if it is not selected.",
+      "checked": "rules opened"
+    },
+    {
+      "id": "alternativeto",
+      "name": "AlternativeTo",
+      "url": "https://alternativeto.net",
+      "rules": "https://alternativeto.net/about/terms/",
+      "audience": [
+        "software-buyers",
+        "technical"
+      ],
+      "role": "background",
+      "needs": [
+        "live",
+        "software",
+        "english"
+      ],
+      "prefers": [],
+      "text": "A draft is fine, the founder submits.",
+      "verdict": "Submit early if you replace a tool people already know. Visitors come looking for an alternative. The free queue takes months.",
+      "checked": "not opened: the site refuses automated reading. Facts from search extracts of its terms"
+    },
+    {
+      "id": "saashub",
+      "name": "SaaSHub",
+      "url": "https://www.saashub.com",
+      "rules": "https://www.saashub.com/product-promotion",
+      "audience": [
+        "software-buyers"
+      ],
+      "role": "background",
+      "needs": [
+        "live",
+        "software",
+        "english",
+        "own_domain"
+      ],
+      "prefers": [],
+      "text": "A draft is fine, but SaaSHub asks that a person submits, not an agent.",
+      "verdict": "Same job as AlternativeTo. Name your competitors, that speeds up approval.",
+      "checked": "rules opened"
+    },
+    {
+      "id": "quora",
+      "name": "Quora",
+      "url": "https://www.quora.com",
+      "rules": "https://help.quora.com/hc/en-us/articles/9456583756180-Question-and-Answer-Policies",
+      "audience": [
+        "consumers",
+        "software-buyers"
+      ],
+      "role": "optional",
+      "needs": [],
+      "prefers": [
+        "member"
+      ],
+      "text": "Draft notes, the founder writes and states the connection to the product.",
+      "verdict": "Only if a search for your customers' question already shows a Quora page. Then a few full answers, no campaign.",
+      "checked": "not opened: the site refuses automated reading. Facts from search extracts of its help pages"
+    },
+    {
+      "id": "uneed",
+      "name": "Uneed",
+      "url": "https://www.uneed.best",
+      "rules": "https://www.uneed.best/how-it-works",
+      "audience": [
+        "makers"
+      ],
+      "role": "background",
+      "needs": [
+        "live",
+        "software",
+        "english"
+      ],
+      "prefers": [],
+      "text": "A draft is fine. Uneed offers its own way in for agents.",
+      "verdict": "A small launch site for makers. A free launch with too few votes on the day is taken down again, so read the current minimum.",
+      "checked": "rules opened"
+    },
+    {
+      "id": "startupbase",
+      "name": "StartupBase",
+      "url": "https://startupbase.io",
+      "rules": "https://startupbase.io/launch",
+      "audience": [
+        "makers"
+      ],
+      "role": "background",
+      "needs": [
+        "live",
+        "software",
+        "english"
+      ],
+      "prefers": [],
+      "text": "A draft is fine. StartupBase offers its own way in for agents.",
+      "verdict": "Active and rebuilt. Free queue without a date. One listing, half an hour, no expectations.",
+      "checked": "pages opened"
+    },
+    {
+      "id": "launching-next",
+      "name": "Launching Next",
+      "url": "https://www.launchingnext.com",
+      "rules": "https://www.launchingnext.com/submit/",
+      "audience": [
+        "makers"
+      ],
+      "role": "background",
+      "needs": [
+        "software",
+        "english"
+      ],
+      "prefers": [],
+      "text": "A draft is fine.",
+      "verdict": "A simple form and a catalogue. Free, with a paid faster review you do not need.",
+      "checked": "form opened"
+    },
+    {
+      "id": "european-alternatives",
+      "name": "European Alternatives",
+      "url": "https://european-alternatives.eu",
+      "rules": "https://european-alternatives.eu/about",
+      "audience": [
+        "software-buyers",
+        "technical"
+      ],
+      "role": "background",
+      "needs": [
+        "live",
+        "software",
+        "eu_company"
+      ],
+      "prefers": [],
+      "text": "A draft is fine, the founder sends it through the suggestion tool.",
+      "verdict": "Buyers who want a European supplier. Read the ownership and hosting conditions first.",
+      "checked": "rules opened"
+    },
+    {
+      "id": "devhunt",
+      "name": "DevHunt",
+      "url": "https://devhunt.org",
+      "rules": "https://devhunt.org/the-story",
+      "audience": [
+        "technical"
+      ],
+      "role": "background",
+      "needs": [
+        "live",
+        "software",
+        "english",
+        "developer"
+      ],
+      "prefers": [],
+      "text": "A draft is fine.",
+      "verdict": "Developer tools only.",
+      "checked": "about page opened, no full rules read"
+    }
+  ],
+  "rejected": [
+    {
+      "id": "side-project-ideas",
+      "name": "Side Project Ideas",
+      "url": "https://www.sideprojectideas.com",
+      "reason": "A newsletter that sends project ideas to its readers. It has no place to submit a product, and the site carries an unfinished page title. SideProjectors (https://www.sideprojectors.com) is the nearest real thing: a marketplace where people show, buy and sell side projects."
+    }
+  ]
+}

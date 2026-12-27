@@ -1,0 +1,121 @@
+{
+  "_status": {
+    "reviewed_by": null,
+    "reviewed_on": null
+  },
+  "_note": "Zmyślona spółka, osoby i liczby. Pokazuje kompletny plik danych, nie jest rekomendacją.",
+  "as_of": "4 stycznia 2028 r.",
+  "next_review": "10 stycznia 2029 r.",
+  "facts": {
+    "employees": 4,
+    "turnover": "1,2 mln zł",
+    "size": "mikro lub mała",
+    "activity": "klienci biznesowi w UE, funkcja AI"
+  },
+  "applies": [
+    {
+      "duty": "Sprawozdanie finansowe: sporządzić, zatwierdzić, złożyć w KRS",
+      "basis": "art. 52, 53 i 69 ustawy o rachunkowości",
+      "owner": "Anna Przykład",
+      "checker": "księgowy",
+      "when": "31 marca, 30 czerwca i 15 dni od zatwierdzenia",
+      "evidence": "potwierdzenie z KRS"
+    },
+    {
+      "duty": "Beneficjenci rzeczywiści: przegląd roczny",
+      "basis": "art. 63 rozporządzenia (UE) 2024/1624",
+      "owner": "Jan Wzorcowy",
+      "checker": "prawnik",
+      "when": "10 stycznia 2028 r.",
+      "evidence": "karta-beneficjentow.pdf"
+    },
+    {
+      "duty": "Rejestr czynności przetwarzania",
+      "basis": "art. 30 RODO",
+      "owner": "Jan Wzorcowy",
+      "checker": "prawnik",
+      "when": "na bieżąco",
+      "evidence": "mapa-danych.md"
+    }
+  ],
+  "has_checks": true,
+  "checks": [
+    {
+      "duty": "Czy funkcja AI podlega obowiązkom z AI Act?",
+      "reason": "ocenia pilność wizyt",
+      "who": "prawnik",
+      "by": "31 stycznia 2028 r."
+    }
+  ],
+  "not_applicable": [
+    {
+      "duty": "Procedura zgłoszeń wewnętrznych",
+      "reason": "4 osoby, próg 50"
+    },
+    {
+      "duty": "NIS2 (ustawa o KSC)",
+      "reason": "usługa w chmurze, ale małe przedsiębiorstwo"
+    },
+    {
+      "duty": "Badanie sprawozdania",
+      "reason": "żaden z progów art. 64 nie jest osiągnięty"
+    }
+  ],
+  "has_calendar": true,
+  "calendar": [
+    {
+      "date": "31 marca 2028 r.",
+      "what": "Podpisanie sprawozdania finansowego",
+      "basis": "art. 52 ustawy o rachunkowości",
+      "owner": "Anna Przykład"
+    },
+    {
+      "date": "30 czerwca 2028 r.",
+      "what": "Zwyczajne zgromadzenie wspólników",
+      "basis": "art. 231 KSH",
+      "owner": "Anna Przykład"
+    }
+  ],
+  "has_contracts": true,
+  "contracts": [
+    {
+      "name": "Pilotaż, Przychodnia Przykład",
+      "value": "96 000 zł rocznie",
+      "ends": "odnawia się 1 września 2028 r.",
+      "notice": "1 lipca 2028 r.",
+      "duties": "polisa OC, raport miesięczny",
+      "file": "umowy/przychodnia.pdf"
+    }
+  ],
+  "has_insurance": true,
+  "insurance": [
+    {
+      "risk": "OC zawodowe i cyber",
+      "policy": "Ubezpieczyciel Przykład, 0001",
+      "limit": "2 000 000 zł",
+      "until": "31 sierpnia 2028 r.",
+      "why": "umowa z Przychodnią Przykład"
+    }
+  ],
+  "retention": [
+    {
+      "what": "Zatwierdzone sprawozdania i księgi",
+      "how_long": "5 lat, art. 74 ustawy o rachunkowości",
+      "where": "biuro rachunkowe i folder spółki",
+      "owner": "Anna Przykład"
+    },
+    {
+      "what": "Dokumenty kandydatów, których nie zatrudniono",
+      "how_long": "jak w klauzuli dla kandydatów",
+      "where": "skrzynka rekrutacyjna",
+      "owner": "Jan Wzorcowy"
+    }
+  ],
+  "prepared_by": "Jan Wzorcowy",
+  "board_name": "Anna Przykład",
+  "company": {
+    "name": "Łąka Labs sp. z o.o.",
+    "register": "KRS 0000000000",
+    "country": "Polska"
+  }
+}

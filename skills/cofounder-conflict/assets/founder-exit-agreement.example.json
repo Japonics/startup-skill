@@ -1,0 +1,194 @@
+{
+  "_note": "Invented people. A co-founder leaves after 20 months, sells the unearned shares and keeps the earned ones. The company is Dutch, so the shares pass by a notary's deed.",
+  "_status": {
+    "reviewed_by": null,
+    "reviewed_on": null
+  },
+  "date": "15 January 2027",
+  "governing_law": "the Netherlands",
+  "firm": {
+    "name": "Northlamp B.V.",
+    "seat": "Utrecht, Netherlands",
+    "register": "KVK 00000000",
+    "address": "Utrecht, office@example.org",
+    "signatory": "Ada Example, director"
+  },
+  "leaver": "Bo Example",
+  "leaver_id": "born 9 June 1988",
+  "leaver_address": "Arnhem, bo@example.org",
+  "buyers": [
+    {
+      "name": "Ada Example",
+      "id": "born 3 March 1990",
+      "address": "Utrecht, ada@example.org"
+    }
+  ],
+  "leaving_date": "31 January 2027",
+  "has_agreement": true,
+  "agreement": "the founders' agreement of 28 April 2025",
+  "agreement_stays": "the limits on transfers and the rules on heirs, for the kept shares",
+  "roles": [
+    {
+      "role": "Day-to-day work",
+      "ends": "31 January 2027",
+      "how": "end of the contract by agreement"
+    },
+    {
+      "role": "Member of the board",
+      "ends": "15 January 2027",
+      "how": "written resignation"
+    },
+    {
+      "role": "Shareholder",
+      "ends": "stays, with fewer shares",
+      "how": "sale of the unearned shares"
+    }
+  ],
+  "on_board": true,
+  "filing_date": "22 January 2027",
+  "employed": false,
+  "employment_end": "31 January 2027",
+  "removal_date": "5 February 2027",
+  "vesting_applies": true,
+  "buyback": true,
+  "keeps_shares": true,
+  "count": {
+    "held": 4500,
+    "earned": 1875,
+    "unearned": 2625,
+    "sold": 2625,
+    "kept": 1875
+  },
+  "shares": {
+    "stake": "45%",
+    "leaver_kind": "a neutral leaver under clause 9",
+    "price": "clause 9 of the Founders' Agreement: the price paid when the Company was formed, EUR 0.01 for each share",
+    "form": "deed before a civil-law notary",
+    "voting": "with the majority on a sale of the whole Company at or above an independent valuer's figure",
+    "first_refusal": "the Remaining Founder may buy first within 30 days, at the price offered by the third party",
+    "tag_drag": "as in the Founders' Agreement"
+  },
+  "sales": [
+    {
+      "buyer": "Ada Example",
+      "shares": 2625,
+      "price": "EUR 26.25"
+    }
+  ],
+  "transfer": "deed",
+  "transfer_date": "29 January 2027",
+  "payment": "lump",
+  "account": "NL00 EXAM 0000 0000 00",
+  "instalments": 6,
+  "interest": "the statutory rate",
+  "security": "a pledge of the Sold Shares",
+  "top_up": false,
+  "top_up_until": "31 January 2028",
+  "top_up_percent": 50,
+  "paid_up": "fully paid",
+  "consents": "written consent of the Leaver's spouse of 10 January 2027",
+  "has_money": true,
+  "money_items": [
+    {
+      "item": "travel expenses October to December",
+      "from": "the Company",
+      "to": "Bo Example",
+      "amount": "EUR 310",
+      "when": "29 January 2027"
+    }
+  ],
+  "has_guarantees": true,
+  "guarantees": [
+    {
+      "item": "guarantee for the office lease",
+      "party": "landlord",
+      "action": "replaced by a deposit of the Company, landlord's consent of 12 January 2027",
+      "by": "31 January 2027"
+    }
+  ],
+  "personal_cover": true,
+  "ip_mode": "confirmed",
+  "ip_date": "3 June 2025",
+  "ip_list": "the confirming list of 15 January 2027",
+  "own_material": "none",
+  "rights": {
+    "registered": "22 January 2027",
+    "handover": "22 January 2027",
+    "access": "31 January 2027",
+    "property": "31 January 2027"
+  },
+  "questions_until": "31 March 2027",
+  "questions_hours": 6,
+  "after": {
+    "secret": "customer data, prices and source code, for three years"
+  },
+  "competition": "customers",
+  "competition_months": 6,
+  "competition_scope": "software that plans shifts for dental practices",
+  "competition_territory": "the Netherlands",
+  "competition_paid": false,
+  "competition_pay": "EUR 1,000",
+  "say": {
+    "team_date": "4 January 2027",
+    "team": "Bo leaves at the end of January, Ada takes over product until we hire",
+    "customers_date": "11 January 2027",
+    "customers": "Bo is leaving us, your contact from now on is Ada",
+    "public": "Bo left in January 2027 and remains a shareholder"
+  },
+  "release": true,
+  "has_known_claims": true,
+  "known_claims": "the repayment of the tablet bought on 2 December 2026, EUR 400, due on 29 January 2027",
+  "discharge": "a resolution that approves the Leaver's work on the board up to 15 January 2027",
+  "discharge_date": "30 June 2027",
+  "insurance": "none",
+  "costs": "the buyer",
+  "filings": [
+    {
+      "what": "Change of the board",
+      "where": "KVK",
+      "due": "22 January 2027",
+      "who": "Ada Example"
+    },
+    {
+      "what": "Entry in the shareholders' register",
+      "where": "kept by the board",
+      "due": "29 January 2027",
+      "who": "Ada Example"
+    }
+  ],
+  "grace_days": 10,
+  "attorney": true,
+  "attorney_name": "each candidate civil-law notary of the notary's office",
+  "later": {
+    "first": "mediation with a mediator from the national register",
+    "then": "the court in Utrecht"
+  },
+  "form": "on paper by hand",
+  "thinking_days": 10,
+  "leaver_adviser": "Dee Example, lawyer",
+  "company_adviser": "Finn Example, lawyer",
+  "handover": [
+    {
+      "item": "Code repository, owner role",
+      "to": "Ada Example",
+      "by": "15 January 2027",
+      "done": "yes"
+    },
+    {
+      "item": "Hosting account",
+      "to": "Ada Example",
+      "by": "20 January 2027",
+      "done": "open"
+    },
+    {
+      "item": "Three customers in pilot",
+      "to": "Ada Example",
+      "by": "22 January 2027",
+      "done": "open"
+    }
+  ],
+  "resign_to": "the general meeting",
+  "office": "director",
+  "board_end": "15 January 2027",
+  "withdraw_until": "30 June 2027"
+}

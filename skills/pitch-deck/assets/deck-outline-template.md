@@ -1,3 +1,5 @@
+Status: draft. Not reviewed. Do not send before the founder has named who read it.
+
 # Deck outline: (company)
 
 Version: sent deck / stage deck / accelerator / angel / grant panel. Date: YYYY-MM-DD. Language: .
@@ -5,9 +7,19 @@ One-liner: (from `one-liner.md`)
 Limits of the programme or call this version is for: (slides, format, language), read at (link) on (date).
 Everything in round brackets is a prompt: replace it. Every number needs its month and year and an Evidence line. Mark anything assumed with (assumed).
 
+## Customers named in this deck
+
+A customer without a name of who agreed and a date is not named: use the other wording on every slide. Put other forms of the name in the same cell after " / ".
+
+| Name | Shown when not agreed | Who agreed | When | What for |
+|---|---|---|---|---|
+| (company) | (a bakery in Utrecht) | (person, by email) | (YYYY-MM-DD) | (name in the deck, logo or not) |
+
 ## Slide 1: (What the company does and for whom, as one sentence)
 On the slide:
 - (company name, the sentence, one line of the strongest proof with its date)
+Only when sent:
+- (optional on every slide: the explanation a reader needs without you in the room)
 Speaker notes:
 (Who is speaking and why they are the one. Fifteen seconds.)
 Evidence: (source of the proof line)

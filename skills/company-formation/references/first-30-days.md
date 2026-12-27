@@ -51,7 +51,7 @@ Only rules with a source are listed. "Ask" means we have no confirmed deadline: 
 | What | Deadline | Runs from | Source |
 |---|---|---|---|
 | Tax number (NIP) and statistical number (REGON) | issued automatically | register entry | ustawa o NIP |
-| Beneficial owners to CRBR | 14 days | KRS entry | AML act (ustawa o przeciwdziałaniu praniu pieniędzy), art. 60(1); a high fine for missing it or for wrong data, art. 153 |
+| Beneficial owners to CRBR | 14 days, Saturdays and public holidays not counted (art. 60(2)); the script counts calendar days, so its date is early and safe | KRS entry | AML act (ustawa o przeciwdziałaniu praniu pieniędzy), art. 60(1); a high fine for missing it or for wrong data, art. 153 |
 | Form NIP-8 (bank account, address and other supplementary data) | 21 days | KRS entry | ustawa o NIP, art. 5; later changes within 7 days, art. 9(1) |
 | PCC-3 (tax on the articles) | 14 days | the tax obligation, normally the signing of the articles, for a company formed from the online template (S24) | ustawa o PCC, art. 10(1); with a notarial deed the notary collects the tax, art. 10(2) |
 | VAT-R | before the first sale with VAT | | ustawa o VAT |
@@ -105,7 +105,7 @@ Annual report and franchise tax are due by 1 March each year for the previous ca
 The founder wrote code or designed the brand before the company existed and now transfers the rights to it. The same person stands on both sides.
 
 - **Poland.** In a contract between the company and a board member, the company is represented by a supervisory board or by a proxy appointed by a shareholders' resolution (KSH art. 210 s. 1). Where the sole shareholder is also the sole board member, the legal act needs a notarial deed (art. 210 s. 2; an exception exists for acts made with a template in the state system, s. 3).
-- **Elsewhere.** Many countries have an equivalent: shareholders' consent, a different signatory, a special form or a duty to record the contract. Ask the notary or lawyer at formation: "who signs for the company when I am the other party, and in what form?"
+- **Elsewhere.** The table "The same person on both sides" in `incorporation-documents.md` gives the rule for each country. Templates: `assets/shareholders-resolution.html` (consent and who signs) and `assets/founder-loan.html`. Ask the notary or lawyer at formation: "who signs for the company when I am the other party, and in what form?"
 
 Keep the signed transfer with the resolution that authorised it. An investor asks for it on the first day of due diligence. The made-up example from the cookbook: two founders in Prague, one wrote the prototype; they ask a lawyer who may sign before the transfer, file the document with the resolution, and two years later hand it to an investor in five minutes.
 

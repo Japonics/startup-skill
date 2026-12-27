@@ -1,0 +1,66 @@
+[
+  {
+    "topic": "Form of documents",
+    "sources": [
+      {
+        "title": "GmbHG § 15",
+        "url": "https://www.gesetze-im-internet.de/gmbhg/__15.html",
+        "note": "notarial form for the transfer of a share and for the duty to transfer",
+        "opened": "2026-12-27"
+      },
+      {
+        "title": "BGB § 623",
+        "url": "https://www.gesetze-im-internet.de/bgb/__623.html",
+        "note": "written form for the end of employment, electronic form excluded",
+        "opened": "2026-12-27"
+      },
+      {
+        "title": "Kodeks spółek handlowych, Dz.U. 2024 item 18",
+        "url": "https://api.sejm.gov.pl/eli/acts/DU/2024/18/text.pdf",
+        "note": "Art. 180 (form of a share transfer) and Art. 210 (who signs for the company with a board member)",
+        "opened": "2026-12-27"
+      },
+      {
+        "title": "eIDAS Regulation Art. 25 (legislation.gov.uk copy)",
+        "url": "https://www.legislation.gov.uk/eur/2014/910/article/25",
+        "note": "legal effect of electronic and qualified signatures",
+        "opened": "2026-12-27"
+      },
+      {
+        "title": "Copyright, Designs and Patents Act 1988 s. 90",
+        "url": "https://www.legislation.gov.uk/ukpga/1988/48/section/90",
+        "note": "writing for an assignment of copyright",
+        "opened": "2026-12-27"
+      },
+      {
+        "title": "Companies Act 2006 s. 44",
+        "url": "https://www.legislation.gov.uk/ukpga/2006/46/section/44",
+        "note": "how a company signs a document",
+        "opened": "2026-12-27"
+      }
+    ]
+  },
+  {
+    "topic": "Which documents",
+    "sources": [
+      {
+        "title": "GOV.UK: Company and accounting records",
+        "url": "https://www.gov.uk/running-a-limited-company/company-and-accounting-records",
+        "note": "records a company has to keep",
+        "opened": "2026-12-27"
+      },
+      {
+        "title": "Your Europe: Starting a business",
+        "url": "https://europa.eu/youreurope/business/running-business/start-ups/starting-business/index_en.htm",
+        "note": "national rules decide; EU targets for registration",
+        "opened": "2026-12-27"
+      },
+      {
+        "title": "Y Combinator: Startup documents",
+        "url": "https://www.ycombinator.com/documents",
+        "note": "which forms exist, and that companies elsewhere need a local lawyer",
+        "opened": "2026-12-27"
+      }
+    ]
+  }
+]

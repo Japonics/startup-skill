@@ -1,0 +1,90 @@
+{
+  "_status": {
+    "reviewed_by": null,
+    "reviewed_on": null
+  },
+  "_note": "Invented company, people and numbers. Shows a complete data file, not a recommendation.",
+  "year": {
+    "from": "1 January 2027",
+    "to": "31 December 2027"
+  },
+  "date": "12 June 2028",
+  "place": "Tallinn",
+  "mode": "meeting",
+  "calling": "formal",
+  "management_report": false,
+  "audited": false,
+  "use": "carry",
+  "board_test": false,
+  "serious_loss": false,
+  "discharge": true,
+  "next_year": true,
+  "notice_date": "29 May 2028",
+  "sent_date": "29 May 2028",
+  "chair": "Ada Example",
+  "minute_taker": "Bo Example",
+  "holders": [
+    {
+      "name": "Ada Example",
+      "shares": "1,500",
+      "votes": "1,500"
+    },
+    {
+      "name": "Bo Example",
+      "shares": "1,000",
+      "votes": "1,000"
+    }
+  ],
+  "accounts": {
+    "total": "EUR 41,200",
+    "result_kind": "loss",
+    "result": "EUR 3,150"
+  },
+  "auditor": "none",
+  "audit_date": "none",
+  "dividend": {
+    "amount": "none",
+    "date": "none",
+    "rest": "none"
+  },
+  "cover_from": "later profits",
+  "loss_facts": "none",
+  "loss_plan": "none",
+  "board": [
+    {
+      "name": "Ada Example",
+      "period": "whole year",
+      "for": "1,000",
+      "against": "0",
+      "abstained": "0"
+    },
+    {
+      "name": "Bo Example",
+      "period": "whole year",
+      "for": "1,500",
+      "against": "0",
+      "abstained": "0"
+    }
+  ],
+  "next_text": "No pay for serving on the board in 2028",
+  "results": [
+    {
+      "resolution": "Annual accounts",
+      "for": "2,500",
+      "against": "0",
+      "abstained": "0"
+    },
+    {
+      "resolution": "Loss carried forward",
+      "for": "2,500",
+      "against": "0",
+      "abstained": "0"
+    }
+  ],
+  "objections": "No objection was recorded",
+  "file_by": "30 June 2028",
+  "company": {
+    "name": "Quaymark OÜ",
+    "register": "Estonian commercial register 00000000"
+  }
+}

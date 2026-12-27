@@ -1,0 +1,86 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="review" content="both">
+<title>Loan agreement: founder to company</title>
+</head>
+<body>
+<h1>Loan agreement: founder to company</h1>
+<p class="meta">Date: {{date|date of the last signature}}</p>
+<table>
+<thead><tr><th>Party</th><th>Details</th><th>Represented by</th></tr></thead>
+<tbody>
+<tr><td><strong>Company</strong></td><td>{{company.name|company name}}, {{company.register|register and number}}, {{company.address|address}}</td><td>{{company.signatory|name of the representative appointed by the shareholders, not the lender}}</td></tr>
+<tr><td><strong>Lender</strong></td><td>{{lender.name|name}}, {{lender.address|address}}, {{lender.role|shareholder, board member or both}}</td><td>{{lender.signatory|the lender in person}}</td></tr>
+</tbody>
+</table>
+<aside class="note"><strong>Form and consent.</strong> Ordinary writing is usually enough. The danger is who signs for the company. If the lender also manages the company, first take the resolution "loan" and "proxy" from shareholders-resolution. One-person company: keep a written, dated record (Germany GmbHG § 35(3), Estonia Commercial Code § 177(2), Netherlands BW 2:247, United Kingdom Companies Act 2006 s. 231); Poland needs a notarial deed when the only shareholder is the only board member.</aside>
+<aside class="note"><strong>Loan or capital?</strong> A loan is repaid before profit is shared, but in insolvency a shareholder's loan often stands behind all other creditors (Germany InsO § 39(1) no. 5; Poland Insolvency Act art. 342(1)(4)). Investors ask to convert or subordinate it. If the money will never come back, ask the accountant about a contribution to reserves.</aside>
+<section class="clause" id="loan">
+<h2>The loan</h2>
+<p>The Lender lends the Company {{amount|amount and currency}}. The Company uses it for {{purpose|for example set-up costs and hosting for the first six months}}.</p>
+<p data-if="payout=once" data-label="paid at once or in parts">The Lender pays the whole amount within {{payout_days|number}} days of signing to the account {{account|company account number}}.</p>
+<p data-if="payout=parts">The Lender pays in parts at the Company's written request, each at least {{minimum_part|amount}}, until {{available_until|date}}, to the account {{account|company account number}}.</p>
+<p data-if="past_expenses" data-label="costs the founder already paid count as part of the loan">Costs of {{past_amount|amount}} that the Lender paid for the Company before this agreement count as part of the loan. They are listed in annex <a data-ref="costs"></a>.</p>
+<aside class="note">Always through the bank, with "loan from [name], agreement of [date]" in the transfer. Cash and vague titles turn a loan into undeclared income in the eyes of a tax office. In Poland a loan from a shareholder to a company with share capital is exempt from the PCC tax (PCC Act art. 9(10)(i)): check that the lender is a shareholder on the day of the loan.</aside>
+</section>
+
+<section class="clause" id="interest">
+<h2>Interest</h2>
+<p data-if="interest=none" data-label="with or without interest">The loan bears no interest.</p>
+<p data-if="interest=fixed">The loan bears interest of {{rate|percent}} a year, counted on the days for which the money was used. Interest is paid {{interest_when|for example together with repayment}}.</p>
+<aside class="note">Both answers have a tax side: interest that is too high or too low between related people can be corrected by the tax office, and interest paid to a person may need tax withheld at source. The accountant sets the rate and keeps a note of how it was found.</aside>
+</section>
+
+<section class="clause" id="repayment">
+<h2>Repayment</h2>
+<p data-if="repayment=date" data-label="when it is paid back">The Company repays the loan by {{repay_by|date}}.</p>
+<p data-if="repayment=instalments">The Company repays the loan in {{instalments|number}} equal monthly instalments, the first on {{first_instalment|date}}.</p>
+<p data-if="repayment=notice">The Lender may ask for repayment with {{notice_period|for example six months'}} notice.</p>
+<p>The Company may repay early at any time without a fee.</p>
+<p>The Company does not have to repay as long as repayment would make it unable to pay its other debts as they fall due.</p>
+<aside class="note">The last sentence protects the directors. Repaying a founder first, while suppliers wait, is one of the first things an insolvency administrator reverses. If the company already struggles, stop and call a lawyer before any repayment.</aside>
+</section>
+
+<section class="clause" id="investor" data-if="on_round" data-label="what happens when an investor comes in">
+<h2>Investment round</h2>
+<p data-if="round_effect=repay" data-label="repay, convert or stay">After a new investment of at least {{round_minimum|amount}} the Company repays the loan within {{round_days|number}} days, if the investment agreement allows it.</p>
+<p data-if="round_effect=convert">At a new investment of at least {{round_minimum|amount}} the Lender and the Company will agree in good faith to exchange the loan for new shares. This sentence is a statement of intent and gives no right to shares.</p>
+<p data-if="round_effect=subordinate">The Lender will sign a subordination of this loan to an investor's or a bank's claims if they reasonably ask for it.</p>
+<aside class="note">A real right to convert into shares changes the form (often a notary) and the tax. For that use the convertible loan in the skill cap-table-and-terms with a lawyer, not this page.</aside>
+</section>
+
+<section class="clause" id="default">
+<h2>When the Lender may ask for the money at once</h2>
+<p>The Lender may ask for immediate repayment if the Company is more than {{late_days|number}} days late with a payment after a written reminder, stops its business, or gave false information about its finances.</p>
+<p>The Lender gives no guarantee for the Company's other debts and gets no security under this agreement.</p>
+</section>
+
+<section class="clause" id="transfer">
+<h2>Transfer</h2>
+<p>Neither party may transfer this agreement or its claims without the other's written consent.</p>
+</section>
+
+<section class="clause" id="law">
+<h2>Law and changes</h2>
+<p>{{governing_law|for example Estonian}} law applies. Changes need the form of this agreement and, where the law requires it, the consent of the shareholders.</p>
+<p>The shareholders' consent of {{consent_date|date of the resolution}} is attached.</p>
+</section>
+
+<table class="signatures">
+<tr><td><strong>Company</strong><br>{{company.signatory}}<br><br><span class="blank"></span></td><td><strong>Lender</strong><br>{{lender.signatory}}<br><br><span class="blank"></span></td></tr>
+</table>
+<section class="annex" id="costs" data-if="past_expenses">
+<h2>Costs paid before this agreement</h2>
+<table>
+<thead><tr><th>Date</th><th>What for</th><th>Paid to</th><th>Amount</th></tr></thead>
+<tbody>
+<tr data-each="expenses"><td>{{.date|date}}</td><td>{{.what|subject}}</td><td>{{.to|supplier}}</td><td>{{.amount|amount}}</td></tr>
+</tbody>
+</table>
+</section>
+
+<aside class="note">Attach the invoices. An invoice in the founder's own name may not be deductible for the company: ask the accountant.</aside>
+</body>
+</html>

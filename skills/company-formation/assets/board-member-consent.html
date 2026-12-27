@@ -1,0 +1,48 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="review" content="lawyer">
+<title>Consent and statement of a board member</title>
+</head>
+<body>
+<h1>Consent and statement of a board member</h1>
+<p class="meta">{{company.name|company name}} · {{date|date}}</p>
+<aside class="note"><strong>Form.</strong> Poland: writing, attached to the application (National Court Register Act art. 19a(5)). Germany: the director gives this assurance to the register in the certified application, after the notary has explained the duty of disclosure (GmbHG § 8(3)); this template only prepares the answers. Netherlands: the notary and KVK take the data. France: the signed original of the declaration of no conviction and of parentage goes with the filing. Estonia: consent of each board member with the petition. United Kingdom: the application states that the director consents and that the identity is verified (Companies Act 2006 s. 12). The official form always comes before this one.</aside>
+<section class="clause" id="consent">
+<h2>Consent</h2>
+<p>I, {{member.name|full name}}, born {{member.birth|date and, where the register asks, place}}, consent to be appointed as {{member.role|function}} of {{company.name}} from {{from|date}}.</p>
+<p>My address for service is {{member.address|full address}}. My email for company matters is {{member.email|email}}.</p>
+<p data-if="outside_eu" data-label="address outside the European Union">My agent for service in {{agent.country|country of the register}} is {{agent.name|name}}, {{agent.address|address}}.</p>
+<aside class="note">Use an address for service that may be public. In several registers it is.</aside>
+</section>
+
+<section class="clause" id="statement">
+<h2>Statement</h2>
+<p>I state that:</p>
+<ol>
+<li>I have full legal capacity;</li>
+<li>no court or authority has banned me from managing a company or from this kind of business;</li>
+<li>I have not been convicted of an offence that bars a person from this function under the law of {{country|country of the register}};</li>
+<li data-if="exceptions" data-label="something has to be disclosed">the following has to be disclosed: {{exceptions_text|facts, court, date}};</li>
+<li>I will tell the company without delay if any of this changes.</li>
+</ol>
+<aside class="note">Do not sign on trust. Each country has its own list of offences and its own period: Poland KSH art. 18, Germany GmbHG § 6(2). A false statement to a register is a criminal offence in many countries.</aside>
+</section>
+
+<section class="clause" id="interests">
+<h2>Other roles and interests</h2>
+<p>I hold these functions and interests in other businesses: {{interests|list, or "none"}}.</p>
+<p data-if="noncompete" data-label="the member promises not to compete">While I serve on the board I will not run or join a competing business without the consent of {{noncompete_consent|the shareholders}}.</p>
+</section>
+
+<section class="clause" id="data">
+<h2>Personal data</h2>
+<p>I know that my name, function and other details required by law are entered in a public register. The company uses the other data in this document only to register me, to pay me and to meet its legal duties.</p>
+</section>
+
+<table class="signatures">
+<tr><td>{{member.name}}<br>Date: <span class="blank"></span><br><br><span class="blank"></span></td></tr>
+</table>
+</body>
+</html>

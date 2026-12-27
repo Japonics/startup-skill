@@ -1,6 +1,6 @@
 # Founder Skills: build a startup in Europe, from idea to first customers
 
-**64 agent skills, 129 working tools, 42 contract and document templates and a neutral catalogue of 114 funding programmes**, built on the [Japonics Startup Cookbook](https://japonics.io/startups/cookbook). They take a founder from "is this idea any good" through co-founders, the company, a privacy policy and terms that hold up, a landing page with a lawful waitlist, the MVP, payments, the first contracts and the first ten customers, to grants, accelerators and a round.
+**71 agent skills, 129 working tools, 120 contract and document templates (55 of them Polish) and a neutral catalogue of 114 funding programmes**, built on the [Japonics Startup Cookbook](https://japonics.io/startups/cookbook). They take a founder from "is this idea any good" through co-founders, the company, a privacy policy and terms that hold up, a landing page with a lawful waitlist, the MVP, payments, the first contracts and the first ten customers, to grants, accelerators and a round.
 
 Written for Europe first. Euro, EU law, six countries in detail (Poland, Germany, France, the Netherlands, Estonia, the United Kingdom) and a path for every other one. Y Combinator's method is used throughout and translated: what changes when your first market has one language and your waitlist needs consent.
 
@@ -44,6 +44,7 @@ Start with `startup-navigator`. It works out which stage you are really at, writ
 |---|---|
 | [`startup-navigator`](skills/startup-navigator/) | stage, brief and this week's plan |
 | [`community-and-support`](skills/community-and-support/) | where to find help, mentors, public advice lines and other founders, with the messages to send. Includes the Startup Cookbook and Founders Dojo |
+| [`company-documents`](skills/company-documents/) | which documents you need now, later or not at all, in one register with state, form of signature and gaps |
 
 ### Idea and validation
 
@@ -59,9 +60,10 @@ Start with `startup-navigator`. It works out which stage you are really at, writ
 | Skill | What you get |
 |---|---|
 | [`cofounder-search`](skills/cofounder-search/) | solo or with someone, whom you need, how to test working together |
-| [`founders-agreement`](skills/founders-agreement/) | equity split, vesting, leaving, roles: agreed points for a lawyer |
-| [`cofounder-conflict`](skills/cofounder-conflict/) | a dispute between founders, or a founder leaving |
-| [`company-formation`](skills/company-formation/) | legal form and country, first 30 days, Delaware flip, EU Inc |
+| [`founders-agreement`](skills/founders-agreement/) | equity split, vesting, roles, leaving: agreed terms first, then a full draft agreement with an exit clause for the lawyer |
+| [`cofounder-conflict`](skills/cofounder-conflict/) | a dispute between founders, or a founder leaving, with a draft exit agreement |
+| [`company-formation`](skills/company-formation/) | legal form and country, the incorporation documents of each country, first resolutions, first 30 days, Delaware flip, EU Inc |
+| [`corporate-compliance`](skills/corporate-compliance/) | which standing duties a company of your size has, with dates, owner filings, annual resolutions, and which policies you can skip |
 | [`startup-taxes-europe`](skills/startup-taxes-europe/) | corporate tax, VAT and OSS, founder's social insurance: orientation and questions for the accountant |
 | [`runway-and-unit-economics`](skills/runway-and-unit-economics/) | how long the money lasts, whether a customer pays back, what technology costs |
 
@@ -82,7 +84,7 @@ Every one of these says it plainly: a lawyer has to review the result before you
 | [`cookie-consent`](skills/cookie-consent/) | whether a banner is needed, a lawful banner, the cookie policy, an audit |
 | [`data-processing-agreement`](skills/data-processing-agreement/) | DPA with customers and vendors, sub-processors, records of processing, breach sheet |
 | [`ai-act-check`](skills/ai-act-check/) | classify AI use under the EU AI Act, duties, who owns AI output |
-| [`ip-and-open-source`](skills/ip-and-open-source/) | does the company own its code and name; open-source licences; trademarks |
+| [`ip-and-open-source`](skills/ip-and-open-source/) | does the company own its code and name; open-source licences; trademark search, filing brief, licence and transfer |
 | [`regulated-product-check`](skills/regulated-product-check/) | early screen for licensed or regulated areas, with questions for a specialist |
 | [`cyber-resilience-act`](skills/cyber-resilience-act/) | is your app, device or library covered by the Cyber Resilience Act; risk assessment, SBOM, vulnerability policy, reporting; product liability for software |
 | [`data-act-and-switching`](skills/data-act-and-switching/) | Data Act duties of SaaS and connected products, the switching annex, and your own right to leave a cloud |
@@ -118,12 +120,13 @@ Every one of these says it plainly: a lawyer has to review the result before you
 | [`positioning`](skills/positioning/) | who it is for, against what, and why: from customers' words |
 | [`pricing`](skills/pricing/) | the first price, how to test it and show it lawfully |
 | [`first-customers`](skills/first-customers/) | the first ten customers by hand, with outreach that is legal in the country |
-| [`b2b-contracts`](skills/b2b-contracts/) | NDA, design partner letter, pilot, SaaS agreement, order form, SLA, statement of work and amendment as HTML, PDF and Word |
+| [`b2b-contracts`](skills/b2b-contracts/) | NDA, design partner letter, pilot, SaaS agreement, order form, SLA, statement of work and amendment, in Markdown or as PDF |
 | [`contract-review`](skills/contract-review/) | the customer's contract clause by clause: accept, change, refuse; replacement wording and a negotiation playbook |
 | [`security-questionnaire`](skills/security-questionnaire/) | honest answers with evidence, a gap plan, a trust page, and whether you need SOC 2 or ISO 27001 |
 | [`onboarding-and-retention`](skills/onboarding-and-retention/) | from the yes to a customer who stays: first value, kickoff, renewals, an honest cancellation flow |
 | [`customer-support`](skills/customer-support/) | one inbox a small team can keep: triage, reply templates, legal deadlines, help centre, chatbot rules |
 | [`metrics-and-pmf`](skills/metrics-and-pmf/) | one main metric, weekly review, an honest product-market fit verdict |
+| [`go-to-market`](skills/go-to-market/) | where the first users of an app are: Hacker News, Reddit, Product Hunt, directories, with honest verdicts, order, posts and a results log |
 | [`marketing-channel`](skills/marketing-channel/) | one channel for 90 days, PR without an agency, company and founder brand |
 | [`partnerships-and-expansion`](skills/partnerships-and-expansion/) | first partner or sponsor; entering a second European market |
 
@@ -131,7 +134,9 @@ Every one of these says it plainly: a lawyer has to review the result before you
 
 | Skill | What you get |
 |---|---|
-| [`first-hire`](skills/first-hire/) | whether to hire, contractor or employee, options in Europe, feedback and parting |
+| [`first-hire`](skills/first-hire/) | whether to hire, contractor or employee, feedback and parting |
+| [`employment-documents`](skills/employment-documents/) | offer letter, employment contract, HR handbook and staff privacy notice, with a check against the limits of the country |
+| [`employee-options`](skills/employee-options/) | ESOP: real or virtual options by country, plan, resolutions, grant agreement, and an honest page for the employee |
 | [`company-operating-system`](skills/company-operating-system/) | how a small team decides, spends, meets and writes things down |
 
 ### Funding and programmes
@@ -139,8 +144,10 @@ Every one of these says it plainly: a lawyer has to review the result before you
 | Skill | What you get |
 |---|---|
 | [`fundraising-strategy`](skills/fundraising-strategy/) | whether to raise, from whom, how much, and how to run the process |
-| [`cap-table-and-terms`](skills/cap-table-and-terms/) | cap table, SAFE and European convertibles, term sheet clause by clause |
-| [`pitch-deck`](skills/pitch-deck/) | ten slides, a one-minute video, the hardest questions |
+| [`cap-table-and-terms`](skills/cap-table-and-terms/) | cap table, SAFE and European convertibles, a draft term sheet and a review of the investor's |
+| [`shareholders-agreement`](skills/shareholders-agreement/) | agreement between founders, investors and the company, deed of adherence, and how to read one you received |
+| [`financial-model`](skills/financial-model/) | 36 months of revenue, people, cash and funding in three scenarios, as a report you can read |
+| [`pitch-deck`](skills/pitch-deck/) | the deck as an outline in Markdown, slides when you ask for them, a one-minute video, the hardest questions |
 | [`yc-application`](skills/yc-application/) | Y Combinator from Europe: whether, how, interview, rejection |
 | [`accelerator-selection`](skills/accelerator-selection/) | accelerator, incubator or none; what each takes; red flags in the agreement |
 | [`grants-and-programmes`](skills/grants-and-programmes/) | European grants and programmes: eligibility, shortlist, calendar, application review |
@@ -169,35 +176,64 @@ The legal skills carry anonymous reference cases, drawn from reading public docu
 
 The full examples are for invented companies. They are drafts to learn from, not texts to publish.
 
-## Contracts as HTML, PDF and Word
+## The documents a startup needs
 
-Contracts are HTML templates filled from a JSON file with the facts of your deal. One command writes the PDF to sign and the Word file the other side's lawyer will ask for:
+Eighteen documents founders are asked for, each adapted to Europe and each a draft for your lawyer. `company-documents` tells you which of them you need today. Most teams need five or six, not eighteen.
+
+| Document | Skill | What you get |
+|---|---|---|
+| Founders' agreement, co-founder exit clause | [`founders-agreement`](skills/founders-agreement/) | full draft with good, neutral and bad leaver, price in each case and what happens if the leaver does not sign |
+| Incorporation documents | [`company-formation`](skills/company-formation/) | list by country with form and article, articles worksheet, first resolutions |
+| Shareholders' agreement | [`shareholders-agreement`](skills/shareholders-agreement/) | with an investor or without one |
+| Cap table | [`cap-table-and-terms`](skills/cap-table-and-terms/) | template, rounds and exit calculated |
+| ESOP | [`employee-options`](skills/employee-options/) | options or virtual options, resolutions, grant agreement |
+| NDA | [`b2b-contracts`](skills/b2b-contracts/) | mutual or one-way |
+| IP assignment, trademark and IP documents | [`ip-and-open-source`](skills/ip-and-open-source/) | for founders, employees and freelancers; EU, national or international mark |
+| Employment contracts, offer letters, HR policy | [`employment-documents`](skills/employment-documents/) | with the limits of your country checked |
+| Terms of service, privacy policy | [`terms-of-service`](skills/terms-of-service/), [`privacy-policy`](skills/privacy-policy/) | written from what the product really does |
+| Legal compliance documents | [`corporate-compliance`](skills/corporate-compliance/) | duties sorted by size and activity, and what you can leave out |
+| Pitch deck | [`pitch-deck`](skills/pitch-deck/) | outline in Markdown, slides or PDF when you ask |
+| Financial model | [`financial-model`](skills/financial-model/) | template and report: three scenarios, yearly statements, cash by month |
+| Term sheet | [`cap-table-and-terms`](skills/cap-table-and-terms/) | binding and non-binding parts kept apart |
+
+Everything comes as Markdown. Ask for a PDF, HTML, slides or another format when you need one.
+
+**None of this is legal advice, and no lawyer has reviewed the templates.** The Polish versions are drafted under Polish law. The English ones are a base for a lawyer in your country: a national rule on form or content comes first.
+
+## Contracts
+
+A contract is a template filled from a JSON file with the facts of your deal. You get it as Markdown, to read and correct. Without the JSON file the same command gives the blank template. When you need a file to sign or send, use `--pdf`; `--docx` is there if the other side wants Word:
 
 ```bash
 python3 scripts/document.py start   assets/pilot-agreement.html startup/contracts/acme/pilot.json
-python3 scripts/document.py render  assets/pilot-agreement.html startup/contracts/acme/pilot.json --out startup/contracts/acme/pilot --pdf --docx
-python3 scripts/document.py compare startup/contracts/acme/pilot.html returned-by-acme.docx
+python3 scripts/document.py render  assets/pilot-agreement.html startup/contracts/acme/pilot.json --out startup/contracts/acme/pilot --md
+python3 scripts/document.py render  assets/pilot-agreement.html startup/contracts/acme/pilot.json --out startup/contracts/acme/pilot --pdf
 ```
 
 - Clauses you did not choose disappear, numbers and references follow. A missing fact or an open decision is marked in the text.
 - The document says DRAFT until you name who reviewed it and when. `--final` refuses anything incomplete.
 - Drafting notes explain each clause, the usual objection and the fallback. They never get into the version for the other side unless you ask.
-- `compare` shows every change in the returned Word file, also those made without tracking.
+- `compare` shows every change in a version that came back, also those nobody marked.
 - It runs on your computer. The PDF needs Chrome, Chromium, Edge or Brave (or WeasyPrint or LibreOffice).
 
 | Documents | Skill | Polish version |
 |---|---|---|
 | NDA, design partner letter, pilot, SaaS agreement, order form, SLA, statement of work, amendment | [`b2b-contracts`](skills/b2b-contracts/) | yes |
 | Data processing agreement | [`data-processing-agreement`](skills/data-processing-agreement/) | yes |
-| Transfer of IP to the company | [`ip-and-open-source`](skills/ip-and-open-source/) | yes |
+| Transfer of IP to the company; trademark search, filing brief, licence, transfer, coexistence; IP register | [`ip-and-open-source`](skills/ip-and-open-source/) | yes |
 | Freelancer agreement | [`first-hire`](skills/first-hire/) | yes |
-| Founders' heads of terms | [`founders-agreement`](skills/founders-agreement/) | yes |
+| Founders' heads of terms and founders' agreement with exit clause; founder exit agreement | [`founders-agreement`](skills/founders-agreement/), [`cofounder-conflict`](skills/cofounder-conflict/) | yes |
+| Articles worksheet, first resolutions, board consent, share register, founder loan | [`company-formation`](skills/company-formation/) | yes |
+| Term sheet, cap table statement, shareholders' agreement, deed of adherence | [`cap-table-and-terms`](skills/cap-table-and-terms/), [`shareholders-agreement`](skills/shareholders-agreement/) | yes |
+| Option plan, virtual plan, grant agreement, resolutions, exercise notice | [`employee-options`](skills/employee-options/) | yes |
+| Offer letter, employment contract, amendment, HR handbook, staff privacy notice | [`employment-documents`](skills/employment-documents/) | yes |
+| Compliance file, annual resolution, owner record, signing authority, conflict declaration, integrity policy, whistleblowing, sanctions check | [`corporate-compliance`](skills/corporate-compliance/) | yes |
 | Permission to use a testimonial | [`honest-marketing`](skills/honest-marketing/) | yes |
-| Trial with a co-founder, separation, partner agreement | [`cofounder-search`](skills/cofounder-search/), [`cofounder-conflict`](skills/cofounder-conflict/), [`partnerships-and-expansion`](skills/partnerships-and-expansion/) | |
+| Trial with a co-founder, separation heads, partner agreement | [`cofounder-search`](skills/cofounder-search/), [`cofounder-conflict`](skills/cofounder-conflict/), [`partnerships-and-expansion`](skills/partnerships-and-expansion/) | |
 | AI agent annex, switching annex, review brief | [`ai-agent-liability`](skills/ai-agent-liability/), [`data-act-and-switching`](skills/data-act-and-switching/), [`specialist-review`](skills/specialist-review/) | |
 | Breach notification, letter to people affected, notice to a customer, incident plan | [`incident-and-breach-response`](skills/incident-and-breach-response/) | the first two |
 
-The same command turns any Markdown document of the other skills into PDF or Word. How to write a template: [docs/DOCUMENTS.md](docs/DOCUMENTS.md).
+The same command turns any Markdown document of the other skills into a PDF. How to write a template: [docs/DOCUMENTS.md](docs/DOCUMENTS.md).
 
 ## What a session looks like
 
@@ -256,10 +292,11 @@ python3 scripts/programmes.py --region eu,pl --stage idea           # 114 progra
 | Scorecard | 19 | pitch deck, accessibility, AI-written code before launch, accelerator red flags |
 | Checklist | 12 | first 30 days of a company, security in an afternoon, what a startup site needs |
 
-On top of that, the skills bring 60 scripts of their own, all standard-library Python:
+On top of that, the skills bring 72 scripts of their own, all standard-library Python:
 
 | Skill | Script | What it does |
 |---|---|---|
+| `go-to-market` | `launch_plan.py` | which launch places fit the product, tagged links, and what each place brought |
 | `legal-docs-audit` | `site_scan.py` | cookies set before consent, third-party hosts, tracker signatures, legal links and form fields of a site you own |
 | `launch-compliance-check` | `launch_scan.py` | pre-fills the go or no-go sheet from your own pages |
 | `data-map-and-vendors` | `vendor_scan.py` | which companies your code, plug-ins and embeds probably send data to |
@@ -283,7 +320,15 @@ On top of that, the skills bring 60 scripts of their own, all standard-library P
 | `launch-readiness` | `repo_scan.py`, `site_check.py` | secrets in files and git history, missing row-level security, exposed files, security headers |
 | `ip-and-open-source` | `license_inventory.py` | licences of your dependencies from lockfiles, with copyleft risks |
 | `cap-table-and-terms` | `cap_table.py` | rounds, option pool, SAFE and convertible conversion |
-| `founders-agreement` | `vesting_schedule.py`, `check_term_sheet.py` | vesting month by month; open points in the agreed terms |
+| `founders-agreement` | `vesting_schedule.py`, `check_term_sheet.py`, `agreement_data.py` | vesting month by month; open points in the agreed terms; contradictions in the draft agreement |
+| `company-documents` | `documents.py` | which documents are needed now, before the next step or not at all, and what is wrong with the ones you have |
+| `company-formation` | `incorporation_documents.py` | papers to register a company in your country: who signs, in what form, where they go |
+| `corporate-compliance` | `obligations.py` | duties that apply, do not apply or need a specialist, each with its article |
+| `employment-documents` | `check_contract.py` | missing items and values outside the limits of the country |
+| `employee-options` | `option_book.py` | vesting, pool, leavers and exit scenarios, zero included |
+| `shareholders-agreement` | `check_sha.py` | who alone meets or blocks each majority; differences from the term sheet |
+| `financial-model` | `build_model.py` | 36 months in three scenarios and the assumptions that move the result most |
+| `pitch-deck` | `deck_check.py` | headings that say nothing, numbers without a date, customers named without permission |
 | `market-and-competitors` | `eurostat_enterprises.py`, `market_size.py` | number of companies by activity and country from Eurostat; bottom-up sizing |
 | `metrics-and-pmf` | `cohorts.py` | retention by cohort from a CSV |
 | `skill-authoring` | `vet_skill.py` | format and risk report for any skill folder before you install it |
@@ -292,7 +337,7 @@ and others for grants calendars, SME status, YC deadlines in your time zone, hir
 
 ## Sources
 
-The skills stand on **966 source references from the Startup Cookbook** and on **2,046 more that the skills' authors opened while writing** (about 1,900 distinct pages together, some 90 of them from Y Combinator and Paul Graham). Every skill lists its own in `references/sources.md`, with the date each was opened.
+The skills stand on **966 source references from the Startup Cookbook** and on **2,417 more that the skills' authors opened while writing** (about 2,180 distinct pages together, some 90 of them from Y Combinator and Paul Graham). Every skill lists its own in `references/sources.md`, with the date each was opened.
 
 - **Law and regulators:** EUR-Lex, the EDPB, the European Commission, national acts and regulators (UODO, CNIL, ICO, the German, Dutch and Estonian authorities), company registers and tax offices.
 - **Method:** Y Combinator's library, Startup School and blog, Paul Graham's essays, YC Startup School 2026 talks. We link and write our own conclusions: YC's terms forbid copying and derivative works, and a summary is not a substitute for the original.
@@ -303,7 +348,7 @@ Three rules keep it honest. A source nobody opened is not listed. A figure that 
 ## Limits you should know
 
 - **A lawyer and an accountant have to check the result.** This is not legal, tax, financial or medical advice, and no lawyer, tax adviser or psychologist has reviewed these skills. They produce drafts and lists of points for a specialist. Every skill that touches law, tax or money says so at the top, repeats it in its reply and keeps a draft status line on the document until you name who reviewed it.
-- **Knowledge date: 25 December 2026.** Law changes. The five tax and public-fee calculators use historical rates to show the method and say so in their output.
+- **Knowledge date: 25 to 27 December 2026.** Law changes. The five tax and public-fee calculators use historical rates to show the method and say so in their output.
 - **Six countries in detail.** For any other country the skills say what to look up and whom to ask.
 - **Japonics builds software for startups.** Where a skill touches that (choosing who builds your MVP), it says so and compares fairly. Nothing here requires becoming a client.
 
@@ -336,7 +381,7 @@ Before you install anyone's skills, including these, read them. The `skill-autho
 ## Repository
 
 ```text
-skills/<name>/         SKILL.md, references/, tools/, scripts/, assets/, evals/   (64 skills, 414 reference files, 340 test cases)
+skills/<name>/         SKILL.md, references/, tools/, scripts/, assets/, evals/   (71 skills, 457 reference files, 383 test cases)
 tools/                 the 129 cookbook tools as JSON (bilingual: en, pl)
 data/                  programme catalogue, tool overrides, index of articles and sources
 catalog/skills.json    which cookbook articles feed which skill

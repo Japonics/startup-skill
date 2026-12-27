@@ -1,0 +1,99 @@
+{
+  "_comment": "MADE-UP EXAMPLE. The company, its numbers and every rate are invented. No rate here belongs to a real country: read yours at the authority. Percentages: 5 means 5%.",
+  "company": "Example Fieldnotes (invented)",
+  "country": "invented",
+  "currency": "EUR",
+  "start": "2027-01",
+  "prepared_on": "2026-12-27",
+  "history": { "revenue": [2600, 2900, 3000, 3400, 3600, 3900], "source": "Example: invoices July to December, net of VAT" },
+  "assumptions": {
+    "opening_cash": { "base": 120000, "status": "known", "source": "Example: bank statement 31 December" },
+    "opening_receivables": { "base": 3200, "status": "known", "source": "Example: list of open invoices" },
+    "opening_payables": { "base": 6500, "status": "known", "source": "Example: list of open invoices" },
+    "opening_vat": { "base": 1800, "status": "known", "source": "Example: accountant, 28 December" },
+    "opening_payroll": { "base": 5200, "status": "known", "source": "Example: accountant, 28 December" },
+    "opening_assets": { "base": 4000, "status": "known", "source": "Example: books" },
+    "opening_deferred": { "base": 5200, "status": "known", "source": "Example: 6 yearly contracts, part still to deliver" },
+
+    "opening_customers": { "base": 20, "status": "known", "source": "Example: billing system" },
+    "opening_annual": { "base": 6, "status": "known", "source": "Example: billing system" },
+    "new_first": { "base": 3, "low": 2, "status": "known", "source": "Example: average October to December" },
+    "new_growth": { "base": 7, "low": 3.5, "no_raise": 3, "status": "assumed", "source": "Example: new customers grew 5% a month; 7% if the sales hire works" },
+    "new_max": { "base": 16, "low": 10, "no_raise": 6, "status": "assumed", "source": "Example: 2 sellers x 8 set-ups a month" },
+    "churn": { "base": 2.5, "low": 4, "status": "assumed", "source": "Example: 3 of 20 left in six months, too few to be sure" },
+    "price": { "base": 149, "low": 139, "status": "known", "source": "Example: average on invoices" },
+    "price_increase": { "base": 3, "low": 0, "status": "assumed", "source": "Example: allowed by the terms, never tried" },
+    "annual_share": { "base": 25, "status": "assumed", "source": "Example: 6 of 26 so far" },
+    "annual_discount": { "base": 10, "status": "known", "source": "Example: price list" },
+    "annual_renewal": { "base": 80, "low": 65, "status": "unknown", "source": "Example: no contract has come up for renewal yet" },
+
+    "uses": { "base": 420, "low": 600, "status": "known", "source": "Example: product logs, average of active customers" },
+    "billed_share": { "base": 10, "low": 5, "status": "assumed", "source": "Example: use above the plan limit" },
+    "use_price": { "base": 0.12, "status": "known", "source": "Example: price list" },
+    "cost_per_use": { "base": 0.035, "low": 0.05, "status": "known", "source": "Example: provider's invoice / uses in November" },
+    "hosting_fixed": { "base": 380, "status": "known", "source": "Example: invoices" },
+    "hosting_customer": { "base": 3.5, "status": "known", "source": "Example: invoices / customers" },
+    "payment_fee": { "base": 1.5, "status": "known", "source": "Example: provider's price page, read 27 December" },
+    "acquisition_cost": { "base": 260, "low": 400, "status": "assumed", "source": "Example: one trade fair and ads, small sample" },
+
+    "pay_rise": { "base": 4, "status": "assumed", "source": "Example" },
+    "payroll_later": { "base": 38, "status": "assumed", "source": "Example: share of pay cost due next month on the November payroll" },
+    "hire_delay": { "base": 0, "low": 2, "status": "assumed", "source": "Example: notice periods" },
+    "cost_overrun": { "base": 0, "low": 10, "status": "assumed", "source": "Example" },
+
+    "late_share": { "base": 60, "status": "known", "source": "Example: customers who pay by transfer" },
+    "late_months": { "base": 1, "low": 2, "status": "known", "source": "Example: average 38 days" },
+    "supplier_months": { "base": 0, "status": "known", "source": "Example: mostly cards" },
+
+    "vat_sales_rate": { "base": 20, "status": "assumed", "source": "INVENTED rate. Read yours at the tax authority" },
+    "vat_sales_share": { "base": 75, "status": "known", "source": "Example: a quarter of sales is to companies in other EU countries, reverse charge" },
+    "vat_buy_rate": { "base": 20, "status": "assumed", "source": "INVENTED rate. Read yours at the tax authority" },
+    "vat_buy_share": { "base": 60, "status": "assumed", "source": "Example: hosting and AI come with reverse charge" },
+    "vat_period": { "base": 3, "status": "assumed", "source": "INVENTED. Read yours at the tax authority" },
+    "vat_pay_lag": { "base": 1, "status": "assumed", "source": "INVENTED. Read yours at the tax authority" },
+    "vat_refund_lag": { "base": 3, "low": 5, "status": "assumed", "source": "INVENTED. Read yours at the tax authority" },
+
+    "tax_rate": { "base": 20, "status": "assumed", "source": "INVENTED rate. Read yours at the tax authority" },
+    "tax_losses": { "base": 90000, "status": "known", "source": "Example: last tax return" },
+    "tax_loss_limit": { "base": 50, "status": "assumed", "source": "INVENTED limit. Read yours at the tax authority" },
+    "tax_year_end": { "base": 12, "status": "known", "source": "Example: articles of association" },
+    "tax_pay_lag": { "base": 3, "status": "assumed", "source": "INVENTED. Read yours at the tax authority" },
+
+    "asset_life": { "base": 36, "status": "assumed", "source": "Example: accountant to confirm" },
+    "round_delay": { "base": 0, "low": 4, "status": "assumed", "source": "Example" },
+    "grant_delay": { "base": 0, "low": 4, "status": "assumed", "source": "Example: a past winner waited longer than the rules say" },
+    "cash_reserve": { "base": 60000, "status": "assumed", "source": "Example: about three months of costs" },
+    "use_from": { "base": 8, "status": "assumed", "source": "Month of the round" },
+    "use_months": { "base": 18, "status": "assumed", "source": "How long the round has to last" }
+  },
+  "other_revenue": [
+    { "name": "Set-up and training", "amount": 1500, "growth": 3, "start": 1, "end": null, "cost_share": 0, "status": "assumed", "source": "Example: average of the last quarter" }
+  ],
+  "headcount": [
+    { "name": "Founder, product", "team": "product", "people": 1, "pay": 3600, "employer": 20, "start": 1, "end": null, "hire_cost": 0, "needs_round": "no", "status": "known", "source": "Example: contract; employer's cost INVENTED" },
+    { "name": "Founder, sales", "team": "sales", "people": 1, "pay": 3600, "employer": 20, "start": 1, "end": null, "hire_cost": 0, "needs_round": "no", "status": "known", "source": "Example: contract; employer's cost INVENTED" },
+    { "name": "Developer, first", "team": "product", "people": 1, "pay": 4500, "employer": 20, "start": 1, "end": null, "hire_cost": 0, "needs_round": "no", "status": "known", "source": "Example: contract; employer's cost INVENTED" },
+    { "name": "Developers, after the round", "team": "product", "people": 2, "pay": 4800, "employer": 20, "start": 9, "end": null, "hire_cost": 2500, "needs_round": "yes", "status": "assumed", "source": "Example: job adverts read in December; employer's cost INVENTED" },
+    { "name": "Seller", "team": "sales", "people": 1, "pay": 4000, "employer": 20, "start": 10, "end": null, "hire_cost": 2500, "needs_round": "yes", "status": "assumed", "source": "Example: job adverts read in December; employer's cost INVENTED" },
+    { "name": "Customer support", "team": "service", "people": 1, "pay": 3600, "employer": 20, "start": 14, "end": null, "hire_cost": 1500, "needs_round": "yes", "status": "assumed", "source": "Example: one person for about 100 customers; employer's cost INVENTED" }
+  ],
+  "costs": [
+    { "name": "Accountant and payroll", "category": "professional", "amount": 550, "growth": 4, "start": 1, "end": null, "needs_round": "no", "status": "known", "source": "Example: contract" },
+    { "name": "Lawyer", "category": "professional", "amount": 400, "growth": 4, "start": 1, "end": null, "needs_round": "no", "status": "assumed", "source": "Example: last year's average" },
+    { "name": "Software for the team", "category": "technology", "amount": 650, "growth": 5, "start": 1, "end": null, "needs_round": "no", "status": "known", "source": "Example: invoices" },
+    { "name": "Office", "category": "office", "amount": 700, "growth": 4, "start": 1, "end": null, "needs_round": "no", "status": "known", "source": "Example: contract" },
+    { "name": "Content and events", "category": "marketing", "amount": 900, "growth": 0, "start": 1, "end": null, "needs_round": "no", "status": "known", "source": "Example: last six months" },
+    { "name": "More events after the round", "category": "marketing", "amount": 2500, "growth": 0, "start": 10, "end": null, "needs_round": "yes", "status": "assumed", "source": "Example: two fairs a year" },
+    { "name": "Security audit", "category": "professional", "amount": 9000, "growth": 0, "start": 12, "end": 12, "needs_round": "yes", "status": "assumed", "source": "Example: one offer received" },
+    { "name": "Travel and insurance", "category": "other", "amount": 600, "growth": 4, "start": 1, "end": null, "needs_round": "no", "status": "assumed", "source": "Example" },
+    { "name": "Computers after the round", "category": "equipment", "amount": 7200, "growth": 0, "start": 9, "end": 9, "needs_round": "yes", "status": "assumed", "source": "Example: price list" }
+  ],
+  "grants": [
+    { "name": "Regional research grant", "total": 90000, "rate": 60, "start": 3, "end": 20, "advance": 20, "retained": 10, "interval": 6, "delay": 3, "final_delay": 5, "signed": "yes", "status": "assumed", "source": "Example: agreement signed; months of delay are a guess" }
+  ],
+  "funding": [
+    { "name": "Seed round", "kind": "equity", "amount": 900000, "month": 8, "fee": 2.5, "signed": "no", "status": "assumed", "source": "Example: no term sheet yet" },
+    { "name": "Angel, convertible loan", "kind": "convertible", "amount": 60000, "month": 0, "interest": 5, "converts": 8, "matures": 20, "signed": "yes", "status": "known", "source": "Example: agreement" },
+    { "name": "Public development bank loan", "kind": "loan", "amount": 100000, "month": 12, "fee": 1, "interest": 6, "grace": 12, "term": 48, "signed": "no", "status": "unknown", "source": "Example: not applied for; ask whether a personal guarantee is required" }
+  ]
+}

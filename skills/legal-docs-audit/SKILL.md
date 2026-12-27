@@ -121,11 +121,11 @@ To hand a document over, export it. The script reads Markdown, needs no installa
 
 ```bash
 python3 scripts/document.py check startup/legal/audit/audit-<date>.md                                  # text in [square brackets] is still missing
-python3 scripts/document.py render startup/legal/audit/audit-<date>.md --out startup/legal/audit/audit-<date> --pdf --docx
+python3 scripts/document.py render startup/legal/audit/audit-<date>.md --out startup/legal/audit/audit-<date> --pdf
 python3 scripts/document.py compare startup/legal/audit/audit-<date>.md returned.docx --out startup/legal/audit/changes.md
 ```
 
-Send the lawyer the audit and `lawyer-brief.md` as Word files. In a repeat audit, compare the saved text of each public document with today's (`compare old.md new.md`): it shows what changed on the site since the last check, also when the date line did not change. The export stays marked as a draft. `--final` works only when nothing is missing and `--reviewed-by` and `--reviewed-on` carry the name and date the founder gave you; never fill them in yourself. After `compare`, go through every difference: accept, refuse or answer. It also lists changes made in Word without tracking.
+Send the lawyer the audit and `lawyer-brief.md`, in the format they ask for. In a repeat audit, compare the saved text of each public document with today's (`compare old.md new.md`): it shows what changed on the site since the last check, also when the date line did not change. The export stays marked as a draft. `--final` works only when nothing is missing and `--reviewed-by` and `--reviewed-on` carry the name and date the founder gave you; never fill them in yourself. After `compare`, go through every difference: accept, refuse or answer. It also lists changes made in Word without tracking.
 
 ## Output
 

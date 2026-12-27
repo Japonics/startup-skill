@@ -52,6 +52,32 @@ How to read this page: a source under "Opened for this skill" was opened by the 
 - [Database protection act of 27 July 2001](https://api.sejm.gov.pl/eli/acts/DU/2001/1402/text/U/D20011402Lj.pdf) — Art. 2 and 6: the producer's right (opened 2026-12-25)
 - [Act on combating unfair competition](https://api.sejm.gov.pl/eli/acts/DU/1993/211/text/U/D19930211Lj.pdf) — Art. 11: trade secret (opened 2026-12-25)
 
+### Trademark papers: provisions read
+- [Regulation (EU) 2017/1001 on the EU trade mark](http://publications.europa.eu/resource/celex/32017R1001) — Arts 7, 8, 18, 19, 20, 25, 27, 31 to 35, 47, 58, 61, 146: grounds, use, transfer, licence, register, application, priority, languages. (opened 2026-12-27)
+- [Poland: Prawo własności przemysłowej, consolidated text](https://api.sejm.gov.pl/eli/acts/DU/2001/508/text/U/D20010508Lj.pdf) — Arts 11, 12, 22, 67, 76, 78, 79, 124, 153, 162, 163, 169: form and effect of transfers and licences, non-use, employee inventions. (opened 2026-12-27)
+- [Poland: Kodeks cywilny, consolidated text](https://api.sejm.gov.pl/eli/acts/DU/1964/93/text/U/D19640093Lj.pdf) — Arts 72[1], 365[1], 389, 390: confidential negotiations, ending a permanent obligation, preliminary contract. (opened 2026-12-27)
+- [Directive (EU) 2016/943 on trade secrets](http://publications.europa.eu/resource/celex/32016L0943) — Art. 1(3), 2(1), 3(1), 5: definition, experience and skills, reverse engineering, whistleblowing. (opened 2026-12-27)
+- [Germany: MarkenG section 27](https://www.gesetze-im-internet.de/markeng/__27.html) — Transfer of a mark; no form named. (opened 2026-12-27)
+- [Germany: MarkenG section 30](https://www.gesetze-im-internet.de/markeng/__30.html) — Licences; earlier licences survive a transfer; register entry. (opened 2026-12-27)
+- [Benelux Convention on Intellectual Property (WIPO Lex)](https://www.wipo.int/wipolex/en/text/578525) — Version in force since 1 March 2019. Arts 2.31 to 2.33: written transfer for the whole Benelux, licence, recordal. (opened 2026-12-27)
+- [UK: Trade Marks Act 1994, section 24](https://www.legislation.gov.uk/ukpga/1994/26/section/24) — Assignment in writing signed by or for the assignor. (opened 2026-12-27)
+- [UK: Trade Marks Act 1994, section 28](https://www.legislation.gov.uk/ukpga/1994/26/section/28) — Licence in writing signed by or for the grantor. (opened 2026-12-27)
+- [UK: Trade Marks Act 1994, section 25](https://www.legislation.gov.uk/ukpga/1994/26/section/25) — Registration of transactions and what late registration costs. (opened 2026-12-27)
+- [UK: Trade Marks Act 1994, section 21](https://www.legislation.gov.uk/ukpga/1994/26/section/21) — Unjustified threats. (opened 2026-12-27)
+- [Estonia: Trade Marks Act, older English version](https://www.riigiteataja.ee/public-api/api/v1/en/akt/528032019001/blob-html) — Version of 2019 to 2023 only: transfer effective from the register entry. The current text was not confirmed. (opened 2026-12-27)
+- [Madrid Protocol (WIPO Lex)](https://www.wipo.int/wipolex/en/text/283484) — Arts 2, 6 and 9: entitlement, five years of dependence, change of owner. (opened 2026-12-27)
+- [WIPO: Madrid System](https://www.wipo.int/en/web/madrid-system) — How the system works. (opened 2026-12-27)
+- [WIPO: Nice Classification](https://www.wipo.int/en/web/classification-nice) — The classes and the current edition. (opened 2026-12-27)
+
+### Designs: provisions read
+- [Regulation (EU) 2026/715 on EU designs (codification)](http://publications.europa.eu/resource/celex/32026R0715) — Arts 4, 8, 12, 13, 14, 31: product, twelve months before filing, terms, employees, written transfer. Replaces Regulation 6/2002 from 1 July 2026. (opened 2026-12-27)
+- [Regulation (EU) 2024/2822 amending the design rules](http://publications.europa.eu/resource/celex/32024R2822) — The reform in two steps, from 1 May 2025 and 1 July 2026. (opened 2026-12-27)
+
+### SME Fund: state of the scheme
+- [DPMA: press release of 2 February 2026 on the SME Fund](https://www.dpma.de/en/newsroom/press/press-releases/02-february-2026) — Order of steps: voucher first, filing second. (opened 2026-12-27)
+- [DPMA: SME Fund](https://www.dpma.de/en/service/information-for/information-pages-for-sme/sme-fund) — Who can apply and what for; no amounts taken. (opened 2026-12-27)
+- [European IP Helpdesk: applications open for the 2026 SME Fund](https://intellectual-property-helpdesk.ec.europa.eu/news-events/news/applications-are-open-2026-sme-fund-2026-02-10_en) — The 2026 call. (opened 2026-12-27)
+
 ## From the Startup Cookbook
 
 ### [Does the company own the code](https://japonics.io/startups/cookbook/who-owns-the-code)

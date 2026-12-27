@@ -111,11 +111,11 @@ To hand a document over, export it. The script reads Markdown, needs no installa
 
 ```bash
 python3 scripts/document.py check startup/legal/terms-business.<lang>.md                                  # text in [square brackets] is still missing
-python3 scripts/document.py render startup/legal/terms-business.<lang>.md --out startup/legal/terms-business.<lang> --pdf --docx --lang <lang>
+python3 scripts/document.py render startup/legal/terms-business.<lang>.md --out startup/legal/terms-business.<lang> --pdf --lang <lang>
 python3 scripts/document.py compare startup/legal/terms-business.<lang>.md returned.docx --out startup/legal/changes.md
 ```
 
-Before the final export delete the notes for the drafter, the lawyer list and the intro of a worked example: the script prints everything in the file. Send the lawyer the Word file and publish the terms as a web page; the PDF is the copy that goes with the confirmation email and into the version archive. `--lang` takes en, pl, de, fr, nl or et. The export stays marked as a draft. `--final` works only when nothing is missing and `--reviewed-by` and `--reviewed-on` carry the name and date the founder gave you; never fill them in yourself. After `compare`, go through every difference: accept, refuse or answer. It also lists changes made in Word without tracking.
+Before the final export delete the notes for the drafter, the lawyer list and the intro of a worked example: the script prints everything in the file. Send the lawyer the text in the format they ask for and publish the terms as a web page; the PDF is the copy that goes with the confirmation email and into the version archive. `--lang` takes en, pl, de, fr, nl or et. The export stays marked as a draft. `--final` works only when nothing is missing and `--reviewed-by` and `--reviewed-on` carry the name and date the founder gave you; never fill them in yourself. After `compare`, go through every difference: accept, refuse or answer. It also lists changes made in Word without tracking.
 
 ## Output
 

@@ -143,7 +143,7 @@ To hand a document over, export it. The script reads Markdown, needs no installa
 
 ```bash
 python3 scripts/document.py check startup/exit/closing-plan.md                                  # text in [square brackets] is still missing
-python3 scripts/document.py render startup/exit/closing-plan.md --out startup/exit/closing-plan --pdf --docx
+python3 scripts/document.py render startup/exit/closing-plan.md --out startup/exit/closing-plan --pdf
 python3 scripts/document.py compare startup/exit/closing-plan.md returned.docx --out startup/exit/changes.md
 ```
 

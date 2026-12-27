@@ -1,0 +1,181 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="review" content="both">
+<title>Share option plan</title>
+</head>
+<body>
+<h1>{{plan_name|name of the plan, for example Team Option Plan 2027}}</h1>
+<p class="meta">Rules of the share option plan of {{company.name|full company name}}, {{company.register|register and number}}, {{company.address|registered address}}. Version {{plan_version|number or date of this text}}, approved by the shareholders on {{approved_on|date of the shareholders' resolution}}.</p>
+<aside class="note">Real options lead to real shares. Use this plan only if the legal form can issue them without a drama and a tax rule makes it worthwhile: references/choose-the-instrument.md. A German GmbH, a Dutch BV and a Polish sp. z o.o. need a notary each time a person becomes a shareholder, so many of them use the virtual plan instead. Form of these rules: ordinary writing. Form of the decision behind them: references/form-by-country.md. For a Polish PSA use option-plan.pl.html.</aside>
+
+<section class="clause" id="purpose">
+<h2>What this plan does</h2>
+<p>The plan lets people who build {{company.short|short name of the company}} (the <strong>Company</strong>) buy its shares later, at a price fixed on the day of the grant. If the shares become worth more than that price, the person gains. If they do not, the option is worth nothing.</p>
+<p>In this plan:</p>
+<ol>
+<li><strong>Option</strong> is the right, not the duty, to acquire one Share at the Exercise Price;</li>
+<li><strong>Share</strong> is one of the {{share_name|class of shares, for example ordinary shares}} of the Company;</li>
+<li><strong>Participant</strong> is a person who has accepted a Grant Letter;</li>
+<li><strong>Grant Letter</strong> is the agreement between the Company and one Participant that names the number of Options and the Exercise Price;</li>
+<li><strong>Board</strong> is the management body of the Company or, where the law or the articles say so, another body that acts in its place;</li>
+<li><strong>Work</strong> is the employment, board mandate or other service of the Participant for the Company or a company in its group;</li>
+<li><strong>Exit</strong> is the event described in clause <a data-ref="exit"></a>.</li>
+</ol>
+</section>
+
+<section class="clause" id="pool">
+<h2>The pool</h2>
+<p id="pool-size">At most {{pool_units|number of shares}} Shares may be acquired under this plan. On the day of approval that is {{pool_percent|for example 10%}} of {{fully_diluted|number}} fully diluted shares, counted as all issued shares, all granted options, this pool and all promises that can become shares.</p>
+<p data-if="returned_units" data-label="lapsed options go back into the pool">Options that lapse without being exercised return to the pool.</p>
+<p data-if="!returned_units">Options that lapse do not return to the pool.</p>
+<p data-if="share_source=new" data-label="where the shares come from: new or existing">The Company issues new Shares when Options are exercised. It keeps in force the shareholders' decisions that this requires.</p>
+<p data-if="share_source=existing">The Shares come from {{share_holder|who holds the shares for the plan, for example a founder or a foundation}}, who has undertaken to deliver them in the form the law requires.</p>
+<p>Nobody may grant an Option above the pool. An increase needs a new resolution of the shareholders.</p>
+<aside class="note">Investors ask for a pool before they come in, and then only the present holders pay for it: see the skill cap-table-and-terms. Size the pool from a hiring plan. If shares come from a founder, that promise can need a notarial deed itself (Germany: GmbHG § 15(4)), and tax may treat it as pay from a third party. "Existing" with a holding foundation is the Dutch STAK route: a project of its own for a notary and a tax adviser.</aside>
+</section>
+
+<section class="clause" id="people">
+<h2>Who may take part</h2>
+<p>The Board chooses Participants among the employees and board members of the Company and its group<span data-if="contractors" data-label="contractors may take part">, and among people who work for them regularly under another contract</span>.</p>
+<p>The Board decides by the person's role, its importance for the plans of the Company and the length of the commitment, and writes the reason down. It does not discriminate, and it does not treat part-time or fixed-term workers worse without an objective reason.</p>
+<p>Taking part is voluntary. A grant once does not give a right to another grant.</p>
+<aside class="note">Write the criteria down now. Options are pay in the view of courts, so equal pay rules reach them. Contractors: most tax reliefs leave them out, and in the EU the prospectus exception for staff names directors and employees only.</aside>
+</section>
+
+<section class="clause" id="grant">
+<h2>The grant</h2>
+<p>An Option exists only when the Board has approved the grant by a dated resolution and both sides have signed the Grant Letter. A promise in a message, an offer of employment or a conversation is not a grant.</p>
+<p>The Grant Letter states the date of the grant, the number of Options, the share of the fully diluted total on that day, the Exercise Price, the start of vesting and any departure from this plan. The Participant receives this plan and the plain explanation at least {{reading_days|for example 7}} days before signing.</p>
+<p>If the Grant Letter and this plan differ, the Grant Letter applies only where it says that it departs from the plan.</p>
+<p>The Participant pays nothing for the Option itself.</p>
+</section>
+
+<section class="clause" id="price">
+<h2>Exercise Price</h2>
+<p>The Board sets the <strong>Exercise Price</strong> in the Grant Letter. It records how it found the market value of a Share on that day. The record is not older than {{valuation_months|for example 6}} months, and is made again after a new round, an offer to buy the Company or another event that changes the value.</p>
+<p>The Exercise Price is never lower than the amount for which the law allows a Share to be issued.</p>
+<aside class="note">The price decides both the gain and the tax. EMI: a price below market value is taxed. BSPCE: if the company raised capital in the six months before, the price may not be below that round, less a justified discount (CGI art. 163 bis G). The Dutch rule gives no reduced base for a discount given at grant (Wet LB 1964 art. 10b(5)). The other side of a sale will ask for the valuation file.</aside>
+</section>
+
+<section class="clause" id="vesting">
+<h2>Vesting</h2>
+<p>Options are earned over time. They vest over {{vesting_months|for example 48}} months from the start date in the Grant Letter, in equal parts at the end of each {{vesting_step|month or quarter}}, as long as the Work continues.</p>
+<p>Nothing vests in the first {{cliff_months|for example 12}} months. At the end of that time the part for all those months vests at once.</p>
+<p>Fractions are rounded down. The last part contains the rest.</p>
+<aside class="note">Four years with a one-year cliff is a rule of thumb, not a law. If the person has worked for you for a year already, let vesting start then. A cliff that ends in the month after somebody is dismissed looks bad in court and in the team.</aside>
+</section>
+
+<section class="clause" id="absence">
+<h2>Absence</h2>
+<p>Vesting continues during holiday, illness, maternity, paternity, parental and carers' leave and any other absence the law protects.</p>
+<p data-if="pause_unpaid" data-label="vesting pauses during agreed unpaid leave">If the parties agree on unpaid leave that the law does not require, and it lasts longer than {{pause_after_days|for example 60}} days, vesting stops from the next day until the return and the schedule moves by that time.</p>
+<aside class="note">A pause during parental leave saves little and invites a discrimination claim. It was also one of the reasons why the German Federal Labour Court saw virtual options as pay for work (10 AZR 67/24, paragraph 39).</aside>
+</section>
+
+<section class="clause" id="exercise">
+<h2>Exercise</h2>
+<p data-if="exercise_when=any" data-label="when vested options can be exercised: any time or only at an exit">A Participant may exercise vested Options at any time until they end, except in a period of at most {{closed_days|for example 30}} days for which the Board closes exercise because of a round or a sale.</p>
+<p data-if="exercise_when=exit">A Participant may exercise vested Options only in connection with an Exit. The Company informs each Participant in time to decide.</p>
+<p data-if="minimum_wait" data-label="no exercise before a minimum time from the grant">Options are not exercised earlier than {{minimum_wait_months|for example 36}} months after the grant, unless there is an Exit, the Participant dies or loses the ability to work. The Company first tells the Participant what an earlier exercise means for tax.</p>
+<p>To exercise, the Participant sends the Company the signed exercise notice and pays the Exercise Price. The Participant also does what the law requires to become a shareholder, in particular a visit to a notary. The Company bears the cost of its own registrations and of a notary the law requires.</p>
+<p>The Company delivers the Shares within {{delivery_days|for example 30}} days after these steps are complete.</p>
+<p>All Options end {{option_life|for example 10 years}} after the grant. The Company reminds each Participant with vested Options at least {{reminder_days|for example 60}} days before.</p>
+<aside class="note">"Only at an exit" keeps the shareholder list short and avoids tax before there is money, but the person has nothing to hold until then. Estonia: the three years count from the grant to the acquisition (Income Tax Act § 48(5³)), so choose the minimum wait with 36. Do not write more than 10 years without asking: EMI now allows 15 for most companies (ITEPA 2003 Sch. 5 para. 36), other reliefs have their own end.</aside>
+</section>
+
+<section class="clause" id="leaving">
+<h2>When the Work ends</h2>
+<p>Options that have not vested by the last day of the Work lapse on that day.</p>
+<p id="keep-vested" data-if="leaver_rule=keep" data-label="vested options after leaving: kept until they end, or for a period">The Participant keeps vested Options until they end under clause <a data-ref="exercise"></a>, whoever ended the Work and for whatever reason.</p>
+<p data-if="leaver_rule=period">The Participant keeps vested Options for {{leaver_period|a period not shorter than the vesting time, for example 48 months}} after the last day of the Work, whoever ended it and for whatever reason. After that they lapse. If exercise is possible only at an Exit, an Exit agreed within that period is enough.</p>
+<p data-if="breach_rule" data-label="vested options are lost for a proven serious breach">Vested Options lapse if the Company ends the Work because the Participant intentionally committed a crime against the Company, or intentionally and seriously harmed it, and this is admitted or established by a court. Until then the Company may refuse exercise but the Options stay in the register. Resignation, poor results, illness and dismissal for business reasons are never such a case.</p>
+<p>If the Participant dies, the heirs may exercise vested Options for {{heir_months|for example 12; 6 for BSPCE; never above 12 for EMI}} months after the death, even without an Exit, but not after the end of the Options.</p>
+<aside class="note">This is the clause people fight about. Many plans take vested options from everybody who resigns. In Germany such a term in standard conditions is void, and so is one under which vested options melt away twice as fast as they were earned (Federal Labour Court, 19 March 2025, 10 AZR 67/24). The court found it proportionate to keep the chance at least as long as it took to earn it. The court did not decide on a narrow serious breach clause, so even this one needs the lawyer. A short window after leaving, common in the United States, forces people to pay for shares they cannot sell. EMI: the relief can shrink if exercise comes later than 90 days after a disqualifying event such as leaving (ITEPA 2003 s. 532), so tell the person the date. BSPCE: heirs have six months from the death. EMI: at most one year (Sch. 5 para. 38).</aside>
+</section>
+
+<section class="clause" id="exit">
+<h2>Sale of the Company</h2>
+<p>An <strong>Exit</strong> is:</p>
+<ol>
+<li>the sale of more than {{exit_percent|for example 50%}} of the shares to one buyer or to buyers acting together;</li>
+<li>the sale of all or nearly all of the business or its main assets, followed by a payment to the shareholders;</li>
+<li>the first admission of the Shares to trading on a stock exchange.</li>
+</ol>
+<p>A financing round in which the Company issues new shares, and a reorganisation after which the same people hold the group, are not an Exit.</p>
+<p>The Company informs Participants at least {{exit_notice_days|for example 14}} days before the last day for exercise. It says what each Share is expected to bring after debts and preferences. A Participant may exercise on condition that the Exit takes place and may pay the Exercise Price out of the proceeds.</p>
+<p data-if="acceleration=none" data-label="unvested options at an exit: none, double trigger or full acceleration">An Exit does not make unvested Options vest. The Company makes sure that the buyer continues them, replaces them with rights of equal value or pays for them on the original dates.</p>
+<p data-if="acceleration=double">Unvested Options continue after an Exit or are replaced with rights of equal value. If the buyer or the Company ends the Work without a reason that lies in the Participant's conduct within {{double_months|for example 12}} months after the Exit, they vest on that day.</p>
+<p data-if="acceleration=full">All unvested Options vest immediately before an Exit.</p>
+<p>Vested Options that are not exercised at an Exit in which all shares are sold lapse on completion, if the Company gave the information in time.</p>
+<aside class="note">Buyers dislike full acceleration, because they pay for a team that is free to go the next day. They reduce the price or ask for new contracts. The usual middle is the double trigger for a few people. Replacement can break a tax relief, so ask before the sale.</aside>
+</section>
+
+<section class="clause" id="changes-in-shares">
+<h2>If the shares change</h2>
+<p>If Shares are split or combined, issued free of charge out of the Company's own funds, or exchanged in a merger, division or change of legal form, the Board adjusts the number of Options and the Exercise Price so that the Participant is neither better nor worse off, and informs the Participant.</p>
+<p>A new round at market value is not a reason to adjust. It dilutes Participants like the other holders of Shares.</p>
+</section>
+
+<section class="clause" id="no-shareholder">
+<h2>Options are not shares</h2>
+<p>Until the Shares are delivered the Participant has no vote, no dividend and no other right of a shareholder. The Shares carry less than shares with a preference: at a sale investors may be paid first, and the Participant may receive nothing.</p>
+</section>
+
+<section class="clause" id="after-exercise">
+<h2>After exercise</h2>
+<p data-if="shareholders_agreement" data-label="the participant joins the shareholders' agreement">Before receiving Shares, the Participant joins the part of the shareholders' agreement that applies to small holders. The Participant may read that part before accepting the grant.</p>
+<p data-if="drag_along" data-label="participants must sell together with the majority">If holders of more than {{drag_percent|for example 60%}} of the shares sell all their shares to an independent buyer, the Participant sells on the same terms per Share, subject to preferences in the articles. The Participant gives no warranties except about owning the Shares and is liable at most up to the price received.</p>
+<p data-if="repurchase" data-label="the company or shareholders may buy the shares back after leaving">For {{repurchase_months|for example 6}} months after the Work ends, the Company, where the law allows it, or a person it names may buy the Shares at their market value on that day. If the parties do not agree on the value, an independent expert both accept decides, and the Company pays the expert.</p>
+<p>The Participant does not transfer Shares to anybody without offering them first to the other shareholders, unless the articles say otherwise. A transfer to heirs is free.</p>
+<aside class="note">Put the same rules into the articles if they must bind everybody. Buying back a paid share below its value after an ordinary resignation is open to attack in most countries. A company may buy its own shares only within limits: check them for the legal form.</aside>
+</section>
+
+<section class="clause" id="transfer">
+<h2>No transfer</h2>
+<p>Options are personal. The Participant may not sell, pledge or otherwise pass them on. They pass to heirs as far as clause <a data-ref="leaving"></a> says.</p>
+</section>
+
+<section class="clause" id="tax">
+<h2>Tax and contributions</h2>
+<p>Each side pays the taxes and contributions that the law puts on it. The Company withholds from pay or proceeds only what the law obliges it to withhold for the Participant.</p>
+<p>If the Company must withhold tax at a time when the Participant receives no money, it tells the Participant the amount before exercise. The Participant provides that amount before the Shares are delivered, or the parties agree on another way that the law allows.</p>
+<p>The Company does not promise a tax result. It tells Participants which relief it uses, what would end it and when tax is expected, and it makes the reports on time that the relief requires of it.</p>
+<p data-if="scheme=emi" data-label="tax scheme the plan relies on: none, emi, bspce, nl_startup, ee_option or pl_incentive">Options named in the Grant Letter as EMI options are granted under the provisions of Schedule 5 to the Income Tax (Earnings and Pensions) Act 2003. These rules are read so that they meet that Schedule.</p>
+<p data-if="scheme=bspce">Options are <em>bons de souscription de parts de créateur d'entreprise</em> under Article 163 bis G of the French Tax Code. These rules are read so that they meet that article, and the Company grants no such warrant on a day on which it does not meet its conditions.</p>
+<p data-if="scheme=nl_startup">The Options are meant to be share option rights under Article 10b of the Dutch Wages Tax Act 1964. Shares acquired by exercise may not be transferred earlier than two years after the grant of the Option, except in an earlier sale or flotation of the Company's business. For each transfer the Participant obtains the written approval of the Company through an agreement signed by the Participant, the Company and the buyer.</p>
+<p data-if="scheme=ee_option">The Options are meant to meet subsection 5³ of § 48 of the Estonian Income Tax Act. The parties sign the Grant Letter digitally or before a notary. If they do not, the Company sends it to the Tax and Customs Board within five working days. The Participant tells the Company if the Participant transfers an Option.</p>
+<aside class="note">A scheme is a decision for the tax adviser, with a written check of the conditions on the day of each grant: references/tax-by-country.md. The Dutch rule needs two decisions of authorities before it works, and both conditions above must be agreed in writing. A clause that makes the employee bear the employer's own contributions is void in some countries: this plan has none. In the UK such an agreement is possible: ask.</aside>
+</section>
+
+<section class="clause" id="employment">
+<h2>Relation to the contract of work</h2>
+<p>This plan does not give a right to keep the job and does not limit the right of either side to end it under the law. Rights under this plan are not reduced as a penalty for ending it.</p>
+<p>Options do not replace the minimum wage or other pay the law guarantees. They do not count when other benefits are calculated, unless the law says that they do.</p>
+<p>If the employer is another company of the group, that company is not bound by this plan unless it has agreed.</p>
+</section>
+
+<section class="clause" id="information">
+<h2>Information and personal data</h2>
+<p>Once a year, and before each decision a Participant must take, the Company tells the Participant: the number of vested and unvested Options, the total number of fully diluted shares, the latest value used under this plan and the amount of investor preferences that rank first. The Participant keeps this confidential, but may show it to advisers and close family.</p>
+<p>The Company keeps a register of all grants. It uses personal data of Participants to run this plan, to keep the shareholder list and to meet tax and company law duties, and shares it only with advisers, authorities, a notary and, in a sale or a round, with the other side as far as needed. Details are in the privacy notice for staff.</p>
+<aside class="note">Lawful bases are the contract and legal duties (GDPR Art. 6(1)(b) and (c)), and legitimate interests for due diligence, with codes instead of names as long as possible. Do not ask for consent. A shareholder list may be public: tell people before they exercise.</aside>
+</section>
+
+<section class="clause" id="administration">
+<h2>Decisions and changes</h2>
+<p>The Board runs this plan. A person does not vote on their own grant. Grants to members of the Board are decided by the shareholders or the body that the law names.</p>
+<p>The Company may change this plan for future grants. A change that makes granted Options worse needs the consent of each Participant concerned, except a change that the law requires.</p>
+<p>No Options are granted later than {{grant_period|for example 5 years}} after approval. Options granted before stay in force.</p>
+<p>If a rule of this plan is invalid, the law applies in its place and the other rules stay in force.</p>
+</section>
+
+<section class="clause" id="law">
+<h2>Law, disputes and form</h2>
+<p>{{governing_law|for example Estonian}} law applies to this plan. It does not take away the protection of the mandatory law of the country where the Participant usually works. The courts that the law names decide disputes.</p>
+<p>Notices are sent to {{company.email|email of the company for the plan}} and to the private email address the Participant has given. If a translation differs from this text, the {{language|for example English}} text applies, unless the law requires otherwise.</p>
+<aside class="note">Do not choose a court. For employees the EU rules on jurisdiction and applicable law (Regulations (EU) No 1215/2012, Art. 20 to 23, and (EC) No 593/2008, Art. 8) leave little room. In France and Poland employment documents need the national language in many cases: ask before you grant in English only.</aside>
+</section>
+</body>
+</html>

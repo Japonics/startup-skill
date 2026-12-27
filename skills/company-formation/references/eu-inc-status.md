@@ -17,7 +17,7 @@ Check here, in this order:
 | procedure completed, act published in the Official Journal | the law exists | read the application date; until then it cannot be formed |
 | applies | national registers must offer it | compare it with the national form in this founder's country, with a lawyer: the first registrations will have rough edges |
 
-Historical status, December 2026, not current: proposal by the Commission in March 2026, COM(2026)0321; Council position in autumn 2026; the Parliament's page showed "awaiting committee decision" at first reading on 2026-12-25. No institution had given a date for the first registrations.
+Historical status, December 2026, not current: proposal by the Commission in March 2026, COM(2026)0321; Council position in autumn 2026; the Parliament's page showed "awaiting committee decision" at first reading on 2026-12-27. No institution had given a date for the first registrations.
 
 ## What the proposal contains
 

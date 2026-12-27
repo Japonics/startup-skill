@@ -1,0 +1,59 @@
+<!doctype html>
+<html lang="pl">
+<head>
+<meta charset="utf-8">
+<meta name="review" content="lawyer">
+<title>Karta beneficjentów rzeczywistych</title>
+</head>
+<body>
+<h1>Karta beneficjentów rzeczywistych</h1>
+<p class="meta">{{company.name|firma spółki}}, {{company.register|numer KRS}} · {{as_of|data}} · sporządził(a): {{prepared_by|imię i nazwisko}}</p>
+<aside class="note"><strong>Forma.</strong> Dokument wewnętrzny. Zgłoszenie składa się bezpłatnie w CRBR, w postaci elektronicznej, z podpisem kwalifikowanym lub zaufanym. Składa je osoba uprawniona do reprezentacji, pod rygorem odpowiedzialności karnej za fałszywe oświadczenie (art. 61 ustawy AML). Przy reprezentacji łącznej podpisują wszystkie wymagane osoby.</aside>
+<section class="clause" id="structure">
+<h2>Struktura własności</h2>
+<table>
+<thead><tr><th>Wspólnik</th><th>Udział w kapitale</th><th>Głosy</th><th>Kto stoi za wspólnikiem</th></tr></thead>
+<tbody>
+<tr data-each="holders"><td>{{.name|nazwa}}</td><td>{{.capital|procent}}</td><td>{{.votes|procent}}</td><td>{{.behind|osoby i procenty albo „osoba fizyczna”}}</td></tr>
+</tbody>
+</table>
+</section>
+
+<p data-if="chart" data-label="między spółką a człowiekiem stoi inny podmiot">Schemat struktury stanowi załącznik: {{chart_file|plik}}.</p>
+<section class="clause" id="owners">
+<h2>Beneficjenci rzeczywiści</h2>
+<p data-if="found=owners" data-label="są beneficjenci czy brak">Beneficjentami rzeczywistymi są:</p>
+<table data-if="found=owners">
+<thead><tr><th>Imię i nazwisko</th><th>Data urodzenia</th><th>Obywatelstwo</th><th>Państwo zamieszkania</th><th>Podstawa</th><th>Od dnia</th></tr></thead>
+<tbody>
+<tr data-each="owners"><td>{{.name|imię i nazwisko}}</td><td>{{.born|data; PESEL tylko w formularzu CRBR}}</td><td>{{.citizenship|państwo}}</td><td>{{.residence|państwo}}</td><td>{{.why|udziały, głosy, kontrola, z procentem}}</td><td>{{.since|data}}</td></tr>
+</tbody>
+</table>
+</section>
+
+<p data-if="found=managers">Nie ustalono osoby fizycznej, która posiada lub kontroluje spółkę w wymaganym stopniu. Spółka zgłasza osoby zajmujące wyższe stanowisko kierownicze: {{managers|imiona, nazwiska i funkcje}}. Podjęte czynności: {{steps|co sprawdzono i dlaczego nikt nie spełnia warunków}}.</p>
+<aside class="note">Dziś próg wynosi więcej niż 25% udziałów lub głosów (art. 2 ust. 2 pkt 1 ustawy AML). Od 10 lipca 2027 r. rozporządzenie (UE) 2024/1624 przyjmuje 25% lub więcej (art. 52). Uwzględnij uprzywilejowanie głosów, porozumienia wspólników i prawo powoływania zarządu.</aside>
+<section class="clause" id="confirm">
+<h2>Oświadczenie beneficjentów</h2>
+<p>Każda z wymienionych osób potwierdza prawdziwość danych i zobowiązuje się zawiadomić spółkę o zmianie w terminie {{tell_days|liczba}} dni.</p>
+<aside class="note">Beneficjent ma ustawowy obowiązek przekazać spółce potrzebne dane (art. 60a ustawy AML). Kary pieniężne grożą i spółce, i beneficjentowi (art. 153).</aside>
+</section>
+
+<section class="clause" id="filings">
+<h2>Zgłoszenia i przeglądy</h2>
+<table>
+<thead><tr><th>Data</th><th>Czynność</th><th>Kto</th><th>Potwierdzenie</th></tr></thead>
+<tbody>
+<tr data-each="filings"><td>{{.date|data}}</td><td>{{.what|pierwsze zgłoszenie, zmiana, przegląd roczny}}</td><td>{{.by|imię i nazwisko}}</td><td>{{.proof|numer lub plik}}</td></tr>
+</tbody>
+</table>
+</section>
+
+<aside class="note">Termin: 14 dni od wpisu spółki do KRS i 14 dni od zmiany, bez sobót i dni ustawowo wolnych od pracy (art. 60 ust. 1, 1a i 2 ustawy AML). Od 10 lipca 2027 r. zmiany zgłasza się w ciągu 28 dni i co najmniej raz w roku weryfikuje dane (art. 63 rozporządzenia): sprawdź, jak ustawa pogodzi oba terminy.</aside>
+<table class="signatures">
+<tbody>
+<tr data-each="confirmations"><td>{{.name|beneficjent}}</td><td><span class="blank"></span></td></tr>
+</tbody>
+</table>
+</body>
+</html>

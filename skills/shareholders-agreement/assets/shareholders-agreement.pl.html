@@ -1,0 +1,465 @@
+<!doctype html>
+<html lang="pl">
+<head>
+<meta charset="utf-8">
+<meta name="review" content="both">
+<title>Umowa wspólników</title>
+</head>
+<body>
+<h1 data-if="legal_form=spzoo" data-label="forma spółki: spzoo albo psa">Umowa wspólników</h1>
+<h1 data-if="legal_form=psa">Umowa akcjonariuszy</h1>
+<p class="meta">{{company.name|pełna firma z KRS}}. Wersja {{agreement_version|wersja albo data tekstu}}. Data zawarcia: {{agreement_date|data ostatniego podpisu}}.</p>
+<aside class="note" data-if="legal_form=spzoo">Forma. Zbycie udziału w sp. z o.o. wymaga formy pisemnej z podpisami notarialnie poświadczonymi (KSH art. 180 § 1). Podpiszcie w tej formie całą umowę oraz oferty i pełnomocnictwa z załączników. Tylko wtedy sąd może nakazać sprzedaż udziałów komuś, kto odmawia (KC art. 390 § 2). Przy zwykłej formie pisemnej zostaje na ogół samo odszkodowanie. Nowe udziały obejmuje się w formie aktu notarialnego (KSH art. 258 § 2 i art. 259), a uchwałę o zmianie umowy spółki protokołuje notariusz (art. 255 § 3). Ta umowa żadnej z tych czynności nie zastępuje.</aside>
+<aside class="note" data-if="legal_form=psa">Forma. Do zbycia akcji i do umowy ich objęcia wystarcza forma dokumentowa (KSH art. 300[36] § 4 i art. 300[105] § 3), ale akcje przechodzą na nabywcę dopiero z chwilą wpisu do rejestru akcjonariuszy (art. 300[37] § 1). Od 18 lutego 2027 r. zgoda na wpis, który wykreśla albo zmienia czyjeś uprawnienia, wymaga podpisu notarialnie poświadczonego, kwalifikowanego, zaufanego lub osobistego albo złożenia przed osobą upoważnioną przez prowadzącego rejestr (art. 300[34] § 3 w brzmieniu z Dz.U. 2026 poz. 176). Zapytaj podmiot prowadzący rejestr, jakich dokumentów zażąda przy wykonaniu opcji i przymusowej sprzedaży, i dopasuj do tego formę ofert oraz pełnomocnictw.</aside>
+<aside class="note">Kto podpisuje za spółkę. Umowę między spółką a członkiem zarządu, także gdy jest on wspólnikiem, podpisuje za spółkę rada nadzorcza albo pełnomocnik powołany uchwałą wspólników (KSH art. 210 § 1, w PSA art. 300[67] § 1). Podpis prezesa za obie strony to częsty błąd. Powołajcie pełnomocnika uchwałą przed podpisaniem.</aside>
+<aside class="note" data-if="country!=pl" data-label="kod kraju spółki, w tym wzorze: pl">Ten wzór jest napisany dla spółki polskiej. Dla spółki z innego kraju użyj wersji angielskiej.</aside>
+
+<h2>Strony</h2>
+<table>
+<thead><tr><th>Założyciel</th><th>PESEL lub numer w rejestrze</th><th>Adres</th><th>E-mail do zawiadomień</th></tr></thead>
+<tbody>
+<tr data-each="founders"><td><strong>{{.name|imię i nazwisko}}</strong></td><td>{{.id|PESEL albo KRS spółki holdingowej}}</td><td>{{.address|adres}}</td><td>{{.email|e-mail}}</td></tr>
+</tbody>
+</table>
+<table data-if="has_investor" data-label="czy w spółce jest inwestor z zewnątrz">
+<thead><tr><th>Inwestor</th><th>Rejestr i numer</th><th>Adres</th><th>E-mail do zawiadomień</th></tr></thead>
+<tbody>
+<tr data-each="investors"><td><strong>{{.name|pełna nazwa z rejestru albo imię i nazwisko}}</strong></td><td>{{.id|rejestr i numer albo PESEL}}</td><td>{{.address|adres}}</td><td>{{.email|e-mail}}</td></tr>
+</tbody>
+</table>
+<table data-if="has_others" data-label="czy są wspólnicy, którzy nie są założycielami ani inwestorem, na przykład pracownicy albo doradcy">
+<thead><tr><th>Pozostały wspólnik</th><th>PESEL lub numer w rejestrze</th><th>Adres</th><th>E-mail do zawiadomień</th></tr></thead>
+<tbody>
+<tr data-each="others"><td><strong>{{.name|imię i nazwisko albo nazwa}}</strong></td><td>{{.id|PESEL albo KRS}}</td><td>{{.address|adres}}</td><td>{{.email|e-mail}}</td></tr>
+</tbody>
+</table>
+<p>Stroną jest także {{company.name|pełna firma z KRS}}, {{company.form|forma prawna}}, {{company.register|KRS i sąd rejestrowy}}, z siedzibą pod adresem {{company.address|adres}}, e-mail: {{company.email|adres do zawiadomień}} (<strong>Spółka</strong>). Spółkę reprezentuje {{company.signatory|imię, nazwisko i podstawa umocowania}}.</p>
+<aside class="note">Podpisać muszą wszyscy obecni wspólnicy, także ten z połową procenta. Jeden brakujący podpis oznacza osobę, której nie da się przyłączyć do sprzedaży spółki. Jeżeli założyciel ma udziały przez spółkę holdingową, stroną jest ta spółka, a obok niej sam założyciel, bo to on pracuje i to jego dotyczy zakaz konkurencji. Wpisz oboje. Jeżeli udziały należą do majątku wspólnego małżonków, zapytaj prawnika o zgodę małżonka i o zapis w umowie spółki, który wyłącza jego wstąpienie do spółki (KSH art. 183[1]). Numery PESEL trzymaj poza wersjami roboczymi wysyłanymi e-mailem.</aside>
+
+<section class="clause" id="meaning">
+<h2>Słowniczek</h2>
+<p><strong>Wspólnicy</strong> to wszystkie osoby wymienione w tabelach powyżej oraz każdy, kto przystąpi do umowy zgodnie z punktem <a data-ref="newcomers"></a>. <strong>Założyciel</strong> to osoba wymieniona w pierwszej tabeli.</p>
+<p data-if="has_investor"><strong>Inwestor</strong> to osoba wymieniona w tabeli inwestorów. <strong>Zgoda Inwestora</strong> oznacza zgodę tych Inwestorów, którzy razem mają więcej niż połowę Udziałów należących do wszystkich Inwestorów.</p>
+<p><strong>Udziały</strong> to <span data-if="legal_form=spzoo">wszystkie udziały w kapitale zakładowym Spółki</span><span data-if="legal_form=psa">wszystkie akcje Spółki, bez względu na serię</span>. <strong>Pełne Rozwodnienie</strong> oznacza liczenie tak, jakby wszystkie opcje, obietnice udziałów, cała Pula oraz wszystkie pożyczki konwertowalne i podobne instrumenty zostały już zamienione na Udziały.</p>
+<p><strong>Umowa Spółki</strong> to umowa {{company.name|pełna firma z KRS}} w brzmieniu wpisanym do KRS.</p>
+<p><strong>Wyjście</strong> to jedna transakcja albo kilka powiązanych transakcji, w których:</p>
+<ol>
+<li>więcej niż połowa Udziałów lub głosów przechodzi na jednego nabywcę albo na nabywców działających w porozumieniu,</li>
+<li>Spółka zbywa przedsiębiorstwo lub jego przeważającą część albo udziela na nie licencji wyłącznej,</li>
+<li>Spółka łączy się z inną, a jej Wspólnicy mają w połączonej spółce mniej niż połowę głosów, albo</li>
+<li>następuje likwidacja Spółki.</li>
+</ol>
+<p class="plain">Runda finansowania, w której Spółka wydaje nowe Udziały za wkład pieniężny, nie jest Wyjściem.</p>
+<p><strong>Podmiot Dozwolony</strong> to spółka, którą Wspólnik samodzielnie kontroluje<span data-if="has_investor">, a w przypadku Inwestora także fundusz zarządzany przez ten sam podmiot</span>.</p>
+<p>Terminy w dniach liczy się w dniach kalendarzowych. Jeżeli koniec terminu przypada na sobotę lub dzień ustawowo wolny od pracy, termin upływa następnego dnia roboczego.</p>
+<aside class="note">Definicję Wyjścia przeczytaj dwa razy. Od niej zależy, kiedy działa preferencja i kiedy przyspiesza vesting. Ważne jest też zdanie o rundzie: bez niego duża emisja mogłaby zostać uznana za sprzedaż spółki.</aside>
+</section>
+
+<section class="clause" id="capital">
+<h2>Struktura właścicielska</h2>
+<p>Z chwilą wejścia umowy w życie<span data-if="has_investor"> i wykonania inwestycji opisanej w punkcie <a data-ref="investment"></a></span> struktura Spółki, przy Pełnym Rozwodnieniu, wygląda tak:</p>
+<table>
+<thead><tr><th>Kto</th><th>Rola</th><th>Rodzaj</th><th>Liczba Udziałów</th><th>Procent, Pełne Rozwodnienie</th></tr></thead>
+<tbody>
+<tr data-each="holders"><td>{{.name|imię i nazwisko, nazwa albo: Pula, zarezerwowana i niewydana}}</td><td>{{.kind|założyciel, inwestor, pula albo inny}}</td><td>{{.class|zwykłe, uprzywilejowane albo seria}}</td><td>{{.shares|liczba}}</td><td>{{.percent|liczba bez znaku}}</td></tr>
+</tbody>
+</table>
+<p>Każdy Wspólnik oświadcza, że jest jedynym właścicielem swoich Udziałów, że zostały one pokryte wkładem zgodnie z Umową Spółki i że nikt inny nie ma do nich praw. Nie dotyczy to praw z tej umowy i z Umowy Spółki.</p>
+<p>Spółka oświadcza, że nikt poza osobami z tabeli nie ma prawa do Udziałów ani obietnicy ich wydania, w szczególności z opcji, pożyczki konwertowalnej, wiadomości lub rozmowy.</p>
+<aside class="note">Liczby przepisz z KRS i z listy wspólników<span data-if="legal_form=psa"> albo z rejestru akcjonariuszy</span>, a potem porównaj z plikiem startup/funding/cap-table.json. Skrypt scripts/check_sha.py je zsumuje. Niewydana pula nie daje głosów, więc procent głosów różni się od procentu przy pełnym rozwodnieniu. Ostatni akapit to prawdziwe zapewnienie: przed podpisaniem napisz do każdego, komu ktoś kiedyś powiedział "dostaniesz dwa procent".</aside>
+</section>
+
+<section class="clause" id="investment" data-if="has_investor">
+<h2>Inwestycja</h2>
+<p data-if="investment_terms=here" data-label="czy warunki inwestycji są w tej umowie (here), czy w osobnej umowie inwestycyjnej (separate)">Inwestorzy wnoszą do Spółki wkład pieniężny w łącznej kwocie {{round.amount|kwota}} {{round.currency|waluta}} i obejmują {{round.new_shares|liczba}} nowych Udziałów ({{round.share_class|rodzaj albo seria}}), po {{round.share_price|cena}} {{round.currency|waluta}} za jeden. Cena wynika z wyceny Spółki przed inwestycją na {{round.pre_money|kwota}} {{round.currency|waluta}} przy Pełnym Rozwodnieniu. Pula jest {{round.pool_basis|wliczona do tej liczby albo: niewliczona do tej liczby}}.</p>
+<p data-if="investment_terms=here & legal_form=spzoo">Do dnia {{round.closing_date|data}} Wspólnicy podejmą w obecności notariusza uchwałę o podwyższeniu kapitału zakładowego i zmianie Umowy Spółki oraz wyłączą prawo pierwszeństwa dotychczasowych Wspólników. Inwestorzy złożą oświadczenia o przystąpieniu do Spółki i objęciu Udziałów w formie aktu notarialnego. Wkład wpłacą w ciągu {{round.payment_days|liczba}} dni od złożenia oświadczeń. Nadwyżka ponad wartość nominalną trafia do kapitału zapasowego.</p>
+<p data-if="investment_terms=here & legal_form=psa">Do dnia {{round.closing_date|data}} Wspólnicy podejmą uchwałę o emisji nowych Udziałów, zmianie Umowy Spółki i wyłączeniu prawa poboru. Spółka złoży Inwestorom ofertę objęcia Udziałów, a Inwestorzy przyjmą ją bez warunku i terminu. Wkład wpłacą w ciągu {{round.payment_days|liczba}} dni od przyjęcia oferty.</p>
+<p data-if="investment_terms=here">Inwestorzy mogą wstrzymać objęcie Udziałów, dopóki nie zostaną spełnione poniższe warunki albo Zgoda Inwestora nie zwolni z nich Spółki:</p>
+<ol data-if="investment_terms=here">
+<li data-each="conditions">{{.value|warunek, który da się sprawdzić, na przykład: podpisano umowy przeniesienia praw do kodu na Spółkę}}</li>
+</ol>
+<p data-if="investment_terms=here">Jeżeli warunki nie zostaną spełnione do dnia {{round.long_stop|data}}, każdy Inwestor oraz Założyciele działający wspólnie mogą odstąpić od umowy do dnia {{round.withdraw_until|data końcowa prawa odstąpienia}}. Strony nie mają wtedy wobec siebie roszczeń z tej umowy, poza obowiązkiem poufności.</p>
+<p data-if="investment_terms=separate">Kwotę, cenę, warunki i termin inwestycji określa umowa inwestycyjna z dnia {{investment_agreement_date|data}} (<strong>Umowa Inwestycyjna</strong>). Prawa Inwestora z tej umowy przysługują mu od dnia, w którym wniósł wkład.</p>
+<p>Spółka przeznacza pieniądze na: {{round.use_of_funds|dwa lub trzy cele}}. Bez Zgody Inwestora nie spłaca z nich pożyczek od Wspólników i nie kupuje od nich Udziałów.</p>
+<aside class="note">Aniołowie biznesu podpisują zwykle jeden dokument, fundusze dwa: umowę inwestycyjną o pieniądzach i umowę wspólników na kolejne lata. Sama obietnica objęcia udziałów ich nie tworzy. W sp. z o.o. podwyższenie następuje z chwilą wpisu do KRS (KSH art. 262 § 4), a zarząd oświadcza wcześniej, że wkłady wpłynęły w całości (art. 262 § 2 pkt 3). Pieniądze są więc w spółce, zanim inwestor stanie się wspólnikiem: ustalcie, co się dzieje, gdy sąd odmówi wpisu. Wyłączenie prawa pierwszeństwa w sp. z o.o. wymaga zapisu w umowie spółki lub w uchwale (art. 258 § 1), a prawa poboru w PSA większości czterech piątych głosów (art. 300[106] § 2). Prawo odstąpienia musi mieć datę końcową (KC art. 395 § 1). Transze wiąż z faktem, nigdy z "zadowalającym postępem".</aside>
+</section>
+
+<section class="clause" id="business">
+<h2>Zaangażowanie Założycieli</h2>
+<p>Każdy Założyciel pracuje na rzecz Spółki w wymiarze: {{founder_time|pełny wymiar albo liczba godzin dla każdego Założyciela}}. Innej pracy zarobkowej ponad {{side_work_hours|liczba}} godzin miesięcznie nie podejmuje bez zgody Rady. Zajęcia ujawnione na piśmie przed podpisaniem umowy są dozwolone.</p>
+<p>Ta umowa nie jest umową o pracę ani umową o świadczenie usług. Wynagrodzenie, urlop i wypowiedzenie określa osobna umowa Założyciela ze Spółką.</p>
+<aside class="note">Umowę o pracę albo kontrakt trzymaj osobno. Do stosunku pracy sąd stosuje kodeks pracy, a postanowień mniej korzystnych dla pracownika ta umowa nie obroni. Wypisz projekty poboczne teraz. Projekt, który wyjdzie na jaw później, wygląda na tajemnicę.</aside>
+</section>
+
+<section class="clause" id="board">
+<h2>Zarząd i Rada</h2>
+<p>Sprawy Spółki prowadzi zarząd. <strong>Rada</strong> to {{board.body|rada nadzorcza, rada dyrektorów albo rada doradcza}}. W jej skład wchodzą:</p>
+<ol>
+<li>członkowie powoływani przez Założycieli, którzy mają więcej niż połowę Udziałów należących do Założycieli pracujących w Spółce, liczba członków: {{board.founder_seats|liczba}};</li>
+<li data-if="has_investor">członkowie powoływani Zgodą Inwestora, liczba członków: {{board.investor_seats|liczba, 0 jeżeli żaden}};</li>
+<li data-if="board.independent" data-label="czy w Radzie jest członek niezależny">członkowie niezależni, bez związków gospodarczych i rodzinnych ze Wspólnikami, wybierani wspólnie przez Założycieli<span data-if="has_investor"> i Inwestorów</span>, liczba członków: {{board.independent_seats|liczba}}.</li>
+</ol>
+<p>Kto powołuje członka Rady, może go w każdym czasie odwołać i powołać inną osobę. Wspólnicy głosują i podpisują to, co jest do tego potrzebne.</p>
+<p>Prawo do powoływania członków Rady wygasa: {{board.fall_away|na przykład: gdy Udziały danej grupy spadną poniżej 5 procent wszystkich Udziałów}}.</p>
+<p data-if="board.observer" data-label="czy inwestor może wysłać obserwatora bez prawa głosu">Inwestorzy mogą wskazać jednego obserwatora. Obserwator dostaje materiały i zabiera głos, ale nie głosuje. Przewodniczący może go wyprosić na czas sprawy, w której występuje konflikt interesów.</p>
+<p>Rada spotyka się co najmniej {{board.meetings|liczba}} razy w roku, osobiście albo zdalnie. Materiały wysyła się {{board.papers_days|liczba}} dni wcześniej. Rada może podejmować uchwały, gdy bierze udział co najmniej połowa jej członków<span data-if="has_investor & board.investor_quorum" data-label="czy do kworum potrzebny jest członek wskazany przez inwestora">, w tym jeden członek powołany przez Inwestorów. Jeżeli nie ma go na dwóch kolejnych posiedzeniach, trzecie może się odbyć bez niego</span>.</p>
+<p>Rada podejmuje uchwały większością oddanych głosów. Przy równej liczbie głosów: {{board.casting|nikt nie ma głosu rozstrzygającego albo: rozstrzyga przewodniczący, z wyjątkiem spraw zastrzeżonych}}.</p>
+<p>Każdy członek zarządu i Rady działa w interesie Spółki, a nie Wspólnika, który go wskazał.</p>
+<p data-if="board.insurance" data-label="czy spółka kupuje ubezpieczenie odpowiedzialności członków organów">Spółka utrzymuje ubezpieczenie odpowiedzialności członków zarządu i Rady z sumą co najmniej {{board.insurance_sum|suma i waluta}}.</p>
+<aside class="note">W sp. z o.o. rada nadzorcza jest na ogół dobrowolna, ma co najmniej trzech członków, a prawo do ich powoływania musi wynikać z umowy spółki (KSH art. 213 § 1 i art. 215). PSA może mieć zamiast zarządu radę dyrektorów (art. 300[52] § 1), a uprawnienie do powołania członka organu można przyznać konkretnej osobie w umowie spółki (art. 300[28] § 1). Członek zarządu nie może zasiadać w radzie nadzorczej sp. z o.o. (art. 214 § 1), więc założyciel z zarządu wskazuje do niej kogoś innego. Jeżeli wybierzecie radę doradczą, nie jest ona organem z ustawy i działa tylko na podstawie tej umowy. Założyciel, który chce być bezpieczny w zarządzie, potrzebuje zapisu w umowie spółki, że odwołać go można tylko z ważnych powodów (art. 203 § 2, w PSA art. 300[63] § 2). Policz miejsca: "niezależny" wybierany przez samego inwestora to kolejne miejsce inwestora.</aside>
+</section>
+
+<section class="clause" id="reserved">
+<h2>Sprawy zastrzeżone</h2>
+<p>Sprawy z części A załącznika nr <a data-ref="reserved-list"></a> wymagają uchwały Wspólników podjętej większością co najmniej {{reserved.majority_pct|liczba}} procent wszystkich głosów. Jeżeli przepisy albo Umowa Spółki wymagają więcej, stosuje się wyższą większość.</p>
+<p data-if="has_investor">Sprawy z części A i B załącznika nr <a data-ref="reserved-list"></a> wymagają także Zgody Inwestora.</p>
+<p data-if="!has_investor">Sprawy z części B załącznika nr <a data-ref="reserved-list"></a> wymagają zgody Założycieli, którzy mają więcej niż połowę Udziałów należących do Założycieli pracujących w Spółce.</p>
+<p data-if="reserved.founder_consent" data-label="czy zmiany w kapitale i umowie spółki wymagają też zgody założycieli">Sprawy z części A załącznika nr <a data-ref="reserved-list"></a> wymagają także zgody Założycieli, którzy mają więcej niż połowę Udziałów należących do Założycieli pracujących w Spółce.</p>
+<p>Spółka prosi o zgodę e-mailem i podaje informacje potrzebne do decyzji. Odpowiedź powinna nadejść w ciągu {{reserved.answer_days|liczba}} dni. <span data-if="reserved.silence=consent" data-label="co oznacza brak odpowiedzi: consent (zgoda) albo refusal (odmowa)">Brak odpowiedzi oznacza zgodę, jeżeli prośba o tym uprzedzała.</span><span data-if="reserved.silence=refusal">Brak odpowiedzi oznacza odmowę.</span></p>
+<p>Zgoda nie jest potrzebna do czynności, które nakazuje prawo, w szczególności do złożenia wniosku o ogłoszenie upadłości.</p>
+<p>Naruszenie tego punktu nie wpływa na ważność umowy zawartej z osobą trzecią. Rodzi odpowiedzialność między stronami.</p>
+<aside class="note">Uruchom scripts/check_sha.py: pokaże, czy jedna osoba sama zawsze osiąga wymaganą większość (wtedy punkt nikogo nie chroni) albo czy mały wspólnik może zablokować wszystko. Zmiana umowy sp. z o.o. wymaga z ustawy dwóch trzecich głosów (KSH art. 246 § 1), a w PSA trzech czwartych (art. 300[98] § 2). Jeżeli zgoda ma być wymogiem także w umowie spółki, czynność bez niej i tak jest ważna, a zarząd odpowiada wobec spółki (art. 17 § 3). Pamiętaj o art. 230: rozporządzenie prawem lub zobowiązanie o wartości ponad dwukrotności kapitału zakładowego wymaga uchwały wspólników, chyba że umowa spółki stanowi inaczej. Przy małym kapitale wyłączcie ten przepis. Inwestorowi, który chce dłuższej listy, zaproponuj progi kwotowe.</aside>
+</section>
+
+<section class="clause" id="information">
+<h2>Informacje</h2>
+<p>Każdemu Wspólnikowi, który ma co najmniej {{info.min_pct|liczba}} procent Udziałów, Spółka przekazuje:</p>
+<ol>
+<li>w ciągu {{info.monthly_days|liczba}} dni po zakończeniu okresu ({{info.period|miesiąc albo kwartał}}): stan gotówki, przychody, koszty i uzgodnione wskaźniki, na jednej stronie;</li>
+<li>w ciągu {{info.annual_days|liczba}} dni po zakończeniu roku obrotowego: roczne sprawozdanie finansowe;</li>
+<li>przed początkiem roku obrotowego: budżet i plan;</li>
+<li>niezwłocznie: wiadomość o pozwie, postępowaniu organu, wycieku danych albo stanie gotówki, który zagraża Spółce.</li>
+</ol>
+<p>Wystarczy jeden raport dla wszystkich. Prawo kontroli przysługujące Wspólnikom z ustawy pozostaje bez zmian.</p>
+<p>W granicach prawa Spółka może odmówić ujawnienia tajemnicy przedsiębiorstwa Wspólnikowi, który z nią konkuruje albo ma ponad {{info.competitor_pct|liczba}} procent udziału u konkurenta.</p>
+<aside class="note">Każdy wspólnik ma ustawowe prawo kontroli, a zarząd może odmówić tylko przy uzasadnionej obawie znacznej szkody (KSH art. 212, w PSA art. 300[24]). Indywidualną kontrolę w sp. z o.o. można ograniczyć lub wyłączyć dopiero, gdy jest rada nadzorcza (art. 213 § 3). Obiecuj raporty, które i tak robisz dla siebie.</aside>
+</section>
+
+<section class="clause" id="preemption">
+<h2>Nowe Udziały</h2>
+<p>Jeżeli Spółka wydaje nowe Udziały albo prawa do nich, każdy Wspólnik może w pierwszej kolejności objąć tyle, ile potrzebuje, aby zachować swój procent wydanych Udziałów, na takich samych warunkach jak pozostali.</p>
+<p>Spółka składa propozycję e-mailem, z ceną i wszystkimi warunkami. Wspólnik odpowiada w ciągu {{preemption.days|liczba}} dni. Udziały, których nikt nie wziął, trafiają do Wspólników zgłaszających chęć objęcia większej liczby, proporcjonalnie, a potem przez {{preemption.sell_days|liczba}} dni mogą je objąć inne osoby na warunkach nie lepszych.</p>
+<p>Prawo to nie obejmuje:</p>
+<ol>
+<li>Puli z punktu <a data-ref="pool"></a>,</li>
+<li data-if="has_investor">Udziałów wydawanych na podstawie punktu <a data-ref="investment"></a>,</li>
+<li data-if="has_investor & antidilution.type!=none">Udziałów wydawanych na podstawie punktu <a data-ref="antidilution"></a>,</li>
+<li>Udziałów wydawanych przy konwersji, o której wszyscy Wspólnicy wiedzieli przed podpisaniem umowy.</li>
+</ol>
+<p>Wspólnicy podejmą uchwały potrzebne do wyłączenia szerszych praw, które daje im ustawa.</p>
+<aside class="note">Ustawowe terminy: w sp. z o.o. miesiąc od wezwania (KSH art. 258 § 1), w PSA co najmniej czternaście dni od oferty (art. 300[106] § 3). Umowa spółki lub uchwała może to uregulować inaczej w zakresie, na który pozwala przepis. Prawo do objęcia ponad swój procent ("super pro rata") zamyka miejsce kolejnemu inwestorowi: odmów.</aside>
+</section>
+
+<section class="clause" id="pool">
+<h2>Udziały dla zespołu</h2>
+<p>Dla pracowników, członków organów i doradców Spółka rezerwuje {{pool.pct|liczba}} procent Udziałów przy Pełnym Rozwodnieniu (<strong>Pula</strong>). Forma Puli: {{pool.form|opcje na prawdziwe Udziały, udziały wirtualne z wypłatą przy Wyjściu albo prawdziwe Udziały}}.</p>
+<p>Program i każde przyznanie zatwierdza Rada. Jeżeli Rada nie postanowi inaczej, prawa nabywa się przez okres {{pool.vesting_months|liczba}} miesięcy, a w okresie pierwszych {{pool.cliff_months|liczba}} miesięcy nie nabywa się żadnych.</p>
+<p>Kto otrzymuje prawdziwe Udziały, najpierw przystępuje do tej umowy. Wypłaty dla posiadaczy udziałów wirtualnych są kosztem Wyjścia i obciążają wszystkich Wspólników proporcjonalnie, zanim zastosuje się punkt <a data-ref="proceeds"></a>.</p>
+<p>Jeżeli przed kolejną rundą Pulę trzeba powiększyć, rozwodnienie ponoszą: {{pool.increase|wszyscy proporcjonalnie albo: Wspólnicy sprzed tej rundy}}.</p>
+<aside class="note">Sp. z o.o. nie może objąć własnych udziałów i trzymać ich na zapas (KSH art. 200 § 1), więc pula jest obietnicą przyszłego podwyższenia albo przekazania udziałów przez założycieli. W PSA pomaga warunkowa emisja akcji (art. 300[114] i następne). Regulamin, umowa z pracownikiem i podatek: skill employee-options. Wielkość puli to element ceny: skill cap-table-and-terms.</aside>
+</section>
+
+<section class="clause" id="transfer">
+<h2>Zbywanie Udziałów</h2>
+<p>Wspólnik nie sprzedaje, nie daruje, nie zastawia i w żaden inny sposób nie rozporządza Udziałami, chyba że pozwala na to ta umowa.</p>
+<p>Do dnia {{transfer.lock_until|data}} Założyciel nie zbywa Udziałów. Potem Założyciel pracujący w Spółce może bez dodatkowej zgody sprzedać do {{transfer.founder_free_pct|liczba}} procent swoich nabytych Udziałów, z zachowaniem punktu <a data-ref="rofr"></a>.</p>
+<p>Zawsze dozwolone jest zbycie:</p>
+<ol>
+<li>na rzecz Podmiotu Dozwolonego, który musi zwrócić Udziały, zanim przestanie nim być,</li>
+<li>na podstawie postanowień o vestingu, przyłączeniu się do sprzedaży i obowiązku sprzedaży.</li>
+</ol>
+<p id="newcomers">Nikt nie może zostać Wspólnikiem, zanim nie podpisze umowy przystąpienia z załącznika nr <a data-ref="adherence"></a>. W granicach prawa dotyczy to także spadkobierców. Bez tego Spółka nie wydaje Udziałów, a Wspólnicy nie wyrażają zgody na zbycie. Strony z góry zgadzają się na przystąpienie każdego, kto podpisze tę umowę, i upoważniają Spółkę do przyjęcia go w ich imieniu.</p>
+<p>Poza Wyjściem nikt nie zbywa Udziałów konkurentowi Spółki.</p>
+<aside class="note">Zakaz zapisany tylko tutaj daje odszkodowanie i karę umowną, ale nie zatrzyma zbycia na rzecz osoby, która o nim nie wie. Dlatego umowa spółki powinna uzależniać zbycie od zgody spółki albo ograniczać je inaczej (KSH art. 182 § 1, w PSA art. 300[39] § 1). Uwaga na skutki uboczne: w sp. z o.o. po odmowie sąd może pozwolić na zbycie z ważnych powodów (art. 182 § 3), chyba że umowa spółki stanowi inaczej, a w PSA spółka, która odmawia, powinna wskazać innego nabywcę, inaczej akcję można zbyć bez ograniczeń (art. 300[39] § 3). Wstąpienie spadkobierców wyłącza się w umowie spółki, z zasadami ich spłaty (art. 183 § 1, w PSA art. 300[41] § 1). O zbyciu udziału trzeba zawiadomić spółkę (art. 187 § 1).</aside>
+</section>
+
+<section class="clause" id="rofr">
+<h2>Prawo pierwszeństwa nabycia</h2>
+<p>Wspólnik, który chce sprzedać Udziały osobie spoza grona Wspólników, najpierw proponuje je pozostałym. W propozycji podaje nabywcę, liczbę Udziałów, cenę i wszystkie warunki.</p>
+<p>Pozostali mają {{rofr.days|liczba}} dni na przyjęcie propozycji, każdy proporcjonalnie do swoich Udziałów. Udziały, których ktoś nie weźmie, pozostali mogą kupić w ciągu kolejnych {{rofr.second_days|liczba}} dni.</p>
+<p>Jeżeli propozycja nie zostanie przyjęta co do wszystkich Udziałów, sprzedający może w ciągu {{rofr.sell_days|liczba}} dni sprzedać je wszystkie wskazanemu nabywcy, za cenę nie niższą i na warunkach nie lepszych dla nabywcy.</p>
+<p>Jeżeli zapłata nie jest pieniężna albo sprzedaż jest częścią większej transakcji, wartość w pieniądzu ustala biegły zgodnie z punktem <a data-ref="value"></a>.</p>
+<p>Ten punkt nie dotyczy zbycia na rzecz Podmiotu Dozwolonego ani sprzedaży na podstawie punktu <a data-ref="drag"></a>.</p>
+<aside class="note">W PSA kodeks ma gotowy model prawa pierwszeństwa, jeżeli umowa spółki je przewiduje: oferta przez zarząd i co najmniej czternaście dni na odpowiedź (KSH art. 300[42]). Dopasujcie oba teksty. Pilnuj łącznego czasu, bo nabywca, który ma czekać trzy miesiące, odejdzie. Zdarza się, że inwestor chce kupować przed założycielami: zaproponuj równe prawa.</aside>
+</section>
+
+<section class="clause" id="tag">
+<h2>Prawo przyłączenia się do sprzedaży (tag along)</h2>
+<p>Jeżeli jeden lub kilku Wspólników chce sprzedać Udziały osobie trzeciej, a nabywca miałby po tym więcej niż {{tag.threshold_pct|liczba}} procent Udziałów, każdy inny Wspólnik może w tym samym czasie sprzedać swoje Udziały temu samemu nabywcy.</p>
+<p data-if="tag.founder_sale" data-label="czy pozostali mogą się proporcjonalnie przyłączyć, gdy założyciel sprzedaje mniejszą część">Jeżeli Udziały sprzedaje Założyciel, a próg nie zostanie przekroczony, pozostali mogą przyłączyć się proporcjonalnie: każdy zastępuje swoimi Udziałami część sprzedaży odpowiadającą jego procentowi. Nie dotyczy to części, którą Założyciel może sprzedać swobodnie na podstawie punktu <a data-ref="transfer"></a>.</p>
+<p>Sprzedający podaje pozostałym nabywcę, cenę i warunki co najmniej {{tag.days|liczba}} dni przed podpisaniem umowy. W tym czasie każdy może się przyłączyć.</p>
+<p>Warunki są jednakowe dla wszystkich, z jedną różnicą: wpływy dzieli się według punktu <a data-ref="proceeds"></a>.</p>
+<p>Jeżeli nabywca nie kupi Udziałów osób, które się przyłączyły, sprzedający też nie sprzedaje albo sam kupuje te Udziały na tych samych warunkach.</p>
+<aside class="note">Ten punkt chroni małego wspólnika, a założyciele z czasem nimi zostają. Sprawdź, czy działa także wtedy, gdy sprzedaje inwestor.</aside>
+</section>
+
+<section class="clause" id="drag">
+<h2>Obowiązek przyłączenia się do sprzedaży (drag along)</h2>
+<p>Wspólnicy, którzy mają razem co najmniej {{drag.majority_pct|liczba}} procent wszystkich głosów, mogą przyjąć ofertę kupna wszystkich Udziałów i zażądać, żeby pozostali sprzedali swoje na tych samych warunkach. <span data-if="has_investor & drag.investor_consent" data-label="czy potrzebna jest zgoda inwestora">Wymaga to Zgody Inwestora.</span> <span data-if="drag.founder_consent" data-label="czy potrzebna jest zgoda założycieli">Do dnia {{drag.founder_consent_until|data}} wymaga to także zgody Założycieli, którzy mają więcej niż połowę Udziałów należących do Założycieli pracujących w Spółce.</span></p>
+<p>Żądanie jest dopuszczalne tylko wtedy, gdy:</p>
+<ol>
+<li>nabywca jest niezależny od każdego Wspólnika, który żąda sprzedaży;</li>
+<li>nabywca płaci pieniędzmi albo akcjami notowanymi na giełdzie, które można od razu sprzedać;</li>
+<li>cena za wszystkie Udziały wynosi co najmniej {{drag.min_price|kwota}} {{drag.currency|waluta}}, a od dnia {{drag.min_price_until|data}} co najmniej tyle, ile wynosi wartość ustalona przez biegłego zgodnie z punktem <a data-ref="value"></a>;</li>
+<li>każdy dostaje tę samą cenę i warunki za Udziały tego samego rodzaju, a wpływy dzieli się według punktu <a data-ref="proceeds"></a>;</li>
+<li>nikt nie dostaje od nabywcy za Udziały niczego ponad to. Zwykłe wynagrodzenie za przyszłą pracę jest dozwolone, ale trzeba je ujawnić.</li>
+</ol>
+<p>Wspólnik, od którego żąda się sprzedaży, zapewnia nabywcę tylko o tym, że Udziały do niego należą i że może je sprzedać. Odpowiada wyłącznie za siebie i najwyżej do kwoty, którą otrzymał. Nie przyjmuje nowego zakazu konkurencji<span data-if="has_investor">. Nie ogranicza to ustaleń Założycieli z nabywcą co do ich dalszej pracy</span>.</p>
+<p>Projekt umowy sprzedaży pozostali Wspólnicy dostają co najmniej {{drag.days|liczba}} dni przed terminem podpisania. W tym terminie podpisują umowę i robią wszystko, co potrzebne do przeniesienia Udziałów w wymaganej formie.</p>
+<p>Na wypadek, gdyby Wspólnik nie podpisał umowy w terminie, każdy Wspólnik wraz z tą umową udziela osobie wskazanej przez Radę pełnomocnictwa do zawarcia w jego imieniu umowy sprzedaży na warunkach z tego punktu. Zrzeka się jego odwołania, a pełnomocnictwo nie wygasa z jego śmiercią. Cena czeka na Wspólnika na osobnym rachunku.</p>
+<aside class="note">Bez tego punktu posiadacz jednego procenta może zatrzymać sprzedaż spółki. Zły zapis pozwala z kolei sprzedać założycieli po cenie, którą w całości pochłonie preferencja. Dlatego cena minimalna powinna być wyższa niż suma preferencji: sprawdza to scripts/check_sha.py. Pełnomocnictwo wymaga tej samej formy co sprzedaż (KC art. 99 § 1), czyli w sp. z o.o. podpisów notarialnie poświadczonych. Zrzec się odwołania można tylko z przyczyn uzasadnionych stosunkiem prawnym, który jest podstawą pełnomocnictwa, i tak samo uzasadnione musi być to, że nie wygasa ono ze śmiercią (KC art. 101). Dlatego tekst wskazuje jego cel. Prawnicy różnią się w ocenie, czy samo pełnomocnictwo wystarczy na lata. Zapytaj o dodatkową nieodwołalną ofertę sprzedaży. Obowiązek wpisany do umowy spółki działa też wobec osób, które nie podpisały tej umowy, ale wprowadzenie go później może wymagać zgody każdego, kogo dotyczy (KSH art. 246 § 3).</aside>
+</section>
+
+<section class="clause" id="proceeds">
+<h2>Podział wpływów</h2>
+<p data-if="!has_investor">Przy Wyjściu Wspólnicy dzielą wpływy netto proporcjonalnie do Udziałów.</p>
+<p data-if="has_investor & preference.type=none" data-label="preferencja likwidacyjna: none, non_participating, participating albo capped">Przy Wyjściu Wspólnicy dzielą wpływy netto proporcjonalnie do Udziałów. Inwestorzy nie mają preferencji.</p>
+<p data-if="has_investor & preference.type=non_participating|participating|capped">Przy Wyjściu wpływy netto dzieli się w poniższej kolejności. <strong>Wpływy netto</strong> to wszystko, co Wspólnicy otrzymują za Udziały albo co pozostaje dla nich przy likwidacji, po spłacie długów i kosztach transakcji.</p>
+<ol data-if="has_investor & preference.type=non_participating">
+<li data-if="preference.carve_out" data-label="czy przed preferencją mała część trafia do wszystkich">Najpierw {{preference.carve_out_pct|liczba}} procent wpływów netto dzieli się między wszystkich Wspólników proporcjonalnie do Udziałów.</li>
+<li>Potem każdy Inwestor otrzymuje kwotę, którą zapłacił za Udziały, pomnożoną przez {{preference.multiple|liczba}}, oraz uchwaloną i niewypłaconą dywidendę. Jeżeli pieniędzy nie wystarcza, Inwestorzy dzielą je proporcjonalnie do tych kwot.</li>
+<li>Resztę dzielą między siebie pozostali Wspólnicy proporcjonalnie do Udziałów.</li>
+<li>Jeżeli Inwestor otrzymałby więcej przy podziale całości wpływów netto proporcjonalnie do Udziałów, rezygnuje z preferencji i uczestniczy w takim podziale. Dostaje jedno albo drugie, nigdy oba.</li>
+</ol>
+<ol data-if="has_investor & preference.type=participating|capped">
+<li data-if="preference.carve_out">Najpierw {{preference.carve_out_pct|liczba}} procent wpływów netto dzieli się między wszystkich Wspólników proporcjonalnie do Udziałów.</li>
+<li>Potem każdy Inwestor otrzymuje kwotę, którą zapłacił za Udziały, pomnożoną przez {{preference.multiple|liczba}}, oraz uchwaloną i niewypłaconą dywidendę. Jeżeli pieniędzy nie wystarcza, Inwestorzy dzielą je proporcjonalnie do tych kwot.</li>
+<li>Resztę dzielą wszyscy Wspólnicy, także Inwestorzy, proporcjonalnie do Udziałów.</li>
+<li data-if="preference.type=capped">Inwestor otrzymuje łącznie najwyżej kwotę, którą zapłacił, pomnożoną przez {{preference.cap_multiple|liczba}}. Jeżeli przy podziale całości wpływów netto proporcjonalnie do Udziałów otrzymałby więcej, rezygnuje z preferencji i uczestniczy w takim podziale.</li>
+</ol>
+<p data-if="has_investor & preference.type=non_participating|participating|capped">Przy sprzedaży Udziałów sprzedający rozliczają cenę między sobą według tej kolejności, bez względu na to, jaką cenę za jeden Udział wskazuje umowa z nabywcą. Tak samo dzielą kwoty zatrzymane lub płatne później.</p>
+<p data-if="has_investor & preference.type=non_participating|participating|capped">Preferencja wygasa z dniem, w którym akcje Spółki lub jej następcy zostaną dopuszczone do obrotu giełdowego.</p>
+<aside class="note">Po cenie to najdroższy punkt dla założycieli. Pokaż go w złotych, zanim się zgodzisz: python3 scripts/cookbook_tool.py run term-sheet oraz cap_table.py --exit w skillu cap-table-and-terms. Punkt wyjścia w publicznych wzorach: jednokrotność, bez udziału w reszcie. Preferencja z udziałem płaci inwestorowi dwa razy, najpierw zwrot, potem procent. Jeżeli nie da się jej uniknąć, uzgodnijcie górny limit. Podział majątku przy likwidacji inny niż proporcjonalny musi być w umowie spółki (KSH art. 286 § 3, w PSA art. 300[121] § 5 i 6 oraz art. 300[25]). Przy sprzedaży udziałów wystarcza ta umowa. Przesunięcie pieniędzy między sprzedającymi może mieć skutki podatkowe: zapytaj doradcę przed podpisaniem, a nie przy sprzedaży.</aside>
+</section>
+
+<section class="clause" id="antidilution" data-if="has_investor & antidilution.type!=none">
+<h2>Ochrona przed tańszą rundą</h2>
+<p>Jeżeli do dnia {{antidilution.until|data}} Spółka wyda nowe Udziały po cenie niższej niż cena zapłacona przez Inwestorów (<strong>Stara Cena</strong>), każdy Inwestor może zażądać dodatkowych Udziałów.</p>
+<p data-if="antidilution.type=broad_weighted_average" data-label="ochrona przed tańszą rundą: none, broad_weighted_average (średnia ważona) albo full_ratchet (pełna korekta)">Ich liczbę oblicza się tak:</p>
+<ol data-if="antidilution.type=broad_weighted_average">
+<li>A to liczba wszystkich Udziałów przed nową emisją, przy Pełnym Rozwodnieniu.</li>
+<li>B to liczba Udziałów, które za nowe pieniądze można by objąć po Starej Cenie.</li>
+<li>C to liczba Udziałów, które faktycznie są za nie obejmowane.</li>
+<li>Nowa Cena to Stara Cena pomnożona przez (A + B) i podzielona przez (A + C).</li>
+<li>Inwestor otrzymuje tyle dodatkowych Udziałów, żeby łącznie mieć ich tyle, ile wynosi zapłacona przez niego kwota podzielona przez Nową Cenę.</li>
+</ol>
+<p data-if="antidilution.type=full_ratchet">Inwestor otrzymuje tyle dodatkowych Udziałów, żeby łącznie mieć ich tyle, ile wynosi zapłacona przez niego kwota podzielona przez nową, niższą cenę. Wielkość emisji nie ma znaczenia.</p>
+<p>Inwestor płaci za nie najniższą cenę, na jaką pozwala prawo. Wspólnicy podejmują potrzebne uchwały i rezygnują z własnych praw do objęcia tych Udziałów.</p>
+<p>Korekty nie ma przy wydaniu Udziałów z Puli, przy konwersji ujawnionej przed podpisaniem umowy, przy podziale Udziałów i gdy Zgoda Inwestora tak postanowi. Inwestor, który nie obejmie przypadającej na niego części tańszej rundy na podstawie punktu <a data-ref="preemption"></a>, <span data-if="antidilution.pay_to_play" data-label="czy inwestor traci ochronę, gdy nie bierze udziału w tańszej rundzie">nie ma prawa do korekty</span><span data-if="!antidilution.pay_to_play">zachowuje prawo do korekty</span>.</p>
+<aside class="note">Średnia ważona to łagodna wersja, pełna korekta (full ratchet) twarda: nawet mała tania emisja zmienia cenę całej inwestycji. Odmów jej albo ogranicz do kilku miesięcy. W sp. z o.o. udziałów nie można obejmować poniżej wartości nominalnej (KSH art. 154 § 3), więc inwestor dopłaca co najmniej nominał, a całość wymaga uchwały u notariusza i wpisu. Alternatywą jest sprzedaż udziałów przez założycieli po nominale, ale wtedy płacą za to tylko oni i pojawia się pytanie o podatek.</aside>
+</section>
+
+<section class="clause" id="vesting" data-if="vesting.place=here">
+<h2>Nabywanie praw do Udziałów przez Założycieli (vesting)</h2>
+<p data-if="vesting.place=here" data-label="gdzie jest vesting: here (tutaj), founders_agreement (w umowie założycieli) albo none">Zaliczenie dotychczasowej pracy: {{vesting.credit|na przykład: 25 procent Udziałów każdego Założyciela jest nabyte z dniem podpisania umowy, albo: brak}}. Pozostałe Udziały Założyciel nabywa w równych częściach ({{vesting.step|co miesiąc albo co kwartał}}) przez okres {{vesting.months|liczba}} miesięcy od dnia {{vesting.start|data}}. W okresie pierwszych {{vesting.cliff_months|liczba}} miesięcy nie nabywa żadnych z nich, a po tym czasie od razu część za cały ten okres.</p>
+<p>Założyciel głosuje i pobiera dywidendę ze wszystkich swoich Udziałów, nabytych i nienabytych, dopóki nie zostaną przeniesione.</p>
+<p>Założyciel staje się <strong>Odchodzącym</strong> z dniem, w którym przestaje pracować na rzecz Spółki we wszystkich rolach. Pozostali Wspólnicy mogą wtedy kupić:</p>
+<ol>
+<li>Udziały nienabyte, za cenę: {{vesting.unearned_price|na przykład: kwota, którą Założyciel za nie zapłacił}};</li>
+<li data-if="leaver.bad_earned" data-label="czy przy złym odejściu można kupić także udziały nabyte">przy Złym Odejściu także Udziały nabyte, za cenę: {{leaver.bad_price|na przykład: 50 procent ich wartości ustalonej zgodnie z punktem o wycenie}}.</li>
+</ol>
+<p>W każdym innym przypadku Odchodzący zachowuje Udziały nabyte. Założyciel, który zmarł albo nie może pracować z powodu choroby, zachowuje także Udziały, które nabyłby w ciągu kolejnych {{leaver.hardship_months|liczba}} miesięcy.</p>
+<p id="badleaver"><strong>Złe Odejście</strong> następuje, gdy Założyciel przestaje pracować dla Spółki, ponieważ:</p>
+<ol>
+<li>popełnił przestępstwo na szkodę Spółki albo umyślnie wyrządził jej poważną szkodę;</li>
+<li>w poważny sposób naruszył punkt <a data-ref="compete"></a> lub <a data-ref="ip"></a> i nie usunął naruszenia w ciągu {{leaver.cure_days|liczba}} dni od pisemnego wezwania; albo</li>
+<li data-if="leaver.early_resignation" data-label="czy rezygnacja bez ważnego powodu we wczesnym okresie jest złym odejściem">zrezygnował przed dniem {{leaver.early_until|data}} bez ważnego powodu, takiego jak choroba, opieka nad bliską osobą albo niewypłacone wynagrodzenie.</li>
+</ol>
+<p>Jeżeli Założyciel temu zaprzecza, sprawę rozstrzyga się zgodnie z punktem <a data-ref="law"></a>. Do tego czasu można przenieść tylko Udziały nienabyte.</p>
+<p>Z prawa zakupu korzysta się przez oświadczenie złożone w ciągu {{vesting.call_days|liczba}} dni od dnia odejścia. Pierwszeństwo ma osoba wskazana przez Radę, na przykład nowy kluczowy członek zespołu, a po niej pozostali Wspólnicy proporcjonalnie do Udziałów. Odchodzący nie głosuje w tej sprawie. Cenę płaci się przy przeniesieniu Udziałów<span data-if="vesting.instalments" data-label="czy cenę można zapłacić w ratach"> albo w ratach: {{vesting.instalment_terms|liczba i terminy rat, odsetki}}</span>.</p>
+<p data-if="vesting.acceleration=single" data-label="co dzieje się z vestingiem przy wyjściu: none, single albo double">Z chwilą Wyjścia wszystkie Udziały Założycieli uważa się za nabyte.</p>
+<p data-if="vesting.acceleration=double">Jeżeli w ciągu {{vesting.double_months|liczba}} miesięcy po Wyjściu Spółka albo nabywca zakończy współpracę z Założycielem, a nie jest to Złe Odejście, wszystkie jego Udziały uważa się za nabyte. Umowa z nabywcą musi to przewidywać.</p>
+<p data-if="vesting.acceleration=none">Wyjście nie zmienia harmonogramu. Udziały nienabyte sprzedaje się razem z pozostałymi, a przypadającą na nie część ceny wypłaca się w terminach, w których zostałyby nabyte.</p>
+<p>Każdy Założyciel, w osobnym dokumencie podpisanym wraz z tą umową, składa pozostałym Wspólnikom nieodwołalną ofertę sprzedaży na tych warunkach, wiążącą do dnia {{vesting.offer_until|data po końcu vestingu i terminie na skorzystanie z prawa}}.</p>
+<aside class="note">Założyciele mają udziały od pierwszego dnia, więc vesting jest prawem odkupu. Działa tylko wtedy, gdy oferta ma formę wymaganą dla sprzedaży udziału, określa jej istotne warunki (KC art. 66 § 1) i wiąże dłużej niż cały vesting. Umowa przedwstępna bez terminu przestaje działać, jeżeli przez rok nikt go nie wyznaczy (KC art. 389 § 2), i nie zapewnia odkupu bez sądu. Trzecia droga, przymusowe umorzenie, musi być opisana w umowie spółki i ma cenę minimalną: wartość aktywów netto na udział w sp. z o.o. (KSH art. 199 § 2), wartość godziwą w PSA (art. 300[45] § 2). Zabranie nabytych udziałów za ułamek wartości sąd może uznać za sprzeczne z zasadami współżycia społecznego (KC art. 58 § 2) albo obniżyć, gdy działa to jak kara umowna (art. 484 § 2). Lista złych odejść jest zamknięta celowo. Inwestor powie: vesting od zera. Odpowiedź: zaliczcie lata już przepracowane. Szczegóły między założycielami, kalkulator i harmonogram: skill founders-agreement. PCC i podatek przy cenie poniżej wartości: księgowość przed podpisaniem.</aside>
+</section>
+
+<section class="clause" id="vesting-elsewhere" data-if="vesting.place=founders_agreement">
+<h2>Nabywanie praw do Udziałów przez Założycieli (vesting)</h2>
+<p>Zasady nabywania Udziałów i skutki odejścia Założyciela określa umowa założycieli z dnia {{founders_agreement.date|data}}. Pozostaje ona w mocy, a ta umowa jej w tym zakresie nie zmienia.</p>
+<p data-if="has_investor">Bez Zgody Inwestora Założyciele nie zmieniają tych zasad, nie rozwiązują ich i nie zwalniają się z nich. Jeżeli w terminie z umowy założycieli nie skorzystają z prawa zakupu Udziałów, przez kolejne {{vesting.investor_step_in_days|liczba}} dni mogą z niego skorzystać Inwestorzy na tych samych warunkach. Założyciele składają potrzebne do tego oferty w wymaganej formie.</p>
+</section>
+
+<section class="clause" id="value">
+<h2>Wycena</h2>
+<p>Jeżeli umowa odwołuje się do wartości Udziałów, zainteresowane strony próbują ją uzgodnić w ciągu {{value.talk_days|liczba}} dni. Jeżeli to się nie uda, wartość ustala niezależny biegły wybrany wspólnie, a w braku porozumienia wskazany przez: {{value.appointer|izba, instytut albo inny podmiot}}.</p>
+<p>Biegły wycenia całą Spółkę jako działające przedsiębiorstwo i oblicza część przypadającą na Udziały. Nie stosuje obniżki za pakiet mniejszościowy. Uwzględnia kolejność z punktu <a data-ref="proceeds"></a>.</p>
+<p>Wycena wiąże strony, chyba że jest oczywiście błędna. Koszt dzieli się po połowie<span data-if="value.loser_pays" data-label="czy koszt ponosi strona, której propozycja była dalsza od wyniku">, a jeżeli strony złożyły pisemne propozycje, ponosi go w całości ta, której ostatnia propozycja była dalsza od wyniku</span>.</p>
+<aside class="note">"Cena z ostatniej rundy" jest szybka, ale po roku nieprawdziwa i pomija to, że inwestor kupował lepszy rodzaj udziałów. Biegły kosztuje, więc strony wolą się dogadać. O to chodzi.</aside>
+</section>
+
+<section class="clause" id="exit">
+<h2>Sprzedaż Spółki</h2>
+<p>Strony dążą do Wyjścia, ale nikt go nie obiecuje i nie ma daty, do której musi nastąpić.</p>
+<p data-if="has_investor">Jeżeli Wyjście nie nastąpi do dnia {{exit.talk_from|data}}, Inwestorzy mogą zażądać, żeby Rada przeanalizowała możliwości z doradcą. Rada robi to w ciągu {{exit.talk_days|liczba}} dni i przedstawia wynik wszystkim Wspólnikom.</p>
+<p data-if="has_investor">Inwestorzy nie mogą żądać, żeby Spółka lub Założyciele odkupili ich Udziały.</p>
+<p>Przy Wyjściu każdy Wspólnik pomaga w rozsądnym zakresie: przekazuje dokumenty, głosuje i podpisuje. <span data-if="has_investor">Inwestor zapewnia nabywcę tylko o tym, że Udziały do niego należą i że może je sprzedać.</span></p>
+<aside class="note">Prawo inwestora do sprzedania udziałów z powrotem spółce po kilku latach to pożyczka z terminem spłaty: odmów. Spółka i tak mogłaby nie mieć prawa zapłacić (KSH art. 189 i art. 200).</aside>
+</section>
+
+<section class="clause" id="ip">
+<h2>Prawa do rezultatów pracy</h2>
+<p>Każdy Założyciel przeniósł na Spółkę, w formie pisemnej, wszystkie prawa do kodu, projektów, tekstów, wynalazków, nazw, domen i danych, które stworzył dla przedsięwzięcia przed dniem podpisania umowy. Wykaz umów zawiera załącznik nr <a data-ref="rights-list"></a>.</p>
+<p>Prawa do tego, co Założyciel stworzy dla Spółki później, przysługują Spółce. Założyciel podpisuje potrzebne do tego umowy bez dodatkowego wynagrodzenia, poza tym, które wynika z przepisów bezwzględnie obowiązujących.</p>
+<p>Spółka dba o to, żeby każdy pracownik i wykonawca, który coś dla niej tworzy, podpisał odpowiednią umowę przed rozpoczęciem pracy.</p>
+<p>Założyciele oświadczają, że były pracodawca, uczelnia ani klient nie ma praw do tych rezultatów. Wyjątki (jeżeli ich nie ma: brak): {{ip.exceptions|wyjątki albo: brak}}.</p>
+<aside class="note">Ten punkt zobowiązuje, ale praw autorskich nie przenosi. Przeniesienie wymaga formy pisemnej pod rygorem nieważności (prawo autorskie, art. 53), wymienienia pól eksploatacji (art. 41 ust. 2) i nie może objąć wszystkich przyszłych utworów twórcy (art. 41 ust. 3). Wzory i zasady: skill ip-and-open-source. Uczelnia i pracodawca często mają większe prawa, niż założyciele myślą. Ujawniony problem to zadanie, ukryty to naruszenie.</aside>
+</section>
+
+<section class="clause" id="compete">
+<h2>Zakaz konkurencji</h2>
+<p>Dopóki Założyciel pracuje w Spółce albo ma więcej niż {{compete.min_pct|liczba}} procent Udziałów, nie prowadzi działalności konkurencyjnej, nie pracuje dla konkurenta i nie ma u niego więcej niż {{compete.passive_pct|liczba}} procent udziałów. Konkurent to przedsiębiorca, który oferuje {{compete.scope|wąski opis produktu i klientów}} na terytorium: {{compete.territory|kraje, w których Spółka naprawdę sprzedaje}}.</p>
+<p data-if="compete.after" data-label="czy zakaz trwa po odejściu założyciela">Zakaz obowiązuje także przez okres {{compete.after_months|liczba}} miesięcy po odejściu Założyciela ze Spółki. Wynagrodzenie za ten okres: {{compete.pay|kwota lub zasada, albo: brak}}. W tym czasie Założyciel nie namawia też pracowników ani klientów Spółki do przejścia gdzie indziej.</p>
+<p data-if="has_investor">Inwestorzy mogą inwestować w inne spółki, także konkurencyjne. Nie przekazują im informacji o Spółce i nie używają ich w tym celu.</p>
+<aside class="note">Członka zarządu wiąże zakaz ustawowy w czasie pełnienia funkcji (KSH art. 211 § 1). Zakaz po odejściu wynika tylko z umowy i podlega ocenie sądu (KC art. 353[1] i art. 58 § 2): im szerszy i dłuższy, a do tego bezpłatny, tym słabszy. Jeżeli założyciel ma umowę o pracę, zakaz po jej ustaniu wymaga odszkodowania według kodeksu pracy (KP art. 101[2]). Inwestor nie przyjmie zakazu dla siebie, więc poproś o zasadę dotyczącą informacji i o to, żeby jego przedstawiciel nie zasiadał w organie konkurenta.</aside>
+</section>
+
+<section class="clause" id="secrecy">
+<h2>Poufność</h2>
+<p>Strony zachowują w tajemnicy tę umowę i niepubliczne informacje o Spółce, dopóki mają Udziały i przez okres {{secrecy.years|liczba, co najmniej 2}} lat po ich zbyciu. Tajemnicę przedsiębiorstwa chronią tak długo, jak długo nią pozostaje.</p>
+<p>Informacje można przekazać doradcom, bankom, poważnym nabywcom i nowym inwestorom zobowiązanym do poufności, a także gdy wymaga tego prawo lub organ. <span data-if="has_investor">Inwestor może przekazywać zwykłe wskaźniki własnym inwestorom zobowiązanym do poufności.</span></p>
+<p>Treść publicznego ogłoszenia strony uzgadniają przed publikacją.</p>
+</section>
+
+<section class="clause" id="warranties" data-if="has_investor & warranties.given">
+<h2>Zapewnienia</h2>
+<p data-if="warranties.given" data-label="czy spółka lub założyciele składają w tej umowie zapewnienia">Na dzień inwestycji zapewnienia wobec Inwestorów składa {{warranties.by|Spółka albo: Spółka i Założyciele}}. Zapewnienia są takie:</p>
+<ol>
+<li>tabela w punkcie <a data-ref="capital"></a> jest prawdziwa i pełna;</li>
+<li>sprawozdanie finansowe na dzień {{warranties.accounts_date|data}} rzetelnie i jasno przedstawia sytuację Spółki;</li>
+<li>Spółka ma prawa do wszystkiego, czego potrzebuje do swojego produktu, albo może z tego korzystać;</li>
+<li>Spółka złożyła deklaracje podatkowe i zapłaciła należne podatki oraz składki;</li>
+<li>nie toczy się spór ani postępowanie organu i nikt nie zapowiedział ich na piśmie;</li>
+<li>osobom składającym zapewnienia nie jest znane poważne naruszenie umów ani prawa przez Spółkę, w tym przepisów o ochronie danych.</li>
+</ol>
+<p>Okoliczności opisane w załączniku nr <a data-ref="disclosures"></a> nie stanowią naruszenia zapewnień. Plany i prognozy nie są obietnicą.</p>
+<p>Roszczenie trzeba zgłosić na piśmie, z opisem faktów, w ciągu {{warranties.months|liczba}} miesięcy od dnia inwestycji. Łączna odpowiedzialność Spółki, w zakresie dopuszczonym przez prawo, nie przekracza {{warranties.company_cap|kwota i waluta}}<span data-if="warranties.founders_liable" data-label="czy założyciele odpowiadają osobiście">. Założyciel odpowiada tylko za to, o czym wiedział, i do kwoty {{warranties.founder_cap|kwota i waluta}}</span>. Ograniczenia nie dotyczą szkody wyrządzonej umyślnie.</p>
+<aside class="note">Ten punkt jest dobrowolny i celowo krótki. Odszkodowanie płacone przez spółkę jej własnemu wspólnikowi zderza się z zakazem zwrotu wkładów (KSH art. 189 § 1), a w PSA z zasadami wypłat (art. 300[15] i art. 300[21]), dlatego fundusze proszą o podpis założycieli. Rozwiązanie pośrednie: tylko to, o czym założyciel wiedział, limit odniesiony do rocznych zarobków, a nie do kwoty inwestycji, i krótki termin. Terminów przedawnienia nie można zmieniać umową (KC art. 119), więc "termin na zgłoszenie" niech sprawdzi prawnik. Za szkodę umyślną odpowiedzialności wyłączyć nie można (KC art. 473 § 2). Załącznik z ujawnieniami to Twoja ochrona: wpisz wszystko, co niewygodne.</aside>
+</section>
+
+<section class="clause" id="deadlock">
+<h2>Impas</h2>
+<p>Impas powstaje, gdy nad sprawą wymagającą decyzji głosowano dwa razy, w odstępie co najmniej {{deadlock.gap_days|liczba}} dni, i nie uzyskano wymaganej większości. Do rozwiązania impasu Spółka działa według ostatniego zatwierdzonego budżetu.</p>
+<p>Każda strona opisuje swoje stanowisko na jednej stronie. Osoby decydujące spotykają się w ciągu {{deadlock.meet_days|liczba}} dni. Jeżeli się nie porozumieją, przez najwyżej {{deadlock.mediation_days|liczba}} dni pomaga im mediator: {{deadlock.mediator|osoba albo ośrodek mediacji}}.</p>
+<p data-if="deadlock.end=status_quo" data-label="co się dzieje, gdy mediacja zawiedzie: status_quo, expert albo buyout">Jeżeli to nie pomoże, propozycja upada i wszystko zostaje bez zmian.</p>
+<p data-if="deadlock.end=expert">Jeżeli to nie pomoże, a sprawa dotyczy prowadzenia biznesu, rozstrzyga {{deadlock.expert|wskazana osoba}}. Strony głosują zgodnie z tym rozstrzygnięciem. Nie może ono dotyczyć Umowy Spółki, Udziałów ani tej umowy.</p>
+<p data-if="deadlock.end=buyout">Jeżeli to nie pomoże, a Spółka nie może działać bez decyzji, każdy Założyciel może w ciągu {{deadlock.buyout_days|liczba}} dni zaproponować drugiemu kupno wszystkich jego Udziałów po wskazanej cenie za jeden Udział. Drugi Założyciel w takim samym terminie wybiera: sprzedaje po tej cenie albo po tej cenie kupuje.<span data-if="has_investor"> Nie dotyczy to Udziałów Inwestorów, a Inwestorzy mogą zażądać, żeby Udziały najpierw zaproponowano zgodnie z punktem <a data-ref="rofr"></a>.</span></p>
+<aside class="note">Przy dwóch założycielach po połowie ten punkt będzie potrzebny. Wzajemny wykup po cenie podanej przez drugą stronę brzmi uczciwie, ale faworyzuje tego, kto ma pieniądze. Wybierzcie go tylko, gdy obaj mogliby zapłacić. Pamiętajcie o formie: to też zobowiązanie do sprzedaży udziałów. Przy podziale po połowie nikt nie zażąda od sądu wyłączenia drugiego wspólnika sp. z o.o., bo trzeba do tego więcej niż połowy kapitału (KSH art. 266 § 1).</aside>
+</section>
+
+<section class="clause" id="articles">
+<h2>Ta umowa a Umowa Spółki</h2>
+<p>W ciągu {{articles.days|liczba}} dni od podpisania Wspólnicy zmienią Umowę Spółki tak, żeby zawierała postanowienia wymienione w załączniku nr <a data-ref="articles-list"></a>, w formie wymaganej przez prawo.</p>
+<p>Jeżeli Umowa Spółki i ta umowa się różnią, między stronami obowiązuje ta umowa, w granicach prawa. Strony głosują tak, żeby dostosować Umowę Spółki. Wobec osób trzecich i wobec Spółki jako osoby prawnej skutki wywołuje Umowa Spółki.</p>
+<p>Każdy Wspólnik wykonuje prawo głosu zgodnie z tą umową, także w głosowaniu grupami. Dba też o to, żeby osoba przez niego wskazana postępowała zgodnie z umową w granicach swoich obowiązków wobec Spółki.</p>
+<p data-if="founders_agreement.status=replaced" data-label="co z umową założycieli: replaced (zastąpiona), kept (zostaje) albo none (nie ma)">Ta umowa zastępuje umowę założycieli z dnia {{founders_agreement.date|data}}. W mocy pozostają zawarte w niej przeniesienia praw na Spółkę i obowiązki poufności.</p>
+<p data-if="founders_agreement.status=kept">Umowa założycieli z dnia {{founders_agreement.date|data}} obowiązuje nadal między Założycielami. Jeżeli różni się od tej umowy, stosuje się tę umowę.</p>
+<p data-if="has_investor">Ta umowa zastępuje także term sheet i wcześniejsze pisma w sprawie inwestycji.</p>
+<aside class="note">Umowa spółki jest jawna w aktach rejestrowych, ta umowa zwykle nie. Do umowy spółki wpisz to, co ma działać wobec obcych i wobec osób, które tej umowy nie podpisały. Szczególne korzyści wspólnika i dodatkowe obowiązki wobec sp. z o.o. trzeba w niej dokładnie określić, inaczej są wobec spółki bezskuteczne (KSH art. 159). Uchwała sprzeczna wyłącznie z umową wspólników nie jest z tego powodu wadliwa, a strona ma roszczenie do tego, kto głosował wbrew umowie: tę ocenę niech potwierdzi prawnik. Gdy pojawia się inwestor, zdecydujcie świadomie, co z umową założycieli. Dwa punkty o odejściu z różnymi cenami są gorsze niż każdy z nich osobno.</aside>
+</section>
+
+<section class="clause" id="breach">
+<h2>Naruszenie umowy</h2>
+<p>Strona, która naruszyła umowę, usuwa naruszenie w ciągu {{breach.cure_days|liczba}} dni od pisemnego wezwania, jeżeli da się je usunąć, i naprawia szkodę.</p>
+<p data-if="breach.penalty" data-label="czy jest kara umowna">Za każdy przypadek naruszenia punktu <a data-ref="transfer"></a>, <a data-ref="tag"></a>, <a data-ref="drag"></a> lub <a data-ref="compete"></a> strona płaci pokrzywdzonym stronom, proporcjonalnie do ich Udziałów, karę umowną w łącznej kwocie {{breach.penalty_amount|kwota i waluta}}. Pokrzywdzeni mogą żądać odszkodowania ponad karę.</p>
+<p>Odszkodowanie i kara nie zastępują wykonania umowy. Strony mogą żądać przed sądem złożenia oświadczenia woli o sprzedaży Udziałów i głosowania zgodnie z umową.</p>
+<aside class="note">Kara umowna może zabezpieczać tylko zobowiązanie niepieniężne (KC art. 483 § 1). Odszkodowanie ponad karę przysługuje tylko, gdy umowa tak stanowi (art. 484 § 1), a karę rażąco wygórowaną sąd obniży na żądanie dłużnika (art. 484 § 2). Kwotę ustal rozmową, nie przepisuj jej z cudzej umowy. Prawomocny wyrok zobowiązujący do złożenia oświadczenia woli je zastępuje (KC art. 64), stąd tak duże znaczenie formy.</aside>
+</section>
+
+<section class="clause" id="term">
+<h2>Czas trwania i zmiany</h2>
+<p>Umowa wchodzi w życie z chwilą podpisania przez wszystkie strony. Obowiązuje przez okres {{term.years|liczba}} lat, a potem przedłuża się na kolejne okresy {{term.extension_years|liczba, co najmniej 2}} lat, chyba że któraś strona sprzeciwi się na piśmie z wyprzedzeniem co najmniej {{term.notice_months|liczba}} miesięcy. Wcześniej można ją wypowiedzieć tylko z ważnych powodów.</p>
+<p>Umowa wygasa wobec Wspólnika, który nie ma już Udziałów. Wobec wszystkich wygasa, gdy jedna osoba ma wszystkie Udziały albo akcje Spółki lub jej następcy trafią do obrotu giełdowego. Poufność, prawa do rezultatów i zakaz konkurencji po odejściu trwają przez okres dla nich przewidziany.</p>
+<p>Zmiana umowy wymaga podpisów Wspólników, którzy mają co najmniej {{term.change_pct|liczba}} procent Udziałów<span data-if="has_investor">, oraz Zgody Inwestora</span>, w formie, w jakiej zawarto umowę. Zmiana, która stawia Wspólnika w gorszym położeniu niż innych tego samego rodzaju albo nakłada na niego nowy obowiązek, wymaga także jego zgody. Każdy Wspólnik godzi się na zmianę dokonaną w ten sposób.</p>
+<aside class="note">Umowa na czas nieoznaczony wygasa po wypowiedzeniu, a bez uzgodnionego terminu nawet od razu (KC art. 365[1]). Dlatego jest okres oznaczony. O najdłuższy bezpieczny okres i o skutek automatycznego przedłużania zapytaj prawnika. Zmiana wymaga takiej formy, jaką strony przewidziały dla zawarcia umowy (KC art. 77 § 1). Zmiana większością głosów działa tylko dlatego, że wszyscy się na nią z góry zgodzili: im szersza, tym łatwiej ją podważyć.</aside>
+</section>
+
+<section class="clause" id="general">
+<h2>Postanowienia ogólne</h2>
+<p>Zawiadomienia wysyła się e-mailem na adresy ze strony tytułowej. Uważa się je za doręczone następnego dnia roboczego. Oświadczenia o kupnie Udziałów, naruszeniu lub wypowiedzeniu umowy wysyła się także listem poleconym albo kurierem, w formie wymaganej przez prawo.</p>
+<p>Praw z tej umowy nie można przenieść bez Udziałów.</p>
+<p>Jeżeli jakieś postanowienie jest nieważne, reszta obowiązuje. Strony zastąpią je ważnym postanowieniem o najbardziej zbliżonym celu.</p>
+<p>Każda strona sama płaci swoich doradców<span data-if="has_investor">, z tym że koszty Inwestorów Spółka pokrywa w zakresie uzgodnionym w term sheecie albo Umowie Inwestycyjnej</span>.</p>
+<p data-if="translation" data-label="czy umowa jest podpisywana w dwóch językach">Umowę sporządzono po polsku i w drugim języku: {{translation_language|język}}. W razie rozbieżności rozstrzyga wersja: {{translation_prevails|język}}.</p>
+<p>Umowę zawiera się w formie: {{signing.form|na przykład: pisemna z podpisami notarialnie poświadczonymi}}.</p>
+</section>
+
+<section class="clause" id="law">
+<h2>Prawo i spory</h2>
+<p>Do umowy stosuje się prawo: {{law.name|polskie}}.</p>
+<p>W razie sporu strony najpierw rozmawiają przez {{law.talks_days|liczba}} dni. W każdej chwili mogą wystąpić do sądu o zabezpieczenie.</p>
+<p data-if="law.forum=court" data-label="kto rozstrzyga spory: court (sąd powszechny) albo arbitration (sąd polubowny)">Potem spór rozstrzyga sąd powszechny, którego okręg obejmuje miasto: {{law.place|miasto}}.</p>
+<p data-if="law.forum=arbitration">Potem spór rozstrzyga {{law.institution|instytucja arbitrażowa}} według swojego regulaminu. Liczba arbitrów: {{law.arbitrators|liczba}}. Miejsce: {{law.place|miasto}}. Język: {{law.language|język}}.</p>
+<aside class="note">Wzór jest napisany pod prawo polskie, także gdy inwestor jest z zagranicy: forma sprzedaży udziałów i kompetencje zgromadzenia i tak wynikają z KSH. Arbitraż jest poufny i bywa szybszy, ale dla założyciela drogi. Spory o ważność uchwał wymagają osobnego zapisu w umowie spółki: zapytaj prawnika.</aside>
+</section>
+
+<h2>Podpisy</h2>
+<table class="signatures">
+<tr data-each="founders"><td><strong>{{.name|imię i nazwisko}}</strong><br>Założyciel</td><td><span class="blank"></span><br>Data: <span class="blank"></span></td></tr>
+</table>
+<table class="signatures" data-if="has_investor">
+<tr data-each="investors"><td><strong>{{.name|nazwa albo imię i nazwisko}}</strong><br>{{.signatory|imię, nazwisko i funkcja albo: osobiście}}</td><td><span class="blank"></span><br>Data: <span class="blank"></span></td></tr>
+</table>
+<table class="signatures" data-if="has_others">
+<tr data-each="others"><td><strong>{{.name|nazwa albo imię i nazwisko}}</strong><br>Wspólnik</td><td><span class="blank"></span><br>Data: <span class="blank"></span></td></tr>
+</table>
+<table class="signatures">
+<tr><td><strong>{{company.name|pełna firma z KRS}}</strong><br>{{company.signatory|imię, nazwisko i podstawa umocowania}}</td><td><span class="blank"></span><br>Data: <span class="blank"></span></td></tr>
+</table>
+
+<section class="annex" id="reserved-list">
+<h2>Sprawy zastrzeżone</h2>
+<h3>Część A: kapitał i istnienie Spółki</h3>
+<ol>
+<li>zmiana Umowy Spółki;</li>
+<li>wydanie Udziałów, opcji lub instrumentów zamiennych i zmiana praw z danego rodzaju Udziałów, z wyjątkiem przyznań w granicach Puli;</li>
+<li>nabycie i umorzenie Udziałów, z wyjątkiem zasad o vestingu;</li>
+<li>wypłata dywidendy lub zaliczki na jej poczet;</li>
+<li>połączenie, podział, przekształcenie i przeniesienie siedziby za granicę;</li>
+<li>zbycie przedsiębiorstwa, kluczowego kodu lub marki albo udzielenie na nie licencji wyłącznej;</li>
+<li>rozwiązanie i likwidacja Spółki, chyba że nakazuje je prawo.</li>
+</ol>
+<h3>Część B: duże decyzje w bieżącej działalności</h3>
+<ol>
+<li>budżet roczny, jeżeli zakłada stratę powyżej {{reserved.budget_loss|kwota i waluta}};</li>
+<li>jednorazowy wydatek poza budżetem powyżej {{reserved.spend_limit|kwota i waluta}};</li>
+<li>pożyczki, kredyty, poręczenia i zabezpieczenia łącznie powyżej {{reserved.debt_limit|kwota i waluta}};</li>
+<li>umowy ze Wspólnikiem, członkiem organu lub osobą im bliską, z wyjątkiem umów na zwykłych warunkach do {{reserved.related_limit|kwota i waluta}} rocznie;</li>
+<li>wynagrodzenie Założyciela lub członka zarządu powyżej {{reserved.pay_limit|kwota i waluta}} rocznie;</li>
+<li>nabycie innej spółki lub jej udziałów i założenie spółki zależnej;</li>
+<li>wszczęcie sporu sądowego lub zawarcie ugody o wartości powyżej {{reserved.claim_limit|kwota i waluta}};</li>
+<li>działalność spoza planu, która pochłonie więcej niż {{reserved.pivot_pct|liczba}} procent budżetu.</li>
+</ol>
+<aside class="note">O część A poprosi prawie każdy inwestor. W części B negocjuje się kwoty. Ustaw je tak, żeby zwykły miesiąc nigdy ich nie dotknął. Niezależnie od tej listy ustawa wymaga uchwały wspólników na przykład dla zbycia przedsiębiorstwa (KSH art. 228 pkt 3) i dla pożyczki udzielonej członkowi zarządu (art. 15 § 1).</aside>
+</section>
+
+<section class="annex" id="articles-list">
+<h2>Co trafia do Umowy Spółki</h2>
+<table>
+<thead><tr><th>Postanowienie</th><th>Miejsce w projekcie uzgodnionym z notariuszem lub prawnikiem</th></tr></thead>
+<tbody><tr data-each="articles_rules"><td>{{.rule|na przykład: zgoda spółki na każde zbycie udziałów}}</td><td>{{.where|numer paragrafu w projekcie albo: do opracowania}}</td></tr></tbody>
+</table>
+<aside class="note">Tabela dla sp. z o.o. i PSA jest w references/articles-and-form.md. Głos uprzywilejowany w sp. z o.o. to najwyżej trzy głosy na udział (KSH art. 174 § 4). Spółka założona przez S24 ma umowę z wzorca, a większość tych zapisów się w nim nie mieści: potrzebna jest zmiana u notariusza.</aside>
+</section>
+
+<section class="annex" id="adherence">
+<h2>Umowa przystąpienia</h2>
+<p>Treść zawiera osobny dokument "Umowa przystąpienia do umowy wspólników", wersja: {{adherence_version|wersja albo data}}. Nowy Wspólnik podpisuje ją w tej samej formie co tę umowę.</p>
+</section>
+
+<section class="annex" id="rights-list">
+<h2>Umowy przeniesienia praw na Spółkę</h2>
+<table>
+<thead><tr><th>Utwór lub składnik</th><th>Od kogo</th><th>Dokument i data</th></tr></thead>
+<tbody><tr data-each="ip.assignments"><td>{{.item|kod, projekt, nazwa, domena}}</td><td>{{.from|imię i nazwisko}}</td><td>{{.document|nazwa i data podpisanego dokumentu}}</td></tr></tbody>
+</table>
+</section>
+
+<section class="annex" id="disclosures" data-if="has_investor & warranties.given">
+<h2>Ujawnienia</h2>
+<ol>
+<li data-each="disclosures">{{.value|znany problem w jednym lub dwóch zdaniach}}</li>
+</ol>
+</section>
+</body>
+</html>

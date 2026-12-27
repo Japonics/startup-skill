@@ -206,6 +206,7 @@ Append to `startup/decisions.md`: the reader chosen, the single action, the head
 
 ## Related skills
 
+- `go-to-market`: the places that send people to this page.
 - `positioning`: when the founder cannot choose one reader.
 - `customer-interviews`: the source of the page's sentences.
 - `waitlist`: the sign-up form, confirmation email and consent.

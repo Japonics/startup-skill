@@ -1,0 +1,98 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="review" content="lawyer">
+<title>First resolutions of the shareholders</title>
+</head>
+<body>
+<h1>First resolutions of the shareholders</h1>
+<p class="meta">{{company.name|company name}}, {{company.register|register and number, or "in formation"}}, {{company.seat|seat}} · {{date|date}} · {{place|place, or "in writing"}}</p>
+<aside class="note"><strong>Form.</strong> Ordinary writing is enough for these resolutions in Germany (text form, if everyone agrees, GmbHG § 48), the Netherlands (BW 2:238), Estonia (Commercial Code § 173) and the United Kingdom (written resolution, Companies Act 2006 s. 288). France: follow the statuts and enter the decision in the decisions register. A Polish company uses the Polish version of this template. A change of the articles always needs its own form, often a notary: do not put it here.</aside>
+<section class="clause" id="meeting">
+<h2>How the resolutions are taken</h2>
+<p data-if="mode=meeting&amp;calling=formal" data-label="meeting, written vote or sole shareholder">The shareholders met after notice was given on {{notice_date|date}} in the way the articles require. {{chair|name}} chaired the meeting and {{minute_taker|name}} kept the minutes.</p>
+<p data-if="mode=meeting&amp;calling=universal" data-label="how the meeting was called">The shareholders met without formal notice. The whole capital was represented and nobody objected to the meeting or to its agenda. {{chair|name}} chaired the meeting and {{minute_taker|name}} kept the minutes.</p>
+<p data-if="mode=written">All shareholders agree that the resolutions below are taken in writing, without a meeting.</p>
+<p data-if="mode=sole">The sole shareholder takes the following decisions and records them in writing.</p>
+<table data-if="mode!=sole">
+<thead><tr><th>Shareholder</th><th>Shares</th><th>Votes</th></tr></thead>
+<tbody>
+<tr data-each="holders"><td>{{.name|name}}</td><td>{{.shares|number}}</td><td>{{.votes|number}}</td></tr>
+</tbody>
+</table>
+</section>
+
+<aside class="note">A sole shareholder also needs paper. Germany asks for a signed record without delay (GmbHG § 48(3)), the Netherlands for a written record of dealings between the company and its only shareholder (BW 2:247).</aside>
+<section class="clause" id="prior" data-if="prior_acts" data-label="the company takes over contracts signed before registration">
+<h2>Acts done before registration</h2>
+<p>The company confirms and takes over the following acts done in its name before it was registered:</p>
+<table>
+<thead><tr><th>Act</th><th>Done by</th><th>Date</th><th>Amount</th></tr></thead>
+<tbody>
+<tr data-each="prior"><td>{{.act|contract, order or account}}</td><td>{{.by|name}}</td><td>{{.date|date}}</td><td>{{.amount|amount and currency}}</td></tr>
+</tbody>
+</table>
+</section>
+
+<aside class="note">Until the company takes these over, the person who signed may be liable personally. The mechanism differs: in the Netherlands the company ratifies (BW 2:203), in France a list is annexed to the statuts or a mandate is given, in Poland the person who acted stays liable towards the company only until the meeting approves (KSH art. 161 § 3). List everything, also the domain and the cloud account. An act nobody lists is an act nobody took over.</aside>
+<section class="clause" id="appoint" data-if="appoint_board" data-label="appoint board members">
+<h2>Appointment of the board</h2>
+<p>The following persons are appointed to the board:</p>
+<table>
+<thead><tr><th>Name</th><th>Function</th><th>From</th><th>Term</th></tr></thead>
+<tbody>
+<tr data-each="appointees"><td>{{.name|name}}</td><td>{{.role|function}}</td><td>{{.from|date}}</td><td>{{.term|for example indefinite}}</td></tr>
+</tbody>
+</table>
+</section>
+
+<aside class="note">Skip this clause if the deed or the online form already names the board. If you use it, each person signs the consent in the template board-member-consent, and the register is told within the national deadline.</aside>
+<section class="clause" id="pay" data-if="board_pay" data-label="pay for serving on the board">
+<h2>Pay of the board</h2>
+<p data-if="pay_kind=none" data-label="paid or unpaid">Board members receive no pay for serving on the board. Their reasonable expenses are repaid against receipts.</p>
+<p data-if="pay_kind=paid">Board members are paid: {{pay_terms|amount, currency, from when, who}}. The payment is based on this resolution and is separate from pay under any other contract.</p>
+<aside class="note">Ask the accountant before you decide. Unpaid is not free of consequences everywhere: the Netherlands expects a customary salary from a director who holds a substantial interest, and some countries ask for social insurance also without pay.</aside>
+</section>
+
+<section class="clause" id="loan" data-if="founder_loan" data-label="a founder lends money to the company">
+<h2>Loan from a shareholder or board member</h2>
+<p>The shareholders consent to a loan agreement between the company and {{loan.lender|name of the lender}} for up to {{loan.amount|amount and currency}}, on these main terms: {{loan.terms|interest, repayment, security}}.</p>
+<aside class="note">The consent protects the lender as much as the company. Without it the contract can be void or open to challenge: Poland KSH art. 15 and 17, Estonia Commercial Code § 181(3). Use the template founder-loan for the contract itself.</aside>
+</section>
+
+<section class="clause" id="proxy" data-if="proxy" data-label="a contract between the company and its own board member">
+<h2>Who signs for the company opposite a board member</h2>
+<p>The shareholders appoint {{proxy_name|a person who is not the other party}} to represent the company when it concludes, changes or ends these contracts: {{proxy_contracts|for example transfer of copyright from A. Example; founder loan from A. Example}}.</p>
+<p>{{proxy_name}} may not transfer this authority to someone else and reports to the shareholders after signing.</p>
+<aside class="note">A board member should not sign for both sides. Poland makes it a condition of validity for almost every contract (KSH art. 210), Estonia lets the shareholders decide and choose the representative (Commercial Code § 168(1)10)), Germany forbids self-dealing unless the articles or a resolution allow it (BGB § 181). In the United Kingdom the director declares the interest (Companies Act 2006 s. 177) and members approve large asset deals (s. 190). The person appointed needs a copy of this resolution when signing.</aside>
+</section>
+
+<section class="clause" id="other" data-if="other" data-label="other matters">
+<h2>Other decisions</h2>
+<p>{{other_text|text of the resolution in one or two sentences}}.</p>
+</section>
+
+<section class="clause" id="results">
+<h2>Votes</h2>
+<table data-if="mode!=sole">
+<thead><tr><th>Resolution</th><th>For</th><th>Against</th><th>Abstained</th></tr></thead>
+<tbody>
+<tr data-each="results"><td>{{.resolution|clause or subject}}</td><td>{{.for|number}}</td><td>{{.against|number}}</td><td>{{.abstained|number}}</td></tr>
+</tbody>
+</table>
+</section>
+
+<p data-if="mode!=sole">{{objections|"No objection was recorded" or who objected and to what}}.</p>
+<p data-if="mode=sole">The sole shareholder adopts all the resolutions above.</p>
+<aside class="note">Check who may vote. A shareholder often cannot vote on a contract with themselves (Germany GmbHG § 47(4), Estonia Commercial Code § 177(1), which also covers the choice of the representative) or on their own discharge. Take such matters as separate resolutions.</aside>
+<table class="signatures">
+<tbody>
+<tr data-each="holders"><td>{{.name}}</td><td><span class="blank"></span><br>Date: <span class="blank"></span></td></tr>
+</tbody>
+</table>
+<table class="signatures" data-if="mode=meeting">
+<tr><td>Chair: {{chair}}<br><br><span class="blank"></span></td><td>Minutes: {{minute_taker}}<br><br><span class="blank"></span></td></tr>
+</table>
+</body>
+</html>

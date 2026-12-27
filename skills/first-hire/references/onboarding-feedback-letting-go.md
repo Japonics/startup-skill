@@ -4,7 +4,7 @@ Load this in workflow steps 6 to 8. Notice and appeal periods in section 4 are w
 
 ## 1. IP and confidentiality: the term list for the lawyer
 
-This skill does not draft the contract. It lists what the contract must settle, so the lawyer's hour is spent on answers.
+This section lists what the contract must settle, so the lawyer's hour is spent on answers. The employment contract itself is drafted with `employment-documents`.
 
 | Point | Employee | Contractor |
 |---|---|---|
@@ -71,7 +71,7 @@ Rules for parting differ between countries more than rules for hiring. Across th
 
 | | Reason and consent | Notice | Form | Deadline for the employee to contest | Other |
 |---|---|---|---|---|---|
-| pl | A specific reason in the letter, except in a trial contract. Pregnancy, leave and sick leave, among others, block ordinary notice | 2 weeks under 6 months of service, 1 month from 6 months, 3 months from 3 years (Labour Code Art. 36); shorter in a trial contract (Art. 34) | Written, with the reason and information on the right to go to the labour court (Art. 30) | 21 days from receiving the letter (Art. 264) | The rules on workplace bullying have been amended: ask what the company's internal rules must now contain |
+| pl | A specific reason in the letter, except in a trial contract. Pregnancy, leave and sick leave, among others, block ordinary notice | 2 weeks under 6 months of service, 1 month from 6 months, 3 months from 3 years (Labour Code Art. 36); shorter in a trial contract (Art. 34) | Written, with the reason and information on the right to go to the labour court (Art. 30) | 21 days from receiving the letter (Art. 264) | The rules on workplace bullying changed on 5 November 2026. From 10 employees the company needs written rules and procedures (Labour Code Art. 94[3a]); see `employment-documents` |
 | de | After 6 months, in a company with more than 10 people, a reason is needed: the person, their conduct or the business (KSchG sections 1 and 23) | 2 weeks in the trial period; then 4 weeks to the 15th or the end of a month; longer from 2 years (BGB section 622) | On paper and signed; an email is invalid (BGB section 623) | 3 weeks from receiving the letter (KSchG section 4), also in small companies | |
 | fr | A real reason, stated in the letter | 1 month from 6 months of service, 2 months from 2 years (Code du travail L1234-1), or longer under a collective agreement | Invitation to a meeting by letter, at least 5 working days' wait, then the letter with the reason | 12 months | Severance from a minimum length of service, by a formula in the code or a better one in the collective agreement. Parting by agreement (rupture conventionnelle): 15 days to withdraw, then official approval |
 | nl | Without the employee's consent: approval from the agency UWV (economic reasons, long illness) or the court (for example performance) | 1 month under 5 years of service, a month more for each further 5 years, to the end of a calendar month | As the procedure requires | 2 months | Transition payment from the first day: a third of a month's pay per year of service, up to a maximum set each year. With a settlement agreement the employee has 14 days to change their mind. A trial period makes it simpler |

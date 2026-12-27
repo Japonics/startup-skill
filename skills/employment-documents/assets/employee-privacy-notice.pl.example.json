@@ -1,0 +1,28 @@
+{
+  "_note": "Wymyślona spółka. Okresy inne niż ustawowe są przykładami do sprawdzenia przez prawnika.",
+  "_status": { "reviewed_by": null, "reviewed_on": null },
+  "date": "1 lutego 2027 r.",
+  "company": { "name": "Zielony Grafik sp. z o.o.", "address": "ul. Przykładowa 1, 60-001 Poznań" },
+  "privacy_contact": "dane@zielonygrafik.example",
+  "dpo": false,
+  "dpo_contact": "inspektor ochrony danych, iod@zielonygrafik.example",
+  "purposes": [
+    { "purpose": "Zawarcie i wykonanie umowy, wypłata, czas pracy i urlopy", "data": "imię i nazwisko, adres, data urodzenia, rachunek, umowa, godziny pracy, nieobecności", "basis": "art. 6 ust. 1 lit. b i c RODO, art. 22[1] KP", "keep": "czas zatrudnienia i 10 lat od końca roku, w którym ustało" },
+    { "purpose": "Ubezpieczenia i podatki", "data": "PESEL, dane do zgłoszeń, dane członków rodziny zgłaszanych do ubezpieczenia", "basis": "art. 6 ust. 1 lit. c RODO, przepisy o ubezpieczeniach społecznych i podatkach", "keep": "okresy z ustaw, potwierdzone przez księgowość" },
+    { "purpose": "Badania, zwolnienia lekarskie i wypadki", "data": "orzeczenie bez rozpoznania, okresy niezdolności do pracy, protokoły wypadków", "basis": "art. 6 ust. 1 lit. c i art. 9 ust. 2 lit. b RODO", "keep": "tak jak dokumentacja pracownicza" },
+    { "purpose": "Konta, sprzęt i bezpieczeństwo", "data": "nazwa użytkownika, logi, wykaz sprzętu", "basis": "art. 6 ust. 1 lit. f RODO", "keep": "logi 30 dni, konta do 30 dni po ustaniu zatrudnienia" },
+    { "purpose": "Zdjęcie na stronie zespołu (dobrowolnie)", "data": "zdjęcie, imię, stanowisko", "basis": "art. 6 ust. 1 lit. a RODO, zgoda", "keep": "do wycofania zgody albo odejścia" }
+  ],
+  "legitimate_interests": "bezpieczeństwo systemów oraz ustalenie i obrona roszczeń",
+  "monitoring": false,
+  "monitoring_what": "ruch wychodzący z laptopów służbowych do serwisów wymiany plików",
+  "monitoring_why": "właściwe użytkowanie narzędzi pracy i ochrona danych klientów",
+  "monitoring_keep": "30 dni",
+  "monitoring_who": "osoba prowadząca zespół techniczny i jeden członek zarządu",
+  "logs": "logowania i działania administratorów, przez 30 dni",
+  "recipients": "biuro rachunkowe, dostawca systemu kadrowego i dostawca hostingu. Aktualna lista z nazwami jest na wiki",
+  "transfer": false,
+  "transfer_detail": "dostawca systemu kadrowego w Stanach Zjednoczonych, na podstawie standardowych klauzul umownych",
+  "required_data": "imię i nazwisko, data urodzenia, adres, PESEL oraz numer rachunku płatniczego",
+  "authority": "Prezesa Urzędu Ochrony Danych Osobowych, uodo.gov.pl"
+}

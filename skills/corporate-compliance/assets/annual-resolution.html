@@ -1,0 +1,90 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="review" content="both">
+<title>Annual resolutions of the shareholders</title>
+</head>
+<body>
+<h1>Annual resolutions of the shareholders</h1>
+<p class="meta">{{company.name|company name}}, {{company.register|register and number}} · financial year {{year.from|first day}} to {{year.to|last day}} · {{date|date}} · {{place|place or "in writing"}}</p>
+<aside class="note"><strong>Form.</strong> Ordinary or text form in Germany (GmbHG § 48), the Netherlands (BW 2:238; if every shareholder is a director, signing the accounts can be enough, BW 2:210(5)) and Estonia (Commercial Code § 173). France: as the statuts say, entered in the register of decisions. United Kingdom: a private company needs no annual meeting; the directors approve the accounts and send them to the members. Poland: use the Polish version. The accounts must exist and be signed before this document.</aside>
+<section class="clause" id="meeting">
+<h2>How the resolutions are taken</h2>
+<p data-if="mode=meeting&amp;calling=formal" data-label="meeting, written vote or sole shareholder">The shareholders met after notice of {{notice_date|date}} given as the articles require.</p>
+<p data-if="mode=meeting&amp;calling=universal" data-label="how the meeting was called">The shareholders met without formal notice. The whole capital was represented and nobody objected to the meeting or its agenda.</p>
+<p data-if="mode=meeting">They received the accounts on {{sent_date|date}}. Chair: {{chair|name}}. Minutes: {{minute_taker|name}}.</p>
+<p data-if="mode=written">All shareholders received the accounts on {{sent_date|date}} and agreed to vote in writing.</p>
+<p data-if="mode=sole">The sole shareholder received the accounts on {{sent_date|date}} and decides as follows.</p>
+<table>
+<thead><tr><th>Shareholder</th><th>Shares</th><th>Votes</th></tr></thead>
+<tbody>
+<tr data-each="holders"><td>{{.name|name}}</td><td>{{.shares|number}}</td><td>{{.votes|number}}</td></tr>
+</tbody>
+</table>
+</section>
+
+<section class="clause" id="accounts">
+<h2>Annual accounts</h2>
+<p>The shareholders approve the annual accounts for the year from {{year.from}} to {{year.to}}, with a balance sheet total of {{accounts.total|amount}} and a net {{accounts.result_kind|profit or loss}} of {{accounts.result|amount}}.</p>
+<p data-if="management_report" data-label="a management report is prepared">They approve the board's report on the year.</p>
+<p data-if="audited" data-label="the accounts were audited">They have read the report of {{auditor|audit firm}} dated {{audit_date|date}}.</p>
+<aside class="note">Read the figures against the file the accountant will send to the register, to the last cent. A resolution with other numbers is the commonest reason for a returned filing.</aside>
+</section>
+
+<section class="clause" id="result">
+<h2>Profit or loss</h2>
+<p data-if="use=carry" data-label="what happens with the result">The {{accounts.result_kind}} is carried forward to the next year.</p>
+<p data-if="use=reserve">The profit goes to the reserves.</p>
+<p data-if="use=dividend">Of the profit, {{dividend.amount|amount}} is paid to the shareholders in proportion to their shares, on {{dividend.date|date}}. The rest goes to {{dividend.rest|reserves or next year}}.</p>
+<p data-if="use=cover">The loss is covered from {{cover_from|reserves or later profits}}.</p>
+<p data-if="use=dividend&amp;board_test" data-label="the board confirms that the company can pay">The board confirms that after the payment the company can still pay its debts as they fall due.</p>
+<aside class="note">Before a dividend: does a grant, a loan or the investment agreement forbid it, is there an uncovered loss from earlier years, how much tax is withheld? In the Netherlands the payment needs the board's approval after a test of liquidity, and a director who approved wrongly can be liable (BW 2:216).</aside>
+</section>
+
+<section class="clause" id="loss" data-if="serious_loss" data-label="losses have eaten a large part of the capital">
+<h2>Serious loss</h2>
+<p>The shareholders know that {{loss_facts|losses in figures against the capital}}. They decide to {{loss_plan|continue the company with this plan, add capital, or stop}}.</p>
+<aside class="note">Company law often forces this talk: Germany when half of the share capital is lost (GmbHG § 49(3)), Estonia when net assets fall below half of the capital (Commercial Code § 171(2)1)), Poland at the level in KSH art. 233. If the company cannot pay its debts, this resolution is not enough: call a lawyer today, because the time to file for insolvency is short.</aside>
+</section>
+
+<section class="clause" id="discharge" data-if="discharge" data-label="discharge for the year">
+<h2>Discharge of the board</h2>
+<p>The shareholders discharge the following board members for the time they served in the year:</p>
+<table>
+<thead><tr><th>Board member</th><th>Served</th><th>For</th><th>Against</th><th>Abstained</th></tr></thead>
+<tbody>
+<tr data-each="board"><td>{{.name|name}}</td><td>{{.period|from, to}}</td><td>{{.for|votes}}</td><td>{{.against|votes}}</td><td>{{.abstained|votes}}</td></tr>
+</tbody>
+</table>
+</section>
+
+<aside class="note">One vote per person. A shareholder who sits on the board does not vote on their own discharge (Germany GmbHG § 47(4)). Discharge is not known in every country: ask in France and the United Kingdom whether you need it.</aside>
+<section class="clause" id="next" data-if="next_year" data-label="appointments and other decisions">
+<h2>For the next year</h2>
+<p>{{next_text|for example the auditor for the next year, pay of the board, an extension of a term of office}}.</p>
+</section>
+
+<section class="clause" id="votes">
+<h2>Votes</h2>
+<table data-if="mode!=sole">
+<thead><tr><th>Resolution</th><th>For</th><th>Against</th><th>Abstained</th></tr></thead>
+<tbody>
+<tr data-each="results"><td>{{.resolution|subject}}</td><td>{{.for|votes}}</td><td>{{.against|votes}}</td><td>{{.abstained|votes}}</td></tr>
+</tbody>
+</table>
+</section>
+
+<p data-if="mode!=sole">{{objections|"No objection was recorded" or who objected}}.</p>
+<p data-if="mode=sole">The sole shareholder adopts all the resolutions above.</p>
+<p>The board files the accounts with the register by {{file_by|date from the script}}.</p>
+<table class="signatures">
+<tbody>
+<tr data-each="holders"><td>{{.name}}</td><td><span class="blank"></span></td></tr>
+</tbody>
+</table>
+<table class="signatures" data-if="mode=meeting">
+<tr><td>Chair: {{chair}}<br><br><span class="blank"></span></td><td>Minutes: {{minute_taker}}<br><br><span class="blank"></span></td></tr>
+</table>
+</body>
+</html>

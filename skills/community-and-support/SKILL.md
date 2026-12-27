@@ -155,6 +155,7 @@ A community tells you what others did. It does not tell you what is right for yo
 
 ## Related skills
 
+- `go-to-market`: when the founder looks for users, not for help.
 - `founder-wellbeing`: strain, burnout, crisis.
 - `cofounder-search` and `cofounder-conflict`: finding a partner, and repairing or ending a partnership.
 - `accelerator-selection`: judging a programme and its terms. `grants-and-programmes`: public money.

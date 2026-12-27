@@ -1,0 +1,22 @@
+{
+  "_status": {
+    "reviewed_by": null,
+    "reviewed_on": null
+  },
+  "_note": "Invented company, people and numbers. Shows a complete data file, not a recommendation.",
+  "from": "1 March 2027",
+  "gift_limit": "EUR 50",
+  "approver": "Ada Example",
+  "buyers": true,
+  "agents": true,
+  "channel": false,
+  "agent_approver": "the board",
+  "register_keeper": "Bo Example",
+  "contact": "Ada Example",
+  "contact_alternative": "Bo Example",
+  "board_name": "Ada Example",
+  "reader": "Cleo Example",
+  "company": {
+    "name": "Quaymark OÜ"
+  }
+}

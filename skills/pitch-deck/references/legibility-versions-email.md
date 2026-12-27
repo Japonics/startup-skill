@@ -91,4 +91,4 @@ Save as `startup/funding/pitch/deck-email.md`.
 
 ## 6. Slides as files
 
-The deliverable of this skill is the outline with speaker notes in markdown. If the founder asks for actual slides, use whatever the environment offers (a presentation skill or tool, or plain HTML or PDF), apply the three rules above, and keep the design plain: one typeface, two sizes, dark text on a light ground or the reverse, the heading sentence at the top, one picture or chart. Run `deck_check.py` on the outline first; a pretty slide with a label for a heading is still wrong. Do not add stock photos, invented logos or charts drawn from numbers the founder did not give.
+Slides are made from the outline when the founder asks for them: `deck-to-slides.md` says how. Write the outline first; a pretty slide with a label for a heading is still wrong. The linter counts 40 words because "On the slide" holds only the points. The sent slide may hold about 75, explanations included; the presented one about 30. Do not add stock photos, invented logos or charts drawn from numbers the founder did not give.

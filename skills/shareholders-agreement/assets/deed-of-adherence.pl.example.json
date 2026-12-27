@@ -1,0 +1,42 @@
+{
+  "_status": {
+    "reviewed_by": null,
+    "reviewed_on": null
+  },
+  "_comment": "PRZYKŁAD ZMYŚLONY.",
+  "legal_form": "spzoo",
+  "company": {
+    "name": "Szklarnia Labs sp. z o.o.",
+    "register": "KRS 0000000000, Sąd Rejonowy w Przykładowie",
+    "signatory": "Lena Wzorcowa, prezes zarządu"
+  },
+  "sha": {
+    "date": "18 marca 2027 r."
+  },
+  "deed_date": "3 września 2028 r.",
+  "newcomer": {
+    "name": "Karolina Fikcyjna",
+    "id": "PESEL 00000000002",
+    "address": "ul. Świerkowa 7, 00-000 Przykładowo",
+    "email": "karolina@fikcyjna.example",
+    "signatory": "osobiście"
+  },
+  "reason": "transfer",
+  "seller": {
+    "name": "Marek Próbny",
+    "signatory": "osobiście"
+  },
+  "shares": {
+    "number": "10",
+    "class": "zwykłe",
+    "document": "umowa sprzedaży udziałów z 3 września 2028 r."
+  },
+  "role": "pozostały wspólnik",
+  "own_terms": false,
+  "personal_rights": "udział w powoływaniu członków Rady",
+  "power": true,
+  "copy_days": 7,
+  "signing": {
+    "form": "pisemna z podpisami notarialnie poświadczonymi"
+  }
+}

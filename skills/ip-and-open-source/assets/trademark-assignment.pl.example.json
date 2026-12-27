@@ -1,0 +1,57 @@
+{
+  "_note": "Zmyślone osoby, firmy i numery. Pokazuje kompletny plik danych, a nie zalecenie.",
+  "_status": {
+    "reviewed_by": null,
+    "reviewed_on": null
+  },
+  "date": "20 grudnia 2026",
+  "scope": "all",
+  "business": false,
+  "domains": true,
+  "logo": true,
+  "price_kind": "money",
+  "name_exception": false,
+  "seller": {
+    "name": "Jan Przykładowy",
+    "register": "PESEL 00000000000",
+    "address": "ul. Wzorcowa 2, 60-000 Poznań",
+    "signatory": "Jan Przykładowy, osobiście"
+  },
+  "company": {
+    "name": "Zimna Lampa sp. z o.o.",
+    "register": "KRS 0000000000, NIP 0000000000",
+    "address": "ul. Przykładowa 1, 60-000 Poznań",
+    "signatory": "Ewa Przykładowa, pełnomocniczka powołana uchwałą wspólników z 10 grudnia 2026"
+  },
+  "part_goods": "nie dotyczy: przechodzą wszystkie",
+  "business_contract": "nie dotyczy",
+  "domain_list": "zimnalampa.example, konta Zimna Lampa w dwóch sklepach z aplikacjami",
+  "handover_days": 14,
+  "logo_document": "umowa przeniesienia praw, Ola Wzorcowa, 18 grudnia 2026",
+  "price": "6 000 zł brutto",
+  "price_date": "15 stycznia 2027",
+  "contribution": "nie dotyczy",
+  "burdens": "brak",
+  "disputes": "brak",
+  "who_records": "Spółka",
+  "record_days": 14,
+  "answer_days": 10,
+  "courts": "sąd powszechny właściwy dla siedziby Spółki",
+  "signature_form": "elektroniczna, kwalifikowane podpisy elektroniczne obu stron",
+  "marks": [
+    {
+      "mark": "ZIMNA LAMPA (słowny)",
+      "office": "Urząd Patentowy RP",
+      "number": "zgłoszenie Z.000000 z 3 czerwca 2026",
+      "classes": "9, 42",
+      "use": "w Polsce od lipca 2026"
+    },
+    {
+      "mark": "Logo: lampa nad falą",
+      "office": "EUIPO",
+      "number": "zgłoszenie 000000000 z 1 października 2026, pierwszeństwo z 3 czerwca 2026",
+      "classes": "42",
+      "use": "jeszcze nieużywany"
+    }
+  ]
+}

@@ -1,11 +1,11 @@
 ---
 name: founders-agreement
-description: Leads co-founders through every decision a founders' agreement must settle (roles, equity split and its reason, vesting and cliff, good and bad leaver, rights to code and brand, decision making and deadlock, time, pay, confidentiality, non-compete, exit), runs the equity and vesting calculators, and produces a plain-language term sheet of agreed and open points for a lawyer to draft from, with a note on how vesting is carried out in Poland, Germany, France, the Netherlands, Estonia, the United Kingdom or another country. Use when founders say "how should we split equity", "50/50 or not", "we need a founders agreement", "what is vesting and a cliff", "what happens if one of us leaves" or "prepare us for the lawyer". It is not a contract generator. Not for finding or testing a co-founder (use cofounder-search), a live dispute or a departure (use cofounder-conflict), investors' terms (use cap-table-and-terms) or employee options (use first-hire).
+description: Leads co-founders through every decision a founders' agreement must settle (roles, equity split, vesting and cliff, rights to code, decisions, deadlock, time, pay, non-compete), runs the equity and vesting calculators, and produces a term sheet of agreed and open points and then a full draft founders' agreement in English or Polish with a complete co-founder exit clause (good, neutral and bad leaver, price, option, deadline, handover) for a lawyer to edit. Covers Poland, Germany, France, the Netherlands, Estonia, the United Kingdom and other countries. Use when founders say "how should we split equity", "we need a founders agreement", "draft our co-founder agreement", "what is vesting", "write the exit clause" or "what happens if one of us leaves". Not for finding a co-founder (use cofounder-search), a live dispute or a departure (use cofounder-conflict), an agreement with investors (use shareholders-agreement) or employee options (use employee-options).
 license: MIT
 metadata:
   author: Japonics
-  version: "1.2.0"
-  knowledge-date: "2026-12-25"
+  version: "1.3.0"
+  knowledge-date: "2026-12-27"
   stage: founders
 ---
 
@@ -15,7 +15,7 @@ metadata:
 > **Review required.** The result is a working draft, not legal, tax or accounting advice. Before the founder publishes, signs, files or pays anything based on it, a lawyer qualified in the right country must check it. Say this in your reply every time, and keep the draft status line at the top of each document until the founder names who reviewed it and when.
 <!-- review:end -->
 
-The founders leave with a term sheet (`startup/founders/term-sheet`, as PDF and Word): what they agreed on fourteen points, in plain language, with the reason for the split, a vesting schedule in numbers, the questions for the lawyer and a list of what is still open. This skill does not write the contract, the articles of association or any clause meant to be signed. The cookbook articles behind it have not yet been reviewed by a lawyer, so every legal statement here is a starting point for that meeting, and the output says so on its first line.
+The founders leave with two documents. First a term sheet: what they agreed on fourteen points, in plain language, with the reason for the split, a vesting schedule in numbers and what is still open. Then, once the main points are settled, a full draft founders' agreement with its exit clause for a lawyer in the company's country to edit. The draft is not ready to sign. This skill does not write the articles of association: it lists what must go into them. No lawyer has reviewed the templates or the cookbook articles behind them, so every legal statement here is a starting point, and the output says so on its first page.
 
 ## Ground rules
 
@@ -39,7 +39,7 @@ The founders leave with a term sheet (`startup/founders/term-sheet`, as PDF and 
    - What has each put in so far, and what will each put in: cash, unpaid work, code, a domain, customers?
    - What already exists and on whose account or in whose name: code, domain, brand, designs, contracts?
    - Is there a split in mind already, an investor in sight, or a date by which this must be signed?
-4. Stop and redirect if this is not the right skill: no joint work yet (use `cofounder-search` first, and say why), someone is leaving now or the founders are in an open dispute (use `cofounder-conflict`), or an investor's term sheet is on the table (use `cap-table-and-terms` alongside).
+4. Stop and redirect if this is not the right skill: no joint work yet (use `cofounder-search` first, and say why), someone is leaving now or the founders are in an open dispute (use `cofounder-conflict`), or an investor's term sheet is on the table (use `cap-table-and-terms` and `shareholders-agreement`).
 
 ## Workflow
 
@@ -48,10 +48,10 @@ The founders leave with a term sheet (`startup/founders/term-sheet`, as PDF and 
 Tell the founders three things before any numbers:
 
 - There are two documents with two jobs. The articles of association are filed with the company register and bind the company and anyone who joins. The founders' agreement is private and binds only those who sign. Some points must be in both to work, and which ones is the first question for the lawyer.
-- The output is a list of decisions, not a contract. A template from the internet usually assumes US law and US share types. In most European limited companies founders hold their shares from day one, so "vesting" only works if there is a legally valid way to take unearned shares back.
+- The work has two stages. First a term sheet: a list of decisions, which nobody signs. Then a draft agreement, which a lawyer edits and only then the founders sign, in the form the law requires. A template from the internet usually assumes US law and US share types. In most European limited companies founders hold their shares from day one, so "vesting" only works if there is a legally valid way to take unearned shares back.
 - The order matters: goals and roles first, then the split, then vesting and leaving, then everything else. Percentages argued before goals are argued twice.
 
-Done when: the founders have confirmed the country, the legal form and that a lawyer will draft.
+Done when: the founders have confirmed the country, the legal form and that a lawyer will check and finish the draft.
 
 ### 2. Each founder answers alone
 
@@ -108,11 +108,42 @@ Check it twice. `document.py check` finds empty fields. `python3 scripts/check_t
 
 Done when: both checks pass or every remaining gap is listed under "Open points" with an owner and a date.
 
-### 8. Prepare the lawyer meeting
+### 8. Draft the agreement
+
+Go on when the points on equity, vesting and leaving are at least settled between the founders. If they are not, stop at the term sheet: a contract written over an open question hides it. If only one founder took part, say so in the reply and mark the draft as that founder's proposal.
+
+Load `references/exit-clause-by-country.md` for the company's country. Then:
+
+1. **Start from the term sheet.** `python3 scripts/agreement_data.py start` copies the points marked agreed, leaves the rest empty and lists what has to be turned into a choice by hand. Use `founders-agreement.pl.html` for a company in Poland, under Polish law; `founders-agreement.html` for every other country.
+2. **Set the situation.** `company_stage=planned` when the company does not exist yet: the agreement then has the duty to form it and to sign the option again after registration. `exists` makes the company a party. Check who may sign for it.
+3. **Go through the exit clause aloud**, one case at a time: a founder falls ill, resigns after two years, is voted out, starts a competitor. For each read out the category, the price of unearned and earned shares, who buys and by when. Correct the choices until both would accept them for themselves.
+4. **Choose the route** with the country reference: option or promise, power of attorney, mirror in the articles. Recommend the route the reference describes for the country and mark it for the lawyer.
+5. **Fill the schedule** with `agreement_data.py schedule`, then run `agreement_data.py check --terms` and `document.py check`. Fix every contradiction. Take the points under "to look at" to the lawyer.
+6. **Write out** a clean copy and, for the lawyer and the founders, a copy with notes.
+
+**Form, by country of the company:**
+
+| Country | Form of the agreement with an exit clause |
+|---|---|
+| pl | sp. z o.o.: signatures certified by a notary; PSA: writing for the whole, shares pass on entry in the register |
+| de | recorded by a notary, annexes included |
+| fr | writing; exclusion of a shareholder also in the articles |
+| nl | writing; the shares pass by a notary's deed, the duty to offer and the power to transfer go into the articles |
+| ee | writing for the promise; a notary for the transfer unless the articles waive it |
+| uk | a deed |
+| other | ask before drafting |
+
+The draft carries signature lines and the stamp DRAFT. Do not remove the stamp, do not call it ready, and do not help to sign it before a lawyer is named as the reviewer. If someone says they have no money for a lawyer, still produce the draft, say plainly what can fail without review (the exit clause first), and suggest a fixed price for checking a finished draft.
+
+Rights to code are transferred by a separate document: `ip-assignment.html` in `ip-and-open-source`, one for each founder. When an investor comes in, `shareholders-agreement` replaces this agreement in the points it names.
+
+Done when: `startup/founders/founders-agreement.md` exists, both checks pass or the gaps are listed, the notes name what the lawyer decides, and the second signing after registration has a date if the company is planned.
+
+### 9. Prepare the lawyer meeting
 
 Load `references/lawyer-handover.md`. Produce the list of documents to bring, the questions in order, and what to ask about price and scope. Append the decisions to `startup/decisions.md` with the date and who decided.
 
-Close by saying what is not done: nothing binds anyone until the lawyer's documents are signed in the required form. Until then, nobody should transfer shares, pay for them or promise them to a third person on the strength of the term sheet. Say plainly that a company lawyer in the company's country drafts and checks the agreement and that a tax adviser checks the split, the buyback price and any duty before anything is signed or paid. This holds even when the founders agree on everything.
+Close by saying what is not done: nothing binds anyone until the lawyer's documents are signed in the required form. Until then, nobody should transfer shares, pay for them or promise them to a third person on the strength of the term sheet or the draft. Say plainly that a company lawyer in the company's country edits and checks the agreement and that a tax adviser checks the split, the buyback price and any duty before anything is signed or paid. This holds even when the founders agree on everything.
 
 ## Tools
 
@@ -128,12 +159,19 @@ Run from this skill's folder. If Python is unavailable, read `tools/<id>.json` a
 | `python3 scripts/document.py start assets/founders-heads-of-terms.html startup/founders/term-sheet.json` | an empty data file with every field of the term sheet |
 | `python3 scripts/document.py check assets/founders-heads-of-terms.html startup/founders/term-sheet.json` | empty fields and open decisions |
 | `python3 scripts/check_term_sheet.py startup/founders/term-sheet.json` | statuses, stakes, vesting, open points |
-| `python3 scripts/document.py render assets/founders-heads-of-terms.html startup/founders/term-sheet.json --out startup/founders/term-sheet --pdf --docx` | the document for the lawyer |
-| `python3 scripts/document.py render assets/founders-heads-of-terms.pl.html startup/founders/term-sheet.json --out startup/founders/term-sheet --pdf --docx` | the same for a company in Poland, in Polish; use this template in `start` and `check` too |
+| `python3 scripts/document.py render assets/founders-heads-of-terms.html startup/founders/term-sheet.json --out startup/founders/term-sheet --md` | the document for the lawyer |
+| `python3 scripts/document.py render assets/founders-heads-of-terms.pl.html startup/founders/term-sheet.json --out startup/founders/term-sheet --md` | the same for a company in Poland, in Polish; use this template in `start` and `check` too |
+| `python3 scripts/agreement_data.py start assets/founders-agreement.html startup/founders/term-sheet.json startup/founders/agreement.json` | the data file of the agreement, filled with the agreed points |
+| `python3 scripts/agreement_data.py schedule startup/founders/agreement.json` | writes the table of earned shares |
+| `python3 scripts/agreement_data.py check startup/founders/agreement.json --terms startup/founders/term-sheet.json` | contradictions in stakes, vesting, prices, deadlines and form, and differences from the term sheet |
+| `python3 scripts/document.py check assets/founders-agreement.html startup/founders/agreement.json` | empty fields and open choices |
+| `python3 scripts/document.py render assets/founders-agreement.html startup/founders/agreement.json --out startup/founders/founders-agreement --md` | the draft agreement; add `--notes` and another `--out` for the copy with explanations; use the `.pl.html` template for Poland |
+
+Markdown is enough to read, correct and discuss. When the founder asks for a file to sign or send, use `--pdf` in place of `--md`; `--docx` makes a Word file if the other side wants one.
 
 Tool ids used: `how-to-split-equity`, `vesting`, `founders-agreement`. Pass the founders' own numbers and say which inputs were left at their defaults. The contribution calculator prices time and cash only: it does not price responsibility, contacts or who is harder to replace, and its result is a starting point for a conversation. Repeat any warning the tools print, and the need for a lawyer.
 
-The two scripts are this skill's own. `vesting_schedule.py` uses the cookbook calculator's formula and counts whole months. `check_term_sheet.py` reads the data file, so it works in every language as long as the statuses start with agreed, open or for the lawyer (in Polish: uzgodnione, otwarte, dla prawnika). For a company in Poland use the Polish template, which adds `legal_form` (spzoo, psa, undecided) and the provisions of the commercial companies code. For a term sheet in another language, copy the template to `startup/founders/` and translate its text, not its keys. The filled example next to the template shows every field; its companies are invented. Take values from the founder, leave unknown ones null, and never fill in `_status.reviewed_by` yourself. `--notes` prints an internal copy with the explanations: it does not go to the other side. Both read and write local files only.
+The three scripts `vesting_schedule.py`, `check_term_sheet.py` and `agreement_data.py` are this skill's own. They read and write local files only. `agreement_data.py` tests the terms against each other and against a few rules of form; it does not say whether they are fair or lawful. `vesting_schedule.py` uses the cookbook calculator's formula and counts whole months. `check_term_sheet.py` reads the data file, so it works in every language as long as the statuses start with agreed, open or for the lawyer (in Polish: uzgodnione, otwarte, dla prawnika). For a company in Poland use the Polish template, which adds `legal_form` (spzoo, psa, undecided) and the provisions of the commercial companies code. For a term sheet in another language, copy the template to `startup/founders/` and translate its text, not its keys. The filled example next to the template shows every field; its companies are invented. Take values from the founder, leave unknown ones null, and never fill in `_status.reviewed_by` yourself. `--notes` prints an internal copy with the explanations: it does not go to the other side.
 
 ## Output
 
@@ -144,7 +182,9 @@ All files go in `startup/founders/`.
 | `worksheet-<name>.md` | one founder's own answers, written alone |
 | `equity-split.md` | inputs, calculator results (each founder's view), agreed split, the reason in one sentence, control thresholds for the country, review date, dilution rule |
 | `vesting-schedule.md` | terms, the table per founder, two leaving scenarios, the leaver table with prices |
-| `term-sheet.json`, `.html`, `.pdf`, `.docx` | header note (not a contract, not reviewed), parties and company, fourteen numbered points each with status, country implementation note, open points with owner and date, questions for the lawyer, documents to bring |
+| `term-sheet.json`, `.md` | header note (not a contract, not reviewed), parties and company, fourteen numbered points each with status, country implementation note, open points with owner and date, questions for the lawyer, documents to bring |
+| `agreement.json`, `founders-agreement.md` | the draft agreement: parties, company, roles, time, pay, shares, rights, vesting, the exit clause, confidentiality, competition, decisions, deadlock, transfers, death and family, investors, disputes, term; annexes with the schedule of earned shares, the inventory, the points for the articles and a joining declaration |
+| `founders-agreement-notes.pdf` | the same with the reasons and fallback positions; internal |
 
 In the reply: the largest open points, and that a company lawyer and a tax adviser must check before anyone signs, transfers or pays.
 
@@ -162,6 +202,11 @@ Append to `startup/decisions.md`: the split and its reason, the vesting terms, t
 - Are US terms (83(b), common stock, repurchase at par by the company) absent unless the company is in fact American?
 - Are rights to existing code, the domain and the brand listed with their current holder?
 - If only one founder took part, does every point say whose position it is?
+- Does the draft agreement have a price for unearned and earned shares in all three categories, one route to get the shares, and an end date later than the last vesting month plus the buying time?
+- Do the scripts report no contradiction, and is the schedule in the annex the one the terms give?
+- Does the reply name the form of signature for the country and say what fails without it?
+- Is a founder who may be an employee named, with the question of pay for a non-compete?
+- Does the draft still carry its stamp, with nobody entered as reviewer?
 
 ## When to bring in a specialist
 
@@ -177,10 +222,12 @@ Append to `startup/decisions.md`: the split and its reason, the vesting terms, t
 - `cofounder-conflict`: a live dispute, or a founder who is leaving now.
 - `company-formation`: choosing the legal form and registering the company; some forms make vesting much easier.
 - `ip-and-open-source`: the transfer of rights to code, designs and brand in detail.
+- `shareholders-agreement`: the agreement with investors, which later replaces this one.
 - `cap-table-and-terms`: the share table, dilution, and investors' terms.
-- `first-hire`: options and equity for employees.
+- `employee-options`: options and equity for employees.
+- `company-documents`: which other documents the company needs, and when.
 - `startup-taxes-europe`: tax on shares, buybacks and founders' pay.
-- `specialist-review`: finds and briefs the lawyer who drafts from these heads of terms.
+- `specialist-review`: finds and briefs the lawyer who checks and finishes the draft.
 
 ## Sources
 

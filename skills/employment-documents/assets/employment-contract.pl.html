@@ -1,0 +1,160 @@
+<!doctype html>
+<html lang="pl">
+<head>
+<meta charset="utf-8">
+<meta name="review" content="both">
+<title>Umowa o pracę</title>
+</head>
+<body>
+<h1>Umowa o pracę</h1>
+<p class="meta">Data zawarcia: {{date|data podpisania, przed dopuszczeniem do pracy}}</p>
+
+<table>
+<thead><tr><th>Strona</th><th>Nazwa i numery</th><th>Adres</th><th>Podpisuje</th></tr></thead>
+<tbody>
+<tr><td><strong>Pracodawca</strong></td><td>{{company.name|pełna nazwa spółki}}, {{company.register|KRS, NIP, REGON}}</td><td>{{company.address|adres siedziby}}</td><td>{{company.signatory|imię, nazwisko i funkcja}}</td></tr>
+<tr><td><strong>Pracownik</strong></td><td>{{employee.name|imię i nazwisko}}</td><td>{{employee.address|adres zamieszkania}}</td><td>osobiście</td></tr>
+</tbody>
+</table>
+
+<aside class="note"><strong>Projekt do sprawdzenia przez prawnika i księgowość.</strong> Umowa zawiera to, czego wymaga art. 29 § 1 KP. Reszta informacji z art. 29 § 3 KP jest w osobnym dokumencie: employment-conditions.pl.html (termin: 7 dni od dopuszczenia do pracy, dla instytucji ubezpieczeń 30 dni). Postanowienia mniej korzystne dla pracownika niż przepisy prawa pracy są nieważne, a w ich miejsce wchodzą przepisy (art. 18 § 2 KP).</aside>
+<aside class="note"><strong>Forma i język.</strong> Na piśmie: podpisy własnoręczne albo kwalifikowane podpisy elektroniczne (art. 29 § 2 KP, art. 78[1] KC). Skan podpisu i zwykłe kliknięcie to nie jest forma pisemna. Bez niej umowa nie jest nieważna, ale trzeba potwierdzić jej warunki na piśmie, zanim ktokolwiek zacznie pracę. Umowę z osobą mieszkającą w Polsce, wykonywaną w Polsce, sporządza się po polsku. Może mieć też drugą wersję językową. Wyłącznie w języku obcym tylko na wniosek osoby, która nie jest obywatelem polskim, zna ten język i została pouczona o prawie do wersji polskiej (art. 8 ustawy o języku polskim).</aside>
+<aside class="note"><strong>Kogo to nie dotyczy.</strong> Praca pod kierownictwem, w miejscu i czasie wyznaczonym przez firmę, za wynagrodzeniem to stosunek pracy bez względu na nazwę umowy (art. 22 § 1 i 1[1] KP). Umowa o współpracy B2B jest w skillu <strong>first-hire</strong>. Umowa o pracę jedynego wspólnika z własną spółką to osobny problem ZUS: zapytaj prawnika.</aside>
+
+<section class="clause" id="type">
+<h2>Rodzaj umowy</h2>
+<p data-if="contract_type=probation" data-label="rodzaj umowy: probation (okres próbny), fixed (czas określony), indefinite (czas nieokreślony)">Strony zawierają umowę na okres próbny. Czas jej trwania: {{probation_length|na przykład 3 miesiące}}, to jest do dnia {{probation_end|data}}.</p>
+<p data-if="contract_type=probation &amp; next_fixed" data-label="po próbie planowana jest umowa na czas określony krótszy niż 12 miesięcy">Strony mają zamiar zawrzeć następnie umowę o pracę na czas określony na okres: {{next_fixed_length|na przykład 9 miesięcy}}.</p>
+<p data-if="contract_type=probation &amp; probation_extended" data-label="okres próbny wydłużony o najwyżej miesiąc z uwagi na rodzaj pracy">Strony wydłużyły okres próbny o {{probation_extra|najwyżej 1 miesiąc}} ponad okres wynikający z art. 25 § 2[2] Kodeksu pracy, ponieważ uzasadnia to rodzaj pracy: {{probation_extra_reason|konkretne uzasadnienie}}. Wydłużenie jest już uwzględnione w dacie końcowej.</p>
+<p data-if="contract_type=probation &amp; probation_absence" data-label="przedłużenie próby o czas urlopu i usprawiedliwionej nieobecności">Umowa przedłuża się o czas urlopu, a także o czas innej usprawiedliwionej nieobecności Pracownika w pracy, jeżeli takie nieobecności wystąpią.</p>
+<p data-if="contract_type=fixed">Strony zawierają umowę na czas określony, do dnia {{fixed_end|data}}.</p>
+<p data-if="contract_type=fixed &amp; fixed_exception" data-label="umowa poza limitem 33 miesięcy i 3 umów (zastępstwo, praca sezonowa, kadencja, przyczyny obiektywne)">Umowę na czas określony uzasadnia następująca przyczyna obiektywna: {{fixed_reason|cel albo okoliczności z art. 25[1] § 4 KP}}. Zawarcie umowy zaspokaja rzeczywiste okresowe zapotrzebowanie i jest niezbędne w świetle okoliczności jej zawarcia.</p>
+<p data-if="contract_type=indefinite">Strony zawierają umowę na czas nieokreślony.</p>
+<aside class="note">Okres próbny trwa najwyżej 3 miesiące. Jeżeli potem planujesz umowę na czas określony krótszy niż 6 miesięcy, próba trwa najwyżej 1 miesiąc, a gdy na co najmniej 6 i mniej niż 12 miesięcy, najwyżej 2 miesiące (art. 25 § 2 i 2[2] KP). Te dwa limity można raz wydłużyć o miesiąc, jeżeli uzasadnia to rodzaj pracy (§ 2[3]). Ponowna próba z tą samą osobą jest możliwa przy innym rodzaju pracy (§ 3).</aside>
+<aside class="note">Umowy na czas określony: razem najwyżej 33 miesiące i najwyżej trzy umowy. Kolejna staje się umową na czas nieokreślony (art. 25[1] § 1 i 3 KP). Wyjątki wymienia § 4, a przyczynę trzeba wpisać do umowy (art. 29 § 1[1] KP). Przy przyczynach obiektywnych leżących po stronie pracodawcy (§ 4 pkt 4) zawiadom okręgowego inspektora pracy w ciągu 5 dni roboczych (§ 5).</aside>
+</section>
+
+<section class="clause" id="job">
+<h2>Rodzaj pracy</h2>
+<p>Pracownik wykonuje pracę na stanowisku: {{job.title|nazwa neutralna pod względem płci}}. Bezpośredni przełożony: {{job.manager|funkcja}}.</p>
+<p>Do zadań Pracownika należy w szczególności: {{job.duties|opis, który zrozumie osoba spoza firmy}}.</p>
+<aside class="note">Zakres opisz na tyle szeroko, żeby nie zmieniać umowy co kwartał, i na tyle konkretnie, żeby dało się powiedzieć, jaki program i jakie teksty powstają "w wyniku wykonywania obowiązków". Od tego zależą prawa autorskie.</aside>
+</section>
+
+<section class="clause" id="place">
+<h2>Miejsce wykonywania pracy</h2>
+<p data-if="place_type=fixed" data-label="miejsce pracy: fixed (jedno), several (kilka)">Miejscem wykonywania pracy jest: {{place|adres}}.</p>
+<p data-if="place_type=several">Miejscami wykonywania pracy są: {{place|lista adresów albo obszar}}.</p>
+<p data-if="remote" data-label="praca zdalna uzgodniona przy zawarciu umowy">Strony uzgadniają wykonywanie pracy zdalnej częściowo lub całkowicie, w wymiarze: {{remote_days|na przykład do trzech dni w tygodniu}}. Miejsce wykonywania pracy zdalnej: {{remote_place|adres wskazany przez pracownika i uzgodniony z pracodawcą}}. Każda jego zmiana wymaga uzgodnienia z Pracodawcą.</p>
+<p data-if="remote &amp; remote_rules=annex" data-label="zasady pracy zdalnej: annex (załącznik, gdy nie ma regulaminu) albo regulation (regulamin pracy zdalnej)">Zasady pracy zdalnej określa załącznik nr <a data-ref="remote-rules"></a>, który jest porozumieniem w rozumieniu art. 67[20] § 5 Kodeksu pracy.</p>
+<p data-if="remote &amp; remote_rules=regulation">Zasady pracy zdalnej określa obowiązujący u Pracodawcy regulamin pracy zdalnej, z którym Pracownik się zapoznał.</p>
+<aside class="note">Praca zdalna to praca w miejscu wskazanym przez pracownika i każdorazowo uzgodnionym z pracodawcą (art. 67[18] KP). Praca z innego państwa zmienia ubezpieczenia, podatki i właściwe prawo, dlatego każde nowe miejsce wymaga zgody.</aside>
+</section>
+
+<section class="clause" id="hours">
+<h2>Wymiar czasu pracy</h2>
+<p>Pracownik pracuje w wymiarze: {{work_share|na przykład: pełny etat albo 1/2 etatu}}.</p>
+<p data-if="part_time" data-label="niepełny etat">Praca ponad umówiony wymiar jest dopuszczalna za zgodą Pracownika. Za każdą godzinę powyżej {{part_time_limit|liczba godzin i okres, na przykład 6 godzin na dobę}} Pracownik otrzymuje, oprócz normalnego wynagrodzenia, dodatek taki jak za godziny nadliczbowe.</p>
+<p data-if="task_time" data-label="zadaniowy czas pracy">Pracownika obowiązuje zadaniowy czas pracy. Zadania i czas potrzebny do ich wykonania w granicach norm z art. 129 Kodeksu pracy ustala Pracodawca po porozumieniu z Pracownikiem: {{task_rule|jak ustalacie i zapisujecie zadania}}.</p>
+<aside class="note">Przy niepełnym etacie umowa musi podać liczbę godzin, po której przysługuje dodatek (art. 151 § 5 KP). Zadaniowy czas pracy wolno stosować tylko, gdy uzasadnia to rodzaj, organizacja albo miejsce pracy (art. 140 KP). Nie służy do ukrywania nadgodzin.</aside>
+</section>
+
+<section class="clause" id="pay">
+<h2>Wynagrodzenie</h2>
+<p>Pracownik otrzymuje wynagrodzenie zasadnicze: {{pay_amount|kwota brutto i okres}}.</p>
+<table data-if="extras_on" data-label="inne składniki wynagrodzenia lub świadczenia">
+<thead><tr><th>Inny składnik lub świadczenie</th><th>Kwota albo zasada</th></tr></thead>
+<tbody><tr data-each="extras"><td>{{.item|składnik}}</td><td>{{.rule|kwota, warunki i termin wypłaty}}</td></tr></tbody>
+</table>
+<p>Pracodawca wypłaca wynagrodzenie {{pay_frequency|na przykład: raz w miesiącu}}, najpóźniej {{pay_day|na przykład: ostatniego dnia roboczego miesiąca}}, na rachunek płatniczy wskazany przez Pracownika.</p>
+<p>Umowa nie zakazuje Pracownikowi ujawniania wysokości własnego wynagrodzenia.</p>
+<aside class="note">Kwota nie może być niższa od płacy minimalnej obowiązującej w dniu wypłaty, w części odpowiadającej wymiarowi etatu: sprawdź ją w obwieszczeniu, nie w pamięci. Wypłata co najmniej raz w miesiącu, z dołu, najpóźniej do 10. dnia następnego miesiąca (art. 85 KP). Jeżeli chcesz stosować koszty autorskie do części wynagrodzenia, księgowość i doradca podatkowy ustalają to przed podpisaniem umowy, razem ze sposobem dokumentowania utworów. Ten wzór tego nie obejmuje.</aside>
+</section>
+
+<section class="clause" id="start">
+<h2>Rozpoczęcie pracy</h2>
+<p>Dniem rozpoczęcia pracy jest {{start|data}}.</p>
+<aside class="note">Stosunek pracy nawiązuje się w dniu określonym w umowie jako dzień rozpoczęcia pracy (art. 26 KP). Przed dopuszczeniem do pracy: orzeczenie lekarskie (art. 229), szkolenie bhp (art. 237[3]), informacja o ryzyku zawodowym (art. 226). Zgłoszenie do ZUS w ciągu 7 dni.</aside>
+</section>
+
+<section class="clause" id="confidentiality">
+<h2>Poufność</h2>
+<p>Pracownik zachowuje w tajemnicy informacje, których ujawnienie mogłoby narazić Pracodawcę na szkodę, w szczególności: kod źródłowy, dane klientów, warunki handlowe, niewydane plany i dane dostępowe.</p>
+<p>Obowiązek trwa w czasie zatrudnienia. Po jego ustaniu trwa, dopóki informacja pozostaje tajemnicą przedsiębiorstwa, a w odniesieniu do innych informacji poufnych przez {{confidentiality_years|na przykład: 2 lata}} od dnia ustania.</p>
+<p>Obowiązek nie obejmuje ogólnej wiedzy i doświadczenia zawodowego, informacji, które stały się jawne bez naruszenia umowy, ani wysokości własnego wynagrodzenia. Nie ogranicza zgłaszania naruszeń prawa, kontaktu z organami, sądem, prawnikiem i związkiem zawodowym ani składania zeznań.</p>
+<aside class="note">Obowiązek w czasie zatrudnienia wynika także z art. 100 § 2 pkt 4 i 5 KP. Kara umowna w umowie o pracę jest ryzykowna, bo odpowiedzialność materialną pracownika reguluje Kodeks pracy (art. 114 i następne). Dlatego wzór jej nie zawiera.</aside>
+</section>
+
+<section class="clause" id="ip">
+<h2>Prawa autorskie i wynalazki</h2>
+<p>Prawa majątkowe do programów komputerowych, które Pracownik stworzy w wyniku wykonywania obowiązków ze stosunku pracy, przysługują Pracodawcy.</p>
+<p>Prawa majątkowe do innych utworów, które Pracownik stworzy w wyniku wykonywania obowiązków ze stosunku pracy, w szczególności projektów graficznych, tekstów, dokumentacji i materiałów szkoleniowych, Pracodawca nabywa z chwilą ich przyjęcia. Nabywa je w całości, bez ograniczeń co do czasu i terytorium, w zakresie: {{ip_uses|pola eksploatacji, na przykład utrwalanie, zwielokrotnianie, udostępnianie w internecie, wprowadzanie do obrotu, użycie w produkcie i w promocji}}.</p>
+<p>Utwór uważa się za przyjęty bez zastrzeżeń, jeżeli Pracodawca nie zgłosi uwag w ciągu {{ip_acceptance_days|liczba}} dni od dostarczenia go albo umieszczenia w systemach Pracodawcy.</p>
+<p>Razem z prawami do utworu Pracodawca nabywa wyłączne prawo zezwalania na wykonywanie zależnego prawa autorskiego. Może zmieniać utwory, łączyć je z innymi i korzystać z ich części.</p>
+<p>Pracodawca nie ma obowiązku rozpowszechnienia utworu. Prawa nie wracają do Pracownika z tego powodu, że utwór nie został rozpowszechniony.</p>
+<p>Wynagrodzenie za pracę obejmuje nabycie praw, chyba że bezwzględnie obowiązujące przepisy przyznają Pracownikowi dodatkowe wynagrodzenie.</p>
+<p>Pracownik niezwłocznie zgłasza Pracodawcy każdy wynalazek, wzór użytkowy i wzór przemysłowy. Prawo do uzyskania ochrony na rozwiązania dokonane w wyniku wykonywania obowiązków ze stosunku pracy przysługuje Pracodawcy.</p>
+<p data-if="prior_works" data-label="pracownik ma własne wcześniejsze utwory">Załącznik nr <a data-ref="prior"></a> wymienia wcześniejsze utwory Pracownika, które pozostają jego własnością. Pracownik nie używa ich w produkcie bez licencji na piśmie.</p>
+<p>Pracownik dodaje do produktu cudze komponenty, w tym na licencjach otwartych, oraz materiały wygenerowane przez AI tylko zgodnie z zasadami Pracodawcy.</p>
+<aside class="note">Programy: art. 74 ust. 3 prawa autorskiego. Inne utwory: art. 12, czyli dopiero z chwilą przyjęcia i w granicach celu umowy o pracę. Bez własnego terminu milczenie oznacza przyjęcie dopiero po 6 miesiącach (art. 13). Bez zastrzeżenia w umowie pracownik może po dwóch latach upomnieć się o nierozpowszechniony utwór przeznaczony do rozpowszechnienia (art. 12 ust. 2). Wynalazki: art. 11 ust. 3 Prawa własności przemysłowej. Utwory sprzed zatrudnienia i utwory spoza obowiązków wymagają osobnej umowy: skill <strong>ip-and-open-source</strong>, plik ip-assignment.pl.html.</aside>
+</section>
+
+<section class="clause" id="otherwork">
+<h2>Dodatkowa praca i konflikt interesów</h2>
+<p>Pracownik może równocześnie pozostawać w stosunku pracy z innym pracodawcą albo pracować na innej podstawie.</p>
+<p>Pracownik informuje Pracodawcę o dodatkowej działalności, która może powodować konflikt interesów, w szczególności na rzecz konkurenta, klienta albo dostawcy Pracodawcy.</p>
+<p>Pracownik wyłącza się z decyzji, w której ma osobisty interes, i mówi o tym przełożonemu.</p>
+<aside class="note">Pracodawca nie może zakazać dodatkowego zatrudnienia ani niekorzystnie traktować pracownika z tego powodu, chyba że strony zawarły umowę o zakazie konkurencji albo odrębne przepisy stanowią inaczej (art. 26[1] KP). Zakaz konkurencji, w czasie zatrudnienia i po nim, wymaga odrębnej umowy na piśmie: non-compete.pl.html.</aside>
+</section>
+
+<section class="clause" id="equity" data-if="equity" data-label="planowane opcje na udziały lub akcje">
+<h2>Program opcyjny</h2>
+<p>Strony planują udział Pracownika w programie: {{equity_plan|nazwa programu}}. Przyznanie wymaga: {{equity_approval|uchwała właściwego organu}} oraz odrębnego dokumentu, który samodzielnie określa warunki. Opcje nie są składnikiem wynagrodzenia zasadniczego, a ta umowa nie tworzy prawa do nich.</p>
+</section>
+
+<section class="clause" id="ending">
+<h2>Rozwiązanie umowy</h2>
+<p>Umowę można rozwiązać na zasadach określonych w Kodeksie pracy. Okresy wypowiedzenia wynikają z art. 34 i 36 Kodeksu pracy.</p>
+<p>Najpóźniej w ostatnim dniu pracy Pracownik zwraca sprzęt, dokumenty i nośniki, a Pracodawca odbiera dostępy.</p>
+<aside class="note">Wypowiedzenie wymaga pisma, a przy umowie na czas określony i nieokreślony także prawdziwej i konkretnej przyczyny oraz pouczenia o odwołaniu do sądu pracy (art. 30 § 3 do 5 KP). Pracodawca może zwolnić pracownika z obowiązku pracy w okresie wypowiedzenia, z zachowaniem wynagrodzenia (art. 36[2] KP), więc nie trzeba tego wpisywać. Nie wysyłaj wypowiedzenia z internetowego wzoru: najpierw prawnik.</aside>
+</section>
+
+<section class="clause" id="final">
+<h2>Postanowienia końcowe</h2>
+<p>Informację o warunkach zatrudnienia z art. 29 § 3 Kodeksu pracy Pracodawca przekazuje odrębnie, najpóźniej w terminach określonych w tym przepisie.</p>
+<p>Pracownik otrzymał informację o przetwarzaniu danych osobowych. Nie jest ona zgodą.</p>
+<p>Zmiana warunków umowy wymaga formy pisemnej.</p>
+<p>W sprawach nieuregulowanych stosuje się Kodeks pracy i inne przepisy prawa pracy.</p>
+<p>Umowę sporządzono w dwóch jednakowych egzemplarzach, po jednym dla każdej ze stron.</p>
+<aside class="note">Przy kwalifikowanych podpisach elektronicznych zmień ostatnie zdanie: każda strona dostaje plik z oboma podpisami. Umowa trafia do części B akt osobowych.</aside>
+</section>
+
+<table class="signatures">
+<tr><td><strong>Pracodawca</strong></td><td><strong>Pracownik</strong></td></tr>
+<tr><td>{{company.signatory}}<br><br><span class="blank"></span><br>Data: <span class="blank"></span></td><td>{{employee.name}}<br><br><span class="blank"></span><br>Data: <span class="blank"></span></td></tr>
+</table>
+
+<section class="annex" id="remote-rules" data-if="remote &amp; remote_rules=annex">
+<h2>Zasady pracy zdalnej</h2>
+<ol class="plain">
+<li><strong>Narzędzia.</strong> Pracodawca zapewnia: {{remote_equipment|lista sprzętu i oprogramowania}}. Instaluje je, aktualizuje, serwisuje i prowadzi ich wykaz. Pracownik umożliwia aktualizacje i zgłasza awarie.</li>
+<li><strong>Koszty.</strong> Pracodawca pokrywa koszty energii elektrycznej i usług telekomunikacyjnych niezbędnych do pracy zdalnej, w postaci: {{remote_costs|ryczałt albo ekwiwalent, kwota i termin wypłaty}}. Kwotę ustalono na podstawie: {{remote_costs_basis|zużycie energii, ceny rynkowe, liczba dni}}.</li>
+<li data-if="own_tools" data-label="pracownik używa własnych narzędzi"><strong>Własny sprzęt.</strong> Pracownik używa własnych narzędzi: {{own_tools_list|lista}}. Spełniają one wymagania bhp i zasady bezpieczeństwa Pracodawcy. Ekwiwalent: {{own_tools_pay|kwota i termin}}.</li>
+<li><strong>Kontakt i obecność.</strong> Strony porozumiewają się przez: {{remote_channel|narzędzia i godziny dostępności}}. Pracownik potwierdza obecność w ten sposób: {{remote_presence|na przykład wpis w systemie czasu pracy}}.</li>
+<li><strong>Kontrola pracy, bhp i ochrony informacji.</strong> Pracodawca może przeprowadzić kontrolę w miejscu pracy zdalnej w porozumieniu z Pracownikiem, w godzinach jego pracy, po zapowiedzi z wyprzedzeniem {{remote_visit_notice|liczba}} dni. Kontrola nie narusza prywatności Pracownika i innych osób ani nie utrudnia korzystania z pomieszczeń domowych. Kontrolę można przeprowadzić także zdalnie.</li>
+<li><strong>Ochrona danych.</strong> Pracownik pracuje na zaszyfrowanym sprzęcie, przez połączenie wskazane przez Pracodawcę. Nie udostępnia sprzętu domownikom, nie drukuje danych osobowych bez potrzeby i zgłasza utratę sprzętu natychmiast. Procedury ochrony danych na potrzeby pracy zdalnej otrzymał przed jej rozpoczęciem.</li>
+<li><strong>Bhp.</strong> Przed rozpoczęciem pracy zdalnej Pracownik składa oświadczenia, że zapoznał się z oceną ryzyka zawodowego i zasadami bezpiecznej pracy zdalnej oraz że miejsce pracy zapewnia bezpieczne i higieniczne warunki.</li>
+<li><strong>Zmiana zasad.</strong> Zasady można zmienić na piśmie za zgodą obu stron. Uprawnienia do pracy zdalnej z art. 67[19] § 6 i 7 oraz do okazjonalnej pracy zdalnej z art. 67[33] Kodeksu pracy pozostają bez zmian.</li>
+</ol>
+<aside class="note">Lista odpowiada art. 67[20] § 6 pkt 2 do 8 KP. Gdy pracę zdalną wykonuje więcej osób, lepszy jest jeden regulamin po konsultacji z przedstawicielami pracowników (art. 67[20] § 4 KP). Ryczałt ma odpowiadać przewidywanym kosztom (art. 67[24] § 4 KP). Wiążący wniosek o powrót do biura w ciągu 30 dni (art. 67[22] KP) działa tylko wtedy, gdy praca zdalna zaczęła się w trakcie zatrudnienia. Jeżeli uzgodniono ją przy zawarciu umowy, zmiana wymaga porozumienia albo wypowiedzenia zmieniającego. Zmień wykaz, jeżeli w grę wchodzi praca szczególnie niebezpieczna: nie wolno jej wykonywać zdalnie (art. 67[31] § 4 KP).</aside>
+</section>
+
+<section class="annex" id="prior" data-if="prior_works">
+<h2>Wcześniejsze utwory Pracownika</h2>
+<table>
+<thead><tr><th>Utwór</th><th>Gdzie można go zobaczyć</th><th>Od kiedy</th></tr></thead>
+<tbody><tr data-each="prior_list"><td>{{.work|nazwa i jedno zdanie}}</td><td>{{.where|repozytorium albo adres}}</td><td>{{.since|rok}}</td></tr></tbody>
+</table>
+</section>
+</body>
+</html>

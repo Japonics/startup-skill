@@ -27,6 +27,20 @@ How to read this page: a source under "Opened for this skill" was opened by the 
 - [HMRC Venture Capital Schemes Manual: VCM33025, advance subscription agreements](https://www.gov.uk/hmrc-internal-manuals/venture-capital-schemes-manual/vcm33025) — Conditions for an advance subscription agreement under SEIS and the longstop date. (opened 2026-12-24)
 - [BAFA: INVEST, Zuschuss für Wagniskapital](https://www.bafa.de/DE/Wirtschaft/Beratung_Finanzierung/Invest/invest_node.html) — That a convertible loan qualifies for the German angel grant and is paid after conversion. (opened 2026-12-25)
 
+### Own term sheet: form and duties while negotiating
+- [Kodeks cywilny (consolidated text)](https://api.sejm.gov.pl/eli/acts/DU/1964/93/text/U/D19640093Lj.pdf) — Art. 66, 72, 72[1], 389: offer, bad-faith negotiation, confidentiality in negotiations, preliminary agreement. (opened 2026-12-27)
+- [Kodeks spółek handlowych (consolidated text)](https://api.sejm.gov.pl/eli/acts/DU/2000/1037/text/U/D20001037Lj.pdf) — Forms for issuing shares in an sp. z o.o. and a PSA. (opened 2026-12-27)
+- [Haufe: Beurkundungsfragen im Gesellschaftsrecht](https://www.haufe.de/id/beitrag/22-beurkundungsfragen-im-gesellschaftsrecht-1-beispielsfaelle-HI16422269.html) — A break-up payment in a letter of intent can create an indirect duty to transfer and need a notary. (opened 2026-12-27)
+- [European Commission: revised foreign investment screening framework](https://policy.trade.ec.europa.eu/news/eu-strengthens-its-foreign-investment-screening-framework-2026-06-26_en) — Regulation (EU) 2026/1386, publication and transition period. (opened 2026-12-27)
+
+### Statement of the current state: which record counts
+- [Kodeks spółek handlowych (consolidated text, December 2026)](https://api.sejm.gov.pl/eli/acts/DU/2024/18/text/U/D20240018Lj.pdf) — Art. 180, 188 and 205 for the sp. z o.o., art. 300(30) and 300(31) for the PSA. (opened 2026-12-27)
+- [GmbHG § 16](https://www.gesetze-im-internet.de/gmbhg/__16.html) — Towards the company only a person on the filed list counts as a shareholder. (opened 2026-12-27)
+- [GmbHG § 40](https://www.gesetze-im-internet.de/gmbhg/__40.html) — Who files the list of shareholders and what it contains. (opened 2026-12-27)
+- [Wetboekplus: Burgerlijk Wetboek Boek 2, artikel 194](https://wetboekplus.nl/burgerlijk-wetboek-boek-2-artikel-194-aandelenregister/) — The board keeps the register of shareholders. A private copy of the text: the official site could not be read automatically. (opened 2026-12-27)
+- [Estonian Commercial Code (English translation)](https://www.riigiteataja.ee/public-api/api/v1/en/akt/527022024004/blob-html) — § 182: the list of shareholders is kept in the commercial register. (opened 2026-12-27)
+- [Companies Act 2006, section 113](https://www.legislation.gov.uk/ukpga/2006/46/section/113) — Every company keeps a register of its members. (opened 2026-12-27)
+
 ## From the Startup Cookbook
 
 ### [The cap table from scratch](https://japonics.io/startups/cookbook/cap-table)

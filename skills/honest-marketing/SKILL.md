@@ -134,10 +134,12 @@ Permission to publish a quote, photo or logo, one file for each person, in their
 ```bash
 python3 scripts/document.py start assets/testimonial-permission.html startup/legal/claims/permissions/<person>.json     # empty data file with every field
 python3 scripts/document.py check assets/testimonial-permission.html startup/legal/claims/permissions/<person>.json     # what is missing
-python3 scripts/document.py render assets/testimonial-permission.html startup/legal/claims/permissions/<person>.json --out startup/legal/claims/permissions/<person> --pdf --docx
+python3 scripts/document.py render assets/testimonial-permission.html startup/legal/claims/permissions/<person>.json --out startup/legal/claims/permissions/<person> --md
 ```
 
-For a person in Poland, use the Polish form `assets/testimonial-permission.pl.html` in all three commands: `python3 scripts/document.py render assets/testimonial-permission.pl.html startup/legal/claims/permissions/<person>.json --out startup/legal/claims/permissions/<person> --pdf --docx`. It adds `image` (photo, video or voice, with a separate signature) and the data protection notice. Dates are written out (`20 grudnia 2026 roku`), so that a sentence does not end with two full stops.
+Markdown is enough to read, correct and discuss. When the founder asks for a file to sign or send, use `--pdf` in place of `--md`; `--docx` makes a Word file if the other side wants one.
+
+For a person in Poland, use the Polish form `assets/testimonial-permission.pl.html` in all three commands: `python3 scripts/document.py render assets/testimonial-permission.pl.html startup/legal/claims/permissions/<person>.json --out startup/legal/claims/permissions/<person> --md`. It adds `image` (photo, video or voice, with a separate signature) and the data protection notice. Dates are written out (`20 grudnia 2026 roku`), so that a sentence does not end with two full stops.
 
 Decisions: is there a reward, is a company name or logo shown. The filled example next to the template shows every field; its companies are invented. Take values from the founder, leave unknown ones null, and never fill in `_status.reviewed_by` yourself. `--notes` prints an internal copy with the explanations: it does not go to the other side. Never write or improve the quote: the person's own words go in.
 

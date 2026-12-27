@@ -1,0 +1,44 @@
+{
+  "_status": {
+    "reviewed_by": null,
+    "reviewed_on": null
+  },
+  "_note": "Zmyślona spółka, osoby i liczby. Pokazuje kompletny plik danych, nie jest rekomendacją.",
+  "checked_by": "Jan Wzorcowy",
+  "date": "3 maja 2027 r.",
+  "customer": {
+    "name": "Klinika Przykład d.o.o.",
+    "country": "Serbia",
+    "register": "00000000",
+    "owners": "Goran Przykład, 100%, odpis z rejestru z 2 maja 2027 r.",
+    "users_in": "Serbia"
+  },
+  "searches": [
+    {
+      "list": "skonsolidowana lista sankcji finansowych UE",
+      "names": "Klinika Przykład d.o.o.; Goran Przykład",
+      "date": "3 maja 2027 r.",
+      "result": "brak trafień"
+    },
+    {
+      "list": "polska lista osób i podmiotów objętych sankcjami",
+      "names": "te same",
+      "date": "3 maja 2027 r.",
+      "result": "brak trafień"
+    }
+  ],
+  "russia": "no",
+  "dualuse": "ordinary",
+  "result": "go",
+  "russia_facts": "brak",
+  "classified_by": "Jan Wzorcowy z zewnętrznym prawnikiem",
+  "class_note": "szyfrowanie transmisji standardową biblioteką, bez możliwości zmiany przez użytkownika; plik notatka-eksport.pdf",
+  "feature": "brak",
+  "next_check": "3 maja 2028 r. albo zmiana właściciela",
+  "stop_reason": "brak",
+  "asked": "nie dotyczy",
+  "asked_on": "nie dotyczy",
+  "company": {
+    "name": "Łąka Labs sp. z o.o."
+  }
+}

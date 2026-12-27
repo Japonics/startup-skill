@@ -1,0 +1,195 @@
+{
+  "_note": "Osoby i spółka są zmyślone. Założyciel odchodzi po 20 miesiącach, sprzedaje udziały nieutrwalone i zatrzymuje utrwalone. Spółkę reprezentuje pełnomocnik, a nie członek zarządu.",
+  "_status": {
+    "reviewed_by": null,
+    "reviewed_on": null
+  },
+  "legal_form": "spzoo",
+  "date": "15 stycznia 2027 r.",
+  "governing_law": "polskie",
+  "firm": {
+    "name": "Northlamp sp. z o.o.",
+    "seat": "Poznań",
+    "register": "KRS 0000000000",
+    "address": "Poznań, biuro@example.org",
+    "signatory": "Cezary Przykładowy, pełnomocnik powołany uchwałą wspólników z dnia 12 stycznia 2027 r."
+  },
+  "leaver": "Jan Przykładowy",
+  "leaver_id": "ur. 9 czerwca 1988 r.",
+  "leaver_address": "Gniezno, jan@example.org",
+  "buyers": [
+    {
+      "name": "Anna Przykładowa",
+      "id": "ur. 3 marca 1990 r.",
+      "address": "Poznań, anna@example.org"
+    }
+  ],
+  "leaving_date": "31 stycznia 2027 r.",
+  "has_agreement": true,
+  "agreement": "umowa założycieli z dnia 28 kwietnia 2025 r.",
+  "agreement_stays": "ograniczenia zbywania i zasady dotyczące spadkobierców, dla zatrzymanych Udziałów",
+  "roles": [
+    {
+      "role": "Codzienna praca",
+      "ends": "31 stycznia 2027 r.",
+      "how": "koniec umowy o świadczenie usług za porozumieniem"
+    },
+    {
+      "role": "Członek zarządu",
+      "ends": "15 stycznia 2027 r.",
+      "how": "pisemna rezygnacja"
+    },
+    {
+      "role": "Wspólnik",
+      "ends": "zostaje, z mniejszą liczbą Udziałów",
+      "how": "sprzedaż Udziałów nieutrwalonych"
+    }
+  ],
+  "on_board": true,
+  "filing_date": "22 stycznia 2027 r.",
+  "employed": false,
+  "employment_end": "31 stycznia 2027 r.",
+  "removal_date": "5 lutego 2027 r.",
+  "vesting_applies": true,
+  "buyback": true,
+  "keeps_shares": true,
+  "count": {
+    "held": 240,
+    "earned": 100,
+    "unearned": 140,
+    "sold": 140,
+    "kept": 100
+  },
+  "shares": {
+    "stake": "48%",
+    "leaver_kind": "neutralne odejście, pkt 9",
+    "price": "pkt 9 Umowy Założycieli: cena zapłacona przy założeniu Spółki, 50 zł za Udział",
+    "form": "pisemna z podpisami poświadczonymi przez notariusza",
+    "voting": "tak jak większość przy sprzedaży całej Spółki co najmniej po wycenie niezależnego biegłego",
+    "first_refusal": "pierwszeństwo ma Pozostający Założyciel, przez 30 dni, po cenie oferowanej przez osobę trzecią",
+    "tag_drag": "jak w Umowie Założycieli"
+  },
+  "sales": [
+    {
+      "buyer": "Anna Przykładowa",
+      "shares": 140,
+      "price": "7 000 zł"
+    }
+  ],
+  "transfer": "here",
+  "transfer_date": "z chwilą wpływu ceny na rachunek Odchodzącego",
+  "payment": "lump",
+  "account": "PL00 0000 0000 0000 0000 0000 0000",
+  "instalments": 6,
+  "interest": "odsetki ustawowe",
+  "security": "zastaw na Sprzedawanych Udziałach",
+  "top_up": true,
+  "top_up_until": "31 stycznia 2028 r.",
+  "top_up_percent": 50,
+  "paid_up": "w całości",
+  "consents": "zgoda małżonki z dnia 10 stycznia 2027 r.; zgoda spółki nie jest potrzebna",
+  "has_money": true,
+  "money_items": [
+    {
+      "item": "wydatki na podróże, październik do grudnia",
+      "from": "Spółka",
+      "to": "Jan Przykładowy",
+      "amount": "1 240 zł",
+      "when": "29 stycznia 2027 r."
+    }
+  ],
+  "has_guarantees": true,
+  "guarantees": [
+    {
+      "item": "poręczenie najmu biura",
+      "party": "wynajmujący",
+      "action": "zastąpione kaucją Spółki, zgoda wynajmującego z 12 stycznia 2027 r.",
+      "by": "31 stycznia 2027 r."
+    }
+  ],
+  "personal_cover": true,
+  "ip_mode": "confirmed",
+  "ip_date": "3 czerwca 2025 r.",
+  "ip_list": "lista potwierdzająca z dnia 15 stycznia 2027 r.",
+  "own_material": "brak",
+  "rights": {
+    "registered": "22 stycznia 2027 r.",
+    "handover": "22 stycznia 2027 r.",
+    "access": "31 stycznia 2027 r.",
+    "property": "31 stycznia 2027 r."
+  },
+  "questions_until": "31 marca 2027 r.",
+  "questions_hours": 6,
+  "after": {
+    "secret": "dane klientów, ceny i kod źródłowy, przez trzy lata"
+  },
+  "competition": "customers",
+  "competition_months": 6,
+  "competition_scope": "oprogramowanie do układania grafików dla gabinetów stomatologicznych",
+  "competition_territory": "Polska",
+  "competition_paid": false,
+  "competition_pay": "3 000 zł",
+  "say": {
+    "team_date": "4 stycznia 2027 r.",
+    "team": "Jan odchodzi z końcem stycznia, a do czasu zatrudnienia następcy produktem zajmuje się Anna",
+    "customers_date": "11 stycznia 2027 r.",
+    "customers": "Jan kończy u nas pracę, od dziś Waszą opiekunką jest Anna",
+    "public": "Jan odszedł w styczniu 2027 roku i pozostaje wspólnikiem"
+  },
+  "release": true,
+  "has_known_claims": true,
+  "known_claims": "zapłata za tablet kupiony 2 grudnia 2026 r., 1 600 zł, płatna do 29 stycznia 2027 r.",
+  "discharge": "udzieleniem Odchodzącemu absolutorium za okres pełnienia funkcji do 15 stycznia 2027 r.",
+  "discharge_date": "30 czerwca 2028 r.",
+  "insurance": "brak",
+  "costs": "kupująca",
+  "filings": [
+    {
+      "what": "Zmiana w zarządzie",
+      "where": "KRS",
+      "due": "22 stycznia 2027 r.",
+      "who": "Anna Przykładowa"
+    },
+    {
+      "what": "Nowa lista wspólników",
+      "where": "KRS",
+      "due": "termin ze skryptu, potwierdzony w ustawie",
+      "who": "Anna Przykładowa"
+    }
+  ],
+  "grace_days": 10,
+  "attorney": true,
+  "attorney_name": "Dorota Przykładowa, radczyni prawna",
+  "later": {
+    "first": "mediacja u mediatora z listy przy izbie radców prawnych",
+    "then": "sąd właściwy dla siedziby Spółki"
+  },
+  "form": "pisemna z podpisami poświadczonymi przez notariusza",
+  "thinking_days": 10,
+  "leaver_adviser": "Dawid Przykładowy, adwokat",
+  "company_adviser": "Filip Przykładowy, radca prawny",
+  "handover": [
+    {
+      "item": "Repozytorium kodu, rola właściciela",
+      "to": "Anna Przykładowa",
+      "by": "15 stycznia 2027 r.",
+      "done": "tak"
+    },
+    {
+      "item": "Konto hostingowe",
+      "to": "Anna Przykładowa",
+      "by": "20 stycznia 2027 r.",
+      "done": "otwarte"
+    },
+    {
+      "item": "Trzej klienci w pilotażu",
+      "to": "Anna Przykładowa",
+      "by": "22 stycznia 2027 r.",
+      "done": "otwarte"
+    }
+  ],
+  "resign_to": "do rąk członkini zarządu Anny Przykładowej",
+  "office": "członek zarządu",
+  "board_end": "15 stycznia 2027 r.",
+  "withdraw_until": "30 czerwca 2027 r."
+}

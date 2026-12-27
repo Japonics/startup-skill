@@ -1,11 +1,11 @@
 ---
 name: b2b-contracts
-description: "Prepares the contracts for one deal with a business customer, on the founder's own paper: NDA, design partner letter, pilot agreement, SaaS subscription agreement, order form, SLA, statement of work and amendment, filled with the facts of the deal as HTML, PDF and Word, plus one page that says what the company commits to and by when. Use when a founder says \"we need a contract for our first customer\", \"umowa pilotażowa\", \"umowa SaaS dla firmy\", \"NDA\", \"order form\", \"SLA, can we promise 99.9\", \"statement of work\", \"what liability cap\", \"they pay after 90 days\", \"is an electronic signature enough\", \"who may sign\", \"aneks do umowy\". Not for terms accepted online by everybody (use `terms-of-service`), a contract the other side wrote (use `contract-review`), the processing agreement (use `data-processing-agreement`) or partners who sell for you (use `partnerships-and-expansion`)."
+description: "Prepares the contracts for one deal with a business customer, on the founder's own paper: NDA, design partner letter, pilot agreement, SaaS subscription agreement, order form, SLA, statement of work and amendment, filled with the facts of the deal as Markdown, or PDF when asked, plus one page that says what the company commits to and by when. Use when a founder says \"we need a contract for our first customer\", \"umowa pilotażowa\", \"umowa SaaS dla firmy\", \"NDA\", \"order form\", \"SLA, can we promise 99.9\", \"statement of work\", \"what liability cap\", \"they pay after 90 days\", \"is an electronic signature enough\", \"who may sign\", \"aneks do umowy\". Not for terms accepted online by everybody (use `terms-of-service`), a contract the other side wrote (use `contract-review`), the processing agreement (use `data-processing-agreement`) or partners who sell for you (use `partnerships-and-expansion`)."
 license: MIT
 metadata:
   author: Japonics
-  version: "1.2.0"
-  knowledge-date: "2026-12-25"
+  version: "1.2.1"
+  knowledge-date: "2026-12-27"
   stage: customers
 ---
 
@@ -68,7 +68,7 @@ So the order is: the right documents, the facts once in one file, the few decisi
 
 7. **Adapt the wording only if needed.** Copy the template into the deal folder and change the copy: it is used instead of the original. Keep changes few and list them for the lawyer. **Polish law and Polish language:** do not translate, use the finished `assets/<name>.pl.html`. Any other language: copy, translate the whole text for that legal system, set `lang`, and let a lawyer of that country read it. Do not mix clauses of two legal systems.
 
-8. **Render and read it.** Render HTML, PDF and Word. Open the PDF and read it as the customer. Render once more with `--notes` into another folder for the founder and the lawyer. Never send that version out. Done when you have read each page.
+8. **Render and read it.** Render Markdown and read it as the customer. Make the PDF when the founder wants to sign or send it, and look at its pages. Render once more with `--notes` into another folder for the founder and the lawyer. Never send that version out. Done when you have read each page.
 
 9. **Prepare the review.** Load `references/tax-and-invoicing.md` and write the message to the accountant. Write the lawyer's list: law and country, the liability clause, all changed clauses, open points. Check on both sides who may sign (`references/form-and-signature.md` section 4). Done when the founder can send both messages.
 
@@ -80,7 +80,7 @@ Put the dates from `what-we-commit-to.md` into the calendar, each with a person.
 
 ### When the other side sends changes
 
-Run `document.py compare` with the HTML you sent and the Word file that came back. Sort, answer and negotiate as in `references/clause-guide.md` section 4.
+Run `document.py compare` with the version you sent and the file that came back. Sort, answer and negotiate as in `references/clause-guide.md` section 4.
 
 ## Tools
 
@@ -90,12 +90,12 @@ Run from this skill's directory.
 # One document: which fields, an empty data file, check, render
 python3 scripts/document.py fields  assets/pilot-agreement.html
 python3 scripts/document.py start   assets/pilot-agreement.html startup/contracts/acme/pilot-agreement.json
-python3 scripts/document.py render  assets/pilot-agreement.html startup/contracts/acme/pilot-agreement.json --out startup/contracts/acme/pilot-agreement --pdf --docx
+python3 scripts/document.py render  assets/pilot-agreement.html startup/contracts/acme/pilot-agreement.json --out startup/contracts/acme/pilot-agreement --md
 python3 scripts/document.py compare startup/contracts/acme/pack/saas-agreement.html returned.docx
 
 # A set from one file: cross-check, render all, one page of commitments
 python3 scripts/deal_pack.py check   startup/contracts/acme/deal.json
-python3 scripts/deal_pack.py render  startup/contracts/acme/deal.json --out startup/contracts/acme/pack --pdf --docx
+python3 scripts/deal_pack.py render  startup/contracts/acme/deal.json --out startup/contracts/acme/pack --md
 python3 scripts/deal_pack.py compare startup/contracts/acme/nda.json startup/contracts/acme/deal.json
 
 # Availability: percent to minutes, real history, credits for one month
@@ -106,6 +106,8 @@ python3 scripts/sla_calc.py credits assets/outages.example.csv --month 2027-03 -
 # Cookbook tools on first customers and the first price
 python3 scripts/cookbook_tool.py list
 ```
+
+Markdown is enough to read, correct and discuss. When the founder asks for a file to sign or send, use `--pdf` in place of `--md`; `--docx` makes a Word file if the other side wants one.
 
 If paths in the founder's project are elsewhere, give absolute paths. `overrides` in `deal.json` holds a value that differs in one document, for example another payment period for the statement of work. Without Python: fill the template by hand in the order of its fields, and go through the checks in `references/which-contract-when.md` section 3 with a pen.
 
@@ -131,7 +133,7 @@ Under `startup/contracts/<customer>/`:
 | File | Content |
 |---|---|
 | `deal.json`, or `<document>.json` | the facts, the single place to change them |
-| `pack/<document>.html`, `.pdf`, `.docx` | the contracts, marked DRAFT until reviewed |
+| `pack/<document>.md` | the contracts, marked DRAFT until reviewed |
 | `pack/what-we-commit-to.md` | dates, money, standing promises, what happens if it goes wrong. Internal |
 | `for-review/` | the same documents with drafting notes, for the founder and the lawyer only |
 | `review-list.md` | questions for the lawyer and the accountant, changed clauses, who may sign |

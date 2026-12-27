@@ -1,0 +1,103 @@
+<!doctype html>
+<html lang="pl">
+<head>
+<meta charset="utf-8">
+<meta name="review" content="both">
+<title>Umowa przeniesienia praw do znaków towarowych</title>
+</head>
+<body>
+<h1>Umowa przeniesienia praw do znaków towarowych</h1>
+<p class="meta">Data zawarcia: {{date|data ostatniego podpisu, nigdy wcześniejsza}}</p>
+
+<aside class="note"><strong>Do czego służy.</strong> Znak zgłosił założyciel, holding albo agencja, a sprzedaje pod nim spółka. Ta umowa przenosi znak na spółkę. Jest krótka, bo składa się ją w urzędzie. Jeżeli cena ma zostać między stronami, zapytaj rzecznika patentowego, jaki dokument wystarczy do wpisu.</aside>
+<aside class="note"><strong>Forma.</strong> Przeniesienie prawa ochronnego na znak towarowy wymaga formy pisemnej pod rygorem nieważności (art. 162 ust. 1 w związku z art. 67 ust. 2 prawa własności przemysłowej). To samo dotyczy prawa ze zgłoszenia (art. 162 ust. 6). Znak unijny: pismo podpisane przez obie strony, inaczej przeniesienie jest nieważne (rozporządzenie (UE) 2017/1001, art. 20 ust. 3). Bezpieczne są podpisy odręczne na papierze albo kwalifikowane podpisy elektroniczne (KC art. 78 i 78[1]). Profil zaufany i skan nie wystarczą.</aside>
+<aside class="note"><strong>Dwóch specjalistów.</strong> Rzecznik patentowy sprawdza znaki, formę i wpis. Doradca podatkowy sprawdza cenę przed podpisem: założyciel, który sprzedaje albo oddaje znak własnej spółce, zawiera umowę z podmiotem powiązanym, a w grę może wchodzić także VAT.</aside>
+
+<table>
+<thead><tr><th>Strona</th><th>Nazwa i numer</th><th>Adres</th><th>Podpisuje</th></tr></thead>
+<tbody>
+<tr><td><strong>Zbywca</strong></td><td>{{seller.name|dokładnie tak jak w rejestrze znaków}}, {{seller.register|KRS albo PESEL}}</td><td>{{seller.address|adres jak w rejestrze znaków}}</td><td>{{seller.signatory|imię, nazwisko i funkcja}}</td></tr>
+<tr><td><strong>Spółka</strong></td><td>{{company.name|pełna firma}}, {{company.register|KRS i NIP}}</td><td>{{company.address|adres siedziby}}</td><td>{{company.signatory|imię, nazwisko i funkcja; nigdy sam zbywca}}</td></tr>
+</tbody>
+</table>
+<aside class="note">Jeżeli rejestr pokazuje stare nazwisko albo adres, najpierw popraw wpis. Jeżeli znak ma kilku uprawnionych, podpisują wszyscy. Gdy zbywca jest członkiem zarządu sp. z o.o., spółkę reprezentuje rada nadzorcza albo pełnomocnik powołany uchwałą zgromadzenia wspólników (KSH art. 210 § 1). Jedyny wspólnik, który jest też jedynym członkiem zarządu, potrzebuje aktu notarialnego (art. 210 § 2).</aside>
+
+<section class="clause" id="transfer">
+<h2>Przeniesienie praw</h2>
+<p>Zbywca przenosi na Spółkę prawa ochronne na znaki towarowe i prawa ze zgłoszeń, które wymienia załącznik nr <a data-ref="marks"></a> (<strong>Znaki</strong>). Spółka te prawa nabywa.</p>
+<p data-if="scope=all" data-label="dla jakich towarów i usług: all (wszystkie) albo part (część)">Przeniesienie obejmuje wszystkie towary i usługi, dla których Znaki zarejestrowano albo zgłoszono.</p>
+<p data-if="scope=part">Przeniesienie obejmuje tylko następujące towary i usługi: {{part_goods|nazwy słowo w słowo z rejestru, według klas}}. Pozostałe zostają przy Zbywcy.</p>
+<p>Na Spółkę przechodzi także prawo pierwszeństwa ze zgłoszeń oraz roszczenia z tytułu naruszeń sprzed zawarcia umowy, w zakresie, w jakim prawo pozwala je przenieść.</p>
+<p data-if="business" data-label="razem ze znakami przechodzi przedsiębiorstwo lub jego część">Znaki przechodzą razem z przedsiębiorstwem albo jego częścią, na podstawie umowy: {{business_contract|tytuł i data umowy}}.</p>
+<p data-if="!business">Umowa nie obejmuje przeniesienia przedsiębiorstwa.</p>
+<aside class="note">Przeniesienie dla części towarów rozdziela markę między dwóch właścicieli i często kończy się sporem. Prawo na to pozwala (art. 162 ust. 4 prawa własności przemysłowej, a dla znaku unijnego art. 20 ust. 1 rozporządzenia), ale najpierw zapytaj rzecznika. Znak międzynarodowy z systemu madryckiego może nabyć tylko podmiot uprawniony do korzystania z tego systemu (Protokół madrycki, art. 9).</aside>
+</section>
+
+<section class="clause" id="other">
+<h2>Nazwa, logo i domeny</h2>
+<p>Zbywca przenosi na Spółkę także prawa do nazwy i wyglądu Znaków, które wynikają z samego ich używania, o ile mu przysługują.</p>
+<p data-if="domains" data-label="przechodzą też domeny i konta">Zbywca przekazuje Spółce następujące domeny i konta: {{domain_list|domeny, konta w sklepach z aplikacjami i w mediach społecznościowych}}. Dokonuje czynności wymaganych przez rejestratora albo dostawcę w ciągu {{handover_days|liczba}} dni od zawarcia umowy.</p>
+<p data-if="logo" data-label="znak zawiera logo lub grafikę">Autorskie prawa majątkowe do logo nabywa Spółka na podstawie odrębnej umowy z jego autorem: {{logo_document|tytuł, autor i data umowy}}.</p>
+<aside class="note">Uprawniony do znaku często nie jest autorem logo, a urząd tego nie bada. Z grafikiem podpisz ip-assignment.pl.html. Bez tego spółka ma znak, którego rysunku nie może zmienić.</aside>
+</section>
+
+<section class="clause" id="price">
+<h2>Cena</h2>
+<p data-if="price_kind=money" data-label="co dostaje zbywca: money (pieniądze), contribution (udziały), none (nieodpłatnie)">Spółka płaci Zbywcy cenę: {{price|kwota i waluta, netto czy brutto}}, w terminie do dnia {{price_date|data}}.</p>
+<p data-if="price_kind=contribution">Zbywca otrzymuje za Znaki: {{contribution|udziały objęte za wkład niepieniężny, z oznaczeniem uchwały albo umowy spółki}}.</p>
+<p data-if="price_kind=none">Zbywca przenosi Znaki nieodpłatnie.</p>
+<p>Prawa przechodzą na Spółkę z chwilą podpisania umowy przez obie strony, niezależnie od zapłaty.</p>
+<aside class="note">Zbywca spoza zespołu może chcieć najpierw pieniędzy: podpiszcie wtedy w dniu zapłaty. Gdy zbywcą jest założyciel, wycena chroni obie strony, bo inwestor i urząd skarbowy zapytają, skąd wzięła się cena. Przy aporcie jego przedmiot i liczbę udziałów trzeba opisać w umowie spółki (KSH art. 158 § 1).</aside>
+</section>
+
+<section class="clause" id="confirm">
+<h2>Oświadczenia Zbywcy</h2>
+<p>Zbywca oświadcza, że:</p>
+<ol>
+<li>jest jedynym uprawnionym do Znaków i może nimi rozporządzać;</li>
+<li>Znaki nie są obciążone licencją, zastawem ani prawem pierwokupu. Wyjątki: {{burdens|podmioty i daty albo: brak}};</li>
+<li>nie toczy się ani nie zapowiedziano sprzeciwu, wniosku o unieważnienie lub wygaśnięcie, procesu ani wezwania dotyczącego Znaków. Wyjątki: {{disputes|krótki opis albo: brak}};</li>
+<li>zapłacił opłaty wymagalne do dnia zawarcia umowy, a opis używania Znaków w załączniku nr <a data-ref="marks"></a> jest prawdziwy.</li>
+</ol>
+<p>Zbywca nie zapewnia, że nikt nigdy nie podważy Znaku.</p>
+<p>Zbywca naprawia szkodę, którą spowodowało jego nieprawdziwe oświadczenie, chyba że nie ponosi winy.</p>
+<aside class="note">Prawo do znaku nieużywanego przez pięć lat może wygasnąć (art. 169 ust. 1 pkt 1), więc poproś o dowody używania teraz, póki zbywca ma faktury i zrzuty ekranu. Wcześniej udzielona licencja wiąże nabywcę (art. 163 ust. 1 w związku z art. 78).</aside>
+</section>
+
+<section class="clause" id="register">
+<h2>Wpis w rejestrze</h2>
+<p>Wniosek o wpis zmiany uprawnionego składa w każdym urzędzie {{who_records|Spółka albo Zbywca}}, w ciągu {{record_days|liczba}} dni od zawarcia umowy. Opłaty urzędowe ponosi Spółka.</p>
+<p>Zbywca podpisuje formularze i składa oświadczenia, których wymagają urzędy. Jeżeli nie odpowie w ciągu {{answer_days|liczba}} dni, Spółka może złożyć tę umowę jako zgodę Zbywcy na wpis.</p>
+<p>Do czasu wpisu Zbywca niezwłocznie przekazuje Spółce każde pismo dotyczące Znaków i nie dokonuje czynności w rejestrze bez jej zgody.</p>
+<aside class="note">Zrób to od razu. Przeniesienie znaku krajowego jest skuteczne wobec osób trzecich dopiero z chwilą wpisu do rejestru (art. 162 ust. 1 w związku z art. 67 ust. 3). Przy znaku unijnym do czasu wpisu nabywca nie może powoływać się na swoje prawa (art. 20 ust. 11 rozporządzenia). Pisma od prywatnych firm, które żądają opłaty za "rejestrację", to zwykle oszustwo.</aside>
+</section>
+
+<section class="clause" id="after">
+<h2>Po przeniesieniu</h2>
+<p>Zbywca przestaje używać Znaków i oznaczeń do nich podobnych dla towarów i usług objętych umową. W granicach, na które pozwala prawo, nie podważa Znaków i nie zgłasza podobnych oznaczeń.</p>
+<p data-if="name_exception" data-label="marka zawiera nazwisko zbywcy">Zbywca może nadal posługiwać się swoim nazwiskiem jako osoba, zgodnie z uczciwymi praktykami, ale nie jako marką tych samych towarów lub usług.</p>
+</section>
+
+<section class="clause" id="final">
+<h2>Postanowienia końcowe</h2>
+<p>Stosuje się prawo polskie. Wymagania prawa właściwego dla rejestru pozostają bez zmian. Spory rozstrzyga {{courts|na przykład: sąd powszechny właściwy dla siedziby Spółki}}.</p>
+<p>Umowę zawarto w formie: {{signature_form|pisemna, podpisy odręczne obu stron; albo elektroniczna, kwalifikowane podpisy elektroniczne obu stron}}. Zmiana umowy wymaga takiej samej formy, pod rygorem nieważności.</p>
+</section>
+
+<table class="signatures">
+<tr><td><strong>Zbywca</strong></td><td><strong>Spółka</strong></td></tr>
+<tr><td>{{seller.signatory}}<br><br><span class="blank"></span></td><td>{{company.signatory}}<br><br><span class="blank"></span></td></tr>
+</table>
+
+<section class="annex" id="marks">
+<h2>Znaki</h2>
+<table>
+<thead><tr><th>Znak</th><th>Urząd</th><th>Numer i daty</th><th>Klasy</th><th>Dotychczasowe używanie</th></tr></thead>
+<tbody>
+<tr data-each="marks"><td>{{.mark|słowo albo opis logo}}</td><td>{{.office|urząd}}</td><td>{{.number|numer zgłoszenia lub prawa, data zgłoszenia, data odnowienia}}</td><td>{{.classes|klasy nicejskie}}</td><td>{{.use|od kiedy i gdzie albo: jeszcze nieużywany}}</td></tr>
+</tbody>
+</table>
+<aside class="note">Przepisz dane z rejestru w dniu podpisu, a wydruki zachowaj razem z umową.</aside>
+</section>
+</body>
+</html>

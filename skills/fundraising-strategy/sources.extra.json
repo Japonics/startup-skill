@@ -191,5 +191,16 @@
         "opened": "2026-12-25"
       }
     ]
+  },
+  {
+    "topic": "Public offers in Poland",
+    "sources": [
+      {
+        "title": "Kodeks spółek handlowych, Dz.U. 2024 item 18",
+        "url": "https://api.sejm.gov.pl/eli/acts/DU/2024/18/text.pdf",
+        "note": "Art. 182[1], 257[1], 595[1], 595[2]: no offer or promotion of sp. z o.o. shares to an unspecified audience",
+        "opened": "2026-12-27"
+      }
+    ]
   }
 ]

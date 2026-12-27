@@ -1,0 +1,84 @@
+{
+  "_note": "PRZYKŁAD ZMYŚLONY. Spółka, osoby i liczby nie istnieją.",
+  "plan_name": "Program Udziałów Wirtualnych 2027",
+  "plan_version": "1.0 z 15 stycznia 2027",
+  "approved_on": "15 stycznia 2027",
+  "company": {
+    "short": "Notatnik",
+    "name": "Notatnik sp. z o.o.",
+    "register": "KRS 0000000000 (numer zmyślony)",
+    "address": "ul. Przykładowa 1, 00-000 Warszawa",
+    "email": "program@notatnik.example"
+  },
+  "share_name": "udział o wartości nominalnej 50 zł",
+  "pool_units": "1200",
+  "pool_percent": "10%",
+  "fully_diluted": "12 000",
+  "returned_units": true,
+  "contractors": false,
+  "reading_days": "7",
+  "vesting_months": "48",
+  "cliff_months": "12",
+  "pause_unpaid": true,
+  "pause_after_days": "60",
+  "leaver_rule": "period",
+  "breach_rule": false,
+  "exit_percent": "50%",
+  "dividends": false,
+  "payment_days": "30",
+  "acceleration": "double",
+  "double_months": "12",
+  "replacement": true,
+  "vesting_step": "miesiąc",
+  "leaver_period": "48 miesięcy",
+  "option_life": "15 lat",
+  "grant_period": "5 lat",
+  "governing_law": "polskie",
+  "language": "język polski",
+  "example_rows": [
+    {
+      "step": "Sprzedaż wszystkich udziałów, cena",
+      "amount": "47 200 000 zł"
+    },
+    {
+      "step": "Długi i koszty, które obniżają cenę",
+      "amount": "1 600 000 zł"
+    },
+    {
+      "step": "Zostaje dla wszystkich",
+      "amount": "45 600 000 zł"
+    },
+    {
+      "step": "Uprzywilejowanie inwestora 4 000 000 zł z 2400 udziałów: nieużyte, bo udział w cenie daje mu więcej",
+      "amount": "0 zł"
+    },
+    {
+      "step": "Liczba do podziału: 8400 udziałów założycieli, 2400 inwestora, 600 nabytych Jednostek",
+      "amount": "11 400"
+    },
+    {
+      "step": "Wpływ na Udział Zwykły",
+      "amount": "4000 zł"
+    },
+    {
+      "step": "Cena Bazowa",
+      "amount": "600 zł"
+    },
+    {
+      "step": "Wypłata za jedną Jednostkę, przed podatkiem",
+      "amount": "3400 zł"
+    },
+    {
+      "step": "Wypłata za 30 nabytych Jednostek, przed podatkiem",
+      "amount": "102 000 zł"
+    },
+    {
+      "step": "Ta sama spółka sprzedana za 5 600 000 zł: po długach 4 000 000 zł bierze inwestor",
+      "amount": "0 zł"
+    }
+  ],
+  "_status": {
+    "reviewed_by": null,
+    "reviewed_on": null
+  }
+}

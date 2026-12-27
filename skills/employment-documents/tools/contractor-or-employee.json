@@ -1,0 +1,131 @@
+{
+  "id": "contractor-or-employee",
+  "type": "scorecard",
+  "title": {
+    "pl": "Czy to naprawdę niezależna współpraca",
+    "en": "Is this really a contractor"
+  },
+  "intro": {
+    "pl": "Odpowiadaj o tym, jak wygląda zwykły tydzień. Zapisy w umowie zostaw na bok.",
+    "en": "Answer for what a normal week looks like. Leave the wording of the contract aside."
+  },
+  "statements": [
+    {
+      "text": {
+        "pl": "Ta osoba sama decyduje, kiedy pracuje.",
+        "en": "They decide when they work."
+      },
+      "hint": {
+        "pl": "Wspólne spotkanie raz w tygodniu nie przeszkadza.",
+        "en": "One shared meeting a week is fine."
+      }
+    },
+    {
+      "text": {
+        "pl": "Sama wybiera miejsce pracy.",
+        "en": "They choose where they work."
+      }
+    },
+    {
+      "text": {
+        "pl": "Umawiacie się na wynik, a sposób pracy należy do niej.",
+        "en": "You agree on a result, and how to reach it is up to them."
+      }
+    },
+    {
+      "text": {
+        "pl": "Może odmówić zlecenia bez konsekwencji.",
+        "en": "They can turn down an assignment without consequences."
+      }
+    },
+    {
+      "text": {
+        "pl": "Może wysłać zastępstwo i to jest realne.",
+        "en": "They can send a substitute, and it could really happen."
+      },
+      "hint": {
+        "pl": "Zapis, z którego nikt nie mógłby skorzystać, nie pomaga.",
+        "en": "A clause nobody could ever use does not help."
+      }
+    },
+    {
+      "text": {
+        "pl": "Pracuje na własnym sprzęcie i opłaca własne narzędzia.",
+        "en": "They use their own equipment and pay for their own tools."
+      }
+    },
+    {
+      "text": {
+        "pl": "Ma innych klientów albo może ich mieć.",
+        "en": "They have other clients, or are free to."
+      }
+    },
+    {
+      "text": {
+        "pl": "Ponosi ryzyko: poprawia błędy na swój koszt lub odpowiada za opóźnienie.",
+        "en": "They carry risk: they fix mistakes at their own cost or answer for delays."
+      }
+    },
+    {
+      "text": {
+        "pl": "Nie prosi o zgodę na urlop, tylko informuje o przerwie.",
+        "en": "They tell you about time off instead of asking permission."
+      }
+    },
+    {
+      "text": {
+        "pl": "Nie robi tego samego, co osoba na etacie przy biurku obok.",
+        "en": "They do not do the same job as an employee at the next desk."
+      }
+    }
+  ],
+  "results": [
+    {
+      "min": 0,
+      "title": {
+        "pl": "To wygląda na etat",
+        "en": "This looks like a job"
+      },
+      "body": {
+        "pl": "Przygotuj umowę o pracę albo naprawdę zmień sposób współpracy. Sama poprawka umowy nie wystarczy. Porozmawiaj z prawnikiem przed kontrolą.",
+        "en": "Prepare an employment contract, or genuinely change how you work together. Editing the contract alone will not do. Talk to a lawyer before an inspection happens."
+      }
+    },
+    {
+      "min": 50,
+      "title": {
+        "pl": "Sytuacja jest niejasna",
+        "en": "It could go either way"
+      },
+      "body": {
+        "pl": "Spójrz na odpowiedzi „nie”, zwłaszcza o godzinach, miejscu i poleceniach. Zmień je w praktyce albo poproś urząd w swoim kraju o ocenę, jeśli ma taką procedurę.",
+        "en": "Look at your \"no\" answers, above all on hours, place and instructions. Change them in practice, or ask the authority in your country for a ruling if it offers one."
+      }
+    },
+    {
+      "min": 80,
+      "title": {
+        "pl": "To wygląda na prawdziwą współpracę firm",
+        "en": "This looks like two businesses working together"
+      },
+      "body": {
+        "pl": "Zachowaj dowody: zamówienia, odbiory, ustalenia o zakresie. Powtórz test za pół roku, bo współpraca lubi zmieniać się w etat.",
+        "en": "Keep evidence: orders, acceptance notes, agreements on scope. Repeat the test in six months, because these arrangements tend to drift into jobs."
+      }
+    }
+  ],
+  "article": {
+    "title": {
+      "pl": "Współpraca na fakturę czy etat",
+      "en": "Contractor or employee"
+    },
+    "url": {
+      "en": "https://japonics.io/startups/cookbook/contractor-or-employee",
+      "pl": "https://japonics.io/startupy/cookbook/b2b-czy-etat"
+    },
+    "chapter": "team",
+    "checkedOn": "2026-12-22",
+    "validUntil": "2027-03-31",
+    "review": "lawyer"
+  }
+}

@@ -1,0 +1,71 @@
+{
+  "_status": {
+    "reviewed_by": null,
+    "reviewed_on": null
+  },
+  "_note": "Zmyślona spółka, osoby i liczby. Pokazuje kompletny plik danych, nie jest rekomendacją.",
+  "company": {
+    "name": "Łąka Labs sp. z o.o.",
+    "register": "KRS 0000000000"
+  },
+  "date": "26 stycznia 2027 r.",
+  "place": "wideokonferencja",
+  "mode": "meeting",
+  "open_bank": true,
+  "members": [
+    {
+      "name": "Anna Przykład",
+      "present": "obecna",
+      "interest": "brak"
+    },
+    {
+      "name": "Jan Wzorcowy",
+      "present": "zdalnie",
+      "interest": "brat właściciela Druk Przykład sp. z o.o., nie głosuje nad tą umową"
+    }
+  ],
+  "bank": {
+    "name": "Bank Przykładowy",
+    "users": "Anna Przykład i Jan Wzorcowy bez ograniczeń, biuro rachunkowe tylko podgląd",
+    "dual_limit": "5000 zł"
+  },
+  "accounting": true,
+  "accountant": {
+    "name": "Biuro Rachunkowe Przykład sp. z o.o.",
+    "contact": "Anna Przykład",
+    "day": "10."
+  },
+  "duties": true,
+  "tasks": [
+    {
+      "duty": "Zgłoszenie do CRBR",
+      "who": "Jan Wzorcowy",
+      "by": "5 lutego 2027 r.",
+      "evidence": "numer potwierdzenia"
+    },
+    {
+      "duty": "NIP-8",
+      "who": "Anna Przykład",
+      "by": "10 lutego 2027 r.",
+      "evidence": "UPO"
+    }
+  ],
+  "contracts": true,
+  "contracts_list": [
+    {
+      "contract": "druk 500 ulotek",
+      "party": "Druk Przykład sp. z o.o.",
+      "value": "700 zł",
+      "signs": "Anna Przykład"
+    }
+  ],
+  "register": true,
+  "register_date": "26 stycznia 2027 r.",
+  "register_form": "dokumentu według szablonu",
+  "register_owner": "Jan Wzorcowy",
+  "other": false,
+  "other_text": "nie dotyczy",
+  "votes_text": "Wszystkie uchwały podjęto 2 głosami za, a uchwałę o druku ulotek 1 głosem za przy wstrzymaniu się Jana Wzorcowego",
+  "dissent": false,
+  "dissent_text": "nie dotyczy"
+}

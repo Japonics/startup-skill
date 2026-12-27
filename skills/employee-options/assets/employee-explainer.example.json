@@ -1,0 +1,55 @@
+{
+  "_note": "MADE-UP EXAMPLE. Company, people and figures are invented.",
+  "participant": {
+    "name": "Jaan Sample"
+  },
+  "company": {
+    "name": "Tidelog OÜ"
+  },
+  "explainer_date": "22 January 2027",
+  "instrument": "option",
+  "breach_rule": true,
+  "scenarios": [
+    {
+      "price": "1,400,000",
+      "after": "1,000,000",
+      "unit": "0.00",
+      "gain": "0"
+    },
+    {
+      "price": "3,000,000",
+      "after": "2,600,000",
+      "unit": "1.89",
+      "gain": "4,738"
+    },
+    {
+      "price": "20,000,000",
+      "after": "19,600,000",
+      "unit": "17.83",
+      "gain": "195,934"
+    }
+  ],
+  "scenario_date": "1 September 2030",
+  "scenario_units": "12,000",
+  "units": "12,000",
+  "percent": "1.00%",
+  "fully_diluted": "1,200,000",
+  "strike": "EUR 1.50",
+  "strike_total": "EUR 18,000",
+  "vesting_start": "1 September 2026",
+  "vesting_end": "1 September 2030",
+  "cliff_date": "1 September 2027",
+  "cliff_units": "3,000",
+  "vesting_step": "month",
+  "keep_rule": "until 1 February 2037",
+  "preferences_total": "EUR 1,000,000",
+  "currency": "EUR",
+  "tax_plain": "We expect tax only when you sell the shares, if you buy them at least three years after 1 February 2027 and still live and work in Estonia. Example Tax Advisers confirmed this on 25 January 2027",
+  "decide_by": "15 February 2027",
+  "contact": "Mari Example, options@tidelog.example",
+  "exercise_rule": "from 1 February 2030, or earlier if the company is sold",
+  "_status": {
+    "reviewed_by": null,
+    "reviewed_on": null
+  }
+}

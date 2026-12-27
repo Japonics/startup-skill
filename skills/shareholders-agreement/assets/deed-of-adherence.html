@@ -1,0 +1,57 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="review" content="lawyer">
+<title>Deed of adherence</title>
+</head>
+<body>
+<h1>Deed of adherence</h1>
+<p class="meta">to the shareholders' agreement of {{company.name|full name from the register}} dated {{sha.date|date of the shareholders' agreement}}. Signed on {{deed_date|date}}.</p>
+<aside class="note">One page that makes a new shareholder a party to the agreement: a buyer, an employee who exercises options, a new investor, an heir, a founder's holding company. Without it that person has shares and no duties: no duty to join a sale, no limits on transfers. Get it signed before the shares pass, not after. It has the form that the shareholders' agreement needs, because it contains the same duties to transfer shares: a notary for a German GmbH (GmbHG § 15(4)), and in other countries what references/articles-and-form.md says. "Deed" is the usual English name. Outside the United Kingdom and Ireland it is an ordinary contract unless the law asks for more.</aside>
+
+<table>
+<tbody>
+<tr><th>New shareholder</th><td>{{newcomer.name|full name}}, {{newcomer.id|date of birth, or register and number}}, {{newcomer.address|address}}, {{newcomer.email|e-mail for notices}} (the <strong>New Shareholder</strong>)</td></tr>
+<tr><th>Company</th><td>{{company.name|full name from the register}}, {{company.register|register and number}} (the <strong>Company</strong>)</td></tr>
+<tr data-if="reason=transfer" data-label="how the shares are acquired: issue (new shares), transfer or inheritance"><th>Seller</th><td>{{seller.name|full name of the shareholder who transfers}} (the <strong>Seller</strong>)</td></tr>
+</tbody>
+</table>
+
+<section class="clause" id="shares">
+<h2>The Shares</h2>
+<p data-if="reason=issue">The New Shareholder subscribes for {{shares.number|number}} new Shares of class {{shares.class|class}} in the Company under {{shares.document|name and date of the resolution or subscription agreement}}.</p>
+<p data-if="reason=transfer">The New Shareholder acquires {{shares.number|number}} Shares of class {{shares.class|class}} in the Company from the Seller under {{shares.document|name and date of the contract}}.</p>
+<p data-if="reason=inheritance">The New Shareholder has inherited {{shares.number|number}} Shares of class {{shares.class|class}} in the Company. The proof is {{shares.document|name and date of the certificate}}.</p>
+<p>Words with a capital letter mean the same as in the shareholders' agreement named above, with all changes up to today (the <strong>Agreement</strong>).</p>
+</section>
+
+<section class="clause" id="joining">
+<h2>Joining</h2>
+<p>The New Shareholder has received the full text of the Agreement and of the Articles and has had time to ask a lawyer.</p>
+<p>From the moment it holds the Shares, the New Shareholder is a party to the Agreement in the role of {{role|for example: other shareholder, Investor, or Founder}}. It has the rights and duties of that role towards all other parties, and they have the same towards the New Shareholder.</p>
+<p>These clauses bind the New Shareholder in particular: limits on transfers, the right of the others to buy first, the duty to join a sale, confidentiality, and the sharing of proceeds.</p>
+<p data-if="own_terms" data-label="are special terms agreed for the new shareholder">In addition the following applies to the New Shareholder: {{special_terms|for example: a shareholding below 1 percent has no right to monthly reports}}.</p>
+<p data-if="reason=transfer">Rights and duties of the Seller that belong to the person of the Seller do not pass to the New Shareholder: {{personal_rights|for example: the right to name a Board member, or: none}}. The Seller remains liable for its own earlier breaches.</p>
+<aside class="note">The role matters. A buyer of an investor's shares should get the investor's preference only if the articles give it to the class. A small employee shareholder should not get board rights. If the special terms change what other parties are owed, they must agree too: look at the clause on changes in the Agreement.</aside>
+</section>
+
+<section class="clause" id="acceptance">
+<h2>Acceptance</h2>
+<p>The Company accepts this deed for itself. It also accepts for the other parties, who agreed in the Agreement in advance to admit anyone who signs this text.</p>
+<p data-if="power" data-label="does the agreement ask each shareholder for a power of attorney for a forced sale">With this deed the New Shareholder signs the power of attorney and the offers that the Agreement asks of every Shareholder, in the form it asks for.</p>
+<p>The Company sends a copy to all parties within {{copy_days|number}} days and updates the list of shareholders and the register as the law requires.</p>
+</section>
+
+<section class="clause" id="law">
+<h2>Law, disputes, form</h2>
+<p>The clauses of the Agreement on law and disputes also apply to this deed. The parties sign in this form: {{signing.form|the form of the Agreement}}.</p>
+</section>
+
+<table class="signatures">
+<tr><td><strong>{{newcomer.name|full name}}</strong><br>{{newcomer.signatory|in person, or name and function}}</td><td><span class="blank"></span><br>Date: <span class="blank"></span></td></tr>
+<tr data-if="reason=transfer"><td><strong>{{seller.name|full name of the shareholder who transfers}}</strong><br>{{seller.signatory|in person, or name and function}}</td><td><span class="blank"></span><br>Date: <span class="blank"></span></td></tr>
+<tr><td><strong>{{company.name|full name from the register}}</strong><br>{{company.signatory|name and function}}</td><td><span class="blank"></span><br>Date: <span class="blank"></span></td></tr>
+</table>
+</body>
+</html>

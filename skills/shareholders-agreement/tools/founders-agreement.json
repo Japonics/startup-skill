@@ -1,0 +1,123 @@
+{
+  "id": "founders-agreement",
+  "type": "builder",
+  "title": {
+    "pl": "Notatka dla prawnika na jedną stronę",
+    "en": "A one-page note for your lawyer"
+  },
+  "intro": {
+    "pl": "Wypełnijcie razem. To zbiór ustaleń, z którego prawnik napisze umowę. Sama notatka nią nie jest.",
+    "en": "Fill it in together. It is a list of decisions a lawyer can turn into a contract. The note itself is not one."
+  },
+  "fields": [
+    {
+      "id": "people",
+      "label": {
+        "pl": "Kto i z czym wchodzi",
+        "en": "Who joins and with what"
+      },
+      "placeholder": {
+        "pl": "Anna: sprzedaż, 40 h tygodniowo, 5000 euro. Mateo: produkt, 25 h tygodniowo, kod prototypu.",
+        "en": "Anna: sales, 40 h a week, €5,000. Mateo: product, 25 h a week, prototype code."
+      },
+      "multiline": true
+    },
+    {
+      "id": "split",
+      "label": {
+        "pl": "Podział udziałów i jego powód",
+        "en": "Equity split and the reason for it"
+      },
+      "placeholder": {
+        "pl": "55/45, bo Mateo pracuje na część etatu do lipca",
+        "en": "55/45, because Mateo is part-time until July"
+      }
+    },
+    {
+      "id": "vesting",
+      "label": {
+        "pl": "Vesting: okres, próg i moment startu",
+        "en": "Vesting: period, cliff and start date"
+      },
+      "placeholder": {
+        "pl": "48 miesięcy, próg 12 miesięcy, od 1 lutego",
+        "en": "48 months, 12-month cliff, from 1 February"
+      }
+    },
+    {
+      "id": "leaving",
+      "label": {
+        "pl": "Odejście: kiedy dobre, kiedy złe i jaka cena",
+        "en": "Leaving: what is good, what is bad and at what price"
+      },
+      "placeholder": {
+        "pl": "Dobre: choroba, opieka, wspólna decyzja. Złe: praca dla konkurencji, wyprowadzenie pieniędzy.",
+        "en": "Good: illness, care duties, a joint decision. Bad: working for a competitor, taking money out."
+      },
+      "multiline": true
+    },
+    {
+      "id": "assets",
+      "label": {
+        "pl": "Co już powstało i gdzie leży",
+        "en": "What already exists and where it is"
+      },
+      "placeholder": {
+        "pl": "Prototyp na koncie Mateo, domena kupiona przez Annę, logo od grafika bez umowy",
+        "en": "Prototype on Mateo's account, domain bought by Anna, logo from a designer without a contract"
+      },
+      "multiline": true
+    },
+    {
+      "id": "decisions",
+      "label": {
+        "pl": "Decyzje wspólne i limit samodzielnych wydatków",
+        "en": "Joint decisions and the limit on solo spending"
+      },
+      "placeholder": {
+        "pl": "Wspólnie: nowy wspólnik, sprzedaż firmy, pożyczki. Samodzielnie do 500 euro.",
+        "en": "Joint: new shareholders, selling the company, loans. Alone up to €500."
+      }
+    },
+    {
+      "id": "deadlock",
+      "label": {
+        "pl": "Co robimy, gdy nie ma zgody",
+        "en": "What we do when we cannot agree"
+      },
+      "placeholder": {
+        "pl": "Tydzień przerwy, mediator, potem wykup według wyceny",
+        "en": "A week's pause, a mediator, then a buyout at a valuation"
+      }
+    },
+    {
+      "id": "work",
+      "label": {
+        "pl": "Inne zajęcia i czas poza firmą",
+        "en": "Other work and time outside the company"
+      },
+      "placeholder": {
+        "pl": "Mateo zostaje na etacie do lipca. Zlecenia dla konkurencji: nie.",
+        "en": "Mateo keeps his job until July. Work for competitors: no."
+      }
+    }
+  ],
+  "template": {
+    "pl": "USTALENIA WSPÓLNIKÓW\nNotatka do rozmowy z prawnikiem. Nie jest umową.\n\n1. Wspólnicy i wkład\n[[people]]\n\n2. Podział udziałów\n[[split]]\n\n3. Vesting\n[[vesting]]\n\n4. Odejście\n[[leaving]]\n\n5. Kod, domena, projekty\n[[assets]]\n\n6. Decyzje\n[[decisions]]\n\n7. Pat\n[[deadlock]]\n\n8. Inne zajęcia\n[[work]]\n\nPYTANIA DO PRAWNIKA\n1. Które z tych ustaleń muszą trafić do umowy spółki, żeby wiązały spółkę i nowych wspólników?\n2. Jaka forma jest potrzebna, żeby odkup udziałów dało się wykonać bez zgody odchodzącej osoby?\n3. Czy cena przy złym odejściu obroni się w sądzie?\n4. Jak przenieść na spółkę to, co powstało przed jej założeniem?\n5. Co się dzieje z udziałami po śmierci, rozwodzie i przy długach wspólnika?\n6. Jakie podatki pojawią się przy odkupie?",
+    "en": "WHAT THE CO-FOUNDERS AGREED\nA note for a meeting with a lawyer. Not a contract.\n\n1. Co-founders and contributions\n[[people]]\n\n2. Equity split\n[[split]]\n\n3. Vesting\n[[vesting]]\n\n4. Leaving\n[[leaving]]\n\n5. Code, domain, designs\n[[assets]]\n\n6. Decisions\n[[decisions]]\n\n7. Deadlock\n[[deadlock]]\n\n8. Other work\n[[work]]\n\nQUESTIONS FOR THE LAWYER\n1. Which of these points must go into the articles of association to bind the company and new shareholders?\n2. What form is needed so the share buyback works without the leaver's cooperation?\n3. Will the price for a bad leaver stand up in court?\n4. How do we transfer to the company what was made before it existed?\n5. What happens to shares on death, divorce or a shareholder's debts?\n6. What taxes come up on a buyback?"
+  },
+  "article": {
+    "title": {
+      "pl": "Umowa founderska bez niespodzianek",
+      "en": "A founders' agreement without surprises"
+    },
+    "url": {
+      "en": "https://japonics.io/startups/cookbook/founders-agreement",
+      "pl": "https://japonics.io/startupy/cookbook/umowa-founderska"
+    },
+    "chapter": "cofounders",
+    "checkedOn": "2026-12-22",
+    "validUntil": "2027-06-20",
+    "review": "lawyer"
+  }
+}

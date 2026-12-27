@@ -1,0 +1,19 @@
+{
+  "_note": "Wymyślone osoby i firmy. Podwyżka i praca zdalna w trakcie zatrudnienia.",
+  "_status": { "reviewed_by": null, "reviewed_on": null },
+  "number": 1,
+  "date": "20 września 2027 r.",
+  "company": { "name": "Zielony Grafik sp. z o.o.", "address": "ul. Przykładowa 1, 60-001 Poznań", "signatory": "Anna Przykładowa, prezes zarządu" },
+  "employee": { "name": "Maria Modelowa" },
+  "contract_date": "22 stycznia 2027 r.",
+  "effective": "1 października 2027 r.",
+  "changes": [ { "clause": "5.1 Wynagrodzenie", "old": "9500 zł brutto miesięcznie", "new": "Pracownik otrzymuje wynagrodzenie zasadnicze: 10 200 zł brutto miesięcznie." } ],
+  "fixed_extended": false,
+  "new_end": "31 stycznia 2029 r.",
+  "total_length": "24 miesiące",
+  "chain_number": 2,
+  "remote_start": true,
+  "remote_days": "dwa dni w tygodniu",
+  "remote_place": "ul. Wzorcowa 5, 60-002 Poznań",
+  "remote_rules_doc": "porozumienie o zasadach pracy zdalnej z dnia 20 września 2027 r."
+}

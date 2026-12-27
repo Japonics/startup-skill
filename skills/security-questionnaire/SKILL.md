@@ -150,15 +150,17 @@ python3 scripts/questionnaire_match.py --check-bank --bank startup/security/answ
 # Fill a customer's questionnaire. Writes answers.csv (for the customer) and review.csv (internal)
 python3 scripts/questionnaire_match.py startup/security/acme/questions.csv --bank startup/security/answer-bank.json --out startup/security/acme
 
-# The overview as PDF and Word
+# The overview as a document
 python3 scripts/document.py start  assets/information-security-overview.html startup/security/overview.json
 python3 scripts/document.py check  assets/information-security-overview.html startup/security/overview.json
-python3 scripts/document.py render assets/information-security-overview.html startup/security/overview.json --out startup/security/overview --pdf --docx
+python3 scripts/document.py render assets/information-security-overview.html startup/security/overview.json --out startup/security/overview --md
 
 # Cookbook tools: a security checklist, and what customer data may go into an AI service
 python3 scripts/cookbook_tool.py show security
 python3 scripts/cookbook_tool.py show customer-data-in-ai
 ```
+
+Markdown is enough to read, correct and discuss. When the founder asks for a file to sign or send, use `--pdf` in place of `--md`; `--docx` makes a Word file if the other side wants one.
 
 `--question-column` names the column if the script picks the wrong one. `--max-age` changes the 180 days after which an answer must be checked again. `--force` overwrites earlier output, so check for edits by hand first. The bank may also be a CSV file with `|` between list items.
 
@@ -172,7 +174,7 @@ Write to `startup/security/`:
 
 - `answer-bank.json`, `evidence-register.csv`, `gap-plan.md`, `policies.md`: once, for all customers. Internal.
 - `<customer>/questions.csv`, `answers.csv`, `review.csv`, `sent-<date>.csv`. Use a short code if the folder is shared.
-- `overview.json`, `.pdf`, `.docx`, and `trust-page.md`.
+- `overview.json`, `.md`, and `trust-page.md`.
 - One line in `startup/decisions.md` for certification and for each accepted gap.
 
 In the reply: how many answers are ready, how many are held and why, the three gaps that matter most, what to send today, and what needs the lawyer. Not all lines.

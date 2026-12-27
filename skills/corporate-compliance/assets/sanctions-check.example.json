@@ -1,0 +1,44 @@
+{
+  "_status": {
+    "reviewed_by": null,
+    "reviewed_on": null
+  },
+  "_note": "Invented company, people and numbers. Shows a complete data file, not a recommendation.",
+  "checked_by": "Bo Example",
+  "date": "3 May 2027",
+  "customer": {
+    "name": "Marina Example d.o.o.",
+    "country": "Serbia",
+    "register": "00000000",
+    "owners": "Goran Example, 100%, register extract of 2 May 2027",
+    "users_in": "Serbia"
+  },
+  "searches": [
+    {
+      "list": "EU consolidated financial sanctions list",
+      "names": "Marina Example d.o.o.; Goran Example",
+      "date": "3 May 2027",
+      "result": "no match"
+    },
+    {
+      "list": "national list, if one exists",
+      "names": "the same",
+      "date": "3 May 2027",
+      "result": "no match"
+    }
+  ],
+  "russia": "no",
+  "dualuse": "ordinary",
+  "result": "go",
+  "russia_facts": "none",
+  "classified_by": "Bo Example with an outside lawyer",
+  "class_note": "encryption of data in transit by a standard library, not changeable by the user; file export-note.pdf",
+  "feature": "none",
+  "next_check": "3 May 2028, or a change of owner",
+  "stop_reason": "none",
+  "asked": "none",
+  "asked_on": "none",
+  "company": {
+    "name": "Quaymark OÜ"
+  }
+}

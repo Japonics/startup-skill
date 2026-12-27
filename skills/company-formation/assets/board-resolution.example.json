@@ -1,0 +1,71 @@
+{
+  "_status": {
+    "reviewed_by": null,
+    "reviewed_on": null
+  },
+  "_note": "Invented company, people and numbers. Shows a complete data file, not a recommendation.",
+  "company": {
+    "name": "Quaymark OÜ",
+    "register": "Estonian commercial register 00000000"
+  },
+  "date": "26 January 2027",
+  "place": "video call",
+  "mode": "meeting",
+  "open_bank": true,
+  "members": [
+    {
+      "name": "Ada Example",
+      "present": "yes",
+      "interest": "none"
+    },
+    {
+      "name": "Bo Example",
+      "present": "by video",
+      "interest": "brother of the owner of Harbour Print OÜ, does not vote on that contract"
+    }
+  ],
+  "bank": {
+    "name": "Example Bank",
+    "users": "Ada Example and Bo Example, full access; the accountant, read only",
+    "dual_limit": "EUR 2,000"
+  },
+  "accounting": true,
+  "accountant": {
+    "name": "Ledger Example OÜ",
+    "contact": "Ada Example",
+    "day": "10th"
+  },
+  "duties": true,
+  "tasks": [
+    {
+      "duty": "Beneficial owners checked in the e-Business Register",
+      "who": "Bo Example",
+      "by": "29 January 2027",
+      "evidence": "screenshot in the company folder"
+    },
+    {
+      "duty": "VAT decision with the accountant",
+      "who": "Ada Example",
+      "by": "5 February 2027",
+      "evidence": "email from the accountant"
+    }
+  ],
+  "contracts": true,
+  "contracts_list": [
+    {
+      "contract": "printing of 500 leaflets",
+      "party": "Harbour Print OÜ",
+      "value": "EUR 180",
+      "signs": "Ada Example"
+    }
+  ],
+  "register": true,
+  "register_date": "26 January 2027",
+  "register_form": "a working copy next to the commercial register",
+  "register_owner": "Bo Example",
+  "other": false,
+  "other_text": "none",
+  "votes_text": "All resolutions were adopted by 2 votes, the leaflet contract by 1 vote with Bo Example abstaining",
+  "dissent": false,
+  "dissent_text": "none"
+}

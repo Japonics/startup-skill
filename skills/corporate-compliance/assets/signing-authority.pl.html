@@ -1,0 +1,54 @@
+<!doctype html>
+<html lang="pl">
+<head>
+<meta charset="utf-8">
+<meta name="review" content="lawyer">
+<title>Matryca uprawnień do decyzji i podpisu</title>
+</head>
+<body>
+<h1>Matryca uprawnień do decyzji i podpisu</h1>
+<p class="meta">{{company.name|firma spółki}} · obowiązuje od {{from|data}} · przyjęta przez {{approved_by|zarząd albo zgromadzenie wspólników, data}}</p>
+<aside class="note"><strong>Forma.</strong> Uchwała wewnętrzna. Osoba spoza zarządu potrzebuje osobnego umocowania. Pełnomocnictwo ogólne wymaga formy pisemnej pod rygorem nieważności, a do czynności w formie szczególnej tej samej formy (art. 99 KC). Prokurę ustanawia się za zgodą wszystkich członków zarządu (art. 208 § 6 KSH) i zgłasza do KRS.</aside>
+<section class="clause" id="outside">
+<h2>Reprezentacja na zewnątrz</h2>
+<p>Według KRS spółkę reprezentuje: {{register_rule|np. dwóch członków zarządu łącznie}}.</p>
+<p>Matryca wiąże wewnątrz spółki. Umowa podpisana zgodnie z reprezentacją ujawnioną w KRS jest ważna także wtedy, gdy naruszono matrycę.</p>
+<aside class="note">Prawa członka zarządu do reprezentowania spółki nie można ograniczyć ze skutkiem wobec osób trzecich (art. 204 § 2 KSH). Naruszenie matrycy oznacza odpowiedzialność wobec spółki.</aside>
+</section>
+
+<section class="clause" id="matrix">
+<h2>Kto decyduje i kto podpisuje</h2>
+<table>
+<thead><tr><th>Czynność</th><th>Do kwoty</th><th>Decyduje</th><th>Podpisuje</th><th>Uwagi</th></tr></thead>
+<tbody>
+<tr data-each="rows"><td>{{.what|np. umowa z dostawcą}}</td><td>{{.limit|kwota albo „każda”}}</td><td>{{.decides|osoba lub organ}}</td><td>{{.signs|osoba}}</td><td>{{.note|druga para oczu, forma}}</td></tr>
+</tbody>
+</table>
+</section>
+
+<p>Wartość umowy to suma świadczeń za cały okres związania. Umów nie dzieli się w celu ominięcia limitu.</p>
+<aside class="note">Umowę z członkiem zarządu podpisuje rada nadzorcza albo pełnomocnik z uchwały wspólników (art. 210 KSH), nigdy drugi członek zarządu. Umowa pożyczki i poręczenia z członkiem zarządu wymaga też zgody zgromadzenia (art. 15 KSH).</aside>
+<section class="clause" id="bank">
+<h2>Płatności</h2>
+<p>Płatność do {{pay_single|kwota}} zatwierdza jedna osoba, a powyżej tej kwoty dwie. Uprawnieni: {{pay_people|imiona i nazwiska}}. Osoba, która wprowadza płatność, jej nie zatwierdza.</p>
+<p>Zmianę rachunku dostawcy potwierdza się telefonicznie, pod numerem z umowy, przed pierwszą płatnością.</p>
+<p data-if="cards" data-label="karty firmowe">Karty firmowe: {{card_rules|kto, limit miesięczny, dokumenty}}.</p>
+<aside class="note">Ustaw te same limity w banku. Rachunek polskiego podatnika VAT sprawdza się też na białej liście: szczegóły podaje księgowy.</aside>
+</section>
+
+<section class="clause" id="shareholders" data-if="reserved" data-label="sprawy zastrzeżone ustawą, umową spółki lub umową inwestycyjną">
+<h2>Sprawy zastrzeżone dla wspólników</h2>
+<p>{{reserved_text|wykaz z umowy spółki i umowy inwestycyjnej}}.</p>
+<aside class="note">Bez innego postanowienia umowy uchwały wspólników wymagają m.in. zobowiązania przewyższające dwukrotność kapitału zakładowego (art. 230 KSH) oraz sprawy z art. 228 KSH.</aside>
+</section>
+
+<section class="clause" id="absence">
+<h2>Zastępstwo i odejście</h2>
+<p>W czasie nieobecności zastępuje: {{substitute|imię i nazwisko}}. W dniu odejścia osoby pełnomocnictwa, dostęp do banku i konta do podpisu odbiera {{revoker|imię i nazwisko}}.</p>
+</section>
+
+<table class="signatures">
+<tr><td>W imieniu zarządu: {{board_name|imię i nazwisko}}<br><br><span class="blank"></span></td></tr>
+</table>
+</body>
+</html>

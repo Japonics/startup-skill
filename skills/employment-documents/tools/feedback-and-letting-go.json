@@ -1,0 +1,100 @@
+{
+  "id": "feedback-and-letting-go",
+  "type": "builder",
+  "title": {
+    "pl": "Plan rozmowy o problemie w pracy",
+    "en": "A plan for talking about a problem at work"
+  },
+  "intro": {
+    "pl": "Przygotuj to przed rozmową. Po niej wyślij podsumowanie i zachowaj kopię.",
+    "en": "Prepare this before you talk. Afterwards send it as a summary and keep a copy."
+  },
+  "fields": [
+    {
+      "id": "name",
+      "label": {
+        "pl": "Imię",
+        "en": "Name"
+      },
+      "placeholder": {
+        "pl": "Clara",
+        "en": "Clara"
+      }
+    },
+    {
+      "id": "fact",
+      "label": {
+        "pl": "Co się stało, z datą",
+        "en": "What happened, with a date"
+      },
+      "placeholder": {
+        "pl": "12 i 14 stycznia dwa zgłoszenia czekały na odpowiedź ponad dwa dni",
+        "en": "On 12 and 14 January two tickets waited more than two days for an answer"
+      },
+      "multiline": true
+    },
+    {
+      "id": "effect",
+      "label": {
+        "pl": "Jaki był skutek",
+        "en": "What it caused"
+      },
+      "placeholder": {
+        "pl": "Jeden klient zrezygnował z umowy",
+        "en": "One customer cancelled"
+      }
+    },
+    {
+      "id": "expect",
+      "label": {
+        "pl": "Czego oczekujesz, mierzalnie",
+        "en": "What you expect, measurably"
+      },
+      "placeholder": {
+        "pl": "Pierwsza odpowiedź do 4 godzin roboczych",
+        "en": "First answer within 4 working hours"
+      }
+    },
+    {
+      "id": "help",
+      "label": {
+        "pl": "Co dasz od siebie",
+        "en": "What you will provide"
+      },
+      "placeholder": {
+        "pl": "Szablony odpowiedzi i pół godziny wspólnego przeglądu w poniedziałki",
+        "en": "Reply templates and a half-hour review together on Mondays"
+      },
+      "multiline": true
+    },
+    {
+      "id": "date",
+      "label": {
+        "pl": "Kiedy wracacie do tematu",
+        "en": "When you will come back to it"
+      },
+      "placeholder": {
+        "pl": "16 lutego, 10:00",
+        "en": "16 February, 10:00"
+      }
+    }
+  ],
+  "template": {
+    "pl": "Podsumowanie rozmowy: [[name]]\n\nCo się stało: [[fact]].\nSkutek: [[effect]].\n\nPytanie na początek: jak to wygląda z Twojej strony i czego brakuje, żeby było inaczej?\n\nOczekiwanie: [[expect]].\nWsparcie ode mnie: [[help]].\nWracamy do tego: [[date]].\n\nJeśli coś zapisuję niedokładnie, popraw mnie w odpowiedzi.",
+    "en": "Summary of our conversation: [[name]]\n\nWhat happened: [[fact]].\nEffect: [[effect]].\n\nOpening question: how does this look from your side, and what is missing for it to go differently?\n\nWhat I expect: [[expect]].\nWhat I will provide: [[help]].\nWe come back to this on: [[date]].\n\nIf I have written anything down wrongly, correct me in your reply."
+  },
+  "article": {
+    "title": {
+      "pl": "Informacja zwrotna i rozstanie z pracownikiem",
+      "en": "Feedback and letting someone go"
+    },
+    "url": {
+      "en": "https://japonics.io/startups/cookbook/feedback-and-letting-go",
+      "pl": "https://japonics.io/startupy/cookbook/informacja-zwrotna-i-rozstanie"
+    },
+    "chapter": "team",
+    "checkedOn": "2026-12-22",
+    "validUntil": "2027-06-20",
+    "review": "lawyer"
+  }
+}

@@ -1,12 +1,13 @@
 # Contracts and other documents
 
-Contracts are HTML templates. The facts of a deal sit in a JSON file. `scripts/document.py` puts them together and writes HTML, PDF and Word.
+Contracts are HTML templates. The facts of a deal sit in a JSON file. `scripts/document.py` puts them together and writes Markdown, and HTML, PDF or Word when somebody asks.
 
 Why this way:
 
-- **HTML** is text: an agent can read it, change one clause and see the difference in git. A Word template hides its structure.
-- **PDF** is what people sign. It cannot shift between computers.
-- **Word** is what the other side's lawyer asks for, because they mark changes in it. A contract offered only as PDF comes back as a scan with handwriting.
+- **HTML** holds the template: it is text, an agent can change one clause and see the difference in git, and it carries what Markdown cannot: variants, clause numbers, references, drafting notes.
+- **Markdown** is what the founder gets first, to read and correct. Without a data file the same command gives the blank template with every option marked.
+- **PDF** is what people sign, made when the text is settled. It cannot shift between computers.
+- **Word** only if the other side's lawyer wants to mark changes in it.
 - **JSON** keeps the deal apart from the wording. The same data fills the order form, the agreement and its annexes, and a reviewer checks facts and wording separately.
 
 `build.py` copies the script into every skill with `"documents": true` in `catalog/skills.json`.
@@ -17,7 +18,9 @@ Why this way:
 python3 scripts/document.py fields  assets/nda.html                       # what the template needs
 python3 scripts/document.py start   assets/nda.html startup/contracts/acme/nda.json
 python3 scripts/document.py check   assets/nda.html startup/contracts/acme/nda.json
-python3 scripts/document.py render  assets/nda.html startup/contracts/acme/nda.json --out startup/contracts/acme/nda --pdf --docx
+python3 scripts/document.py render  assets/nda.html startup/contracts/acme/nda.json --out startup/contracts/acme/nda --md
+python3 scripts/document.py render  assets/nda.html --out nda-blank --md   # the blank template
+python3 scripts/document.py render  assets/nda.html startup/contracts/acme/nda.json --out startup/contracts/acme/nda --pdf   # when asked; --docx for Word
 python3 scripts/document.py compare startup/contracts/acme/nda.html returned.docx
 ```
 
@@ -25,7 +28,7 @@ python3 scripts/document.py compare startup/contracts/acme/nda.html returned.doc
 - `--final` refuses while a field is empty, a decision is open or nobody is named as the reviewer.
 - `--notes` keeps the drafting notes for the founder and their lawyer. Without it they are left out, so they cannot reach the other side by accident.
 - `compare` reads Word files with tracked changes and also finds changes made without tracking.
-- `render` takes Markdown too. Every document a skill writes as `.md` becomes a PDF or Word file with the same command; `[text in square brackets]` counts as a missing field. Use `--review none` for a document no specialist has to check.
+- `render` takes Markdown too. Every document a skill writes as `.md` becomes a PDF with the same command; `[text in square brackets]` counts as a missing field. Use `--review none` for a document no specialist has to check.
 
 If a clause has to be reworded for one deal, copy the template next to the JSON file and change the copy. Never edit the template inside an installed skill.
 
@@ -61,3 +64,7 @@ Rules for the content:
 ## Signing
 
 What a signature needs depends on the document and the country. The eIDAS regulation (EU) 910/2014, Art. 25, gives a qualified electronic signature the effect of a handwritten one and says no signature may be refused as evidence only because it is electronic. National law decides when a stricter form is needed: a transfer of copyright or of company shares often needs more than a click. The skill names the form for each document and the founder asks the lawyer. Keep the signed PDF, the record of the signing service and the JSON file together. `render` prints the SHA-256 of the PDF, so that you can show later which file was signed.
+
+## Slides
+
+A pitch deck is not a contract template. It is a Markdown outline in `skills/pitch-deck/assets/`; `references/deck-to-slides.md` there says how to make slides from it when the founder asks.

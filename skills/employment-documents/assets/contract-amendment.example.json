@@ -1,0 +1,20 @@
+{
+  "_note": "Invented people and companies. A raise after probation.",
+  "_status": { "reviewed_by": null, "reviewed_on": null },
+  "number": 1,
+  "date": "26 July 2027",
+  "company": { "name": "Northlamp GmbH", "address": "Musterweg 1, 04100 Leipzig, Germany", "signatory": "Ada Example, managing director" },
+  "employee": { "name": "Robin Sample" },
+  "contract_date": "20 January 2027",
+  "effective": "1 August 2027",
+  "changes": [
+    { "clause": "7.1 Pay", "old": "EUR 4,600 a month", "new": "The gross base pay is EUR 4,900 a month." },
+    { "clause": "3.1 Job", "old": "product engineer", "new": "The Employee works as senior product engineer (all genders) and reports to the managing director." }
+  ],
+  "after_probation": true,
+  "probation_ended": "31 July 2027",
+  "fixed_extended": false,
+  "new_end": "31 January 2029",
+  "total_length": "24 months",
+  "chain_number": 2
+}

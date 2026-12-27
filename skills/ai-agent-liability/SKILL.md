@@ -1,6 +1,6 @@
 ---
 name: ai-agent-liability
-description: "Works out who answers when a startup's AI agent acts: sends messages, books, buys, changes data, writes and runs code, advises, talks to consumers. Produces an action map (alone, with approval, never), a responsibility table for startup, customer, user and model provider, a contract annex for B2B deals as PDF and Word, user notices, a logging and evidence plan, an insurance question list and precise questions for a lawyer. Separates settled law, likely reading and open question, with rules for Poland, Germany, France, the Netherlands, Estonia and the UK. Use when a founder says \"who is liable if our agent makes a mistake\", \"our bot promised a refund\", \"the agent ordered the wrong thing\", \"odpowiedzialność za agenta AI\", \"Haftung für KI-Agenten\", \"responsabilité agent IA\", \"aansprakelijkheid AI-agent\", \"AI clause for the contract\", \"prompt injection, are we liable\". Not for AI Act classification (use `ai-act-check`), full terms of service (use `terms-of-service`) or the main B2B contract (use `b2b-contracts`)."
+description: "Works out who answers when a startup's AI agent acts: sends messages, books, buys, changes data, writes and runs code, advises, talks to consumers. Produces an action map (alone, with approval, never), a responsibility table for startup, customer, user and model provider, a contract annex for B2B deals, user notices, a logging and evidence plan, an insurance question list and precise questions for a lawyer. Separates settled law, likely reading and open question, with rules for Poland, Germany, France, the Netherlands, Estonia and the UK. Use when a founder says \"who is liable if our agent makes a mistake\", \"our bot promised a refund\", \"the agent ordered the wrong thing\", \"odpowiedzialność za agenta AI\", \"Haftung für KI-Agenten\", \"responsabilité agent IA\", \"aansprakelijkheid AI-agent\", \"AI clause for the contract\", \"prompt injection, are we liable\". Not for AI Act classification (use `ai-act-check`), full terms of service (use `terms-of-service`) or the main B2B contract (use `b2b-contracts`)."
 license: MIT
 metadata:
   author: Japonics
@@ -121,8 +121,10 @@ Say the result first if it is bad: "One wrong bulk order costs more than you hav
 python3 scripts/document.py start  assets/ai-agent-annex.html startup/contracts/<customer>/ai-agent-annex.json
 python3 scripts/document.py check  assets/ai-agent-annex.html startup/contracts/<customer>/ai-agent-annex.json
 python3 scripts/document.py render assets/ai-agent-annex.html startup/contracts/<customer>/ai-agent-annex.json \
-  --out startup/contracts/<customer>/ai-agent-annex --pdf --docx --notes
+  --out startup/contracts/<customer>/ai-agent-annex --md --notes
 ```
+
+Markdown is enough to read, correct and discuss. When the founder asks for a file to sign or send, use `--pdf` in place of `--md`; `--docx` makes a Word file if the other side wants one.
 
 The version with `--notes` is for the founder and their lawyer. Without `--notes` it is the version for the other side. The annex needs a main agreement (`b2b-contracts`) and a processing agreement (`data-processing-agreement`). A customer's own AI clause: compare it with the annex clause by clause and with the skill `contract-review`.
 
@@ -187,7 +189,7 @@ The scripts need Python 3.9 and no packages. `action_risk.py` sends nothing anyw
 | `startup/legal/ai-agent/actions.json` | every action with its facts |
 | `startup/legal/ai-agent/action-map.md` | levels, limits, owners, decisions that differ from the script |
 | `startup/legal/ai-agent/responsibility-table.md` | who answers, status of the law, the gap in money |
-| `startup/contracts/<customer>/ai-agent-annex.json` and `.html`, `.pdf`, `.docx` | the annex and its facts |
+| `startup/contracts/<customer>/ai-agent-annex.json` and `.md` | the annex and its facts |
 | `startup/legal/ai-agent/user-notices.md` | texts for contact, approval and errors |
 | `startup/legal/ai-agent/logging-plan.md` | what is recorded, how long, who may read it |
 | `startup/legal/ai-agent/insurance-questions.md` | questions, answers, gaps |

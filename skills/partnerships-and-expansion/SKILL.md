@@ -102,9 +102,11 @@ A referral or reseller agreement, and the trial outline as a document:
 ```bash
 python3 scripts/document.py start assets/partner-agreement.html startup/partnerships/<partner>-agreement.json     # empty data file with every field
 python3 scripts/document.py check assets/partner-agreement.html startup/partnerships/<partner>-agreement.json     # what is missing
-python3 scripts/document.py render assets/partner-agreement.html startup/partnerships/<partner>-agreement.json --out startup/partnerships/<partner>-agreement --pdf --docx
-python3 scripts/document.py render startup/partnerships/<partner>-terms.md --out startup/partnerships/<partner>-terms --pdf --docx
+python3 scripts/document.py render assets/partner-agreement.html startup/partnerships/<partner>-agreement.json --out startup/partnerships/<partner>-agreement --md
+python3 scripts/document.py render startup/partnerships/<partner>-terms.md --out startup/partnerships/<partner>-terms --pdf
 ```
+
+Markdown is enough to read, correct and discuss. When the founder asks for a file to sign or send, use `--pdf` in place of `--md`; `--docx` makes a Word file if the other side wants one.
 
 Decisions: `model` (referral or reseller), exclusivity, access to customer data. The filled example next to the template shows every field; its companies are invented. Take values from the founder, leave unknown ones null, and never fill in `_status.reviewed_by` yourself. `--notes` prints an internal copy with the explanations: it does not go to the other side.
 
@@ -117,7 +119,7 @@ Tool ids used: `first-partner`, `second-market`. The scorecard is answered for o
 | `startup/partnerships/partner-map.md` | What the customer buys before and after; candidates; the three chosen with reason and route; companies ruled out and why |
 | `startup/partnerships/<partner>-note.md` | The one-page proposal from the tool |
 | `startup/partnerships/<partner>-terms.md` | Filled outline: scope, money, data, marks, end; open points for the accountant and the lawyer |
-| `startup/partnerships/<partner>-agreement.json`, `.html`, `.pdf`, `.docx` | Only with commission or resale: the draft for the lawyer and the accountant |
+| `startup/partnerships/<partner>-agreement.json`, `.md` | Only with commission or resale: the draft for the lawyer and the accountant |
 | `startup/partnerships/<partner>-result.md` | The number, the full cost, the decision |
 | `startup/expansion/decision.md` | Scorecard result; the gate; the country comparison; the choice and its evidence; or "not yet" and what must be true first |
 | `startup/expansion/<country>/what-changes.md` | The table for that country with known, assumed, unknown |

@@ -1,0 +1,58 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="review" content="lawyer">
+<title>Privacy notice for staff</title>
+</head>
+<body>
+<h1>Privacy notice for staff</h1>
+<p class="meta">Version of {{date|date}}</p>
+
+<aside class="note"><strong>Give it on or before the first day</strong>, when you collect the data (GDPR Art. 13). It is information, so there is no "I agree" box. The candidate notice is a different text: first-hire has it. Delete purposes you do not have and add those you do. The table must match your record of processing: skill <strong>data-map-and-vendors</strong>. National rules on staff data (GDPR Art. 88) can be stricter.</aside>
+
+<section class="clause" id="who">
+<h2>Who we are</h2>
+<p>The controller of your data is {{company.name|full company name}}, {{company.address|registered address}}. Write to {{privacy_contact|email}} about anything in this notice.</p>
+<p data-if="dpo" data-label="a data protection officer is appointed">Our data protection officer is {{dpo_contact|name or function and email}}.</p>
+</section>
+
+<section class="clause" id="purposes">
+<h2>What we use and why</h2>
+<table>
+<thead><tr><th>Purpose</th><th>Data</th><th>Legal basis</th><th>How long</th></tr></thead>
+<tbody><tr data-each="purposes"><td>{{.purpose|purpose}}</td><td>{{.data|categories of data}}</td><td>{{.basis|GDPR article and national law}}</td><td>{{.keep|period or rule}}</td></tr></tbody>
+</table>
+<p>Where we rely on a legitimate interest, it is: {{legitimate_interests|name each interest}}.</p>
+<p>Health data, for example a sick note, is used only as far as employment and social security law require or allow (GDPR Art. 9(2)(b) and (h)).</p>
+<aside class="note">Usual bases: the contract, Art. 6(1)(b); a legal duty such as tax or social security, Art. 6(1)(c); a legitimate interest such as system security, Art. 6(1)(f). Consent, Art. 6(1)(a), only for something truly optional, such as a photo on the website, where a refusal has no consequence.</aside>
+</section>
+
+<section class="clause" id="monitoring">
+<h2>Monitoring and logs</h2>
+<p data-if="monitoring" data-label="the company monitors staff systems or premises">We monitor: {{monitoring_what|what}}. Purpose: {{monitoring_why|purpose}}. The records are kept for {{monitoring_keep|period}} and seen by {{monitoring_who|functions}}.</p>
+<p data-if="!monitoring">We do not monitor what you do on your screen. Our systems keep these security logs: {{logs|type of log and period}}.</p>
+</section>
+
+<section class="clause" id="recipients">
+<h2>Who receives the data</h2>
+<p>Authorities that the law names, such as the tax office and social security. Service providers who work for us under a contract: {{recipients|payroll office, HR software, hosting and so on}}. Your bank, for the transfer of your pay.</p>
+<p data-if="transfer" data-label="data goes outside the European Economic Area">Some providers process data outside the European Economic Area: {{transfer_detail|provider, country and safeguard}}. You can ask us for a copy of the safeguards.</p>
+<p data-if="!transfer">We do not send your data outside the European Economic Area.</p>
+</section>
+
+<section class="clause" id="must">
+<h2>Do you have to give us the data?</h2>
+<p>Some data is required by law or needed for the contract: {{required_data|for example tax and social security numbers and bank account}}. Without it we cannot employ or pay you. Everything marked as optional is your choice, and leaving it out has no consequences.</p>
+<p>We make no decision about you by automated means alone that has legal or similarly significant effects.</p>
+<aside class="note">If you use software that scores or ranks people, the last sentence may be false. Check it: GDPR Arts. 13(2)(f) and 22, and the AI Act for the duty to inform workers of a high-risk system (Art. 26(7)).</aside>
+</section>
+
+<section class="clause" id="rights">
+<h2>Your rights</h2>
+<p>You may ask for access to your data and a copy, correction, deletion, restriction, and the transfer of data you gave us. <strong>You may object to processing that is based on a legitimate interest.</strong> If you gave consent, you may withdraw it at any time, and what we did before stays lawful.</p>
+<p>You may complain to {{authority|name and website of the supervisory authority}}.</p>
+<p>If we want to use your data for a new purpose, we tell you before we do.</p>
+</section>
+</body>
+</html>

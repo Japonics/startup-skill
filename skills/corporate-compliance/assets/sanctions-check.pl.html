@@ -1,0 +1,53 @@
+<!doctype html>
+<html lang="pl">
+<head>
+<meta charset="utf-8">
+<meta name="review" content="lawyer">
+<title>Karta sprawdzenia sankcji i kontroli eksportu</title>
+</head>
+<body>
+<h1>Karta sprawdzenia sankcji i kontroli eksportu</h1>
+<p class="meta">{{company.name|firma spółki}} · sprawdził(a): {{checked_by|imię i nazwisko}} · {{date|data}}</p>
+<aside class="note"><strong>Kiedy.</strong> Przed pierwszą umową z nowym kontrahentem, przed sprzedażą do nowego kraju i po zmianie właściciela klienta. Naruszenie sankcji UE jest przestępstwem, a odpowiada także spółka (art. 3 i 6 dyrektywy (UE) 2024/1226). W Polsce obowiązuje też krajowa lista osób i podmiotów objętych sankcjami, prowadzona na podstawie ustawy z 13 kwietnia 2022 r.: prawnik potwierdza jej aktualny stan. Dokument wewnętrzny, bez szczególnej formy.</aside>
+<section class="clause" id="who">
+<h2>Kontrahent</h2>
+<p>Klient: {{customer.name|pełna firma}}, {{customer.country|kraj}}, {{customer.register|numer w rejestrze}}. Właściciele ponad połowy udziałów i osoby sprawujące kontrolę: {{customer.owners|nazwiska albo sposób sprawdzenia}}. Kraje, z których będą korzystać użytkownicy: {{customer.users_in|kraje}}.</p>
+<aside class="note">Sankcje obejmują także podmioty będące własnością lub pod kontrolą osoby z listy. Pośrednik, który przekazuje usługę do kraju objętego zakazem, nie zmienia oceny.</aside>
+</section>
+
+<section class="clause" id="lists">
+<h2>Sprawdzone listy</h2>
+<table>
+<thead><tr><th>Lista</th><th>Szukane nazwy</th><th>Data</th><th>Wynik</th></tr></thead>
+<tbody>
+<tr data-each="searches"><td>{{.list|skonsolidowana lista UE, lista krajowa}}</td><td>{{.names|nazwy}}</td><td>{{.date|data}}</td><td>{{.result|brak trafień albo trafienie i co zrobiono}}</td></tr>
+</tbody>
+</table>
+</section>
+
+<section class="clause" id="country">
+<h2>Rosja i Białoruś</h2>
+<p data-if="russia=no" data-label="powiązania z Rosją lub Białorusią">Klient nie ma siedziby, właścicieli ani użytkowników w Rosji lub na Białorusi.</p>
+<p data-if="russia=yes">Istnieje powiązanie z Rosją lub Białorusią: {{russia_facts|fakty}}. Umowa czeka na pisemną odpowiedź prawnika.</p>
+<aside class="note">Art. 5n rozporządzenia (UE) nr 833/2014 zakazuje m.in. doradztwa informatycznego, usług sztucznej inteligencji, obliczeń wielkiej skali i zarządzanych usług bezpieczeństwa na rzecz rządu Rosji i podmiotów z siedzibą w Rosji. Pakiety zmieniają się kilka razy w roku, ostatnio rozporządzeniem (UE) 2026/2846: czytaj aktualny tekst.</aside>
+</section>
+
+<section class="clause" id="item">
+<h2>Produkty podwójnego zastosowania</h2>
+<p data-if="dualuse=ordinary" data-label="wynik klasyfikacji">Oprogramowanie jest zwykłym programem biznesowym. Stosuje standardowe szyfrowanie tylko do ochrony danych i jest dostępne dla każdego nabywcy. Klasyfikację według kategorii 5 części 2 załącznika I do rozporządzenia (UE) 2021/821, z uwzględnieniem uwagi o kryptografii, wykonał(a) {{classified_by|imię i nazwisko}}. Uzasadnienie: {{class_note|dwa zdania i plik}}.</p>
+<p data-if="dualuse=unsure">Oprogramowanie ma funkcję, która może być objęta wykazem: {{feature|własne szyfrowanie, nadzór, ingerencja, przechwytywanie ruchu}}. Do czasu klasyfikacji przez organ lub prawnika nie udostępnia się go poza UE.</p>
+<aside class="note">Eksportem jest także elektroniczne przesłanie oprogramowania poza UE (art. 2 rozporządzenia). Art. 4 i 5 obejmują też produkty spoza wykazu. Dokumenty eksportowe przechowuje się co najmniej 5 lat (art. 27).</aside>
+</section>
+
+<section class="clause" id="decision">
+<h2>Decyzja</h2>
+<p data-if="result=go" data-label="decyzja">Umowę można podpisać. Ponowne sprawdzenie: {{next_check|data lub zdarzenie}}.</p>
+<p data-if="result=stop">Umowy nie podpisujemy i nie świadczymy usługi. Powód: {{stop_reason|powód}}.</p>
+<p data-if="result=ask">Pytanie skierowano do {{asked|prawnik lub organ}} dnia {{asked_on|data}}. Do czasu odpowiedzi usługa nie jest udostępniana.</p>
+</section>
+
+<table class="signatures">
+<tr><td>{{checked_by}}<br><br><span class="blank"></span></td></tr>
+</table>
+</body>
+</html>

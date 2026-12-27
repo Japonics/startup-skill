@@ -1,0 +1,22 @@
+{
+  "_status": {
+    "reviewed_by": null,
+    "reviewed_on": null
+  },
+  "_note": "Zmyślona spółka, osoby i liczby. Pokazuje kompletny plik danych, nie jest rekomendacją.",
+  "from": "1 marca 2027 r.",
+  "gift_limit": "200 zł",
+  "approver": "Anna Przykład",
+  "buyers": true,
+  "agents": true,
+  "channel": false,
+  "agent_approver": "zarząd",
+  "register_keeper": "Jan Wzorcowy",
+  "contact": "Anna Przykład",
+  "contact_alternative": "Jan Wzorcowy",
+  "board_name": "Anna Przykład",
+  "reader": "Ewa Wzór",
+  "company": {
+    "name": "Łąka Labs sp. z o.o."
+  }
+}

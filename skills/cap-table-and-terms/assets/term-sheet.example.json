@@ -1,0 +1,231 @@
+{
+  "_status": {
+    "reviewed_by": null,
+    "reviewed_on": null
+  },
+  "_comment": "INVENTED EXAMPLE. No company, person or term here is real. The numbers match the example of the shareholders' agreement.",
+  "ts": {
+    "version": "2",
+    "date": "8 February 2027",
+    "valid_until": "19 February 2027",
+    "end": "30 April 2027"
+  },
+  "country": "ee",
+  "company": {
+    "name": "Kelluke Labs OÜ",
+    "form": "private limited company under Estonian law (osaühing)",
+    "register": "Estonian commercial register, 00000000",
+    "signatory": "Liis Tamm, member of the management board"
+  },
+  "founders": [
+    {
+      "name": "Liis Tamm"
+    },
+    {
+      "name": "Marco Bianchi"
+    }
+  ],
+  "investors": [
+    {
+      "name": "Põhjatuul Seed Fund I",
+      "id": "Estonian commercial register, 11111111",
+      "signatory": "Anu Kask, managing partner"
+    }
+  ],
+  "round": {
+    "amount": "1,000,000",
+    "currency": "EUR",
+    "others": false,
+    "pre_money": "4,000,000",
+    "post_money": "5,000,000",
+    "share_price": "5.00",
+    "new_shares": "200,000",
+    "share_class": "A",
+    "use_of_funds": "product development, the first two sales people and certification",
+    "tranches": false
+  },
+  "convertibles": false,
+  "cap_table": [
+    {
+      "name": "Liis Tamm",
+      "kind": "founder",
+      "before": "420,000",
+      "before_pct": "52.5",
+      "after": "420,000",
+      "after_pct": "42"
+    },
+    {
+      "name": "Marco Bianchi",
+      "kind": "founder",
+      "before": "280,000",
+      "before_pct": "35",
+      "after": "280,000",
+      "after_pct": "28"
+    },
+    {
+      "name": "Pool, reserved",
+      "kind": "pool",
+      "before": "100,000",
+      "before_pct": "12.5",
+      "after": "100,000",
+      "after_pct": "10"
+    },
+    {
+      "name": "Põhjatuul Seed Fund I",
+      "kind": "investor",
+      "before": "0",
+      "before_pct": "0",
+      "after": "200,000",
+      "after_pct": "20"
+    }
+  ],
+  "pool": {
+    "pct": 10,
+    "basis": "created before the money and included in the pre-money value",
+    "form": "options on real shares"
+  },
+  "preference": {
+    "type": "non_participating",
+    "multiple": 1,
+    "carve_out": true,
+    "carve_out_pct": 10
+  },
+  "exit_examples": [
+    {
+      "price": "2,500,000 EUR",
+      "investors": "1,055,556 EUR",
+      "others": "1,444,444 EUR"
+    },
+    {
+      "price": "5,000,000 EUR",
+      "investors": "1,111,111 EUR",
+      "others": "3,888,889 EUR"
+    },
+    {
+      "price": "15,000,000 EUR",
+      "investors": "3,333,333 EUR",
+      "others": "11,666,667 EUR"
+    }
+  ],
+  "antidilution": {
+    "type": "broad_weighted_average",
+    "until": "18 March 2030",
+    "pay_to_play": true
+  },
+  "preemption": {
+    "days": 20
+  },
+  "board": {
+    "body": "supervisory board",
+    "founder_seats": 2,
+    "investor_seats": 1,
+    "independent": false,
+    "observer": false
+  },
+  "reserved": {
+    "majority_pct": 67,
+    "spend_limit": "40,000 EUR",
+    "debt_limit": "75,000 EUR",
+    "related_limit": "10,000 EUR",
+    "pay_limit": "80,000 EUR",
+    "answer_days": 10,
+    "silence": "consent"
+  },
+  "info": {
+    "period": "month",
+    "monthly_days": 20,
+    "annual_days": 120
+  },
+  "transfer": {
+    "lock_until": "18 March 2030",
+    "founder_free_pct": 10
+  },
+  "rofr": {
+    "days": 30
+  },
+  "tag": {
+    "threshold_pct": 50
+  },
+  "drag": {
+    "majority_pct": 60,
+    "investor_consent": true,
+    "founder_consent": true,
+    "founder_consent_until": "18 March 2030",
+    "min_price": "8,000,000",
+    "currency": "EUR"
+  },
+  "vesting": {
+    "on": true,
+    "step": "monthly",
+    "months": 48,
+    "start": "18 March 2027",
+    "cliff_months": 12,
+    "credit": "25 percent of each Founder's Shares are earned at signing",
+    "unearned_price": "the amount the Founder paid for them",
+    "acceleration": "double",
+    "double_months": 12
+  },
+  "founder_time": "full time",
+  "compete": {
+    "after": true,
+    "after_months": 12
+  },
+  "warranties": {
+    "given": true,
+    "by": "The Company and the founders",
+    "founder_cap": "60,000 EUR"
+  },
+  "conditions": [
+    "the check of the Company has found nothing that changes the price or the risk",
+    "all rights in the product are assigned to the Company",
+    "the shareholders have agreed on the new articles",
+    "the investment committee of the Investor has approved the final documents"
+  ],
+  "diligence": {
+    "scope": "shares, rights to the product, customer contracts, tax and data protection",
+    "until": "5 March 2027"
+  },
+  "timetable": [
+    {
+      "step": "Documents for the check are in the data room",
+      "who": "Company",
+      "by": "12 February 2027"
+    },
+    {
+      "step": "First drafts of the final documents",
+      "who": "Investor's lawyer",
+      "by": "26 February 2027"
+    },
+    {
+      "step": "Signing, notary for the transfer clauses and the articles",
+      "who": "all",
+      "by": "18 March 2027"
+    },
+    {
+      "step": "Shareholders' resolution, payment and register",
+      "who": "all",
+      "by": "30 April 2027"
+    }
+  ],
+  "documents": "shareholders' agreement with the terms of the investment, new articles, shareholders' resolution",
+  "drafting_side": "The Investor's lawyer",
+  "secrecy": {
+    "years": 2
+  },
+  "nda_exists": false,
+  "exclusivity": {
+    "on": true,
+    "until": "26 March 2027",
+    "exceptions": "the two angels named in the data room, banks and grant bodies",
+    "stall_days": 7
+  },
+  "costs": {
+    "type": "company_cap",
+    "cap": "8,000 EUR"
+  },
+  "law": {
+    "name": "Estonia",
+    "place": "Tartu"
+  },
+  "exit_assumption": "if no share of the pool has been issued"
+}

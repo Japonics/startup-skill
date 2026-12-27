@@ -106,6 +106,18 @@ class Documents(unittest.TestCase):
         self.assertIn("[-30-] {+90+}", text)
         self.assertIn("added by X: V9", text)
 
+    def test_markdown_output(self):
+        text = document.md(document.prepare(self.path, FULL), False)
+        self.assertTrue(text.startswith("Status: draft. Not reviewed by a lawyer."))
+        self.assertRegex(text, r"(?m)^# ")
+        self.assertRegex(text, r"(?m)^## 1\. ")
+        self.assertNotIn("SECRET", text)
+        self.assertIn("SECRET", document.md(document.prepare(self.path, FULL, notes=True), True))
+        self.assertIn("[", document.md(document.prepare(self.path, {}), False))
+        path = Path(self.folder.name) / "back.md"
+        path.write_text(text + "\n| a |\n|---|\n| one<br>two |\n", encoding="utf-8")
+        self.assertEqual(document.prepare(path, {})["gaps"], [])
+
     def test_markdown_documents(self):
         path = Path(self.folder.name) / "m.md"
         path.write_text("Status: draft. Not reviewed.\n\n# Title\n\n- one\n  - deep\n- [ ] box\n\n| A | B |\n|---|---|\n| 1 | [your name] |\n\n1. first\n2. **second** [link](https://example.org)\n", encoding="utf-8")

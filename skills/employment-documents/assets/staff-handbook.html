@@ -1,0 +1,184 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="review" content="lawyer">
+<title>Staff handbook</title>
+</head>
+<body>
+<h1>Staff handbook of {{company.name|company name}}</h1>
+<p class="meta">Version {{version|number}}, in force from {{effective|date}}. Questions: {{contact|name and email}}</p>
+
+<aside class="note"><strong>How much of this do you need?</strong> A team of three needs sections 1 to 5, 8, 10 and 11, on a few pages. Add the rest when it starts to matter. What the law asks of even the smallest employer in the EU: information on working conditions, working time and rest, protection from discrimination and harassment, health and safety, a privacy notice for staff, and a written notice before any monitoring. From certain headcounts formal rules become compulsory, for example in Poland and France. The table is in references/handbook-and-headcount.md.</aside>
+<aside class="note"><strong>Promise only what you will do.</strong> A generous rule that is ignored is worse than a modest one that is kept, and an employee can rely on it. Where a works council or staff representatives exist, many of these rules need their consultation or consent before they apply. For Poland use staff-handbook.pl.html.</aside>
+
+<section class="clause" id="about">
+<h2>What this handbook is</h2>
+<p>It explains how we work. It applies to all employees. People who work with us as freelancers follow sections <a data-ref="security"></a>, <a data-ref="conduct"></a> and <a data-ref="respect"></a>, and it does not make them employees.</p>
+<p>Your employment contract, the law and any collective agreement come first. This handbook never takes away a right they give you.</p>
+<p>We announce changes in {{channel|where you announce things}} at least {{change_notice|number}} days ahead and say what is new.</p>
+</section>
+
+<section class="clause" id="time">
+<h2>Working time</h2>
+<p>Core hours are {{core_hours|for example 10:00 to 15:00}}. You plan the rest with your team within the hours in your contract.</p>
+<p>You record your hours in {{time_tool|tool}} every working day. The record protects you and us.</p>
+<p>Overtime is an exception. Ask {{overtime_approver|function}} before you work it. Overtime we asked for or knew about is always compensated.</p>
+<p>You have at least 11 hours of rest between two working days and a full rest period every week. Nobody has to answer messages outside working hours. {{oncall|If you have on-call duty, say who, when and how it is paid. Otherwise: We have no on-call duty}}.</p>
+<aside class="note">Daily rest of 11 hours and a weekly rest period come from Directive 2003/88/EC. France and other countries also have rules on the right to disconnect: ask the lawyer.</aside>
+</section>
+
+<section class="clause" id="leave">
+<h2>Leave and public holidays</h2>
+<p>Your contract states the number of days. Ask for leave in {{leave_tool|tool}} at least {{leave_notice|number}} days ahead. For two weeks or more ask {{long_leave_notice|number}} weeks ahead. We answer within five working days.</p>
+<p>We expect everyone to take at least two weeks in a row once a year. We remind you in {{leave_reminder|month}} of days you have not used yet.</p>
+<p>What happens to unused days: {{carry_over|rule under national law}}.</p>
+<aside class="note">Remind people in writing about unused leave. In several EU countries leave does not lapse if the employer never told the person to take it.</aside>
+</section>
+
+<section class="clause" id="sick">
+<h2>Sickness and accidents</h2>
+<p>If you are ill, tell {{sick_contact|function}} before your usual start if you can. Say roughly how long. You do not have to say what you have.</p>
+<p>Certificate: {{certificate_rule|from which day and to whom}}. Sick pay follows national law: {{sick_pay|short summary, checked by the accountant}}.</p>
+<p>Do not work while you are on sick leave. Tell us about every accident at work, including at home during working hours.</p>
+</section>
+
+<section class="clause" id="family">
+<h2>Parents and carers</h2>
+<p>You have the maternity, paternity, parental and carers' leave that national law gives you. In the EU this includes at least ten working days of paternity leave around the birth, four months of parental leave for each parent, and five working days of carers' leave a year.</p>
+<p data-if="family_extra_on" data-label="the company adds something to statutory family leave">We add: {{family_extra|what, for whom and on what condition}}.</p>
+<p>Tell {{people_contact|function}} as early as you want to. Nobody is treated worse for taking or asking for this leave. You return to the same or an equivalent job.</p>
+<p>Parents of children up to at least eight years old and carers may ask for flexible working. We answer in writing within {{flex_answer|number of weeks}} weeks and give reasons if we refuse or postpone.</p>
+<aside class="note">The minimum comes from Directive (EU) 2019/1158, Arts. 4, 5, 6 and 9. It is a floor and national rules on length, pay and notice are usually more generous. In the United Kingdom replace the second sentence of the first paragraph with the national rules.</aside>
+</section>
+
+<section class="clause" id="remote" data-if="remote" data-label="remote work is possible">
+<h2>Remote work and equipment</h2>
+<p>Who may work remotely and how much: {{remote_rule|roles and days}}. The place is agreed in your contract or in writing.</p>
+<p>We provide {{equipment|list}}. It stays our property. You take normal care of it and return it on the last day. If it breaks, tell {{it_contact|function}}.</p>
+<p>We cover the costs of remote work as follows: {{remote_costs|rule under national law}}.</p>
+<p>Working from another country needs written approval before you travel, even for a week. It can change tax, social security and the rules that protect you. Ask {{people_contact}} at least {{abroad_notice|number}} weeks ahead.</p>
+<p>Your workplace at home needs a proper chair, good light and a safe power supply. We give you a checklist and go through it with you.</p>
+</section>
+
+<section class="clause" id="expenses">
+<h2>Expenses and travel</h2>
+<p>We pay back reasonable costs you had for work if {{expense_approver|function}} agreed first. Costs under {{expense_limit|amount}} do not need approval.</p>
+<p>Send the invoice or receipt, made out to the company where possible, within {{expense_days|number}} days. We pay within {{refund_days|number}} days.</p>
+<p>Travel in second class or economy. For travel abroad the national rules on daily allowances apply.</p>
+</section>
+
+<section class="clause" id="security">
+<h2>Security, devices and data</h2>
+<ol>
+<li>Lock the screen when you leave the device. Keep the disk encrypted and updates switched on.</li>
+<li>Use the company password manager and a second factor for every account that offers one. Never share an account.</li>
+<li>Store company and customer data only in the tools on our list: {{tool_list|link}}.</li>
+<li>Open customer data only when your task needs it.</li>
+<li>Private devices: {{own_devices|allowed or not, and on what conditions}}.</li>
+<li>Report a lost device, a strange email you clicked on or data sent to the wrong person at once to {{incident_contact|name, phone and channel}}. Nobody is punished for reporting their own mistake quickly.</li>
+</ol>
+<aside class="note">Speed matters because a personal data breach may have to be reported to the authority within 72 hours (GDPR Art. 33). The plan itself is in the skill <strong>incident-and-breach-response</strong>.</aside>
+</section>
+
+<section class="clause" id="ai">
+<h2>AI tools</h2>
+<ol>
+<li>Use only the AI tools on the approved list and only through the company account: {{ai_tools|list or link}}.</li>
+<li>Do not enter personal data of customers, candidates or colleagues, passwords, or other companies' secrets, unless the list says that the tool is approved for exactly this data.</li>
+<li>You are responsible for the result. Check facts, code and sources before you use them.</li>
+<li>Mark AI-generated code and content where {{ai_marking|our rule on marking and licences}} asks for it.</li>
+<li>No AI tool decides alone about hiring, pay, tasks, assessment or dismissal. A person who knows the case decides.</li>
+<li>Do not use a tool to recognise the emotions of colleagues or candidates.</li>
+</ol>
+<aside class="note">AI that selects candidates or allocates and evaluates work is high-risk under the EU AI Act (Annex III, point 4). The high-risk duties apply from 2 December 2027 after the change made by Regulation (EU) 2026/1744. Inferring emotions at work is already banned with narrow medical and safety exceptions (Art. 5(1)(f)). Before you buy such a tool, use the skill <strong>ai-act-check</strong>.</aside>
+</section>
+
+<section class="clause" id="monitoring">
+<h2>Privacy and monitoring</h2>
+<p>We keep the data about you that we need as an employer. The privacy notice for staff says which data, why, for how long and what your rights are: {{privacy_link|link}}.</p>
+<p data-if="monitoring" data-label="the company monitors systems, email, vehicles or premises">We monitor the following: {{monitoring_what|what exactly}}. The purpose is {{monitoring_why|specific purpose}}. We keep the records for {{monitoring_keep|period}}. {{monitoring_who|functions}} can see them.</p>
+<p data-if="!monitoring">We do not monitor your screen, keyboard, location or email content. Our systems keep technical logs for security, as the privacy notice describes.</p>
+<p>We read a person's mailbox or files only when there is a concrete reason, with a second person present, and we record it. We leave messages that are clearly private closed.</p>
+<aside class="note">Monitoring needs a lawful basis, information in advance and proportion. Consent is rarely valid at work because the employee cannot freely refuse. Several countries require staff representatives to be involved. Do not install screen recording or location tracking without the lawyer.</aside>
+</section>
+
+<section class="clause" id="conduct">
+<h2>How we treat each other and customers</h2>
+<ol>
+<li>We are honest about problems and we say so early.</li>
+<li>We criticise work, never the person, and not in front of customers.</li>
+<li>We do not work under the influence of alcohol or drugs.</li>
+<li>We do not offer or accept bribes. Gifts above {{gift_limit|amount}} are declined or reported to {{people_contact}}.</li>
+<li>We tell our manager about a conflict of interest, for example when a relative owns a supplier, and stay out of the decision.</li>
+<li>In public you may say where you work. Only {{spokesperson|function}} speaks for the company.</li>
+</ol>
+</section>
+
+<section class="clause" id="respect">
+<h2>No discrimination and no harassment</h2>
+<p>We do not treat anyone worse because of sex, pregnancy, race or ethnic origin, religion or belief, disability, age, sexual orientation, or any other ground that national law protects, or because they work part time or on a fixed term. This applies to hiring, pay, tasks, training, promotion and dismissal.</p>
+<p>Harassment is unwanted behaviour that violates a person's dignity or creates a hostile or humiliating environment. Sexual harassment is unwanted verbal, non-verbal or physical behaviour of a sexual nature. Whether it was meant as a joke does not matter. It is forbidden at work, at events, on trips and online, and also when it comes from customers.</p>
+<p>If it happens to you or you see it, you can:</p>
+<ol>
+<li>say directly that it must stop, if you feel safe to do so;</li>
+<li>tell {{complaint_1|first person}} or {{complaint_2|second person, not a relative or the partner of the first}};</li>
+<li>contact an outside person: {{complaint_external|lawyer, ombudsperson or advice service}};</li>
+<li>go to a national authority or a court at any time.</li>
+</ol>
+<p>We confirm a complaint within {{complaint_ack|number}} working days, talk to both sides separately, keep it as confidential as possible, and tell the person who complained about the outcome within {{complaint_end|number}} weeks. The person accused does not take part in the decision.</p>
+<p>Nobody suffers for a complaint made in good faith or for giving evidence.</p>
+<aside class="note">Name two people, one of them not a founder. With three founders the outside contact is what makes the procedure believable. Germany: every business must tell staff about the Equal Treatment Act and name a complaints body (AGG §§ 12 and 13). United Kingdom: from 30 October 2026 employers must take all reasonable steps to prevent sexual harassment, and are answerable for harassment by third parties. Poland has its own version.</aside>
+</section>
+
+<section class="clause" id="speakup">
+<h2>Reporting a breach of law</h2>
+<p data-if="whistle_channel" data-label="the company has an internal whistleblowing channel">You can report a suspected breach of law through {{whistle_link|channel}}. It is confidential. You may also report directly to the competent authority.</p>
+<p data-if="!whistle_channel">You can report a suspected breach of law to {{people_contact}} or directly to the competent authority.</p>
+<p>We do not punish anyone for a report made in good faith, and we do not try to find out who sent an anonymous one.</p>
+<aside class="note">An internal channel is compulsory from 50 workers, in some sectors earlier (Directive (EU) 2019/1937, Art. 8). The channel, the deadlines and the national law are in the skill <strong>corporate-compliance</strong>.</aside>
+</section>
+
+<section class="clause" id="paysection">
+<h2>Pay</h2>
+<p>We set pay by {{pay_criteria|skills, effort, responsibility and working conditions, described for each level}}. The criteria are the same for everyone. You can read them here: {{pay_link|link}}.</p>
+<p>Candidates get the pay or the range before the first interview. We do not ask what they earned before.</p>
+<p data-if="pay_right" data-label="staff may ask for average pay levels">You may ask in writing for your own pay level and for the average pay levels, by sex, of people who do the same work or work of equal value. We answer within two months.</p>
+<p>You may talk about your own pay.</p>
+<p>We review pay every {{pay_review|period}}. A review does not promise a rise.</p>
+<aside class="note">The right to information, answered within two months, comes from Directive (EU) 2023/970, Art. 7. Countries had to transpose by 7 June 2026 and several were late, so check whether it is law yet where you hire. In a very small team an average can reveal one person's pay: the directive lets a country route such answers through staff representatives, an inspectorate or an equality body (Art. 12(3)).</aside>
+</section>
+
+<section class="clause" id="feedback">
+<h2>Feedback and development</h2>
+<p>You talk with your manager one to one every {{one_to_one|for example two weeks}}. Twice a year we look at goals, pay and training.</p>
+<p>If something is not good enough, you hear it early, with an example and a date by which it should be better. We write it down and you can add your view.</p>
+<p>Learning budget: {{learning|amount and how to use it, or: agreed case by case}}. Training that the law requires is free and happens in working time.</p>
+</section>
+
+<section class="clause" id="safety">
+<h2>Health and safety</h2>
+<p>The person responsible is {{safety_person|name or function}}. First aid and evacuation: {{first_aid|persons and places}}.</p>
+<p>We assess the risks of each kind of work, tell you about them and train you before you start. For desk work we look at the screen, the chair, the light, breaks and the workload.</p>
+<p>Stop work that puts anyone in serious danger and call for help. The European emergency number is 112.</p>
+<p>If the workload or a conflict makes you ill, talk to us early. {{support|outside support that is open to staff, if any}}.</p>
+</section>
+
+<section class="clause" id="leaving">
+<h2>Leaving</h2>
+<p>Notice periods and form are in your contract. Give notice in the form it names.</p>
+<p>We agree on a handover. On the last day you return devices, keys and documents, and we close your accounts. Take private files off the device before then and leave company files.</p>
+<p>You receive your final pay, payment for unused leave and the documents the law requires. We ask you for an open talk about what we should do better. It is voluntary.</p>
+</section>
+
+<section class="clause" id="receipt">
+<h2>Receipt</h2>
+<p>I have received version {{version}} of this handbook and could ask questions about it.</p>
+<aside class="note">Receipt only. Do not write "I agree to everything": it does not turn rules into a contract, and it is not consent under data protection law.</aside>
+</section>
+
+<table class="signatures">
+<tr><td><strong>Name</strong><br><br><span class="blank"></span></td><td><strong>Signature and date</strong><br><br><span class="blank"></span></td></tr>
+</table>
+</body>
+</html>

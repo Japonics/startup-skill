@@ -1,0 +1,52 @@
+<!doctype html>
+<html lang="pl">
+<head>
+<meta charset="utf-8">
+<meta name="review" content="both">
+<title>Oświadczenie o wykonaniu opcji i objęciu akcji</title>
+</head>
+<body>
+<h1>Oświadczenie o wykonaniu opcji i objęciu akcji</h1>
+<p class="meta">Do: {{company.name|pełna firma z rejestru}}, {{company.register|rejestr i numer}}, {{company.address|adres siedziby}}, {{company.email|e-mail spółki do spraw programu}}. Przyznanie nr {{grant_id|numer przyznania}} z dnia {{grant_date|data przyznania, bez "r."}} r., {{plan_name|nazwa programu}}.</p>
+<aside class="note">Tylko dla opcji na akcje PSA z warunkowej emisji. Przy jednostkach wirtualnych nic się nie wykonuje, wypłata następuje przy Wyjściu. Forma: pisemna (KSH art. 300[117] § 1), z własnoręcznym albo kwalifikowanym podpisem elektronicznym. Zarząd niezwłocznie zleca wpis do rejestru akcjonariuszy i dopiero wpis daje prawa z akcji (art. 300[117] § 2, art. 300[118] § 1). W spółce z o.o. to oświadczenie nie wystarczy.</aside>
+
+<section class="clause" id="notice">
+<h2>Co wykonuję</h2>
+<table>
+<tbody>
+<tr><td>Nabyte opcje, które mam dzisiaj</td><td>{{vested_units|liczba}}</td></tr>
+<tr><td>Opcje, które teraz wykonuję</td><td>{{exercised_units|liczba}}</td></tr>
+<tr><td>Akcje</td><td>{{share_name|rodzaj albo seria akcji}}</td></tr>
+<tr><td>Cena Wykonania za jedną akcję</td><td>{{strike|kwota, z walutą}}</td></tr>
+<tr><td>Razem do zapłaty</td><td>{{total_price|liczba pomnożona przez cenę, z walutą}}</td></tr>
+</tbody>
+</table>
+<p>Wykonuję te opcje i obejmuję akcje na warunkach regulaminu, umowy przyznania, umowy Spółki i uchwały o warunkowej emisji akcji. Zgadzam się na brzmienie umowy Spółki.</p>
+<p data-if="conditional_on_exit" data-label="wykonanie zależy od sprzedaży spółki">Oświadczenie wywołuje skutek tylko wtedy, gdy dojdzie do skutku następująca sprzedaż: {{exit_description|kupujący i data umowy}}. Jeżeli nie nastąpi ona do dnia {{exit_long_stop|data, bez "r."}} r., oświadczenie wygasa, a opcje trwają dalej.</p>
+<aside class="note">Czy objęcie akcji pod warunkiem jest dopuszczalne i czy podmiot prowadzący rejestr je wpisze, potwierdź przed sprzedażą.</aside>
+</section>
+
+<section class="clause" id="payment">
+<h2>Zapłata</h2>
+<p data-if="payment=transfer" data-label="zapłata: transfer (przelew) albo proceeds (z ceny sprzedaży)">Wpłacam całą kwotę na rachunek Spółki {{bank_account|numer rachunku spółki}} do dnia {{payment_date|data, bez "r."}} r., z numerem przyznania w tytule.</p>
+<p data-if="payment=proceeds">Cała kwota zostanie potrącona z ceny, którą otrzymam ze sprzedaży. Strony sprzedaży się na to zgodziły.</p>
+<p data-if="tax_due" data-label="spółka musi teraz pobrać podatek">Spółka poinformowała mnie, że jako płatnik musi pobrać podatek i składki w kwocie {{tax_amount|kwota, z walutą}}. Wpłacam tę kwotę razem z powyższą.</p>
+</section>
+
+<section class="clause" id="statements">
+<h2>Co wiem i potwierdzam</h2>
+<p>Mam od Spółki następujące informacje, nie starsze niż {{information_age|na przykład 30 dni}}: liczbę akcji w pełnym rozwodnieniu, kwotę uprzywilejowania inwestorów i ostatnią wartość użytą w programie.</p>
+<p>Wiem, że mogę stracić wpłacone pieniądze, że akcji nie ma gdzie swobodnie sprzedać i że może to potrwać lata.</p>
+<p>Spółka powiedziała mi, kiedy spodziewa się podatku w związku z tym wykonaniem. Mogłem albo mogłam zapytać własnego doradcę.</p>
+<p data-if="shareholders_agreement" data-label="trzeba przystąpić do umowy akcjonariuszy">Przystępuję do umowy akcjonariuszy w części, która dotyczy uczestników programu. Mam jej tekst.</p>
+<p>Wiem, że moje imię i nazwisko oraz liczba akcji trafią do rejestru akcjonariuszy, a z rocznym wykazem objętych akcji także do rejestru przedsiębiorców.</p>
+</section>
+
+<table class="signatures">
+<tr><th>Uczestnik</th><th>Przyjęto w imieniu Spółki</th></tr>
+<tr><td>{{participant.name|imię i nazwisko}}<br>{{participant.address|adres zamieszkania}}</td><td>{{company.signatory|imię, nazwisko i funkcja}}</td></tr>
+<tr><td>Data: <span class="blank"></span></td><td>Data: <span class="blank"></span></td></tr>
+<tr><td>Podpis: <span class="blank"></span></td><td>Podpis: <span class="blank"></span></td></tr>
+</table>
+</body>
+</html>

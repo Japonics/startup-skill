@@ -1,0 +1,72 @@
+{
+  "_note": "PRZYKŁAD ZMYŚLONY. Spółka, osoby i liczby nie istnieją.",
+  "company": {
+    "name": "Notatnik P.S.A.",
+    "register": "KRS 0000000000 (numer zmyślony)",
+    "address": "ul. Przykładowa 1, 00-000 Warszawa"
+  },
+  "resolution_date": "22 lutego 2027",
+  "resolution_number": "2/2027",
+  "present": "Anna Przykładowa, Piotr Zmyślony",
+  "register_entry_needed": true,
+  "first_grants": true,
+  "departures": false,
+  "departures_text": "",
+  "plan_name": "Program Opcji 2027",
+  "plan_version": "1.0 z 15 stycznia 2027",
+  "pool_units": "120 000",
+  "approved_on": "15 stycznia 2027",
+  "register_entry_date": "10 lutego 2027",
+  "pool_used": "0",
+  "pool_free": "120 000",
+  "pool_now": "18 000",
+  "pool_left": "102 000",
+  "plan_manager": "Anna Przykładowa, prezes zarządu",
+  "share_value": "6,00 zł",
+  "valuation_date": "15 lutego 2027",
+  "valuation_method": "opinia niezależnego biegłego z 15 lutego 2027 r.",
+  "strike": "6,00 zł",
+  "grants": [
+    {
+      "id": "G-001",
+      "person": "Jan Wzorcowy, programista, umowa o pracę",
+      "units": "12 000",
+      "percent": "1,00%",
+      "start": "1 września 2026 r.",
+      "reason": "Pierwszy programista, sam prowadzi produkt"
+    },
+    {
+      "id": "G-002",
+      "person": "Maria Testowa, sprzedaż, umowa o pracę",
+      "units": "6000",
+      "percent": "0,50%",
+      "start": "1 marca 2027 r.",
+      "reason": "Pierwsza osoba w sprzedaży, otwiera nowy rynek"
+    }
+  ],
+  "grant_date": "1 marca 2027",
+  "accept_by": "15 marca 2027",
+  "checks": [
+    {
+      "question": "Interpretacja indywidualna co do art. 24 ust. 11b i 12b ustawy o PIT",
+      "answer": "Wydana w tym stanie faktycznym, sprawdził doradca Doradztwo Przykład, 18 lutego 2027 r."
+    },
+    {
+      "question": "Tytuł, z którego osoba dostaje wynagrodzenie",
+      "answer": "Obie umowy o pracę, Doradztwo Przykład, 18 lutego 2027 r."
+    },
+    {
+      "question": "Wyjątek od obowiązku prospektu",
+      "answer": "Dwoje pracowników, dostają umowę z informacją o ofercie, Kancelaria Przykład, 19 lutego 2027 r."
+    }
+  ],
+  "conflicts": "brak",
+  "responsible": "Anna Przykładowa",
+  "reports": "wykaz objętych akcji do rejestru w ciągu 30 dni po końcu roku, w którym ktoś wykona opcje",
+  "signatory_a": "Anna Przykładowa, prezes zarządu",
+  "signatory_b": "Piotr Zmyślony, członek zarządu",
+  "_status": {
+    "reviewed_by": null,
+    "reviewed_on": null
+  }
+}

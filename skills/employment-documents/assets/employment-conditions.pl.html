@@ -1,0 +1,94 @@
+<!doctype html>
+<html lang="pl">
+<head>
+<meta charset="utf-8">
+<meta name="review" content="both">
+<title>Informacja o warunkach zatrudnienia</title>
+</head>
+<body>
+<h1>Informacja o warunkach zatrudnienia</h1>
+<p class="meta">Data przekazania: {{given_on|data, najpóźniej 7 dni od dopuszczenia do pracy}}</p>
+
+<p>Pracodawca: {{company.name|pełna nazwa spółki}}, {{company.address|adres siedziby}}. Pracownik: {{employee.name|imię i nazwisko}}, umowa o pracę z dnia {{contract_date|data umowy}}. Informacja na podstawie art. 29 § 3 Kodeksu pracy (KP).</p>
+
+<aside class="note"><strong>Kiedy i jak.</strong> Część główna: najpóźniej 7 dni od dopuszczenia do pracy. Informacja o instytucji ubezpieczeń: 30 dni. Wygodnie dać wszystko razem z umową. Papier albo plik, który pracownik może wydrukować i zachować, a pracodawca przechowuje dowód przekazania (art. 29 § 3[4] KP). Wiele punktów można załatwić wskazaniem przepisu (§ 3[1]), ale nie punkt o przemieszczaniu się między miejscami pracy, układzie zbiorowym i sprawach, które normalnie są w regulaminie pracy. Każdą późniejszą zmianę przekaż najpóźniej w dniu, w którym zaczyna obowiązywać (§ 3[3]).</aside>
+
+<section class="clause" id="time">
+<h2>Czas pracy</h2>
+<p>Norma czasu pracy wynosi 8 godzin na dobę i przeciętnie 40 godzin w przeciętnie pięciodniowym tygodniu pracy, w okresie rozliczeniowym: {{settlement_period|na przykład 1 miesiąc, najwyżej 4 miesiące}} (art. 129 KP).</p>
+<p>Wymiar czasu pracy Pracownika wynosi {{daily_hours|na przykład: 8 godzin}} na dobę i przeciętnie {{weekly_hours|na przykład: 40 godzin}} na tydzień. Rozkład: {{schedule|dni i godziny, ewentualnie przedział rozpoczęcia pracy}}.</p>
+<p>Przerwy wliczane do czasu pracy: co najmniej 15 minut, jeżeli dobowy wymiar wynosi co najmniej 6 godzin, druga po przekroczeniu 9 godzin i trzecia po przekroczeniu 16 godzin (art. 134 KP). Przy obsłudze monitora ekranowego Pracownik przeplata ją inną pracą albo ma co najmniej 5 minut przerwy, wliczanej do czasu pracy, po każdej godzinie (§ 7 rozporządzenia z 1 grudnia 1998 r. o stanowiskach z monitorami ekranowymi).</p>
+<p data-if="long_break" data-label="dodatkowa niepłatna przerwa do 60 minut">Obowiązuje jedna przerwa niewliczana do czasu pracy: {{long_break_length|najwyżej 60 minut}} (art. 141 KP).</p>
+<p>Odpoczynek: co najmniej 11 nieprzerwanych godzin w każdej dobie i 35 nieprzerwanych godzin w każdym tygodniu, z wyjątkami z art. 132 i 133 KP.</p>
+<aside class="note">Rozkład, system i okres rozliczeniowy firma bez regulaminu pracy ustala w obwieszczeniu (art. 150 § 1 KP). Obwieszczenie wchodzi w życie po dwóch tygodniach od podania do wiadomości.</aside>
+</section>
+
+<section class="clause" id="overtime">
+<h2>Godziny nadliczbowe</h2>
+<p>Praca w godzinach nadliczbowych jest dopuszczalna przy szczególnych potrzebach pracodawcy albo akcji ratowniczej (art. 151 § 1 KP). Wymaga polecenia lub zgody: {{overtime_approval|kto zleca i w jaki sposób}}. Limit roczny z powodu szczególnych potrzeb: {{overtime_limit|150 godzin, jeżeli umowa nie stanowi inaczej}}.</p>
+<p>Oprócz normalnego wynagrodzenia przysługuje dodatek 50 procent, a za pracę w nocy, w niedziele i święta niebędące dniami pracy oraz w dniu wolnym za pracę w niedzielę lub święto 100 procent (art. 151[1] KP). Zamiast tego można udzielić czasu wolnego: na wniosek Pracownika w tym samym wymiarze, bez wniosku w wymiarze o połowę wyższym (art. 151[2] KP).</p>
+<p data-if="shifts" data-label="praca zmianowa">Przechodzenie ze zmiany na zmianę: {{shift_rules|zasady i termin podania grafiku}}.</p>
+<p data-if="!shifts">Praca nie odbywa się na zmiany.</p>
+<p data-if="several_places" data-label="kilka miejsc pracy">Przemieszczanie się między miejscami pracy: {{travel_rules|kto decyduje, środek transportu, zwrot kosztów, czas przejazdu}}.</p>
+</section>
+
+<section class="clause" id="benefits">
+<h2>Inne składniki i świadczenia</h2>
+<p data-if="benefits_on" data-label="świadczenia, których nie ma w umowie">Oprócz składników z umowy przysługują: {{benefits|świadczenia pieniężne i rzeczowe oraz zasady}}.</p>
+<p data-if="!benefits_on">Poza składnikami z umowy i świadczeniami z przepisów prawa pracy nie przysługują inne składniki ani świadczenia.</p>
+</section>
+
+<section class="clause" id="leave">
+<h2>Płatny urlop</h2>
+<p>Wymiar urlopu wypoczynkowego przy pełnym etacie: {{leave_days|20 albo 26}} dni w roku kalendarzowym. Zależy od stażu, do którego wlicza się także okres nauki (art. 154 i 155 KP). Przy niepełnym etacie i w roku rozpoczęcia lub zakończenia pracy wymiar jest proporcjonalny. {{leave_first_job|Na przykład: W pierwszym roku pierwszej pracy prawo do urlopu powstaje z upływem każdego miesiąca, po 1/12 wymiaru}}.</p>
+<p>Zasady udzielania: {{leave_rules|plan urlopów albo porozumienie, sposób składania wniosków}}. W ramach urlopu Pracownik może wykorzystać 4 dni w roku na żądanie (art. 167[2] KP).</p>
+<p>Inne płatne zwolnienia wynikają z przepisów, w szczególności: 2 dni albo 16 godzin w roku na opiekę nad dzieckiem do 14 lat (art. 188 KP) oraz 2 dni albo 16 godzin w roku z powodu siły wyższej, z prawem do połowy wynagrodzenia (art. 148[1] KP).</p>
+</section>
+
+<section class="clause" id="ending">
+<h2>Rozwiązanie umowy</h2>
+<p>Umowa rozwiązuje się na mocy porozumienia stron, przez wypowiedzenie, bez wypowiedzenia i z upływem czasu, na który ją zawarto (art. 30 § 1 KP).</p>
+<p>Wypowiedzenie i rozwiązanie bez wypowiedzenia wymagają formy pisemnej. Pracodawca podaje przyczynę przy wypowiedzeniu umowy na czas określony lub nieokreślony. Przy rozwiązaniu bez wypowiedzenia przyczynę podaje każda ze stron.</p>
+<p data-if="contract_type=probation" data-label="rodzaj umowy: probation, fixed, indefinite">Okres wypowiedzenia umowy na okres próbny wynosi: 3 dni robocze, jeżeli okres próbny nie przekracza 2 tygodni, 1 tydzień, jeżeli jest dłuższy niż 2 tygodnie, 2 tygodnie, jeżeli wynosi 3 miesiące (art. 34 KP).</p>
+<p data-if="contract_type=fixed|indefinite">Okres wypowiedzenia zależy od zatrudnienia u Pracodawcy i wynosi: 2 tygodnie przy zatrudnieniu krótszym niż 6 miesięcy, 1 miesiąc przy zatrudnieniu co najmniej 6 miesięcy, 3 miesiące przy zatrudnieniu co najmniej 3 lata (art. 36 § 1 KP).</p>
+<p>Okres liczony w tygodniach kończy się w sobotę, a liczony w miesiącach w ostatnim dniu miesiąca (art. 30 § 2[1] KP).</p>
+<p>Odwołanie do sądu pracy od wypowiedzenia lub rozwiązania bez wypowiedzenia wnosi się w ciągu 21 dni od doręczenia pisma (art. 264 KP). Właściwy sąd: {{labour_court|sąd rejonowy, wydział pracy, i adres}}.</p>
+</section>
+
+<section class="clause" id="training">
+<h2>Szkolenia i układ zbiorowy</h2>
+<p>Szkolenia: {{training|ogólne zasady polityki szkoleniowej albo: Pracodawca zapewnia szkolenia wymagane przepisami}}. Szkolenia obowiązkowe i zlecone przez przełożonego odbywają się na koszt Pracodawcy i wliczają się do czasu pracy (art. 94[13] KP).</p>
+<p data-if="collective_agreement" data-label="obowiązuje układ zbiorowy lub inne porozumienie zbiorowe">Pracownika obejmuje: {{collective_name|nazwa układu lub porozumienia i jego strony}}.</p>
+<p data-if="!collective_agreement">Pracownika nie obejmuje układ zbiorowy pracy ani inne porozumienie zbiorowe.</p>
+</section>
+
+<section class="clause" id="norules" data-if="!work_rules" data-label="u pracodawcy obowiązuje regulamin pracy">
+<h2>Sprawy, które reguluje regulamin pracy</h2>
+<p>U Pracodawcy nie obowiązuje regulamin pracy. Dlatego Pracodawca informuje:</p>
+<ol>
+<li>wypłata wynagrodzenia: {{pay_day|termin}}, {{pay_place|sposób i miejsce, na przykład przelew na rachunek}}, {{pay_frequency|częstotliwość}};</li>
+<li>pora nocna: {{night_hours|8 godzin między 21:00 a 7:00}};</li>
+<li>potwierdzanie przybycia i obecności: {{presence|sposób}};</li>
+<li>usprawiedliwianie nieobecności: {{absence|komu, jak i kiedy zgłosić}}.</li>
+</ol>
+</section>
+
+<section class="clause" id="social">
+<h2>Ubezpieczenia społeczne</h2>
+<p>Składki na ubezpieczenia społeczne związane ze stosunkiem pracy wpływają do: {{social_institution|Zakład Ubezpieczeń Społecznych}}.</p>
+<p>Ochrona związana z zabezpieczeniem społecznym, którą zapewnia Pracodawca: {{social_protection|na przykład ubezpieczenia emerytalne, rentowe, chorobowe i wypadkowe z mocy ustawy, PPK, ubezpieczenie grupowe}}.</p>
+<aside class="note">Pracownicze plany kapitałowe mają własne terminy i wyjątki dla najmniejszych firm. Nie zostały sprawdzone na potrzeby tego wzoru: zapytaj księgowość przed pierwszą wypłatą.</aside>
+</section>
+
+<section class="clause" id="remote" data-if="remote" data-label="praca zdalna uzgodniona przy zawarciu umowy">
+<h2>Praca zdalna</h2>
+<p>Stanowisko należy do jednostki organizacyjnej: {{remote_unit|dział albo zespół}}.</p>
+<p>Za współpracę z Pracownikiem i za kontrole w miejscu pracy zdalnej odpowiada: {{remote_person|imię, nazwisko albo funkcja}} (art. 67[21] § 1 KP).</p>
+</section>
+
+<table class="signatures">
+<tr><td><strong>Pracodawca</strong></td><td><strong>Potwierdzam otrzymanie</strong></td></tr>
+<tr><td>{{company.signatory|imię, nazwisko i funkcja}}<br><br><span class="blank"></span></td><td>{{employee.name}}<br><br><span class="blank"></span><br>Data: <span class="blank"></span></td></tr>
+</table>
+</body>
+</html>

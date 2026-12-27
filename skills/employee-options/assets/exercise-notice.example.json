@@ -1,0 +1,36 @@
+{
+  "_note": "MADE-UP EXAMPLE. Company, people and figures are invented.",
+  "company": {
+    "name": "Tidelog OÜ",
+    "register": "Estonian Commercial Register, no. 00000000 (invented)",
+    "address": "Example 1, 10000 Tallinn, Estonia",
+    "email": "options@tidelog.example",
+    "signatory": "Mari Example, member of the management board"
+  },
+  "participant": {
+    "name": "Jaan Sample",
+    "address": "Sample 2, 20000 Tartu, Estonia"
+  },
+  "plan_name": "Team Option Plan 2027",
+  "grant_date": "1 February 2027",
+  "grant_id": "G-001",
+  "conditional_on_exit": false,
+  "exit_description": "",
+  "exit_long_stop": "",
+  "payment": "transfer",
+  "tax_due": false,
+  "tax_amount": "",
+  "shareholders_agreement": true,
+  "vested_units": "12,000",
+  "exercised_units": "6,000",
+  "share_name": "ordinary shares",
+  "strike": "EUR 1.50",
+  "total_price": "EUR 9,000",
+  "bank_account": "EE00 0000 0000 0000 0000 (invented)",
+  "payment_date": "15 October 2030",
+  "information_age": "30 days",
+  "_status": {
+    "reviewed_by": null,
+    "reviewed_on": null
+  }
+}

@@ -1,0 +1,31 @@
+{
+  "_status": {
+    "reviewed_by": null,
+    "reviewed_on": null
+  },
+  "_note": "Zmyślona spółka, osoby i liczby. Pokazuje kompletny plik danych, nie jest rekomendacją.",
+  "company": {
+    "name": "Łąka Labs sp. z o.o."
+  },
+  "date": "25 stycznia 2027 r.",
+  "member": {
+    "name": "Jan Wzorcowy",
+    "birth": "3 marca 1995 r.",
+    "role": "członek zarządu",
+    "address": "ul. Wzorcowa 9, 60-002 Poznań",
+    "email": "jan@laka.example"
+  },
+  "from": "25 stycznia 2027 r.",
+  "outside_eu": false,
+  "agent": {
+    "country": "Polska",
+    "name": "nie dotyczy",
+    "address": "nie dotyczy"
+  },
+  "country": "Polska",
+  "exceptions": false,
+  "exceptions_text": "brak",
+  "interests": "brak",
+  "noncompete": true,
+  "noncompete_consent": "zgromadzenia wspólników"
+}

@@ -1,0 +1,39 @@
+{
+  "_comment": "Spółka i osoby są zmyślone.",
+  "_status": { "reviewed_by": "", "reviewed_on": "" },
+  "as_of": "1 marca 2027 r.",
+  "recipient": "Przykładowy Fundusz, na potrzeby rundy zalążkowej",
+  "company": {
+    "name": "Latarnia Północy sp. z o.o.",
+    "register": "KRS 0000000000",
+    "address": "Katowice, ul. Przykładowa 1",
+    "capital": "50 050 zł",
+    "shares": "1001",
+    "nominal": " o wartości nominalnej 50 zł każdy"
+  },
+  "holders": [
+    { "name": "Ada Przykładowa", "class": "zwykłe", "shares": "550", "percent": "54,95%", "paid": "tak" },
+    { "name": "Bogdan Przykładowy", "class": "zwykłe", "shares": "440", "percent": "43,96%", "paid": "tak" },
+    { "name": "Cezary Przykładowy", "class": "zwykłe", "shares": "11", "percent": "1,10%", "paid": "tak" }
+  ],
+  "record": "księga udziałów Spółki oraz lista wspólników złożona do KRS 26 lutego 2027 r.",
+  "pending": false,
+  "pending_what": "brak",
+  "vesting": true,
+  "vesting_what": "udziały Ady Przykładowej i Bogdana Przykładowego na podstawie umowy założycielskiej z 1 marca 2025 r.; połowa jest już nabyta definitywnie",
+  "encumbered": false,
+  "encumbered_what": "brak",
+  "has_promises": true,
+  "promises": [
+    { "who": "3 pracowników", "what": "opcje", "terms": "prawo do 22 udziałów", "document": "umowy opcyjne z października 2026 r." },
+    { "who": "Anioł biznesu 1", "what": "pożyczka konwertowalna", "terms": "600 000 zł, limit wyceny 12 mln zł, dyskonto 20%, 6% rocznie, termin 31 sierpnia 2028 r.", "document": "umowa z 1 września 2026 r." }
+  ],
+  "pool": true,
+  "pool_total": "55",
+  "pool_document": "uchwała Zgromadzenia Wspólników z 1 października 2026 r.",
+  "pool_free": "33",
+  "fully_diluted": "1056",
+  "agreements": true,
+  "agreements_list": "umowa założycielska z 1 marca 2025 r.",
+  "signatories": [{ "name": "Ada Przykładowa, Prezes Zarządu" }, { "name": "Bogdan Przykładowy, Członek Zarządu" }]
+}

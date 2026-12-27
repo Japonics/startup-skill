@@ -1,0 +1,79 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="review" content="both">
+<title>Shareholders' resolution on the equity plan</title>
+</head>
+<body>
+<h1>Resolution of the shareholders of {{company.name|full company name}}</h1>
+<p class="meta">{{company.register|register and number}}, {{company.address|registered address}}. {{resolution_place|place}}, {{resolution_date|date}}. Resolution no. {{resolution_number|number}}.</p>
+<aside class="note">This is the text for the lawyer and, where needed, the notary. An ordinary written resolution is enough to approve a virtual plan in most places. A resolution that amends the articles or creates capital needs the national form: a notarial deed for articles amendments in Germany (GmbHG § 53), an extraordinary meeting in France, a special majority nearly everywhere. Check the articles and the shareholders' agreement too: investors often hold a veto over a new pool. For Poland use shareholders-resolution.pl.html.</aside>
+
+<section class="clause" id="meeting">
+<h2>How the shareholders decide</h2>
+<p data-if="procedure=meeting" data-label="procedure: meeting or written">The shareholders met after a notice sent on {{notice_date|date}} in the form the articles require. Shareholders with {{represented|for example 100%}} of the votes are present or represented. {{chair|name}} chairs the meeting.</p>
+<p data-if="procedure=written">The shareholders decide in writing without a meeting. All of them received the text and the documents, and the law and the articles allow this way of deciding.</p>
+<p>The shareholders received before the vote: the plan, the table of holdings before and after the pool, and the note on tax and cost.</p>
+</section>
+
+<section class="clause" id="adoption">
+<h2>The plan is adopted</h2>
+<p>The shareholders approve <strong>{{plan_name|name of the plan}}</strong>, version {{plan_version|version}}, attached to this resolution. Its purpose is to reward people who work for the Company and to keep them.</p>
+<p data-if="instrument=option" data-label="the plan gives options (real shares) or virtual (a payment)">The plan gives options to acquire {{share_name|class of shares}}.</p>
+<p data-if="instrument=virtual">The plan gives virtual options, which are rights to a payment at a sale of the Company and not to shares. The shareholders know that the payment reduces what they receive.</p>
+</section>
+
+<section class="clause" id="pool">
+<h2>The pool</h2>
+<p>The pool contains {{pool_units|number}} units. That is {{pool_percent|for example 10%}} of {{fully_diluted|number}} fully diluted shares after the pool.</p>
+<table>
+<thead><tr><th>Holder</th><th>Shares or units</th><th>Before the pool</th><th>After the pool, fully diluted</th></tr></thead>
+<tbody>
+<tr data-each="holders"><td>{{.name|holder}}</td><td>{{.units|number}}</td><td>{{.before|percent before}}</td><td>{{.after|percent after}}</td></tr>
+</tbody>
+</table>
+<aside class="note">Each shareholder should see in this table what the vote costs. Compute it with cap_table.py from the skill cap-table-and-terms and keep both files in step.</aside>
+</section>
+
+<section class="clause" id="capital">
+<h2>Where the shares come from</h2>
+<p data-if="capital_step=none" data-label="corporate step for the shares: none, authority or conditional">No shares are created by this resolution. The plan pays money, or the shares come from {{existing_source|a named shareholder or "not applicable: virtual plan"}}.</p>
+<p data-if="capital_step=authority">The shareholders authorise {{authorised_body|for example the board}} until {{authority_until|date within the statutory maximum}} to grant rights to acquire at most {{pool_units}} {{share_name}} under the plan and to issue shares when those rights are exercised. The authority covers nothing else.</p>
+<p data-if="capital_step=conditional">The share capital is increased conditionally by at most {{conditional_amount|amount, with currency}} through at most {{pool_units}} {{share_name}}. The only purpose is to deliver shares to people entitled under the plan. The circle of persons is: {{circle|for example employees and board members of the company and its subsidiaries}}. The price of one share is {{issue_price|amount or the way it is set}}. The right can be exercised until {{authority_until}}.</p>
+<p data-if="preemption_excluded" data-label="pre-emption rights are excluded for the plan">The pre-emption right of the shareholders is excluded for these shares, because the plan would not work otherwise and the Company gains from keeping its people.</p>
+<aside class="note">Authority: Netherlands (BW 2:206, general meeting or a designated body), Germany (GmbHG § 55a, inside the articles, with statutory limits in time and amount), United Kingdom (Companies Act 2006 s. 551; an employees' share scheme is outside s. 549 and the pre-emption of s. 561, but a scheme with contractors may not be one). Conditional: Estonia (Commercial Code § 195¹), Germany only in an AG (AktG §§ 192, 193). France: an extraordinary meeting issues BSPCE, sets the exercise period and may delegate the list of persons. Delete what does not fit and let the notary write the capital clause.</aside>
+</section>
+
+<section class="clause" id="powers">
+<h2>What the board may do</h2>
+<p>{{administrator|the body that runs the plan, for example the board}} selects participants, sets the number and price within the plan, signs grant agreements and keeps the register of grants. It reports to the shareholders once a year on grants, leavers and what is left in the pool.</p>
+<p data-if="low_price_allowed" data-label="the board may set a price below market value">It may set a price below the market value of a share, down to {{lowest_price|amount, with currency}}, if a tax adviser has explained the effect in writing.</p>
+<p data-if="!low_price_allowed">It does not set a price below the market value of a share.</p>
+<p>Grants to members of the management body need a separate decision of the shareholders or of the body that the law names.</p>
+</section>
+
+<section class="clause" id="board-grants" data-if="management_grants" data-label="this resolution also makes grants to board members">
+<h2>Grants to members of the management body</h2>
+<table>
+<thead><tr><th>Person</th><th>Units</th><th>Price</th><th>Vesting starts</th></tr></thead>
+<tbody>
+<tr data-each="management_grant_rows"><td>{{.person|name and function}}</td><td>{{.units|number}}</td><td>{{.price|price, with currency}}</td><td>{{.start|date}}</td></tr>
+</tbody>
+</table>
+<p>{{special_signatory|name of the person who signs these agreements for the company}} signs these grant agreements for the Company. A shareholder who receives a grant does not vote on it where the law forbids it.</p>
+</section>
+
+<section class="clause" id="vote">
+<h2>Result of the vote</h2>
+<p>Votes for: {{votes_for|number}}. Votes against: {{votes_against|number}}. Abstentions: {{votes_abstain|number}}. The required majority of {{majority|for example 75% of the votes cast}} is reached. The resolution takes effect {{effective|at once, or on entry in the register}}.</p>
+</section>
+
+<table class="signatures">
+<tr><th>Shareholder</th><th>Shareholder</th></tr>
+<tr><td>{{signatory_a|name and shares held}}</td><td>{{signatory_b|name and shares held}}</td></tr>
+<tr><td>Date: <span class="blank"></span></td><td>Date: <span class="blank"></span></td></tr>
+<tr><td>Signature: <span class="blank"></span></td><td>Signature: <span class="blank"></span></td></tr>
+</table>
+</body>
+</html>

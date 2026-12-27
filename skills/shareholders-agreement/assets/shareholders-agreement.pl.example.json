@@ -1,0 +1,310 @@
+{
+  "_status": {
+    "reviewed_by": null,
+    "reviewed_on": null
+  },
+  "_comment": "PRZYKŁAD ZMYŚLONY. Żadna spółka, osoba ani warunek nie są prawdziwe. Kwoty służą do pokazania obliczeń.",
+  "agreement_version": "projekt 3 z 4 marca 2027",
+  "agreement_date": "18 marca 2027",
+  "country": "pl",
+  "company": {
+    "name": "Szklarnia Labs sp. z o.o.",
+    "form": "spółka z ograniczoną odpowiedzialnością",
+    "register": "KRS 0000000000, Sąd Rejonowy w Przykładowie",
+    "address": "ul. Przykładowa 5, 00-000 Przykładowo",
+    "email": "zarzad@szklarnia.example",
+    "signatory": "Piotr Przykładny, pełnomocnik powołany uchwałą zgromadzenia wspólników z 10 marca 2027 r."
+  },
+  "founders": [
+    {
+      "name": "Lena Wzorcowa",
+      "id": "PESEL 00000000000",
+      "address": "ul. Lipowa 3, Przykładowo",
+      "email": "lena@szklarnia.example"
+    },
+    {
+      "name": "Marek Próbny",
+      "id": "PESEL 00000000001",
+      "address": "ul. Klonowa 11, Przykładowo",
+      "email": "marek@szklarnia.example"
+    }
+  ],
+  "has_investor": true,
+  "investors": [
+    {
+      "name": "Północny Wiatr Seed ASI sp. z o.o.",
+      "id": "KRS 0000000001",
+      "address": "ul. Portowa 8, 00-000 Przykładowo",
+      "email": "deals@polnocnywiatr.example",
+      "signatory": "Anna Zmyślona, prezes zarządu"
+    }
+  ],
+  "has_others": false,
+  "holders": [
+    {
+      "name": "Lena Wzorcowa",
+      "kind": "założyciel",
+      "class": "zwykłe",
+      "shares": "420",
+      "percent": "42"
+    },
+    {
+      "name": "Marek Próbny",
+      "kind": "założyciel",
+      "class": "zwykłe",
+      "shares": "280",
+      "percent": "28"
+    },
+    {
+      "name": "Północny Wiatr Seed ASI sp. z o.o.",
+      "kind": "inwestor",
+      "class": "uprzywilejowane co do podziału majątku",
+      "shares": "200",
+      "percent": "20"
+    },
+    {
+      "name": "Pula, zarezerwowana i niewydana",
+      "kind": "pula",
+      "class": "zwykłe",
+      "shares": "100",
+      "percent": "10"
+    }
+  ],
+  "investment_terms": "here",
+  "round": {
+    "amount": "1 000 000",
+    "currency": "zł",
+    "new_shares": "200",
+    "share_class": "udziały uprzywilejowane co do podziału majątku",
+    "share_price": "5 000",
+    "pre_money": "4 000 000",
+    "pool_basis": "wliczona do tej liczby",
+    "closing_date": "30 kwietnia 2027 r.",
+    "payment_days": 5,
+    "long_stop": "30 czerwca 2027 r.",
+    "use_of_funds": "rozwój produktu, zatrudnienie dwóch osób w sprzedaży i certyfikację",
+    "withdraw_until": "31 lipca 2027 r."
+  },
+  "conditions": [
+    "podpisano i przekazano umowy z załącznika nr 4",
+    "notariusz otrzymał uzgodniony projekt zmiany Umowy Spółki",
+    "Inwestor zakończył weryfikację Spółki i Założycieli wymaganą przepisami o przeciwdziałaniu praniu pieniędzy"
+  ],
+  "founder_time": "pełny wymiar",
+  "side_work_hours": 10,
+  "board": {
+    "body": "rada nadzorcza",
+    "founder_seats": 2,
+    "investor_seats": 1,
+    "independent": false,
+    "fall_away": "gdy Udziały danej grupy spadną poniżej 5 procent wszystkich Udziałów",
+    "observer": false,
+    "meetings": 6,
+    "papers_days": 5,
+    "investor_quorum": true,
+    "casting": "nikt nie ma głosu rozstrzygającego",
+    "insurance": true,
+    "insurance_sum": "2 000 000 zł"
+  },
+  "reserved": {
+    "majority_pct": 67,
+    "founder_consent": true,
+    "answer_days": 10,
+    "silence": "consent",
+    "budget_loss": "600 000 zł",
+    "spend_limit": "40 000 zł",
+    "debt_limit": "75 000 zł",
+    "related_limit": "10 000 zł",
+    "pay_limit": "180 000 zł",
+    "claim_limit": "50 000 zł",
+    "pivot_pct": 20
+  },
+  "info": {
+    "min_pct": 5,
+    "period": "miesiąc",
+    "monthly_days": 20,
+    "annual_days": 120,
+    "competitor_pct": 10
+  },
+  "preemption": {
+    "days": 30,
+    "sell_days": 90
+  },
+  "pool": {
+    "pct": 10,
+    "form": "opcje na prawdziwe Udziały",
+    "vesting_months": 48,
+    "cliff_months": 12,
+    "increase": "Wspólnicy sprzed tej rundy, proporcjonalnie"
+  },
+  "transfer": {
+    "lock_until": "18 marca 2030 r.",
+    "founder_free_pct": 10
+  },
+  "rofr": {
+    "days": 30,
+    "second_days": 10,
+    "sell_days": 90
+  },
+  "tag": {
+    "threshold_pct": 50,
+    "founder_sale": true,
+    "days": 20
+  },
+  "drag": {
+    "majority_pct": 60,
+    "investor_consent": true,
+    "founder_consent": true,
+    "founder_consent_until": "18 marca 2030 r.",
+    "min_price": "8 000 000",
+    "currency": "zł",
+    "min_price_until": "18 marca 2031 r.",
+    "days": 20
+  },
+  "preference": {
+    "type": "non_participating",
+    "multiple": 1,
+    "carve_out": true,
+    "carve_out_pct": 10
+  },
+  "antidilution": {
+    "type": "broad_weighted_average",
+    "until": "18 marca 2030 r.",
+    "pay_to_play": true
+  },
+  "vesting": {
+    "place": "here",
+    "step": "co miesiąc",
+    "months": 48,
+    "cliff_months": 12,
+    "start": "18 marca 2027 r.",
+    "credit": "25 procent Udziałów każdego Założyciela jest nabyte z dniem podpisania umowy",
+    "unearned_price": "kwota, którą Założyciel za nie zapłacił",
+    "call_days": 90,
+    "instalments": true,
+    "instalment_terms": "12 równych rat miesięcznych bez odsetek",
+    "acceleration": "double",
+    "double_months": 12,
+    "offer_until": "30 czerwca 2031 r."
+  },
+  "leaver": {
+    "bad_earned": true,
+    "bad_price": "60 procent ich wartości ustalonej zgodnie z punktem o wycenie",
+    "hardship_months": 12,
+    "cure_days": 30,
+    "early_resignation": true,
+    "early_until": "18 marca 2028 r."
+  },
+  "value": {
+    "talk_days": 14,
+    "appointer": "Polska Izba Biegłych Rewidentów",
+    "loser_pays": true
+  },
+  "exit": {
+    "talk_from": "18 marca 2032 r.",
+    "talk_days": 60
+  },
+  "ip": {
+    "exceptions": "brak",
+    "assignments": [
+      {
+        "item": "kod źródłowy, projekty graficzne i dokumentacja",
+        "from": "Lena Wzorcowa",
+        "document": "Umowa przeniesienia praw z 1 marca 2027 r."
+      },
+      {
+        "item": "nazwa, logo i domena szklarnia.example",
+        "from": "Marek Próbny",
+        "document": "Umowa przeniesienia praw z 1 marca 2027 r."
+      }
+    ]
+  },
+  "compete": {
+    "min_pct": 5,
+    "passive_pct": 2,
+    "scope": "oprogramowanie do planowania upraw w szklarniach",
+    "territory": "Polska, Czechy i Niderlandy",
+    "after": true,
+    "after_months": 12,
+    "pay": "połowa ostatniego miesięcznego wynagrodzenia za każdy miesiąc zakazu"
+  },
+  "secrecy": {
+    "years": 3
+  },
+  "warranties": {
+    "given": true,
+    "by": "Spółka i Założyciele",
+    "accounts_date": "31 grudnia 2026 r.",
+    "months": 18,
+    "company_cap": "1 000 000 zł",
+    "founders_liable": true,
+    "founder_cap": "120 000 zł"
+  },
+  "disclosures": [
+    "Umowa z jednym klientem pilotażowym nie reguluje odpowiedzialności.",
+    "Znak towarowy został zgłoszony, ale nie jest jeszcze zarejestrowany."
+  ],
+  "deadlock": {
+    "gap_days": 14,
+    "meet_days": 10,
+    "mediator": "ośrodek mediacji wskazany przez Krajową Izbę Gospodarczą",
+    "mediation_days": 30,
+    "end": "status_quo"
+  },
+  "articles": {
+    "days": 30
+  },
+  "articles_rules": [
+    {
+      "rule": "rodzaje Udziałów i podział majątku przy likwidacji",
+      "where": "projekt, § 7 i § 21"
+    },
+    {
+      "rule": "zgoda Spółki na każde zbycie i zastawienie Udziałów",
+      "where": "projekt, § 9"
+    },
+    {
+      "rule": "rada nadzorcza i prawo powoływania jej członków",
+      "where": "projekt, § 14"
+    },
+    {
+      "rule": "większość dla spraw z części A załącznika nr 1",
+      "where": "projekt, § 12"
+    },
+    {
+      "rule": "wyłączenie wstąpienia spadkobierców i małżonka, zasady spłaty",
+      "where": "projekt, § 10"
+    },
+    {
+      "rule": "wyłączenie art. 230 KSH",
+      "where": "projekt, § 16"
+    }
+  ],
+  "founders_agreement": {
+    "status": "replaced",
+    "date": "6 lutego 2026 r."
+  },
+  "breach": {
+    "cure_days": 20,
+    "penalty": true,
+    "penalty_amount": "60 000 zł"
+  },
+  "term": {
+    "years": 10,
+    "extension_years": 3,
+    "notice_months": 6,
+    "change_pct": 75
+  },
+  "translation": false,
+  "signing": {
+    "form": "pisemna z podpisami notarialnie poświadczonymi"
+  },
+  "law": {
+    "name": "polskie",
+    "talks_days": 14,
+    "forum": "court",
+    "place": "Warszawa"
+  },
+  "adherence_version": "4 marca 2027 r.",
+  "legal_form": "spzoo"
+}

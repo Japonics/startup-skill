@@ -1,0 +1,78 @@
+{
+  "_status": {
+    "reviewed_by": null,
+    "reviewed_on": null
+  },
+  "_note": "Invented company, people and numbers. Shows a complete data file, not a recommendation.",
+  "company": {
+    "name": "Quaymark OÜ",
+    "register": "Estonian commercial register 00000000"
+  },
+  "keeper": "Bo Example, member of the board",
+  "as_of": "26 January 2027",
+  "capital": {
+    "total": "EUR 2,500",
+    "shares": "2,500",
+    "nominal": "EUR 1",
+    "classes": "one class, one vote for each share"
+  },
+  "holders": [
+    {
+      "no": "1",
+      "name": "Ada Example",
+      "address": "Example Street 4, Tallinn",
+      "shares": "1,500 (1 to 1,500)",
+      "nominal": "EUR 1,500",
+      "percent": "60%",
+      "since": "22 January 2027",
+      "document": "memorandum of association, 14 January 2027"
+    },
+    {
+      "no": "2",
+      "name": "Bo Example",
+      "address": "Example Street 9, Tartu",
+      "shares": "1,000 (1,501 to 2,500)",
+      "nominal": "EUR 1,000",
+      "percent": "40%",
+      "since": "22 January 2027",
+      "document": "memorandum of association, 14 January 2027"
+    }
+  ],
+  "encumbered": false,
+  "rights": [
+    {
+      "shares": "none",
+      "right": "none",
+      "holder": "none",
+      "votes": "none",
+      "date": "none"
+    }
+  ],
+  "changes": [
+    {
+      "date": "22 January 2027",
+      "what": "formation",
+      "from": "none",
+      "to": "Ada Example, Bo Example",
+      "shares": "2,500",
+      "document": "memorandum of association, 14 January 2027, notarised"
+    }
+  ],
+  "promises": true,
+  "promised": [
+    {
+      "who": "Ada Example and Bo Example",
+      "what": "shares under vesting",
+      "amount": "four years, first year cliff",
+      "document": "founders' agreement, 12 January 2027"
+    }
+  ],
+  "signatories": [
+    {
+      "name": "Ada Example"
+    },
+    {
+      "name": "Bo Example"
+    }
+  ]
+}

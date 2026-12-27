@@ -1,0 +1,43 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="review" content="both">
+<title>Your grant in plain words</title>
+</head>
+<body>
+<h1>Your grant in plain words</h1>
+<p class="meta">For {{participant.name|first name and surname}}, from {{company.name|company}}. {{explainer_date|date}}. This page explains. It is not the contract: if it differs from the plan or the grant agreement, tell us before you sign.</p>
+
+<section id="what">
+<h2>What you get</h2>
+<p data-if="instrument=option" data-label="option (real shares later) or virtual (money at a sale)">You get {{units|number}} options. Each lets you buy one share later for {{strike|price, with currency}}, even if it is then worth more. You can buy {{exercise_rule|when, for example: from 1 February 2030, or only when the company is sold}}. Until then you own none. Buying all of them would cost you {{strike_total|total price, with currency}}.</p>
+<p data-if="instrument=virtual">You get {{units}} virtual options. If the company is sold, each pays you what an ordinary share brings, less {{strike}}. You never own shares and you pay nothing.</p>
+<p>Today that equals {{percent|for example 1.00%}} of the company, counted with every share, option and promise ({{fully_diluted|total number}}). The percentage will fall when we raise money. The number stays the same.</p>
+</section>
+
+<section id="earn">
+<h2>How you earn it</h2>
+<p>You earn it by working here from {{vesting_start|date}} to {{vesting_end|date}}. The first {{cliff_units|number}} are yours on {{cliff_date|date}}, then a part each {{vesting_step|month or quarter}}. Leave before the first date and you get nothing. Leave later and you keep what you have earned {{keep_rule|for example: until 1 February 2037, or: for 48 months after you leave}}, whoever ended the job. The rest is lost.<span data-if="breach_rule" data-label="earned rights can be lost for a proven serious breach"> The one exception is a crime against the company or serious harm done on purpose, admitted or established by a court.</span></p>
+</section>
+
+<section id="worth">
+<h2>What it could be worth</h2>
+<p>Nobody knows. Many startups fail or are sold for less than investors are owed, and then <strong>your grant is worth zero</strong>. Investors now stand before you with {{preferences_total|total of preferences, with currency}}. These are examples, not forecasts, for a sale on {{scenario_date|date of the example}} with {{scenario_units|number}} earned:</p>
+<table>
+<thead><tr><th>Company sold for, {{currency|for example EUR}}</th><th>After debts and costs</th><th>One ordinary share</th><th>You, before tax</th></tr></thead>
+<tbody>
+<tr data-each="scenarios"><td>{{.price|sale price}}</td><td>{{.after|after debts and costs}}</td><td>{{.unit|value of one ordinary share}}</td><td>{{.gain|gain of this grant before tax}}</td></tr>
+</tbody>
+</table>
+<p>The examples assume no new round, so real results are likely to be lower. Do not count on this money for rent, a mortgage or a pension.</p>
+<aside class="note">Fill the table with: python3 scripts/option_book.py explain book.json --grant G-001 --price 0 --price ... --into explainer.json. It refuses a table without a zero. Include one modest sale in which preferences eat everything, not only a price of zero.</aside>
+</section>
+
+<section id="ask">
+<h2>Tax, and before you sign</h2>
+<p>{{tax_plain|when tax is expected, on what, and who told us, for example: we expect tax when you sell the shares, our tax adviser confirmed this for employees living in Estonia on 10 January 2027}}. Moving to another country or changing to a contractor agreement can change this. Tell us first.</p>
+<p>Read the plan and the agreement, and ask us anything: how many shares exist, how much investors get first, when you can sell. You have until {{decide_by|date}}, and asking a lawyer is welcome. Keep your own copy and give us a private email address. Questions go to {{contact|name and email}}.</p>
+</section>
+</body>
+</html>

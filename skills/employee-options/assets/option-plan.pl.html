@@ -1,0 +1,178 @@
+<!doctype html>
+<html lang="pl">
+<head>
+<meta charset="utf-8">
+<meta name="review" content="both">
+<title>Regulamin programu opcji na akcje</title>
+</head>
+<body>
+<h1>{{plan_name|nazwa programu, na przykład Program Opcji 2027}}</h1>
+<p class="meta">Regulamin programu motywacyjnego spółki {{company.name|pełna firma z rejestru, na przykład Przykład P.S.A.}}, {{company.register|rejestr i numer}}, {{company.address|adres siedziby}}. Wersja {{plan_version|numer albo data tego tekstu}}, przyjęta uchwałą walnego zgromadzenia z dnia {{approved_on|data uchwały, bez "r."}} r.</p>
+<aside class="note">Ten tekst jest napisany dla prostej spółki akcyjnej (PSA) i jej warunkowej emisji akcji (KSH art. 300[114] do 300[118]). Spółka akcyjna ma podobny mechanizm, ale własne przepisy i formę: prawnik musi go przerobić. Dla spółki z o.o. go nie używaj: każde nowe udziały to podwyższenie kapitału i oświadczenia u notariusza (art. 257 do 259), a ulga podatkowa z art. 24 ust. 11 ustawy o PIT jej nie obejmuje. Weź virtual-option-plan.pl.html albo rozważ przekształcenie. Forma regulaminu: załącznik do uchwały. Uchwała o emisji zmienia umowę spółki, więc protokołuje ją notariusz (art. 300[100] § 2).</aside>
+
+<section class="clause" id="purpose">
+<h2>Cel programu</h2>
+<p>Program pozwala osobom, które budują {{company.short|skrócona nazwa spółki}} (<strong>Spółka</strong>), nabyć w przyszłości jej akcje po cenie ustalonej w dniu przyznania. Jeżeli akcje będą warte więcej, osoba zyska. Jeżeli nie, opcja nie ma żadnej wartości.</p>
+<p>W regulaminie:</p>
+<ol>
+<li><strong>Opcja</strong> to prawo, a nie obowiązek, objęcia albo nabycia jednej Akcji po Cenie Wykonania;</li>
+<li><strong>Akcja</strong> to jedna z następujących akcji Spółki: {{share_name|rodzaj albo seria akcji}};</li>
+<li><strong>Uczestnik</strong> to osoba, która zawarła Umowę Przyznania;</li>
+<li><strong>Umowa Przyznania</strong> to umowa między Spółką a Uczestnikiem, która określa liczbę Opcji i Cenę Wykonania;</li>
+<li><strong>Zarząd</strong> to zarząd albo rada dyrektorów Spółki, a w sprawach członków tego organu ten, kto reprezentuje wobec nich Spółkę zgodnie z ustawą;</li>
+<li><strong>Współpraca</strong> to stosunek pracy, powołanie do organu albo inna umowa, na podstawie której Uczestnik pracuje dla Spółki lub spółki z jej grupy;</li>
+<li><strong>Wyjście</strong> to zdarzenie opisane w pkt <a data-ref="exit"></a>.</li>
+</ol>
+</section>
+
+<section class="clause" id="pool">
+<h2>Pula</h2>
+<p id="pool-size">Na podstawie programu można objąć albo nabyć najwyżej {{pool_units|liczba akcji}} Akcji. W dniu przyjęcia programu jest to {{pool_percent|na przykład 10%}} z {{fully_diluted|liczba}} akcji w pełnym rozwodnieniu, czyli wszystkich akcji wyemitowanych, przyznanych opcji, tej puli i wszystkich innych zobowiązań, które mogą zamienić się w akcje.</p>
+<p data-if="returned_units" data-label="wygasłe opcje wracają do puli">Opcje, które wygasły bez wykonania, wracają do puli.</p>
+<p data-if="!returned_units">Opcje, które wygasły bez wykonania, nie wracają do puli.</p>
+<p data-if="share_source=new" data-label="skąd pochodzą akcje: new (nowa emisja) albo existing (istniejące)">Akcje pochodzą z warunkowej emisji uchwalonej przez walne zgromadzenie. Spółka przyznaje Opcje dopiero po wpisie tej emisji do rejestru przedsiębiorców (KSH art. 300[116] § 2).</p>
+<p data-if="share_source=existing">Akcje pochodzą od następującej osoby: {{share_holder|kto trzyma akcje na potrzeby programu, na przykład założyciel}}. Osoba ta zobowiązała się je przenieść w wymaganej formie.</p>
+<p>Nikt nie może przyznać Opcji ponad pulę. Zwiększenie puli wymaga nowej uchwały walnego zgromadzenia.</p>
+<aside class="note">Kolejność jest tu warunkiem ważności: uchwała, zgłoszenie, wpis, a dopiero potem umowy. Liczba akcji z emisji warunkowej ma ustawowy limit względem akcji już wyemitowanych (art. 300[114] § 4). Program z akcji założyciela omija emisję, ale nie jest oczywiste, czy taki program spełnia warunki ulgi: przed startem potrzebna jest odpowiedź doradcy albo interpretacja indywidualna.</aside>
+</section>
+
+<section class="clause" id="people">
+<h2>Kto może uczestniczyć</h2>
+<p>Zarząd wybiera Uczestników spośród pracowników i członków organów Spółki i spółek z jej grupy<span data-if="contractors" data-label="także osoby na innych umowach">, a także spośród osób, które stale dla nich pracują na podstawie innej umowy</span>.</p>
+<p>Zarząd bierze pod uwagę rolę osoby, jej znaczenie dla planów Spółki i długość zaangażowania, i zapisuje uzasadnienie. Nie dyskryminuje, a pracowników na część etatu i na czas określony nie traktuje gorzej bez obiektywnego powodu.</p>
+<p>Udział jest dobrowolny. Jednorazowe przyznanie Opcji nie daje prawa do następnych.</p>
+<aside class="note">Ulga z art. 24 ust. 11 i 11b ustawy o PIT dotyczy osób, które dostają od spółki przychody z pracy albo z działalności wykonywanej osobiście (art. 12 i 13), na przykład z umowy o pracę, powołania, zlecenia. Osoba na fakturze (B2B) co do zasady z niej nie skorzysta. Powiedz jej to przed podpisem.</aside>
+</section>
+
+<section class="clause" id="grant">
+<h2>Przyznanie opcji</h2>
+<p>Opcja powstaje dopiero wtedy, gdy Zarząd podejmie uchwałę o jej przyznaniu z podaną datą, a obie strony podpiszą Umowę Przyznania. Obietnica w wiadomości, w ofercie pracy albo w rozmowie nie jest przyznaniem Opcji.</p>
+<p>Umowa Przyznania podaje datę przyznania, liczbę Opcji, ich udział w pełnym rozwodnieniu na ten dzień, Cenę Wykonania, początek nabywania praw i każde odstępstwo od regulaminu. Uczestnik dostaje regulamin i proste wyjaśnienie co najmniej {{reading_days|na przykład 7}} dni przed podpisem.</p>
+<p>Jeżeli Umowa Przyznania różni się od regulaminu, ma pierwszeństwo tylko tam, gdzie wyraźnie od niego odstępuje.</p>
+<p>Za samą Opcję Uczestnik nic nie płaci.</p>
+<aside class="note">Umowę z członkiem zarządu PSA zawiera pełnomocnik powołany uchwałą akcjonariuszy albo rada nadzorcza (KSH art. 300[67] § 1), z dyrektorem pełnomocnik powołany uchwałą akcjonariuszy (art. 300[79] § 1). Podpis innego członka zarządu nie wystarczy.</aside>
+</section>
+
+<section class="clause" id="price">
+<h2>Cena wykonania</h2>
+<p>Zarząd ustala <strong>Cenę Wykonania</strong> w Umowie Przyznania, w granicach uchwały o emisji. Zapisuje, jak ustalił wartość rynkową Akcji na ten dzień. Zapis nie może być starszy niż {{valuation_months|na przykład 6}} miesięcy. Zarząd sporządza nowy po rundzie, po ofercie zakupu Spółki i po każdym innym zdarzeniu, które zmienia wartość.</p>
+<p>Cena Wykonania nie może być niższa niż kwota, za którą ustawa i umowa spółki pozwalają objąć Akcję.</p>
+<aside class="note">Akcje PSA nie mają wartości nominalnej (KSH art. 300[2]), dlatego niska cena jest możliwa. Uchwała o warunkowej emisji musi jednak podać cenę emisyjną (art. 300[115] § 1 pkt 2): uzgodnij z notariuszem, czy wystarczy sposób jej ustalenia.</aside>
+</section>
+
+<section class="clause" id="vesting">
+<h2>Nabywanie praw (vesting)</h2>
+<p>Uczestnik nabywa prawo do wykonania Opcji stopniowo, przez {{vesting_months|na przykład 48}} miesięcy od daty wskazanej w Umowie Przyznania, w równych częściach na koniec każdego okresu: {{vesting_step|miesiąc albo kwartał}}, dopóki trwa Współpraca.</p>
+<p>Przez pierwszych {{cliff_months|na przykład 12}} miesięcy Uczestnik nie nabywa praw. Z upływem tego okresu nabywa je od razu za wszystkie te miesiące.</p>
+<p>Ułamki zaokrągla się w dół. Ostatnia część obejmuje resztę.</p>
+<aside class="note">Cztery lata z rokiem na początku to zwyczaj, a nie przepis. Jeżeli osoba pracuje z wami już rok, policz ten czas.</aside>
+</section>
+
+<section class="clause" id="absence">
+<h2>Nieobecność</h2>
+<p>Urlop wypoczynkowy, choroba, urlop macierzyński, ojcowski, rodzicielski, wychowawczy i opiekuńczy oraz każda inna nieobecność chroniona przez prawo nie wstrzymują nabywania praw.</p>
+<p data-if="pause_unpaid" data-label="uzgodniony urlop bezpłatny wstrzymuje nabywanie praw">Jeżeli strony uzgodnią urlop bezpłatny albo inną przerwę, której prawo nie wymaga, i trwa ona dłużej niż {{pause_after_days|na przykład 60}} dni, od następnego dnia do powrotu Uczestnik nie nabywa praw, a harmonogram przesuwa się o ten czas.</p>
+</section>
+
+<section class="clause" id="exercise">
+<h2>Wykonanie opcji</h2>
+<p data-if="exercise_when=any" data-label="kiedy można wykonać opcje: any (w każdym czasie) albo exit (tylko przy wyjściu)">Uczestnik może wykonać Opcje, do których nabył prawo, w każdym czasie do ich wygaśnięcia. Zarząd może wstrzymać wykonywanie z powodu rundy albo sprzedaży, najwyżej na {{closed_days|na przykład 30}} dni.</p>
+<p data-if="exercise_when=exit">Uczestnik może wykonać Opcje, do których nabył prawo, tylko w związku z Wyjściem. Spółka zawiadamia każdego Uczestnika z wyprzedzeniem, które pozwala podjąć decyzję.</p>
+<p data-if="minimum_wait" data-label="minimalny czas od przyznania do wykonania">Opcji nie można wykonać wcześniej niż {{minimum_wait_months|na przykład 36}} miesięcy po przyznaniu, chyba że nastąpi Wyjście, śmierć Uczestnika albo utrata zdolności do pracy. Spółka najpierw informuje Uczestnika o podatkowych skutkach wcześniejszego wykonania.</p>
+<p>Aby wykonać Opcje, Uczestnik składa Spółce podpisane oświadczenie na jej wzorze i wpłaca Cenę Wykonania. Spółka ponosi koszty własnych zgłoszeń i wpisów oraz notariusza, jeżeli wymaga go prawo.</p>
+<p>Po oświadczeniu i wpłacie Zarząd niezwłocznie zleca wpis Akcji do rejestru akcjonariuszy, nie później niż w ciągu {{delivery_days|na przykład 30}} dni. Uczestnik staje się akcjonariuszem z chwilą wpisu.</p>
+<p>Wszystkie Opcje wygasają, gdy od ich przyznania minie {{option_life|na przykład 10 lat}}. Spółka przypomina o tym każdemu, kto ma niewykonane Opcje, co najmniej {{reminder_days|na przykład 60}} dni wcześniej.</p>
+<aside class="note">Oświadczenie o objęciu akcji z emisji warunkowej wymaga formy pisemnej (KSH art. 300[117] § 1), czyli własnoręcznego podpisu albo kwalifikowanego podpisu elektronicznego. Zwykły e-mail ani popularne e-podpisy bez kwalifikacji nie wystarczą. Termin wykonania musi się mieścić w terminie z uchwały o emisji. Wykaz objętych akcji zarząd zgłasza do rejestru w ciągu 30 dni po końcu roku (art. 300[118] § 2).</aside>
+</section>
+
+<section class="clause" id="leaving">
+<h2>Zakończenie współpracy</h2>
+<p>Opcje, do których Uczestnik nie nabył praw do ostatniego dnia Współpracy, wygasają w tym dniu.</p>
+<p id="keep-vested" data-if="leaver_rule=keep" data-label="nabyte opcje po odejściu: keep (zostają) albo period (przez pewien czas)">Opcje, do których Uczestnik nabył prawo, zachowuje on do ich wygaśnięcia zgodnie z pkt <a data-ref="exercise"></a>, bez względu na to, kto i dlaczego zakończył Współpracę.</p>
+<p data-if="leaver_rule=period">Opcje, do których Uczestnik nabył prawo, zachowuje on przez następujący czas od ostatniego dnia Współpracy: {{leaver_period|nie krócej, niż trwało nabywanie praw, na przykład 48 miesięcy}}, bez względu na to, kto i dlaczego ją zakończył. Potem wygasają. Jeżeli Opcje można wykonać tylko przy Wyjściu, wystarczy, że umowę o Wyjściu zawarto w tym czasie.</p>
+<p data-if="breach_rule" data-label="utrata nabytych opcji za udowodnione poważne naruszenie">Nabyte Opcje wygasają, jeżeli Spółka zakończyła Współpracę, ponieważ Uczestnik umyślnie popełnił przestępstwo na szkodę Spółki albo umyślnie wyrządził jej poważną szkodę, a okoliczność tę przyznał lub stwierdził ją sąd prawomocnym orzeczeniem. Do tego czasu Spółka może wstrzymać wykonanie, ale Opcje pozostają w ewidencji. Wypowiedzenie przez Uczestnika, słabe wyniki, choroba i zwolnienie z przyczyn dotyczących Spółki nigdy nie są takim przypadkiem.</p>
+<p>Jeżeli Uczestnik umrze, jego spadkobiercy mogą wykonać nabyte Opcje przez {{heir_months|na przykład 12}} miesięcy od śmierci, także bez Wyjścia, ale nie po wygaśnięciu Opcji.</p>
+<aside class="note">Wiele programów odbiera nabyte opcje każdemu, kto sam odejdzie. Niemiecki Federalny Sąd Pracy uznał taki zapis we wzorcu za nieważny (19 marca 2025, 10 AZR 67/24), bo nabyte opcje są zapłatą za wykonaną pracę. Wyrok nie wiąże w Polsce, a polskiego orzeczenia w takiej sprawie autorzy nie znaleźli. Argument jest jednak ten sam, a pracownik nie może zrzec się wynagrodzenia (KP art. 84). Czy opcja nim jest, oceni prawnik.</aside>
+</section>
+
+<section class="clause" id="exit">
+<h2>Sprzedaż spółki</h2>
+<p><strong>Wyjściem</strong> jest:</p>
+<ol>
+<li>sprzedaż więcej niż {{exit_percent|na przykład 50%}} akcji jednemu kupującemu albo kupującym działającym wspólnie;</li>
+<li>sprzedaż całego albo prawie całego przedsiębiorstwa lub jego głównych składników, po której następuje wypłata dla akcjonariuszy;</li>
+<li>pierwsze dopuszczenie akcji do obrotu na giełdzie, po wymaganym prawem przekształceniu Spółki.</li>
+</ol>
+<p>Runda finansowania, w której Spółka emituje nowe akcje, i reorganizacja, po której grupę kontrolują te same osoby, nie są Wyjściem.</p>
+<p>Spółka zawiadamia Uczestników co najmniej {{exit_notice_days|na przykład 14}} dni przed ostatnim dniem na wykonanie Opcji. Podaje, ile według jej wiedzy przypadnie na jedną Akcję po spłacie długów i uprzywilejowania. Uczestnik może wykonać Opcje pod warunkiem, że Wyjście dojdzie do skutku, i pokryć Cenę Wykonania z ceny sprzedaży, jeżeli prawo na to pozwala.</p>
+<p data-if="acceleration=none" data-label="nienabyte opcje przy wyjściu: none, double albo full">Wyjście nie przyspiesza nabywania praw. Spółka dba o to, aby kupujący utrzymał nienabyte Opcje, zastąpił je prawami o równej wartości albo zapłacił za nie w pierwotnych terminach.</p>
+<p data-if="acceleration=double">Po Wyjściu nienabyte Opcje trwają dalej albo zostają zastąpione prawami o równej wartości. Jeżeli w ciągu {{double_months|na przykład 12}} miesięcy po Wyjściu kupujący albo Spółka zakończy Współpracę z przyczyn, które nie leżą w zachowaniu Uczestnika, nabywa on wszystkie prawa w tym dniu.</p>
+<p data-if="acceleration=full">Bezpośrednio przed Wyjściem Uczestnik nabywa prawa ze wszystkich Opcji.</p>
+<p>Jeżeli sprzedawane są wszystkie akcje, a Spółka zawiadomiła Uczestnika w terminie, nabyte i niewykonane Opcje wygasają z chwilą zamknięcia sprzedaży.</p>
+<aside class="note">Kupujący nie lubi pełnego przyspieszenia, bo płaci za zespół, który następnego dnia może odejść. Zwykłym kompromisem jest wariant podwójny dla kilku osób.</aside>
+</section>
+
+<section class="clause" id="changes-in-shares">
+<h2>Zmiany w akcjach</h2>
+<p>Przy podziale albo scaleniu Akcji, wydaniu akcji ze środków Spółki, a także przy połączeniu, podziale i przekształceniu Zarząd dostosowuje liczbę Opcji i Cenę Wykonania tak, aby sytuacja Uczestnika nie była ani lepsza, ani gorsza, i zawiadamia go o tym. Jeżeli potrzebna jest do tego uchwała walnego zgromadzenia, Zarząd o nią wnosi.</p>
+<p>Nowa runda po cenie rynkowej nie jest powodem zmiany. Rozwadnia Uczestników tak samo jak innych posiadaczy Akcji.</p>
+</section>
+
+<section class="clause" id="no-shareholder">
+<h2>Opcje to nie akcje</h2>
+<p>Do wpisu Akcji do rejestru akcjonariuszy Uczestnik nie ma prawa głosu, dywidendy ani innych praw akcjonariusza. Akcje dają mniej niż akcje uprzywilejowane: przy sprzedaży inwestorzy mogą dostać pieniądze pierwsi, a Uczestnik może nie dostać nic.</p>
+</section>
+
+<section class="clause" id="after-exercise">
+<h2>Po objęciu akcji</h2>
+<p data-if="shareholders_agreement" data-label="uczestnik przystępuje do umowy akcjonariuszy">Przed otrzymaniem Akcji Uczestnik przystępuje do tej części umowy akcjonariuszy, która dotyczy małych akcjonariuszy. Może ją przeczytać, zanim przyjmie Opcje.</p>
+<p data-if="drag_along" data-label="uczestnik sprzedaje razem z większością">Jeżeli posiadacze więcej niż {{drag_percent|na przykład 60%}} akcji sprzedają wszystkie swoje akcje niezależnemu kupującemu, Uczestnik sprzedaje swoje na tych samych warunkach za Akcję, z uwzględnieniem uprzywilejowania z umowy spółki. Zapewnia jedynie, że Akcje należą do niego, i odpowiada najwyżej do otrzymanej ceny.</p>
+<p data-if="repurchase" data-label="odkup akcji po odejściu">Przez {{repurchase_months|na przykład 6}} miesięcy od końca Współpracy Spółka, o ile pozwala na to prawo, albo wskazana przez nią osoba może odkupić Akcje po ich wartości rynkowej z tego dnia. Jeżeli strony nie uzgodnią wartości, ustala ją niezależny biegły zaakceptowany przez obie, na koszt Spółki.</p>
+<p>Zanim Uczestnik przeniesie Akcje na kogokolwiek, najpierw proponuje je pozostałym akcjonariuszom, chyba że umowa spółki stanowi inaczej. Nie dotyczy to dziedziczenia.</p>
+<aside class="note">Akcje PSA są zbywalne, a zbycie wymaga formy dokumentowej pod rygorem nieważności (KSH art. 300[36]). Ograniczenia zbywania, które mają działać wobec każdego, wpisz do umowy spółki. Akcje własne PSA nabywa tylko w granicach ustawy (art. 300[47]).</aside>
+</section>
+
+<section class="clause" id="transfer">
+<h2>Zakaz przenoszenia</h2>
+<p>Opcje są osobiste. Uczestnik nie może ich sprzedać, zastawić ani przekazać w inny sposób. Przechodzą na spadkobierców w zakresie z pkt <a data-ref="leaving"></a>.</p>
+</section>
+
+<section class="clause" id="tax">
+<h2>Podatki i składki</h2>
+<p>Każda strona ponosi te podatki i składki, które nakłada na nią prawo. Spółka potrąca z wynagrodzenia albo z wypłaty tylko to, co jako płatnik ma obowiązek potrącić.</p>
+<p>Jeżeli Spółka musi pobrać podatek, gdy Uczestnik nie dostaje pieniędzy, przed wykonaniem Opcji podaje mu jego kwotę. Uczestnik wpłaca ją przed wydaniem Akcji albo strony uzgadniają inny sposób, który dopuszcza prawo.</p>
+<p>Spółka nie obiecuje skutku podatkowego. Mówi Uczestnikom, z jakiej zasady opodatkowania korzysta, co może ją wyłączyć i kiedy spodziewa się podatku, oraz składa na czas wymagane od niej informacje.</p>
+<p data-if="scheme=pl_incentive" data-label="zasada opodatkowania: none, emi, bspce, nl_startup, ee_option albo pl_incentive">Program jest programem motywacyjnym w rozumieniu art. 24 ust. 11b w związku z ust. 11 i 12b ustawy z dnia 26 lipca 1991 r. o podatku dochodowym od osób fizycznych: tworzy go Spółka na podstawie uchwały walnego zgromadzenia jako system wynagradzania, a Uczestnicy faktycznie obejmują albo nabywają jej akcje. Postanowienia regulaminu wykłada się zgodnie z tymi przepisami.</p>
+<aside class="note">Jeżeli warunki są spełnione, przychód powstaje dopiero przy sprzedaży akcji. Trzy miejsca, w których ta zasada zawodzi: rozliczenie w gotówce zamiast akcji, osoba na B2B i program spółki dominującej (przepis o PSA mówi o programie utworzonym "przez taką spółkę"). Warranty subskrypcyjne budzą spory, dlatego ten tekst opiera prawo na umowie. Przed startem wystąp o interpretację indywidualną. Reforma z 2026 roku nie zmieniła tych przepisów, ale może wrócić.</aside>
+</section>
+
+<section class="clause" id="employment">
+<h2>Program a umowa o pracę</h2>
+<p>Program nie daje prawa do dalszego zatrudnienia i nie ogranicza prawa żadnej ze stron do jego zakończenia zgodnie z ustawą. Uprawnień z programu nie odbiera się za karę za jego zakończenie.</p>
+<p>Opcje nie zastępują minimalnego wynagrodzenia ani innych świadczeń gwarantowanych przez prawo. Nie wlicza się ich do podstawy innych świadczeń, chyba że wymaga tego ustawa.</p>
+<p>Jeżeli pracodawcą jest inna spółka z grupy, nie jest ona związana programem, dopóki się na to nie zgodzi.</p>
+</section>
+
+<section class="clause" id="information">
+<h2>Informacje i dane osobowe</h2>
+<p>Raz w roku oraz przed każdą decyzją Uczestnika Spółka podaje mu: liczbę nabytych i nienabytych Opcji, liczbę wszystkich akcji w pełnym rozwodnieniu, ostatnią wartość użytą w programie i kwotę uprzywilejowania inwestorów, która ma pierwszeństwo. Uczestnik zachowuje te informacje w poufności, ale może je pokazać doradcom i najbliższej rodzinie.</p>
+<p>Spółka prowadzi ewidencję wszystkich przyznań. Przetwarza dane Uczestników, aby prowadzić program i wykonywać obowiązki podatkowe oraz wynikające z prawa spółek. Przekazuje je tylko doradcom, urzędom, notariuszowi, podmiotowi prowadzącemu rejestr akcjonariuszy, a przy rundzie albo sprzedaży drugiej stronie, w niezbędnym zakresie. Szczegóły są w informacji o danych dla zespołu.</p>
+<aside class="note">Rejestr akcjonariuszy jest jawny dla akcjonariuszy, a dane osób, które objęły akcje z emisji warunkowej, trafiają do rejestru przedsiębiorców (KSH art. 300[118] § 3). Powiedz o tym przed wykonaniem opcji. Nie proś o zgodę na przetwarzanie: podstawą jest umowa i obowiązek prawny (RODO art. 6 ust. 1 lit. b i c).</aside>
+</section>
+
+<section class="clause" id="administration">
+<h2>Decyzje i zmiany</h2>
+<p>Program prowadzi Zarząd. Nikt nie głosuje nad przyznaniem Opcji samemu sobie. O Opcjach dla członków Zarządu decyduje walne zgromadzenie albo organ wskazany w ustawie.</p>
+<p>Spółka może zmienić regulamin na przyszłość. Zmiana, która pogarsza Opcje już przyznane, wymaga zgody każdego Uczestnika, którego dotyczy, chyba że wymaga jej prawo.</p>
+<p>Opcje można przyznawać przez następujący czas od przyjęcia programu: {{grant_period|na przykład 5 lat}}. Wcześniej przyznane Opcje pozostają w mocy.</p>
+<p>Jeżeli postanowienie regulaminu jest nieważne, w jego miejsce stosuje się ustawę, a reszta pozostaje w mocy.</p>
+</section>
+
+<section class="clause" id="law">
+<h2>Prawo, spory i język</h2>
+<p>Do programu stosuje się prawo {{governing_law|na przykład polskie}}. Nie odbiera to Uczestnikowi ochrony, którą dają mu bezwzględnie obowiązujące przepisy kraju, w którym zwykle pracuje. Spory rozstrzyga sąd właściwy według ustawy.</p>
+<p>Zawiadomienia wysyła się na adres {{company.email|e-mail spółki do spraw programu}} oraz na prywatny adres e-mail podany przez Uczestnika. Językiem rozstrzygającym jest {{language|na przykład język polski}}, chyba że prawo wymaga inaczej.</p>
+<aside class="note">Dokumenty z zakresu prawa pracy dla osoby, która mieszka i pracuje w Polsce, sporządza się po polsku. Wersja obca może istnieć obok, a sama tylko na wniosek osoby, która zna ten język (ustawa o języku polskim, art. 7 i 8).</aside>
+</section>
+</body>
+</html>

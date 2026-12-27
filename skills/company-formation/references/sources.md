@@ -49,6 +49,29 @@ How to read this page: a source under "Opened for this skill" was opened by the 
 - [Poland: Kodeks spółek handlowych, consolidated text](https://api.sejm.gov.pl/eli/acts/DU/2000/1037/text/U/D20001037Lj.pdf) — Art. 154 minimum capital, art. 210 contracts with a board member, art. 299 liability of board members. (opened 2026-12-25)
 - [Poland: act on court costs in civil cases, consolidated text](https://api.sejm.gov.pl/eli/acts/DU/2005/1398/text/U/D20051398Lj.pdf) — Art. 52: registration fee, lower for the online template. (opened 2026-12-25)
 
+### Incorporation documents
+- [Kodeks spółek handlowych, consolidated text](https://api.sejm.gov.pl/eli/acts/DU/2000/1037/text/U/D20001037Lj.pdf) — re-read for formation, representation, contracts with board members, share book, PSA register and the changes of 18 February 2027 (opened 2026-12-27)
+- [National Court Register Act (ustawa o Krajowym Rejestrze Sądowym)](https://api.sejm.gov.pl/eli/acts/DU/1997/769/text/U/D19970769Lj.pdf) — art. 19, 19a and 22: electronic filing, consent, address and agent for service, seven days for changes (opened 2026-12-27)
+- [Civil Code (Kodeks cywilny)](https://api.sejm.gov.pl/eli/acts/DU/1964/93/text/U/D19640093Lj.pdf) — art. 359, 720 and 723: interest cap, form of a loan, repayment without a date (opened 2026-12-27)
+- [Insolvency Act (Prawo upadłościowe)](https://api.sejm.gov.pl/eli/acts/DU/2003/535/text/U/D20030535Lj.pdf) — art. 342: rank of a shareholder's loan (opened 2026-12-27)
+- [PCC Act (ustawa o podatku od czynności cywilnoprawnych)](https://api.sejm.gov.pl/eli/acts/DU/2000/959/text/U/D20000959Lj.pdf) — art. 9(10)(i): exemption of a shareholder's loan to a company with share capital (opened 2026-12-27)
+- [AML act (ustawa o przeciwdziałaniu praniu pieniędzy)](https://api.sejm.gov.pl/eli/acts/DU/2018/723/text/U/D20180723Lj.pdf) — art. 60(2): Saturdays and public holidays are not counted (opened 2026-12-27)
+- [S24 portal](https://ekrs.ms.gov.pl/s24/strona-glowna) — notices of the portal, among them the move to PKD 2025 (opened 2026-12-27)
+- [GmbHG](https://www.gesetze-im-internet.de/gmbhg/BJNR004770892.html) — sections 2 to 11, 35, 40, 47, 48 and the model protocols in the annex (opened 2026-12-27)
+- [BGB section 181](https://www.gesetze-im-internet.de/bgb/__181.html) — ban on self-dealing (opened 2026-12-27)
+- [InsO section 39](https://www.gesetze-im-internet.de/inso/__39.html) — rank of shareholder loans (opened 2026-12-27)
+- [Création d'entreprise : formalités d'immatriculation d'une société](https://entreprendre.service-public.gouv.fr/vosdroits/F35934) — list of documents by legal form (opened 2026-12-27)
+- [Prise de décisions en SASU](https://www.justice.fr/fiche/prise-decisions-societe-actions-simplifiee-unipersonnelle-sasu) — register of decisions and register of share movements (opened 2026-12-27)
+- [Burgerlijk Wetboek Book 2, open data of the official publications](https://repository.officiele-overheidspublicaties.nl/bwb/BWBR0003045/) — text valid from 1 July 2026; articles 175 to 180, 194, 196, 203, 238, 239, 242, 247 (opened 2026-12-27)
+- [Estonian Commercial Code, English translation](https://www.riigiteataja.ee/public-api/api/v1/en/akt/527022024004/blob-html) — in force until 29 January 2027; sections 138 to 144, 168, 173, 177, 181, 182 (opened 2026-12-27)
+- [Estonian Commercial Register Act, English translation](https://www.riigiteataja.ee/public-api/api/v1/en/akt/518032025010/blob-html) — sections 41 and 42 on time limits, contact person (opened 2026-12-27)
+- [Companies Act 2006](https://www.legislation.gov.uk/ukpga/2006/46/section/9) — sections 9 to 13, 113, 177, 190, 197, 231, 248 and 288 were opened one by one; sections 162 and 790M are omitted since 18 November 2025 (opened 2026-12-27)
+- [Model articles of association for limited companies](https://www.gov.uk/guidance/model-articles-of-association-for-limited-companies) — default articles when none are filed (opened 2026-12-27)
+- [Company and accounting records](https://www.gov.uk/running-a-limited-company/company-and-accounting-records) — records about the company that must be kept (opened 2026-12-27)
+- [Directive (EU) 2017/1132](https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX:32017L1132) — Art. 9 on representation; read through the Publications Office repository because EUR-Lex refuses automated reading (opened 2026-12-27)
+- [Directive (EU) 2025/25](https://eur-lex.europa.eu/eli/dir/2025/25/oj/eng) — digital tools in company law: Art. 10, 13g, 16b to 16d and the dates; read through the Publications Office repository (opened 2026-12-27)
+- [Regulation (EU) 2024/1624](https://eur-lex.europa.eu/eli/reg/2024/1624/oj/eng) — Art. 52 and 90: 25 percent or more, from 10 July 2027; read through the Publications Office repository (opened 2026-12-27)
+
 ## From the Startup Cookbook
 
 ### [Sole trader or limited company](https://japonics.io/startups/cookbook/legal-form)

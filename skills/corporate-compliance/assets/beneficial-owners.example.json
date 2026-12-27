@@ -1,0 +1,73 @@
+{
+  "_status": {
+    "reviewed_by": null,
+    "reviewed_on": null
+  },
+  "_note": "Invented company, people and numbers. Shows a complete data file, not a recommendation.",
+  "as_of": "26 January 2027",
+  "prepared_by": "Bo Example",
+  "holders": [
+    {
+      "name": "Ada Example",
+      "capital": "60%",
+      "votes": "60%",
+      "behind": "a natural person"
+    },
+    {
+      "name": "Bo Example",
+      "capital": "40%",
+      "votes": "40%",
+      "behind": "a natural person"
+    }
+  ],
+  "chart": false,
+  "chart_file": "none",
+  "found": "owners",
+  "owners": [
+    {
+      "name": "Ada Example",
+      "born": "4 May 1993",
+      "citizenship": "Estonia",
+      "residence": "Estonia",
+      "why": "60% of shares and votes",
+      "since": "22 January 2027"
+    },
+    {
+      "name": "Bo Example",
+      "born": "3 March 1995",
+      "citizenship": "Estonia",
+      "residence": "Estonia",
+      "why": "40% of shares and votes",
+      "since": "22 January 2027"
+    }
+  ],
+  "managers": "none",
+  "steps": "none",
+  "tell_days": 7,
+  "filings": [
+    {
+      "date": "22 January 2027",
+      "what": "given at formation",
+      "by": "Ada Example",
+      "proof": "register extract"
+    },
+    {
+      "date": "10 July 2027",
+      "what": "check against the new EU threshold",
+      "by": "Bo Example",
+      "proof": "this record"
+    }
+  ],
+  "confirmations": [
+    {
+      "name": "Ada Example"
+    },
+    {
+      "name": "Bo Example"
+    }
+  ],
+  "company": {
+    "name": "Quaymark OÜ",
+    "register": "Estonian commercial register 00000000"
+  }
+}

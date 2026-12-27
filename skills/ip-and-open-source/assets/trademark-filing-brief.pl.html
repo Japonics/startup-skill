@@ -1,0 +1,91 @@
+<!doctype html>
+<html lang="pl">
+<head>
+<meta charset="utf-8">
+<meta name="review" content="lawyer">
+<title>Zlecenie zgłoszenia znaku towarowego</title>
+</head>
+<body>
+<h1>Założenia do zgłoszenia znaku towarowego</h1>
+<p class="meta">Data: {{date|data}} &middot; Przygotowanie: {{prepared_by|imię, nazwisko i e-mail}}</p>
+
+<aside class="note"><strong>Do czego służy.</strong> To jeden dokument, na podstawie którego rzecznik patentowy wyceni i przygotuje zgłoszenie. Nie jest wnioskiem do urzędu. Nie przepisuj go do formularza, zanim rzecznik przeczyta wyniki poszukiwań i wykaz towarów i usług: po zgłoszeniu wykaz można zawęzić, ale nie poszerzyć.</aside>
+
+<h2>1. Kto będzie uprawnionym</h2>
+<table>
+<tbody>
+<tr><td><strong>Zgłaszający</strong></td><td>{{applicant.name|pełna firma}}, {{applicant.register|KRS i NIP}}</td></tr>
+<tr><td><strong>Adres i państwo</strong></td><td>{{applicant.address|adres siedziby i państwo}}</td></tr>
+<tr data-if="applicant_kind=company" data-label="kto zgłasza: company (spółka), founder (założyciel), holding"><td><strong>Dlaczego ten podmiot</strong></td><td>Spółka sprzedaje pod tym znakiem i to ją sprawdzi inwestor.</td></tr>
+<tr data-if="applicant_kind=founder"><td><strong>Dlaczego ten podmiot</strong></td><td>Spółka jeszcze nie istnieje. Zgłasza {{applicant.name}} i do dnia {{transfer_by|data}} przeniesie prawa ze zgłoszenia na spółkę, pisemną umową i wpisem w urzędzie.</td></tr>
+<tr data-if="applicant_kind=holding"><td><strong>Dlaczego ten podmiot</strong></td><td>Znaki grupy należą do holdingu. Spółka operacyjna dostaje pisemną licencję: {{licence_document|tytuł i data}}.</td></tr>
+</tbody>
+</table>
+<aside class="note">Jeżeli spółka istnieje, zgłasza spółka. Znak zgłoszony "na razie" na założyciela to jedno z najczęstszych ustaleń w badaniu przed inwestycją. Przeniesienie: trademark-assignment.pl.html.</aside>
+
+<h2>2. Znak</h2>
+<table>
+<tbody>
+<tr><td><strong>Znak</strong></td><td>{{mark|dokładnie tak, jak ma być chroniony, z wielkością liter i odstępami}}</td></tr>
+<tr data-if="mark_kind=word" data-label="rodzaj znaku: word (słowny), logo (graficzny), both (oba)"><td><strong>Rodzaj</strong></td><td>Znak słowny: chroni słowo w każdym kroju pisma i kolorze.</td></tr>
+<tr data-if="mark_kind=logo"><td><strong>Rodzaj</strong></td><td>Znak graficzny albo słowno-graficzny: chroni zgłoszony obraz. Plik: {{logo_file|nazwa i wersja pliku}}.</td></tr>
+<tr data-if="mark_kind=both"><td><strong>Rodzaj</strong></td><td>Dwa zgłoszenia: najpierw znak słowny, potem graficzny. Plik: {{logo_file|nazwa i wersja pliku}}.</td></tr>
+<tr><td><strong>Znaczenie</strong></td><td>{{meaning|znaczenie i brzmienie w językach rynków albo: brak znanego znaczenia}}</td></tr>
+<tr><td><strong>Autor nazwy i logo</strong></td><td>{{creator|imię i nazwisko oraz dokument, który przenosi prawa na spółkę}}</td></tr>
+<tr><td><strong>Używany od</strong></td><td>{{used_since|data i miejsce pierwszego publicznego użycia albo: jeszcze nieużywany}}</td></tr>
+</tbody>
+</table>
+<aside class="note">Urząd odmówi ochrony słowu, które opisuje towar lub usługę. Przy znaku unijnym wystarczy, że rozumie je część Unii (rozporządzenie (UE) 2017/1001, art. 7 ust. 1 lit. c i ust. 2). Długie używanie może to naprawić (art. 7 ust. 3), ale dowody są drogie. Jeżeli widzisz takie ryzyko, powiedz o nim teraz.</aside>
+
+<h2>3. Co jest sprzedawane pod znakiem</h2>
+<table>
+<thead><tr><th>Klasa</th><th>Zwykłymi słowami</th><th>Od kiedy</th><th>Termin dla urzędu</th></tr></thead>
+<tbody>
+<tr data-each="goods"><td>{{.class|numer}}</td><td>{{.words|co kupuje klient}}</td><td>{{.when|w sprzedaży albo planowane na (data)}}</td><td>{{.term|termin z wykazu urzędu albo: wybierze rzecznik}}</td></tr>
+</tbody>
+</table>
+<p>Świadomie pominięte: {{left_out|towary i usługi, które rozważaliśmy, ale nie będą sprzedawane w ciągu pięciu lat, albo: brak}}.</p>
+<aside class="note">Terminy muszą być jasne i precyzyjne, a urząd rozumie je dosłownie (rozporządzenie, art. 33 ust. 2 i 5). Samo "oprogramowanie" niewiele mówi. Pozycję nieużywaną przez pięć lat można później wykreślić (art. 58, a dla znaku krajowego art. 169 ust. 1 pkt 1 prawa własności przemysłowej). Każda dodatkowa pozycja może wywołać czyjś sprzeciw.</aside>
+
+<h2>4. Gdzie</h2>
+<table>
+<thead><tr><th>Państwo</th><th>Sprzedaż</th><th>Urząd i droga</th></tr></thead>
+<tbody>
+<tr data-each="countries"><td>{{.country|państwo}}</td><td>{{.sales|obecnie albo planowana na (data)}}</td><td>{{.route|znak unijny, urząd krajowy, Benelux, Zjednoczone Królestwo albo system madrycki}}</td></tr>
+</tbody>
+</table>
+<p data-if="first_filing=eu" data-label="pierwsze zgłoszenie: eu (EUIPO) albo national (krajowe)">Pierwsze zgłoszenie: znak unijny w EUIPO. Język zgłoszenia: {{language_one|język}}. Drugi język, jeden z pięciu języków Urzędu: {{language_two|angielski, francuski, niemiecki, włoski albo hiszpański}}.</p>
+<p data-if="first_filing=national">Pierwsze zgłoszenie: znak krajowy. Urząd: {{national_office|na przykład Urząd Patentowy RP}}.</p>
+<p data-if="priority" data-label="korzystamy z pierwszeństwa wcześniejszego zgłoszenia">Korzystamy z pierwszeństwa ze zgłoszenia nr {{priority_number|numer}} z dnia {{priority_date|data}}. Urząd: {{priority_office|nazwa}}. Termin sześciu miesięcy mija {{priority_end|data}}.</p>
+<p data-if="!priority">Wcześniejszego zgłoszenia nie ma. Od dnia pierwszego zgłoszenia mamy sześć miesięcy, aby rozszerzyć ochronę na inne państwa z zachowaniem tej samej daty.</p>
+<aside class="note">Znak unijny obejmuje wszystkie państwa członkowskie, ale jedno wcześniejsze prawo w jednym z nich może go zablokować. Znak krajowy jest tańszy i bezpieczniejszy, gdy za granicą widać kolizję. System madrycki rozszerza krajowe zgłoszenie lub prawo na inne państwa przez jeden urząd. Przez pięć lat zależy od znaku podstawowego: jeżeli ten upadnie, upadają też rozszerzenia (Protokół madrycki, art. 6). Pierwszeństwo: sześć miesięcy (art. 124 prawa własności przemysłowej, art. 34 rozporządzenia). Przy znaku unijnym trzeba je zastrzec razem ze zgłoszeniem (art. 35 ust. 1). Zjednoczone Królestwo wymaga osobnego zgłoszenia.</aside>
+
+<h2>5. Poszukiwania</h2>
+<p>Protokół poszukiwań: {{search_record|nazwa pliku i data}}. Wynik: {{search_result|jedno zdanie}}.</p>
+
+<h2>6. Pieniądze i terminy</h2>
+<table>
+<tbody>
+<tr><td><strong>Opłaty urzędowe</strong></td><td>{{fees|kwota dla tych klas, strona urzędu i dzień odczytu}}</td></tr>
+<tr><td><strong>Rzecznik</strong></td><td>{{attorney|imię, nazwisko i wycena albo termin, w którym przyjdzie}}</td></tr>
+<tr data-if="sme_fund" data-label="najpierw wniosek do SME Fund"><td><strong>SME Fund</strong></td><td>{{sme_status|stan naboru na stronie EUIPO i dzień odczytu}}. Nie składamy zgłoszenia przed potwierdzeniem vouchera, chyba że rzecznik uzna czekanie za większe ryzyko.</td></tr>
+<tr data-if="!sme_fund"><td><strong>SME Fund</strong></td><td>Nie korzystamy. Powód: {{sme_reason|brak naboru, brak uprawnień albo zgłoszenie nie może czekać}}.</td></tr>
+<tr><td><strong>Zgłosić przed</strong></td><td>{{file_before|data}}. Powód: {{file_reason|premiera, prasa, pierwsza dostawa}}</td></tr>
+</tbody>
+</table>
+<aside class="note">Opłatę za zgłoszenie znaku unijnego wnosi się w ciągu miesiąca od zgłoszenia (art. 32 rozporządzenia). Bez niej przepada data zgłoszenia.</aside>
+
+<h2>7. Pytania do rzecznika</h2>
+<ol class="plain">
+<li>Czy znak ma wystarczającą zdolność odróżniającą we wszystkich językach terytorium?</li>
+<li>Który wynik z protokołu poszukiwań budzi obawy i co z nim zrobić?</li>
+<li>Czy terminy z części 3 są jasne, pełne i nie za szerokie?</li>
+<li>Czy droga z części 4 jest właściwa i w jakiej kolejności zgłaszać?</li>
+<li>Czy warto zarejestrować wzór dla logo, opakowania albo ekranów?</li>
+<li>{{own_question|własne pytanie albo: brak}}</li>
+</ol>
+
+<h2>8. Zgoda na zgłoszenie</h2>
+<p>Nikt niczego nie zgłasza ani nie opłaca, zanim rzecznik nie odpowie na piśmie, a dokumentu nie zatwierdzi {{approver|imię, nazwisko i funkcja}}.</p>
+</body>
+</html>

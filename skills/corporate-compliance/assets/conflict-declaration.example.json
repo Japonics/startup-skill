@@ -1,0 +1,39 @@
+{
+  "_status": {
+    "reviewed_by": null,
+    "reviewed_on": null
+  },
+  "_note": "Invented company, people and numbers. Shows a complete data file, not a recommendation.",
+  "person": {
+    "name": "Bo Example",
+    "role": "member of the board"
+  },
+  "as_of": "10 January 2028",
+  "has_interests": true,
+  "has_deals": true,
+  "measures": true,
+  "update_days": 7,
+  "interests": [
+    {
+      "who": "Harbour Print OÜ",
+      "link": "brother owns it, 10% held by me",
+      "since": "2024",
+      "deals": "supplier"
+    }
+  ],
+  "deals": [
+    {
+      "contract": "printing of leaflets",
+      "party": "Harbour Print OÜ",
+      "value": "EUR 900 a year",
+      "price": "two other offers in the file",
+      "approval": "board without Bo Example, 26 January 2027"
+    }
+  ],
+  "consent_body": "the shareholders",
+  "measures_text": "Bo Example does not choose printers; Ada Example approves these invoices",
+  "received_by": "Ada Example",
+  "company": {
+    "name": "Quaymark OÜ"
+  }
+}

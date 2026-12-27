@@ -1,0 +1,66 @@
+{
+ "_note": "Invented example.",
+ "company": {
+  "name": "Lumen Tidy OÜ",
+  "country": "ee",
+  "form": "private limited company"
+ },
+ "facts": {
+  "several_founders": "yes",
+  "company": "yes",
+  "board_paid": "no",
+  "prior_work": "yes",
+  "contractors": "yes",
+  "employees": "planned",
+  "team_equity": "unknown",
+  "confidential_talks": "no",
+  "brand": "yes",
+  "product_live": "planned",
+  "personal_data": "yes",
+  "consumers": "no",
+  "business_customers": "planned",
+  "uses_ai": "yes",
+  "fundraising": "planned",
+  "terms_discussed": "no",
+  "investors": "no",
+  "founder_leaving": "no"
+ },
+ "documents": [
+  {
+   "id": "founder-agreement",
+   "state": "signed",
+   "file": "founders/founders-agreement.pdf",
+   "date": "2026-10-02",
+   "reviewed_by": "",
+   "reviewed_on": "",
+   "next_check": ""
+  },
+  {
+   "id": "incorporation",
+   "state": "filed",
+   "file": "company/articles.pdf",
+   "date": "2026-09-14",
+   "reviewed_by": "Notary Example",
+   "reviewed_on": "2026-09-14",
+   "next_check": ""
+  },
+  {
+   "id": "cap-table",
+   "state": "draft",
+   "file": "funding/cap-table.json",
+   "date": "2026-12-01",
+   "reviewed_by": "",
+   "reviewed_on": "",
+   "next_check": ""
+  },
+  {
+   "id": "privacy",
+   "state": "published",
+   "file": "legal/privacy-policy.md",
+   "date": "2026-11-20",
+   "reviewed_by": "Maria Example",
+   "reviewed_on": "2026-11-18",
+   "next_check": "2026-12-20"
+  }
+ ]
+}

@@ -1,11 +1,11 @@
 ---
 name: company-formation
-description: Produces a written decision on the legal form and the country of a European startup, with reasons, costs and what stays unknown, then a dated first-month calendar and a one-page brief for the lawyer and the accountant. Use when a founder asks "sole trader or limited company", "sp. z o.o. or PSA", "JDG or company", "GmbH or UG", "SAS or SARL", "BV or eenmanszaak", "should I open an OÜ with e-Residency", "Ltd in the UK", "do I need a Delaware C-corp", "what does YC require", "should we flip", "is a company in Estonia cheaper", "can I set up an EU Inc", or "the company is registered, what now". Covers Poland, Germany, France, the Netherlands, Estonia, the United Kingdom and a method for any other country. Not for dividing equity or vesting terms (use `founders-agreement`), not for tax rates, VAT or social insurance (use `startup-taxes-europe`), not for round documents (use `cap-table-and-terms`), not for closing a company (use `exit-or-shutdown`).
+description: Produces a written decision on the legal form and the country of a European startup, with reasons, costs and what stays unknown, then the incorporation documents (articles worksheet, first shareholders' and board resolutions, board member's consent, share register, founder loan) and a dated first-month calendar. Use when a founder asks "sole trader or limited company", "sp. z o.o. or PSA", "GmbH or UG", "SAS or SARL", "should I open an OÜ with e-Residency", "do I need a Delaware C-corp", "should we flip", "is a company in Estonia cheaper", "can I set up an EU Inc", "which documents do I need to register", "founder loan agreement", or "the company is registered, what now". Covers PL, DE, FR, NL, EE, UK and a method for other countries. Not for dividing equity or vesting terms (use `founders-agreement`), not for tax rates, VAT or social insurance (use `startup-taxes-europe`), not for round documents (use `cap-table-and-terms`), not for yearly company duties (use `corporate-compliance`).
 license: MIT
 metadata:
   author: Japonics
-  version: "1.1.0"
-  knowledge-date: "2026-12-25"
+  version: "1.2.0"
+  knowledge-date: "2026-12-27"
   stage: founders
 ---
 
@@ -15,7 +15,7 @@ metadata:
 > **Review required.** The result is a working draft, not legal, tax or accounting advice. Before the founder publishes, signs, files or pays anything based on it, a lawyer and an accountant or tax adviser qualified in the right country must check it. Say this in your reply every time, and keep the draft status line at the top of each document until the founder names who reviewed it and when.
 <!-- review:end -->
 
-The founder leaves with a decision they can defend: which legal form, in which country, formed when, at what cost, with the reasons and the open questions written down. If a company already exists or is about to, they also get a calendar of the first month with real dates, and a brief that makes one hour with a lawyer and one with an accountant enough. This skill does not register anything, does not draft articles of association and does not say that a structure is "safe" or "tax-efficient": those are a lawyer's and a tax adviser's calls.
+The founder leaves with a decision they can defend: which legal form, in which country, formed when, at what cost, with the reasons and the open questions written down. If a company already exists or is about to, they also get the incorporation documents as drafts, a calendar of the first month with real dates, and a brief that makes one hour with a lawyer and one with an accountant enough. This skill does not register anything, does not replace the deed or the state form (it prepares the decisions they ask for) and does not say that a structure is "safe" or "tax-efficient": those are a lawyer's and a tax adviser's calls.
 
 ## Ground rules
 
@@ -46,9 +46,9 @@ The country of residence comes first because tax and social insurance follow whe
 
 ### 1. Decide whether a company is needed now
 
-Y Combinator tells applicants plainly that they do not need to be incorporated to apply, and many European founders register too early for the same wrong reason: it feels like progress. A company costs money every month and starts clocks (step 7). Load `references/decision-rules.md`, section "When to form", and test the founder's situation against the triggers: a co-founder, a first larger contract, an investor, real liability, a hire, a grant that requires a legal entity.
+Y Combinator tells applicants plainly that they do not need to be incorporated to apply, and many European founders register too early for the same wrong reason: it feels like progress. A company costs money every month and starts clocks (step 8). Load `references/decision-rules.md`, section "When to form", and test the founder's situation against the triggers: a co-founder, a first larger contract, an investor, real liability, a hire, a grant that requires a legal entity.
 
-If none applies, say that the honest answer is "not yet", write what the founder may do meanwhile in their country (trading in their own name, or in Poland unregistered activity under the limit explained in `references/legal-forms-by-country.md`), name the trigger that will change the answer, and skip to step 8 with a short decision file. Done when you can state in one sentence why a company is or is not needed this quarter.
+If none applies, say that the honest answer is "not yet", write what the founder may do meanwhile in their country (trading in their own name, or in Poland unregistered activity under the limit explained in `references/legal-forms-by-country.md`), name the trigger that will change the answer, and skip to step 9 with a short decision file. Done when you can state in one sentence why a company is or is not needed this quarter.
 
 ### 2. Run the decision tree, then check it against the country
 
@@ -117,7 +117,44 @@ python3 scripts/cookbook_tool.py run eu-inc answers=1,2,2
 
 Give the stage with the day you read it. Until the regulation applies, the form cannot be used, and a company that needs to exist now should be a national one kept in good order (cap table, IP assigned, clean contracts) so that converting later is cheap. Anyone selling an "EU Inc registration" before that is selling something else: tell the founder to ask what company is actually formed and where.
 
-### 7. Build the first-month calendar
+### 7. Prepare the incorporation documents
+
+When the form and the country are decided. Print the list for this company, then load the founder's country in `references/incorporation-documents.md`:
+
+```bash
+python3 scripts/incorporation_documents.py --country pl --form sp-zoo --founders 2 --route notary --loan --ip --before-entry
+```
+
+Set the flags from facts: `--loan` a founder lends money, `--ip` a founder brings code or a name, `--before-entry` something was signed already, `--own-clauses` a leaver rule or classes of shares belong in the articles, `--outside-eu` a board member lives outside the EU. Read the warnings it prints aloud to the founder first.
+
+Then prepare the templates the list names, in this order. Each has an English version for a company in the EU and a Polish version (`*.pl.html`) drafted under Polish law, with the same keys. How to work with them:
+
+```bash
+python3 scripts/document.py start assets/articles-worksheet.html startup/company/documents/articles-worksheet.json
+python3 scripts/document.py check assets/articles-worksheet.html startup/company/documents/articles-worksheet.json
+python3 scripts/document.py render assets/articles-worksheet.html startup/company/documents/articles-worksheet.json --out startup/company/documents/articles-worksheet --md --notes
+```
+
+Markdown is enough to read, correct and discuss. When the founder asks for a file to sign or send, use `--pdf` in place of `--md`; `--docx` makes a Word file if the other side wants one.
+
+| Template | What it is for | Form of the real document |
+|---|---|---|
+| `assets/articles-worksheet.html` | decisions the notary or the state form asks for | the deed or the form itself: see the reference |
+| `assets/shareholders-resolution.html` | first resolutions: board, acts before registration, loan, who signs opposite a board member | ordinary writing; a change of the articles needs its own form |
+| `assets/board-resolution.html` | bank, accountant, who files what, share register | ordinary writing |
+| `assets/board-member-consent.html` | consent, address, no bar to office | the register's own form comes first (Germany: certified; France: official declaration) |
+| `assets/share-register.html` | who owns what, with a document behind each line | ordinary; in Germany and Estonia only a working copy |
+| `assets/founder-loan.html` | money a founder lends to the company | ordinary writing after the shareholders' consent; Poland: notarial deed if the only shareholder is the only board member |
+
+Rules that decide validity:
+
+- **Nobody signs for both sides.** A contract with a board member needs the right signatory for the company: in Poland a supervisory board or an agent appointed by the shareholders (KSH art. 210), and for a loan also their consent (art. 15). Prepare the resolution before the contract and date it earlier.
+- **The worksheet must agree with the founders' agreement.** If vesting is in one and the articles say nothing about a leaver, tell the founder which paper wins and send the question to the lawyer.
+- **Do not fill a gap with the example.** Leave it marked. Never write a name into `_status`.
+
+Done when every row of the list is either prepared, assigned to the notary or register with a date, or marked "does not apply" with the reason.
+
+### 8. Build the first-month calendar
 
 When a company exists or the signing date is set. Load `references/first-30-days.md` for the founder's country. Generate the dated list:
 
@@ -136,7 +173,7 @@ Go through three items by hand, because they are where new companies get hurt:
 
 Done when every dated deadline has an owner and the founder knows which three things happen this week.
 
-### 8. Write the result and log the decision
+### 9. Write the result and log the decision
 
 Write the files in "Output". Append to `startup/decisions.md`: date, the decision ("form X in country Y, to be registered by Z" or "no company yet, revisit when T"), the two or three reasons, the evidence, and who decided. If the founder has not decided, log the open question and what would settle it. Read the result against "Quality bar" before you hand it over.
 
@@ -152,15 +189,18 @@ Run every command from this skill's folder. If Python is unavailable, read `tool
 | `python3 scripts/cookbook_tool.py run uk-estonia-taxes country=1 profit=30000 payout=50 extra=3000` | shape of the comparison between home, the UK and Estonia with historical rates, plus the extra yearly cost |
 | `python3 scripts/cookbook_tool.py run eu-inc answers=1,2,2` | decision tree: wait for EU Inc or register now |
 | `python3 scripts/first_month_calendar.py --country de --signed 2027-02-01 --registered 2027-02-19` | dated statutory deadlines and reminders; `--format ics` writes calendar events; `--help` lists countries and flags |
+| `python3 scripts/incorporation_documents.py --country ee --form ou --founders 2 --route template` | documents to register this company: who signs, form, where it goes, article; `--help` lists forms and flags |
+| `python3 scripts/document.py render assets/founder-loan.html data.json --out x --md` | turns a template and its data into a draft; `fields`, `start`, `check` and `compare` are the other commands |
 | `python3 scripts/delaware_franchise_tax.py --authorized 10000000 --issued 8000000 --assets 500000` | Delaware franchise tax by both official methods and the lower of the two; historical rates unless you pass today's |
 
-Both scripts use the standard library only, make no network calls and write nothing unless `--out` is given. Always pass the founder's own numbers and say which inputs were defaults.
+The scripts use the standard library only and make no network calls. The calendar, the document list and the Delaware script write nothing unless `--out` is given. Only a PDF needs an installed Chrome or Chromium. Always pass the founder's own numbers and say which inputs were defaults.
 
 ## Output
 
 Write to `startup/company/`:
 
 - `formation-decision.md` from `assets/formation-decision.md`: the decision in one sentence; facts about the founders and the next 12 months; recommended form and runner-up with capital, cost, time, liability, share transfers; why the runner-up lost; the foreign-company and US-parent answers if they came up; EU Inc status with its date; known, assumed, unknown; what would change the decision.
+- `documents/`: the list from the script as `documents.md`, then for each template a JSON data file and the draft in Markdown. A copy with `--notes` goes to the lawyer, one without to co-founders. Only when the form is decided.
 - `first-month-calendar.md`: the script's dated list plus the three hand-checked items, each with an owner. Only when a company exists or a signing date is set.
 - `adviser-brief.md` from `assets/adviser-brief.md`: what to bring and the questions for the lawyer or notary and for the accountant or tax adviser, already filled with this founder's facts.
 
@@ -176,6 +216,8 @@ In the reply: the decision first, then the two strongest reasons, the biggest un
 - If a foreign or US company came up: is there a named customer, employee or investor who requires it, in writing? If not, did you say so?
 - Did you avoid estimating tax on a flip or on a move abroad, and name the adviser instead?
 - Does the EU Inc line give the stage read on the Parliament's page and the day you read it?
+- Does every prepared document say in your reply which form it needs in this country, and is anyone signing for both sides?
+- Do the worksheet, the share register and the founders' agreement give the same shares for the same people?
 - Is the calendar built from the two real dates, and does each deadline cite its rule?
 - Did you send equity split and vesting to `founders-agreement` instead of improvising terms?
 - Does the file start with the status line, and does your reply say who must check it before anything is signed, filed or paid?
@@ -190,13 +232,16 @@ In the reply: the decision first, then the two strongest reasons, the biggest un
 | Any exchange of shares for shares in a US company | tax adviser in each shareholder's country, and a US lawyer | cap table, articles, latest accounts, what the shares cost, the valuation, grant and loan agreements, the investor's terms |
 | Moving abroad while holding shares | tax adviser, before the move | value of the stake, years of residence, the date of the move |
 | The forecast shows the company unable to pay on time | lawyer, at once | cash forecast, list of creditors: directors can be personally liable for acting late |
-| The founder transfers code or a brand to their own company | lawyer or notary at formation | what was created, when, by whom |
+| The founder transfers code or a brand to their own company, or lends it money | lawyer or notary at formation; accountant for the loan | what was created, when, by whom; the draft resolution and the draft contract |
 
 Always, whatever the case: a lawyer or notary before the articles are signed, and an accountant before the first filing. The status line stays on the files until the founder names who reviewed them and when.
 
 ## Related skills
 
 - `founders-agreement`: equity split, vesting and leaver terms. Comes before the articles.
+- `corporate-compliance`: what the company owes every year after the first month, beneficial owners, annual accounts.
+- `shareholders-agreement`: the contract with an investor, after the articles.
+- `employment-documents`: contracts when a founder or a first employee works for pay.
 - `startup-taxes-europe`: corporate tax, VAT, e-invoicing and the founder's social insurance for the chosen form.
 - `ip-and-open-source`: moving code, name and designs into the company.
 - `runway-and-unit-economics`: what the company costs each month once it exists.

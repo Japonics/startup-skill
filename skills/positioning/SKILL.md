@@ -185,6 +185,7 @@ Also update `startup/brief.md` (the one sentence, the segment) and append to `st
 
 ## Related skills
 
+- `go-to-market`: where to say the sentence first.
 - `customer-interviews`: get the conversations this skill depends on.
 - `market-and-competitors`: a wider look at the market and the companies in it.
 - `honest-marketing`: every public claim with its proof, reviews, comparisons and price reductions.

@@ -194,5 +194,269 @@
         "opened": "2026-12-25"
       }
     ]
+  },
+  {
+    "topic": "Exit clause: Poland",
+    "sources": [
+      {
+        "title": "Family and Guardianship Code, consolidated text",
+        "url": "https://api.sejm.gov.pl/eli/acts/DU/1964/59/text/U/D19640059Lj.pdf",
+        "note": "Art. 31, 33, 36, 37: joint property of spouses and acts that need the other spouse's consent",
+        "opened": "2026-12-27"
+      },
+      {
+        "title": "Code of Civil Procedure, consolidated text",
+        "url": "https://api.sejm.gov.pl/eli/acts/DU/1964/296/text/U/D19640296Lj.pdf",
+        "note": "Art. 1157 and 1163: arbitration clauses, also in the articles of a company",
+        "opened": "2026-12-27"
+      },
+      {
+        "title": "Bankruptcy Law, consolidated text",
+        "url": "https://api.sejm.gov.pl/eli/acts/DU/2003/535/text/U/D20030535Lj.pdf",
+        "note": "Art. 83: contract clauses that change or end a legal relationship because of a bankruptcy filing are void",
+        "opened": "2026-12-27"
+      },
+      {
+        "title": "Supreme Court, 11 March 2016, I CSK 161/15",
+        "url": "https://www.saos.org.pl/judgments/244814",
+        "note": "option in the articles treated like a preliminary agreement; the one-year period for a conditional promise",
+        "opened": "2026-12-27"
+      },
+      {
+        "title": "Gdańsk Court of Appeal, 29 January 2019, V AGa 165/18",
+        "url": "https://orzeczenia.gdansk.sa.gov.pl/content/$N/151000000002503_V_AGa_000165_2018_Uz_2019-01-29_001",
+        "note": "pre-emption at nominal value accepted in the special circumstances of an employee-owned company",
+        "opened": "2026-12-27"
+      }
+    ]
+  },
+  {
+    "topic": "Exit clause: Germany",
+    "sources": [
+      {
+        "title": "Federal Court of Justice, 10 February 2026, II ZR 71/24",
+        "url": "https://www.rws-verlag.de/fileadmin/Volltexte-4/II_ZR__71-24.pdf",
+        "note": "free removal of a shareholder and equal contractual rights in principle void under BGB § 138(1); justification; clause and price tested separately",
+        "opened": "2026-12-27"
+      },
+      {
+        "title": "CMS Germany: call option over a manager's stake, April 2026",
+        "url": "https://cms.law/de/deu/publication/update-gesellschaftsrecht-april-2026/bgh-billigt-call-option-bei-managerbeteiligung",
+        "note": "commentary on II ZR 71/24",
+        "opened": "2026-12-27"
+      },
+      {
+        "title": "PwC Germany: note on II ZR 71/24",
+        "url": "https://blogs.pwc.de/de/steuern-und-recht/article/253635/neue-entscheidung-des-bundesgerichtshofs-zu-leaver-call-optionen-bei-management-beteiligungsprogrammen-manager-modell-ii/",
+        "note": "commentary; book-value clauses and gross disproportion",
+        "opened": "2026-12-27"
+      },
+      {
+        "title": "Federal Court of Justice, 23 April 2024, II ZR 99/22",
+        "url": "https://www.rws-verlag.de/fileadmin/Volltexte-4/ii_zr__99-22.pdf",
+        "note": "headnote read: managing director's ban after office and loss of compensation",
+        "opened": "2026-12-27"
+      },
+      {
+        "title": "GmbHG, German text",
+        "url": "https://www.gesetze-im-internet.de/gmbhg/BJNR004770892.html",
+        "note": "§§ 15, 30, 33, 34",
+        "opened": "2026-12-27"
+      },
+      {
+        "title": "BGB § 1365",
+        "url": "https://www.gesetze-im-internet.de/bgb/__1365.html",
+        "note": "a spouse's consent when disposing of the whole property",
+        "opened": "2026-12-27"
+      }
+    ]
+  },
+  {
+    "topic": "Exit clause: France (decisions known from commentary; Légifrance and the Court's site refused automated reading)",
+    "sources": [
+      {
+        "title": "Cabinet Talleux: exclusion of a shareholder, pact and articles",
+        "url": "https://www.cabinet-avocat-talleux.fr/publications/exclusion-associe-pacte-associes-clause-statuts/",
+        "note": "reports Court of Cassation, 16 December 2026, no 25-18.171",
+        "opened": "2026-12-27"
+      },
+      {
+        "title": "Fiduciaire Yadan: exclusion clause in a pact",
+        "url": "https://www.fiduciaire-yadan.fr/exclure-un-associe-clause-exclusion-pacte-cassation-2026/",
+        "note": "the same decision; combining an exclusion clause and a promise to sell; Commercial Code L.227-18",
+        "opened": "2026-12-27"
+      },
+      {
+        "title": "KPMG Avocats: news on the SAS, June 2026",
+        "url": "https://assets.kpmg.com/content/dam/kpmg/av/pdf/2026/06/fr-avocats-actualite-de-la-sas-v2.pdf",
+        "note": "reports a decision of 11 March 2026 on pacts without a term",
+        "opened": "2026-12-27"
+      },
+      {
+        "title": "CMS Francis Lefebvre: drafting exclusion clauses in the SAS",
+        "url": "https://cms.law/fr/fra/a-la-une/du-soin-qu-il-faut-apporter-a-la-redaction-des-clauses-d-exclusion-dans-la-sas",
+        "note": "the excluded shareholder keeps the vote",
+        "opened": "2026-12-27"
+      },
+      {
+        "title": "Pénillet Avocat: the bad leaver clause",
+        "url": "https://penilletavocat.com/clause-bad-leaver",
+        "note": "discount as a penalty (civil code 1231-5), price set by a third party (1592), ban on fines against employees",
+        "opened": "2026-12-27"
+      },
+      {
+        "title": "Court of Cassation, 15 March 2011, 10-13.824",
+        "url": "https://www.dictionnaire-juridique.com/jurisprudence/2011-03-15-Cass-com-15-mars-2011-10-13824.php",
+        "note": "full text: a ban in a pact on a shareholder who is an employee needs payment",
+        "opened": "2026-12-27"
+      }
+    ]
+  },
+  {
+    "topic": "Exit clause: Netherlands",
+    "sources": [
+      {
+        "title": "Dutch Civil Code Art. 2:192",
+        "url": "https://wetboekplus.nl/burgerlijk-wetboek-boek-2-artikel-192-verplichtingen-aandeelhouders/",
+        "note": "duty to offer and transfer, price, suspension of rights, irrevocable power of the company",
+        "opened": "2026-12-27"
+      },
+      {
+        "title": "Dutch Civil Code Art. 2:195",
+        "url": "https://wetboekplus.nl/burgerlijk-wetboek-boek-2-artikel-195-blokkeringsregelingen/",
+        "note": "offer to the other shareholders by default",
+        "opened": "2026-12-27"
+      },
+      {
+        "title": "Dutch Civil Code Art. 2:207",
+        "url": "https://wetboekplus.nl/burgerlijk-wetboek-boek-2-artikel-207-verkrijging-van-eigen-aandelen/",
+        "note": "own shares",
+        "opened": "2026-12-27"
+      },
+      {
+        "title": "Dutch Civil Code Art. 3:74",
+        "url": "https://wetboekplus.nl/burgerlijk-wetboek-boek-3-artikel-74-onherroepelijke-volmacht/",
+        "note": "irrevocable power of attorney",
+        "opened": "2026-12-27"
+      },
+      {
+        "title": "Dutch Civil Code Art. 7:653",
+        "url": "https://wetboekplus.nl/burgerlijk-wetboek-boek-7-artikel-653-concurrentiebeding/",
+        "note": "non-compete of an employee",
+        "opened": "2026-12-27"
+      },
+      {
+        "title": "Amsterdam District Court, 18 October 2023, ECLI:NL:RBAMS:2023:6577",
+        "url": "https://data.rechtspraak.nl/uitspraken/content?id=ECLI:NL:RBAMS:2023:6577",
+        "note": "reliance on an early-leaver price refused",
+        "opened": "2026-12-27"
+      },
+      {
+        "title": "Amsterdam District Court, 29 October 2025, ECLI:NL:RBAMS:2025:8066",
+        "url": "https://data.rechtspraak.nl/uitspraken/content?id=ECLI:NL:RBAMS:2025:8066",
+        "note": "category fixed on the day of the offer event",
+        "opened": "2026-12-27"
+      },
+      {
+        "title": "Arnhem-Leeuwarden Court of Appeal, 26 November 2024, ECLI:NL:GHARL:2024:7327",
+        "url": "https://data.rechtspraak.nl/uitspraken/content?id=ECLI:NL:GHARL:2024:7327",
+        "note": "call option exercised at no value",
+        "opened": "2026-12-27"
+      },
+      {
+        "title": "De Clercq: good leaver receives only nominal value",
+        "url": "https://declercq.com/en/blogs/afspraak-is-afspraak-good-leaver-ontvangt-slechts-de-nominale-waarde-voor-zijn-aandelen",
+        "note": "commentary on a price clause applied as worded",
+        "opened": "2026-12-27"
+      }
+    ]
+  },
+  {
+    "topic": "Exit clause: Estonia",
+    "sources": [
+      {
+        "title": "Explanatory memorandum to the amendment of the Commercial Code",
+        "url": "https://www.justdigi.ee/sites/default/files/documents/2021-10/%C3%84riseadustiku%20muutmise%20seaduse%20eeln%C3%B5u%20seletuskiri.pdf",
+        "note": "form required for the disposal only, no longer for the obligation",
+        "opened": "2026-12-27"
+      },
+      {
+        "title": "Law of Obligations Act, older English version",
+        "url": "https://www.riigiteataja.ee/public-api/api/v1/en/akt/506112013011/blob-html",
+        "note": "§ 33(2) preliminary contract, § 162 reduction of a penalty; confirm in the current text",
+        "opened": "2026-12-27"
+      },
+      {
+        "title": "Employment Contracts Act, English version in force to end 2022",
+        "url": "https://www.riigiteataja.ee/public-api/api/v1/en/akt/522122022001/blob-html",
+        "note": "§ 24 ban on competition after employment; confirm in the current text",
+        "opened": "2026-12-27"
+      }
+    ]
+  },
+  {
+    "topic": "Exit clause: United Kingdom",
+    "sources": [
+      {
+        "title": "Companies Act 2006, s. 658",
+        "url": "https://www.legislation.gov.uk/ukpga/2006/46/section/658",
+        "note": "rule against a company acquiring its own shares",
+        "opened": "2026-12-27"
+      },
+      {
+        "title": "Companies Act 2006, s. 690",
+        "url": "https://www.legislation.gov.uk/ukpga/2006/46/section/690",
+        "note": "power to buy own shares",
+        "opened": "2026-12-27"
+      },
+      {
+        "title": "Companies Act 2006, s. 692",
+        "url": "https://www.legislation.gov.uk/ukpga/2006/46/section/692",
+        "note": "financing of the purchase",
+        "opened": "2026-12-27"
+      },
+      {
+        "title": "Companies Act 2006, s. 709",
+        "url": "https://www.legislation.gov.uk/ukpga/2006/46/section/709",
+        "note": "purchase out of capital",
+        "opened": "2026-12-27"
+      },
+      {
+        "title": "Powers of Attorney Act 1971, s. 4",
+        "url": "https://www.legislation.gov.uk/ukpga/1971/27/section/4",
+        "note": "irrevocable power given as security",
+        "opened": "2026-12-27"
+      },
+      {
+        "title": "Supreme Court: Makdessi and ParkingEye [2015] UKSC 67",
+        "url": "https://www.supremecourt.uk/cases/uksc-2013-0280",
+        "note": "test for penalties",
+        "opened": "2026-12-27"
+      },
+      {
+        "title": "Employment Appeal Tribunal: Nosworthy v Instinctif, UKEAT/0100/18",
+        "url": "https://assets.publishing.service.gov.uk/media/5c77cc57e5274a0ec174cded/Miss_E_Nosworthy_v_Instinctif_Partners_Ltd_UKEAT_0100_18_RN.pdf",
+        "note": "bad-leaver terms upheld",
+        "opened": "2026-12-27"
+      },
+      {
+        "title": "Pinsent Masons: Scottish court on a bad leaver clause",
+        "url": "https://www.pinsentmasons.com/out-law/news/scottish-court-bad-leaver-clause-not-unenforceable-penalty",
+        "note": "Gray v Braid Group, commentary",
+        "opened": "2026-12-27"
+      },
+      {
+        "title": "GOV.UK: working paper on reform of non-compete clauses",
+        "url": "https://www.gov.uk/government/publications/reform-of-non-compete-clauses-in-employment-contracts-working-paper/working-paper-on-options-for-reform-of-non-compete-clauses-in-employment-contracts",
+        "note": "present law on restraint of trade",
+        "opened": "2026-12-27"
+      },
+      {
+        "title": "Lewis Silkin: government plans on non-competes, 9 October 2026",
+        "url": "https://www.lewissilkin.com/insights/2026/10/09/government-announces-plans-to-limit-non-competes-in-new-legislation",
+        "note": "reform announced",
+        "opened": "2026-12-27"
+      }
+    ]
   }
 ]

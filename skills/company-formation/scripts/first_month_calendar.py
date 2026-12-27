@@ -27,7 +27,7 @@ import sys
 RULES = {
     "pl": [
         ("Report beneficial owners to CRBR", "registered", 14,
-         "AML act (ustawa o przeciwdziałaniu praniu pieniędzy), art. 60(1); fine for missing it, art. 153", None),
+         "AML act (ustawa o przeciwdziałaniu praniu pieniędzy), art. 60(1); Saturdays and public holidays are not counted (art. 60(2)), so this calendar-day date is early and safe; fine for missing it, art. 153", None),
         ("File NIP-8 with bank account and address", "registered", 21, "ustawa o NIP, art. 5", None),
         ("File PCC-3 and pay the tax on the articles (company formed from the S24 online template)",
          "signed", 14, "ustawa o PCC, art. 10(1); with a notarial deed the notary collects the tax, art. 10(2)", "online_template"),

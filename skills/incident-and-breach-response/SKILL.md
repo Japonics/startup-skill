@@ -138,11 +138,13 @@ python3 scripts/risk_triage.py run personal_data=yes role=controller kind=confid
 python3 scripts/cookbook_tool.py show security
 python3 scripts/cookbook_tool.py run backups interval=24 records=40 minutes=5 restore=6 standstill=40 work=25 notice=3 retention=7
 
-# Documents: which fields, what is missing, then PDF and Word
+# Documents: which fields, what is missing, then the draft
 python3 scripts/document.py start  assets/authority-notification.html startup/security/incidents/2027-01/authority.json
 python3 scripts/document.py check  assets/authority-notification.html startup/security/incidents/2027-01/authority.json
-python3 scripts/document.py render assets/authority-notification.html startup/security/incidents/2027-01/authority.json --out startup/security/incidents/2027-01/authority --pdf --docx
+python3 scripts/document.py render assets/authority-notification.html startup/security/incidents/2027-01/authority.json --out startup/security/incidents/2027-01/authority --md
 ```
+
+Markdown is enough to read, correct and discuss. When the founder asks for a file to sign or send, use `--pdf` in place of `--md`; `--docx` makes a Word file if the other side wants one.
 
 `breach_clock.py` counts contract days as working days when written `2bd` (add `--holidays`), and hours straight through weekends. `risk_triage.py` treats every missing answer as bad news and prints what to find out. Its thresholds are its own and marked as such. The numbers above are examples.
 

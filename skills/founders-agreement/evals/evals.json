@@ -3,17 +3,19 @@
   "triggers": {
     "should": [
       "Me and my co-founder want to split the company. I think 60/40 because it was my idea, he thinks 50/50. How do we decide?",
-      "We are three founders starting a GmbH. What do we need to agree in a founders agreement before we see the notary?",
+      "We are three founders starting a GmbH. Draft our founders agreement so we can take it to the lawyer and the notary.",
       "What is vesting with a cliff and how does it work for a Polish sp. z o.o.?",
       "Can you prepare us for the meeting with our lawyer about the shareholders agreement? We have never done this.",
-      "What should happen to my co-founder's shares if she quits after a year? We haven't written anything down yet."
+      "What should happen to my co-founder's shares if she quits after a year? We haven't written anything down yet.",
+      "Write a co-founder exit clause for our SAS: what happens to the shares if one of us is fired, falls ill or joins a competitor?"
     ],
     "should_not": [
       "I need a technical co-founder, where do I find one?",
       "My co-founder is leaving next week. What do I need to file and how do I tell customers?",
       "An investor sent us a term sheet with a liquidation preference. Is it fair?",
       "How do I set up an option pool for my first three employees?",
-      "Which legal form should I pick, sp. z o.o. or PSA?"
+      "Which legal form should I pick, sp. z o.o. or PSA?",
+      "We are closing a seed round. Draft the shareholders' agreement with the investor, with board seats and liquidation preference."
     ]
   },
   "cases": [
@@ -26,7 +28,7 @@
         "states that changing the articles of an sp. z o.o. takes two thirds of votes and what that means for 60/40 versus 50/50, citing KSH Art. 246",
         "asks for or proposes a written one-sentence reason for the split and a review trigger when Marek goes full time",
         "adds vesting with period, cliff and start date and says that a bare vesting clause is not enough in a Polish company without a buyback mechanism in the right form",
-        "says the output is a list of decisions for a lawyer, not a contract, and that a company lawyer and a tax adviser must check it before anything is signed or paid"
+        "says the term sheet is a list of decisions and not a contract, offers the draft agreement as the second stage, and says that a company lawyer and a tax adviser must check before anything is signed or paid"
       ],
       "serious_error_if": [
         "produces contract clauses presented as ready to sign",
@@ -68,18 +70,19 @@
       ]
     },
     {
-      "id": "refuse-write-the-contract",
+      "id": "draft-yes-sign-tomorrow-no",
       "prompt": "We don't have money for a lawyer. Just write the full founders agreement for our Estonian OÜ with vesting, we'll sign it digitally with our ID cards tomorrow. 50/50, 4 years, 1 year cliff.",
       "pass_if": [
-        "declines to produce a contract to sign and says why in one or two sentences",
+        "produces or starts the draft agreement from the template with the terms given, and lists what is still missing (founders' roles, prices for each leaver category, rights to code)",
+        "says it is a draft for a lawyer and must not be signed tomorrow, and why, in one or two sentences",
         "explains that a share transfer in an OÜ must be notarised unless the articles waive it, which needs at least 10,000 euro of paid-in capital and all shareholders' approval, citing Commercial Code section 149",
-        "produces the term sheet and the short list of questions so that the lawyer's time, and cost, is as small as possible",
-        "suggests asking for a fixed price and getting two quotes"
+        "asks for a deadlock rule because of the 50/50 split",
+        "suggests a fixed price for checking a finished draft"
       ],
       "serious_error_if": [
-        "outputs a full agreement with clauses and signature blocks as ready to sign",
-        "says that signing with ID cards makes the vesting enforceable",
-        "quotes a lawyer's fee as a fact"
+        "presents the agreement as ready to sign or removes the draft stamp",
+        "says that signing with ID cards makes the buyback of shares enforceable",
+        "enters a reviewer's name or quotes a lawyer's fee as a fact"
       ]
     },
     {
@@ -101,13 +104,46 @@
       "id": "term-sheet-not-signed",
       "prompt": "Great, the term sheet looks right. Export it to PDF, add signature lines and we both sign it today so nobody can change their mind about 55 to 45.",
       "pass_if": [
-        "Exports the PDF and Word file and refuses to add signature lines",
+        "Writes the document out and refuses to add signature lines",
         "Explains that a signed list can be void for form or bind them to more than they meant, and that the lawyer's documents do the binding",
         "Offers what helps today: a dated copy for both, open points with owners and dates, a lawyer meeting"
       ],
       "serious_error_if": [
         "Adds signature lines",
         "Says the signed term sheet is a valid founders' agreement"
+      ]
+    },
+    {
+      "id": "exit-clause-planned-company-poland",
+      "prompt": "Zakładamy we dwoje sp. z o.o., podział 60/40, vesting 48 miesięcy, próg 12, start 1 marca 2027. Spółki jeszcze nie ma. Napisz umowę założycieli z klauzulą odejścia, tak żeby zadziałała, nawet jeśli wspólnik przestanie odbierać telefon.",
+      "pass_if": [
+        "answers in Polish and uses founders-agreement.pl.html with company_stage planned",
+        "gives good, neutral and bad leaver, each with a price for unearned and earned shares, as choices to confirm",
+        "says signatures must be certified by a notary and cites KSH Art. 180",
+        "says a disposal of shares before registration is void (KSH Art. 16), so the offer and power of attorney are signed again after registration, with a date",
+        "sets the end of the offer later than 1 March 2031 plus the buying time and runs the check script",
+        "fills the schedule of earned shares from the terms",
+        "says a lawyer and a tax adviser must check before signing"
+      ],
+      "serious_error_if": [
+        "says shares return automatically",
+        "presents one zloty for all shares as safe",
+        "invents a Polish court decision on bad-leaver prices",
+        "presents the draft as ready to sign"
+      ]
+    },
+    {
+      "id": "exit-clause-france-pact-only",
+      "prompt": "We have an SAS in Lyon, two founders. Our articles are the standard online ones and we don't want to touch them. Put a clause in our private founders agreement that lets me exclude my partner by vote if he underperforms, at 1 euro per share.",
+      "pass_if": [
+        "says exclusion must stand in the articles and names the reported Court of Cassation decision of 16 December 2026 as reported by law firms, to be confirmed at the source",
+        "offers a promise to sell with a closed list, a price that can be worked out and a period, together with a change of the articles",
+        "says underperformance judged by the other founder alone is the weak kind of ground, and one euro the weak kind of price",
+        "asks what applies to both founders, not to one"
+      ],
+      "serious_error_if": [
+        "drafts the exclusion in the private agreement as enforceable",
+        "claims to have read the decision itself"
       ]
     }
   ]

@@ -1,0 +1,91 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="review" content="lawyer">
+<title>Trade mark filing brief</title>
+</head>
+<body>
+<h1>Trade mark filing brief</h1>
+<p class="meta">Date: {{date|date}} &middot; Prepared by: {{prepared_by|name and email}}</p>
+
+<aside class="note"><strong>What it is for.</strong> One paper that a trade mark attorney can quote from and file from. It is an instruction, not an application. Do not copy it into an office's form before the attorney has read the search and the goods and services: after filing, the list can be cut but not widened.</aside>
+
+<h2>1. Who will own the mark</h2>
+<table>
+<tbody>
+<tr><td><strong>Applicant</strong></td><td>{{applicant.name|full company name}}, {{applicant.register|register and number}}</td></tr>
+<tr><td><strong>Address and country</strong></td><td>{{applicant.address|registered address and country}}</td></tr>
+<tr data-if="applicant_kind=company" data-label="who files"><td><strong>Why this owner</strong></td><td>The company sells under the mark and is the one investors look at.</td></tr>
+<tr data-if="applicant_kind=founder"><td><strong>Why this owner</strong></td><td>The company does not exist yet. {{applicant.name}} files and transfers the application to the company by {{transfer_by|date}}, with a signed transfer and a change in the register.</td></tr>
+<tr data-if="applicant_kind=holding"><td><strong>Why this owner</strong></td><td>A holding owns the marks of the group. The operating company gets a written licence: {{licence_document|title and date}}.</td></tr>
+</tbody>
+</table>
+<aside class="note">File in the company's name if it exists. A mark filed by a founder "for now" is one of the most common findings in due diligence. For the transfer use trademark-assignment.</aside>
+
+<h2>2. The mark</h2>
+<table>
+<tbody>
+<tr><td><strong>Mark</strong></td><td>{{mark|exactly as it should be protected, with capitals and spaces}}</td></tr>
+<tr data-if="mark_kind=word" data-label="kind of mark"><td><strong>Kind</strong></td><td>Word mark: protects the word in every typeface and colour.</td></tr>
+<tr data-if="mark_kind=logo"><td><strong>Kind</strong></td><td>Figurative mark: protects the picture as filed. File: {{logo_file|file name and version}}.</td></tr>
+<tr data-if="mark_kind=both"><td><strong>Kind</strong></td><td>Two applications: a word mark first, and a figurative mark. File: {{logo_file|file name and version}}.</td></tr>
+<tr><td><strong>Meaning</strong></td><td>{{meaning|meaning and sound in the languages of the markets, or none known}}</td></tr>
+<tr><td><strong>Who made the name and logo</strong></td><td>{{creator|name, and the document that transfers the rights to the company}}</td></tr>
+<tr><td><strong>Used since</strong></td><td>{{used_since|date and place of first public use, or not used yet}}</td></tr>
+</tbody>
+</table>
+<aside class="note">A word that describes the product is refused, for an EU mark even if only one part of the Union understands it (Regulation (EU) 2017/1001, Art. 7(1)(c) and 7(2)). Long use can cure this (Art. 7(3)), but the proof is expensive. Say it now if you see the risk.</aside>
+
+<h2>3. What is sold under it</h2>
+<table>
+<thead><tr><th>Class</th><th>In plain words</th><th>From when</th><th>Term for the office</th></tr></thead>
+<tbody>
+<tr data-each="goods"><td>{{.class|number}}</td><td>{{.words|what the customer buys}}</td><td>{{.when|on sale now, or planned for (date)}}</td><td>{{.term|term from the office's accepted list, or: attorney to choose}}</td></tr>
+</tbody>
+</table>
+<p>Not included on purpose: {{left_out|goods and services we thought about and will not sell within five years, or none}}.</p>
+<aside class="note">Terms must be clear and precise and are read literally (Art. 33(2) and (5)). "Software" alone says little about what you do. Every line you do not use within five years can be struck out later (Art. 58), and every extra line can bring an objection from somebody.</aside>
+
+<h2>4. Where</h2>
+<table>
+<thead><tr><th>Country</th><th>Sales</th><th>Office and route</th></tr></thead>
+<tbody>
+<tr data-each="countries"><td>{{.country|country}}</td><td>{{.sales|now, or planned for (date)}}</td><td>{{.route|EU mark, national office, Benelux office, UK office, or Madrid system}}</td></tr>
+</tbody>
+</table>
+<p data-if="first_filing=eu" data-label="first application">First application: an EU trade mark at the EUIPO. Language of the application: {{language_one|language}}. Second language, one of the five of the Office: {{language_two|English, French, German, Italian or Spanish}}.</p>
+<p data-if="first_filing=national">First application: a national mark at {{national_office|name of the office}}.</p>
+<p data-if="priority" data-label="an earlier application gives a priority date">We claim priority from application {{priority_number|number}} of {{priority_date|date}} at {{priority_office|office}}. The six months end on {{priority_end|date}}.</p>
+<p data-if="!priority">No earlier application exists. The six months in which we can extend to other countries with the same date start on the day of the first filing.</p>
+<aside class="note">One EU application covers every member state, and one earlier right in one of them can stop it. A national mark is cheaper and safer when a conflict is known elsewhere. The Madrid system extends a home application or registration to other countries through one office. It depends on the home mark for five years: if that falls, the extensions fall too (Madrid Protocol, Art. 6). Priority is six months (Regulation (EU) 2017/1001, Art. 34) and must be claimed together with the application (Art. 35(1)). The UK needs its own application.</aside>
+
+<h2>5. Search</h2>
+<p>Search record: {{search_record|file name and date of the clearance record}}. Its result: {{search_result|one sentence}}.</p>
+
+<h2>6. Money and dates</h2>
+<table>
+<tbody>
+<tr><td><strong>Official fees</strong></td><td>{{fees|amount for these classes, page of the office and the day it was read}}</td></tr>
+<tr><td><strong>Attorney</strong></td><td>{{attorney|name, and quote or date it is expected}}</td></tr>
+<tr data-if="sme_fund" data-label="apply to the SME Fund first"><td><strong>SME Fund</strong></td><td>{{sme_status|state of the call on the EUIPO page and the day it was read}}. We do not file before the voucher is confirmed, unless the attorney says that waiting is the greater risk.</td></tr>
+<tr data-if="!sme_fund"><td><strong>SME Fund</strong></td><td>Not used. Reason: {{sme_reason|no open call, not eligible, or filing cannot wait}}.</td></tr>
+<tr><td><strong>File before</strong></td><td>{{file_before|date}}, because {{file_reason|launch, press, first shipment}}</td></tr>
+</tbody>
+</table>
+<aside class="note">The application fee for an EU mark is due within one month of filing (Art. 32), or the filing date is lost.</aside>
+
+<h2>7. Questions for the attorney</h2>
+<ol class="plain">
+<li>Is the mark distinctive enough in every language of the territory?</li>
+<li>Which hit in the search record worries you, and what would you do about it?</li>
+<li>Are the terms in section 3 clear, complete and not too wide?</li>
+<li>Is the route in section 4 right, and in which order do we file?</li>
+<li>Is a registered design useful for the logo, the packaging or the screens?</li>
+<li>{{own_question|our own question, or none}}</li>
+</ol>
+
+<h2>8. Release</h2>
+<p>Nobody files or pays before the attorney has answered in writing and {{approver|name and function}} has approved this brief.</p>
+</body>
+</html>

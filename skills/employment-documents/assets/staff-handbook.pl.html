@@ -1,0 +1,192 @@
+<!doctype html>
+<html lang="pl">
+<head>
+<meta charset="utf-8">
+<meta name="review" content="lawyer">
+<title>Zasady pracy</title>
+</head>
+<body>
+<h1>Zasady pracy: {{company.name|nazwa spółki}}</h1>
+<p class="meta">Wersja {{version|numer}}, obowiązuje od {{effective|data, co najmniej 2 tygodnie po ogłoszeniu}}. Pytania: {{contact|imię, nazwisko i e-mail}}</p>
+
+<aside class="note"><strong>Czym ten dokument jest, a czym nie jest.</strong> To zbiór zasad dla małej firmy. Nie jest regulaminem pracy ani regulaminem wynagradzania. Regulamin pracy i regulamin wynagradzania są obowiązkowe od 50 pracowników, a przy 20 do 49 pracownikach na wniosek zakładowej organizacji związkowej (art. 77[2] i 104 KP). Regulamin pracy ma treść określoną w art. 104[1] KP, więc napisze go prawnik.</aside>
+<aside class="note"><strong>Co jest obowiązkowe bez względu na liczbę osób:</strong> informacja o warunkach zatrudnienia (art. 29 § 3), obwieszczenie o systemach i rozkładach czasu pracy (art. 150 § 1), ewidencja czasu pracy (art. 149), dostęp do przepisów o równym traktowaniu (art. 94[1]), przeciwdziałanie dyskryminacji i mobbingowi (art. 18[3g] i 94[3]), ocena ryzyka i szkolenia bhp (art. 226 i 237[3]), klauzula informacyjna RODO, a przed monitoringiem obwieszczenie (art. 22[2] i 22[3]). <strong>Od 10 pracowników</strong> także reguły i procedury przeciwdziałania mobbingowi i dyskryminacji: załącznik na końcu. Zespół trzyosobowy może zacząć od punktów 1 do 5, 8, 10, 12 i 14.</aside>
+
+<section class="clause" id="about">
+<h2>O zasadach</h2>
+<p>Zasady obowiązują wszystkich pracowników. Współpracowników bez umowy o pracę dotyczą tylko punkty <a data-ref="security"></a>, <a data-ref="ai"></a>, <a data-ref="conduct"></a> i <a data-ref="respect"></a>.</p>
+<p>Pierwszeństwo mają przepisy prawa pracy i umowa o pracę. Zasady nie odbierają uprawnień, które z nich wynikają.</p>
+<p>Zmiany ogłaszamy przez {{channel|kanał}} co najmniej dwa tygodnie wcześniej.</p>
+</section>
+
+<section class="clause" id="time">
+<h2>Czas pracy</h2>
+<p>Obowiązuje {{time_system|na przykład: podstawowy system czasu pracy}} i okres rozliczeniowy: {{settlement_period|na przykład 1 miesiąc}}. Pracujemy {{work_days|dni tygodnia}}. Początek pracy: {{start_window|godzina albo przedział}}.</p>
+<p>Początek, koniec i liczbę godzin zapisujesz w: {{time_tool|system}}. Pracodawca prowadzi na tej podstawie ewidencję czasu pracy.</p>
+<p>Praca w nadgodzinach wymaga polecenia albo zgody: {{overtime_approver|funkcja}}. Za nadgodziny przysługuje dodatek albo czas wolny według Kodeksu pracy.</p>
+<p>Masz prawo do co najmniej 11 godzin odpoczynku na dobę i 35 godzin na tydzień. Po pracy nie musisz odpowiadać na wiadomości.</p>
+<p data-if="oncall" data-label="dyżury">Dyżury: {{oncall_rule|kto, kiedy i jak są rekompensowane}}.</p>
+<aside class="note">System, rozkład i okres rozliczeniowy muszą znaleźć się w obwieszczeniu, jeżeli nie ma regulaminu pracy (art. 150 § 1 KP). Ten punkt może być takim obwieszczeniem, jeżeli podasz go do wiadomości dwa tygodnie wcześniej. Ruchomy czas pracy z art. 140[1] KP wymaga porozumienia z przedstawicielami pracowników albo wniosku pracownika (art. 150 § 3 i 5). Dyżur w domu nie jest z góry bezpłatny: pracę w czasie dyżuru zawsze się rozlicza (art. 151[5] KP).</aside>
+</section>
+
+<section class="clause" id="leave">
+<h2>Urlopy i zwolnienia od pracy</h2>
+<p>Wniosek o urlop wypoczynkowy składasz w: {{leave_tool|system}}, co najmniej {{leave_notice|liczba}} dni wcześniej. Odpowiadamy w ciągu pięciu dni roboczych. Co najmniej jedna część urlopu w roku obejmuje 14 kolejnych dni kalendarzowych.</p>
+<p>Urlop na żądanie, do 4 dni w roku, zgłaszasz najpóźniej w dniu jego rozpoczęcia.</p>
+<p>Poza tym przysługują między innymi: 2 dni albo 16 godzin na dziecko do 14 lat, 2 dni albo 16 godzin z powodu siły wyższej z połową wynagrodzenia, 5 dni bezpłatnego urlopu opiekuńczego w roku oraz urlopy związane z rodzicielstwem. Wniosek o każde z nich składasz do: {{people_contact|funkcja albo osoba}}.</p>
+<p>Niewykorzystany urlop udzielany jest najpóźniej do 30 września następnego roku. Przypominamy o nim w miesiącu: {{leave_reminder|miesiąc}}.</p>
+<aside class="note">Podstawa: art. 162, 167[2], 168, 173[1], 148[1] i 188 KP. Za urlop opiekuńczy nie zachowuje się prawa do wynagrodzenia, chyba że firma postanowi inaczej.</aside>
+</section>
+
+<section class="clause" id="sick">
+<h2>Choroba i nieobecność</h2>
+<p>O nieobecności i jej przewidywanym czasie zawiadamiasz: {{sick_contact|funkcja}}, najlepiej przed rozpoczęciem pracy, a najpóźniej w drugim dniu nieobecności. Nie musisz podawać rozpoznania.</p>
+<p>Elektroniczne zwolnienie lekarskie trafia do pracodawcy bez papieru. Inne nieobecności usprawiedliwia dokument przekazany po powrocie.</p>
+<p>W czasie zwolnienia lekarskiego nie pracujesz. Wypadek przy pracy, także zdalnej, zgłaszasz od razu.</p>
+</section>
+
+<section class="clause" id="parents">
+<h2>Rodzice i opiekunowie</h2>
+<p>Urlopy macierzyński, ojcowski, rodzicielski i wychowawczy przysługują na zasadach z Kodeksu pracy. Nikt nie jest gorzej traktowany dlatego, że o nie prosi albo z nich korzysta.</p>
+<p>Wniosek o pracę zdalną uwzględniamy, chyba że nie pozwala na to organizacja albo rodzaj pracy, gdy składa go osoba w ciąży, osoba wychowująca dziecko do 4 lat oraz inne osoby wymienione w art. 67[19] § 6 i 7 Kodeksu pracy. O odmowie i jej przyczynie informujemy w ciągu 7 dni roboczych.</p>
+<p>Rodzic dziecka do 8 lat może wystąpić o elastyczną organizację pracy na zasadach z art. 188[1] Kodeksu pracy.</p>
+<p data-if="family_extra_on" data-label="firma dodaje coś ponad ustawę">Dodatkowo: {{family_extra|co, dla kogo i na jakich zasadach}}.</p>
+</section>
+
+<section class="clause" id="remote" data-if="remote" data-label="praca zdalna jest możliwa">
+<h2>Praca zdalna i sprzęt</h2>
+<p>Kto i w jakim wymiarze może pracować zdalnie: {{remote_rule|grupy pracowników i dni}}. Miejsce uzgadniasz przed rozpoczęciem pracy.</p>
+<p>Szczegóły określa: {{remote_rules_doc|regulamin pracy zdalnej albo porozumienie z pracownikiem}}. Zapewniamy: {{equipment|sprzęt}}. Zwrot kosztów: {{remote_costs|ryczałt albo ekwiwalent}}.</p>
+<p>Okazjonalna praca zdalna, do 24 dni w roku, jest możliwa na wniosek. Składasz go do przełożonego.</p>
+<p>Praca z innego państwa wymaga zgody przed wyjazdem, nawet na tydzień, bo może zmienić podatki, ubezpieczenia i właściwe prawo. Wniosek składasz {{abroad_notice|liczba}} tygodni wcześniej.</p>
+<p>Sprzęt pozostaje własnością spółki. Dbasz o niego, zgłaszasz awarie i zwracasz go w ostatnim dniu pracy.</p>
+<aside class="note">Stałe zasady pracy zdalnej ustala się w regulaminie pracy zdalnej po konsultacji z przedstawicielami pracowników albo w porozumieniu z konkretną osobą (art. 67[20] § 4 i 5 KP). Przy okazjonalnej pracy zdalnej nie ma obowiązku zwrotu kosztów (art. 67[33] § 2 KP).</aside>
+</section>
+
+<section class="clause" id="expenses">
+<h2>Wydatki i podróże</h2>
+<p>Zwracamy uzasadnione wydatki służbowe, na które wcześniej zgodził się: {{expense_approver|funkcja}}. Wydatek do kwoty {{expense_limit|kwota}} nie wymaga zgody.</p>
+<p>Fakturę na spółkę przekazujesz w ciągu {{expense_days|liczba}} dni. Zwrot następuje w ciągu {{refund_days|liczba}} dni.</p>
+<p>Za podróże służbowe przysługują należności według przepisów.</p>
+</section>
+
+<section class="clause" id="security">
+<h2>Bezpieczeństwo, urządzenia i dane</h2>
+<ol>
+<li>Blokujesz ekran, gdy odchodzisz od urządzenia. Dysk jest zaszyfrowany, a aktualizacje włączone.</li>
+<li>Używasz firmowego menedżera haseł i drugiego składnika logowania. Nie udostępniasz konta nikomu.</li>
+<li>Dane spółki i klientów przechowujesz tylko w narzędziach z listy: {{tool_list|adres}}.</li>
+<li>Dane klientów otwierasz tylko wtedy, gdy wymaga tego zadanie.</li>
+<li>Prywatne urządzenia: {{own_devices|czy i na jakich zasadach}}.</li>
+<li>Zgubiony sprzęt, podejrzaną wiadomość, w którą kliknięto, i dane wysłane do złej osoby zgłaszasz natychmiast: {{incident_contact|osoba, telefon i kanał}}. Za szybkie zgłoszenie własnego błędu nikt nie ponosi kary.</li>
+</ol>
+<aside class="note">Czas ma znaczenie: naruszenie ochrony danych może wymagać zgłoszenia do organu w ciągu 72 godzin (art. 33 RODO). Plan działania: skill <strong>incident-and-breach-response</strong>.</aside>
+</section>
+
+<section class="clause" id="ai">
+<h2>Narzędzia AI</h2>
+<ol>
+<li>Używasz tylko narzędzi z listy i tylko przez konto spółki: {{ai_tools|lista albo adres}}.</li>
+<li>Nie wpisujesz danych osobowych klientów, kandydatów i współpracowników, haseł ani cudzych tajemnic, chyba że lista dopuszcza narzędzie właśnie do takich danych.</li>
+<li>Odpowiadasz za wynik. Sprawdzasz fakty, kod i źródła.</li>
+<li>Kod i treści wygenerowane przez AI oznaczasz tam, gdzie wymagają tego nasze zasady: {{ai_marking|dokument}}.</li>
+<li>Żadne narzędzie AI nie decyduje samo o zatrudnieniu, wynagrodzeniu, zadaniach, ocenie ani zwolnieniu. Decyduje człowiek, który zna sprawę.</li>
+<li>Nie używamy narzędzi do rozpoznawania emocji pracowników i kandydatów.</li>
+</ol>
+<aside class="note">Systemy AI do selekcji kandydatów, przydzielania zadań i oceny pracowników są systemami wysokiego ryzyka (załącznik III pkt 4 aktu o AI). Obowiązki stosuje się od 2 grudnia 2027 r., po zmianie z rozporządzenia (UE) 2026/1744. Wnioskowanie o emocjach w miejscu pracy jest już zakazane, z wąskimi wyjątkami (art. 5 ust. 1 lit. f). Zanim kupisz takie narzędzie: skill <strong>ai-act-check</strong>.</aside>
+</section>
+
+<section class="clause" id="monitoring">
+<h2>Prywatność i monitoring</h2>
+<p>Jakie dane o Tobie przetwarzamy, po co i jak długo, opisuje klauzula informacyjna: {{privacy_link|adres}}.</p>
+<p data-if="monitoring" data-label="firma stosuje monitoring poczty, systemów, wizyjny lub inny">Stosujemy następujący monitoring: {{monitoring_what|zakres}}. Cel: {{monitoring_why|cel z art. 22[2] § 1 albo 22[3] § 1 KP}}. Sposób: {{monitoring_how|jak działa}}. Zapisy przechowujemy przez {{monitoring_keep|okres, dla nagrań obrazu najwyżej 3 miesiące}}. Dostęp mają: {{monitoring_who|funkcje}}. Monitoring uruchomimy nie wcześniej niż dwa tygodnie po tym ogłoszeniu.</p>
+<p data-if="!monitoring">Nie monitorujemy ekranu, klawiatury, lokalizacji ani treści poczty. Systemy zapisują logi techniczne potrzebne do bezpieczeństwa, opisane w klauzuli informacyjnej.</p>
+<p>Wiadomości oznaczone jako prywatne pozostają zamknięte.</p>
+<aside class="note">Cel, zakres i sposób monitoringu ustala obwieszczenie, jeżeli nie ma regulaminu pracy. Pracownicy dowiadują się o nim co najmniej 2 tygodnie wcześniej, a nowa osoba przed dopuszczeniem do pracy, na papierze albo elektronicznie (art. 22[2] § 6 do 8 i art. 22[3] § 3 i 4 KP). Monitoring poczty nie może naruszać tajemnicy korespondencji.</aside>
+</section>
+
+<section class="clause" id="conduct">
+<h2>Współpraca i konflikt interesów</h2>
+<ol>
+<li>O problemach mówimy wcześnie i wprost.</li>
+<li>Krytykujemy pracę, nie osobę, i nie przy klientach.</li>
+<li>Nie pracujemy pod wpływem alkoholu ani środków działających podobnie.</li>
+<li>Nie dajemy i nie przyjmujemy korzyści za decyzje. Prezentu o wartości powyżej {{gift_limit|kwota}} nie przyjmujemy albo go zgłaszamy.</li>
+<li>O konflikcie interesów mówimy przełożonemu i wyłączamy się z decyzji.</li>
+<li>W imieniu spółki wypowiada się: {{spokesperson|funkcja}}.</li>
+</ol>
+</section>
+
+<section class="clause" id="respect">
+<h2>Równe traktowanie i brak zgody na mobbing</h2>
+<p>Nie traktujemy nikogo gorzej ze względu na płeć, wiek, niepełnosprawność, rasę, religię, narodowość, przekonania polityczne, przynależność związkową, pochodzenie etniczne, wyznanie, orientację seksualną, zatrudnienie na czas określony lub w niepełnym wymiarze ani z innej takiej przyczyny. Dotyczy to także rekrutacji, płacy, awansu i szkoleń.</p>
+<p>Mobbing to uporczywe, czyli powtarzalne, nawracające lub stałe, nękanie pracownika. Molestowanie to niepożądane zachowanie, które narusza godność i tworzy zastraszającą lub poniżającą atmosferę. Molestowanie seksualne to każde niepożądane zachowanie o charakterze seksualnym lub odnoszące się do płci, które narusza godność.</p>
+<p>Pomocy możesz szukać u: {{complaint_1|pierwsza osoba}} albo {{complaint_2|druga osoba, niespokrewniona i niezwiązana z pierwszą}}, a także na zewnątrz: {{complaint_external|prawnik albo organizacja pomocowa}}. Zawsze możesz zwrócić się do Państwowej Inspekcji Pracy i do sądu pracy.</p>
+<p data-if="!antimobbing_rules" data-label="obowiązuje regulamin przeciwdziałania mobbingowi i dyskryminacji (obowiązkowy od 10 pracowników)">Zgłoszenie potwierdzamy w ciągu {{complaint_ack|liczba}} dni roboczych. Rozmawiamy osobno z obiema stronami i podajemy wynik w ciągu {{complaint_end|liczba}} dni. Osoba, której dotyczy zgłoszenie, nie bierze udziału w decyzji.</p>
+<p data-if="antimobbing_rules">Procedurę opisuje załącznik nr <a data-ref="rules"></a>.</p>
+<p>Nikt nie ponosi negatywnych skutków zgłoszenia w dobrej wierze ani pomocy innej osobie.</p>
+<p>Tekst przepisów o równym traktowaniu w zatrudnieniu jest dostępny tutaj: {{equality_text|adres albo miejsce}}.</p>
+<aside class="note">Przyczyny dyskryminacji: art. 18[3a] KP, lista jest otwarta. Nowa definicja mobbingu obowiązuje od 5 listopada 2026 r. (ustawa z 19 czerwca 2026 r., Dz.U. 2026 poz. 1046). Zachowania incydentalne nie są mobbingiem, ale mogą naruszać godność albo być molestowaniem, więc też wymagają reakcji.</aside>
+</section>
+
+<section class="clause" id="speakup">
+<h2>Zgłaszanie naruszeń prawa</h2>
+<p data-if="whistle_channel" data-label="firma ma wewnętrzny kanał dla sygnalistów">Podejrzenie naruszenia prawa możesz zgłosić przez: {{whistle_link|kanał}}. Możesz też zgłosić je bezpośrednio właściwemu organowi.</p>
+<p data-if="!whistle_channel">Podejrzenie naruszenia prawa możesz zgłosić przełożonemu, zarządowi albo bezpośrednio właściwemu organowi.</p>
+<p>Za zgłoszenie w dobrej wierze nie grożą żadne działania odwetowe.</p>
+<aside class="note">Kiedy procedura zgłoszeń wewnętrznych jest obowiązkowa i jak ją napisać: skill <strong>corporate-compliance</strong>.</aside>
+</section>
+
+<section class="clause" id="paysection">
+<h2>Wynagrodzenia</h2>
+<p>Wynagrodzenie zależy od: {{pay_criteria|obiektywne i neutralne pod względem płci kryteria}}. Wypłata: {{pay_day|termin i sposób}}.</p>
+<p>Kandydatom podajemy kwotę albo przedział w ogłoszeniu lub przed rozmową. Nie pytamy o wynagrodzenie z obecnej i poprzednich prac.</p>
+<p>Możesz ujawniać wysokość swojego wynagrodzenia. O zmianie wynagrodzeń rozmawiamy co {{pay_review|okres}}.</p>
+<aside class="note">Obowiązki wobec kandydatów: art. 18[3ca] KP, od 24 grudnia 2025 r. Dalsze obowiązki z dyrektywy 2023/970, w tym prawo do informacji o średnich płacach, były na dzień 27 grudnia 2026 r. w projekcie ustawy. Sprawdź jego stan przed wydaniem zasad.</aside>
+</section>
+
+<section class="clause" id="feedback">
+<h2>Rozmowy i rozwój</h2>
+<p>Z przełożonym rozmawiasz w cztery oczy co {{one_to_one|okres}}. Dwa razy w roku omawiacie cele, płacę i szkolenia.</p>
+<p>Jeżeli coś idzie nie tak, usłyszysz o tym wcześnie, z przykładem i terminem poprawy. Ustalenia zapisujemy, a Ty możesz dodać swoje stanowisko.</p>
+<p>Szkolenia: {{learning|budżet i zasady}}. Szkolenia obowiązkowe i zlecone odbywają się na koszt spółki i w miarę możliwości w godzinach pracy.</p>
+</section>
+
+<section class="clause" id="safety">
+<h2>Bezpieczeństwo i higiena pracy</h2>
+<p>Zadania służby bhp wykonuje: {{safety_person|osoba albo firma}}. Pierwsza pomoc i ewakuacja: {{first_aid|osoby i miejsca}}.</p>
+<p>Przed rozpoczęciem pracy przechodzisz badania i szkolenie oraz poznajesz ocenę ryzyka zawodowego. Koszt ponosi spółka.</p>
+<p>Gdy praca grozi zdrowiu lub życiu, przerywasz ją i zawiadamiasz przełożonego. Numer alarmowy: 112.</p>
+<p data-if="glasses" data-label="zwrot za okulary do pracy przy monitorze">Zwrot kosztu okularów lub szkieł kontaktowych do pracy przy monitorze: {{glasses_rule|kwota i warunki}}.</p>
+</section>
+
+<section class="clause" id="leaving">
+<h2>Odejście</h2>
+<p>Wypowiedzenie składasz na piśmie. Uzgadniamy przekazanie zadań.</p>
+<p>W ostatnim dniu zwracasz sprzęt i dokumenty, a my zamykamy dostępy. Prywatne pliki zabierasz wcześniej, firmowe zostają.</p>
+<p>W dniu ustania zatrudnienia otrzymujesz świadectwo pracy. Wypłacamy należne wynagrodzenie i ekwiwalent za niewykorzystany urlop.</p>
+</section>
+
+<table class="signatures">
+<tr><td><strong>Zapoznałem się / zapoznałam się z zasadami</strong><br><br>Imię i nazwisko: <span class="blank"></span></td><td><strong>Podpis i data</strong><br><br><span class="blank"></span></td></tr>
+</table>
+
+<section class="annex" id="rules" data-if="antimobbing_rules">
+<h2>Regulamin przeciwdziałania mobbingowi, dyskryminacji i naruszaniu godności</h2>
+<p>Regulamin obowiązuje od {{rules_effective|data, co najmniej 2 tygodnie po podaniu do wiadomości}}. Jego treść uzgodniono z: {{rules_agreed|związek zawodowy albo przedstawiciele pracowników, sposób wyboru i data}}.</p>
+<ol class="plain">
+<li><strong>Reguły.</strong> Zakazane są mobbing, dyskryminacja, molestowanie, molestowanie seksualne oraz inne naruszenia godności i dóbr osobistych, bez względu na to, czy pochodzą od przełożonego, współpracownika, podwładnego, współpracownika bez umowy o pracę czy klienta. Zakazane jest także nakazywanie takich zachowań i zachęcanie do nich.</li>
+<li><strong>Zapobieganie.</strong> Szkolenie wszystkich osób odbywa się {{rules_training|jak często}}, a nowych osób w ciągu {{rules_training_new|okres}} od rozpoczęcia pracy. Osoby zarządzające ludźmi przechodzą dodatkowe szkolenie {{rules_training_managers|jak często}}.</li>
+<li><strong>Wykrywanie.</strong> Anonimowa ankieta o atmosferze pracy odbywa się {{rules_survey|jak często}}. Zarząd omawia jej wyniki i zgłoszenia {{rules_review|jak często}}.</li>
+<li><strong>Zgłoszenie.</strong> Zgłoszenie można złożyć ustnie, na piśmie albo e-mailem do jednej z osób: {{complaint_1}}, {{complaint_2}}. Wystarczy opis zdarzeń, bez nazywania ich mobbingiem. Zgłoszenie dotyczące członka zarządu przyjmuje: {{complaint_board|osoba z zewnątrz}}.</li>
+<li><strong>Ochrona na czas wyjaśniania.</strong> W ciągu {{complaint_ack}} dni roboczych potwierdzamy przyjęcie i ustalamy, czego osoba zgłaszająca potrzebuje, na przykład zmiany sposobu kontaktu. Rozwiązanie nie może jej pogarszać warunków pracy.</li>
+<li><strong>Wyjaśnienie.</strong> Sprawę bada komisja: {{commission|trzy osoby, w tym jedna z zewnątrz}}. Nie zasiada w niej osoba, której dotyczy zgłoszenie, ani jej podwładny. Komisja wysłuchuje osobno obu stron i świadków, a z rozmów sporządza notatki.</li>
+<li><strong>Zakończenie.</strong> Komisja kończy pracę w ciągu {{complaint_end}} dni i przekazuje zarządowi ustalenia i zalecenia. Obie strony otrzymują pisemną informację o wyniku.</li>
+<li><strong>Działania naprawcze i wsparcie.</strong> Przy potwierdzonym naruszeniu spółka stosuje środki odpowiednie do jego wagi: rozmowę, zmianę organizacji pracy, karę porządkową, rozwiązanie umowy. Osobie dotkniętej zapewnia: {{rules_support|na przykład konsultacje z psychologiem}}. Po trzech miesiącach sprawdzamy, czy problem ustał.</li>
+<li><strong>Poufność i dane.</strong> Akta sprawy przechowujemy oddzielnie przez {{rules_keep|okres}}. Dostęp mają tylko członkowie komisji i zarząd, o ile sprawa go nie dotyczy.</li>
+<li><strong>Zakaz odwetu.</strong> Zgłoszenie w dobrej wierze i udzielenie pomocy nie mogą być przyczyną wypowiedzenia ani gorszego traktowania.</li>
+</ol>
+<aside class="note">Od 10 pracowników pracodawca ustala reguły, procedury i częstotliwość działań w tych obszarach w regulaminie (art. 94[3a] KP). Treść uzgadnia ze związkiem zawodowym, a gdy go nie ma, z przedstawicielami pracowników. Po 30 dniach bez uzgodnienia ustala ją sam, z uwzględnieniem tego, co już uzgodniono. Regulamin wchodzi w życie po 2 tygodniach od podania do wiadomości. Firmy, które miały już 10 pracowników 5 listopada 2026 r., mają na dostosowanie 6 miesięcy od tego dnia. Każdy pracodawca, także mniejszy, ma obowiązek przeciwdziałać mobbingowi. Kary porządkowe: art. 108 do 113 KP.</aside>
+</section>
+</body>
+</html>

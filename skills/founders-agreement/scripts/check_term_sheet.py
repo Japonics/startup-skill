@@ -3,7 +3,8 @@
 
 document.py finds empty fields. This script finds what it cannot see: a point without a valid status, stakes
 that do not add up to 100, a split without a reason, a cliff longer than the vesting period, an open point
-without an owner or a date, a symbolic price for shares. It does not judge whether the terms are wise or lawful.
+without an owner or a date, a leaver event without a category or a price, a list of events that is not closed, a
+symbolic price for shares. It does not judge whether the terms are wise or lawful.
 
 Standard library only. Reads one file, changes nothing, sends nothing.
 
@@ -22,6 +23,10 @@ POINTS = ["goals", "roles", "time", "pay", "equity", "vesting", "leaving", "righ
 AGREED, OPEN = ("agreed", "uzgodnion"), ("open", "otwart")
 ALLOWED = AGREED + OPEN + ("for the lawyer", "dla prawnika")
 SYMBOLIC = re.compile(r"\b(one|1)\s+(euro|zloty|złoty|zł|pound)\b|(€|EUR|PLN|GBP|£)\s*1(?![\d.,]*\d)", re.IGNORECASE)
+
+
+KINDS = {"good": ("good", "dobr"), "neutral": ("neutral", "neutraln"), "bad": ("bad", "zł", "zl")}
+OPEN_ENDED = re.compile(r"\b(any other|other harmful|and similar|among others|inne szkodliwe|w szczególności|między innymi|itp\.|itd\.|etc\.?)", re.IGNORECASE)
 
 
 def group(data, key):
@@ -74,6 +79,23 @@ def check(data):
     events = rows(data, "leaver_events")
     if not events:
         problems.append("Point 7: no leaver events.")
+    found = set()
+    for row in events:
+        name = str(row.get("event") or "?")
+        kind = next((k for k, starts in KINDS.items() if str(row.get("kind") or "").strip().lower().startswith(starts)), None)
+        found.add(kind)
+        if not kind:
+            problems.append(f"Point 7, '{name}': the category must be good, neutral or bad (Polish: dobre, neutralne, złe).")
+        missing = [label for key, label in (("unearned", "unearned shares"), ("earned", "earned shares")) if not row.get(key)]
+        if missing:
+            problems.append(f"Point 7, '{name}': no price or outcome for {' and '.join(missing)}.")
+        if OPEN_ENDED.search(name):
+            problems.append(f"Point 7, '{name}': the list is not closed. Name the event.")
+    for kind in ("good", "bad"):
+        if events and kind not in found:
+            problems.append(f"Point 7: no event in the category {kind}.")
+    if events and number(group(data, "leaving").get("window")) in (None, 0):
+        problems.append("Point 7: the time to use the right must be a number of days.")
     if any(SYMBOLIC.search(f"{row.get('unearned')} {row.get('earned')}") for row in events):
         notes.append("Point 7 mentions a symbolic price. A court may not uphold it, and some countries set a minimum by "
                      "statute: make sure this is a question for the lawyer.")

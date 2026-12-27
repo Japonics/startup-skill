@@ -1,0 +1,28 @@
+{
+  "_note": "Invented company in Germany. Periods are examples for the lawyer and the accountant, not statutory values.",
+  "_status": { "reviewed_by": null, "reviewed_on": null },
+  "date": "1 February 2027",
+  "company": { "name": "Northlamp GmbH", "address": "Musterweg 1, 04100 Leipzig, Germany" },
+  "privacy_contact": "privacy@northlamp.example",
+  "dpo": false,
+  "dpo_contact": "Data protection officer, dpo@northlamp.example",
+  "purposes": [
+    { "purpose": "Contract, pay, working time and leave", "data": "name, address, date of birth, bank account, contract, hours, absences", "basis": "Art. 6(1)(b)", "keep": "during the employment and until claims expire under national law" },
+    { "purpose": "Tax and social security", "data": "tax number, social security number, health fund, family status where it changes tax", "basis": "Art. 6(1)(c) with national tax and social security law", "keep": "the statutory periods for payroll records, confirmed by the accountant" },
+    { "purpose": "Sick leave and safety at work", "data": "dates of illness, accident reports, fitness certificates without a diagnosis", "basis": "Art. 6(1)(c) and Art. 9(2)(b)", "keep": "the statutory periods" },
+    { "purpose": "Accounts, devices and security", "data": "user name, logs, device list", "basis": "Art. 6(1)(f)", "keep": "logs for 30 days, accounts until 30 days after the last day" },
+    { "purpose": "Photo on the team page (optional)", "data": "photo, first name, role", "basis": "Art. 6(1)(a), consent", "keep": "until you withdraw consent or leave" }
+  ],
+  "legitimate_interests": "keeping our systems secure and being able to prove or defend legal claims",
+  "monitoring": false,
+  "monitoring_what": "outgoing traffic to file sharing services",
+  "monitoring_why": "detecting the loss of customer data",
+  "monitoring_keep": "30 days",
+  "monitoring_who": "the lead developer and one founder",
+  "logs": "sign-ins and administrator actions, kept for 30 days",
+  "recipients": "our payroll office, the HR software and the hosting provider. The current list with names is on the wiki",
+  "transfer": false,
+  "transfer_detail": "the HR software provider in the United States, on the basis of standard contractual clauses",
+  "required_data": "name, address, date of birth, tax and social security numbers, health fund and bank account",
+  "authority": "the data protection commissioner of Saxony, www.datenschutz.sachsen.de"
+}

@@ -1,0 +1,58 @@
+{
+  "_note": "Invented people, companies and numbers. Shows a complete data file, not a recommendation.",
+  "_status": {
+    "reviewed_by": null,
+    "reviewed_on": null
+  },
+  "date": "20 December 2026",
+  "scope": "all",
+  "business": false,
+  "domains": true,
+  "logo": true,
+  "price_kind": "money",
+  "name_exception": false,
+  "seller": {
+    "name": "Ada Example",
+    "register": "born 1 January 1990",
+    "address": "Sample Lane 2, Utrecht, Netherlands",
+    "signatory": "Ada Example"
+  },
+  "company": {
+    "name": "Northlamp B.V.",
+    "register": "KVK 00000000",
+    "address": "Example Street 1, Utrecht, Netherlands",
+    "signatory": "Bo Example, director appointed for this contract"
+  },
+  "part_goods": "not used: all goods and services pass",
+  "business_contract": "not used",
+  "domain_list": "northlamp.example, the Northlamp pages in two app stores",
+  "handover_days": 14,
+  "logo_document": "Transfer of rights by Cy Example, 18 December 2026",
+  "price": "EUR 1,500, without value added tax",
+  "price_date": "15 January 2027",
+  "contribution": "not used",
+  "burdens": "none",
+  "disputes": "none",
+  "who_records": "The Company",
+  "record_days": 14,
+  "answer_days": 10,
+  "governing_law": "the Netherlands",
+  "courts": "Utrecht",
+  "signature_form": "with qualified electronic signatures",
+  "marks": [
+    {
+      "mark": "NORTHLAMP (word)",
+      "office": "EUIPO",
+      "number": "Application 000000000, filed 3 June 2026, renewal due 3 June 2036",
+      "classes": "9, 42",
+      "use": "in the Netherlands since July 2026"
+    },
+    {
+      "mark": "Logo: a lamp over a wave",
+      "office": "BOIP",
+      "number": "Registration 0000000, filed 3 June 2026, renewal due 3 June 2036",
+      "classes": "42",
+      "use": "not used yet"
+    }
+  ]
+}

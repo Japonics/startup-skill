@@ -1,11 +1,11 @@
 ---
 name: cofounder-conflict
-description: Takes a founder calmly through a conflict with a co-founder and, if it comes to that, a founder's departure. Separates facts from stories in a dated timeline, names the kind of dispute, prepares one hard conversation in writing, records the rule agreed, plans mediation and the way out of a deadlock, and for a departure produces separation terms for a lawyer, a handover register, filing deadlines by country and messages to team and customers. Use when a founder says "my co-founder and I keep fighting", "we cannot agree and the company is stuck", "my co-founder stopped pulling their weight", "my co-founder is leaving, what now", "I want to leave my startup" or "we are 50/50 and deadlocked". Not for writing the founders' agreement before a dispute (use founders-agreement), choosing a co-founder (use cofounder-search), closing or selling the company (use exit-or-shutdown) or exhaustion without a dispute (use founder-wellbeing). Never a substitute for a lawyer once shares, money or access are contested.
+description: Takes a founder calmly through a conflict with a co-founder and, if it comes to that, a founder's departure. Puts facts in a dated timeline, names the kind of dispute, prepares one hard conversation, records the rule agreed, plans mediation and the way out of a deadlock, and for a departure produces separation terms, a draft founder exit agreement in English or Polish for a lawyer to edit, a handover register, filing deadlines by country and messages. Use when a founder says "my co-founder and I keep fighting", "we cannot agree and the company is stuck", "my co-founder stopped pulling their weight", "my co-founder is leaving, what now", "draft the exit agreement", "I want to leave my startup" or "we are 50/50 and deadlocked". Not for writing the founders' agreement before a dispute (use founders-agreement), choosing a co-founder (use cofounder-search), closing or selling the company (use exit-or-shutdown). Never a substitute for a lawyer once shares, money or access are contested.
 license: MIT
 metadata:
   author: Japonics
-  version: "1.2.0"
-  knowledge-date: "2026-12-25"
+  version: "1.3.0"
+  knowledge-date: "2026-12-27"
   stage: founders
 ---
 
@@ -15,7 +15,7 @@ metadata:
 > **Review required.** The result is a working draft, not legal, tax or accounting advice. Before the founder publishes, signs, files or pays anything based on it, a lawyer qualified in the right country must check it. Say this in your reply every time, and keep the draft status line at the top of each document until the founder names who reviewed it and when.
 <!-- review:end -->
 
-The founder leaves with a dated timeline of what happened, a written plan for one conversation, the rule that came out of it, and, if someone is leaving, separation terms for a lawyer, a handover register and a list of filings with dates. This skill hears one side. It does not judge the person who is not in the room, does not write threats or legal letters, and does not tell anyone to lock a co-founder out. The cookbook articles behind it have not yet been reviewed by a lawyer.
+The founder leaves with a dated timeline of what happened, a written plan for one conversation, the rule that came out of it, and, if someone is leaving, separation terms, a draft exit agreement for a lawyer, a handover register and a list of filings with dates. This skill hears one side. It does not judge the person who is not in the room, does not write threats or legal letters, and does not tell anyone to lock a co-founder out. The cookbook articles behind it have not yet been reviewed by a lawyer.
 
 ## Ground rules
 
@@ -124,14 +124,19 @@ Load `references/departure.md` and `references/country-filings.md`.
 1. Separate the three roles: board member, shareholder, person doing the work. Each ends separately, and forgetting one leaves a signature, a vote or a password behind. Ask which roles end and when.
 2. Run the exit checklist (see Tools) and mark what is done. The order matters: a second administrator on every account comes before anyone loses access.
 3. Work out the shares. If there is vesting, compute what was earned (the `founders-agreement` skill has the calculator). If nothing was written, say so plainly: the leaver owns their shares, and everything from here is a negotiation.
-4. Fill in `assets/separation-heads.html` (see Tools) with what the two sides have agreed and what is open. It is a list for a lawyer, not a contract, it has no signature block, and it transfers no shares.
+4. Fill in `assets/separation-heads.html` (see Tools) with what the two sides have agreed and what is open. It is a list, not a contract, it has no signature block, and it transfers no shares.
 5. Copy `assets/handover-register.md`: every task, customer, account and secret, with the new owner and the date.
 6. Run `scripts/exit_deadlines.py` for the country to get the filing dates, open the provision or page printed next to each and confirm the period in the current text.
 7. Draft the messages from `references/departure.md`: to the team (joint, the same day), to customers (short, who looks after them now), and the public line if one is needed. Write "on good terms" only if it is true.
+8. When the main points are agreed, draft the exit agreement from `assets/founder-exit-agreement.html` (company in Poland: `founder-exit-agreement.pl.html`, under Polish law). It covers the roles that end, the sale of shares and payment, kept shares, money, guarantees, rights to the work, handover, confidentiality and competition, what is said, the settlement of claims, tax and what happens if someone does not do their part; the resignation letter and the messages are annexes. Take the facts from `separation-terms.json`. Run `scripts/check_exit.py`: shares sold and kept must add up, and the leaver may not sign for the company. Leave open points empty: do not settle them in the draft.
+
+Do not draft the exit agreement when a point about shares, price or claims is contested, or when safety is an issue (see "Before you start"). A lawyer takes over there. The settlement of claims cannot be undone: tell both sides to have it read by their own lawyer.
+
+**Form of the exit agreement:** pl notarised signatures for an sp. z o.o.; de notary, for the promise too; nl deed before a Dutch notary for the shares; ee notary for the disposal unless the articles waive it; fr writing plus the company's records and the tax office; uk a deed and a stock transfer form; other: ask first. Details are in `references/country-filings.md`.
 
 If the founder is the leaver, use the leaver's section of the reference: written confirmation of resignation, the register entry, personal guarantees and loans, and taking no copies of customer data or code.
 
-Done when: the separation terms, the handover register and the filings list exist, each open item has an owner and a date, and a lawyer's appointment is booked. Tell the founder plainly: a company lawyer checks the separation terms, resignation and filings, and a tax adviser the buyback price and any payment, before anyone signs, files or pays.
+Done when: the separation terms, the handover register, the filings list and, if the terms are agreed, the draft exit agreement exist, each open item has an owner and a date, and a lawyer's appointment is booked. Tell the founder plainly: a company lawyer checks the separation terms, exit agreement, resignation and filings, and a tax adviser the buyback price and any payment, before anyone signs, files or pays.
 
 ### 8. Close
 
@@ -154,10 +159,21 @@ The heads of terms for a departure:
 ```bash
 python3 scripts/document.py start assets/separation-heads.html startup/founders/conflict/separation-terms.json     # empty data file with every field
 python3 scripts/document.py check assets/separation-heads.html startup/founders/conflict/separation-terms.json     # what is missing
-python3 scripts/document.py render assets/separation-heads.html startup/founders/conflict/separation-terms.json --out startup/founders/conflict/separation-terms --pdf --docx
+python3 scripts/document.py render assets/separation-heads.html startup/founders/conflict/separation-terms.json --out startup/founders/conflict/separation-terms --md
 ```
 
-The filled example next to the template shows every field; its companies are invented. Take values from the founder, leave unknown ones null, and never fill in `_status.reviewed_by` yourself. `--notes` prints an internal copy with the explanations: it does not go to the other side.
+Markdown is enough to read, correct and discuss. When the founder asks for a file to sign or send, use `--pdf` in place of `--md`; `--docx` makes a Word file if the other side wants one.
+
+The exit agreement, with the same three commands and its own check:
+
+```bash
+python3 scripts/document.py start assets/founder-exit-agreement.html startup/founders/conflict/exit-agreement.json
+python3 scripts/document.py check assets/founder-exit-agreement.html startup/founders/conflict/exit-agreement.json
+python3 scripts/check_exit.py startup/founders/conflict/exit-agreement.json     # shares, buyers, signatures, payment and release
+python3 scripts/document.py render assets/founder-exit-agreement.html startup/founders/conflict/exit-agreement.json --out startup/founders/conflict/exit-agreement --md
+```
+
+The filled example next to each template shows every field; its companies are invented. Take values from the founder, leave unknown ones null, and never fill in `_status.reviewed_by` yourself. `--notes` prints an internal copy with the explanations: it does not go to the other side.
 
 Tool ids used: `co-founder-conflict`, `when-a-founder-leaves`. Use the founder's own words in the builder and a first name only. `exit_deadlines.py` is this skill's own script: it holds the deadlines from `references/country-filings.md`, does date arithmetic and prints the provision to confirm. It holds no duty rates or fees. It reads and sends nothing.
 
@@ -171,12 +187,13 @@ All files go in `startup/founders/conflict/`. They are private.
 | `conversation-plan.md` | the invitation, the event, the effect, my part, the question, the proposal, likely replies, what we write down at the end |
 | `agreed-rule.md` | who decides, from when, the check date, check-in and quarterly dates |
 | `escalation-plan.md` | the four steps with dates, the outside person, what goes to the lawyer |
-| `separation-terms.json`, `.html`, `.pdf`, `.docx` | roles ending and dates, shares earned and bought back, price and payment, rights and accounts, votes of shares kept, guarantees, confidentiality, what is said publicly, open points |
+| `separation-terms.json`, `.md` | roles ending and dates, shares earned and bought back, price and payment, rights and accounts, votes of shares kept, guarantees, confidentiality, what is said publicly, open points |
+| `exit-agreement.json`, `.md` | the draft contract for the lawyer, stamped DRAFT, with resignation letter, handover and agreed messages as annexes |
 | `handover-register.md` | tasks, customers, accounts and secrets with new owner and date |
 | `filings.md` | the filing dates from the script, each checked against the register's page |
 | `messages.md` | the notes to team and customers |
 
-In the reply for a departure or a deadlock: the next step, and which lawyer and tax adviser must check what first. `separation-terms` and `filings.md` keep their draft marking until the founder names who reviewed them and when.
+In the reply for a departure or a deadlock: the next step, and which lawyer and tax adviser must check what first. `separation-terms`, `exit-agreement` and `filings.md` keep their draft marking until the founder names who reviewed them and when.
 
 ## Quality bar
 
@@ -186,6 +203,8 @@ In the reply for a departure or a deadlock: the next step, and which lawyer and 
 - Is there nothing in any draft that judges the absent person's character or motives?
 - Does the rule say who decides, from when, and when it is checked?
 - For a departure: are the three roles treated separately, and does access change hands before it is removed?
+- Does the exit agreement count shares correctly, pay before claims are given up, and name someone other than the leaver to sign for the company?
+- Are guarantees, the rights to the work and the form of signature settled in it, or listed as open?
 - Is every deadline given with its country and provision, confirmed in the current text, and marked "confirm" where we could not open the source?
 - Does every statement about what a court would do carry "ask a lawyer"?
 - Were the files marked private and kept free of customers' personal data?
@@ -194,7 +213,7 @@ In the reply for a departure or a deadlock: the next step, and which lawyer and 
 ## When to bring in a specialist
 
 - **Lawyer, the same day:** threats, missing money, forged or unauthorised signatures, a co-founder blocking the bank, the accounts or decisions, or a letter from the other side's lawyer.
-- **Lawyer, before acting:** before cutting anyone's access, removing a director, using a buyback right (the window can be short), signing separation terms, or when the leaver holds rights to the code. Bring the articles, the founders' agreement, a register extract, the timeline, the list of accounts and the messages about leaving.
+- **Lawyer, before acting:** before cutting anyone's access, removing a director, using a buyback right (the window can be short), signing the exit agreement, or when the leaver holds rights to the code. Bring the articles, the founders' agreement, a register extract, the timeline, the list of accounts and the messages about leaving.
 - **Mediator:** when two conversations have not produced a rule and both still want the company to survive. See the reference for how to choose one.
 - **Tax adviser:** before agreeing the price and form of a share buyback or a leaving payment.
 - **Notary:** where a share transfer needs one (see `references/country-filings.md`).
@@ -203,9 +222,11 @@ In the reply for a departure or a deadlock: the next step, and which lawyer and 
 
 ## Related skills
 
-- `founders-agreement`: writing down roles, vesting, leaver terms and the deadlock rule, before or after a dispute.
+- `founders-agreement`: writing down roles, vesting, leaver terms and the deadlock rule, before or after a dispute, as a term sheet and a draft contract.
 - `cofounder-search`: choosing and testing a co-founder.
 - `cap-table-and-terms`: the share table after a buyback.
+- `shareholders-agreement`: when investors are parties; their consent may be needed for a departure.
+- `employment-documents`: ending the employment contract of a founder who is an employee.
 - `ip-and-open-source`: transfer of rights to code from a leaver.
 - `domain-and-email`: moving accounts and domains to the company.
 - `exit-or-shutdown`: when the outcome is selling or closing the company.

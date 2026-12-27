@@ -1,0 +1,564 @@
+{
+ "facts": {
+  "several_founders": "Is there more than one founder?",
+  "company": "Is the company registered?",
+  "board_paid": "Does a founder or board member get pay, a loan or any contract from the company?",
+  "prior_work": "Was any code, design, text or name made before the company existed, or by someone without a contract that transfers the rights?",
+  "contractors": "Do freelancers or an agency work for you?",
+  "employees": "Do you employ anyone?",
+  "team_equity": "Has anyone in the team been promised shares, options or a share of a sale?",
+  "confidential_talks": "Do you show code, data or trade secrets to someone outside?",
+  "brand": "Do you use a name or logo you want to keep?",
+  "product_live": "Can people use or buy the product?",
+  "personal_data": "Do you collect anything about people, even emails for a waitlist?",
+  "consumers": "Do private persons buy from you?",
+  "business_customers": "Do companies buy from you or run a pilot?",
+  "uses_ai": "Does the product use AI?",
+  "fundraising": "Are you raising money from investors?",
+  "terms_discussed": "Has an investor started to discuss terms?",
+  "investors": "Does anyone besides the founders hold shares?",
+  "founder_leaving": "Is a founder leaving, or has one left?"
+ },
+ "documents": [
+  {
+   "id": "founder-agreement",
+   "group": "founders",
+   "en": "Founders' agreement",
+   "pl": "Porozumienie wspólników (founders' agreement)",
+   "skill": "founders-agreement",
+   "files": [
+    "founders-heads-of-terms.html",
+    "founders-agreement.html"
+   ],
+   "all": [
+    "several_founders"
+   ],
+   "why": "Without it the split, the work and the exit are decided in a quarrel.",
+   "form": "Often more than ordinary writing, because it promises shares. See references/forms.md.",
+   "check": "lawyer",
+   "after": [],
+   "list": 1
+  },
+  {
+   "id": "founder-exit-clause",
+   "group": "founders",
+   "en": "Co-founder exit clause",
+   "pl": "Klauzula wyjścia wspólnika",
+   "skill": "founders-agreement",
+   "files": [
+    "founders-agreement.html"
+   ],
+   "all": [
+    "several_founders"
+   ],
+   "why": "A founder who leaves early and keeps the full stake can block every later round.",
+   "form": "Same form as the transfer of shares in the country of the company.",
+   "check": "lawyer",
+   "after": [
+    "founder-agreement"
+   ],
+   "list": 3
+  },
+  {
+   "id": "founder-exit",
+   "group": "founders",
+   "en": "Founder exit agreement",
+   "pl": "Porozumienie o odejściu wspólnika",
+   "skill": "cofounder-conflict",
+   "files": [
+    "founder-exit-agreement.html"
+   ],
+   "all": [
+    "founder_leaving"
+   ],
+   "why": "Settles shares, rights, money, access and messages while everybody still answers the phone.",
+   "form": "The part about shares needs the form of a share transfer.",
+   "check": "lawyer",
+   "after": [],
+   "list": 3
+  },
+  {
+   "id": "incorporation",
+   "group": "company",
+   "en": "Incorporation documents: articles, first resolutions, appointments, shareholder list",
+   "pl": "Dokumenty rejestracyjne: umowa spółki, pierwsze uchwały, powołanie zarządu, lista wspólników",
+   "skill": "company-formation",
+   "files": [
+    "articles-worksheet.html",
+    "shareholders-resolution.html",
+    "board-resolution.html",
+    "board-member-consent.html",
+    "share-register.html"
+   ],
+   "all": [
+    "company"
+   ],
+   "why": "The register, the bank and every investor start with these.",
+   "form": "Set by national law: notarial deed or the state's online template.",
+   "check": "lawyer",
+   "after": [],
+   "list": 2
+  },
+  {
+   "id": "beneficial-owners",
+   "group": "company",
+   "en": "Beneficial owner filing",
+   "pl": "Zgłoszenie beneficjentów rzeczywistych",
+   "skill": "corporate-compliance",
+   "files": [
+    "beneficial-owners.html"
+   ],
+   "all": [
+    "company"
+   ],
+   "why": "A short legal deadline after registration, with fines. The accountant often cannot file it for you.",
+   "form": "Electronic filing in the national register.",
+   "check": "accountant",
+   "after": [
+    "incorporation"
+   ],
+   "list": 15
+  },
+  {
+   "id": "board-contract",
+   "group": "company",
+   "en": "Contract between the company and a board member",
+   "pl": "Umowa spółki z członkiem zarządu",
+   "skill": "company-formation",
+   "files": [
+    "shareholders-resolution.html",
+    "founder-loan.html"
+   ],
+   "all": [
+    "company",
+    "board_paid"
+   ],
+   "why": "A contract signed by the wrong person for the company can be void.",
+   "form": "The law says who signs for the company. In Poland a supervisory board or an agent named by the shareholders (KSH Art. 210), or a notary for a sole owner.",
+   "check": "lawyer",
+   "after": [
+    "incorporation"
+   ],
+   "list": 2
+  },
+  {
+   "id": "compliance-file",
+   "group": "company",
+   "en": "Legal compliance file: obligations, dates, evidence",
+   "pl": "Dokumentacja zgodności: obowiązki, terminy, dowody",
+   "skill": "corporate-compliance",
+   "files": [
+    "compliance-file.html",
+    "annual-resolution.html",
+    "signing-authority.html",
+    "conflict-declaration.html",
+    "integrity-policy.html",
+    "whistleblowing-procedure.html",
+    "sanctions-check.html"
+   ],
+   "all": [
+    "company"
+   ],
+   "why": "Shows what applies to this company, and what does not.",
+   "form": "No form. Individual filings have their own.",
+   "check": "lawyer, accountant",
+   "after": [
+    "incorporation"
+   ],
+   "list": 15
+  },
+  {
+   "id": "cap-table",
+   "group": "money",
+   "en": "Cap table",
+   "pl": "Cap table (tabela udziałów)",
+   "skill": "cap-table-and-terms",
+   "files": [
+    "cap-table-template.md",
+    "cap-table.example.json",
+    "cap-table-statement.html"
+   ],
+   "all": [
+    "company"
+   ],
+   "why": "Every promise of shares has to be in one table that matches the register.",
+   "form": "A working table. The register or the share register decides, not the table.",
+   "check": "lawyer, accountant",
+   "after": [
+    "incorporation"
+   ],
+   "list": 5
+  },
+  {
+   "id": "nda",
+   "group": "ip",
+   "en": "NDA",
+   "pl": "NDA (umowa o poufności)",
+   "skill": "b2b-contracts",
+   "files": [
+    "nda.html"
+   ],
+   "all": [
+    "confidential_talks"
+   ],
+   "why": "Needed for code, data and trade secrets, not for a chat about the idea. Many investors do not sign one.",
+   "form": "Ordinary writing is usually enough. An electronic signature works.",
+   "check": "lawyer",
+   "after": [],
+   "list": 7
+  },
+  {
+   "id": "ip-assignment",
+   "group": "ip",
+   "en": "IP assignment",
+   "pl": "Umowa przeniesienia praw IP",
+   "skill": "ip-and-open-source",
+   "files": [
+    "ip-assignment.html"
+   ],
+   "all": [
+    "prior_work"
+   ],
+   "why": "Paying for code does not make the company its owner. The most common hole found in due diligence.",
+   "form": "Written form with a signature by hand or its legal equal. In Poland void without it.",
+   "check": "lawyer",
+   "after": [],
+   "list": 8
+  },
+  {
+   "id": "contractor-agreement",
+   "group": "people",
+   "en": "Contractor agreement with transfer of rights",
+   "pl": "Umowa B2B z przeniesieniem praw",
+   "skill": "first-hire",
+   "files": [
+    "contractor-agreement.html"
+   ],
+   "all": [
+    "contractors"
+   ],
+   "why": "Fixes the rights to the work and the risk of false self-employment.",
+   "form": "Written form, because rights are transferred.",
+   "check": "lawyer, accountant",
+   "after": [],
+   "list": 10
+  },
+  {
+   "id": "trademark",
+   "group": "ip",
+   "en": "Trademark: search, filing, transfer to the company",
+   "pl": "Znak towarowy: badanie, zgłoszenie, przeniesienie na spółkę",
+   "skill": "ip-and-open-source",
+   "files": [
+    "trademark-clearance.html",
+    "trademark-filing-brief.html",
+    "trademark-assignment.html",
+    "trademark-licence.html",
+    "ip-register.html"
+   ],
+   "all": [
+    "brand"
+   ],
+   "why": "The person who files owns the name, even when that is a founder and not the company.",
+   "form": "Online filing. An EU mark is transferred in writing signed by both sides, otherwise void (Regulation (EU) 2017/1001 Art. 20(3)).",
+   "check": "lawyer",
+   "after": [],
+   "list": 9
+  },
+  {
+   "id": "offer-letter",
+   "group": "people",
+   "en": "Offer letter",
+   "pl": "List ofertowy",
+   "skill": "employment-documents",
+   "files": [
+    "offer-letter.html"
+   ],
+   "all": [
+    "employees"
+   ],
+   "why": "An accepted offer can already be a contract.",
+   "form": "No form in most countries, which is why the wording counts.",
+   "check": "lawyer",
+   "after": [],
+   "list": 11
+  },
+  {
+   "id": "employment-contract",
+   "group": "people",
+   "en": "Employment contract and information on conditions",
+   "pl": "Umowa o pracę i informacja o warunkach zatrudnienia",
+   "skill": "employment-documents",
+   "files": [
+    "employment-contract.html",
+    "employee-privacy-notice.html",
+    "employment-conditions.pl.html",
+    "non-compete.pl.html"
+   ],
+   "all": [
+    "employees"
+   ],
+   "why": "Directive (EU) 2019/1152 gives each worker written terms within days of starting.",
+   "form": "Writing. Some clauses, such as a fixed term or a non-compete, fail without it in some countries.",
+   "check": "lawyer, accountant",
+   "after": [
+    "incorporation"
+   ],
+   "list": 10
+  },
+  {
+   "id": "hr-policy",
+   "group": "people",
+   "en": "HR policy",
+   "pl": "Polityka HR (zasady pracy)",
+   "skill": "employment-documents",
+   "files": [
+    "staff-handbook.html"
+   ],
+   "all": [
+    "employees"
+   ],
+   "why": "Some parts are required by law from the first employee or a set headcount. The rest can stay at a page.",
+   "form": "National law may require a set way of announcing it to staff.",
+   "check": "lawyer",
+   "after": [
+    "employment-contract"
+   ],
+   "list": 12
+  },
+  {
+   "id": "esop",
+   "group": "people",
+   "en": "ESOP: plan, resolution, grant agreements",
+   "pl": "ESOP: regulamin, uchwała, umowy przyznania",
+   "skill": "employee-options",
+   "files": [
+    "option-plan.html",
+    "virtual-option-plan.html",
+    "grant-agreement.html",
+    "shareholders-resolution.html",
+    "board-resolution.html",
+    "employee-explainer.html",
+    "exercise-notice.html"
+   ],
+   "all": [
+    "company",
+    "team_equity"
+   ],
+   "why": "A promise of 1% in a chat is a dispute waiting for a buyer.",
+   "form": "Real shares follow the form for shares. A virtual plan is a contract.",
+   "check": "lawyer, accountant",
+   "after": [
+    "cap-table"
+   ],
+   "list": 6
+  },
+  {
+   "id": "terms",
+   "group": "product",
+   "en": "Terms of service",
+   "pl": "Regulamin",
+   "skill": "terms-of-service",
+   "files": [
+    "example-terms-b2b-saas.md",
+    "example-terms-consumer-app.md",
+    "example-terms-ai-agent.md"
+   ],
+   "all": [
+    "product_live"
+   ],
+   "why": "Says what is sold, to whom and what happens when it fails.",
+   "form": "Available before the contract and storable by the customer.",
+   "check": "lawyer",
+   "after": [
+    "incorporation"
+   ],
+   "list": 13
+  },
+  {
+   "id": "privacy",
+   "group": "product",
+   "en": "Privacy policy",
+   "pl": "Polityka prywatności",
+   "skill": "privacy-policy",
+   "files": [
+    "privacy-policy-outline.md",
+    "example-privacy-policy-ai-saas.md"
+   ],
+   "all": [
+    "personal_data"
+   ],
+   "why": "GDPR Art. 13 asks for it at the moment data are collected, a waitlist included.",
+   "form": "No signature. Shown at the point of collection.",
+   "check": "lawyer",
+   "after": [],
+   "list": 14
+  },
+  {
+   "id": "dpa",
+   "group": "product",
+   "en": "Data processing agreements with suppliers and customers",
+   "pl": "Umowy powierzenia danych z dostawcami i klientami",
+   "skill": "data-processing-agreement",
+   "files": [
+    "dpa.html"
+   ],
+   "all": [
+    "personal_data"
+   ],
+   "why": "GDPR Art. 28 requires a contract with everyone who processes data for you.",
+   "form": "Writing, electronic form included (GDPR Art. 28(9)).",
+   "check": "lawyer",
+   "after": [],
+   "list": 15
+  },
+  {
+   "id": "withdrawal",
+   "group": "product",
+   "en": "Withdrawal, refunds and complaints",
+   "pl": "Odstąpienie, zwroty i reklamacje",
+   "skill": "returns-and-refunds",
+   "files": [
+    "model-withdrawal-form.md"
+   ],
+   "all": [
+    "product_live",
+    "consumers"
+   ],
+   "why": "Consumers have rights that the terms cannot remove.",
+   "form": "On a durable medium, such as an email.",
+   "check": "lawyer",
+   "after": [
+    "terms"
+   ],
+   "list": 13
+  },
+  {
+   "id": "customer-contract",
+   "group": "product",
+   "en": "Contract with business customers",
+   "pl": "Umowa z klientem biznesowym",
+   "skill": "b2b-contracts",
+   "files": [
+    "order-form.html",
+    "saas-agreement.html",
+    "pilot-agreement.html",
+    "sla.html"
+   ],
+   "all": [
+    "business_customers"
+   ],
+   "why": "The first large customer sends its own paper when you have none.",
+   "form": "Ordinary writing or an electronic signature.",
+   "check": "lawyer",
+   "after": [
+    "ip-assignment"
+   ],
+   "list": 13
+  },
+  {
+   "id": "ai-act",
+   "group": "product",
+   "en": "AI Act classification",
+   "pl": "Klasyfikacja według AI Act",
+   "skill": "ai-act-check",
+   "files": [
+    "classification-one-page.md"
+   ],
+   "all": [
+    "uses_ai"
+   ],
+   "why": "Shows which duties apply, often only a few.",
+   "form": "Internal record.",
+   "check": "lawyer",
+   "after": [],
+   "list": 15
+  },
+  {
+   "id": "pitch-deck",
+   "group": "money",
+   "en": "Pitch deck",
+   "pl": "Pitch deck",
+   "skill": "pitch-deck",
+   "files": [
+    "deck-outline-template.md",
+    "deck.example.md"
+   ],
+   "all": [
+    "fundraising"
+   ],
+   "why": "Investors decide on a meeting from it.",
+   "form": "No form. Every number in it can be held against you later.",
+   "check": "lawyer, accountant",
+   "after": [],
+   "list": 16
+  },
+  {
+   "id": "financial-model",
+   "group": "money",
+   "en": "Financial model",
+   "pl": "Model finansowy",
+   "skill": "financial-model",
+   "files": [
+    "financial-model-template.md",
+    "model.example.json"
+   ],
+   "all": [
+    "fundraising"
+   ],
+   "why": "Shows when the money ends and what the round buys.",
+   "form": "No form. A forecast stays marked as a forecast.",
+   "check": "accountant",
+   "after": [],
+   "list": 17
+  },
+  {
+   "id": "term-sheet",
+   "group": "money",
+   "en": "Term sheet",
+   "pl": "Term sheet",
+   "skill": "cap-table-and-terms",
+   "files": [
+    "term-sheet.html"
+   ],
+   "all": [
+    "fundraising",
+    "terms_discussed"
+   ],
+   "why": "Mostly not binding, yet nobody reopens it later. Get advice before you sign, not after.",
+   "form": "Ordinary writing. Confidentiality and exclusivity do bind.",
+   "check": "lawyer, accountant",
+   "after": [
+    "cap-table",
+    "ip-assignment"
+   ],
+   "list": 18
+  },
+  {
+   "id": "shareholders-agreement",
+   "group": "money",
+   "en": "Shareholders' agreement",
+   "pl": "Umowa wspólników (SHA)",
+   "skill": "shareholders-agreement",
+   "files": [
+    "shareholders-agreement.html",
+    "deed-of-adherence.html"
+   ],
+   "all": [
+    "company"
+   ],
+   "any": [
+    "investors",
+    "terms_discussed"
+   ],
+   "why": "Governs control, new shares, sale and leaving. Replaces the founders' agreement when an investor joins.",
+   "form": "A duty to transfer shares may need a notary for the whole agreement, as in Germany.",
+   "check": "lawyer, accountant",
+   "after": [
+    "cap-table",
+    "ip-assignment"
+   ],
+   "list": 4
+  }
+ ]
+}

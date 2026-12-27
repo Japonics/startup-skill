@@ -1,0 +1,81 @@
+<!doctype html>
+<html lang="pl">
+<head>
+<meta charset="utf-8">
+<meta name="review" content="lawyer">
+<title>Protokół i uchwały zarządu</title>
+</head>
+<body>
+<h1>Protokół i uchwały zarządu</h1>
+<p class="meta">{{company.name|firma spółki}}, {{company.register|numer KRS}} · {{date|data}} · {{place|miejsce, wideokonferencja albo „w trybie pisemnym”}}</p>
+<aside class="note"><strong>Forma.</strong> Zwykła forma pisemna. Uchwały zarządu są protokołowane, a protokół zawiera porządek obrad, imiona i nazwiska obecnych, liczbę głosów i zdania odrębne (art. 208¹ KSH). Podpisuje go co najmniej członek zarządu prowadzący posiedzenie. Zarząd jednoosobowy sporządza dokument jako decyzję.</aside>
+<section class="clause" id="opening">
+<h2>Otwarcie posiedzenia</h2>
+<p data-if="mode=meeting" data-label="posiedzenie czy tryb pisemny">Posiedzenie zarządu odbyło się po prawidłowym zawiadomieniu wszystkich członków zarządu o terminie i porządku obrad.</p>
+<p data-if="mode=written">Zarząd podjął uchwały w trybie pisemnym lub przy wykorzystaniu środków bezpośredniego porozumiewania się na odległość (art. 208 § 5² KSH). Każdy członek zarządu otrzymał treść uchwał.</p>
+<table>
+<thead><tr><th>Członek zarządu</th><th>Udział</th><th>Sprzeczność interesów</th></tr></thead>
+<tbody>
+<tr data-each="members"><td>{{.name|imię i nazwisko}}</td><td>{{.present|obecny, zdalnie, nieobecny}}</td><td>{{.interest|brak albo opis}}</td></tr>
+</tbody>
+</table>
+</section>
+
+<aside class="note">Członek zarządu ujawnia sprzeczność interesów własnych, małżonka, krewnych i powinowatych do drugiego stopnia oraz osób powiązanych osobiście, wstrzymuje się od udziału w rozstrzyganiu i może żądać zaznaczenia tego w protokole (art. 209 KSH).</aside>
+<section class="clause" id="bank" data-if="open_bank" data-label="otwarcie rachunku">
+<h2>Rachunek bankowy</h2>
+<p>Zarząd postanawia otworzyć rachunek bankowy. Bank: {{bank.name|nazwa}}. Dostęp do rachunku mają: {{bank.users|osoby i zakres uprawnień}}. Płatność powyżej {{bank.dual_limit|kwota}} zatwierdzają dwie osoby.</p>
+</section>
+
+<section class="clause" id="accounting" data-if="accounting" data-label="wybór biura rachunkowego">
+<h2>Księgowość</h2>
+<p>Księgi rachunkowe spółki prowadzi {{accountant.name|biuro rachunkowe}}. {{accountant.contact|członek zarządu}} przekazuje dokumenty do {{accountant.day|numer}} dnia każdego miesiąca i odpowiada na pytania biura.</p>
+<aside class="note">Powierzenie ksiąg biuru nie zwalnia kierownika jednostki z odpowiedzialności za rachunkowość (art. 4 ust. 5 ustawy o rachunkowości).</aside>
+</section>
+
+<section class="clause" id="duties" data-if="duties" data-label="zgłoszenia po rejestracji">
+<h2>Zgłoszenia i osoby odpowiedzialne</h2>
+<table>
+<thead><tr><th>Obowiązek</th><th>Kto</th><th>Termin</th><th>Dowód</th></tr></thead>
+<tbody>
+<tr data-each="tasks"><td>{{.duty|np. zgłoszenie do CRBR}}</td><td>{{.who|imię i nazwisko}}</td><td>{{.by|data}}</td><td>{{.evidence|numer potwierdzenia lub plik}}</td></tr>
+</tbody>
+</table>
+</section>
+
+<aside class="note">Najkrótsze terminy: CRBR 14 dni od wpisu, bez sobót i dni ustawowo wolnych od pracy (art. 60 ust. 1 i 2 ustawy AML), NIP-8 w terminie 21 dni. Zgłoszenia do CRBR nie podpisuje księgowy, tylko osoba uprawniona do reprezentacji (art. 61 ustawy AML).</aside>
+<section class="clause" id="contracts" data-if="contracts" data-label="zatwierdzenie umów">
+<h2>Zatwierdzone umowy</h2>
+<table>
+<thead><tr><th>Umowa</th><th>Druga strona</th><th>Wartość</th><th>Kto podpisuje</th></tr></thead>
+<tbody>
+<tr data-each="contracts_list"><td>{{.contract|przedmiot}}</td><td>{{.party|nazwa}}</td><td>{{.value|kwota lub przedział}}</td><td>{{.signs|imię i nazwisko}}</td></tr>
+</tbody>
+</table>
+</section>
+
+<aside class="note">Umowy z członkiem zarządu nie wpisuje się do tej tabeli. Wymaga pełnomocnika powołanego przez wspólników (art. 210 KSH), a pożyczka także zgody z art. 15 KSH. Zobowiązanie ponad dwukrotność kapitału zakładowego wymaga uchwały wspólników, chyba że umowa spółki stanowi inaczej (art. 230 KSH).</aside>
+<section class="clause" id="register" data-if="register" data-label="założenie księgi udziałów">
+<h2>Księga udziałów</h2>
+<p>Zarząd zakłada księgę udziałów według stanu na {{register_date|data}} w postaci {{register_form|np. dokument według szablonu share-register}}. Prowadzi ją {{register_owner|imię i nazwisko}}.</p>
+<aside class="note">Obowiązek zarządu: art. 188 KSH. W PSA rejestr akcjonariuszy prowadzi podmiot wybrany uchwałą akcjonariuszy (art. 300³¹ KSH), a zarząd zawiera z nim umowę.</aside>
+</section>
+
+<section class="clause" id="other" data-if="other" data-label="inne sprawy">
+<h2>Inne uchwały</h2>
+<p>{{other_text|treść uchwały}}.</p>
+</section>
+
+<section class="clause" id="votes">
+<h2>Głosowanie</h2>
+<p>{{votes_text|np. wszystkie uchwały podjęto 2 głosami za, bez głosów przeciw}}.</p>
+<p data-if="dissent" data-label="zdanie odrębne">{{dissent_text|kto, wobec której uchwały i z jakim uzasadnieniem}}.</p>
+</section>
+
+<table class="signatures">
+<tbody>
+<tr data-each="members"><td>{{.name}}</td><td><span class="blank"></span></td></tr>
+</tbody>
+</table>
+</body>
+</html>

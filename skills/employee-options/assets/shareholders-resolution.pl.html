@@ -1,0 +1,89 @@
+<!doctype html>
+<html lang="pl">
+<head>
+<meta charset="utf-8">
+<meta name="review" content="both">
+<title>Uchwała w sprawie programu motywacyjnego</title>
+</head>
+<body>
+<h1>Uchwała nr {{resolution_number|numer}} w sprawie programu motywacyjnego</h1>
+<p class="meta">{{company.name|pełna firma z rejestru}}, {{company.register|rejestr i numer}}, {{company.address|adres siedziby}}. {{resolution_place|miejscowość}}, {{resolution_date|data, bez "r."}} r.</p>
+<aside class="note">Dwa warianty. Spółka z o.o. z programem wirtualnym (capital_step=none): zwykła uchwała wspólników, na zgromadzeniu albo pisemnie, jeżeli wszyscy zgodzą się na to postanowienie albo na głosowanie pisemne (KSH art. 227 § 2), wpisana do księgi protokołów (art. 248). PSA z opcjami (capital_step=conditional): uchwała walnego zgromadzenia o warunkowej emisji zmienia umowę spółki, więc protokołuje ją notariusz (art. 300[100] § 2), a pozbawienie prawa poboru wymaga czterech piątych głosów (art. 300[106] § 2 w związku z art. 300[115] § 2). Sprawdź też umowę spółki i umowę inwestycyjną: inwestor często ma tu prawo sprzeciwu. Notariusz pisze własny tekst, ten daje mu treść.</aside>
+
+<section class="clause" id="meeting">
+<h2>Tryb podjęcia uchwały</h2>
+<p data-if="procedure=meeting" data-label="tryb: meeting (zgromadzenie) albo written (pisemnie)">Zgromadzenie zwołano zawiadomieniem z dnia {{notice_date|data, bez "r."}} r. w sposób wymagany przez ustawę i umowę spółki. Reprezentowane jest {{represented|na przykład 100%}} głosów. Przewodniczy {{chair|imię i nazwisko}}.</p>
+<p data-if="procedure=written">Uchwałę podjęto bez odbycia zgromadzenia, w trybie, na który pozwalają ustawa i umowa spółki. Wszyscy uprawnieni otrzymali jej treść i załączniki.</p>
+<p>Przed głosowaniem uprawnieni otrzymali: regulamin programu, tabelę udziału w spółce przed utworzeniem puli i po nim oraz informację o podatkach i kosztach.</p>
+</section>
+
+<section class="clause" id="adoption">
+<h2>Przyjęcie programu</h2>
+<p>Przyjmuje się program motywacyjny <strong>{{plan_name|nazwa programu}}</strong> w brzmieniu regulaminu, wersja {{plan_version|wersja}}, który jest załącznikiem do uchwały. Program jest systemem wynagradzania. Ma zatrzymać w spółce osoby, które dla niej pracują, i dać im udział we wzroście jej wartości.</p>
+<p data-if="instrument=option" data-label="program daje option (opcje na akcje) albo virtual (prawo do wypłaty)">Program przyznaje opcje, czyli prawa do objęcia albo nabycia akcji: {{share_name|rodzaj albo seria akcji}}. Walne zgromadzenie wyraża zgodę na zawieranie z uczestnikami umów, które przyznają te prawa, według wzoru załączonego do regulaminu (KSH art. 300<sup>114</sup> § 3).</p>
+<p data-if="instrument=virtual">Program przyznaje jednostki wirtualne, czyli prawa do wypłaty przy sprzedaży spółki, a nie do udziałów ani akcji. Głosujący wiedzą, że wypłata zmniejszy to, co sami otrzymają. Wyraża się zgodę na zaciągnięcie wynikających z programu zobowiązań także wtedy, gdy ich wartość przekroczy próg z art. 230 KSH.</p>
+</section>
+
+<section class="clause" id="pool">
+<h2>Pula</h2>
+<p>Pula obejmuje następującą liczbę jednostek albo opcji: {{pool_units|liczba}}. Jest to {{pool_percent|na przykład 10%}} z {{fully_diluted|liczba}} w pełnym rozwodnieniu, łącznie z pulą.</p>
+<table>
+<thead><tr><th>Posiadacz</th><th>Liczba</th><th>Przed utworzeniem puli</th><th>Po utworzeniu puli, w pełnym rozwodnieniu</th></tr></thead>
+<tbody>
+<tr data-each="holders"><td>{{.name|posiadacz}}</td><td>{{.units|liczba}}</td><td>{{.before|procent przed}}</td><td>{{.after|procent po}}</td></tr>
+</tbody>
+</table>
+</section>
+
+<section class="clause" id="capital">
+<h2>Skąd pochodzą akcje</h2>
+<p data-if="capital_step=none" data-label="krok korporacyjny: none, authority albo conditional">Uchwała nie tworzy nowych udziałów ani akcji. Źródło: {{existing_source|wskazany akcjonariusz albo "nie dotyczy, program wirtualny"}}.</p>
+<p data-if="capital_step=authority">Zmienia się umowę spółki w ten sposób, że upoważnia się {{authorised_body|na przykład zarząd}} do emisji nie więcej niż {{pool_units}} akcji ({{share_name}}) do dnia {{authority_until|data w granicach ustawy, bez "r."}} r., wyłącznie w celu wykonania programu.</p>
+<p data-if="capital_step=conditional">Uchwala się warunkową emisję nie więcej niż {{pool_units}} akcji ({{share_name}}) na następujących warunkach:</p>
+<table data-if="capital_step=conditional">
+<tbody>
+<tr><td>Cel emisji</td><td>Wydanie akcji osobom, które uzyskały prawo do ich objęcia na podstawie umowy zawartej ze spółką w ramach programu</td></tr>
+<tr><td>Cena emisyjna jednej akcji</td><td>{{issue_price|kwota albo sposób ustalenia}}</td></tr>
+<tr><td>Uprawnieni</td><td>{{circle|na przykład pracownicy i członkowie organów spółki, wskazani zgodnie z regulaminem}}</td></tr>
+<tr><td>Termin wykonania prawa do objęcia</td><td>do dnia {{authority_until}} r.</td></tr>
+<tr><td>Łączna cena emisyjna, jeżeli zostaną objęte wszystkie akcje</td><td>{{conditional_amount|kwota, z walutą}}</td></tr>
+</tbody>
+</table>
+<p data-if="preemption_excluded" data-label="wyłączenie prawa poboru na potrzeby programu">W interesie spółki pozbawia się dotychczasowych akcjonariuszy prawa poboru tych akcji w całości, bo inaczej program nie mógłby działać, a spółka zyskuje na zatrzymaniu zespołu.</p>
+<p data-if="capital_step=conditional">Zarząd zgłasza warunkową emisję do rejestru. Prawa do objęcia akcji można przyznać dopiero po wpisie. Zmienia się umowę spółki w brzmieniu określonym w protokole notarialnym.</p>
+<aside class="note">Wariant authority: PSA może upoważnić zarząd do emisji, najwyżej na pięć lat i w granicach jednej czwartej wyemitowanych akcji (KSH art. 300[110]). Jeżeli jednak akcje mają trafić do osób z prawem wynikającym z umowy, ustawa wymaga trybu warunkowego (art. 300[114] § 5), więc dla opcji wybieraj conditional.</aside>
+</section>
+
+<section class="clause" id="powers">
+<h2>Uprawnienia do prowadzenia programu</h2>
+<p>Program prowadzi {{administrator|organ, na przykład zarząd}}: wybiera uczestników, ustala liczbę i cenę w granicach regulaminu, zawiera umowy przyznania i prowadzi ewidencję. Raz w roku składa sprawozdanie o przyznaniach, odejściach i tym, co zostało w puli.</p>
+<p data-if="low_price_allowed" data-label="cena może być niższa niż wartość rynkowa">Cena w umowie przyznania może być niższa niż wartość rynkowa, ale nie niższa niż {{lowest_price|kwota, z walutą}}, jeżeli doradca podatkowy opisał na piśmie skutki.</p>
+<p data-if="!low_price_allowed">Cena w umowie przyznania nie może być niższa niż wartość rynkowa.</p>
+<p>Przyznanie praw członkom organu zarządzającego wymaga odrębnej uchwały.</p>
+</section>
+
+<section class="clause" id="board-grants" data-if="management_grants" data-label="uchwała przyznaje też prawa członkom zarządu">
+<h2>Przyznanie praw członkom organu zarządzającego</h2>
+<table>
+<thead><tr><th>Osoba</th><th>Liczba</th><th>Cena</th><th>Początek nabywania praw</th></tr></thead>
+<tbody>
+<tr data-each="management_grant_rows"><td>{{.person|imię, nazwisko i funkcja}}</td><td>{{.units|liczba}}</td><td>{{.price|cena, z walutą}}</td><td>{{.start|data}}</td></tr>
+</tbody>
+</table>
+<p>Do zawarcia tych umów powołuje się pełnomocnika spółki: {{special_signatory|imię i nazwisko pełnomocnika}}.</p>
+<aside class="note">Pełnomocnik musi pochodzić z uchwały: KSH art. 210 § 1 w spółce z o.o., art. 300[67] § 1 i art. 300[79] § 1 w PSA. Jeżeli jedyny wspólnik jest zarazem jedynym członkiem zarządu, czynność wymaga aktu notarialnego (art. 210 § 2). Art. 244 nie wymienia głosowania nad własnymi opcjami, ale sprawdź umowę spółki i zapytaj prawnika.</aside>
+</section>
+
+<section class="clause" id="vote">
+<h2>Wynik głosowania</h2>
+<p>Głosy za: {{votes_for|liczba}}. Głosy przeciw: {{votes_against|liczba}}. Głosy wstrzymujące się: {{votes_abstain|liczba}}. Wymagana większość: {{majority|na przykład cztery piąte głosów}}, została osiągnięta. Uchwała wchodzi w życie: {{effective|z chwilą podjęcia albo z chwilą wpisu do rejestru}}.</p>
+</section>
+
+<table class="signatures">
+<tr><th>Wspólnik albo akcjonariusz</th><th>Wspólnik albo akcjonariusz</th></tr>
+<tr><td>{{signatory_a|imię, nazwisko i liczba udziałów albo akcji}}</td><td>{{signatory_b|imię, nazwisko i liczba udziałów albo akcji}}</td></tr>
+<tr><td>Data: <span class="blank"></span></td><td>Data: <span class="blank"></span></td></tr>
+<tr><td>Podpis: <span class="blank"></span></td><td>Podpis: <span class="blank"></span></td></tr>
+</table>
+</body>
+</html>

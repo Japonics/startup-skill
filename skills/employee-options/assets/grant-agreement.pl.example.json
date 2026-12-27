@@ -1,0 +1,50 @@
+{
+  "_note": "PRZYKŁAD ZMYŚLONY. Spółka, osoby i liczby nie istnieją.",
+  "plan_name": "Program Opcji 2027",
+  "plan_version": "1.0 z 15 stycznia 2027",
+  "grant_date": "1 marca 2027",
+  "company": {
+    "name": "Notatnik P.S.A.",
+    "register": "KRS 0000000000 (numer zmyślony)",
+    "address": "ul. Przykładowa 1, 00-000 Warszawa",
+    "email": "opcje@notatnik.example",
+    "signatory": "Anna Przykładowa, prezes zarządu"
+  },
+  "participant": {
+    "name": "Jan Wzorcowy",
+    "address": "ul. Zmyślona 2, 00-000 Kraków",
+    "email": "jan@prywatny.example"
+  },
+  "grant_id": "G-001",
+  "instrument": "option",
+  "special_terms": false,
+  "special_terms_text": "",
+  "pay_reduced": false,
+  "earlier_promise": false,
+  "earlier_promise_text": "",
+  "tax_moment": "",
+  "share_name": "akcje zwykłe serii C",
+  "units": "12 000",
+  "percent": "1,00%",
+  "fully_diluted": "1 200 000",
+  "strike": "6,00 zł",
+  "strike_total": "72 000 zł",
+  "share_value": "6,00 zł",
+  "valuation_date": "15 lutego 2027",
+  "vesting_start": "1 września 2026",
+  "cliff_date": "1 września 2027",
+  "cliff_units": "3000",
+  "vesting_end": "1 września 2030",
+  "vesting_step": "miesiąc",
+  "end_date": "1 marca 2037",
+  "approved_by": "Zarząd",
+  "board_date": "22 lutego 2027",
+  "documents_received_on": "19 lutego 2027",
+  "preferences_total": "4 000 000 zł",
+  "scheme": "pl_incentive",
+  "scheme_fact": "umowa o pracę",
+  "_status": {
+    "reviewed_by": null,
+    "reviewed_on": null
+  }
+}

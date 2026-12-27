@@ -1,0 +1,106 @@
+<!doctype html>
+<html lang="pl">
+<head>
+<meta charset="utf-8">
+<meta name="review" content="lawyer">
+<title>Arkusz do umowy spółki: ustalenia przed notariuszem albo S24</title>
+</head>
+<body>
+<h1>Arkusz do umowy spółki: ustalenia przed notariuszem albo S24</h1>
+<p class="meta">{{company.name|planowana firma spółki}} · {{company.form|sp. z o.o. albo prosta spółka akcyjna}} · {{company.country|kraj rejestru}} · sporządzono {{date|data}}</p>
+<p class="plain">To nie jest umowa spółki i podpisanie arkusza nie tworzy spółki. Arkusz zbiera decyzje, o które zapyta notariusz, prawnik albo formularz w systemie S24.</p>
+<aside class="note"><strong>Forma właściwej umowy.</strong> Sp. z o.o.: akt notarialny (art. 157 § 2 KSH) albo wzorzec w systemie S24 podpisany podpisem kwalifikowanym, zaufanym lub osobistym (art. 157¹ KSH). Prosta spółka akcyjna: akt notarialny (art. 300⁶ KSH) albo wzorzec (art. 300⁷ KSH). Arkusz odnosi się głównie do sp. z o.o.; różnice dla PSA podają uwagi.</aside>
+<section class="clause" id="route">
+<h2>Sposób zawiązania spółki</h2>
+<p data-if="route=template" data-label="wzorzec S24 czy notariusz">Wspólnicy zawierają umowę według wzorca w systemie S24. Przyjmują, że postanowień wzorca nie można zmienić poza wariantami, które przewiduje, a pozostałe ustalenia zapisują w umowie założycielskiej (founders' agreement). Kapitał pokrywają wyłącznie pieniędzmi (art. 158 § 1¹ KSH).</p>
+<p data-if="route=notary">Wspólnicy zawierają umowę w formie aktu notarialnego, ponieważ potrzebują: {{notary_reason|czego nie da wzorzec, np. przymusowego umorzenia udziałów odchodzącego wspólnika}}.</p>
+<aside class="note">S24 wystarcza przy wkładach pieniężnych i prostych udziałach. Akt notarialny jest potrzebny m.in. przy aporcie, udziałach uprzywilejowanych i przymusowym umorzeniu z własnymi przesłankami. Przy S24 trzeba pamiętać o PCC-3 w terminie 14 dni; przy akcie podatek pobiera notariusz (art. 10 ustawy o PCC).</aside>
+</section>
+
+<section class="clause" id="basics">
+<h2>Firma, siedziba, przedmiot działalności</h2>
+<table>
+<thead><tr><th>Pytanie</th><th>Ustalenie</th><th>Sprawdzenie</th></tr></thead>
+<tbody>
+<tr><td>Firma i skrót</td><td>{{company.name}}, {{company.short|dopuszczalny skrót firmy}}</td><td>{{name_check|wyszukiwarka KRS, znaki towarowe, domena: data i wynik}}</td></tr>
+<tr><td>Siedziba i adres</td><td>{{company.seat|miejscowość}}, {{company.address|pełny adres}}</td><td>{{address_right|tytuł prawny do lokalu}}</td></tr>
+<tr><td>Przedmiot działalności</td><td>{{activity|przeważająca działalność i kody PKD 2025}}</td><td>{{licence_check|koncesja, zezwolenie, wpis do rejestru: tak lub nie, kto sprawdził}}</td></tr>
+<tr><td>Rok obrotowy</td><td>{{financial_year|np. kalendarzowy; pierwszy kończy się dnia}}</td><td></td></tr>
+<tr><td>Czas trwania</td><td>{{duration|nieoznaczony albo do dnia}}</td><td></td></tr>
+</tbody>
+</table>
+</section>
+
+<aside class="note">Siedziba to miejscowość, nie adres. Dzięki temu przeprowadzka w obrębie miasta nie wymaga zmiany umowy. Kody podaje się według PKD 2025. Pierwszy rok obrotowy spółki założonej w drugiej połowie roku można połączyć z następnym (art. 3 ust. 1 pkt 9 ustawy o rachunkowości): decyzję podejmuje się z księgowym przed podpisaniem umowy.</aside>
+<section class="clause" id="capital">
+<h2>Kapitał zakładowy i wkłady</h2>
+<p>Kapitał zakładowy wynosi {{capital.total|kwota}} i dzieli się na {{capital.shares|liczba}} udziałów o wartości nominalnej {{capital.nominal|kwota}} każdy.</p>
+<table>
+<thead><tr><th>Wspólnik</th><th>Liczba udziałów</th><th>Wkład</th><th>Termin wniesienia</th></tr></thead>
+<tbody>
+<tr data-each="founders"><td>{{.name|imię i nazwisko}}</td><td>{{.shares|liczba}}</td><td>{{.contribution|kwota albo przedmiot aportu}}</td><td>{{.paid_by|data albo „przed zgłoszeniem”}}</td></tr>
+</tbody>
+</table>
+<p data-if="in_kind" data-label="wkład niepieniężny">Wkład niepieniężny: {{in_kind_details|przedmiot, obecny właściciel, sposób wyceny, liczba obejmowanych udziałów}}.</p>
+<p data-if="work_shares" data-label="akcje za pracę, tylko w PSA">{{work_founder|imię i nazwisko}} obejmuje akcje za pracę lub usługi: {{work_details|rodzaj i czas świadczenia, wartość, skutek przerwania pracy}}.</p>
+<aside class="note">W sp. z o.o. kapitał wynosi co najmniej 5000 zł, a udział co najmniej 50 zł (art. 154 KSH). Praca, usługi i prawa niezbywalne nie mogą być wkładem (art. 14 § 1 KSH). W PSA praca i usługi mogą być wkładem na akcje, lecz nie na kapitał akcyjny; w umowie podaje się ich rodzaj i czas (art. 300⁵ § 1 pkt 5 KSH). Aport trzeba opisać w umowie spółki co do przedmiotu, wspólnika i liczby udziałów (art. 158 § 1 KSH).</aside>
+</section>
+
+<section class="clause" id="board">
+<h2>Zarząd i reprezentacja</h2>
+<table>
+<thead><tr><th>Członek zarządu</th><th>Funkcja</th><th>Adres do doręczeń</th></tr></thead>
+<tbody>
+<tr data-each="board"><td>{{.name|imię i nazwisko}}</td><td>{{.role|funkcja}}</td><td>{{.address|adres do doręczeń albo do doręczeń elektronicznych}}</td></tr>
+</tbody>
+</table>
+<p data-if="representation=single" data-label="sposób reprezentacji">Każdy członek zarządu reprezentuje spółkę samodzielnie.</p>
+<p data-if="representation=joint">Do składania oświadczeń w imieniu spółki wymagane jest współdziałanie dwóch członków zarządu albo jednego członka zarządu łącznie z prokurentem.</p>
+<p data-if="representation=mixed">Każdy członek zarządu działa samodzielnie do kwoty {{single_limit|kwota}}, a powyżej niej działa dwóch członków zarządu łącznie. Wspólnicy wiedzą, że skuteczność takiego ograniczenia wobec osób trzecich trzeba potwierdzić z prawnikiem.</p>
+<p data-if="term=indefinite" data-label="kadencja zarządu">Zarząd powołuje się na czas nieoznaczony; art. 202 § 1 i 2 KSH nie stosuje się.</p>
+<p data-if="term=fixed">Zarząd powołuje się na kadencję {{term_years|liczba}} lat obrotowych.</p>
+<p data-if="supervisory" data-label="rada nadzorcza">Ustanawia się radę nadzorczą w składzie {{supervisory_members|liczba lub nazwiska}}, ponieważ {{supervisory_reason|powód}}.</p>
+<aside class="note">Bez postanowienia w umowie obowiązuje reprezentacja łączna przy zarządzie wieloosobowym (art. 205 § 1 KSH), a mandat wygasa z dniem zatwierdzenia sprawozdania za pierwszy pełny rok obrotowy (art. 202 § 1 KSH). Drugi skutek zaskakuje wiele spółek: zarząd działa bez mandatu. Prawa członka zarządu do reprezentacji nie można ograniczyć wobec osób trzecich (art. 204 § 2 KSH), więc limit kwotowy potraktuj jako regułę wewnętrzną. Przy adresie członka zarządu poza UE potrzebny jest pełnomocnik do doręczeń w Polsce (art. 19a ust. 5a ustawy o KRS).</aside>
+</section>
+
+<section class="clause" id="shares">
+<h2>Zbycie udziałów i odejście wspólnika</h2>
+<p data-if="transfer=free" data-label="ograniczenie zbycia udziałów">Zbycie udziałów nie jest ograniczone.</p>
+<p data-if="transfer=consent">Zbycie i zastawienie udziałów wymaga zgody: {{consent_by|zarządu działającego w imieniu spółki albo zgromadzenia wspólników}}, udzielonej w terminie {{consent_days|liczba}} dni. Brak odpowiedzi w tym terminie oznacza {{consent_silence|zgodę albo odmowę}}.</p>
+<p data-if="transfer=preemption">Pozostałym wspólnikom przysługuje pierwszeństwo nabycia udziałów proporcjonalnie do posiadanych udziałów, w terminie {{consent_days|liczba}} dni, za cenę zaproponowaną przez nabywcę.</p>
+<p data-if="redemption" data-label="przymusowe umorzenie udziałów">Umowa spółki dopuszcza umorzenie przymusowe, gdy: {{redemption_cases|konkretne przesłanki, np. zakończenie współpracy przed upływem vestingu}}. Wynagrodzenie: {{redemption_price|wzór}}, nie mniej niż minimum ustawowe.</p>
+<aside class="note">Zbycie udziału wymaga podpisów notarialnie poświadczonych (art. 180 KSH). Przymusowe umorzenie wymaga podstawy w umowie, a wynagrodzenie nie może być niższe od wartości aktywów netto na udział z ostatniego sprawozdania, pomniejszonej o kwotę przeznaczoną do podziału (art. 199 § 1 i 2 KSH). W PSA zbycie akcji wymaga formy dokumentowej i wpisu do rejestru akcjonariuszy (art. 300³⁶ § 4 i art. 300³⁷ KSH).</aside>
+</section>
+
+<section class="clause" id="decisions">
+<h2>Uchwały wspólników</h2>
+<p>Uchwały zapadają {{ordinary_majority|np. bezwzględną większością głosów}}.</p>
+<p>Większości {{special_majority|np. trzech czwartych głosów}} wymagają: {{special_matters|wykaz, np. zmiana umowy, podwyższenie kapitału, zbycie przedsiębiorstwa}}.</p>
+<p data-if="remote" data-label="udział zdalny i głosowanie pisemne">W zgromadzeniu można uczestniczyć przy wykorzystaniu środków komunikacji elektronicznej, według regulaminu określającego zasady udziału.</p>
+<p data-if="extra_contributions" data-label="dopłaty">Wspólnicy mogą być zobowiązani do dopłat do wysokości {{extra_limit|liczbowo oznaczona wielokrotność wartości udziału}}, równomiernie w stosunku do udziałów.</p>
+<p>Sposób wyjścia z impasu przy równej liczbie głosów: {{deadlock|np. mediacja, a potem oferta odkupu}}.</p>
+<aside class="note">Ustawowe minimum dla zmiany umowy to dwie trzecie głosów, a dla istotnej zmiany przedmiotu działalności trzy czwarte (art. 246 KSH). Dopłaty wymagają kwoty oznaczonej liczbowo (art. 177 KSH). Przy podziale 50/50 każda większość jest prawem weta. Sposób wyjścia z impasu najlepiej zapisać w umowie założycielskiej.</aside>
+</section>
+
+<section class="clause" id="open">
+<h2>Sprawy otwarte</h2>
+<table>
+<thead><tr><th>Pytanie</th><th>Kto odpowiada</th><th>Do kiedy</th></tr></thead>
+<tbody>
+<tr data-each="questions"><td>{{.question|pytanie}}</td><td>{{.who|notariusz, prawnik, księgowy, wspólnik}}</td><td>{{.by|data}}</td></tr>
+</tbody>
+</table>
+</section>
+
+<section class="clause" id="signoff">
+<h2>Potwierdzenie wspólników</h2>
+<p>Wspólnicy potwierdzają, że arkusz oddaje ustalenia z dnia {{date}}. Arkusz nie zobowiązuje do zawiązania spółki.</p>
+</section>
+
+<table class="signatures">
+<tbody>
+<tr data-each="founders"><td>{{.name}}</td><td><span class="blank"></span></td></tr>
+</tbody>
+</table>
+</body>
+</html>

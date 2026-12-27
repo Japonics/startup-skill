@@ -1,0 +1,222 @@
+<!doctype html>
+<html lang="pl">
+<head>
+<meta charset="utf-8">
+<meta name="review" content="both">
+<title>Porozumienie o odejściu założyciela</title>
+</head>
+<body>
+<h1>Porozumienie o odejściu założyciela</h1>
+<p class="meta">Data zawarcia: {{date|data ostatniego podpisu}}. Spółka: {{firm.name|firma i forma prawna}} z siedzibą w: {{firm.seat|miejscowość}}.</p>
+
+<aside class="note"><strong>To projekt dla prawnika. W tej postaci nikt go nie podpisuje.</strong> Dokument jest dla założyciela, który rzeczywiście odchodzi, już po rozmowach. Najpierw wypełnijcie separation-heads.html: tam jest zapisane, co uzgodniono, a co jest otwarte. W tym porozumieniu strony ostatecznie rezygnują z roszczeń, dlatego odchodzący potrzebuje własnego prawnika. Prawnik spółki działa dla spółki. Doradca podatkowy sprawdza cenę dla obu stron, zanim ktokolwiek podpisze.</aside>
+<aside class="note"><strong>Forma.</strong> <span data-if="legal_form=spzoo" data-label="forma prawna spółki: spzoo albo psa">Zbycie udziałów w sp. z o.o. wymaga formy pisemnej z podpisami poświadczonymi przez notariusza (art. 180 § 1 KSH). Wobec spółki przejście udziału jest skuteczne dopiero po zawiadomieniu jej i przedstawieniu dowodu (art. 187 § 1 KSH).</span><span data-if="legal_form=psa">Zbycie akcji prostej spółki akcyjnej wymaga co najmniej formy dokumentowej (art. 300[36] § 4 KSH), a akcje przechodzą dopiero z chwilą wpisu do rejestru akcjonariuszy (art. 300[37] § 1 KSH).</span> Przeniesienie praw autorskich i zakaz konkurencji pracownika wymagają formy pisemnej. Prawnik wskazuje jedną formę dla całości.</aside>
+
+<table>
+<thead><tr><th>Strona</th><th>Imię i nazwisko albo firma</th><th>PESEL albo data urodzenia, KRS</th><th>Adres i e-mail</th></tr></thead>
+<tbody>
+<tr><td><strong>Odchodzący</strong></td><td>{{leaver|imię i nazwisko}}</td><td>{{leaver_id|PESEL albo data urodzenia}}</td><td>{{leaver_address|adres i prywatny e-mail}}</td></tr>
+<tr data-each="buyers"><td><strong>Pozostający Założyciel</strong></td><td>{{.name|imię i nazwisko}}</td><td>{{.id|PESEL albo data urodzenia}}</td><td>{{.address|adres i e-mail}}</td></tr>
+<tr><td><strong>Spółka</strong></td><td>{{firm.name|firma i forma prawna}}, którą reprezentuje {{firm.signatory|imię, nazwisko i podstawa umocowania; nigdy Odchodzący}}</td><td>{{firm.register|KRS, NIP}}</td><td>{{firm.address|adres i e-mail}}</td></tr>
+</tbody>
+</table>
+<p><strong>Udziały</strong> oznaczają udziały w spółce z o.o. albo akcje prostej spółki akcyjnej, a wspólnik oznacza także akcjonariusza.</p>
+<aside class="note">Podpisują wszyscy pozostali wspólnicy, także ten, kto nic nie kupuje. Jeżeli Odchodzący jest w zarządzie, sp. z o.o. reprezentuje rada nadzorcza albo pełnomocnik powołany uchwałą wspólników (art. 210 § 1 KSH), a w prostej spółce akcyjnej obowiązuje podobna zasada (art. 300[67] KSH). Podpis drugiego członka zarządu nie wystarcza. Najprościej, gdy rezygnacja z zarządu działa wcześniej, ale i to niech potwierdzi prawnik.</aside>
+
+<section class="clause" id="background">
+<h2>Co reguluje porozumienie</h2>
+<p>{{leaver|imię i nazwisko}} kończy pracę przy przedsięwzięciu Spółki dnia {{leaving_date|data}} (<strong>Dzień Odejścia</strong>). To porozumienie reguluje wszystko, co z tego wynika między stronami. Jest ugodą: każda ze stron w czymś ustąpiła, żeby usunąć niepewność i uniknąć sporu.</p>
+<p data-if="has_agreement" data-label="istnieje umowa założycieli albo wspólników">Strony wiąże umowa: {{agreement|tytuł i data umowy założycieli albo wspólników}} (<strong>Umowa Założycieli</strong>). Odejście traktują jako: {{shares.leaver_kind|dobre, neutralne albo złe odejście i punkt umowy}}. W razie różnicy stosuje się to porozumienie. Wobec Odchodzącego Umowa Założycieli obowiązuje dalej tylko w tym zakresie: {{agreement_stays|postanowienia, które zostają, na przykład ograniczenia zbywania zatrzymanych Udziałów; albo: żadnym}}.</p>
+<p data-if="!has_agreement">Żadna pisemna umowa nie określa, co dzieje się z Udziałami Odchodzącego. Strony swobodnie wynegocjowały poniższe warunki.</p>
+<aside class="note">Bez pisemnej zasady udziały należą do odchodzącego i nie musi on ich sprzedać. Nie piszcie tak, jakby musiał. Jeżeli zasada istnieje, sprawdźcie ostatni dzień na skorzystanie z niej, zanim zaczniecie rozmowy: same negocjacje tego terminu nie wydłużają, o ile obie strony nie uzgodnią tego na piśmie.</aside>
+</section>
+
+<section class="clause" id="roles">
+<h2>Role, które się kończą</h2>
+<table>
+<thead><tr><th>Rola</th><th>Koniec</th><th>W jaki sposób</th></tr></thead>
+<tbody>
+<tr data-each="roles"><td>{{.role|codzienna praca, zarząd, wspólnik, pracownik}}</td><td>{{.ends|data albo: zostaje}}</td><td>{{.how|pisemna rezygnacja, uchwała, sprzedaż, koniec umowy}}</td></tr>
+</tbody>
+</table>
+<p data-if="on_board" data-label="odchodzący jest w zarządzie">Razem z porozumieniem Odchodzący podpisuje rezygnację z załącznika nr <a data-ref="resignation"></a>. Spółka zgłasza zmianę do rejestru przedsiębiorców w terminie ustawowym, najpóźniej dnia {{filing_date|data}}, i przesyła Odchodzącemu potwierdzenie.</p>
+<p data-if="employed" data-label="odchodzący jest pracownikiem">Umowa o pracę rozwiązuje się na mocy porozumienia stron z dniem {{employment_end|data}}. Spółka wypłaca wynagrodzenie, ekwiwalent za niewykorzystany urlop i pozostałe należności, a także wydaje świadectwo pracy. Żadne postanowienie porozumienia nie zmniejsza tych praw.</p>
+<p>Od Dnia Odejścia Odchodzący nie działa w imieniu Spółki i nie stwarza takiego wrażenia. Spółka usuwa jego dane ze strony, pełnomocnictw i upoważnień bankowych do dnia {{removal_date|data}}.</p>
+<aside class="note">Jeżeli po rezygnacji zarząd zostałby pusty, rezygnację składa się wspólnikom i jednocześnie zwołuje ich zgromadzenie (art. 202 § 6 KSH). Najpierw powołajcie następcę. Rozwiązanie umowy o pracę za porozumieniem stron może wpłynąć na zasiłek dla bezrobotnych: odchodzący sprawdza to przed podpisaniem.</aside>
+</section>
+
+<section class="clause" id="shares">
+<h2>Udziały</h2>
+<p>Odchodzący ma {{count.held|liczba}} Udziałów, czyli {{shares.stake|procent}} wszystkich. <span data-if="vesting_applies" data-label="istnieje pisemna zasada utrwalania udziałów (vesting)">W Dniu Odejścia utrwalone są {{count.earned|liczba}}, a nieutrwalone {{count.unearned|liczba}}.</span></p>
+<p data-if="buyback" data-label="odchodzący sprzedaje udziały">Odchodzący sprzedaje {{count.sold|liczba}} Udziałów (<strong>Sprzedawane Udziały</strong>), razem z prawem do zysku, o którego podziale jeszcze nie postanowiono, następującym kupującym:</p>
+<table data-if="buyback">
+<thead><tr><th>Kupujący</th><th>Liczba Udziałów</th><th>Cena razem</th></tr></thead>
+<tbody>
+<tr data-each="sales"><td>{{.buyer|imię i nazwisko albo Spółka, w celu umorzenia}}</td><td>{{.shares|liczba}}</td><td>{{.price|kwota i waluta}}</td></tr>
+</tbody>
+</table>
+<p data-if="buyback">Podstawa ceny: {{shares.price|punkt umowy i obliczenie, wycena biegłego albo negocjacje}}. Żadna ze stron nie może żądać innej ceny dlatego, że wartość okaże się później wyższa lub niższa<span data-if="top_up" data-label="dopłata, jeżeli spółka zostanie wkrótce sprzedana">, z wyjątkiem dopłaty z pkt <a data-ref="topup"></a></span>.</p>
+<p data-if="buyback &amp; transfer=here" data-label="przejście udziałów: here (tym porozumieniem) albo deed (osobną umową)">Tym porozumieniem Odchodzący przenosi Sprzedawane Udziały na kupujących, a kupujący je nabywają. <span data-if="legal_form=spzoo">Udziały przechodzą: {{transfer_date|w dniu podpisania porozumienia albo z chwilą wpływu ceny}}. Strony niezwłocznie zawiadamiają Spółkę i przedstawiają jej dowód przejścia.</span><span data-if="legal_form=psa">Akcje przechodzą z chwilą wpisu do rejestru akcjonariuszy. Strony składają dokumenty do wpisu w terminie: {{transfer_date|w dniu podpisania porozumienia albo z chwilą wpływu ceny}}.</span></p>
+<p data-if="buyback &amp; transfer=deed">Strony zawrą umowę przeniesienia Sprzedawanych Udziałów w dniu: {{transfer_date|data}}, w formie: {{shares.form|pisemna z podpisami poświadczonymi przez notariusza}}. Do tego czasu Odchodzący nie rozporządza Sprzedawanymi Udziałami i nie głosuje z nich przeciwko temu porozumieniu.</p>
+<p data-if="buyback"><span data-if="payment=lump" data-label="zapłata: lump (od razu) albo instalments (raty)">Każdy kupujący płaci cenę na rachunek Odchodzącego {{account|numer rachunku}} w dniu przejścia Udziałów.</span><span data-if="payment=instalments">Każdy kupujący płaci cenę na rachunek Odchodzącego {{account|numer rachunku}} w {{instalments|liczba}} równych miesięcznych ratach, pierwszą w dniu przejścia Udziałów. Odsetki od niezapłaconej części: {{interest|stopa albo odsetki ustawowe}}. Zabezpieczenie: {{security|zastaw na Sprzedawanych Udziałach, poręczenie albo brak}}. Jeżeli kupujący spóźni się z ratą o ponad 30 dni albo Spółka zostanie sprzedana, cała reszta staje się płatna od razu.</span></p>
+<p data-if="buyback &amp; top_up" id="topup">Jeżeli przed dniem {{top_up_until|data}} kupujący sprzeda Sprzedawane Udziały drożej albo Spółka zostanie sprzedana po wyższej cenie za Udział, kupujący dopłaci Odchodzącemu {{top_up_percent|liczba}} procent różnicy, po odjęciu kosztów i podatku od niej. Kupujący zawiadamiają Odchodzącego o takiej sprzedaży w ciągu 7 dni, a o rozmowach, które toczą się dzisiaj, przed podpisaniem porozumienia.</p>
+<p data-if="buyback">Odchodzący zapewnia, że Sprzedawane Udziały należą wyłącznie do niego, są pokryte w następującym zakresie: {{paid_up|w całości albo brakująca kwota}}, nie są obciążone zastawem ani innym prawem osoby trzeciej, a każdy, czyja zgoda jest potrzebna, jej udzielił: {{consents|małżonek, spółka, inni wspólnicy albo: zgoda nie jest potrzebna}}. O stanie przedsiębiorstwa Odchodzący nie składa zapewnień.</p>
+<p data-if="!buyback">Na podstawie tego porozumienia Odchodzący nie sprzedaje żadnych Udziałów.</p>
+<aside class="note">Sprawdźcie w umowie spółki zgodę na zbycie i prawo pierwszeństwa. Spółka z o.o. może nabyć własne udziały tylko w wyjątkowych przypadkach, głównie w celu umorzenia (art. 200 § 1 KSH), a umorzenie musi przewidywać umowa spółki (art. 199 § 1 KSH). Jeżeli kupujący wie o rozmowach w sprawie sprzedaży spółki i milczy, odchodzący może potem uchylić się od skutków porozumienia. Dlatego takie rozmowy trzeba ujawnić. Podatek od czynności cywilnoprawnych płaci kupujący: termin i podstawę potwierdza doradca.</aside>
+</section>
+
+<section class="clause" id="kept" data-if="keeps_shares" data-label="odchodzący zatrzymuje część udziałów">
+<h2>Udziały, które Odchodzący zatrzymuje</h2>
+<p>Odchodzący zatrzymuje {{count.kept|liczba}} Udziałów, z prawami, które dają mu ustawa i umowa spółki. Spółka przesyła mu roczne sprawozdania finansowe i zaproszenia na zgromadzenia.</p>
+<p>Głosowanie: {{shares.voting|wąska zasada, na przykład: tak jak większość przy sprzedaży całej Spółki co najmniej po wycenie biegłego}}.</p>
+<p>Jeżeli Odchodzący zechce sprzedać Udziały: {{shares.first_refusal|kto ma pierwszeństwo, w jakim terminie i po jakiej cenie}}. Przyłączenie się do sprzedaży dobrowolne i obowiązkowe: {{shares.tag_drag|warunki albo: jak w umowie założycieli}}.</p>
+<p>Bez zgody Odchodzącego Pozostający Założyciele nie zmieniają umowy spółki tak, żeby jego Udziały były traktowane gorzej niż ich.</p>
+<aside class="note">O ten pakiet inwestor pyta najpierw. Wąska zasada głosowania i prawo sprzedaży po wycenie biegłego przy rundzie służą obu stronom bardziej niż ogólna obietnica głosowania według poleceń.</aside>
+</section>
+
+<section class="clause" id="money">
+<h2>Rozliczenie pieniędzy</h2>
+<table data-if="has_money" data-label="są niezapłacone wynagrodzenia, wydatki albo pożyczki">
+<thead><tr><th>Za co</th><th>Kto płaci</th><th>Komu</th><th>Kwota</th><th>Do kiedy</th></tr></thead>
+<tbody>
+<tr data-each="money_items"><td>{{.item|wynagrodzenie, wydatki, pożyczka}}</td><td>{{.from|kto płaci}}</td><td>{{.to|kto otrzymuje}}</td><td>{{.amount|kwota i waluta}}</td><td>{{.when|data}}</td></tr>
+</tbody>
+</table>
+<p data-if="has_money">To kwoty ostateczne. Z ich zapłatą rachunki między Odchodzącym a Spółką są wyrównane.</p>
+<p data-if="!has_money">Odchodzący i Spółka nie są sobie winni wynagrodzenia, zwrotu wydatków ani pożyczek.</p>
+<p>Za opóźnienie należą się odsetki ustawowe za opóźnienie. Potrącenie wymaga zgody drugiej strony na piśmie.</p>
+<aside class="note">Przy każdej kwocie napiszcie, czy jest brutto, czy netto. Wynagrodzenie, zwrot pożyczki i cena udziałów są inaczej opodatkowane, więc nie łączcie ich w jedną sumę. Pracownik nie może zrzec się prawa do wynagrodzenia (art. 84 KP).</aside>
+</section>
+
+<section class="clause" id="guarantees">
+<h2>Poręczenia i umowy na nazwisko Odchodzącego</h2>
+<table data-if="has_guarantees" data-label="odchodzący coś poręczył albo podpisał we własnym imieniu">
+<thead><tr><th>Co</th><th>Wobec kogo</th><th>Co się z tym dzieje</th><th>Do kiedy</th></tr></thead>
+<tbody>
+<tr data-each="guarantees"><td>{{.item|poręczenie, najem, kredyt, karta}}</td><td>{{.party|bank, wynajmujący}}</td><td>{{.action|zwolnienie albo zastąpienie, potrzebna zgoda}}</td><td>{{.by|data}}</td></tr>
+</tbody>
+</table>
+<p data-if="has_guarantees">Do czasu zwolnienia Odchodzącego Spółka płaci w terminie to, czego wymagają te umowy, nie zaciąga na ich podstawie nowych zobowiązań i w ciągu 7 dni zwraca Odchodzącemu to, co musiał zapłacić. <span data-if="personal_cover" data-label="pozostający założyciele odpowiadają za to osobiście">Pozostający Założyciele odpowiadają za to solidarnie ze Spółką.</span></p>
+<p data-if="!has_guarantees">Odchodzący nie wie o żadnym poręczeniu, najmie, kredycie ani karcie na swoje nazwisko dla Spółki. Jeżeli takie zobowiązanie się ujawni, Spółka w ciągu 7 dni zwraca mu to, co musiał z jego tytułu zapłacić.</p>
+<aside class="note">O zwolnieniu decyduje bank albo wynajmujący. Dla odchodzącego to często największe ryzyko w całym dokumencie, bo obietnica spółki bez pieniędzy niewiele znaczy. Zwolnienia albo zabezpieczenia żądajcie przed przejściem udziałów.</aside>
+</section>
+
+<section class="clause" id="rights">
+<h2>Prawa do prac</h2>
+<p data-if="ip_mode=confirmed" data-label="prawa do prac: confirmed (już przeniesione) albo sign (osobna umowa podpisywana teraz)">Odchodzący przeniósł na Spółkę prawa do prac wykonanych dla niej w umowie z dnia {{ip_date|data umowy}} i potwierdza, że niczego nie pominięto. Prace późniejsze obejmuje {{ip_list|tytuł i data listy potwierdzającej}}.</p>
+<p data-if="ip_mode=sign">Razem z porozumieniem Odchodzący podpisuje osobną umowę przeniesienia praw. Oba dokumenty wchodzą w życie tylko razem.</p>
+<p>Domeny, konta, znaki towarowe i wpisy w sklepach z aplikacjami na nazwisko Odchodzącego przechodzą na Spółkę do dnia {{rights.registered|data}}. Odchodzący podpisuje to, czego wymaga rejestrator albo dostawca.</p>
+<p>Materiały, które należą do Odchodzącego i przy nim zostają: {{own_material|lista albo: brak}}. Z tego, co jest już częścią produktu, Spółka może nadal korzystać bezterminowo i nieodpłatnie.</p>
+<aside class="note">Przeniesienie autorskich praw majątkowych wymaga formy pisemnej pod rygorem nieważności (art. 53 prawa autorskiego) i wymienienia pól eksploatacji (art. 41 ust. 2). Zdanie w tym porozumieniu nie wystarczy. Użyjcie ip-assignment.pl.html z umiejętności ip-and-open-source. Po podpisaniu porozumienia odchodzący nie ma już powodu niczego podpisywać.</aside>
+</section>
+
+<section class="clause" id="handover">
+<h2>Przekazanie spraw i dostępów</h2>
+<p>Odchodzący przekazuje sprawy z załącznika nr <a data-ref="register"></a> do dnia {{rights.handover|data}}. Do dnia {{questions_until|data}} odpowiada na krótkie pytania, bez wynagrodzenia, łącznie najwyżej przez {{questions_hours|liczba}} godz.</p>
+<p>Zanim dnia {{rights.access|data}} Odchodzący straci dostęp, na każdym koncie działa drugi administrator. Do dnia {{rights.property|data}} Odchodzący zwraca sprzęt, klucze i dokumenty, usuwa dane Spółki z prywatnych urządzeń i kont oraz potwierdza to na piśmie.</p>
+<p>Odchodzący może zatrzymać kopie swoich umów, odcinków wypłat, dokumentów podatkowych i tych dokumentów, które są potrzebne do obrony przed roszczeniami z czasu pracy w zarządzie. Zachowuje je w poufności.</p>
+<p>Zanim Spółka usunie konto Odchodzącego, na jego prośbę wydaje mu jego prywatne dane i pliki.</p>
+</section>
+
+<section class="clause" id="after">
+<h2>Poufność i konkurencja</h2>
+<p>Odchodzący zachowuje w poufności: {{after.secret|co i jak długo}}. Nie dotyczy to informacji publicznych, tych, których ujawnienia wymaga prawo, zgłoszeń naruszenia prawa ani rozmów z doradcami zobowiązanymi do tajemnicy.</p>
+<p data-if="competition=none" data-label="zakaz po odejściu: none (brak), customers (klienci i zespół) albo full (pełny zakaz konkurencji)">Odchodzący może pracować, gdzie chce, także dla konkurenta, z zachowaniem poufności.</p>
+<p data-if="competition=customers">Przez {{competition_months|liczba}} miesięcy od Dnia Odejścia Odchodzący nie zabiega o klientów, z którymi miał kontakt w ostatnim roku, i nie namawia do odejścia osób pracujących dla Spółki. Ogłoszenie skierowane do wszystkich nie jest naruszeniem.</p>
+<p data-if="competition=full">Przez {{competition_months|liczba}} miesięcy od Dnia Odejścia Odchodzący nie pracuje dla podmiotu, który na terytorium: {{competition_territory|państwa}} oferuje {{competition_scope|konkurencyjny produkt, opisany wąsko}}, nie doradza mu i nie ma w nim udziałów. Nie zabiega też o klientów, z którymi miał kontakt w ostatnim roku, i nie namawia do odejścia osób pracujących dla Spółki.</p>
+<p data-if="competition!=none &amp; competition_paid" data-label="zakaz jest płatny">Za to Spółka płaci co miesiąc {{competition_pay|kwota}}, dopóki zakaz trwa. Jeżeli spóźni się z zapłatą o ponad 30 dni, zakaz przestaje obowiązywać.</p>
+<p data-if="competition!=none &amp; !competition_paid">Strony uwzględniły ten zakaz w cenie i w pozostałych warunkach porozumienia. Osobne wynagrodzenie się nie należy.</p>
+<aside class="note">Pracownika po ustaniu zatrudnienia wiąże tylko zakaz na piśmie, na czas określony i z odszkodowaniem co najmniej 25% wynagrodzenia (art. 101[2] i 101[3] KP). Zapis "jest w cenie udziałów" tego nie zastąpi. Jeżeli odchodzący nie jest pracownikiem, sąd ocenia czas, obszar i zakres (art. 353[1] i 58 § 2 KC).</aside>
+</section>
+
+<section class="clause" id="messages">
+<h2>Co mówimy innym</h2>
+<p>Strony używają tekstów z załącznika nr <a data-ref="texts"></a> w podanych tam dniach. Nikt nie mówi publicznie nic, co jest z nimi sprzeczne, ani nie wypowiada się źle o drugiej stronie.</p>
+<p>Spółka wystawia Odchodzącemu prawdziwe i rzetelne referencje. Każdy może mówić, że Odchodzący był założycielem Spółki i w jakim okresie.</p>
+<p>Nie ogranicza to prawdziwych wypowiedzi przed sądem, organem lub doradcą ani tego, co chroni prawo.</p>
+</section>
+
+<section class="clause" id="release" data-if="release" data-label="strony zrzekają się wzajemnych roszczeń">
+<h2>Zakończenie roszczeń</h2>
+<p>Gdy wpłyną wszystkie płatności należne na podstawie porozumienia i przejdą Udziały, Odchodzący, Pozostający Założyciele i Spółka nie mają już wobec siebie roszczeń ze wspólnej pracy, z Udziałów ani z funkcji Odchodzącego, znanych i nieznanych, w granicach, w których prawo pozwala z nich zrezygnować. Każda ze stron zwalnia w tym zakresie pozostałe z długu, a one zwolnienie przyjmują.</p>
+<p>Pozostają:</p>
+<ol>
+<li>roszczenia z tego porozumienia;</li>
+<li>roszczenia z winy umyślnej, z oszustwa oraz z faktów, o których strona wiedziała i przemilczała je przy podpisaniu;</li>
+<li>wynagrodzenie i inne prawa, których pracownik nie może się zrzec;</li>
+<li>prawa wierzycieli, organów podatkowych i ZUS oraz roszczenia Spółki, z których prawo nie pozwala jej zrezygnować;</li>
+<li data-if="has_known_claims" data-label="zostaje znane roszczenie">{{known_claims|roszczenie, które zostaje otwarte}}.</li>
+</ol>
+<p data-if="on_board">Pozostający Założyciele zagłosują za: {{discharge|udzieleniem Odchodzącemu absolutorium za okres pełnienia funkcji}}, najpóźniej dnia {{discharge_date|data zwyczajnego zgromadzenia}}, chyba że ujawnią się fakty, które za tym nie przemawiają.</p>
+<p data-if="on_board">Jeżeli osoba trzecia wystąpi wobec Odchodzącego z roszczeniem z czasu pracy w zarządzie, Spółka od razu go zawiadamia i udostępnia dokumenty potrzebne do obrony. Ubezpieczenie: {{insurance|do kiedy działa polisa członków zarządu albo: brak}}.</p>
+<aside class="note">Błąd w tym punkcie kosztuje najwięcej. Zwolnienie z długu wymaga przyjęcia przez dłużnika (art. 508 KC), dlatego jest w nim zdanie o przyjęciu. Zrzeczenie się przez spółkę roszczeń wobec członka zarządu wymaga uchwały wspólników: prawnik sprawdza jej podstawę (art. 228 KSH dla sp. z o.o.). Absolutorium nie chroni przed roszczeniami wierzycieli ani przed odpowiedzialnością za podatki. Nazwijcie po imieniu roszczenia, o których wiecie.</aside>
+</section>
+
+<section class="clause" id="tax">
+<h2>Podatki i koszty</h2>
+<p>Każda strona płaci swój podatek dochodowy i swoich doradców. Koszty przeniesienia Udziałów, wpisów i podatku od zakupu ponoszą: {{costs|kupujący albo sposób podziału}}.</p>
+<p>Zgłoszenia, które wynikają z porozumienia:</p>
+<table>
+<thead><tr><th>Co</th><th>Gdzie</th><th>Termin</th><th>Kto składa</th></tr></thead>
+<tbody>
+<tr data-each="filings"><td>{{.what|zmiana w zarządzie, lista wspólników, beneficjent rzeczywisty, podatek od sprzedaży}}</td><td>{{.where|rejestr albo urząd}}</td><td>{{.due|data sprawdzona w aktualnej ustawie}}</td><td>{{.who|imię albo notariusz}}</td></tr>
+</tbody>
+</table>
+</section>
+
+<section class="clause" id="default">
+<h2>Gdy strona nie zrobi swojego</h2>
+<p>Jeżeli strona przekroczy termin, druga wzywa ją na piśmie i daje {{grace_days|liczba}} dni na wykonanie. Potem może żądać wykonania i odszkodowania.</p>
+<p data-if="buyback">Jeżeli cena nie zostanie zapłacona w dodatkowym terminie, Odchodzący może odstąpić od sprzedaży niezapłaconych Udziałów. Zakończenie roszczeń nie następuje. Prawo odstąpienia można wykonać do dnia {{withdraw_until|data}}.</p>
+<p data-if="attorney &amp; buyback" data-label="pełnomocnictwo na wypadek, gdyby odchodzący się nie stawił">Na wypadek gdyby Odchodzący nie stawił się do podpisania umowy przeniesienia, udziela nieodwołalnego pełnomocnictwa osobie: {{attorney_name|osoba neutralna}}, do jej podpisania wyłącznie na warunkach tego porozumienia i dopiero po zapłacie ceny albo złożeniu jej do depozytu. Pełnomocnictwo podpisuje się jako osobny dokument w formie wymaganej do zbycia Udziałów.</p>
+<p>Drobne naruszenie jednej strony nie zwalnia drugiej z całego porozumienia.</p>
+<aside class="note">Umowne prawo odstąpienia wymaga oznaczenia terminu, w ciągu którego można z niego skorzystać (art. 395 § 1 KC).</aside>
+</section>
+
+<section class="clause" id="disputes">
+<h2>Prawo i spory</h2>
+<p>Stosuje się prawo: {{governing_law|polskie}}. Najpierw próbujemy: {{later.first|mediacja, u kogo albo jak wybieramy mediatora}}. Potem rozstrzyga {{later.then|sąd albo arbitraż i miejsce}}. O zabezpieczenie można wystąpić do sądu w każdej chwili.</p>
+</section>
+
+<section class="clause" id="closing">
+<h2>Postanowienia końcowe</h2>
+<p>Porozumienie wchodzi w życie, gdy podpiszą je wszystkie strony w formie: {{form|forma wskazana przez prawnika}}. Zmiana wymaga tej samej formy pod rygorem nieważności.</p>
+<p>Każda strona miała co najmniej {{thinking_days|liczba}} dni do namysłu i mogła skorzystać z porady. Odchodzącemu doradzał: {{leaver_adviser|imię i nazwisko prawnika albo: zrezygnował z pomocy prawnika}}. Spółce doradzał: {{company_adviser|imię i nazwisko prawnika}}.</p>
+<p>Warunki porozumienia strony zachowują w poufności, z wyjątkiem doradców, banków, inwestorów zobowiązanych do tajemnicy, organów i sądów.</p>
+<p>Jeżeli część porozumienia jest nieważna, reszta obowiązuje, chyba że chodzi o cenę, przejście Udziałów albo zakończenie roszczeń. Wtedy strony negocjują tę część na nowo w dobrej wierze, a do tego czasu żadna nie powołuje się na dwie pozostałe.</p>
+<aside class="note">Nie naciskajcie na podpis tego samego dnia. Presja, błąd wywołany podstępem albo choroba odchodzącego to podstawy, żeby później podważyć porozumienie. Jeżeli coś takiego wchodzi w grę, poczekajcie i włączcie prawnika.</aside>
+</section>
+
+<table class="signatures">
+<tr><td>Odchodzący: {{leaver|imię i nazwisko}}</td><td><span class="blank"></span><br>miejscowość, data, podpis</td></tr>
+<tr data-each="buyers"><td>Pozostający Założyciel: {{.name|imię i nazwisko}}</td><td><span class="blank"></span><br>miejscowość, data, podpis</td></tr>
+<tr><td>Za Spółkę: {{firm.signatory|imię, nazwisko i podstawa umocowania}}</td><td><span class="blank"></span><br>miejscowość, data, podpis</td></tr>
+</table>
+
+<section class="annex" id="register">
+<h2>Przekazanie spraw</h2>
+<table>
+<thead><tr><th>Zadanie, klient, konto albo rzecz</th><th>Przejmuje</th><th>Do kiedy</th><th>Gotowe</th></tr></thead>
+<tbody>
+<tr data-each="handover"><td>{{.item|co; nigdy hasło}}</td><td>{{.to|imię}}</td><td>{{.by|data}}</td><td>{{.done|tak albo otwarte}}</td></tr>
+</tbody>
+</table>
+</section>
+
+<section class="annex" id="resignation" data-if="on_board">
+<h2>Rezygnacja z zarządu</h2>
+<p>Adresat: {{firm.name|firma spółki}}, {{resign_to|organ albo osoba, która przyjmuje rezygnację według ustawy i umowy spółki}}.</p>
+<p>Rezygnuję z funkcji: {{office|członek zarządu, prezes zarządu}}, z dniem {{board_end|data}}. Proszę o zgłoszenie zmiany do rejestru i przesłanie mi potwierdzenia.</p>
+<p>{{leaver|imię i nazwisko}}</p>
+<p>Data i podpis: <span class="blank"></span></p>
+<aside class="note">Nigdy nie antydatujcie. Jeżeli to ostatni członek zarządu, rezygnacja wygląda inaczej: trafia do wspólników razem z zaproszeniem na zgromadzenie (art. 202 § 6 KSH).</aside>
+</section>
+
+<section class="annex" id="texts">
+<h2>Uzgodnione teksty</h2>
+<p>Do zespołu, {{say.team_date|data}}: „{{say.team|jedno zdanie, które mogą powiedzieć oboje}}”</p>
+<p>Do klientów, {{say.customers_date|data}}: „{{say.customers|jedno zdanie i kto się nimi teraz zajmuje}}”</p>
+<p>Publicznie: „{{say.public|jedno zdanie}}”</p>
+</section>
+</body>
+</html>

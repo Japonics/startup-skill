@@ -1,0 +1,60 @@
+<!doctype html>
+<html lang="pl">
+<head>
+<meta charset="utf-8">
+<meta name="review" content="lawyer">
+<title>Umowa przystąpienia do umowy wspólników</title>
+</head>
+<body>
+<h1>Umowa przystąpienia do umowy wspólników</h1>
+<p class="meta">Spółka: {{company.name|pełna firma z KRS}}. Umowa wspólników z dnia {{sha.date|data umowy wspólników}}. Data przystąpienia: {{deed_date|data}}.</p>
+<aside class="note">Jedna strona, dzięki której nowy wspólnik staje się stroną umowy: nabywca, pracownik wykonujący opcje, nowy inwestor, spadkobierca, spółka holdingowa założyciela. Bez niej ma udziały i żadnych obowiązków: nie musi przyłączyć się do sprzedaży i nie wiążą go ograniczenia zbycia. Podpiszcie ją przed przejściem udziałów, a nie po nim.</aside>
+<aside class="note" data-if="legal_form=spzoo" data-label="forma spółki: spzoo albo psa">Forma w sp. z o.o.: pisemna z podpisami notarialnie poświadczonymi, tak jak umowa wspólników, bo zawiera te same zobowiązania do sprzedaży udziałów (KSH art. 180 § 1, KC art. 390 § 2). Oświadczenie o objęciu nowych udziałów to osobny akt notarialny (KSH art. 259).</aside>
+<aside class="note" data-if="legal_form=psa">Forma w PSA: co najmniej taka, jaką ma umowa akcjonariuszy. Wspólnikiem nabywca staje się z chwilą wpisu do rejestru akcjonariuszy (KSH art. 300[37] § 1). W treści umowy "Udziały" oznaczają akcje.</aside>
+
+<table>
+<tbody>
+<tr><th>Nowy wspólnik</th><td>{{newcomer.name|imię i nazwisko albo nazwa}}, {{newcomer.id|PESEL albo rejestr i numer}}, {{newcomer.address|adres}}, {{newcomer.email|e-mail do zawiadomień}} (<strong>Nowy Wspólnik</strong>)</td></tr>
+<tr><th>Spółka</th><td>{{company.name|pełna firma z KRS}}, {{company.register|KRS i sąd rejestrowy}} (<strong>Spółka</strong>)</td></tr>
+<tr data-if="reason=transfer" data-label="skąd pochodzą udziały: issue (nowe), transfer (kupno) albo inheritance (spadek)"><th>Zbywca</th><td>{{seller.name|imię i nazwisko albo nazwa zbywcy}} (<strong>Zbywca</strong>)</td></tr>
+</tbody>
+</table>
+
+<section class="clause" id="shares">
+<h2>Udziały</h2>
+<p data-if="reason=issue">Nowy Wspólnik obejmuje nowe Udziały w Spółce. Liczba: {{shares.number|liczba}}. Rodzaj: {{shares.class|rodzaj albo seria}}. Podstawa: {{shares.document|nazwa i data uchwały albo umowy objęcia}}.</p>
+<p data-if="reason=transfer">Nowy Wspólnik nabywa Udziały w Spółce od Zbywcy. Liczba: {{shares.number|liczba}}. Rodzaj: {{shares.class|rodzaj albo seria}}. Podstawa: {{shares.document|nazwa i data umowy}}.</p>
+<p data-if="reason=inheritance">Nowy Wspólnik odziedziczył Udziały w Spółce. Liczba: {{shares.number|liczba}}. Rodzaj: {{shares.class|rodzaj albo seria}}. Dowód: {{shares.document|postanowienie sądu albo akt poświadczenia dziedziczenia, data}}.</p>
+<p>Wyrażenia pisane wielką literą mają znaczenie z umowy wspólników wskazanej na początku, z późniejszymi zmianami (<strong>Umowa Wspólników</strong>).</p>
+</section>
+
+<section class="clause" id="joining">
+<h2>Przystąpienie</h2>
+<p>Nowy Wspólnik otrzymał pełny tekst Umowy Wspólników i Umowy Spółki i miał czas na rozmowę z prawnikiem.</p>
+<p>Z chwilą, w której staje się właścicielem Udziałów, Nowy Wspólnik staje się stroną Umowy Wspólników w roli: {{role|na przykład: pozostały wspólnik, Inwestor albo Założyciel}}. Wobec pozostałych stron ma prawa i obowiązki właściwe dla tej roli, a pozostałe strony mają je wobec niego.</p>
+<p>Nowego Wspólnika wiążą w szczególności: ograniczenia zbywania Udziałów, prawo pierwszeństwa, obowiązek przyłączenia się do sprzedaży, zasady podziału wpływów i poufność.</p>
+<p data-if="own_terms" data-label="czy dla nowego wspólnika uzgodniono szczególne warunki">Ponadto wobec Nowego Wspólnika obowiązuje: {{special_terms|na przykład: posiadacz mniej niż 1 procenta Udziałów nie otrzymuje raportów miesięcznych}}.</p>
+<p data-if="reason=transfer">Prawa i obowiązki związane z osobą Zbywcy nie przechodzą na Nowego Wspólnika: {{personal_rights|na przykład: prawo do powoływania członka Rady, albo: brak takich praw}}. Zbywca nadal odpowiada za swoje wcześniejsze naruszenia.</p>
+<aside class="note">Rola ma znaczenie. Nabywca udziałów inwestora korzysta z preferencji zapisanej w umowie spółki tylko wtedy, gdy przywilej jest związany z udziałem, a nie z osobą. Uprawnienia przyznane osobiście wygasają zwykle ze zbyciem. Warunki szczególne, które zmieniają prawa innych stron, wymagają ich zgody: sprawdź w Umowie Wspólników punkt o zmianach.</aside>
+</section>
+
+<section class="clause" id="acceptance">
+<h2>Przyjęcie</h2>
+<p>Spółka przyjmuje przystąpienie we własnym imieniu oraz w imieniu pozostałych stron. Strony zgodziły się na to z góry w Umowie Wspólników i upoważniły do tego Spółkę.</p>
+<p data-if="power" data-label="czy umowa wspólników wymaga od każdego wspólnika pełnomocnictwa na wypadek przymusowej sprzedaży">Wraz z tą umową Nowy Wspólnik podpisuje pełnomocnictwo i oferty, których Umowa Wspólników wymaga od każdego Wspólnika, w przewidzianej w niej formie.</p>
+<p>W ciągu {{copy_days|liczba}} dni Spółka wysyła kopię wszystkim stronom i dokonuje zmian na liście wspólników oraz zgłoszeń, których wymaga prawo.</p>
+<aside class="note">Jeżeli Nowy Wspólnik jest członkiem zarządu, za Spółkę podpisuje rada nadzorcza albo pełnomocnik powołany uchwałą wspólników (KSH art. 210 § 1, w PSA art. 300[67] § 1). Nabywca udziałów w sp. z o.o. zawiadamia Spółkę o ich przejściu i przedstawia dowód (art. 187 § 1). Podatek PCC przy kupnie rozlicza kupujący: stawka i termin na podatki.gov.pl.</aside>
+</section>
+
+<section class="clause" id="law">
+<h2>Prawo, spory, forma</h2>
+<p>Postanowienia Umowy Wspólników o prawie i sporach stosuje się także do tej umowy. Umowę zawiera się w formie: {{signing.form|forma Umowy Wspólników}}.</p>
+</section>
+
+<table class="signatures">
+<tr><td><strong>{{newcomer.name|imię i nazwisko albo nazwa}}</strong><br>{{newcomer.signatory|osobiście albo imię, nazwisko i funkcja}}</td><td><span class="blank"></span><br>Data: <span class="blank"></span></td></tr>
+<tr data-if="reason=transfer"><td><strong>{{seller.name|imię i nazwisko albo nazwa zbywcy}}</strong><br>{{seller.signatory|osobiście albo imię, nazwisko i funkcja}}</td><td><span class="blank"></span><br>Data: <span class="blank"></span></td></tr>
+<tr><td><strong>{{company.name|pełna firma z KRS}}</strong><br>{{company.signatory|imię, nazwisko i podstawa umocowania}}</td><td><span class="blank"></span><br>Data: <span class="blank"></span></td></tr>
+</table>
+</body>
+</html>

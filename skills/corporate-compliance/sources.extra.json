@@ -1,0 +1,262 @@
+[
+  {
+    "topic": "EU law",
+    "sources": [
+      {
+        "title": "Directive (EU) 2019/1937, reporting of breaches",
+        "url": "https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX:32019L1937",
+        "note": "Art. 8 to 10, 18 to 21, 24, 26; read through the Publications Office repository",
+        "opened": "2026-12-27"
+      },
+      {
+        "title": "Regulation (EU) 2024/1624, anti-money laundering",
+        "url": "https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX:32024R1624",
+        "note": "Art. 51, 52, 62, 63, 66, 68, 90: beneficial owners from 10 July 2027; read through the Publications Office repository",
+        "opened": "2026-12-27"
+      },
+      {
+        "title": "Directive (EU) 2024/1640, beneficial ownership registers",
+        "url": "https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX:32024L1640",
+        "note": "Art. 10 to 15 and transposition dates; read through the Publications Office repository",
+        "opened": "2026-12-27"
+      },
+      {
+        "title": "Directive (EU) 2022/2555, NIS2",
+        "url": "https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX:32022L2555",
+        "note": "Art. 2, 20, 21 and Annexes I and II; read through the Publications Office repository",
+        "opened": "2026-12-27"
+      },
+      {
+        "title": "Directive (EU) 2026/470, sustainability reporting after the Omnibus",
+        "url": "https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX:32026L0470",
+        "note": "new thresholds and protection of smaller companies in the value chain; read through the Publications Office repository",
+        "opened": "2026-12-27"
+      },
+      {
+        "title": "Directive 2013/34/EU, accounting",
+        "url": "https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX:32013L0034",
+        "note": "Art. 3, 19a, 30, 34; read through the Publications Office repository",
+        "opened": "2026-12-27"
+      },
+      {
+        "title": "Directive (EU) 2026/1021, combating corruption",
+        "url": "https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX:32026L1021",
+        "note": "Art. 13, 14, 16 and transposition; read through the Publications Office repository",
+        "opened": "2026-12-27"
+      },
+      {
+        "title": "Directive (EU) 2024/1226, criminal law on sanctions",
+        "url": "https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX:32024L1226",
+        "note": "Art. 3, 6, 20; read through the Publications Office repository",
+        "opened": "2026-12-27"
+      },
+      {
+        "title": "Regulation (EU) No 833/2014, consolidated 24 July 2026",
+        "url": "https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX:02014R0833-20260724",
+        "note": "Art. 5n, 12, 12g; read through the Publications Office repository",
+        "opened": "2026-12-27"
+      },
+      {
+        "title": "Regulation (EU) 2026/2846",
+        "url": "https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX:32026R2846",
+        "note": "amendment of 17 December 2026; read through the Publications Office repository",
+        "opened": "2026-12-27"
+      },
+      {
+        "title": "Regulation (EU) 2021/821, dual-use items",
+        "url": "https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX:32021R0821",
+        "note": "Art. 2 to 5, 12, 27 and the cryptography note; read through the Publications Office repository",
+        "opened": "2026-12-27"
+      },
+      {
+        "title": "Directive (EU) 2017/1132, company law",
+        "url": "https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX:32017L1132",
+        "note": "Art. 9; read through the Publications Office repository",
+        "opened": "2026-12-27"
+      },
+      {
+        "title": "Regulation (EU) 2016/679, GDPR",
+        "url": "https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX:32016R0679",
+        "note": "Art. 30(5) before the change; read through the Publications Office repository",
+        "opened": "2026-12-27"
+      },
+      {
+        "title": "Procedure 2025/0130(COD), Omnibus IV",
+        "url": "https://oeil.europarl.europa.eu/oeil/en/procedure-file?reference=2025/0130(COD)",
+        "note": "signed on 16 December 2026, awaiting publication",
+        "opened": "2026-12-27"
+      }
+    ]
+  },
+  {
+    "topic": "Poland",
+    "sources": [
+      {
+        "title": "Kodeks spółek handlowych",
+        "url": "https://api.sejm.gov.pl/eli/acts/DU/2000/1037/text/U/D20001037Lj.pdf",
+        "note": "art. 15, 17, 188, 192, 193, 202, 209 to 211, 227, 230 to 248, 299 and the part on the PSA",
+        "opened": "2026-12-27"
+      },
+      {
+        "title": "Accounting Act",
+        "url": "https://api.sejm.gov.pl/eli/acts/DU/1994/591/text/U/D19940591Lj.pdf",
+        "note": "art. 3, 49, 52, 53, 64, 69, 74, 77, 79",
+        "opened": "2026-12-27"
+      },
+      {
+        "title": "AML act",
+        "url": "https://api.sejm.gov.pl/eli/acts/DU/2018/723/text/U/D20180723Lj.pdf",
+        "note": "art. 2, 58 to 61, 153",
+        "opened": "2026-12-27"
+      },
+      {
+        "title": "Whistleblower act of 14 June 2024",
+        "url": "https://api.sejm.gov.pl/eli/acts/DU/2024/928/text/T/D20240928L.pdf",
+        "note": "art. 3, 8, 23 to 30, 56, 58",
+        "opened": "2026-12-27"
+      },
+      {
+        "title": "Civil Code",
+        "url": "https://api.sejm.gov.pl/eli/acts/DU/1964/93/text/U/D19640093Lj.pdf",
+        "note": "art. 99, form of a power of attorney",
+        "opened": "2026-12-27"
+      },
+      {
+        "title": "Ministry of Digital Affairs: who is covered by the changed cybersecurity act",
+        "url": "https://www.gov.pl/web/cyfryzacja/nowelizacja-ustawy-o-krajowym-systemie-cyberbezpieczenstwa-ksc---kogo-obejmuje",
+        "note": "scope",
+        "opened": "2026-12-27"
+      },
+      {
+        "title": "Ministry of Digital Affairs: duties and dates",
+        "url": "https://www.gov.pl/web/cyfryzacja/nowelizacja-ustawy-o-krajowym-systemie-cyberbezpieczenstwa-ksc---obowiazki-podmiotow-kluczowych-i-waznych",
+        "note": "registration by 3 October 2026, duties by 3 April 2027",
+        "opened": "2026-12-27"
+      }
+    ]
+  },
+  {
+    "topic": "Germany, France, Netherlands, Estonia",
+    "sources": [
+      {
+        "title": "HGB",
+        "url": "https://www.gesetze-im-internet.de/hgb/BJNR002190897.html",
+        "note": "§ 257, 264, 267, 267a, 325, 326",
+        "opened": "2026-12-27"
+      },
+      {
+        "title": "GmbHG",
+        "url": "https://www.gesetze-im-internet.de/gmbhg/BJNR004770892.html",
+        "note": "§ 35, 40, 42a, 47 to 49",
+        "opened": "2026-12-27"
+      },
+      {
+        "title": "GwG",
+        "url": "https://www.gesetze-im-internet.de/gwg_2017/BJNR182210017.html",
+        "note": "§ 3, 19, 20",
+        "opened": "2026-12-27"
+      },
+      {
+        "title": "HinSchG",
+        "url": "https://www.gesetze-im-internet.de/hinschg/BJNR08C0B0023.html",
+        "note": "§ 11, 12, 17",
+        "opened": "2026-12-27"
+      },
+      {
+        "title": "Dépôt des comptes sociaux",
+        "url": "https://entreprendre.service-public.gouv.fr/vosdroits/F31214",
+        "note": "approval and filing",
+        "opened": "2026-12-27"
+      },
+      {
+        "title": "Déclaration des bénéficiaires effectifs",
+        "url": "https://entreprendre.service-public.gouv.fr/vosdroits/F36703",
+        "note": "threshold and 30 days",
+        "opened": "2026-12-27"
+      },
+      {
+        "title": "Lanceur d'alerte",
+        "url": "https://www.service-public.gouv.fr/particuliers/vosdroits/F32031",
+        "note": "50 employees, works council, shared procedure",
+        "opened": "2026-12-27"
+      },
+      {
+        "title": "Burgerlijk Wetboek Book 2, open data",
+        "url": "https://repository.officiele-overheidspublicaties.nl/bwb/BWBR0003045/",
+        "note": "art. 10, 210, 216, 218, 238, 239, 247, 394",
+        "opened": "2026-12-27"
+      },
+      {
+        "title": "Wet bescherming klokkenluiders, open data",
+        "url": "https://repository.officiele-overheidspublicaties.nl/bwb/BWBR0037852/",
+        "note": "Art. 2",
+        "opened": "2026-12-27"
+      },
+      {
+        "title": "KVK: when to file annual accounts",
+        "url": "https://kvk.nl/en/filing/when-do-i-have-to-file-my-annual-accounts",
+        "note": "dates",
+        "opened": "2026-12-27"
+      },
+      {
+        "title": "Business.gov.nl: UBO register",
+        "url": "https://business.gov.nl/regulation/ubo-register/",
+        "note": "who registers",
+        "opened": "2026-12-27"
+      },
+      {
+        "title": "Estonian Commercial Code",
+        "url": "https://www.riigiteataja.ee/public-api/api/v1/en/akt/527022024004/blob-html",
+        "note": "§ 168 to 182; a changed text applies from 30 January 2027",
+        "opened": "2026-12-27"
+      },
+      {
+        "title": "Estonian Accounting Act",
+        "url": "https://www.riigiteataja.ee/public-api/api/v1/en/akt/522012025001/blob-html",
+        "note": "§ 12, seven years",
+        "opened": "2026-12-27"
+      },
+      {
+        "title": "RIK: annual report",
+        "url": "https://www.rik.ee/en/e-business-register/annual-report",
+        "note": "filing",
+        "opened": "2026-12-27"
+      }
+    ]
+  },
+  {
+    "topic": "United Kingdom",
+    "sources": [
+      {
+        "title": "Companies Act 2006 s. 442",
+        "url": "https://www.legislation.gov.uk/ukpga/2006/46/section/442",
+        "note": "filing period; sections 113, 162, 177, 231, 248, 355, 790M and 853A were opened too",
+        "opened": "2026-12-27"
+      },
+      {
+        "title": "Bribery Act 2010 s. 7",
+        "url": "https://www.legislation.gov.uk/ukpga/2010/23/section/7",
+        "note": "adequate procedures",
+        "opened": "2026-12-27"
+      },
+      {
+        "title": "Economic Crime and Corporate Transparency Act 2023 s. 199",
+        "url": "https://www.legislation.gov.uk/ukpga/2023/56/section/199",
+        "note": "large organisations",
+        "opened": "2026-12-27"
+      },
+      {
+        "title": "People with significant control",
+        "url": "https://www.gov.uk/guidance/people-with-significant-control-pscs",
+        "note": "threshold and 14 days",
+        "opened": "2026-12-27"
+      },
+      {
+        "title": "Company and accounting records",
+        "url": "https://www.gov.uk/running-a-limited-company/company-and-accounting-records",
+        "note": "six years",
+        "opened": "2026-12-27"
+      }
+    ]
+  }
+]

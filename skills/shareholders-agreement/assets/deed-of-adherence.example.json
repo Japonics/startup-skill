@@ -1,0 +1,41 @@
+{
+  "_status": {
+    "reviewed_by": null,
+    "reviewed_on": null
+  },
+  "_comment": "INVENTED EXAMPLE.",
+  "company": {
+    "name": "Kelluke Labs OÜ",
+    "register": "Estonian commercial register, 00000000",
+    "signatory": "Liis Tamm, member of the management board"
+  },
+  "sha": {
+    "date": "18 March 2027"
+  },
+  "deed_date": "3 September 2028",
+  "newcomer": {
+    "name": "Katri Lepik",
+    "id": "born 14 January 1994",
+    "address": "Kuuse 7, Tartu, Estonia",
+    "email": "katri@lepik.example",
+    "signatory": "in person"
+  },
+  "reason": "transfer",
+  "seller": {
+    "name": "Marco Bianchi",
+    "signatory": "in person"
+  },
+  "shares": {
+    "number": "10,000",
+    "class": "ordinary",
+    "document": "the share transfer agreement of 3 September 2028"
+  },
+  "role": "other shareholder",
+  "own_terms": false,
+  "personal_rights": "the right to take part in naming Board members",
+  "power": true,
+  "copy_days": 7,
+  "signing": {
+    "form": "notarial form, together with the transfer of the Shares"
+  }
+}

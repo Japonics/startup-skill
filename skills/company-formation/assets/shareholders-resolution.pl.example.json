@@ -1,0 +1,96 @@
+{
+  "_status": {
+    "reviewed_by": null,
+    "reviewed_on": null
+  },
+  "_note": "Zmyślona spółka, osoby i liczby. Pokazuje kompletny plik danych, nie jest rekomendacją.",
+  "company": {
+    "name": "Łąka Labs sp. z o.o.",
+    "register": "KRS 0000000000",
+    "seat": "Poznań"
+  },
+  "date": "25 stycznia 2027 r.",
+  "place": "Poznań",
+  "mode": "meeting",
+  "calling": "universal",
+  "prior_acts": true,
+  "appoint_board": true,
+  "board_pay": true,
+  "pay_kind": "none",
+  "founder_loan": true,
+  "proxy": true,
+  "other": false,
+  "notice_date": "nie dotyczy",
+  "chair": "Anna Przykład",
+  "minute_taker": "Jan Wzorcowy",
+  "holders": [
+    {
+      "name": "Anna Przykład",
+      "shares": "120",
+      "votes": "120"
+    },
+    {
+      "name": "Jan Wzorcowy",
+      "shares": "80",
+      "votes": "80"
+    }
+  ],
+  "prior": [
+    {
+      "act": "umowa najmu biura",
+      "by": "Anna Przykład",
+      "date": "1 grudnia 2026 r.",
+      "amount": "1200 zł miesięcznie"
+    },
+    {
+      "act": "domena i hosting",
+      "by": "Jan Wzorcowy",
+      "date": "4 grudnia 2026 r.",
+      "amount": "400 zł rocznie"
+    }
+  ],
+  "appointees": [
+    {
+      "name": "Anna Przykład",
+      "role": "prezes zarządu",
+      "from": "25 stycznia 2027 r.",
+      "term": "czas nieoznaczony"
+    },
+    {
+      "name": "Jan Wzorcowy",
+      "role": "członek zarządu",
+      "from": "25 stycznia 2027 r.",
+      "term": "czas nieoznaczony"
+    }
+  ],
+  "pay_terms": "nie dotyczy",
+  "loan": {
+    "lender": "Anna Przykład",
+    "amount": "30 000 zł",
+    "terms": "bez odsetek, zwrot po wypowiedzeniu z terminem 6 miesięcy, bez zabezpieczenia"
+  },
+  "proxy_name": "Ewa Wzór",
+  "proxy_contracts": "pożyczka, strona: Anna Przykład; przeniesienie praw autorskich, strona: Jan Wzorcowy",
+  "other_text": "nie dotyczy",
+  "results": [
+    {
+      "resolution": "Zatwierdzenie czynności",
+      "for": "200",
+      "against": "0",
+      "abstained": "0"
+    },
+    {
+      "resolution": "Powołanie zarządu",
+      "for": "200",
+      "against": "0",
+      "abstained": "0"
+    },
+    {
+      "resolution": "Zgoda na pożyczkę i pełnomocnik",
+      "for": "200",
+      "against": "0",
+      "abstained": "0"
+    }
+  ],
+  "objections": "Sprzeciwów nie zgłoszono"
+}

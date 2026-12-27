@@ -1,6 +1,6 @@
 # How vesting and share transfers work, country by country
 
-Load at steps 4 and 5 for the company's country. Use it to write the "implementation note" in the term sheet and the questions for the lawyer.
+Load at steps 4 and 5 for the company's country. How each route is made to work without the leaver, what courts said about the price, and non-compete pay are in `exit-clause-by-country.md`. Use it to write the "implementation note" in the term sheet and the questions for the lawyer.
 
 **Status.** Rules are cited with their provision: open it and confirm the current text before it goes into the note. Duty and tax rates are not given: read them at the authority named. Statements marked *practice* describe arrangements commonly discussed with lawyers; they are not verified here and are given only so the founders can ask about them. **Nothing in this file is advice for a specific company. A company lawyer there drafts, and a tax adviser checks the price, before anyone signs, transfers or pays.**
 
@@ -44,7 +44,7 @@ For every country the note in the term sheet answers five questions:
 | After a change | a new list of shareholders goes to the commercial register without delay; where a notary took part in the change, the notary files it (§ 40(1) and (2)) |
 | Majority to change the articles | three quarters of votes cast, notarial record (§ 53(2) and (3)) |
 
-**What courts say.** Clauses that let shareholders remove a co-shareholder without an objective reason are in principle void as contrary to good morals (BGB § 138(1)), unless special circumstances justify them. The Kammergericht Berlin, in an indicative ruling of 12 August 2024 (2 U 94/21), treated founder vesting as such a justified case: it upheld a clause in a shareholders' agreement with investors under which a founder whose employment was ended by ordinary notice in the first year of a three-year vesting had to sell all shares to the co-founders at nominal value. Source: CMS Germany, Update Gesellschaftsrecht, 9 April 2025. The same note stresses that the outer limits of such clauses are not yet settled and each is judged on its circumstances. That ruling concerned a cliff with investors involved. It does not say that any price for any leaver after the cliff is safe.
+**What courts say.** Clauses that let shareholders remove a co-shareholder without an objective reason are in principle void as contrary to good morals (BGB § 138(1)), unless special circumstances justify them. The Kammergericht Berlin, in an indicative ruling of 12 August 2024 (2 U 94/21), treated founder vesting as such a justified case: it upheld a clause in a shareholders' agreement with investors under which a founder whose employment was ended by ordinary notice in the first year of a three-year vesting had to sell all shares to the co-founders at nominal value. Source: CMS Germany, Update Gesellschaftsrecht, 9 April 2025. The same note stresses that the outer limits of such clauses are not yet settled and each is judged on its circumstances. That ruling concerned a cliff with investors involved. It does not say that any price for any leaver after the cliff is safe. The Federal Court of Justice confirmed the principle on 10 February 2026 (II ZR 71/24) and extended it to call options: see `exit-clause-by-country.md`.
 
 *Practice:* a notarised call option or offer in the shareholders' agreement, sometimes combined with redemption provisions in the articles; founders often hold through a personal holding company, which is a tax question.
 
@@ -64,7 +64,7 @@ For every country the note in the term sheet answers five questions:
 | Work as a contribution | possible (apport en industrie) but outside the share capital | ask the lawyer |
 | Duty on a sale | a small registration duty on SAS shares, a much higher one on SARL shares; the sale is reported within a short period. Rates and deadline: impots.gouv.fr | |
 
-**What this means for vesting.** The freedom of the SAS articles is the tool, and Service Public itself warns that it makes the articles hard to draft and recommends a specialised lawyer. *Practice:* leaver terms as promises to sell in a shareholders' pact, supported by clauses in the articles. Which exclusion or forced-sale clauses are valid, and at what price, was not verified here.
+**What this means for vesting.** The freedom of the SAS articles is the tool, and Service Public itself warns that it makes the articles hard to draft and recommends a specialised lawyer. *Practice:* leaver terms as promises to sell in a shareholders' pact, supported by clauses in the articles. Exclusion of a shareholder must stand in the articles, not only in the pact, as law firms report from a Court of Cassation decision of 16 December 2026: see `exit-clause-by-country.md`.
 
 **Ask the lawyer.** What goes into the articles and what into the pact? How is the price fixed if we disagree? What is the tax position of a founder who sells back at nominal value?
 
@@ -80,7 +80,7 @@ For every country the note in the term sheet answers five questions:
 | After a transfer | the board updates the shareholder register; changes are reported to the business register (KVK) |
 | Tax | a seller with a substantial interest pays income tax on a gain (business.gov.nl); ask the adviser |
 
-**What this means for vesting.** Because the deed needs the seller, the practical question is what happens if the leaver will not sign. Ask the notary about a power of attorney that allows the deed to be signed without the leaver's cooperation. *Practice:* founders often hold their shares through a personal holding company, and some structures separate economic rights from votes through a foundation; both are choices for the lawyer and tax adviser.
+**What this means for vesting.** Because the deed needs the seller, the practical question is what happens if the leaver will not sign. The articles may oblige a holder to offer the shares and may irrevocably authorise the company to transfer them (Art. 2:192(1)(c) and (5)). Ask the notary for that clause and for a power of attorney. *Practice:* founders often hold their shares through a personal holding company, and some structures separate economic rights from votes through a foundation; both are choices for the lawyer and tax adviser.
 
 At 60/40 the larger shareholder can change the articles alone by default. A minority founder should ask for higher thresholds in the articles before signing.
 
@@ -98,7 +98,7 @@ At 60/40 the larger shareholder can change the articles alone by default. A mino
 | Majority to change the articles | two thirds of the votes of shareholders taking part in the meeting, or more if the articles say so (§ 175(1)); ordinary resolutions need more than half of the votes represented (§ 174(1)) |
 | Contribution by work | a claim for pay cannot be set off against the price of a share at formation |
 
-**What this means for vesting.** The waiver of the notarial form makes later buybacks cheaper and quicker, but only for companies with at least €10,000 of paid-in capital and unanimous agreement. Decide at formation. *Practice:* option agreements between founders. Not verified here.
+**What this means for vesting.** The waiver of the notarial form makes later buybacks cheaper and quicker, but only for companies with at least €10,000 of paid-in capital and unanimous agreement. Decide at formation. Since 1 August 2020 only the disposal needs the notary, not the promise to sell: see `exit-clause-by-country.md`.
 
 **E-residents.** A founder living elsewhere still has tax and social security questions in the country of residence. Use `startup-taxes-europe`.
 

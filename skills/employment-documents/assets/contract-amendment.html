@@ -1,0 +1,39 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="review" content="lawyer">
+<title>Amendment to the employment contract</title>
+</head>
+<body>
+<h1>Amendment no. {{number|number}} to the employment contract</h1>
+<p class="meta">Date: {{date|date of the last signature}}</p>
+
+<p>Employer: {{company.name|full company name}}, {{company.address|registered address}}. Employee: {{employee.name|full name}}. Contract of {{contract_date|date of the contract}}.</p>
+
+<aside class="note">Use this only when both sides agree. A change the employee does not want, above all less pay, fewer hours or another place, follows a separate national procedure: stop and ask the lawyer. The employee must have the changed terms in a document at the latest on the day they take effect (Directive (EU) 2019/1152, Art. 6). Use the same form as the contract: a new end date of a fixed term in Germany, for example, needs signatures in writing before the old term ends (TzBfG § 14(4)).</aside>
+
+<section class="clause" id="changes">
+<h2>What changes</h2>
+<p>From {{effective|date, never earlier than the signature}} the contract reads as follows:</p>
+<table>
+<thead><tr><th>Clause</th><th>Until now</th><th>New wording</th></tr></thead>
+<tbody><tr data-each="changes"><td>{{.clause|number and name}}</td><td>{{.old|old text in short}}</td><td>{{.new|full new text}}</td></tr></tbody>
+</table>
+<p data-if="after_probation" data-label="confirms that probation has ended">The probation period ended on {{probation_ended|date}}. The Employee continues in the job on the terms of the contract and this amendment.</p>
+<p data-if="fixed_extended" data-label="extends a fixed term">The fixed term is extended to {{new_end|date}}. With this extension the total length is {{total_length|months}} and this is contract or extension number {{chain_number|number}}.</p>
+<aside class="note">Extending a fixed term: check the limits first with scripts/check_contract.py. In several countries one extension too many, or changing other terms on the same day, turns the contract into a permanent one.</aside>
+</section>
+
+<section class="clause" id="rest">
+<h2>What stays</h2>
+<p>All other terms stay as they are. Length of service continues without a break.</p>
+<p>Each party receives one signed copy.</p>
+</section>
+
+<table class="signatures">
+<tr><td><strong>For the Employer</strong></td><td><strong>Employee</strong></td></tr>
+<tr><td>{{company.signatory|name and function}}<br><br><span class="blank"></span><br>Date: <span class="blank"></span></td><td>{{employee.name}}<br><br><span class="blank"></span><br>Date: <span class="blank"></span></td></tr>
+</table>
+</body>
+</html>

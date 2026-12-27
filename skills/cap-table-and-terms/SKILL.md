@@ -1,11 +1,11 @@
 ---
 name: cap-table-and-terms
-description: Builds a startup's cap table from zero and models a funding round - pre-money and post-money, the option pool, dilution across rounds, SAFEs and convertible loans and how they convert - then reads a term sheet clause by clause in plain words and produces a list of questions for the lawyer. Covers the European forms (Polish convertible loan, German Wandeldarlehen, French BSA AIR, Dutch and Estonian documents, UK advance subscription agreement) and why a US SAFE does not drop into a European company. Use when a founder says "how much of the company am I giving away", "what does a 3 million cap mean", "an angel offered a convertible loan", "can we use a YC SAFE in our GmbH or sp. z o.o.", "I got a term sheet, is it fair", "what is a liquidation preference" or "set up our cap table". Output is a model and questions, never advice to sign. Not for deciding whether to raise or finding investors (use fundraising-strategy), splitting equity between founders (founders-agreement) or employee options (first-hire).
+description: Builds a cap table from zero and models a funding round - pre-money and post-money, the option pool, dilution across rounds, SAFEs and convertible loans and how they convert - then reads a term sheet clause by clause for the lawyer, or drafts a non-binding seed term sheet in English or Polish. Covers European forms (Polish convertible loan, Wandeldarlehen, BSA AIR, UK advance subscription agreement) and why a US SAFE does not drop into a European company. Use when a founder says "how much of the company am I giving away", "what does a 3 million cap mean", "an angel offered a convertible loan", "can we use a YC SAFE in our GmbH or sp. z o.o.", "I got a term sheet, is it fair", "what is a liquidation preference" or "set up our cap table". Never advice to sign. Not for deciding whether to raise or finding investors (use fundraising-strategy), the full shareholders' agreement (shareholders-agreement), splitting equity between founders (founders-agreement) or employee options (employee-options).
 license: MIT
 metadata:
   author: Japonics
-  version: "1.2.0"
-  knowledge-date: "2026-12-25"
+  version: "1.3.0"
+  knowledge-date: "2026-12-27"
   stage: funding
 ---
 
@@ -45,9 +45,11 @@ The founder leaves with one dated cap table that matches the documents, a model 
 
 ### 1. Write the table as it is today
 
-Load `references/cap-table-basics.md` sections 1 and 5. Create `startup/funding/cap-table.json` from `assets/cap-table.example.json` (holders only at first) and the human-readable register from `assets/cap-table-register.csv`. One row per holder and one per promise, including spoken ones. Mark each row: document exists or not, matches the official register or not.
+Load `references/cap-table-basics.md` sections 1 and 5. Create `startup/funding/cap-table.json` from `assets/cap-table.example.json` (holders only at first; `document`, `in_register` and `promises` record the paper behind each line) and the human-readable register from `assets/cap-table-register.csv`. One row per holder and one per promise, including spoken ones. Mark each row: document exists or not, matches the official register or not.
 
 Done when the shares add up, every row has a document or is flagged, and the founder has confirmed the table against the register extract. If the table and the register disagree, stop and say that this must be corrected with a lawyer before any round: a model built on disputed ownership misleads.
+
+If somebody asks for the current state on paper, fill `assets/cap-table-statement.html` (for a Polish company `assets/cap-table-statement.pl.html`) from the confirmed table and render it with `scripts/document.py`. The board signs it as a statement of the present state: shares, rights to future shares, agreements about shares. It transfers nothing and proves nothing against the register, plain writing is enough, and the lawyer reads it first. The note at its top says which record counts in each country. The register itself is a template of `company-formation`.
 
 ### 2. Settle the words
 
@@ -62,7 +64,9 @@ python3 scripts/cookbook_tool.py run cap-table mine=50 pre=4000000 inv=1000000 p
 python3 scripts/cap_table.py startup/funding/cap-table.json --out startup/funding/cap-table.md
 ```
 
-Run the pool both ways (`"pool_in_pre": true` and `false`) and show the difference in percentage points and in the value of existing shares. Load `references/cap-table-basics.md` sections 3 and 4 for the pool arithmetic, the hiring-plan argument and the dilution reference points. Done when the founder can see their share today, after this round and after one more, and the effective valuation of their existing shares.
+Run the pool both ways (`"pool_in_pre": true` and `false`) and show the difference in percentage points and in the value of existing shares. The report is the version for the investor and the lawyer; `--lang pl` writes it in Polish. If they want a PDF or a spreadsheet, make it from the report when they ask, and compare the results.
+
+Load `references/cap-table-basics.md` sections 3 and 4 for the pool arithmetic, the hiring-plan argument and the dilution reference points. Done when the founder can see their share today, after this round and after one more, and the effective valuation of their existing shares.
 
 ### 4. Model convertibles
 
@@ -97,24 +101,37 @@ python3 scripts/cap_table.py startup/funding/cap-table.json --exit 2000000 --exi
 
 Save as `startup/funding/term-sheet-review.md`. Use "usual" only as "the public template starts from this". Never write that a clause is acceptable or that the term sheet is fair: write what it does, what it costs in a named scenario, and what to ask.
 
-### 7. Prepare the handover
+### 7. Write your own term sheet
+
+When an angel or a small fund asks the founders for terms, or the founders want a text to measure an offer against. Only for new shares for money in a private company; for a convertible use step 5. Model the round first, then copy `assets/term-sheet.example.json` to `startup/funding/term-sheet.json` and fill it from the model. For a Polish company use `assets/term-sheet.pl.html` and its example: it is written for the sp. z o.o. and the PSA, not translated.
+
+```bash
+python3 scripts/document.py check assets/term-sheet.html startup/funding/term-sheet.json
+python3 scripts/document.py render assets/term-sheet.html startup/funding/term-sheet.json --out startup/funding/term-sheet --md
+```
+
+Markdown is enough to read, correct and discuss. When the founder asks for a file to sign or send, use `--pdf` in place of `--md`; `--docx` makes a Word file if the other side wants one.
+
+Part A does not bind. Part B binds from signature: confidentiality, exclusivity with an end date, costs, law. Tell the founder both, and that a term sheet that "does not bind" can still cost money if somebody negotiates in bad faith. Form: plain writing normally does for a term sheet. In Germany a payment that pushes a party to transfer shares can bring in the notary; ask the lawyer in every country before a break-up fee goes in. The skill `shareholders-agreement` has a checker, `check_sha.py`, which checks the arithmetic of this file and later compares it with the final agreement. The lawyer reads it before it is sent.
+
+### 8. Prepare the handover
 
 Load `references/lawyer-handover.md`. Fill `assets/lawyer-brief-template.md` with the situation, the attached files, the founders' three priorities, the model summary and the questions sorted by form, economics, control, process and tax. Save as `startup/funding/lawyer-brief.md`. Tell the founder when the lawyer must come in: before signing a letter of intent or term sheet, and before taking money on any convertible.
 
-### 8. Record
+### 9. Record
 
 Append to `startup/decisions.md` whatever the founder decided (pool size to propose, instrument, points to push back on), with the date and the evidence. Update the cap table only when documents are signed and the register is changed, not when terms are agreed in an email.
 
 ## Tools
 
-Run from this skill's folder. If Python is unavailable, read `tools/<id>.json` and follow the formulas by hand, showing each step; for the script, use the formulas in `references/cap-table-basics.md` and `references/convertibles.md` and state that the stacked case was done by hand.
+Run from this skill's folder. If Python is unavailable, read `tools/<id>.json` and follow the formulas by hand, showing each step; for the script, fill `assets/cap-table-template.md` (in Polish `assets/cap-table-template.pl.md`) with the formulas in `references/cap-table-basics.md` and `references/convertibles.md` and state that the stacked case was done by hand.
 
 | Command | Use |
 |---|---|
 | `python3 scripts/cookbook_tool.py run cap-table mine=... pre=... inv=... pool=... nextsold=... nextpool=...` | One founder's share after two rounds and a pool |
 | `python3 scripts/cookbook_tool.py run safe-and-convertible-loan kind=... sum=... cap=... disc=... rate=... wait=... pre=... fresh=...` | One SAFE (`kind=1`) or one convertible loan (`kind=2`) |
 | `python3 scripts/cookbook_tool.py run term-sheet price=... inv=... share=... mult=...` | Participating against non-participating preference, one investor |
-| `python3 scripts/cap_table.py <json> [--exit PRICE ...] [--out FILE]` | The whole table: several convertibles solved together with the round and the pool, and a sale split |
+| `python3 scripts/cap_table.py <json> [--exit PRICE ...] [--lang pl] [--out FILE]` | The whole table: several convertibles solved together with the round and the pool, and a sale split |
 
 Cookbook tool ids used: `cap-table`, `safe-and-convertible-loan`, `term-sheet`. Always pass the founder's numbers and say which inputs were defaults or assumptions. The script's assumptions are printed at the end of its output: repeat them to the founder.
 
@@ -122,11 +139,11 @@ To hand a document over, export it. The script reads Markdown, needs no installa
 
 ```bash
 python3 scripts/document.py check startup/funding/lawyer-brief.md                                  # text in [square brackets] is still missing
-python3 scripts/document.py render startup/funding/lawyer-brief.md --out startup/funding/lawyer-brief --pdf --docx
+python3 scripts/document.py render startup/funding/lawyer-brief.md --out startup/funding/lawyer-brief --pdf
 python3 scripts/document.py compare startup/funding/lawyer-brief.md returned.docx --out startup/funding/changes.md
 ```
 
-The same works for `term-sheet-review.md` and `cap-table.md`; add `--review both` where the tax adviser reads it too. When the investor sends a new version, compare the old file with the new one first (`compare v1.docx v2.docx`): work on the differences, not from memory. Keep a table to eight columns or it gets hard to read on paper. The export stays marked as a draft. `--final` works only when nothing is missing and `--reviewed-by` and `--reviewed-on` carry the name and date the founder gave you; never fill them in yourself. After `compare`, go through every difference: accept, refuse or answer. It also lists changes made in Word without tracking.
+`assets/term-sheet.html` and `assets/term-sheet.pl.html` take a data file as shown in step 7. The Markdown commands also work for `term-sheet-review.md` and `cap-table.md`; add `--review both` where the tax adviser reads it too. When the investor sends a new version, compare the old file with the new one first (`compare v1.docx v2.docx`): work on the differences, not from memory. Keep a table to eight columns or it gets hard to read on paper. The export stays marked as a draft. `--final` works only when nothing is missing and `--reviewed-by` and `--reviewed-on` carry the name and date the founder gave you; never fill them in yourself. After `compare`, go through every difference: accept, refuse or answer. It also lists changes made in Word without tracking.
 
 ## Output
 
@@ -134,7 +151,9 @@ Under `startup/funding/`:
 
 - `cap-table.json`: the model input, dated.
 - `cap-table.md`: today fully diluted, convertibles, after the round, sale split, assumptions.
+- `cap-table-statement.json` with `cap-table-statement.md`: the board's statement of the current state, when somebody asks for it.
 - `cap-table-register.csv`: holder, holding, price, date, vesting, document link, matches the register.
+- `term-sheet.json` with `term-sheet.md`: our own term sheet, when the founders write it.
 - `term-sheet-review.md`: the deal in five lines, binding points, clause table, what is missing, three things to raise.
 - `lawyer-brief.md`: situation, documents, priorities, model summary, questions.
 - Entries in `startup/decisions.md`.
@@ -154,7 +173,7 @@ Under `startup/funding/`:
 
 ## When to bring in a specialist
 
-- **Lawyer with founder-side round experience:** before signing a letter of intent, term sheet or any convertible; when the register and the table disagree; when the investor is abroad. Bring the brief from step 7 and its attachments.
+- **Lawyer with founder-side round experience:** before signing a letter of intent, term sheet or any convertible; when the register and the table disagree; when the investor is abroad. Bring the brief from step 8 and its attachments.
 - **Tax adviser:** how money under the instrument is taxed and booked; transfer or stamp taxes on loans; investor relief conditions (SEIS and EIS in the UK, INVEST in Germany, national schemes); tax on vesting shares and options. Bring the instrument, the dates and the cap table.
 - **Notary:** where the legal form requires one for issuing or transferring shares. Book early; the date drives the closing.
 - **Insolvency lawyer:** when a convertible loan falls due and cannot be repaid or converted. See `exit-or-shutdown`.
@@ -162,9 +181,11 @@ Under `startup/funding/`:
 ## Related skills
 
 - `fundraising-strategy`: whether to raise, how much, from whom, and the process.
+- `shareholders-agreement`: the long agreement and the articles that follow the term sheet.
 - `founders-agreement`: equity split, vesting and leaver terms between founders.
 - `company-formation`: legal forms and which register holds the shares.
-- `first-hire`: employee options and their tax.
+- `employee-options`: the option plan behind the pool.
+- `financial-model`: how much money the plan needs, and what it pays for.
 - `pitch-deck`: the ask slide uses this model's numbers.
 - `accelerator-selection`, `yc-application`: programme terms, which are convertibles in disguise.
 - `exit-or-shutdown`: how the preference plays out at a sale.

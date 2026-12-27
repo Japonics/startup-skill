@@ -1,0 +1,38 @@
+<!doctype html>
+<html lang="pl">
+<head>
+<meta charset="utf-8">
+<meta name="review" content="lawyer">
+<title>Porozumienie zmieniające umowę o pracę</title>
+</head>
+<body>
+<h1>Porozumienie zmieniające umowę o pracę nr {{number|numer}}</h1>
+<p class="meta">Data zawarcia: {{date|data podpisania}}</p>
+
+<p>Pracodawca: {{company.name|pełna nazwa spółki}}, {{company.address|adres siedziby}}. Pracownik: {{employee.name|imię i nazwisko}}. Umowa o pracę z dnia {{contract_date|data umowy}}.</p>
+
+<aside class="note">Porozumienie wymaga zgody obu stron i formy pisemnej (art. 29 § 4 KP). Jeżeli pracownik się nie zgadza, pozostaje wypowiedzenie zmieniające (art. 42 KP): wtedy najpierw prawnik. Zmiany informacji z art. 29 § 3 KP przekaż najpóźniej w dniu, w którym zaczynają obowiązywać. Po okresie próbnym zawiera się nową umowę, a nie aneks. Uzgodnienie w trakcie umowy na czas określony dłuższego okresu pracy liczy się jako zawarcie kolejnej umowy (art. 25[1] § 2 KP).</aside>
+
+<section class="clause" id="changes">
+<h2>Zakres zmian</h2>
+<p>Od dnia {{effective|data, nie wcześniejsza niż podpis}} umowa otrzymuje następujące brzmienie:</p>
+<table>
+<thead><tr><th>Punkt</th><th>Dotychczas</th><th>Nowe brzmienie</th></tr></thead>
+<tbody><tr data-each="changes"><td>{{.clause|numer i nazwa}}</td><td>{{.old|dotychczasowa treść w skrócie}}</td><td>{{.new|pełna nowa treść}}</td></tr></tbody>
+</table>
+<p data-if="fixed_extended" data-label="wydłużenie umowy na czas określony">Umowa na czas określony trwa do dnia {{new_end|data}}. Łączny okres umów na czas określony wynosi {{total_length|liczba miesięcy, najwyżej 33}}, a jest to umowa numer {{chain_number|najwyżej 3}} w rozumieniu art. 25[1] Kodeksu pracy.</p>
+<p data-if="remote_start" data-label="wprowadzenie pracy zdalnej w trakcie zatrudnienia">Strony uzgadniają pracę zdalną w wymiarze: {{remote_days|liczba dni}}, w miejscu: {{remote_place|adres}}, na zasadach określonych w: {{remote_rules_doc|regulamin albo porozumienie i jego data}}. Każda ze stron może złożyć wiążący wniosek o przywrócenie poprzednich warunków (art. 67[22] Kodeksu pracy).</p>
+</section>
+
+<section class="clause" id="rest">
+<h2>Pozostałe warunki</h2>
+<p>Pozostałe warunki umowy nie zmieniają się.</p>
+<p>Porozumienie sporządzono w dwóch jednakowych egzemplarzach, po jednym dla każdej ze stron.</p>
+</section>
+
+<table class="signatures">
+<tr><td><strong>Pracodawca</strong></td><td><strong>Pracownik</strong></td></tr>
+<tr><td>{{company.signatory|imię, nazwisko i funkcja}}<br><br><span class="blank"></span><br>Data: <span class="blank"></span></td><td>{{employee.name}}<br><br><span class="blank"></span><br>Data: <span class="blank"></span></td></tr>
+</table>
+</body>
+</html>

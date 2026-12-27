@@ -1,0 +1,58 @@
+{
+  "_status": {
+    "reviewed_by": null,
+    "reviewed_on": null
+  },
+  "_note": "Zmyślona spółka, osoby i liczby. Pokazuje kompletny plik danych, nie jest rekomendacją.",
+  "date": "28 stycznia 2027 r.",
+  "company": {
+    "name": "Łąka Labs sp. z o.o.",
+    "register": "KRS 0000000000",
+    "address": "ul. Przykładowa 4, 60-001 Poznań",
+    "signatory": "Ewa Wzór, pełnomocnik powołany uchwałą wspólników z 25 stycznia 2027 r."
+  },
+  "lender": {
+    "name": "Anna Przykład",
+    "address": "ul. Przykładowa 4, 60-001 Poznań",
+    "role": "wspólnik i prezes zarządu",
+    "signatory": "Anna Przykład"
+  },
+  "amount": "30 000 zł",
+  "purpose": "koszty założenia i hosting do pierwszych wpływów",
+  "payout": "once",
+  "past_expenses": true,
+  "interest": "none",
+  "repayment": "notice",
+  "on_round": true,
+  "round_effect": "subordinate",
+  "instalments": 12,
+  "late_days": 14,
+  "round_days": 30,
+  "payout_days": 7,
+  "account": "PL 00 0000 0000 0000 0000 0000 0000",
+  "minimum_part": "5000 zł",
+  "available_until": "31 grudnia 2027 r.",
+  "past_amount": "1600 zł",
+  "rate": "5%",
+  "interest_when": "łącznie ze zwrotem pożyczki",
+  "repay_by": "31 stycznia 2028 r.",
+  "first_instalment": "1 lipca 2027 r.",
+  "notice_period": "6 miesięcy",
+  "round_minimum": "400 000 zł",
+  "governing_law": "polskie",
+  "consent_date": "25 stycznia 2027 r.",
+  "expenses": [
+    {
+      "date": "1 grudnia 2026 r.",
+      "what": "czynsz za pierwszy miesiąc",
+      "to": "Wynajem Przykład sp. z o.o.",
+      "amount": "1200 zł"
+    },
+    {
+      "date": "4 grudnia 2026 r.",
+      "what": "domena i hosting",
+      "to": "Hosting Przykład",
+      "amount": "400 zł"
+    }
+  ]
+}

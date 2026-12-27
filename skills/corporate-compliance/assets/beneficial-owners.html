@@ -1,0 +1,59 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="review" content="lawyer">
+<title>Beneficial owner record</title>
+</head>
+<body>
+<h1>Beneficial owner record</h1>
+<p class="meta">{{company.name|company name}}, {{company.register|register and number}} · {{as_of|date}} · prepared by {{prepared_by|name}}</p>
+<aside class="note"><strong>Form.</strong> An internal record. The filing itself is made online in the national register: Poland CRBR, Germany Transparenzregister, France guichet unique, Netherlands KVK, Estonia e-Business Register, United Kingdom Companies House ("people with significant control"). The person who files states that the data is true, in Poland under criminal liability.</aside>
+<section class="clause" id="structure">
+<h2>Who owns the company</h2>
+<table>
+<thead><tr><th>Shareholder</th><th>Share of capital</th><th>Votes</th><th>Behind it, if a company</th></tr></thead>
+<tbody>
+<tr data-each="holders"><td>{{.name|name}}</td><td>{{.capital|percent}}</td><td>{{.votes|percent}}</td><td>{{.behind|people and percentages, or "a natural person"}}</td></tr>
+</tbody>
+</table>
+</section>
+
+<p data-if="chart" data-label="a company or trust stands between">A chart of the ownership is attached: {{chart_file|file}}.</p>
+<aside class="note">Multiply along the chain and add the branches: 40 percent of a company that holds 70 percent gives 28 percent. A person can also qualify through control without shares, for example by a right to appoint most of the board. Read the founders' and investors' agreements for such rights.</aside>
+<section class="clause" id="owners">
+<h2>Beneficial owners</h2>
+<p data-if="found=owners" data-label="owners found or nobody qualifies">These natural persons are beneficial owners:</p>
+<table data-if="found=owners">
+<thead><tr><th>Name</th><th>Born</th><th>Citizenship</th><th>Country of residence</th><th>Why</th><th>Since</th></tr></thead>
+<tbody>
+<tr data-each="owners"><td>{{.name|full name}}</td><td>{{.born|date; national number only in the register form}}</td><td>{{.citizenship|country}}</td><td>{{.residence|country}}</td><td>{{.why|shares, votes, control, with percent}}</td><td>{{.since|date}}</td></tr>
+</tbody>
+</table>
+</section>
+
+<p data-if="found=managers">No natural person owns or controls enough. The company reports its senior managers instead: {{managers|names and functions}}. The steps taken: {{steps|what was checked and why nobody qualifies}}.</p>
+<aside class="note">Threshold today: more than 25 percent in most national laws. From 10 July 2027 Regulation (EU) 2024/1624 sets 25 percent or more (Art. 52). A team of four with a quarter each has nobody to report today and four people then. Reporting managers is the last resort and needs the written steps.</aside>
+<section class="clause" id="confirm">
+<h2>Confirmation of each owner</h2>
+<p>Each person above confirms that the data is correct and promises to tell the company within {{tell_days|number}} days of any change.</p>
+</section>
+
+<section class="clause" id="filings">
+<h2>Filings and checks</h2>
+<table>
+<thead><tr><th>Date</th><th>Filing or check</th><th>Done by</th><th>Confirmation</th></tr></thead>
+<tbody>
+<tr data-each="filings"><td>{{.date|date}}</td><td>{{.what|first filing, change, yearly check}}</td><td>{{.by|name}}</td><td>{{.proof|number or file}}</td></tr>
+</tbody>
+</table>
+</section>
+
+<aside class="note">From 10 July 2027 a change must be reported within 28 days and the company checks the data at least once a year (Art. 63). National time limits can be shorter, in Poland 14 days today, Saturdays and public holidays not counted.</aside>
+<table class="signatures">
+<tbody>
+<tr data-each="confirmations"><td>{{.name|owner}}</td><td><span class="blank"></span></td></tr>
+</tbody>
+</table>
+</body>
+</html>

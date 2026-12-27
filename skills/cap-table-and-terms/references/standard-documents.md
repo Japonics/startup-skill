@@ -2,6 +2,10 @@
 
 Load this in workflow steps 5 and 6 to find the template to compare against. Open the document at its source; this skill links and summarises and never reproduces a template. Each was opened while writing this skill unless marked "cookbook". Publishers replace their templates, so versions and dates are not kept here: read the version date on the publisher's page and write it into the review.
 
+## Our own text
+
+`assets/term-sheet.html` and `.pl.html` are written by us for a seed round. They are not a market standard: do not tell an investor that they are. Models of the full agreement are listed in the `shareholders-agreement` skill.
+
 ## How to use a standard
 
 1. Get the current version from the publisher. Note its date.

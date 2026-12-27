@@ -119,7 +119,7 @@ Done when: the founder can say in one sentence what they need, and what they wil
 ### 7. Write the message, the page and the questions
 
 - The message from `assets/message-to-the-other-side.md`: thanks, date, three main points with wording, small points in one line, an offer, a call. Under a page, no fallback or ranking in it.
-- If needed, the special terms: copy the JSON, fill the facts, render PDF and Word. The founder decides each option. The drafting notes stay internal.
+- If needed, the special terms: copy the JSON, fill the facts, render them. The founder decides each option. The drafting notes stay internal.
 - The questions for the lawyer from `assets/lawyer-questions.md`.
 
 Done when: the message could be sent after the lawyer's answer without another edit.
@@ -142,8 +142,10 @@ python3 scripts/document.py compare startup/contracts/acme/ours-v2.html startup/
 # A few pages of special terms above their template
 python3 scripts/document.py start  assets/special-terms.html startup/contracts/acme/special-terms.json
 python3 scripts/document.py check  assets/special-terms.html startup/contracts/acme/special-terms.json
-python3 scripts/document.py render assets/special-terms.html startup/contracts/acme/special-terms.json --out startup/contracts/acme/special-terms --pdf --docx
+python3 scripts/document.py render assets/special-terms.html startup/contracts/acme/special-terms.json --out startup/contracts/acme/special-terms --md
 ```
+
+Markdown is enough to read, correct and discuss. When the founder asks for a file to sign or send, use `--pdf` in place of `--md`; `--docx` makes a Word file if the other side wants one.
 
 The scan does not read PDF: turn it into text first (`pdftotext -layout contract.pdf contract.txt`), and check numbers by eye if it was a scanned page. For contracts in another language than the four, read without it. The document stays marked as a draft until `_status` names who reviewed it. Never fill that in for the founder.
 
@@ -157,7 +159,7 @@ Write to `startup/contracts/<other-side>/`, with a short name that does not reve
 
 - `review.md`: short verdict, document list, clause table, missing topics, promises we cannot keep, ranking (from `assets/clause-review.md`). Internal.
 - `message.md`: the message to the other side.
-- `special-terms.json`, `.pdf`, `.docx`: if that way was chosen.
+- `special-terms.json`, `.md`: if that way was chosen.
 - `lawyer-questions.md`.
 - `scan.md`, and `changes.md` for a redline.
 - `startup/contracts/playbook.md`: once, for all deals.

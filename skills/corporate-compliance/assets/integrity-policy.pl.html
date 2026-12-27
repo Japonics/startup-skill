@@ -1,0 +1,60 @@
+<!doctype html>
+<html lang="pl">
+<head>
+<meta charset="utf-8">
+<meta name="review" content="lawyer">
+<title>Zasady antykorupcyjne i prezenty</title>
+</head>
+<body>
+<h1>Zasady antykorupcyjne i prezenty</h1>
+<p class="meta">{{company.name|firma spółki}} · obowiązują od {{from|data}} · dotyczą wszystkich, którzy pracują dla spółki lub działają w jej imieniu</p>
+<aside class="note"><strong>Czy są potrzebne?</strong> Tak, jeżeli spółka sprzedaje podmiotom publicznym, korzysta z pośredników lub urosła tak, że nie każdy słyszy o każdej transakcji. Odpowiedzialność karną za łapownictwo, także w biznesie, przewiduje Kodeks karny; prawnik potwierdza przepisy właściwe dla spółki. Dyrektywa (UE) 2026/1021 wymaga odpowiedzialności osób prawnych, także za brak nadzoru (art. 13), a działający program zgodności może być okolicznością łagodzącą (art. 16). Termin transpozycji: 1 czerwca 2028 r.</aside>
+<aside class="note"><strong>Forma.</strong> Uchwała zarządu przekazana wszystkim z potwierdzeniem zapoznania się.</aside>
+<section class="clause" id="rule">
+<h2>Zasada</h2>
+<p>Nikt nie daje, nie obiecuje, nie żąda ani nie przyjmuje pieniędzy lub innej korzyści w zamian za decyzję, umowę lub informację. Zakaz dotyczy także korzyści przekazywanych przez znajomego, krewnego, pośrednika lub darowiznę.</p>
+<p>Nikt nie płaci za przyspieszenie czynności urzędowej.</p>
+<p>Nikt nie ponosi negatywnych konsekwencji utraty zlecenia z powodu przestrzegania tej zasady.</p>
+</section>
+
+<section class="clause" id="gifts">
+<h2>Prezenty i zaproszenia</h2>
+<p>Prezent lub zaproszenie są dopuszczalne, gdy są skromne, jawne, rzadkie, niezwiązane z toczącą się decyzją i nie mają postaci gotówki ani bonu. Do wartości {{gift_limit|kwota}} zgoda nie jest potrzebna. Powyżej tej wartości trzeba wcześniej zapytać; zgody udziela {{approver|imię i nazwisko}}, a prezent wpisuje się do rejestru.</p>
+<p>Osobom pełniącym funkcje publiczne nie daje się niczego, chyba że {{approver}} sprawdzi zasady obowiązujące w danym urzędzie.</p>
+<p data-if="buyers" data-label="prezenty od dostawców">Osoby wybierające dostawców niczego nie przyjmują od oferentów w trakcie wyboru.</p>
+</section>
+
+<section class="clause" id="agents" data-if="agents" data-label="pośrednicy działają w imieniu spółki">
+<h2>Pośrednicy i partnerzy</h2>
+<p>Przed zawarciem umowy z pośrednikiem spółka zapisuje, kto jest jego właścicielem, po co jest potrzebny, co zrobi i dlaczego wynagrodzenie jest uzasadnione. Płatność następuje na podstawie faktury, na rachunek pośrednika, w kraju jego działalności.</p>
+<p>Wynagrodzenie zależne od uzyskania zamówienia publicznego wymaga zgody: {{agent_approver|organ}}.</p>
+</section>
+
+<section class="clause" id="records">
+<h2>Dokumentacja</h2>
+<p>Każda płatność ma prawdziwy opis i dokument. Rejestr prezentów prowadzi {{register_keeper|imię i nazwisko}}.</p>
+</section>
+
+<section class="clause" id="report">
+<h2>Zgłaszanie nieprawidłowości</h2>
+<p>O nieprawidłowości zawiadom: {{contact|imię i nazwisko}}, a jeżeli sprawa dotyczy tej osoby: {{contact_alternative|imię i nazwisko}}. Odmów, zapisz przebieg zdarzenia i nie prowadź sprawy samodzielnie.</p>
+<p data-if="channel" data-label="spółka ma kanał zgłoszeń">Można także skorzystać z procedury zgłoszeń wewnętrznych.</p>
+<p>Zgłoszenie w dobrej wierze nie pociąga za sobą negatywnych konsekwencji. Naruszenie zasad może skutkować rozwiązaniem umowy i odpowiedzialnością karną.</p>
+</section>
+
+<table class="signatures">
+<tr><td>W imieniu zarządu: {{board_name|imię i nazwisko}}<br><br><span class="blank"></span></td><td>Zapoznał(a) się: {{reader|imię i nazwisko}}<br><br><span class="blank"></span></td></tr>
+</table>
+<section class="annex" id="giftlog">
+<h2>Rejestr prezentów</h2>
+<table>
+<thead><tr><th>Data</th><th>Od kogo</th><th>Dla kogo</th><th>Co i jakiej wartości</th><th>Decyzja</th></tr></thead>
+<tbody>
+<tr><td><span class="blank"></span></td><td></td><td></td><td></td><td></td></tr>
+<tr><td><span class="blank"></span></td><td></td><td></td><td></td><td></td></tr>
+</tbody>
+</table>
+</section>
+
+</body>
+</html>

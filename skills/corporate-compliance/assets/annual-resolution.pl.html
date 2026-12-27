@@ -1,0 +1,93 @@
+<!doctype html>
+<html lang="pl">
+<head>
+<meta charset="utf-8">
+<meta name="review" content="both">
+<title>Uchwały zwyczajnego zgromadzenia wspólników</title>
+</head>
+<body>
+<h1>Uchwały zwyczajnego zgromadzenia wspólników</h1>
+<p class="meta">{{company.name|firma spółki}}, {{company.register|numer KRS}} · rok obrotowy od {{year.from|data}} do {{year.to|data}} · {{date|data}} · {{place|miejsce albo „w trybie pisemnym”}}</p>
+<aside class="note"><strong>Forma.</strong> Zwykła forma pisemna, wpis do księgi protokołów (art. 248 KSH). Zgromadzenie odbywa się w ciągu 6 miesięcy po roku obrotowym (art. 231 § 1 KSH). Sprawozdanie musi być wcześniej podpisane elektronicznie przez osobę prowadzącą księgi i zarząd (art. 52 ustawy o rachunkowości). Tekst dotyczy sp. z o.o.; w PSA stosuje się art. 300⁸² KSH.</aside>
+<section class="clause" id="meeting">
+<h2>Tryb podjęcia uchwał</h2>
+<p data-if="mode=meeting&amp;calling=formal" data-label="zgromadzenie, głosowanie pisemne czy jedyny wspólnik">Zwyczajne Zgromadzenie Wspólników zostało zwołane prawidłowo zawiadomieniami z dnia {{notice_date|data}} (art. 238 KSH).</p>
+<p data-if="mode=meeting&amp;calling=universal" data-label="sposób zwołania">Zwyczajne Zgromadzenie Wspólników odbyło się bez formalnego zwołania. Cały kapitał zakładowy był reprezentowany, a nikt z obecnych nie zgłosił sprzeciwu co do odbycia zgromadzenia ani co do porządku obrad (art. 240 KSH).</p>
+<p data-if="mode=meeting">Wspólnicy otrzymali sprawozdania dnia {{sent_date|data}}. Przewodniczący: {{chair|imię i nazwisko}}. Protokolant: {{minute_taker|imię i nazwisko}}. Zgromadzenie jest zdolne do powzięcia uchwał.</p>
+<p data-if="mode=written">Wszyscy wspólnicy otrzymali sprawozdania dnia {{sent_date|data}} i wyrazili na piśmie zgodę na głosowanie pisemne (art. 227 § 2 KSH).</p>
+<p data-if="mode=sole">Jedyny wspólnik, który otrzymał sprawozdania dnia {{sent_date|data}}, wykonuje uprawnienia zgromadzenia wspólników (art. 156 KSH).</p>
+<table>
+<thead><tr><th>Wspólnik</th><th>Udziały</th><th>Głosy</th></tr></thead>
+<tbody>
+<tr data-each="holders"><td>{{.name|imię i nazwisko albo firma}}</td><td>{{.shares|liczba}}</td><td>{{.votes|liczba}}</td></tr>
+</tbody>
+</table>
+</section>
+
+<aside class="note">Zawiadomienie wysyła się co najmniej dwa tygodnie przed terminem (art. 238 KSH). Absolutorium jest sprawą, w której głosowanie tajne bywa wymagane jako sprawa osobowa (art. 247 § 2 KSH): zapytaj prawnika, zanim wybierzesz tryb pisemny.</aside>
+<section class="clause" id="accounts">
+<h2>Sprawozdanie finansowe</h2>
+<p>Zgromadzenie Wspólników, po rozpatrzeniu, zatwierdza sprawozdanie finansowe spółki za rok obrotowy od {{year.from}} do {{year.to}}, które wykazuje sumę bilansową {{accounts.total|kwota}} oraz wynik netto: {{accounts.result_kind|zysk albo strata}} {{accounts.result|kwota}}.</p>
+<p data-if="management_report" data-label="sprawozdanie zarządu z działalności">Zgromadzenie Wspólników, po rozpatrzeniu, zatwierdza sprawozdanie zarządu z działalności spółki za ten rok.</p>
+<p data-if="audited" data-label="badanie przez biegłego rewidenta">Zgromadzenie zapoznało się ze sprawozdaniem z badania sporządzonym przez {{auditor|firma audytorska}} dnia {{audit_date|data}}.</p>
+<aside class="note">Jednostka mikro lub mała może nie sporządzać sprawozdania z działalności na warunkach art. 49 ust. 4 i 5 ustawy o rachunkowości; decyzję potwierdza księgowy. Kwoty muszą być identyczne z plikiem XML.</aside>
+</section>
+
+<section class="clause" id="result">
+<h2>Podział zysku albo pokrycie straty</h2>
+<p data-if="use=carry" data-label="przeznaczenie wyniku">Wynik roku obrotowego przenosi się na następny rok.</p>
+<p data-if="use=reserve">Zysk przeznacza się na kapitał zapasowy.</p>
+<p data-if="use=dividend">Z zysku przeznacza się {{dividend.amount|kwota}} na dywidendę dla wspólników w stosunku do udziałów, z terminem wypłaty {{dividend.date|data}}. Pozostałą część przeznacza się na: {{dividend.rest|kapitał zapasowy albo następny rok}}.</p>
+<p data-if="use=cover">Stratę pokrywa się z: {{cover_from|kapitał zapasowy albo zyski lat przyszłych}}.</p>
+<p data-if="use=dividend&amp;board_test" data-label="zarząd potwierdza zdolność do wypłaty">Zarząd oświadcza, że wypłata nie pozbawi spółki zdolności do wykonywania wymagalnych zobowiązań pieniężnych.</p>
+<aside class="note">Kwota dywidendy podlega limitom z art. 192 KSH, a niepokryte straty z lat ubiegłych ją zmniejszają. Uprawnieni są wspólnicy z dnia powzięcia uchwały o podziale zysku, chyba że umowa pozwala wskazać inny dzień (art. 193 KSH). Spółka pobiera podatek u źródła: kwotę i wyjątki podaje księgowy.</aside>
+</section>
+
+<section class="clause" id="loss" data-if="serious_loss" data-label="strata z art. 233 KSH">
+<h2>Dalsze istnienie spółki</h2>
+<p>Wobec wykazania straty w kwocie {{loss_facts|strata na tle kapitałów}} Zgromadzenie Wspólników podejmuje uchwałę na podstawie art. 233 § 1 KSH: {{loss_plan|dalsze istnienie spółki i plan albo rozwiązanie}}.</p>
+<aside class="note">Obowiązek powstaje, gdy bilans wykaże stratę przewyższającą sumę kapitału zapasowego i rezerwowych oraz połowę kapitału zakładowego (art. 233 § 1 KSH). Uchwała nie zastępuje wniosku o ogłoszenie upadłości, jeżeli spółka jest niewypłacalna. Wtedy prawnik jest potrzebny natychmiast (art. 299 KSH).</aside>
+</section>
+
+<section class="clause" id="discharge" data-if="discharge" data-label="absolutorium dla członków zarządu">
+<h2>Absolutorium</h2>
+<p>Zgromadzenie Wspólników udziela absolutorium z wykonania obowiązków w roku obrotowym następującym osobom:</p>
+<table>
+<thead><tr><th>Członek zarządu</th><th>Okres funkcji</th><th>Za</th><th>Przeciw</th><th>Wstrzymujące się</th></tr></thead>
+<tbody>
+<tr data-each="board"><td>{{.name|imię i nazwisko}}</td><td>{{.period|od, do}}</td><td>{{.for|głosy}}</td><td>{{.against|głosy}}</td><td>{{.abstained|głosy}}</td></tr>
+</tbody>
+</table>
+</section>
+
+<aside class="note">Osobna uchwała dla każdej osoby, także dla tej, która odeszła w trakcie roku (art. 231 § 3 KSH). Wspólnik nie głosuje nad własnym absolutorium (art. 244 KSH). Gdy jedyny wspólnik jest jedynym członkiem zarządu, prawnik potwierdza, czy uchwałę pominąć.</aside>
+<section class="clause" id="next" data-if="next_year" data-label="powołania i inne uchwały">
+<h2>Pozostałe sprawy</h2>
+<p>{{next_text|np. ponowne powołanie zarządu, wynagrodzenie, wybór firmy audytorskiej}}.</p>
+<aside class="note">Sprawdź mandat: bez innego postanowienia umowy wygasa z dniem zatwierdzenia sprawozdania za pierwszy pełny rok obrotowy (art. 202 § 1 KSH). Zarząd trzeba wtedy powołać na nowo na tym samym zgromadzeniu.</aside>
+</section>
+
+<section class="clause" id="votes">
+<h2>Wyniki głosowania</h2>
+<table data-if="mode!=sole">
+<thead><tr><th>Uchwała</th><th>Za</th><th>Przeciw</th><th>Wstrzymujące się</th></tr></thead>
+<tbody>
+<tr data-each="results"><td>{{.resolution|przedmiot}}</td><td>{{.for|głosy}}</td><td>{{.against|głosy}}</td><td>{{.abstained|głosy}}</td></tr>
+</tbody>
+</table>
+</section>
+
+<p data-if="mode!=sole">{{objections|„Sprzeciwów nie zgłoszono” albo kto zgłosił sprzeciw}}.</p>
+<p data-if="mode=sole">Jedyny wspólnik podejmuje wszystkie powyższe uchwały.</p>
+<p>Zarząd złoży sprawozdanie i uchwały w KRS do dnia {{file_by|data}}.</p>
+<aside class="note">Do KRS trafiają sprawozdanie, sprawozdanie z badania, odpis uchwały o zatwierdzeniu i podziale zysku lub pokryciu straty oraz sprawozdanie z działalności, jeżeli były wymagane, w terminie 15 dni od zatwierdzenia (art. 69 ustawy o rachunkowości).</aside>
+<table class="signatures">
+<tbody>
+<tr data-each="holders"><td>{{.name}}</td><td><span class="blank"></span></td></tr>
+</tbody>
+</table>
+<table class="signatures" data-if="mode=meeting">
+<tr><td>Przewodniczący: {{chair}}<br><br><span class="blank"></span></td><td>Protokolant: {{minute_taker}}<br><br><span class="blank"></span></td></tr>
+</table>
+</body>
+</html>

@@ -59,7 +59,7 @@ What to negotiate, in this order:
 2. **Where it sits.** A pool created after the round dilutes the new investor too. Most investors resist; knowing the difference in euros is what matters. Set `"pool_in_pre": false` in the script input to see it.
 3. **Unused pool.** Ask what happens to unallocated options at a sale. If they simply lapse, everyone benefits in proportion; write that down.
 
-How options are granted and taxed in each country is outside this skill: see `first-hire`.
+How options are granted and taxed in each country is outside this skill: see `employee-options`.
 
 ## 4. Dilution across rounds
 

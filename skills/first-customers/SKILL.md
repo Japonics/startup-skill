@@ -216,6 +216,7 @@ The cookbook article "Your first 10 customers, legally" is marked for review by 
 
 ## Related skills
 
+- `go-to-market`: places online where users of an app can find it by themselves.
 - `customer-interviews`: conversations before there is something to sell.
 - `positioning`: who it is for and the one sentence used in every message.
 - `pricing`: the price sentence, pilots and discounts.

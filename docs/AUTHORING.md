@@ -200,8 +200,12 @@ python3 scripts/build.py       # sync tools, runner, sources
 python3 scripts/validate.py    # frontmatter, length, links, banned words, evals, drift
 ```
 
-`python3 -m unittest discover tests` checks the document generator.
+`python3 -m unittest discover tests` checks the document generator, the financial model, the cap table, the deck linter and the overview in `skills/company-documents`.
 
 ## Contracts
 
-Contracts and other documents that people sign are HTML templates filled from JSON and exported to PDF and Word by `scripts/document.py`. Read [DOCUMENTS.md](DOCUMENTS.md) before you write one.
+Contracts and other documents that people sign are HTML templates filled from JSON. `scripts/document.py` writes them as Markdown, and as PDF or Word on request. Read [DOCUMENTS.md](DOCUMENTS.md) before you write one. A new contract also goes into `skills/company-documents/assets/documents.json`; a test checks that the files named there exist.
+
+## File formats
+
+Give the founder Markdown: a template in `assets/*.md` with prompts in round brackets, or a report a script writes. It can be read, corrected and compared without any program. Make a PDF, HTML, slides, a spreadsheet or a Word file from it only when somebody asks, and never as the only copy. Do not write generators for Excel or PowerPoint: the agent has its own tools for those. A script that calculates prints Markdown and says which input file it used.

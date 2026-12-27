@@ -1,0 +1,75 @@
+{
+  "_note": "Invented people, companies and numbers. Shows a complete data file, not a recommendation.",
+  "_status": {
+    "reviewed_by": null,
+    "reviewed_on": null
+  },
+  "date": "20 December 2026",
+  "prepared_by": "Bo Example, bo@northlamp.example",
+  "applicant_kind": "company",
+  "mark_kind": "both",
+  "first_filing": "eu",
+  "priority": false,
+  "sme_fund": true,
+  "applicant": {
+    "name": "Northlamp B.V.",
+    "register": "KVK 00000000",
+    "address": "Example Street 1, Utrecht, Netherlands"
+  },
+  "transfer_by": "not used",
+  "licence_document": "not used",
+  "mark": "NORTHLAMP",
+  "logo_file": "northlamp-logo-v3.svg",
+  "meaning": "invented from two English words; no meaning for shift planning; sounds the same in Dutch and German",
+  "creator": "Ada Example (name) and Cy Example (logo), transfers of 18 December 2026",
+  "used_since": "July 2026, Netherlands",
+  "goods": [
+    {
+      "class": "9",
+      "words": "an app that staff download to see their shifts",
+      "when": "on sale now",
+      "term": "attorney to choose"
+    },
+    {
+      "class": "42",
+      "words": "the online service in which a manager plans shifts",
+      "when": "on sale now",
+      "term": "attorney to choose"
+    }
+  ],
+  "left_out": "payroll and temporary staffing services",
+  "countries": [
+    {
+      "country": "Netherlands",
+      "sales": "now",
+      "route": "EU mark"
+    },
+    {
+      "country": "Germany",
+      "sales": "planned for autumn 2027",
+      "route": "EU mark"
+    },
+    {
+      "country": "United Kingdom",
+      "sales": "planned for 2028",
+      "route": "UK office, decide before the priority period ends"
+    }
+  ],
+  "language_one": "Dutch",
+  "language_two": "English",
+  "national_office": "not used",
+  "priority_number": "not used",
+  "priority_date": "not used",
+  "priority_office": "not used",
+  "priority_end": "not used",
+  "search_record": "trademark-clearance-northlamp, 18 December 2026",
+  "search_result": "one similar mark for lamps, judged distant; attorney to confirm",
+  "fees": "to be read on the EUIPO fee page on the day of filing",
+  "attorney": "Dana Example, quote expected on 5 January 2027",
+  "sme_status": "to be read on the EUIPO page before the application for a voucher",
+  "sme_reason": "not used",
+  "file_before": "1 March 2027",
+  "file_reason": "the launch in Germany is announced in March",
+  "own_question": "Should the app icon be filed as a mark or as a design?",
+  "approver": "Bo Example, director"
+}

@@ -130,6 +130,7 @@ Append to `startup/decisions.md`: the channel chosen, the thresholds, and later 
 
 ## Related skills
 
+- `go-to-market`: a launch on Hacker News, Reddit, Product Hunt or in directories, before one channel is chosen.
 - `first-customers`: the first ten customers by hand, and the rules on cold email in six countries.
 - `metrics-and-pmf`: retention and the signals of product-market fit, which come before any channel.
 - `positioning`: the one sentence a channel has to carry.

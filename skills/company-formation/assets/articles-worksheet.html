@@ -1,0 +1,107 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="review" content="lawyer">
+<title>Articles worksheet: the decisions before the notary or the online form</title>
+</head>
+<body>
+<h1>Articles worksheet: the decisions before the notary or the online form</h1>
+<p class="meta">{{company.name|planned company name}} · {{company.form|legal form, for example BV, OÜ, GmbH}} · {{company.country|country of the register}} · prepared {{date|date}}</p>
+<p class="plain">This is not a deed and nobody signs it to form the company. It collects the decisions that a notary, a lawyer or an online registration form will ask for, so that the founders argue at their own table and not in the notary's office.</p>
+<aside class="note"><strong>Form of the real document.</strong> Poland: notarial deed, or the S24 online form signed electronically (KSH art. 157 and 157¹; PSA art. 300⁶ and 300⁷). Germany: notarial form, or the statutory model protocol, also by video with a notary (GmbHG § 2). Netherlands: notarial deed, on paper or electronic (BW 2:175 and 2:175a). France: written, signed statuts filed through the guichet unique, no notary unless real estate is contributed: confirm. Estonia: the expedited procedure with digital signatures and the ministry's standard articles, or a notarised memorandum (Commercial Code §§ 138 to 139¹). United Kingdom: memorandum and articles; the statutory model articles apply if you file none.</aside>
+<section class="clause" id="route">
+<h2>How the company is formed</h2>
+<p data-if="route=template" data-label="state template or notary">The founders use the official template of the state system. They accept that its text cannot be changed beyond the choices it offers, and they move everything the template cannot hold to the founders' agreement.</p>
+<p data-if="route=notary">The articles are drafted by a lawyer or notary and signed in the form the law of {{company.country}} requires, because the founders need: {{notary_reason|what the template cannot do, for example compulsory redemption of a leaver's shares}}.</p>
+<aside class="note">The template is cheaper and faster. It fits a cash-only company with simple shares. Take the notary or lawyer if any of these is true: contribution in kind, different classes of shares, redemption or call rights against a leaver written into the articles, an investor within a few months. Changing template articles later usually costs more than doing it once.</aside>
+</section>
+
+<section class="clause" id="basics">
+<h2>Name, seat, business</h2>
+<table>
+<thead><tr><th>Question</th><th>Decision</th><th>Checked</th></tr></thead>
+<tbody>
+<tr><td>Name and short form</td><td>{{company.name}}, {{company.short|allowed short form}}</td><td>{{name_check|register, trade mark and domain search: date and result}}</td></tr>
+<tr><td>Seat and address</td><td>{{company.seat|town of the seat}}, {{company.address|full address}}</td><td>{{address_right|who owns the premises and what document lets the company use them}}</td></tr>
+<tr><td>Business activity</td><td>{{activity|main activity in one sentence and the classification code}}</td><td>{{licence_check|licence or notification needed: yes, no, who checked}}</td></tr>
+<tr><td>Financial year</td><td>{{financial_year|for example calendar year; first year ends on}}</td><td></td></tr>
+<tr><td>Duration</td><td>{{duration|unlimited or until}}</td><td></td></tr>
+</tbody>
+</table>
+</section>
+
+<aside class="note">Write the activity widely enough for the next product, but check each code: some need a licence. A first financial year that ends in a few weeks means a full set of accounts for almost nothing. Many countries let you make the first year longer: ask the accountant.</aside>
+<section class="clause" id="capital">
+<h2>Capital and who takes what</h2>
+<p>The share capital is {{capital.total|amount and currency}}, divided into {{capital.shares|number}} shares of {{capital.nominal|nominal value of one share}} each.</p>
+<table>
+<thead><tr><th>Founder</th><th>Shares</th><th>Pays in</th><th>By when</th></tr></thead>
+<tbody>
+<tr data-each="founders"><td>{{.name|full name}}</td><td>{{.shares|number}}</td><td>{{.contribution|amount in cash or the thing contributed}}</td><td>{{.paid_by|date or "before filing"}}</td></tr>
+</tbody>
+</table>
+<p data-if="in_kind" data-label="a contribution in kind">Contribution in kind: {{in_kind_details|what exactly, who owns it today, how it was valued}}.</p>
+<p data-if="work_shares" data-label="shares for work, only where the form allows it">{{work_founder|name}} receives shares for work: {{work_details|kind of work, period, value and what happens if it stops}}.</p>
+<aside class="note">The usual mistake is a contribution "of work and know-how" in a form that does not accept it. In a Polish sp. z o.o. neither work nor a non-transferable right can be a contribution (KSH art. 14 § 1). An Estonian OÜ does not accept work either (Commercial Code § 142). A Polish PSA does. Code already written can be contributed, but valuing it costs money and time. Most teams pay small cash sums and transfer the code by a separate contract.</aside>
+<aside class="note">Do not choose the lowest legal capital only because it is allowed. The company has to pay its first invoices, and a loan from a founder in month two is a sign that this number was wrong.</aside>
+</section>
+
+<section class="clause" id="board">
+<h2>Who runs and represents the company</h2>
+<table>
+<thead><tr><th>Board member</th><th>Function</th><th>Address for service</th></tr></thead>
+<tbody>
+<tr data-each="board"><td>{{.name|full name}}</td><td>{{.role|function}}</td><td>{{.address|address for service}}</td></tr>
+</tbody>
+</table>
+<p data-if="representation=single" data-label="who signs for the company">Each board member represents the company alone.</p>
+<p data-if="representation=joint">Two board members act together, or one together with a holder of a commercial power of attorney.</p>
+<p data-if="representation=mixed">Each board member alone up to {{single_limit|amount and currency}}; two together above it. The founders know that a limit of this kind may work only inside the company.</p>
+<p data-if="term=indefinite" data-label="length of the board's term">Board members are appointed for an indefinite period.</p>
+<p data-if="term=fixed">Board members are appointed for {{term_years|number}} years.</p>
+<p data-if="supervisory" data-label="supervisory board or a similar body">A supervisory body is created with {{supervisory_members|names or number}} members, because {{supervisory_reason|reason}}.</p>
+<aside class="note">One signature is quick and risky, two are safe and slow. In most EU countries an outsider may rely on the representation shown in the register and is not bound by an internal limit in money (Directive (EU) 2017/1132, Art. 9). The matrix in the skill corporate-compliance is the place for internal limits. In Poland silence means joint representation for a board of several people (KSH art. 205 § 1) and a mandate that ends with the accounts for the first full year (art. 202 § 1). German law also starts from joint representation (GmbHG § 35).</aside>
+</section>
+
+<section class="clause" id="shares">
+<h2>Selling shares and leaving</h2>
+<p data-if="transfer=free" data-label="limits on selling shares">Shares may be sold without anyone's consent.</p>
+<p data-if="transfer=consent">A sale needs the consent of {{consent_by|the board or the shareholders}}, given within {{consent_days|number}} days. No answer in that time means {{consent_silence|consent or refusal}}.</p>
+<p data-if="transfer=preemption">The other shareholders have the first right to buy, in proportion to their shares, within {{consent_days|number}} days and at the price offered by the buyer.</p>
+<p data-if="redemption" data-label="redemption of a leaver's shares in the articles">The articles allow the company to redeem or call in shares without the holder's consent when: {{redemption_cases|the exact events, for example a founder stops working for the company before the end of vesting}}. The price is {{redemption_price|formula, checked against the legal minimum}}.</p>
+<aside class="note">A leaver clause that lives only in a contract gives a claim in court. One in the articles can take the shares back. The price has legal limits: in Poland compulsory redemption may not pay less than the net assets per share in the last accounts (KSH art. 199 § 2). Keep the articles, the founders' agreement and any vesting consistent: whoever drafts one must read the other.</aside>
+</section>
+
+<section class="clause" id="decisions">
+<h2>Decisions of the shareholders</h2>
+<p>Ordinary decisions need {{ordinary_majority|for example more than half of the votes cast}}.</p>
+<p>The following need {{special_majority|for example three quarters of the votes}}: {{special_matters|list, for example changing the articles, new shares, sale of the business, loans above an amount}}.</p>
+<p data-if="remote" data-label="meetings by video and votes in writing">Shareholders may meet by video and vote in writing or electronically.</p>
+<p data-if="extra_contributions" data-label="additional payments by shareholders">Shareholders may be asked for additional payments up to {{extra_limit|amount or multiple}} for each share, in proportion to their shares.</p>
+<p>If a vote ends in a tie: {{deadlock|for example mediation, then a buy-out offer}}.</p>
+<aside class="note">With two founders at 50 percent each, every majority rule is a veto. The rule for a tie usually belongs in the founders' agreement, not in the articles.</aside>
+</section>
+
+<section class="clause" id="open">
+<h2>Still open</h2>
+<table>
+<thead><tr><th>Question</th><th>Who answers</th><th>By</th></tr></thead>
+<tbody>
+<tr data-each="questions"><td>{{.question|question}}</td><td>{{.who|notary, lawyer, accountant, founder}}</td><td>{{.by|date}}</td></tr>
+</tbody>
+</table>
+</section>
+
+<section class="clause" id="signoff">
+<h2>Agreed by the founders</h2>
+<p>The founders confirm that this sheet shows what they agreed on {{date}}. It creates no duty to form the company.</p>
+</section>
+
+<table class="signatures">
+<tbody>
+<tr data-each="founders"><td>{{.name}}</td><td><span class="blank"></span></td></tr>
+</tbody>
+</table>
+</body>
+</html>

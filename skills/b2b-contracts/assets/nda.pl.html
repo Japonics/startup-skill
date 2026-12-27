@@ -10,13 +10,14 @@
 <p class="meta">Data zawarcia: {{date|data ostatniego podpisu, na przykład 1 lutego 2027, bez "r."}} r.</p>
 
 <table>
-<thead><tr><th>Strona</th><th>Firma i numer w rejestrze</th><th>Adres i e-mail do doręczeń</th><th>Reprezentacja</th></tr></thead>
+<thead><tr><th>Strona</th><th>Nazwa i numer w rejestrze</th><th>Adres i e-mail do doręczeń</th><th>Reprezentacja</th></tr></thead>
 <tbody>
 <tr><td><strong>{{ours.short|skrócona nazwa naszej firmy}}</strong></td><td>{{ours.name|pełna firma z rejestru}}, {{ours.register|rejestr i numer, na przykład KRS albo CEIDG}}</td><td>{{ours.address|adres siedziby}}<br>{{ours.email|e-mail czytany w każdy dzień roboczy}}</td><td>{{ours.signatory|imię, nazwisko i funkcja}}</td></tr>
-<tr><td><strong>{{theirs.short|skrócona nazwa drugiej strony}}</strong></td><td>{{theirs.name|pełna firma z rejestru}}, {{theirs.register|rejestr i numer, na przykład KRS albo CEIDG}}</td><td>{{theirs.address|adres siedziby}}<br>{{theirs.email|e-mail drugiej strony do zawiadomień}}</td><td>{{theirs.signatory|imię, nazwisko i funkcja}}</td></tr>
+<tr><td><strong>{{theirs.short|skrócona nazwa drugiej strony}}</strong></td><td>{{theirs.name|pełna firma z rejestru albo imię i nazwisko osoby prywatnej}}, {{theirs.register|rejestr i numer, na przykład KRS albo CEIDG; u osoby prywatnej data urodzenia}}</td><td>{{theirs.address|adres siedziby}}<br>{{theirs.email|e-mail drugiej strony do zawiadomień}}</td><td>{{theirs.signatory|imię, nazwisko i funkcja}}</td></tr>
 </tbody>
 </table>
 <aside class="note">Przepisz nazwy i numery z KRS albo CEIDG, a nie ze stopki e-maila. Sprawdź tam sposób reprezentacji. Jeżeli zarząd jest wieloosobowy, a umowa spółki milczy, potrzeba dwóch członków zarządu albo członka zarządu z prokurentem (KSH art. 205 § 1). Zajrzyj też do umowy spółki, czy wyłącza art. 230 KSH: references/form-and-signature.md, część 4.</aside>
+<aside class="note"><strong>Kto jest po drugiej stronie?</strong> <strong>Możliwy wspólnik:</strong> wersja wzajemna, podpisuje osoba, a zanim powstanie spółka, każdy założyciel podpisuje we własnym imieniu. Ta umowa nie rozstrzyga, do kogo należy to, co razem zbudujecie. Od tego są umowa założycieli i przeniesienie praw. <strong>Współpracownik:</strong> poufność powinna już być w umowie o świadczenie usług. NDA nie przenosi praw do kodu ani grafik i nie powinno zawierać zakazu pracy dla innych klientów. Do praw użyj umowy z umiejętności ip-and-open-source. <strong>Inwestor:</strong> większość nie podpisze NDA, żeby przeczytać prezentację. Nie nalegaj. Wyślij materiał bez tajemnic, a o wersję jednostronną poproś wtedy, gdy poważny inwestor chce zobaczyć kod, umowy z klientami albo data room. W wiadomości napisz, że rozmowy są poufne: kto dostał w negocjacjach informacje z takim zastrzeżeniem, nie może ich ujawnić ani użyć do własnych celów (KC art. 72[1]). Prowadź listę, co, komu i kiedy pokazano.</aside>
 
 <section class="clause" id="purpose">
 <h2>Cel</h2>
@@ -40,11 +41,13 @@
 <section class="clause" id="duties">
 <h2>Obowiązki Odbiorcy</h2>
 <p>Odbiorca używa Informacji Poufnych tylko w Celu i chroni je co najmniej tak starannie jak własne informacje poufne. Udostępnia je tylko pracownikom, współpracownikom, spółkom ze swojej grupy i doradcom, którzy potrzebują ich w Celu i są zobowiązani do poufności.</p>
+<p>Odbiorca nie rozkłada na części, nie dekompiluje i nie bada otrzymanego produktu, próbki ani oprogramowania po to, żeby ustalić, jak działa, chyba że takie prawo daje mu ustawa.</p>
 <p>Za działania i zaniechania osób i firm, którym Odbiorca udostępnił informacje, Odbiorca odpowiada jak za własne.</p>
 <p data-if="ai_tools_limited" data-label="zakaz wpisywania informacji do narzędzi AI, które się na nich uczą">Odbiorca nie wprowadza Informacji Poufnych do usługi sztucznej inteligencji, której dostawca może ich używać do trenowania modeli albo do innych własnych celów.</p>
 <p>Jeżeli ujawnienia wymaga przepis, sąd albo organ, Odbiorca ujawnia tylko to, co konieczne, i uprzedza o tym Ujawniającego, o ile prawo na to pozwala.</p>
 <p>Jeżeli Odbiorca dowie się, że Informacje Poufne zaginęły albo że widziała je lub użyła ich osoba nieuprawniona, zawiadamia Ujawniającego bez zbędnej zwłoki i pomaga ograniczyć szkodę.</p>
-<p>Ta umowa nie zabrania nikomu zgłaszania naruszeń prawa organom ani w inny sposób, który prawo chroni.</p>
+<p>Ta umowa nie zabrania nikomu zgłaszania naruszeń prawa wewnątrz organizacji, organom ani w inny sposób, który prawo chroni. Za takie zgłoszenie nie grożą konsekwencje z tej umowy.</p>
+<aside class="note">Nie usuwaj ostatniego zdania. Praw sygnalisty nie można się zrzec, a prawidłowe zgłoszenie nie rodzi odpowiedzialności, także za ujawnienie tajemnicy przedsiębiorstwa (ustawa z 14 czerwca 2024 r. o ochronie sygnalistów, art. 16 i 17). Zdanie o badaniu produktu jest potrzebne, bo bez niego wolno badać produkt, który ma się legalnie w ręku (dyrektywa (UE) 2016/943, art. 3 ust. 1 lit. b). Części uprawnień użytkownika programu nie można wyłączyć umową, stąd słowa "chyba że takie prawo daje mu ustawa".</aside>
 <aside class="note">Sprawdź, czy Ty też dotrzymasz zakazu dotyczącego AI. Liczą się także narzędzia do notatek ze spotkań i asystenci programisty. Jeżeli Twoje narzędzie może uczyć się na wpisanych danych, zmień ustawienie albo narzędzie przed podpisem.</aside>
 </section>
 

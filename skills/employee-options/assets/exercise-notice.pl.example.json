@@ -1,0 +1,36 @@
+{
+  "_note": "PRZYKŁAD ZMYŚLONY. Spółka, osoby i liczby nie istnieją.",
+  "company": {
+    "name": "Notatnik P.S.A.",
+    "register": "KRS 0000000000 (numer zmyślony)",
+    "address": "ul. Przykładowa 1, 00-000 Warszawa",
+    "email": "opcje@notatnik.example",
+    "signatory": "Anna Przykładowa, prezes zarządu"
+  },
+  "participant": {
+    "name": "Jan Wzorcowy",
+    "address": "ul. Zmyślona 2, 00-000 Kraków"
+  },
+  "plan_name": "Program Opcji 2027",
+  "grant_date": "1 marca 2027",
+  "grant_id": "G-001",
+  "conditional_on_exit": false,
+  "exit_description": "",
+  "exit_long_stop": "",
+  "payment": "transfer",
+  "tax_due": false,
+  "tax_amount": "",
+  "shareholders_agreement": true,
+  "vested_units": "12 000",
+  "exercised_units": "6000",
+  "share_name": "akcje zwykłe serii C",
+  "strike": "6,00 zł",
+  "total_price": "36 000 zł",
+  "bank_account": "PL00 0000 0000 0000 0000 0000 0000 (zmyślony)",
+  "payment_date": "15 października 2030",
+  "information_age": "30 dni",
+  "_status": {
+    "reviewed_by": null,
+    "reviewed_on": null
+  }
+}

@@ -1,0 +1,67 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="review" content="lawyer">
+<title>Cap table statement</title>
+</head>
+<body>
+<h1>Statement of who holds the company</h1>
+<p class="meta">State on {{as_of|date for which the statement is true}}. Made for {{recipient|who receives it, for example the investor and the round}}.</p>
+<aside class="note">This paper describes, it does not create anything. A share exists because of the founding document, a resolution, a transfer in the right form and the register, never because of this table. Make it from <code>cap-table.json</code> after you have compared that file with the signed documents and the register. If the two disagree, do not sign: correct the register with a lawyer first.</aside>
+<aside class="note"><strong>Form.</strong> Ordinary writing is enough, because it transfers nothing. An investor will usually repeat its content as a warranty in the investment agreement, and then a mistake costs money. <strong>Which record counts, by country:</strong> Poland, sp. z o.o.: share register kept by the board and the list of shareholders filed with the court (KSH Art. 188); PSA: register of shareholders kept by an authorised firm or a notary (KSH Art. 300(30) and 300(31)). Germany, GmbH: the list in the commercial register, towards the company only a person on that list counts as holder (GmbHG § 16(1), § 40). Netherlands, BV: register kept by the board (BW 2:194). Estonia, OÜ: since September 2023 as a rule the commercial register (Commercial Code § 182), with exceptions. United Kingdom, Ltd: the company's own register of members (Companies Act 2006, s. 113). France, SAS: the register of share movements and the shareholders' accounts: ask the lawyer for the current article. Other country: ask which record decides who is a shareholder.</aside>
+
+<section class="clause" id="company">
+<h2>The company</h2>
+<p>{{company.name|full company name}}, {{company.register|register and number}}, {{company.address|registered address}} (the <strong>Company</strong>).</p>
+<p>The share capital is {{company.capital|amount and currency, as in the register}} and is divided into {{company.shares|number}} shares{{company.nominal|, each with a nominal value of ..., or: without nominal value}}.</p>
+</section>
+
+<section class="clause" id="shares">
+<h2>Shares that exist today</h2>
+<p>These persons hold all shares in the Company:</p>
+<table>
+<thead><tr><th>Holder</th><th>Class and numbers</th><th>Shares</th><th>Of all shares</th><th>Paid up</th></tr></thead>
+<tbody><tr data-each="holders"><td>{{.name|holder as in the register}}</td><td>{{.class|class and share numbers}}</td><td>{{.shares|number}}</td><td>{{.percent|percent}}</td><td>{{.paid|yes, or what is still owed}}</td></tr></tbody>
+</table>
+<p>This table agrees with {{record|the record that counts in the country, and the date of the extract or list}}.</p>
+<p data-if="pending" data-label="a change is signed and not yet in the register">The following change has been signed and is not yet in that record: {{pending_what|the change, the document, the date it was filed}}.</p>
+<p data-if="vesting" data-label="some shares are subject to vesting">Some of these shares can be bought back or taken back if the holder leaves: {{vesting_what|whose, how many are earned today, which document}}.</p>
+<p data-if="encumbered" data-label="shares carry a pledge or another right">Shares carry these rights of others: {{encumbered_what|pledge, usufruct, seizure: whose shares, in whose favour}}.</p>
+<p data-if="!encumbered">The board knows of no pledge, usufruct or seizure of any share.</p>
+<aside class="note">Percentages here count shares that exist, without options and convertibles. The next clause counts the promises. Investors mix the two up, and so do founders.</aside>
+</section>
+
+<section class="clause" id="promises">
+<h2>Rights to future shares</h2>
+<p data-if="!has_promises">Nobody has a right to receive shares in the Company in the future: there are no options, no convertible loans or similar agreements and no promises.</p>
+<p data-if="has_promises" data-label="somebody has a right to future shares">These persons have a right to receive shares, or have been promised some:</p>
+<table data-if="has_promises">
+<thead><tr><th>Who</th><th>What</th><th>Main terms</th><th>Document and date</th></tr></thead>
+<tbody><tr data-each="promises"><td>{{.who|person or group, for example employees}}</td><td>{{.what|options, convertible loan, SAFE, promise}}</td><td>{{.terms|number, or amount, cap, discount, due date}}</td><td>{{.document|title and date, or: none, only spoken}}</td></tr></tbody>
+</table>
+<p data-if="pool" data-label="an option pool is approved">An option pool of {{pool_total|number}} shares has been approved by {{pool_document|resolution and date}}. Of these, {{pool_free|number}} are not granted.</p>
+<p>Counted fully diluted, which means all shares, granted options and the free pool, without convertible instruments, the total is {{fully_diluted|number}}.</p>
+<p data-if="has_promises">What convertible instruments turn into depends on a future round. It is not stated here.</p>
+<aside class="note">List spoken promises too. A promise to a first developer that appears after closing is a breach of the warranty the founders gave. Keep people who are not shareholders as a group where you can, for example "7 employees": the investor's lawyer sees names in the data room, on a lawful basis.</aside>
+</section>
+
+<section class="clause" id="agreements">
+<h2>Agreements about the shares</h2>
+<p data-if="agreements" data-label="there are agreements about shares">These agreements limit how shares are sold or how votes are cast, or give somebody a right to buy: {{agreements_list|founders' agreement, shareholders' agreement, side letters, with dates}}.</p>
+<p data-if="!agreements">The board knows of no agreement that limits how shares are sold or how votes are cast, other than the articles of association.</p>
+</section>
+
+<section class="clause" id="statement">
+<h2>What the board states</h2>
+<p>The board has compared this statement with the Company's documents and with the record named in clause <a data-ref="shares"></a>. To its knowledge the statement is complete and correct on the date at the top.</p>
+<p>This statement is information. It creates, transfers and proves no right to a share. If it differs from the signed documents or the register, those decide. Later changes are not in it.</p>
+<aside class="note">"To its knowledge" is there on purpose. If the investor asks to delete it, the promise belongs in the investment agreement, with limits on amount and time negotiated by your lawyer. Who signs: the board as it represents the company under the register. Whether all members sign or one is enough depends on the articles.</aside>
+</section>
+
+<table class="signatures">
+<tr><td><strong>For {{company.name}}</strong></td></tr>
+<tr data-each="signatories"><td>{{.name|name and function}}<br><br><span class="blank"></span><br>Date: <span class="blank"></span></td></tr>
+</table>
+</body>
+</html>

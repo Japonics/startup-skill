@@ -1,0 +1,23 @@
+{
+  "_comment": "MADE-UP EXAMPLE. Replace every value. 'person' is a role or a code, never a name. strike is the exercise price of an option or the base price of a virtual unit.",
+  "currency": "EUR",
+  "country": "ee",
+  "instrument": "options",
+  "fully_diluted": 1200000,
+  "pool": { "units": 120000, "shareholders_approved_on": "2027-01-15", "returned_units_reusable": true },
+  "plan": {
+    "vesting_months": 48, "cliff_months": 12, "step_months": 1, "life_years": 10,
+    "leaver_months": null, "serious_breach_ends_vested": true, "earliest_exercise_months": 36
+  },
+  "grants": [
+    { "id": "G-001", "person": "dev-1", "contract": "employee", "units": 12000, "strike": 1.5, "granted_on": "2027-02-01", "board_approved_on": "2027-01-28", "accepted_on": "2027-02-01", "vesting_start": "2026-09-01" },
+    { "id": "G-002", "person": "sales-1", "contract": "employee", "units": 6000, "strike": 1.5, "granted_on": "2027-02-01", "board_approved_on": "2027-01-28", "accepted_on": "2027-02-03", "left_on": "2028-08-31", "leave_reason": "ordinary" },
+    { "id": "G-003", "person": "design-1", "contract": "board", "units": 9000, "strike": 1.5, "granted_on": "2027-06-01", "board_approved_on": "2027-05-20", "accepted_on": "2027-06-01", "paused_months": 2 }
+  ],
+  "exit": {
+    "debts_and_costs": 400000,
+    "shares_without_preference": 840000,
+    "preferences": [ { "name": "Seed fund", "amount": 1000000, "shares": 240000, "participating": false } ],
+    "accelerate": false
+  }
+}

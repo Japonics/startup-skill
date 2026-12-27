@@ -1,0 +1,313 @@
+{
+  "id": "technology-costs",
+  "type": "calculator",
+  "title": {
+    "en": "Your monthly technology bill",
+    "pl": "Miesięczny rachunek za technologię"
+  },
+  "intro": {
+    "en": "Copy the prices from the providers' pages on the day you count. All defaults are invented examples for two people and a small app. Amounts without VAT.",
+    "pl": "Przepisz ceny ze stron dostawców w dniu liczenia. Wszystkie wartości startowe to zmyślone przykłady dla dwóch osób i małej aplikacji. Kwoty bez VAT."
+  },
+  "inputs": [
+    {
+      "id": "people",
+      "label": {
+        "en": "People in the company",
+        "pl": "Osoby w firmie"
+      },
+      "value": 2,
+      "min": 1,
+      "max": 200,
+      "step": 1
+    },
+    {
+      "id": "mail",
+      "label": {
+        "en": "Email and documents per person",
+        "pl": "Poczta i dokumenty na osobę"
+      },
+      "hint": {
+        "en": "Invented example. Enter the price from the provider's page.",
+        "pl": "Zmyślony przykład. Wpisz cenę ze strony dostawcy."
+      },
+      "unit": {
+        "en": "€ a month",
+        "pl": "€ miesięcznie"
+      },
+      "value": 10,
+      "min": 0,
+      "max": 200,
+      "step": 0.1
+    },
+    {
+      "id": "seats",
+      "label": {
+        "en": "Paid AI assistant accounts",
+        "pl": "Płatne konta asystenta AI"
+      },
+      "value": 1,
+      "min": 0,
+      "max": 200,
+      "step": 1
+    },
+    {
+      "id": "seatprice",
+      "label": {
+        "en": "Price of one AI account",
+        "pl": "Cena jednego konta AI"
+      },
+      "hint": {
+        "en": "Invented example. Enter the price from the provider's page.",
+        "pl": "Zmyślony przykład. Wpisz cenę ze strony dostawcy."
+      },
+      "unit": {
+        "en": "a month",
+        "pl": "miesięcznie"
+      },
+      "value": 30,
+      "min": 0,
+      "max": 500,
+      "step": 1
+    },
+    {
+      "id": "hosting",
+      "label": {
+        "en": "Website and app hosting",
+        "pl": "Hosting strony i aplikacji"
+      },
+      "hint": {
+        "en": "Invented example. Enter the price from the provider's page.",
+        "pl": "Zmyślony przykład. Wpisz cenę ze strony dostawcy."
+      },
+      "unit": {
+        "en": "a month",
+        "pl": "miesięcznie"
+      },
+      "value": 30,
+      "min": 0,
+      "max": 5000,
+      "step": 1
+    },
+    {
+      "id": "db",
+      "label": {
+        "en": "Database with backups",
+        "pl": "Baza danych z kopiami"
+      },
+      "hint": {
+        "en": "Invented example. Enter the price from the provider's page.",
+        "pl": "Zmyślony przykład. Wpisz cenę ze strony dostawcy."
+      },
+      "unit": {
+        "en": "a month",
+        "pl": "miesięcznie"
+      },
+      "value": 30,
+      "min": 0,
+      "max": 5000,
+      "step": 1
+    },
+    {
+      "id": "usage",
+      "label": {
+        "en": "Usage charges: AI API, texts, email",
+        "pl": "Opłaty za użycie: API AI, SMS-y, e-maile"
+      },
+      "hint": {
+        "en": "Multiply the unit price by your expected use",
+        "pl": "Pomnóż cenę jednostkową przez spodziewane użycie"
+      },
+      "unit": {
+        "en": "a month",
+        "pl": "miesięcznie"
+      },
+      "value": 15,
+      "min": 0,
+      "max": 50000,
+      "step": 1
+    },
+    {
+      "id": "small",
+      "label": {
+        "en": "Small tools per person",
+        "pl": "Drobne narzędzia na osobę"
+      },
+      "hint": {
+        "en": "For example a password manager and a code repository.",
+        "pl": "Na przykład menedżer haseł i repozytorium kodu."
+      },
+      "unit": {
+        "en": "a month",
+        "pl": "miesięcznie"
+      },
+      "value": 10,
+      "min": 0,
+      "max": 1000,
+      "step": 1
+    },
+    {
+      "id": "hours",
+      "label": {
+        "en": "Hours of upkeep a month",
+        "pl": "Godziny utrzymania miesięcznie"
+      },
+      "hint": {
+        "en": "Updates, bugs, backups, customer questions.",
+        "pl": "Aktualizacje, błędy, kopie, pytania klientów."
+      },
+      "unit": {
+        "en": "hours",
+        "pl": "godz."
+      },
+      "value": 4,
+      "min": 0,
+      "max": 400,
+      "step": 1
+    },
+    {
+      "id": "rate",
+      "label": {
+        "en": "Hourly rate for upkeep",
+        "pl": "Stawka za godzinę utrzymania"
+      },
+      "hint": {
+        "en": "Use the rate from your quote, or the value of your own time.",
+        "pl": "Weź stawkę z oferty albo wartość własnego czasu."
+      },
+      "unit": {
+        "en": "€",
+        "pl": "€"
+      },
+      "value": 40,
+      "min": 0,
+      "max": 500,
+      "step": 1
+    },
+    {
+      "id": "usd",
+      "label": {
+        "en": "Euros per one unit of the currency of AI, hosting, database, usage and small tools",
+        "pl": "Ile euro za jednostkę waluty: AI, hosting, baza, użycie i drobne narzędzia"
+      },
+      "hint": {
+        "en": "1 means those prices are in euro. For another currency enter today's ECB rate.",
+        "pl": "1 oznacza ceny w euro. Dla innej waluty wpisz dzisiejszy kurs EBC."
+      },
+      "unit": {
+        "en": "€",
+        "pl": "€"
+      },
+      "value": 1,
+      "min": 0.01,
+      "max": 20,
+      "step": 0.001
+    },
+    {
+      "id": "domain",
+      "label": {
+        "en": "Domain, per year",
+        "pl": "Domena, rocznie"
+      },
+      "hint": {
+        "en": "Invented example. Enter the renewal price, not the first year.",
+        "pl": "Zmyślony przykład. Wpisz cenę odnowienia, nie pierwszego roku."
+      },
+      "unit": {
+        "en": "€",
+        "pl": "€"
+      },
+      "value": 15,
+      "min": 0,
+      "max": 1000,
+      "step": 1
+    }
+  ],
+  "outputs": [
+    {
+      "id": "tools",
+      "label": {
+        "en": "Tools and services a month",
+        "pl": "Narzędzia i usługi miesięcznie"
+      },
+      "formula": "people * mail + (seats * seatprice + hosting + db + usage + people * small) * usd + domain / 12",
+      "format": "money",
+      "currency": "EUR"
+    },
+    {
+      "id": "upkeep",
+      "label": {
+        "en": "Upkeep a month",
+        "pl": "Utrzymanie miesięcznie"
+      },
+      "formula": "hours * rate",
+      "format": "money",
+      "currency": "EUR"
+    },
+    {
+      "id": "month",
+      "label": {
+        "en": "Total a month",
+        "pl": "Razem miesięcznie"
+      },
+      "formula": "tools + upkeep",
+      "format": "money",
+      "currency": "EUR",
+      "primary": true
+    },
+    {
+      "id": "year",
+      "label": {
+        "en": "Total a year",
+        "pl": "Razem rocznie"
+      },
+      "formula": "month * 12",
+      "format": "money",
+      "currency": "EUR"
+    }
+  ],
+  "verdicts": [
+    {
+      "when": "hours == 0",
+      "tone": "warn",
+      "text": {
+        "en": "Somebody will have to keep this running, even if you do not know who yet. Enter at least two hours.",
+        "pl": "Ktoś będzie musiał to utrzymywać, nawet jeśli jeszcze nie wiesz kto. Wpisz co najmniej dwie godziny."
+      }
+    },
+    {
+      "when": "tools > people * 150",
+      "tone": "warn",
+      "text": {
+        "en": "That is a lot for a small team. Check which accounts and plans anyone has actually opened in the last month.",
+        "pl": "To dużo jak na mały zespół. Sprawdź, które konta i plany ktoś naprawdę otworzył w ostatnim miesiącu."
+      }
+    },
+    {
+      "when": "true",
+      "tone": "good",
+      "text": {
+        "en": "Put this amount in your runway as a fixed cost and add 20% for surprises.",
+        "pl": "Wpisz tę kwotę do runwayu jako koszt stały i dodaj 20% na niespodzianki."
+      }
+    }
+  ],
+  "note": {
+    "en": "Building the product and payment fees are not included. Check plan limits as well as prices: business use, users, storage, backups. The thresholds are our rule of thumb.",
+    "pl": "Bez kosztu budowy produktu i opłat za płatności. Poza cenami sprawdź limity planów: użytek firmowy, liczbę osób, miejsce i kopie. Progi to nasza zasada orientacyjna."
+  },
+  "article": {
+    "title": {
+      "pl": "Ile kosztuje technologia na start",
+      "en": "What technology costs at the start"
+    },
+    "url": {
+      "en": "https://japonics.io/startups/cookbook/technology-costs",
+      "pl": "https://japonics.io/startupy/cookbook/ile-kosztuje-technologia"
+    },
+    "chapter": "money",
+    "checkedOn": "2026-12-22",
+    "validUntil": "2027-03-22",
+    "review": null
+  }
+}

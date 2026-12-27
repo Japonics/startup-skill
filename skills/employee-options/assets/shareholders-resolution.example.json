@@ -1,0 +1,73 @@
+{
+  "_note": "MADE-UP EXAMPLE. Company, people and figures are invented.",
+  "company": {
+    "name": "Tidelog OÜ",
+    "register": "Estonian Commercial Register, no. 00000000 (invented)",
+    "address": "Example 1, 10000 Tallinn, Estonia"
+  },
+  "resolution_place": "Tallinn",
+  "resolution_date": "15 January 2027",
+  "resolution_number": "1/2027",
+  "procedure": "meeting",
+  "represented": "100%",
+  "instrument": "option",
+  "pool_percent": "10%",
+  "capital_step": "conditional",
+  "existing_source": "",
+  "authorised_body": "",
+  "preemption_excluded": true,
+  "low_price_allowed": false,
+  "lowest_price": "",
+  "management_grants": false,
+  "notice_date": "7 January 2027",
+  "chair": "Mari Example",
+  "plan_name": "Team Option Plan 2027",
+  "plan_version": "1.0 of 15 January 2027",
+  "share_name": "ordinary shares",
+  "pool_units": "120,000",
+  "fully_diluted": "1,200,000",
+  "holders": [
+    {
+      "name": "Mari Example",
+      "units": "504,000",
+      "before": "46.67%",
+      "after": "42.00%"
+    },
+    {
+      "name": "Peeter Sample",
+      "units": "336,000",
+      "before": "31.11%",
+      "after": "28.00%"
+    },
+    {
+      "name": "Example Seed Fund",
+      "units": "240,000",
+      "before": "22.22%",
+      "after": "20.00%"
+    },
+    {
+      "name": "Pool",
+      "units": "120,000",
+      "before": "0.00%",
+      "after": "10.00%"
+    }
+  ],
+  "conditional_amount": "EUR 1,200 (nominal value EUR 0.01 each)",
+  "authority_until": "31 December 2042",
+  "circle": "employees and management board members of the Company and its subsidiaries",
+  "issue_price": "at least the market value on the day of the grant, set by the management board under the plan",
+  "administrator": "The management board",
+  "management_grant_rows": [],
+  "special_signatory": "",
+  "votes_for": "1,080,000",
+  "votes_against": "0",
+  "votes_abstain": "0",
+  "majority": "three quarters",
+  "effective": "on entry of the conditional increase in the register",
+  "signatory_a": "Mari Example, 504,000 shares",
+  "signatory_b": "Peeter Sample, 336,000 shares",
+  "_status": {
+    "reviewed_by": null,
+    "reviewed_on": null
+  }
+}

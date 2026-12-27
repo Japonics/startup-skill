@@ -1,0 +1,88 @@
+<!doctype html>
+<html lang="pl">
+<head>
+<meta charset="utf-8">
+<meta name="review" content="both">
+<title>Umowa przyznania</title>
+</head>
+<body>
+<h1>Umowa przyznania</h1>
+<p class="meta">Przyznanie nr {{grant_id|numer z ewidencji, na przykład G-001}} na podstawie: {{plan_name|nazwa programu}}, wersja regulaminu {{plan_version|wersja}}. Data przyznania: {{grant_date|data nie wcześniejsza niż uchwała, bez "r."}} r.</p>
+
+<table>
+<thead><tr><th>Strona</th><th>Nazwa</th><th>Adres i e-mail</th></tr></thead>
+<tbody>
+<tr><td>Spółka</td><td>{{company.name|pełna firma z rejestru}}, {{company.register|rejestr i numer}}, reprezentacja: {{company.signatory|imię, nazwisko i funkcja osoby uprawnionej do podpisu}}</td><td>{{company.address|adres siedziby}}<br>{{company.email|e-mail spółki do spraw programu}}</td></tr>
+<tr><td>Uczestnik</td><td>{{participant.name|imię i nazwisko}}</td><td>{{participant.address|adres zamieszkania}}<br>{{participant.email|prywatny e-mail, nie służbowy}}</td></tr>
+</tbody>
+</table>
+<aside class="note">Ta umowa działa z oboma programami: ustaw instrument na option (akcje PSA) albo virtual (wypłata). Forma: pisemna, z podpisem obu stron albo z kwalifikowanymi podpisami elektronicznymi. Nie używaj wariantu option w spółce z o.o.: zbycie udziałów wymaga podpisów poświadczonych notarialnie (KSH art. 180 § 1), a objęcie nowych aktu notarialnego (art. 259). Z członkiem zarządu umowę podpisuje rada nadzorcza albo pełnomocnik powołany uchwałą (KSH art. 210 § 1, art. 300[67] § 1, art. 300[79] § 1), a nie kolega z zarządu. W umowie z pracownikiem obowiązuje język polski (ustawa o języku polskim, art. 7 i 8).</aside>
+
+<section class="clause" id="terms">
+<h2>Przyznanie w liczbach</h2>
+<table>
+<tbody>
+<tr data-if="instrument=option" data-label="co jest przyznawane: option (prawo do akcji) albo virtual (prawo do wypłaty)"><td>Przedmiot</td><td>Opcje, z których każda jest prawem do objęcia albo nabycia jednej akcji: {{share_name|rodzaj albo seria akcji}}</td></tr>
+<tr data-if="instrument=virtual"><td>Przedmiot</td><td>Jednostki, z których każda jest prawem do wypłaty przy Wyjściu. Bez udziałów i akcji</td></tr>
+<tr><td>Liczba</td><td>{{units|liczba}}</td></tr>
+<tr><td>Część całości w dniu przyznania</td><td>{{percent|na przykład 1,00%}} z {{fully_diluted|liczba}} w pełnym rozwodnieniu. Nowe rundy ją zmniejszą</td></tr>
+<tr data-if="instrument=option"><td>Cena Wykonania</td><td>{{strike|cena za jedną akcję, z walutą}} za jedną akcję, {{strike_total|liczba pomnożona przez cenę}} za wszystkie</td></tr>
+<tr data-if="instrument=virtual"><td>Cena Bazowa</td><td>{{strike|kwota, z walutą}}, odejmowana od wypłaty za każdą Jednostkę</td></tr>
+<tr><td>Wartość jednego zwykłego udziału albo akcji przyjęta do ceny</td><td>{{share_value|kwota, z walutą}}, według zapisu z dnia {{valuation_date|data zapisu wyceny, bez "r."}} r.</td></tr>
+<tr><td>Początek nabywania praw</td><td>{{vesting_start|data, bez "r."}} r.</td></tr>
+<tr><td>Pierwsza nabyta część</td><td>{{cliff_date|data końca pierwszego okresu, bez "r."}} r.: {{cliff_units|liczba nabywana w tym dniu}}</td></tr>
+<tr><td>Nabycie całości</td><td>{{vesting_end|data, bez "r."}} r., w częściach na koniec każdego okresu: {{vesting_step|miesiąc albo kwartał}}</td></tr>
+<tr><td>Wygasa najpóźniej</td><td>{{end_date|ostatni dzień istnienia praw, bez "r."}} r.</td></tr>
+<tr><td>Przyznał</td><td>{{approved_by|organ, na przykład zarząd albo zgromadzenie wspólników}}, uchwała z dnia {{board_date|data uchwały o tym przyznaniu, bez "r."}} r.</td></tr>
+</tbody>
+</table>
+</section>
+
+<section class="clause" id="rules">
+<h2>Regulamin</h2>
+<p>Spółka przyznaje Uczestnikowi prawa z tabeli, a Uczestnik je przyjmuje. Regulamin wskazanego wyżej programu jest częścią tej umowy. Wyrazy pisane wielką literą mają znaczenie z regulaminu.</p>
+<p>Uczestnik otrzymał regulamin i proste wyjaśnienie dnia {{documents_received_on|data, bez "r."}} r., miał czas na ich przeczytanie i mógł skorzystać z porady.</p>
+<p data-if="special_terms" data-label="to przyznanie odstępuje od regulaminu">To przyznanie odstępuje od regulaminu w następującym zakresie: {{special_terms_text|wskaż postanowienie regulaminu i inną zasadę}}.</p>
+</section>
+
+<section class="clause" id="honest">
+<h2>Co Uczestnik powinien wiedzieć</h2>
+<p>Przyznane prawa mogą okazać się nic niewarte. Stanie się tak, jeżeli Spółka nie zostanie sprzedana albo jeżeli długi, uprzywilejowanie inwestorów i cena z tabeli będą wyższe niż wpływy ze sprzedaży.</p>
+<p>W dniu przyznania inwestorzy mają prawo otrzymać przed posiadaczami zwykłych udziałów albo akcji następującą kwotę: {{preferences_total|suma uprzywilejowania przy sprzedaży, z walutą, albo "zero"}}. Nowe rundy zwykle ją zwiększają.</p>
+<p>Nikt w Spółce nie obiecał Uczestnikowi wartości, daty sprzedaży ani skutku podatkowego. Przykłady w prostym wyjaśnieniu są tylko przykładami.</p>
+<p data-if="pay_reduced" data-label="osoba zgodziła się na niższe wynagrodzenie w zamian">Uczestnik zgodził się na niższe wynagrodzenie między innymi z powodu tego przyznania. Wynagrodzenie nie jest niższe niż minimalne.</p>
+</section>
+
+<section class="clause" id="offer-information" data-if="instrument=option">
+<h2>Informacja o ofercie papierów wartościowych</h2>
+<p>Spółka oferuje Uczestnikowi liczbę i rodzaj akcji z tabeli, aby wynagrodzić pracę i dać zespołowi udział we wzroście Spółki. Szczegóły oferty są w tej umowie i w regulaminie. Dla tej oferty nie zatwierdzono prospektu.</p>
+<aside class="note">Oferta dla obecnych i byłych członków organów i pracowników nie wymaga prospektu, jeżeli dostaną dokument o liczbie i charakterze papierów oraz o powodach i szczegółach oferty (rozporządzenie (UE) 2017/1129, art. 1 ust. 4 lit. i). Osób na B2B ten wyjątek nie wymienia. Poszukaj dla nich innego, na przykład dla mniej niż 150 osób w państwie. PSA nie może kierować akcji do obrotu zorganizowanego (KSH art. 300[36]).</aside>
+</section>
+
+<section class="clause" id="tax">
+<h2>Podatek</h2>
+<p data-if="scheme=none" data-label="zasada opodatkowania: none, emi, bspce, nl_startup, ee_option albo pl_incentive">Spółka nie korzysta przy tym przyznaniu ze szczególnej zasady opodatkowania. Spodziewa się podatku w następującej chwili: {{tax_moment|kiedy i jak, na przykład przy wypłacie, jak od wynagrodzenia}}.</p>
+<p data-if="scheme=pl_incentive">Opcje przyznano w programie motywacyjnym w rozumieniu art. 24 ust. 11b w związku z ust. 11 i 12b ustawy o podatku dochodowym od osób fizycznych. Jeżeli warunki tych przepisów są spełnione, przychód powstaje dopiero przy odpłatnym zbyciu akcji. Uczestnik oświadcza, że w dniu przyznania otrzymuje od Spółki świadczenia z tytułu określonego w art. 12 albo 13 tej ustawy: {{scheme_fact|tytuł przychodu, na przykład umowa o pracę, powołanie do zarządu, umowa zlecenia}}.</p>
+<p data-if="scheme=emi|bspce|nl_startup|ee_option">Do przyznania ma mieć zastosowanie zagraniczna zasada opodatkowania. Strony używają angielskiej wersji tej umowy.</p>
+<p>Spółka podała te informacje w dobrej wierze, według stanu z dnia przyznania. Prawo może się zmienić. Jeżeli przed rozliczeniem Uczestnik przeniesie miejsce pracy albo rezydencję podatkową do innego kraju, zawiadamia o tym Spółkę.</p>
+</section>
+
+<section class="clause" id="data">
+<h2>Dane i poufność</h2>
+<p>Uczestnik zachowuje liczby z tej umowy w poufności, ale może je pokazać doradcom i najbliższej rodzinie oraz mówić o własnym wynagrodzeniu w zakresie, który chroni prawo. Spółka przetwarza dane Uczestnika tak, jak opisują to regulamin i informacja o danych dla zespołu.</p>
+</section>
+
+<section class="clause" id="final">
+<h2>Postanowienia końcowe</h2>
+<p>Ta umowa i regulamin zawierają wszystko, co strony ustaliły o tym przyznaniu. Zastępują wcześniejsze obietnice dotyczące udziałów, akcji, opcji albo części ceny sprzedaży<span data-if="earlier_promise" data-label="była wcześniejsza obietnica, pisemna albo ustna">, w tym: {{earlier_promise_text|co obiecano, kiedy i gdzie}}</span>. Zmiana umowy wymaga formy pisemnej pod rygorem nieważności.</p>
+<p>Prawo właściwe i zasady rozstrzygania sporów określa regulamin. Umowę sporządzono w dwóch egzemplarzach, po jednym dla każdej strony, chyba że podpisano ją elektronicznie.</p>
+</section>
+
+<table class="signatures">
+<tr><th>Za Spółkę</th><th>Uczestnik</th></tr>
+<tr><td>{{company.signatory}}</td><td>{{participant.name}}</td></tr>
+<tr><td>Data: <span class="blank"></span></td><td>Data: <span class="blank"></span></td></tr>
+<tr><td>Podpis: <span class="blank"></span></td><td>Podpis: <span class="blank"></span></td></tr>
+</table>
+</body>
+</html>

@@ -1,0 +1,303 @@
+{
+  "_status": {
+    "reviewed_by": null,
+    "reviewed_on": null
+  },
+  "_comment": "INVENTED EXAMPLE. No company, person or term here is real. Amounts are made up to show the arithmetic.",
+  "agreement_version": "draft 3 of 4 March 2027",
+  "agreement_date": "18 March 2027",
+  "country": "ee",
+  "company": {
+    "name": "Kelluke Labs OÜ",
+    "form": "private limited company under Estonian law (osaühing)",
+    "register": "Estonian commercial register, 00000000",
+    "address": "Näidise 5, Tartu, Estonia",
+    "email": "board@kelluke.example",
+    "signatory": "Priit Näidis, authorised by a resolution of the shareholders"
+  },
+  "founders": [
+    {
+      "name": "Liis Tamm",
+      "id": "born 2 May 1991",
+      "address": "Kase 3, Tartu, Estonia",
+      "email": "liis@kelluke.example"
+    },
+    {
+      "name": "Marco Bianchi",
+      "id": "born 9 September 1989",
+      "address": "Pärna 11, Tallinn, Estonia",
+      "email": "marco@kelluke.example"
+    }
+  ],
+  "has_investor": true,
+  "investors": [
+    {
+      "name": "Põhjatuul Seed Fund I",
+      "id": "Estonian commercial register, 11111111",
+      "address": "Sadama 8, Tallinn, Estonia",
+      "email": "deals@pohjatuul.example",
+      "signatory": "Anu Kask, managing partner"
+    }
+  ],
+  "has_others": false,
+  "holders": [
+    {
+      "name": "Liis Tamm",
+      "kind": "founder",
+      "class": "ordinary",
+      "shares": "420,000",
+      "percent": "42"
+    },
+    {
+      "name": "Marco Bianchi",
+      "kind": "founder",
+      "class": "ordinary",
+      "shares": "280,000",
+      "percent": "28"
+    },
+    {
+      "name": "Põhjatuul Seed Fund I",
+      "kind": "investor",
+      "class": "A",
+      "shares": "200,000",
+      "percent": "20"
+    },
+    {
+      "name": "Pool, reserved and not issued",
+      "kind": "pool",
+      "class": "ordinary",
+      "shares": "100,000",
+      "percent": "10"
+    }
+  ],
+  "investment_terms": "here",
+  "round": {
+    "amount": "1,000,000",
+    "currency": "EUR",
+    "new_shares": "200,000",
+    "share_class": "A",
+    "share_price": "5.00",
+    "pre_money": "4,000,000",
+    "pool_basis": "included in this number",
+    "closing_date": "30 April 2027",
+    "payment_days": 5,
+    "long_stop": "30 June 2027",
+    "use_of_funds": "product development, the first two sales people and certification",
+    "withdraw_until": "31 July 2027"
+  },
+  "conditions": [
+    "the documents in annex 4 are signed and handed over",
+    "the notary has the final text of the new Articles",
+    "the investor's know-your-customer check of the Company and the Founders is complete"
+  ],
+  "founder_time": "full time",
+  "side_work_hours": 10,
+  "board": {
+    "body": "supervisory board",
+    "founder_seats": 2,
+    "investor_seats": 1,
+    "independent": false,
+    "fall_away": "a side whose Shares fall below 5 percent of all Shares",
+    "observer": false,
+    "meetings": 6,
+    "papers_days": 5,
+    "investor_quorum": true,
+    "casting": "nobody has a casting vote",
+    "insurance": true,
+    "insurance_sum": "1,000,000 EUR"
+  },
+  "reserved": {
+    "majority_pct": 67,
+    "founder_consent": true,
+    "answer_days": 10,
+    "silence": "consent",
+    "budget_loss": "600,000 EUR",
+    "spend_limit": "40,000 EUR",
+    "debt_limit": "75,000 EUR",
+    "related_limit": "10,000 EUR",
+    "pay_limit": "80,000 EUR",
+    "claim_limit": "50,000 EUR",
+    "pivot_pct": 20
+  },
+  "info": {
+    "min_pct": 5,
+    "period": "month",
+    "monthly_days": 20,
+    "annual_days": 120,
+    "competitor_pct": 10
+  },
+  "preemption": {
+    "days": 20,
+    "sell_days": 90
+  },
+  "pool": {
+    "pct": 10,
+    "form": "options on real Shares",
+    "vesting_months": 48,
+    "cliff_months": 12,
+    "increase": "the holders before that round give up Shares in proportion"
+  },
+  "transfer": {
+    "lock_until": "18 March 2030",
+    "founder_free_pct": 10
+  },
+  "rofr": {
+    "days": 30,
+    "second_days": 10,
+    "sell_days": 90
+  },
+  "tag": {
+    "threshold_pct": 50,
+    "founder_sale": true,
+    "days": 20
+  },
+  "drag": {
+    "majority_pct": 60,
+    "investor_consent": true,
+    "founder_consent": true,
+    "founder_consent_until": "18 March 2030",
+    "min_price": "8,000,000",
+    "currency": "EUR",
+    "min_price_until": "18 March 2031",
+    "days": 20
+  },
+  "preference": {
+    "type": "non_participating",
+    "multiple": 1,
+    "carve_out": true,
+    "carve_out_pct": 10
+  },
+  "antidilution": {
+    "type": "broad_weighted_average",
+    "until": "18 March 2030",
+    "pay_to_play": true
+  },
+  "vesting": {
+    "place": "here",
+    "step": "monthly",
+    "months": 48,
+    "cliff_months": 12,
+    "start": "18 March 2027",
+    "credit": "25 percent of each Founder's Shares are earned at signing",
+    "unearned_price": "the amount the Founder paid for them",
+    "call_days": 90,
+    "instalments": true,
+    "instalment_terms": "12 equal monthly instalments without interest",
+    "acceleration": "double",
+    "double_months": 12,
+    "offer_until": "30 June 2031"
+  },
+  "leaver": {
+    "bad_earned": true,
+    "bad_price": "60 percent of their value under the clause on value",
+    "hardship_months": 12,
+    "cure_days": 30,
+    "early_resignation": true,
+    "early_until": "18 March 2028"
+  },
+  "value": {
+    "talk_days": 14,
+    "appointer": "the Estonian Auditors' Association",
+    "loser_pays": true
+  },
+  "exit": {
+    "talk_from": "18 March 2032",
+    "talk_days": 60
+  },
+  "ip": {
+    "exceptions": "none",
+    "assignments": [
+      {
+        "item": "source code, designs and documentation",
+        "from": "Liis Tamm",
+        "document": "Rights assignment of 1 March 2027"
+      },
+      {
+        "item": "brand name, logo and domain kelluke.example",
+        "from": "Marco Bianchi",
+        "document": "Rights assignment of 1 March 2027"
+      }
+    ]
+  },
+  "compete": {
+    "min_pct": 5,
+    "passive_pct": 2,
+    "scope": "planning software for greenhouse operators",
+    "territory": "Estonia, Latvia, Finland and the Netherlands",
+    "after": true,
+    "after_months": 12,
+    "pay": "The Company pays half of the last monthly pay for each month of this time"
+  },
+  "secrecy": {
+    "years": 3
+  },
+  "warranties": {
+    "given": true,
+    "by": "the Company and the Founders",
+    "accounts_date": "31 December 2026",
+    "months": 18,
+    "company_cap": "1,000,000 EUR",
+    "founders_liable": true,
+    "founder_cap": "60,000 EUR"
+  },
+  "disclosures": [
+    "One pilot customer has a contract without a clause on liability.",
+    "The trade mark application is filed but not registered."
+  ],
+  "deadlock": {
+    "gap_days": 14,
+    "meet_days": 10,
+    "mediator": "the mediation centre named by the Estonian Chamber of Commerce",
+    "mediation_days": 30,
+    "end": "status_quo"
+  },
+  "articles": {
+    "days": 30
+  },
+  "articles_rules": [
+    {
+      "rule": "classes of shares and the order in a winding-up",
+      "where": "draft Articles, 2.3 and 9.1"
+    },
+    {
+      "rule": "consent for every transfer of shares, transfers in breach are void",
+      "where": "draft Articles, 3.2"
+    },
+    {
+      "rule": "supervisory board and who appoints its members",
+      "where": "draft Articles, 5"
+    },
+    {
+      "rule": "majorities for part A of annex 1",
+      "where": "draft Articles, 4.6"
+    }
+  ],
+  "founders_agreement": {
+    "status": "replaced",
+    "date": "6 February 2026"
+  },
+  "breach": {
+    "cure_days": 20,
+    "penalty": true,
+    "penalty_amount": "30,000 EUR"
+  },
+  "term": {
+    "years": 10,
+    "extension_years": 3,
+    "notice_months": 6,
+    "change_pct": 75
+  },
+  "translation": true,
+  "translation_language": "Estonian",
+  "translation_prevails": "Estonian",
+  "signing": {
+    "form": "notarial form for the clauses on earning and transferring Shares, digital signature for the rest, as our lawyer confirmed for this company"
+  },
+  "law": {
+    "name": "Estonia",
+    "talks_days": 14,
+    "forum": "court",
+    "place": "Tartu"
+  },
+  "adherence_version": "4 March 2027"
+}

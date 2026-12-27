@@ -89,7 +89,7 @@ US advice on departures assumes US vesting, where unearned stock returns to the 
 
 ## 6. Separation terms: what to agree
 
-Template: `assets/separation-heads.html`, filled and exported with `scripts/document.py`. It is a list for a lawyer. Points:
+Template: `assets/separation-heads.html`, filled and exported with `scripts/document.py`. It is a list, and nobody signs it. When the points are agreed, `assets/founder-exit-agreement.html` (Polish law: `.pl.html`) turns them into a draft contract for the lawyer. Points:
 
 | Point | Question |
 |---|---|
@@ -106,6 +106,15 @@ Template: `assets/separation-heads.html`, filled and exported with `scripts/docu
 | Communication | the agreed sentence for team, customers, public profiles; no disparagement, both ways |
 | References | what each will say if asked |
 | Disputes | mediation first, then which court |
+
+Four points decide whether the exit agreement protects both sides:
+
+- **Order.** Price paid, shares passed, then claims settled. A leaver who gives up claims first has nothing left to press with.
+- **Company's signature.** The leaver never signs for the company. In Poland, with a board member on the other side, the supervisory board or a proxy appointed by the shareholders does (KSH Art. 210 § 1).
+- **What stays.** Wages an employee cannot give up, rights of creditors and the tax office, intentional harm, and facts someone kept quiet. A sale of the company under discussion is such a fact.
+- **Time.** Give several days to read it. A signature under pressure or in illness is open to attack.
+
+Whether the buyback right in the old agreement holds, and at what price, is in `exit-clause-by-country.md` of the skill `founders-agreement`.
 
 ## 7. What to tell the team, customers and others
 

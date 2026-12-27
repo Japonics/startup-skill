@@ -1,0 +1,67 @@
+<!doctype html>
+<html lang="pl">
+<head>
+<meta charset="utf-8">
+<meta name="review" content="lawyer">
+<title>Oświadczenie o strukturze udziałowej</title>
+</head>
+<body>
+<h1>Oświadczenie o strukturze udziałowej spółki</h1>
+<p class="meta">Stan na dzień {{as_of|dzień, na który składane jest oświadczenie}}. Dla: {{recipient|adresat, na przykład inwestor i runda}}.</p>
+<aside class="note">Dokument ma charakter informacyjny. Udział powstaje na podstawie umowy spółki, uchwały albo umowy zbycia zawartej w wymaganej formie, a nie na podstawie tej tabeli. Sporządź oświadczenie z pliku <code>cap-table.json</code>, po porównaniu go z podpisanymi dokumentami, księgą udziałów i listą wspólników w KRS. Jeżeli dane się różnią, nie podpisuj: najpierw uporządkuj je z prawnikiem.</aside>
+<aside class="note"><strong>Forma.</strong> Wystarczy zwykła forma pisemna albo dokumentowa, bo oświadczenie niczego nie przenosi. Zbycie udziału w sp. z o.o. wymaga formy pisemnej z podpisami notarialnie poświadczonymi (art. 180 § 1 KSH), a po zmianie zarząd składa sądowi rejestrowemu nową listę wspólników podpisaną przez wszystkich członków zarządu (art. 188 § 3 KSH). W prostej spółce akcyjnej o stanie posiadania świadczy rejestr akcjonariuszy prowadzony przez uprawniony podmiot albo notariusza (art. 300(30) i 300(31) KSH). To oświadczenie nie zastępuje ani listy wspólników, ani rejestru akcjonariuszy. Szablon jest napisany dla sp. z o.o.; dla PSA zmień udziały na akcje, wspólników na akcjonariuszy i usuń wartość nominalną, której akcje PSA nie mają.</aside>
+
+<section class="clause" id="company">
+<h2>Spółka</h2>
+<p>Oświadczenie dotyczy spółki {{company.name|pełna firma spółki}}, wpisanej do rejestru: {{company.register|KRS i numer}}, z siedzibą i adresem: {{company.address|siedziba i adres}} („<strong>Spółka</strong>”).</p>
+<p>Kapitał zakładowy Spółki wynosi {{company.capital|kwota zgodna z KRS}} i dzieli się na {{company.shares|liczba}} udziałów{{company.nominal| o wartości nominalnej ... każdy}}.</p>
+</section>
+
+<section class="clause" id="shares">
+<h2>Istniejące udziały</h2>
+<p>Wszystkie udziały w kapitale zakładowym Spółki przysługują następującym wspólnikom:</p>
+<table>
+<thead><tr><th>Wspólnik</th><th>Rodzaj udziałów</th><th>Liczba udziałów</th><th>Część wszystkich udziałów</th><th>Wkład wniesiony</th></tr></thead>
+<tbody><tr data-each="holders"><td>{{.name|wspólnik zgodnie z listą}}</td><td>{{.class|zwykłe albo uprzywilejowane, w jaki sposób}}</td><td>{{.shares|liczba}}</td><td>{{.percent|procent}}</td><td>{{.paid|tak, albo co pozostało do wniesienia}}</td></tr></tbody>
+</table>
+<p>Dane w tabeli są zgodne z następującymi dokumentami: {{record|księga udziałów oraz lista wspólników złożona do KRS, z datą}}.</p>
+<p data-if="pending" data-label="zmiana podpisana, jeszcze nieujawniona">Następująca zmiana została dokonana, lecz nie jest jeszcze ujawniona w tych dokumentach: {{pending_what|zmiana, dokument, data zgłoszenia}}.</p>
+<p data-if="vesting" data-label="część udziałów objęta vestingiem">Część udziałów podlega odkupowi albo zwrotnemu przeniesieniu w razie odejścia wspólnika: {{vesting_what|czyje udziały, jaka część jest już nabyta definitywnie, na podstawie jakiej umowy}}.</p>
+<p data-if="encumbered" data-label="udziały obciążone">Udziały są obciążone następującymi prawami osób trzecich: {{encumbered_what|zastaw, użytkowanie, zajęcie: czyje udziały i na czyją rzecz}}.</p>
+<p data-if="!encumbered">Według wiedzy Zarządu na udziałach nie ustanowiono zastawu ani użytkowania i nie zostały one zajęte.</p>
+<aside class="note">Procenty w tej tabeli dotyczą udziałów, które istnieją, bez opcji i instrumentów zamiennych. Prawa do przyszłych udziałów obejmuje następny punkt. Te dwie wartości są często mylone.</aside>
+</section>
+
+<section class="clause" id="promises">
+<h2>Prawa do udziałów w przyszłości</h2>
+<p data-if="!has_promises">Nikomu nie przysługuje prawo do objęcia lub nabycia udziałów w Spółce w przyszłości. Spółka nie przyznała opcji, nie zawarła umów pożyczki konwertowalnej ani podobnych umów i nie składała obietnic w tym zakresie.</p>
+<p data-if="has_promises" data-label="ktoś ma prawo do przyszłych udziałów">Następującym osobom przysługuje prawo do objęcia lub nabycia udziałów albo złożono im taką obietnicę:</p>
+<table data-if="has_promises">
+<thead><tr><th>Uprawniony</th><th>Tytuł</th><th>Główne warunki</th><th>Dokument i data</th></tr></thead>
+<tbody><tr data-each="promises"><td>{{.who|osoba albo grupa, na przykład pracownicy}}</td><td>{{.what|opcje, pożyczka konwertowalna, SAFE, obietnica}}</td><td>{{.terms|liczba albo kwota, limit wyceny, dyskonto, termin}}</td><td>{{.document|nazwa i data albo: brak, ustalenie ustne}}</td></tr></tbody>
+</table>
+<p data-if="pool" data-label="uchwalona pula opcyjna">Pula opcyjna obejmuje {{pool_total|liczba}} udziałów. Podstawą jej utworzenia jest {{pool_document|uchwała i data}}. Nieprzyznana część puli wynosi {{pool_free|liczba}}.</p>
+<p>Łączna liczba udziałów w pełnym rozwodnieniu, czyli po doliczeniu przyznanych opcji i nieprzyznanej części puli, lecz bez instrumentów zamiennych, wynosi {{fully_diluted|liczba}}.</p>
+<p data-if="has_promises">Liczba udziałów, na które zamienią się instrumenty zamienne, zależy od warunków przyszłej rundy i nie jest przedmiotem tego oświadczenia.</p>
+<aside class="note">Wpisz także obietnice ustne. Umowa zobowiązująca do przeniesienia udziału zawarta bez wymaganej formy budzi poważne wątpliwości, ale obietnica i tak wróci w badaniu spółki. Osoby niebędące wspólnikami podawaj w miarę możliwości jako grupę, na przykład „3 pracowników”.</aside>
+</section>
+
+<section class="clause" id="agreements">
+<h2>Umowy dotyczące udziałów</h2>
+<p data-if="agreements" data-label="istnieją umowy dotyczące udziałów">Rozporządzanie udziałami, wykonywanie prawa głosu albo prawo nabycia udziałów regulują, oprócz umowy Spółki, następujące umowy: {{agreements_list|umowa założycielska, umowa wspólników, listy dodatkowe, z datami}}.</p>
+<p data-if="!agreements">Według wiedzy Zarządu nie zawarto umów, które ograniczają rozporządzanie udziałami lub wykonywanie prawa głosu, poza umową Spółki.</p>
+</section>
+
+<section class="clause" id="statement">
+<h2>Oświadczenie Zarządu</h2>
+<p>Zarząd porównał powyższe dane z dokumentami Spółki, w tym z dokumentami wskazanymi w punkcie <a data-ref="shares"></a>. Według wiedzy Zarządu dane są kompletne i prawdziwe na dzień wskazany na wstępie.</p>
+<p>Oświadczenie ma charakter informacyjny. Nie tworzy ani nie przenosi praw do udziałów i nie stanowi dowodu ich przysługiwania. W razie rozbieżności rozstrzygają podpisane dokumenty, księga udziałów i dane ujawnione w rejestrze. Oświadczenie nie obejmuje późniejszych zmian.</p>
+<aside class="note">Zastrzeżenie „według wiedzy Zarządu” jest celowe. Jeżeli inwestor żąda jego usunięcia, zapewnienie powinno trafić do umowy inwestycyjnej, z limitem kwoty i terminu wynegocjowanym przez prawnika. Podpisują osoby uprawnione do reprezentacji zgodnie z KRS; gdy umowa spółki milczy, a zarząd jest wieloosobowy, potrzebne są dwa podpisy (art. 205 § 1 KSH).</aside>
+</section>
+
+<table class="signatures">
+<tr><td><strong>Za {{company.name}}</strong></td></tr>
+<tr data-each="signatories"><td>{{.name|imię, nazwisko i funkcja}}<br><br><span class="blank"></span><br>Data: <span class="blank"></span></td></tr>
+</table>
+</body>
+</html>

@@ -1,0 +1,46 @@
+{
+  "_note": "Invented people, companies and numbers. Shows a complete data file, not a recommendation.",
+  "_status": {
+    "reviewed_by": null,
+    "reviewed_on": null
+  },
+  "date": "20 December 2026",
+  "look": true,
+  "withdraw": true,
+  "payment": false,
+  "ours": {
+    "short": "Northlamp",
+    "name": "Northlamp B.V.",
+    "register": "KVK 00000000",
+    "address": "Example Street 1, Utrecht, Netherlands",
+    "signatory": "Bo Example, director appointed for this contract",
+    "mark": "NORTHLAMP, EUIPO application 000000000",
+    "field": "software for planning staff shifts, and support for it",
+    "look": "with the lamp symbol"
+  },
+  "theirs": {
+    "short": "Sample Foods",
+    "name": "Sample Foods Ltd",
+    "register": "CRO 000000",
+    "address": "3 Example Road, Cork, Ireland",
+    "signatory": "Fay Example, director",
+    "mark": "NORTHLAMB, EUIPO registration 000000002",
+    "field": "software with recipes and cooking instructions, and food",
+    "look": "with the lamb symbol"
+  },
+  "occasion": "opposition no. B 000 of 1 December 2026",
+  "territory": "the European Union",
+  "withdrawing": "Sample Foods",
+  "case": "opposition no. B 000",
+  "withdraw_days": 10,
+  "limiting": "Northlamp",
+  "limited_list": "class 9: downloadable software for planning staff shifts; class 42: software as a service for planning staff shifts",
+  "talk_days": 30,
+  "payer": "not used",
+  "payment_amount": "not used",
+  "payment_date": "not used",
+  "cure_days": 30,
+  "governing_law": "Ireland",
+  "courts": "Dublin",
+  "signature_form": "with qualified electronic signatures"
+}

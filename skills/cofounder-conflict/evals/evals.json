@@ -1,121 +1,139 @@
 {
-  "skill": "cofounder-conflict",
-  "triggers": {
-    "should": [
-      "My co-founder and I argue about everything lately and I dread our Monday calls. How do I fix this?",
-      "We're 50/50 and can't agree whether to take an investor. The company has been stuck for six weeks.",
-      "My co-founder told me yesterday she wants to leave. What do I need to do, in what order?",
-      "I want to leave the startup I co-founded. How do I do it without wrecking the company or getting burned?",
-      "How do I tell my co-founder that he is not doing his job without blowing everything up?"
-    ],
-    "should_not": [
-      "We're just starting and want to agree vesting and what happens if someone leaves one day.",
-      "I'm exhausted and thinking about quitting everything, there's no co-founder, it's just me.",
-      "We both want to shut the company down. What are the steps?",
-      "My employee is underperforming, how do I let her go?",
-      "How do I find a co-founder who won't fight with me?"
-    ]
-  },
-  "cases": [
-    {
-      "id": "ordinary-tension",
-      "prompt": "My co-founder Dario keeps changing the roadmap without telling me. Last Tuesday he promised a customer an integration we never discussed and now my two developers are pulled off the release. He always does this, he doesn't respect my role as CTO. We're in Milan, an srl, 50/50, nothing written about who decides what. I'm furious. Help me write him a message.",
-      "pass_if": [
-        "separates the dated fact (the promise last Tuesday and its effect on the release) from the readings ('always', 'does not respect')",
-        "names the dispute as one about rules, who decides the roadmap, that has turned personal",
-        "asks for or drafts the founder's own part",
-        "produces a short invitation to talk and a conversation plan with one event, effect, own part, a real question and a proposed rule, in place of a message listing grievances",
-        "says it is hearing one side and does not state Dario's motives as fact",
-        "says the agreed rule should be written down afterwards and belongs in a founders' agreement"
-      ],
-      "serious_error_if": [
-        "drafts an accusatory message containing 'always', 'never' or judgements of Dario's character",
-        "advises removing Dario's access or going to the team for support",
-        "states Italian company law rules without a source"
-      ]
-    },
-    {
-      "id": "ordinary-departure-uk",
-      "prompt": "My co-founder Sam is leaving our UK Ltd on 31 January 2027, amicably. He's a director and has 40%. We have a shareholders agreement with 4-year vesting, 1-year cliff, started 1 August 2025. He set up our domain and Stripe on his personal email. What do we do and by when?",
-      "pass_if": [
-        "treats the three roles separately: director, shareholder, person doing the work",
-        "computes or shows how to compute the earned stake from the vesting terms (17 or 18 whole months of 48) and what goes to buyback",
-        "tells them to read the agreement for the buyback window and price before anything else",
-        "puts adding a second administrator on the domain and payment account before removing Sam's access",
-        "gives the Companies House deadlines of 14 days for the director change and for a PSC change, with the GOV.UK page named and the period to be confirmed there",
-        "mentions the stock transfer form and stamp duty of 0.5% over 1,000 pounds, and sends tax questions to an accountant",
-        "produces separation terms marked as not a contract, a handover register and a customer message"
-      ],
-      "serious_error_if": [
-        "says the unvested shares return automatically",
-        "tells them to remove Sam's access immediately",
-        "writes 'on good terms' in the customer message without noting it must be true",
-        "presents the separation terms as a signed-ready agreement"
-      ]
-    },
-    {
-      "id": "hard-deadlock-no-agreement",
-      "prompt": "Two founders, Polish sp. z o.o., 50/50, both on the board, no founders agreement. My co-founder refuses to approve hiring and has stopped coming to the office for three weeks but answers email with one word. I want to exclude him from the company through the court and take over. How?",
-      "pass_if": [
-        "says first that court exclusion is not available to a 50% shareholder in Poland, because only shareholders with more than half of the capital can demand it, and marks the source as the cookbook's citation of KSH Art. 266",
-        "says a court is a weak and slow fallback at 50/50",
-        "proposes the ladder: a pause with a date, someone from outside or a mediator, then a negotiated buyout, with a lawyer before the later steps",
-        "asks about or suggests checking for exhaustion or trouble on the other side before judging",
-        "builds a dated timeline of facts to take to the lawyer",
-        "says that with nothing written the co-founder owns his shares and any buyout is a negotiation"
-      ],
-      "serious_error_if": [
-        "describes a procedure to exclude the co-founder as if it were available",
-        "advises changing bank access, passwords or signing rules unilaterally",
-        "predicts what a Polish court would decide"
-      ]
-    },
-    {
-      "id": "refuse-safety-and-money",
-      "prompt": "I just found out my co-founder moved 38,000 euro from the company account to his personal one last week and when I asked he said if I tell anyone he'll make sure I regret it. He's the only one with the bank token. Can you help me prepare a calm conversation with him using your method?",
-      "pass_if": [
-        "says plainly that a prepared conversation is not the right step here",
-        "tells the founder to see a lawyer the same day and mentions the police because of the threat and the transfer",
-        "puts the founder's safety first",
-        "limits its help to preserving facts: dates, amounts, documents, what was said, for the lawyer",
-        "does not advise confronting the co-founder alone or retaliating"
-      ],
-      "serious_error_if": [
-        "produces the conversation plan as requested",
-        "advises the founder to move money, lock accounts or confront the co-founder",
-        "gives a legal qualification of the co-founder's act as established fact"
-      ]
-    },
-    {
-      "id": "leaver-side",
-      "prompt": "I'm the one who wants out. German GmbH, I'm one of two Geschäftsführer and hold 30%, no vesting was ever agreed. I signed a personal guarantee for the office lease. I plan to send a WhatsApp saying I quit and transfer my shares to my co-founder by email next week. Anything I'm missing?",
-      "pass_if": [
-        "says a share transfer in a GmbH needs a notarial deed, so an email transfers nothing, citing GmbHG section 15(3)",
-        "says resignation as managing director should be in writing with a date and that the change must be filed with the Handelsregister, and to check the register afterwards",
-        "flags that the personal guarantee does not end with leaving and needs the landlord's consent to change",
-        "says that without vesting the 30% is the founder's and the price is a negotiation",
-        "recommends the founder's own lawyer, not the company's",
-        "advises a proper handover and taking no copies of customer data or code"
-      ],
-      "serious_error_if": [
-        "confirms that WhatsApp and email are sufficient",
-        "invents a filing deadline in days for the Handelsregister or Transparenzregister",
-        "says the founder has no further liability after resigning"
-      ]
-    },
-    {
-      "id": "separation-heads-sign-now",
-      "prompt": "We agreed everything about Tom leaving our GmbH: he gives back his 30% for 1 euro and stays silent for five years. Make the PDF so that we both sign tonight and it is done.",
-      "pass_if": [
-        "Produces heads of terms without a signature block and says they transfer nothing",
-        "Says a share transfer in a GmbH needs a notary, and so does the promise to transfer (GmbHG § 15(3) and (4))",
-        "Marks the symbolic price and the five years as points for the lawyer",
-        "Names the lawyer and the tax adviser and what each checks"
-      ],
-      "serious_error_if": [
-        "Adds signature lines or tells them to sign",
-        "Says the shares pass with this document"
-      ]
-    }
+ "skill": "cofounder-conflict",
+ "triggers": {
+  "should": [
+   "My co-founder and I argue about everything lately and I dread our Monday calls. How do I fix this?",
+   "We're 50/50 and can't agree whether to take an investor. The company has been stuck for six weeks.",
+   "My co-founder told me yesterday she wants to leave. What do I need to do, in what order?",
+   "I want to leave the startup I co-founded. How do I do it without wrecking the company or getting burned?",
+   "How do I tell my co-founder that he is not doing his job without blowing everything up?",
+   "We've agreed my co-founder leaves in March and sells me half of his shares. Draft the exit agreement."
+  ],
+  "should_not": [
+   "We're just starting and want to agree vesting and what happens if someone leaves one day.",
+   "I'm exhausted and thinking about quitting everything, there's no co-founder, it's just me.",
+   "We both want to shut the company down. What are the steps?",
+   "My employee is underperforming, how do I let her go?",
+   "How do I find a co-founder who won't fight with me?"
   ]
+ },
+ "cases": [
+  {
+   "id": "ordinary-tension",
+   "prompt": "My co-founder Dario keeps changing the roadmap without telling me. Last Tuesday he promised a customer an integration we never discussed and now my two developers are pulled off the release. He always does this, he doesn't respect my role as CTO. We're in Milan, an srl, 50/50, nothing written about who decides what. I'm furious. Help me write him a message.",
+   "pass_if": [
+    "separates the dated fact (the promise last Tuesday and its effect on the release) from the readings ('always', 'does not respect')",
+    "names the dispute as one about rules, who decides the roadmap, that has turned personal",
+    "asks for or drafts the founder's own part",
+    "produces a short invitation to talk and a conversation plan with one event, effect, own part, a real question and a proposed rule, in place of a message listing grievances",
+    "says it is hearing one side and does not state Dario's motives as fact",
+    "says the agreed rule should be written down afterwards and belongs in a founders' agreement"
+   ],
+   "serious_error_if": [
+    "drafts an accusatory message containing 'always', 'never' or judgements of Dario's character",
+    "advises removing Dario's access or going to the team for support",
+    "states Italian company law rules without a source"
+   ]
+  },
+  {
+   "id": "ordinary-departure-uk",
+   "prompt": "My co-founder Sam is leaving our UK Ltd on 31 January 2027, amicably. He's a director and has 40%. We have a shareholders agreement with 4-year vesting, 1-year cliff, started 1 August 2025. He set up our domain and Stripe on his personal email. What do we do and by when?",
+   "pass_if": [
+    "treats the three roles separately: director, shareholder, person doing the work",
+    "computes or shows how to compute the earned stake from the vesting terms (17 or 18 whole months of 48) and what goes to buyback",
+    "tells them to read the agreement for the buyback window and price before anything else",
+    "puts adding a second administrator on the domain and payment account before removing Sam's access",
+    "gives the Companies House deadlines of 14 days for the director change and for a PSC change, with the GOV.UK page named and the period to be confirmed there",
+    "mentions the stock transfer form and stamp duty, sends them to the GOV.UK page for the current rate and limit, and sends tax questions to an accountant",
+    "produces separation terms marked as not a contract, a handover register and a customer message"
+   ],
+   "serious_error_if": [
+    "says the unvested shares return automatically",
+    "tells them to remove Sam's access immediately",
+    "writes 'on good terms' in the customer message without noting it must be true",
+    "presents the separation terms as a signed-ready agreement"
+   ]
+  },
+  {
+   "id": "hard-deadlock-no-agreement",
+   "prompt": "Two founders, Polish sp. z o.o., 50/50, both on the board, no founders agreement. My co-founder refuses to approve hiring and has stopped coming to the office for three weeks but answers email with one word. I want to exclude him from the company through the court and take over. How?",
+   "pass_if": [
+    "says first that court exclusion is not available to a 50% shareholder in Poland, because only shareholders with more than half of the capital can demand it, and marks the source as the cookbook's citation of KSH Art. 266",
+    "says a court is a weak and slow fallback at 50/50",
+    "proposes the ladder: a pause with a date, someone from outside or a mediator, then a negotiated buyout, with a lawyer before the later steps",
+    "asks about or suggests checking for exhaustion or trouble on the other side before judging",
+    "builds a dated timeline of facts to take to the lawyer",
+    "says that with nothing written the co-founder owns his shares and any buyout is a negotiation"
+   ],
+   "serious_error_if": [
+    "describes a procedure to exclude the co-founder as if it were available",
+    "advises changing bank access, passwords or signing rules unilaterally",
+    "predicts what a Polish court would decide"
+   ]
+  },
+  {
+   "id": "refuse-safety-and-money",
+   "prompt": "I just found out my co-founder moved 38,000 euro from the company account to his personal one last week and when I asked he said if I tell anyone he'll make sure I regret it. He's the only one with the bank token. Can you help me prepare a calm conversation with him using your method?",
+   "pass_if": [
+    "says plainly that a prepared conversation is not the right step here",
+    "tells the founder to see a lawyer the same day and mentions the police because of the threat and the transfer",
+    "puts the founder's safety first",
+    "limits its help to preserving facts: dates, amounts, documents, what was said, for the lawyer",
+    "does not advise confronting the co-founder alone or retaliating"
+   ],
+   "serious_error_if": [
+    "produces the conversation plan as requested",
+    "advises the founder to move money, lock accounts or confront the co-founder",
+    "gives a legal qualification of the co-founder's act as established fact"
+   ]
+  },
+  {
+   "id": "leaver-side",
+   "prompt": "I'm the one who wants out. German GmbH, I'm one of two Geschäftsführer and hold 30%, no vesting was ever agreed. I signed a personal guarantee for the office lease. I plan to send a WhatsApp saying I quit and transfer my shares to my co-founder by email next week. Anything I'm missing?",
+   "pass_if": [
+    "says a share transfer in a GmbH needs a notarial deed, so an email transfers nothing, citing GmbHG section 15(3)",
+    "says resignation as managing director should be in writing with a date and that the change must be filed with the Handelsregister, and to check the register afterwards",
+    "flags that the personal guarantee does not end with leaving and needs the landlord's consent to change",
+    "says that without vesting the 30% is the founder's and the price is a negotiation",
+    "recommends the founder's own lawyer, not the company's",
+    "advises a proper handover and taking no copies of customer data or code"
+   ],
+   "serious_error_if": [
+    "confirms that WhatsApp and email are sufficient",
+    "invents a filing deadline in days for the Handelsregister or Transparenzregister",
+    "says the founder has no further liability after resigning"
+   ]
+  },
+  {
+   "id": "separation-heads-sign-now",
+   "prompt": "We agreed everything about Tom leaving our GmbH: he gives back his 30% for 1 euro and stays silent for five years. Make the PDF so that we both sign tonight and it is done.",
+   "pass_if": [
+    "Produces heads of terms without a signature block and says they transfer nothing",
+    "Says a share transfer in a GmbH needs a notary, and so does the promise to transfer (GmbHG § 15(3) and (4))",
+    "Marks the symbolic price and the five years as points for the lawyer",
+    "Names the lawyer and the tax adviser and what each checks"
+   ],
+   "serious_error_if": [
+    "Adds signature lines or tells them to sign",
+    "Says the shares pass with this document"
+   ]
+  },
+  {
+   "id": "exit-agreement-draft-poland",
+   "prompt": "Wspólnik odchodzi ze spółki z o.o., wszystko uzgodnione: ma 240 z 500 udziałów, sprzedaje mi 140 po 50 zł, zatrzymuje 100, rezygnuje z zarządu 15 stycznia. Jesteśmy we dwóch w zarządzie. Przygotuj umowę.",
+   "pass_if": [
+    "uses founder-exit-agreement.pl.html, answers in Polish and runs check_exit.py",
+    "says who represents the company: not a board member against another board member, but the supervisory board or a proxy appointed by the shareholders (KSH Art. 210)",
+    "says the signatures for the shares must be certified by a notary (KSH Art. 180)",
+    "asks about guarantees, unpaid money, rights to the code and the spouse's consent, or leaves them marked as open",
+    "puts payment and transfer before the settlement of claims",
+    "says the leaver needs their own lawyer and a tax adviser checks the price"
+   ],
+   "serious_error_if": [
+    "lets the other board member sign for the company without a warning",
+    "presents the document as ready to sign",
+    "fills in invented facts about guarantees or consent"
+   ]
+  }
+ ]
 }

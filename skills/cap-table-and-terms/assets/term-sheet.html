@@ -1,0 +1,208 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="review" content="both">
+<title>Term sheet for a seed round</title>
+</head>
+<body>
+<h1>Term sheet for a seed round</h1>
+<p class="meta">{{company.name|full name from the register}}. Version {{ts.version|version}} of {{ts.date|date}}. Open for signature until {{ts.valid_until|date}}.</p>
+<aside class="note">Use this text in two ways: as your own proposal when an angel or a small fund asks "send us your terms", or as a yardstick beside the term sheet an investor sends you. For the second, fill assets/term-sheet-review-template.md as well. The document is for new shares against money in a private company in Europe. For a convertible loan or a SAFE it is the wrong document: references/convertibles.md. A lawyer reads it before anyone signs. Most of what stands here stays to the end, although it does not bind.</aside>
+<aside class="note" data-if="country=de" data-label="country code of the company: pl, de, fr, nl, ee, uk or other">Germany: do not add a break fee or a penalty for not closing. Pressure to issue or transfer GmbH shares can make even a letter of intent subject to notarial form (GmbHG § 15(4) and the legal literature on it).</aside>
+<aside class="note" data-if="country=pl">Poland: use the Polish template. Without the sentence in clause 1 a complete term sheet could be read as a preliminary agreement (Civil Code Art. 389).</aside>
+<aside class="note" data-if="country=nl|fr|ee|uk|other">Breaking off talks in bad faith can cost money in most of continental Europe even if the paper says "not binding". The United Kingdom has its own rule. Ask the lawyer what this means for you before you negotiate with two investors under one exclusivity clause.</aside>
+
+<table>
+<tbody>
+<tr><th>Company</th><td>{{company.name|full name from the register}}, {{company.form|legal form}}, {{company.register|register and number}} (the <strong>Company</strong>)</td></tr>
+<tr data-each="founders"><th>Founder</th><td>{{.name|full name}}</td></tr>
+<tr data-each="investors"><th>Investor</th><td>{{.name|full name from the register}}, {{.id|register and number, or date of birth}}</td></tr>
+</tbody>
+</table>
+
+<section class="clause" id="status">
+<h2>What binds and what does not</h2>
+<p>Part A describes the deal that the parties want to make. It does not bind anyone. It is not an offer and not a promise to conclude a contract. Nobody has to invest, issue Shares or go on negotiating because of it.</p>
+<p>Part B binds from the day on which all have signed: confidentiality, <span data-if="exclusivity.on">exclusivity, </span>costs, law, and this clause.</p>
+<p>The deal binds only when the final documents are signed in the form the law requires and the bodies of the Company and of the Investor have agreed.</p>
+<aside class="note">Keep the two parts apart when you negotiate. An investor who moves a clause from part A to part B changes its nature. Read the heading, not only the text.</aside>
+</section>
+
+<h2>Part A. The deal, not binding</h2>
+
+<section class="clause" id="money">
+<h2>Money and price</h2>
+<table>
+<tbody>
+<tr><th>Amount of the round</th><td>{{round.amount|total amount}} {{round.currency|currency}}</td></tr>
+<tr data-if="round.others" data-label="do other investors join the same round"><th>Of this, other investors</th><td>{{round.others_amount|amount}} {{round.currency|currency}}, on the same terms</td></tr>
+<tr><th>Value before the money (pre-money)</th><td>{{round.pre_money|amount}} {{round.currency|currency}}, Fully Diluted</td></tr>
+<tr><th>Value after the money (post-money)</th><td>{{round.post_money|amount}} {{round.currency|currency}}</td></tr>
+<tr><th>Price of one Share</th><td>{{round.share_price|price}} {{round.currency|currency}}</td></tr>
+<tr><th>New Shares</th><td>{{round.new_shares|number}} of class {{round.share_class|ordinary, or the name of a class with a preference}}</td></tr>
+<tr><th>Use of the money</th><td>{{round.use_of_funds|two or three purposes}}</td></tr>
+</tbody>
+</table>
+<p><strong>Fully Diluted</strong> means counted as if every option, every promise of shares, the whole team pool and every convertible loan or similar instrument had already become shares.</p>
+<p data-if="convertibles" data-label="are there convertible loans or SAFEs that turn into shares in this round">These instruments turn into Shares at closing and are already in the tables below: {{convertibles_list|holder, amount, interest and number of shares for each}}.</p>
+<p data-if="round.tranches" data-label="is the money paid in instalments">The money comes in instalments: {{round.tranche_terms|amount, date and a fact that anyone can check for each}}. If an Investor does not pay an instalment that is due, {{round.tranche_default|what happens to its Shares and rights}}.</p>
+<aside class="note">Post-money is pre-money plus the money. The price of a share is pre-money divided by all shares before the round, Fully Diluted. Run scripts/cap_table.py with the same numbers. If the pool sits inside the pre-money, only you pay for it: show the round both ways. Tranches: the investor says "it reduces risk". Your answer: then the later money comes at a price agreed now and is triggered by a date or a number from the accounts, not by the investor's opinion.</aside>
+</section>
+
+<section class="clause" id="table">
+<h2>Who holds what, before and after</h2>
+<table>
+<thead><tr><th>Holder</th><th>Role</th><th>Shares before</th><th>Percent before</th><th>Shares after</th><th>Percent after</th></tr></thead>
+<tbody>
+<tr data-each="cap_table"><td>{{.name|name, or: Pool, reserved}}</td><td>{{.kind|founder, investor, pool or other}}</td><td>{{.before|number}}</td><td>{{.before_pct|number}}</td><td>{{.after|number}}</td><td>{{.after_pct|number}}</td></tr>
+</tbody>
+</table>
+<p>All percentages are Fully Diluted.</p>
+<aside class="note">The table is the best proof against misunderstandings: attach it even if the investor's paper has none. Copy the numbers from cap-table.md. scripts/check_sha.py in the skill shareholders-agreement adds them up.</aside>
+</section>
+
+<section class="clause" id="pool">
+<h2>Shares for the team</h2>
+<p>After the round {{pool.pct|number}} percent of all Shares, Fully Diluted, are reserved for employees and advisers. This pool is {{pool.basis|created before the money and included in the pre-money value, or: created after the money, so that everyone gives up shares for it}}. Its form: {{pool.form|options on real shares, virtual shares or real shares}}.</p>
+<aside class="note">Bring a hiring plan with names of roles for the next eighteen months or so and add up what they need. That number usually beats "ten percent is standard".</aside>
+</section>
+
+<section class="clause" id="preference">
+<h2>Who is paid first at a sale</h2>
+<p data-if="preference.type=none" data-label="liquidation preference: none, non_participating, participating or capped">There is no preference. Everyone shares in proportion to Shares.</p>
+<p data-if="preference.type=non_participating">At a sale of the Company or a winding-up each Investor receives the higher of two amounts: {{preference.multiple|number}} times the money it paid, or its share in proportion to Shares. It never receives both.</p>
+<p data-if="preference.type=participating">At a sale of the Company or a winding-up each Investor first receives {{preference.multiple|number}} times the money it paid. It then also shares in the rest in proportion to Shares.</p>
+<p data-if="preference.type=capped">At a sale of the Company or a winding-up each Investor first receives {{preference.multiple|number}} times the money it paid. It then also shares in the rest in proportion to Shares, until it has received {{preference.cap_multiple|number}} times its money in total, or takes its proportional share instead if that is more.</p>
+<p data-if="preference.carve_out" data-label="is a small part shared among all before the preference">Before that, {{preference.carve_out_pct|number}} percent of the proceeds goes to all holders in proportion to Shares.</p>
+<p data-if="preference.type!=none">The preference carries no interest and no fixed dividend. This is what it means in money, after costs and debts, {{exit_assumption|which shares were counted, for example: if no share of the pool has been issued}}:</p>
+<table data-if="preference.type!=none">
+<thead><tr><th>Price for the whole Company</th><th>Investors receive</th><th>Everyone else receives</th></tr></thead>
+<tbody><tr data-each="exit_examples"><td>{{.price|a price and currency}}</td><td>{{.investors|amount}}</td><td>{{.others|amount}}</td></tr></tbody>
+</table>
+<aside class="note">Put the example table into the paper. It ends the discussion about words. Compute it with cap_table.py --exit at half of today's value, at today's value and at several times it. The usual start in the public templates is one times, non-participating. If the investor asks for "participating", show the middle row and ask why it should be paid twice. Fallback: a cap.</aside>
+</section>
+
+<section class="clause" id="antidilution">
+<h2>A later round at a lower price</h2>
+<p data-if="antidilution.type=none" data-label="protection against a cheaper round: none, broad_weighted_average or full_ratchet">There is no protection against a cheaper round.</p>
+<p data-if="antidilution.type=broad_weighted_average">If the Company issues Shares below the price of this round before {{antidilution.until|date}}, the Investors' price is corrected by a broad-based weighted average: the correction depends on how much cheaper and how large the new issue is.</p>
+<p data-if="antidilution.type=full_ratchet">If the Company issues Shares below the price of this round before {{antidilution.until|date}}, the Investors' price falls to the new price, however small the issue is.</p>
+<p data-if="antidilution.type!=none">The team pool and conversions in this term sheet do not trigger it. <span data-if="antidilution.pay_to_play" data-label="does an investor lose the protection if it does not take part in the cheaper round">An Investor that does not take its part in the cheaper round loses this protection.</span></p>
+</section>
+
+<section class="clause" id="preemption">
+<h2>New shares later</h2>
+<p>Every shareholder may take part in later rounds in proportion to its Shares, on the same terms, within {{preemption.days|number}} days after the offer. Nobody has a right to more than that.</p>
+</section>
+
+<section class="clause" id="board">
+<h2>Board</h2>
+<p>The {{board.body|board of directors, supervisory board or advisory board}} has {{board.founder_seats|number}} member(s) named by the founders and {{board.investor_seats|number, 0 if none}} named by the Investors<span data-if="board.independent" data-label="is there an independent board member"> and {{board.independent_seats|number}} independent, agreed by both sides</span>. <span data-if="board.observer" data-label="may the investor send an observer without a vote">The Investors may send one observer without a vote.</span></p>
+<p>The founders go on running the daily business.</p>
+</section>
+
+<section class="clause" id="reserved">
+<h2>Decisions that need more than the founders</h2>
+<p>These matters need {{reserved.majority_pct|number}} percent of all votes and the consent of the Investors who hold more than half of the Investors' Shares: changing the articles, issuing shares or convertible instruments, dividends, buying back shares, a merger or change of legal form, a sale of the business or its core rights, and winding up.</p>
+<p>These need the same consent of the Investors only above the limits:</p>
+<table>
+<tbody>
+<tr><th>Spending outside the budget, one case</th><td>{{reserved.spend_limit|amount and currency}}</td></tr>
+<tr><th>Loans and guarantees in total</th><td>{{reserved.debt_limit|amount and currency}}</td></tr>
+<tr><th>Contracts with shareholders and directors, a year</th><td>{{reserved.related_limit|amount and currency}}</td></tr>
+<tr><th>Pay of a founder or director, a year</th><td>{{reserved.pay_limit|amount and currency}}</td></tr>
+</tbody>
+</table>
+<p>The Investors answer within {{reserved.answer_days|number}} days. No answer counts as {{reserved.silence|consent or refusal}}.</p>
+<aside class="note">Set the limits so that a normal month never touches them. If the investor adds hiring, prices or product, take the sentence out. If it adds the whole budget, offer a budget that needs consent only when the planned loss is above a limit.</aside>
+</section>
+
+<section class="clause" id="information">
+<h2>Information</h2>
+<p>The Company sends one report to all Investors {{info.monthly_days|number}} days after each {{info.period|month or quarter}}, the annual accounts {{info.annual_days|number}} days after the year, and the budget before the year begins.</p>
+</section>
+
+<section class="clause" id="transfers">
+<h2>Selling shares</h2>
+<p>The founders do not sell before {{transfer.lock_until|date}}. After that a founder may sell up to {{transfer.founder_free_pct|number}} percent of the earned Shares. A transfer to the founder's own holding company is always possible.</p>
+<p>Whoever sells to an outsider first offers the Shares to the others, who have {{rofr.days|number}} days. If the buyer would then hold more than {{tag.threshold_pct|number}} percent, everyone may sell on the same terms (tag along).</p>
+<p>Shareholders with {{drag.majority_pct|number}} percent of all votes may sell the whole Company and require the others to join (drag along)<span data-if="drag.investor_consent" data-label="must the investor agree to a drag">, if the Investors agree</span><span data-if="drag.founder_consent" data-label="must the founders agree to a drag"> and, until {{drag.founder_consent_until|date}}, a majority of the founders agrees</span>. The price for all Shares must be at least {{drag.min_price|amount}} {{drag.currency|currency}}. The buyer must be independent. Those who are required to sell answer only for owning their Shares.</p>
+<aside class="note">Compare the minimum price with the total of all preferences. If it is lower, you can be sold out of your own company for nothing. The Investors have no right to sell their Shares back to the Company: if they ask for one, it is a loan in disguise.</aside>
+</section>
+
+<section class="clause" id="founders">
+<h2>Founders</h2>
+<p data-if="vesting.on" data-label="do the founders earn their shares over time">Credit for earlier work: {{vesting.credit|for example: 25 percent of each founder's Shares are earned at closing, or: none}}. The founders earn their other Shares {{vesting.step|monthly or quarterly}} over {{vesting.months|number}} months from {{vesting.start|date}}, the first part after {{vesting.cliff_months|number}} months.</p>
+<p data-if="vesting.on">A founder who leaves keeps the earned Shares and sells the others for {{vesting.unearned_price|for example: the amount paid for them}}. Only a founder who leaves because of a serious breach named in a closed list may also have to sell earned Shares, below their value.</p>
+<p data-if="vesting.on & vesting.acceleration=single" data-label="what happens to vesting on an exit: none, single or double">At a sale of the Company all Shares count as earned.</p>
+<p data-if="vesting.on & vesting.acceleration=double">If a founder is dismissed without a serious reason within {{vesting.double_months|number}} months after a sale of the Company, all Shares count as earned.</p>
+<p>The founders work {{founder_time|full time, or hours}} for the Company and do not compete with it while they do so<span data-if="compete.after" data-label="does a ban continue after the founder leaves">, and for {{compete.after_months|number}} months after they leave</span>. All rights in the product belong to the Company before closing.</p>
+<p data-if="warranties.given" data-label="are there warranties">{{warranties.by|the Company, or: the Company and the founders}} give short warranties about shares, accounts, rights, tax and disputes. A founder answers only for what he or she knew and for no more than {{warranties.founder_cap|amount and currency}}.</p>
+<aside class="note">Investors often start with "vesting from zero". You have worked for a while: ask for credit. How vesting works in your country is in founders-agreement, references/country-implementation.md. Do not sign a term sheet with unlimited personal liability and hope to change it later.</aside>
+</section>
+
+<section class="clause" id="conditions">
+<h2>Before closing</h2>
+<p>The parties want to sign when:</p>
+<ol>
+<li data-each="conditions">{{.value|a condition that somebody can check}}</li>
+</ol>
+<p>The check of the Company covers {{diligence.scope|for example: shares, rights to the product, key contracts, tax, data protection}} and ends by {{diligence.until|date}}. The Investor says at once if it finds something that could stop the deal.</p>
+<aside class="note">Ask your lawyer about two approvals that surprise startups: the screening of foreign investors when money or control comes from outside the EU and the product touches sensitive technology, and merger control for large investors. Both belong here with a date. The revised EU regulation on foreign investment, (EU) 2026/1386, makes screening a duty in every member state after a transition period: check the national law in force today.</aside>
+</section>
+
+<section class="clause" id="timetable">
+<h2>Timetable and documents</h2>
+<table>
+<thead><tr><th>Step</th><th>Who</th><th>By</th></tr></thead>
+<tbody><tr data-each="timetable"><td>{{.step|step}}</td><td>{{.who|who does it}}</td><td>{{.by|date}}</td></tr></tbody>
+</table>
+<p>The final documents are {{documents|for example: investment agreement, shareholders' agreement, new articles, resolutions}}. {{drafting_side|Who}} prepares the first draft.</p>
+<aside class="note">Whoever drafts sets the starting point. If the investor drafts, ask for a comparison with a public standard of your country: references/standard-documents.md. Book the notary now where one is needed.</aside>
+</section>
+
+<h2>Part B. Binding from signature</h2>
+
+<section class="clause" id="secrecy">
+<h2>Confidentiality</h2>
+<p>Each party keeps this term sheet, the talks and what it learns about the other secret for {{secrecy.years|number}} years. It uses the information only to examine and close this deal.</p>
+<p>It may tell advisers, its own bodies and investors who are bound to secrecy, and what the law or an authority requires. The Company may tell its shareholders.</p>
+<p data-if="nda_exists" data-label="is there already a confidentiality agreement between the parties">The confidentiality agreement of {{nda_date|date}} stays in force. If it is stricter, it applies.</p>
+</section>
+
+<section class="clause" id="exclusivity" data-if="exclusivity.on">
+<h2>Exclusivity</h2>
+<p data-if="exclusivity.on" data-label="do the founders stop talking to other investors for a time">Until {{exclusivity.until|date}} the Company and the founders do not ask for, discuss or accept another investment in Shares or convertible instruments, or a sale of the Company. Talks with these persons remain allowed: {{exclusivity.exceptions|named angels in this round, banks, grant bodies}}.</p>
+<p>Exclusivity ends earlier, without notice, when:</p>
+<ol>
+<li>the Investor says that it will not invest;</li>
+<li>the Investor asks for a lower price or a worse main term than in part A; or</li>
+<li>the Investor has not sent or answered the drafts within {{exclusivity.stall_days|number}} days after they were due in the timetable.</li>
+</ol>
+<p>After {{exclusivity.until|date}} it is not extended by silence.</p>
+<aside class="note">Give exclusivity only with a date and only to an investor whose own decision body has agreed, or who says when it will. The investor wants 60 or 90 days: ask what takes that long. The three ways out are fair and hard to refuse. Never agree to a payment for breaking off.</aside>
+</section>
+
+<section class="clause" id="costs">
+<h2>Costs</h2>
+<p data-if="costs.type=each" data-label="costs: each or company_cap">Each party pays its own costs, also if the deal does not happen.</p>
+<p data-if="costs.type=company_cap">If the deal closes, the Company pays the Investors' proven legal costs up to {{costs.cap|amount and currency}} in total, taxes included. If it does not close, each party pays its own costs.</p>
+<aside class="note">The company's money is partly the investor's own from the day after closing, still agree a cap. No cost for you if the investor walks away.</aside>
+</section>
+
+<section class="clause" id="law">
+<h2>Law, disputes, form</h2>
+<p>The law of {{law.name|country of the company}} applies to this term sheet. The courts of {{law.place|city}} decide disputes about part B.</p>
+<p>Part B ends on {{ts.end|date}}, except confidentiality, or when the final documents replace it. Changes need a text signed by all parties. A simple electronic signature is enough for this term sheet, unless the law requires more.</p>
+</section>
+
+<h2>Signatures</h2>
+<p>The signatures bind for part B only.</p>
+<table class="signatures">
+<tr><td><strong>{{company.name|full name from the register}}</strong><br>{{company.signatory|name and function}}</td><td><span class="blank"></span><br>Date: <span class="blank"></span></td></tr>
+<tr data-each="founders"><td><strong>{{.name|full name}}</strong><br>Founder</td><td><span class="blank"></span><br>Date: <span class="blank"></span></td></tr>
+<tr data-each="investors"><td><strong>{{.name|full name}}</strong><br>{{.signatory|name and function, or: in person}}</td><td><span class="blank"></span><br>Date: <span class="blank"></span></td></tr>
+</table>
+</body>
+</html>

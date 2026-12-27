@@ -1,0 +1,63 @@
+{
+  "_note": "Zmyślone osoby, firmy i numery. Pokazuje kompletny plik danych, a nie zalecenie.",
+  "_status": {
+    "reviewed_by": null,
+    "reviewed_on": null
+  },
+  "date": "20 grudnia 2026",
+  "owner_kind": "founder",
+  "exclusivity": "exclusive",
+  "sublicence": true,
+  "company_name": true,
+  "fee_kind": "none",
+  "term_kind": "open",
+  "option": true,
+  "owner": {
+    "name": "Jan Przykładowy",
+    "register": "PESEL 00000000000",
+    "address": "ul. Wzorcowa 2, 60-000 Poznań",
+    "signatory": "Jan Przykładowy, osobiście"
+  },
+  "company": {
+    "name": "Zimna Lampa sp. z o.o.",
+    "register": "KRS 0000000000, NIP 0000000000",
+    "address": "ul. Przykładowa 1, 60-000 Poznań",
+    "signatory": "Ewa Przykładowa, pełnomocniczka powołana uchwałą wspólników z 10 grudnia 2026"
+  },
+  "goods": "oprogramowanie do układania grafików pracy, do pobrania i jako usługa online, oraz jego obsługa",
+  "territory": "Polska",
+  "name_word": "Zimna Lampa",
+  "quality": "poziom usługi z regulaminu Spółki oraz odpowiedź na każdą reklamację w ciągu pięciu dni roboczych",
+  "goodwill": "Spółce",
+  "fee_amount": "400 zł brutto",
+  "fee_period": "rok",
+  "pay_days": 14,
+  "royalty_rate": "1%",
+  "royalty_base": "przychód netto ze sprzedaży pod Znakami, bez VAT, rabatów i zwrotów",
+  "who_renews": "Spółka",
+  "renewal_notice": 6,
+  "act_days": 30,
+  "who_records": "Spółka",
+  "record_days": 14,
+  "start_date": "1 stycznia 2027",
+  "end_date": "31 grudnia 2031",
+  "company_notice": 3,
+  "renewal_term": "dwa lata",
+  "cure_days": 30,
+  "leave_months": 12,
+  "selloff_months": 6,
+  "option_events": "runda inwestycyjna, odejście Uprawnionego ze Spółki albo sprzedaż Spółki",
+  "option_price": "6 000 zł brutto",
+  "option_days": 30,
+  "disputes": "brak",
+  "courts": "sąd powszechny właściwy dla siedziby Spółki",
+  "signature_form": "elektroniczna, kwalifikowane podpisy elektroniczne obu stron",
+  "marks": [
+    {
+      "mark": "ZIMNA LAMPA (słowny)",
+      "number": "Urząd Patentowy RP, zgłoszenie Z.000000",
+      "classes": "9, 42",
+      "renewal": "3 czerwca 2036"
+    }
+  ]
+}

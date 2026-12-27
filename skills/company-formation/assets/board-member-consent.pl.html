@@ -1,0 +1,49 @@
+<!doctype html>
+<html lang="pl">
+<head>
+<meta charset="utf-8">
+<meta name="review" content="lawyer">
+<title>Zgoda na powołanie i oświadczenia członka zarządu</title>
+</head>
+<body>
+<h1>Zgoda na powołanie i oświadczenia członka zarządu</h1>
+<p class="meta">{{company.name|firma spółki}} · {{date|data}}</p>
+<aside class="note"><strong>Forma.</strong> Forma pisemna albo dokument elektroniczny z podpisem kwalifikowanym lub zaufanym, dołączony do wniosku do KRS. Osobnej zgody nie trzeba, gdy powołany sam podpisał wniosek albo zgoda wynika z protokołu lub umowy spółki (art. 19a ust. 5 ustawy o KRS). Adres do doręczeń trzeba podać zawsze.</aside>
+<section class="clause" id="consent">
+<h2>Zgoda</h2>
+<p>Ja, {{member.name|imię i nazwisko}}, ur. {{member.birth|data; PESEL podaje się we wniosku, jeżeli system go wymaga}}, wyrażam zgodę na powołanie mnie w skład zarządu spółki {{company.name}} od dnia {{from|data}}. Funkcja: {{member.role|np. prezes zarządu, członek zarządu}}.</p>
+<p>Mój adres do doręczeń: {{member.address|adres albo adres do doręczeń elektronicznych}}. Adres e-mail do spraw spółki: {{member.email|e-mail}}.</p>
+<p data-if="outside_eu" data-label="adres poza Unią Europejską">Pełnomocnikiem do doręczeń w państwie {{agent.country|Polska}} jest {{agent.name|imię i nazwisko}}, {{agent.address|adres}}.</p>
+<aside class="note">Pełnomocnik do doręczeń jest konieczny, gdy adres znajduje się poza Unią Europejską (art. 19a ust. 5a ustawy o KRS). Akta rejestrowe są jawne, więc warto podać adres, który może być znany publicznie.</aside>
+</section>
+
+<section class="clause" id="statement">
+<h2>Oświadczenia</h2>
+<p>Oświadczam, że:</p>
+<ol>
+<li>mam pełną zdolność do czynności prawnych;</li>
+<li>nie orzeczono wobec mnie zakazu prowadzenia działalności gospodarczej ani zakazu pełnienia funkcji w organach spółek;</li>
+<li>nie skazano mnie prawomocnym wyrokiem za przestępstwo, które według prawa państwa {{country|Polska}} wyłącza pełnienie tej funkcji;</li>
+<li data-if="exceptions" data-label="okoliczności do ujawnienia">ujawniam następujące okoliczności: {{exceptions_text|fakty, sąd, data}};</li>
+<li>niezwłocznie zawiadomię spółkę o każdej zmianie powyższych danych.</li>
+</ol>
+<aside class="note">Katalog przestępstw podaje art. 18 § 2 KSH, a zakaz ustaje z upływem piątego roku od uprawomocnienia się wyroku, chyba że wcześniej nastąpiło zatarcie skazania (art. 18 § 3 KSH).</aside>
+</section>
+
+<section class="clause" id="interests">
+<h2>Inne funkcje i interesy</h2>
+<p>Pełnię następujące funkcje i mam następujące udziały w innych podmiotach: {{interests|wykaz albo „brak”}}.</p>
+<p data-if="noncompete" data-label="zakaz konkurencji">W czasie pełnienia funkcji nie będę zajmować się interesami konkurencyjnymi ani uczestniczyć w spółce konkurencyjnej bez zgody: {{noncompete_consent|organ, który udziela zgody}}.</p>
+<aside class="note">Zakaz konkurencji członka zarządu sp. z o.o. wynika wprost z art. 211 KSH, także bez tego postanowienia.</aside>
+</section>
+
+<section class="clause" id="data">
+<h2>Dane osobowe</h2>
+<p>Wiem, że moje imię, nazwisko, funkcja i inne dane wymagane przez prawo są ujawniane w jawnym rejestrze. Pozostałe dane z tego dokumentu spółka wykorzystuje tylko do rejestracji, rozliczeń i wykonania obowiązków prawnych.</p>
+</section>
+
+<table class="signatures">
+<tr><td>{{member.name}}<br>Data: <span class="blank"></span><br><br><span class="blank"></span></td></tr>
+</table>
+</body>
+</html>

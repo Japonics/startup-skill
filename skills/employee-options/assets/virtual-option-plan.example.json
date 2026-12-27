@@ -1,0 +1,84 @@
+{
+  "_note": "MADE-UP EXAMPLE. Company, people and figures are invented.",
+  "plan_name": "Virtual Option Plan 2027",
+  "plan_version": "1.0 of 15 January 2027",
+  "approved_on": "15 January 2027",
+  "company": {
+    "short": "Tidelog",
+    "name": "Tidelog GmbH",
+    "register": "Commercial Register Berlin, HRB 000000 (invented)",
+    "address": "Beispielstrasse 1, 10000 Berlin, Germany",
+    "email": "options@tidelog.example"
+  },
+  "share_name": "a common share with a nominal value of EUR 1",
+  "pool_units": "120,000",
+  "pool_percent": "10%",
+  "fully_diluted": "1,200,000",
+  "returned_units": true,
+  "contractors": false,
+  "reading_days": "7",
+  "vesting_months": "48",
+  "cliff_months": "12",
+  "pause_unpaid": true,
+  "pause_after_days": "60",
+  "leaver_rule": "period",
+  "breach_rule": false,
+  "exit_percent": "50%",
+  "dividends": false,
+  "payment_days": "30",
+  "acceleration": "double",
+  "double_months": "12",
+  "replacement": true,
+  "vesting_step": "month",
+  "leaver_period": "48 months",
+  "option_life": "15 years",
+  "grant_period": "5 years",
+  "governing_law": "German",
+  "language": "English",
+  "example_rows": [
+    {
+      "step": "Sale of all shares, price",
+      "amount": "EUR 11,800,000"
+    },
+    {
+      "step": "Debts and costs that reduce the price",
+      "amount": "EUR 400,000"
+    },
+    {
+      "step": "Left for all holders",
+      "amount": "EUR 11,400,000"
+    },
+    {
+      "step": "Investor preference of EUR 1,000,000 on 240,000 shares: not used, because sharing brings the investor more",
+      "amount": "EUR 0"
+    },
+    {
+      "step": "Shares counted: 840,000 common, 240,000 of the investor, 60,000 vested Virtual Options",
+      "amount": "1,140,000"
+    },
+    {
+      "step": "Proceeds per Ordinary Share",
+      "amount": "EUR 10.00"
+    },
+    {
+      "step": "Base Price",
+      "amount": "EUR 1.50"
+    },
+    {
+      "step": "Payment for one Virtual Option, before tax",
+      "amount": "EUR 8.50"
+    },
+    {
+      "step": "Payment for 3,000 vested Virtual Options, before tax",
+      "amount": "EUR 25,500"
+    },
+    {
+      "step": "The same company sold for EUR 1,400,000: after debts EUR 1,000,000 goes to the investor",
+      "amount": "EUR 0"
+    }
+  ],
+  "_status": {
+    "reviewed_by": null,
+    "reviewed_on": null
+  }
+}

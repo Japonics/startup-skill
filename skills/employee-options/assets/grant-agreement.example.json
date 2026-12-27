@@ -1,0 +1,50 @@
+{
+  "_note": "MADE-UP EXAMPLE. Company, people and figures are invented.",
+  "plan_name": "Team Option Plan 2027",
+  "plan_version": "1.0 of 15 January 2027",
+  "grant_date": "1 February 2027",
+  "company": {
+    "name": "Tidelog OÜ",
+    "register": "Estonian Commercial Register, no. 00000000 (invented)",
+    "address": "Example 1, 10000 Tallinn, Estonia",
+    "email": "options@tidelog.example",
+    "signatory": "Mari Example, member of the management board"
+  },
+  "participant": {
+    "name": "Jaan Sample",
+    "address": "Sample 2, 20000 Tartu, Estonia",
+    "email": "jaan@private.example"
+  },
+  "grant_id": "G-001",
+  "instrument": "option",
+  "special_terms": false,
+  "special_terms_text": "",
+  "pay_reduced": false,
+  "earlier_promise": false,
+  "earlier_promise_text": "",
+  "tax_moment": "",
+  "share_name": "ordinary shares",
+  "units": "12,000",
+  "percent": "1.00%",
+  "fully_diluted": "1,200,000",
+  "strike": "EUR 1.50",
+  "strike_total": "EUR 18,000",
+  "share_value": "EUR 1.50",
+  "valuation_date": "20 January 2027",
+  "vesting_start": "1 September 2026",
+  "cliff_date": "1 September 2027",
+  "cliff_units": "3,000",
+  "vesting_end": "1 September 2030",
+  "vesting_step": "month",
+  "end_date": "1 February 2037",
+  "approved_by": "Management board",
+  "board_date": "28 January 2027",
+  "documents_received_on": "22 January 2027",
+  "preferences_total": "EUR 1,000,000",
+  "scheme": "ee_option",
+  "scheme_fact": "not applicable",
+  "_status": {
+    "reviewed_by": null,
+    "reviewed_on": null
+  }
+}

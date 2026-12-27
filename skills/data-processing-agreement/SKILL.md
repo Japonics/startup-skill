@@ -15,7 +15,7 @@ metadata:
 > **Review required.** The result is a working draft, not legal, tax or accounting advice. Before the founder publishes, signs, files or pays anything based on it, a lawyer qualified in the right country must check it. Say this in your reply every time, and keep the draft status line at the top of each document until the founder names who reviewed it and when.
 <!-- review:end -->
 
-The founder walks away with a role map (where the company is a controller and where a processor), a DPA draft for their customers, exported to PDF and Word, a reviewed position on any DPA they were sent, and the four working documents that make the DPA true in practice: records of processing, a vendor register, a breach sheet and a request procedure. This skill does not rewrite the Commission's clauses, does not invent security measures the company does not have, and does not sign off a contract.
+The founder walks away with a role map (where the company is a controller and where a processor), a DPA draft for their customers, a reviewed position on any DPA they were sent, and the four working documents that make the DPA true in practice: records of processing, a vendor register, a breach sheet and a request procedure. This skill does not rewrite the Commission's clauses, does not invent security measures the company does not have, and does not sign off a contract.
 
 The cookbook articles behind this skill have not yet been reviewed by a lawyer. Say so when you hand over the result, and list what a lawyer must confirm.
 
@@ -146,10 +146,12 @@ Our own agreement, with a folder per customer:
 ```bash
 python3 scripts/document.py start assets/dpa.html startup/legal/dpa/<customer>/dpa.json     # empty data file with every field
 python3 scripts/document.py check assets/dpa.html startup/legal/dpa/<customer>/dpa.json     # what is missing
-python3 scripts/document.py render assets/dpa.html startup/legal/dpa/<customer>/dpa.json --out startup/legal/dpa/<customer>/dpa --pdf --docx
+python3 scripts/document.py render assets/dpa.html startup/legal/dpa/<customer>/dpa.json --out startup/legal/dpa/<customer>/dpa --md
 ```
 
-Under Polish law and in Polish, use `assets/dpa.pl.html` in all three commands: `python3 scripts/document.py render assets/dpa.pl.html startup/legal/dpa/<customer>/dpa.json --out startup/legal/dpa/<customer>/dpa --pdf --docx`. Dates are written out (`20 grudnia 2026 roku`), so that a sentence does not end with two full stops.
+Markdown is enough to read, correct and discuss. When the founder asks for a file to sign or send, use `--pdf` in place of `--md`; `--docx` makes a Word file if the other side wants one.
+
+Under Polish law and in Polish, use `assets/dpa.pl.html` in all three commands: `python3 scripts/document.py render assets/dpa.pl.html startup/legal/dpa/<customer>/dpa.json --out startup/legal/dpa/<customer>/dpa --md`. Dates are written out (`20 grudnia 2026 roku`), so that a sentence does not end with two full stops.
 
 Decisions in the data file: our role, general or specific consent to sub-processors, transfers, use by AI features, liability. The filled example next to the template shows every field; its companies are invented. Take values from the founder, leave unknown ones null, and never fill in `_status.reviewed_by` yourself. `--notes` prints an internal copy with the explanations: it does not go to the other side.
 
@@ -164,7 +166,7 @@ Write to `startup/legal/dpa/`:
 - `role-map.md`: flows, roles, reasons, covering document.
 - `dpa-annexes.md`: Annexes I to IV of the Commission's clauses, filled in, plus the chosen options.
 - `dpa-cover-terms.md`: conclusion, sub-processor change procedure, breach notice hours, audits, deletion and return, hierarchy, transfers.
-- `<customer>/dpa.json`, `dpa.html`, `dpa.pdf`, `dpa.docx`: our own agreement, if it was chosen instead of the Commission's clauses.
+- `<customer>/dpa.json`, `dpa.md`: our own agreement, if it was chosen instead of the Commission's clauses.
 - `sub-processors.md`: the public list, with the date and the change log.
 - `review-<counterparty>.md`: one per DPA reviewed.
 - `records-of-processing-controller.csv`, `records-of-processing-processor.csv`.

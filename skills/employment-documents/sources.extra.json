@@ -1,0 +1,475 @@
+[
+  {
+    "topic": "EU law (text read through the Publications Office, because EUR-Lex did not serve automated readers)",
+    "sources": [
+      {
+        "title": "Directive (EU) 2019/1152 on transparent and predictable working conditions",
+        "url": "https://publications.europa.eu/resource/celex/32019L1152",
+        "note": "Arts. 3 to 9, 12, 13, 18: the mandatory list, deadlines, probation, second jobs, training.",
+        "opened": "2026-12-27"
+      },
+      {
+        "title": "Directive (EU) 2023/970 on pay transparency",
+        "url": "https://publications.europa.eu/resource/celex/32023L0970",
+        "note": "Arts. 5 to 7, 9, 12, 34: pay range, pay history, right to information, reports, transposition date.",
+        "opened": "2026-12-27"
+      },
+      {
+        "title": "Directive (EU) 2019/1158 on work-life balance",
+        "url": "https://publications.europa.eu/resource/celex/32019L1158",
+        "note": "Arts. 4 to 7, 9, 12: family leave floor and flexible working.",
+        "opened": "2026-12-27"
+      },
+      {
+        "title": "Directive (EU) 2019/1937 on whistleblowers",
+        "url": "https://publications.europa.eu/resource/celex/32019L1937",
+        "note": "Art. 8 (channel from 50 workers) and Art. 24 (no waiver by contract).",
+        "opened": "2026-12-27"
+      },
+      {
+        "title": "Directive 2003/88/EC on working time",
+        "url": "https://publications.europa.eu/resource/celex/32003L0088",
+        "note": "Arts. 3, 5, 6, 7: daily and weekly rest, 48 hours, four weeks of leave.",
+        "opened": "2026-12-27"
+      },
+      {
+        "title": "Directive 2009/24/EC on computer programs",
+        "url": "https://publications.europa.eu/resource/celex/32009L0024",
+        "note": "Art. 2(3): the employer's rights in software.",
+        "opened": "2026-12-27"
+      },
+      {
+        "title": "Regulation (EC) 593/2008 (Rome I)",
+        "url": "https://publications.europa.eu/resource/celex/32008R0593",
+        "note": "Art. 8: law of the habitual place of work.",
+        "opened": "2026-12-27"
+      },
+      {
+        "title": "Regulation (EC) 883/2004 on social security",
+        "url": "https://publications.europa.eu/resource/celex/32004R0883",
+        "note": "Arts. 11 and 13: country of insurance.",
+        "opened": "2026-12-27"
+      },
+      {
+        "title": "Regulation (EU) 2016/679 (GDPR)",
+        "url": "https://publications.europa.eu/resource/celex/32016R0679",
+        "note": "Arts. 13, 22 and 88: staff notice, automated decisions, national employment rules.",
+        "opened": "2026-12-27"
+      },
+      {
+        "title": "Regulation (EU) 2024/1689 (AI Act)",
+        "url": "https://publications.europa.eu/resource/celex/32024R1689",
+        "note": "Art. 5(1)(f), Art. 26(7), Annex III point 4.",
+        "opened": "2026-12-27"
+      },
+      {
+        "title": "Regulation (EU) 2026/1744 amending the AI Act",
+        "url": "https://publications.europa.eu/resource/celex/32026R1744",
+        "note": "Moves the Annex III high-risk duties to 2 December 2027.",
+        "opened": "2026-12-27"
+      },
+      {
+        "title": "Directive (EU) 2024/2831 on platform work",
+        "url": "https://publications.europa.eu/resource/celex/32024L2831",
+        "note": "Transposition date of 2 December 2026.",
+        "opened": "2026-12-27"
+      },
+      {
+        "title": "Article 29 Working Party, Opinion 2/2017 on data processing at work",
+        "url": "https://ec.europa.eu/newsroom/article29/items/610169",
+        "note": "Official landing page only; the full text was not read.",
+        "opened": "2026-12-27"
+      }
+    ]
+  },
+  {
+    "topic": "Poland",
+    "sources": [
+      {
+        "title": "Kodeks pracy, consolidated text",
+        "url": "https://api.sejm.gov.pl/eli/acts/DU/1974/141/text/U/D19740141Lj.pdf",
+        "note": "Every KP article named in the templates, references and script.",
+        "opened": "2026-12-27"
+      },
+      {
+        "title": "Act of 19 June 2026 amending the Labour Code (bullying)",
+        "url": "https://eli.gov.pl/api/acts/DU/2026/1046/text/T/D20261046L.pdf",
+        "note": "New Art. 94[3] and 94[3a], entry into force and time to adapt.",
+        "opened": "2026-12-27"
+      },
+      {
+        "title": "Copyright and related rights act",
+        "url": "https://api.sejm.gov.pl/eli/acts/DU/1994/83/text/U/D19940083Lj.pdf",
+        "note": "Arts. 12, 13, 41, 53, 74(3).",
+        "opened": "2026-12-27"
+      },
+      {
+        "title": "Industrial property law",
+        "url": "https://api.sejm.gov.pl/eli/acts/DU/2001/508/text/U/D20010508Lj.pdf",
+        "note": "Art. 11(3): inventions made in employment.",
+        "opened": "2026-12-27"
+      },
+      {
+        "title": "Civil Code",
+        "url": "https://api.sejm.gov.pl/eli/acts/DU/1964/93/text/U/D19640093Lj.pdf",
+        "note": "Arts. 66, 70 to 72, 78[1], 389, 390, 395.",
+        "opened": "2026-12-27"
+      },
+      {
+        "title": "Polish Language Act",
+        "url": "https://api.sejm.gov.pl/eli/acts/DU/1999/999/text/U/D19990999Lj.pdf",
+        "note": "Arts. 7 and 8: language of employment documents.",
+        "opened": "2026-12-27"
+      },
+      {
+        "title": "Social insurance system act",
+        "url": "https://api.sejm.gov.pl/eli/acts/DU/1998/887/text/U/D19980887Lj.pdf",
+        "note": "Art. 36: registration within 7 days.",
+        "opened": "2026-12-27"
+      },
+      {
+        "title": "Regulation on employee documentation, consolidated text of 2026",
+        "url": "https://api.sejm.gov.pl/eli/acts/DU/2026/474/text/O/D20260474.pdf",
+        "note": "Parts A to E of the personnel file.",
+        "opened": "2026-12-27"
+      },
+      {
+        "title": "Regulation of 1 December 1998 on work with screens",
+        "url": "https://api.sejm.gov.pl/eli/acts/DU/1998/973/text/O/D19980973.pdf",
+        "note": "§ 7: changing tasks or a five-minute break each hour. Original text; it was amended in 2023.",
+        "opened": "2026-12-27"
+      }
+    ]
+  },
+  {
+    "topic": "Germany",
+    "sources": [
+      {
+        "title": "NachwG § 2",
+        "url": "https://www.gesetze-im-internet.de/nachwg/__2.html",
+        "note": "List of terms, deadlines and form.",
+        "opened": "2026-12-27"
+      },
+      {
+        "title": "TzBfG § 14",
+        "url": "https://www.gesetze-im-internet.de/tzbfg/__14.html",
+        "note": "Fixed terms: reasons, limits, written form.",
+        "opened": "2026-12-27"
+      },
+      {
+        "title": "TzBfG § 15",
+        "url": "https://www.gesetze-im-internet.de/tzbfg/__15.html",
+        "note": "Proportionate probation and early notice.",
+        "opened": "2026-12-27"
+      },
+      {
+        "title": "TzBfG § 16",
+        "url": "https://www.gesetze-im-internet.de/tzbfg/__16.html",
+        "note": "Effect of an invalid fixed term.",
+        "opened": "2026-12-27"
+      },
+      {
+        "title": "BGB § 622",
+        "url": "https://www.gesetze-im-internet.de/bgb/__622.html",
+        "note": "Notice periods and probation.",
+        "opened": "2026-12-27"
+      },
+      {
+        "title": "BGB § 623",
+        "url": "https://www.gesetze-im-internet.de/bgb/__623.html",
+        "note": "Paper form for ending employment.",
+        "opened": "2026-12-27"
+      },
+      {
+        "title": "KSchG § 4",
+        "url": "https://www.gesetze-im-internet.de/kschg/__4.html",
+        "note": "Three weeks to file a claim.",
+        "opened": "2026-12-27"
+      },
+      {
+        "title": "HGB § 74",
+        "url": "https://www.gesetze-im-internet.de/hgb/__74.html",
+        "note": "Form and compensation of a non-compete.",
+        "opened": "2026-12-27"
+      },
+      {
+        "title": "HGB § 74a",
+        "url": "https://www.gesetze-im-internet.de/hgb/__74a.html",
+        "note": "Legitimate interest and two-year limit.",
+        "opened": "2026-12-27"
+      },
+      {
+        "title": "HGB § 75a",
+        "url": "https://www.gesetze-im-internet.de/hgb/__75a.html",
+        "note": "Waiver by the employer.",
+        "opened": "2026-12-27"
+      },
+      {
+        "title": "GewO § 110",
+        "url": "https://www.gesetze-im-internet.de/gewo/__110.html",
+        "note": "Applies the non-compete rules to all employees.",
+        "opened": "2026-12-27"
+      },
+      {
+        "title": "UrhG § 69b",
+        "url": "https://www.gesetze-im-internet.de/urhg/__69b.html",
+        "note": "Software written in employment.",
+        "opened": "2026-12-27"
+      },
+      {
+        "title": "UrhG § 29",
+        "url": "https://www.gesetze-im-internet.de/urhg/__29.html",
+        "note": "Copyright cannot be transferred.",
+        "opened": "2026-12-27"
+      },
+      {
+        "title": "AGG § 12",
+        "url": "https://www.gesetze-im-internet.de/agg/__12.html",
+        "note": "Duties of the employer and information for staff.",
+        "opened": "2026-12-27"
+      },
+      {
+        "title": "AGG § 13",
+        "url": "https://www.gesetze-im-internet.de/agg/__13.html",
+        "note": "Right to complain.",
+        "opened": "2026-12-27"
+      },
+      {
+        "title": "BetrVG § 1",
+        "url": "https://www.gesetze-im-internet.de/betrvg/__1.html",
+        "note": "Works council from five employees.",
+        "opened": "2026-12-27"
+      },
+      {
+        "title": "BetrVG § 87",
+        "url": "https://www.gesetze-im-internet.de/betrvg/__87.html",
+        "note": "Co-determination on monitoring technology.",
+        "opened": "2026-12-27"
+      },
+      {
+        "title": "SGB IV § 28a",
+        "url": "https://www.gesetze-im-internet.de/sgb_4/__28a.html",
+        "note": "Notice to social security.",
+        "opened": "2026-12-27"
+      },
+      {
+        "title": "ArbnErfG § 22",
+        "url": "https://www.gesetze-im-internet.de/arbnerfg/__22.html",
+        "note": "The act on employee inventions cannot be contracted away in advance.",
+        "opened": "2026-12-27"
+      }
+    ]
+  },
+  {
+    "topic": "France",
+    "sources": [
+      {
+        "title": "Code du travail L1221-19",
+        "url": "https://code.travail.gouv.fr/code-du-travail/l1221-19",
+        "note": "Maximum probation by category.",
+        "opened": "2026-12-27"
+      },
+      {
+        "title": "Code du travail L1221-21",
+        "url": "https://code.travail.gouv.fr/code-du-travail/l1221-21",
+        "note": "Renewal of probation.",
+        "opened": "2026-12-27"
+      },
+      {
+        "title": "Code du travail L1221-23",
+        "url": "https://code.travail.gouv.fr/code-du-travail/l1221-23",
+        "note": "Probation must be stated.",
+        "opened": "2026-12-27"
+      },
+      {
+        "title": "Code du travail L1221-3",
+        "url": "https://code.travail.gouv.fr/code-du-travail/l1221-3",
+        "note": "Contract in French.",
+        "opened": "2026-12-27"
+      },
+      {
+        "title": "Code du travail L1221-10",
+        "url": "https://code.travail.gouv.fr/code-du-travail/l1221-10",
+        "note": "Notice before hiring.",
+        "opened": "2026-12-27"
+      },
+      {
+        "title": "Code du travail R1221-34",
+        "url": "https://code.travail.gouv.fr/code-du-travail/r1221-34",
+        "note": "Items of information.",
+        "opened": "2026-12-27"
+      },
+      {
+        "title": "Code du travail R1221-35",
+        "url": "https://code.travail.gouv.fr/code-du-travail/r1221-35",
+        "note": "Deadlines for the information.",
+        "opened": "2026-12-27"
+      },
+      {
+        "title": "Code du travail L1242-10",
+        "url": "https://code.travail.gouv.fr/code-du-travail/l1242-10",
+        "note": "Probation in a fixed-term contract.",
+        "opened": "2026-12-27"
+      },
+      {
+        "title": "Code du travail L1242-12",
+        "url": "https://code.travail.gouv.fr/code-du-travail/l1242-12",
+        "note": "Written fixed term with a precise reason.",
+        "opened": "2026-12-27"
+      },
+      {
+        "title": "Code du travail L1242-13",
+        "url": "https://code.travail.gouv.fr/code-du-travail/l1242-13",
+        "note": "Handing over within two working days.",
+        "opened": "2026-12-27"
+      },
+      {
+        "title": "Code du travail L1242-8-1",
+        "url": "https://code.travail.gouv.fr/code-du-travail/l1242-8-1",
+        "note": "Default maximum length.",
+        "opened": "2026-12-27"
+      },
+      {
+        "title": "Code du travail L1311-2",
+        "url": "https://code.travail.gouv.fr/code-du-travail/l1311-2",
+        "note": "Règlement intérieur from 50.",
+        "opened": "2026-12-27"
+      },
+      {
+        "title": "Service-Public: clause de non-concurrence",
+        "url": "https://www.service-public.gouv.fr/particuliers/vosdroits/F1910",
+        "note": "Conditions developed by the courts.",
+        "opened": "2026-12-27"
+      },
+      {
+        "title": "Code de la propriété intellectuelle (WIPO Lex)",
+        "url": "https://www.wipo.int/wipolex/fr/text/492954",
+        "note": "L113-9 on software. Read there because Legifrance refused automated reading.",
+        "opened": "2026-12-27"
+      }
+    ]
+  },
+  {
+    "topic": "Netherlands and Estonia",
+    "sources": [
+      {
+        "title": "Burgerlijk Wetboek Boek 7, official repository",
+        "url": "https://repository.officiele-overheidspublicaties.nl/bwb/BWBR0005290/2026-12-09_0/xml/BWBR0005290_2026-12-09_0.xml",
+        "note": "Arts. 634, 652, 653, 653a, 655, 667, 668a, 672, 676.",
+        "opened": "2026-12-27"
+      },
+      {
+        "title": "Rijksoverheid: news on the non-compete bill, 26 June 2026",
+        "url": "https://www.rijksoverheid.nl/actueel/nieuws/2026/06/26/meer-vrijheid-voor-werknemer-door-modernisering-concurrentiebeding",
+        "note": "The reform went to the Council of State; not in force.",
+        "opened": "2026-12-27"
+      },
+      {
+        "title": "Business.gov.nl: employing your first staff",
+        "url": "https://business.gov.nl/staff/employing-staff/employing-your-first-staff/",
+        "note": "Registration, identity check, risk inventory.",
+        "opened": "2026-12-27"
+      },
+      {
+        "title": "Töölepingu seadus (Employment Contracts Act)",
+        "url": "https://www.riigiteataja.ee/public-api/api/v1/akt/103072026035/blob-html",
+        "note": "§§ 4 to 6, 9, 10, 10[1], 11, 23 to 25, 96, 97. A new version applies from 1 January 2027.",
+        "opened": "2026-12-27"
+      },
+      {
+        "title": "Ministry of Economic Affairs and Communications: salary information for applicants",
+        "url": "https://www.mkm.ee/en/news/salary-information-will-become-more-visible-job-applicants",
+        "note": "Pay range rule since July 2026.",
+        "opened": "2026-12-27"
+      },
+      {
+        "title": "Auteurswet, official repository",
+        "url": "https://repository.officiele-overheidspublicaties.nl/bwb/BWBR0001886/manifest.xml",
+        "note": "Art. 7: works made in employment. Text reached through this index.",
+        "opened": "2026-12-27"
+      }
+    ]
+  },
+  {
+    "topic": "United Kingdom",
+    "sources": [
+      {
+        "title": "Employment Rights Act 1996, section 1",
+        "url": "https://www.legislation.gov.uk/ukpga/1996/18/section/1",
+        "note": "Written statement of particulars.",
+        "opened": "2026-12-27"
+      },
+      {
+        "title": "Copyright, Designs and Patents Act 1988, section 11",
+        "url": "https://www.legislation.gov.uk/ukpga/1988/48/section/11",
+        "note": "Works made in the course of employment.",
+        "opened": "2026-12-27"
+      },
+      {
+        "title": "GOV.UK: written statement of employment particulars",
+        "url": "https://www.gov.uk/employment-contracts-and-conditions/written-statement-of-employment-particulars",
+        "note": "Day one and the two-month statement.",
+        "opened": "2026-12-27"
+      },
+      {
+        "title": "GOV.UK: job offers, your rights",
+        "url": "https://www.gov.uk/job-offers-your-rights",
+        "note": "When an offer binds.",
+        "opened": "2026-12-27"
+      },
+      {
+        "title": "GOV.UK: renewing or ending a fixed-term contract",
+        "url": "https://www.gov.uk/fixed-term-contracts/renewing-or-ending-a-fixedterm-contract",
+        "note": "End of the term as a dismissal.",
+        "opened": "2026-12-27"
+      },
+      {
+        "title": "GOV.UK: employ someone",
+        "url": "https://www.gov.uk/employ-someone",
+        "note": "Steps before the first payday.",
+        "opened": "2026-12-27"
+      },
+      {
+        "title": "Acas: offering someone a job",
+        "url": "https://www.acas.org.uk/recruitment/offering-someone-a-job",
+        "note": "Conditional and unconditional offers.",
+        "opened": "2026-12-27"
+      },
+      {
+        "title": "Acas: preventing harassment",
+        "url": "https://www.acas.org.uk/harassment-at-work/preventing-harassment",
+        "note": "All reasonable steps, third parties.",
+        "opened": "2026-12-27"
+      },
+      {
+        "title": "HSE: health and safety policy",
+        "url": "https://www.hse.gov.uk/simple-health-safety/policy",
+        "note": "In writing from five employees.",
+        "opened": "2026-12-27"
+      },
+      {
+        "title": "business.gov.uk: unfair dismissal rights",
+        "url": "https://www.business.gov.uk/campaign/employment-changes/employers/unfair-dismissal-rights",
+        "note": "Six-month qualifying period from 1 January 2027 in Great Britain.",
+        "opened": "2026-12-27"
+      }
+    ]
+  },
+  {
+    "topic": "Status of pay transparency",
+    "sources": [
+      {
+        "title": "Eversheds Sutherland: pay transparency tracker, December 2026",
+        "url": "https://www.eversheds-sutherland.com/en/global/insights/eu-pay-transparency-directive-snapshot-update-december-2026",
+        "note": "Secondary source for the state of transposition by country.",
+        "opened": "2026-12-27"
+      },
+      {
+        "title": "Deloitte Poland: new draft of the pay transparency act",
+        "url": "https://www.deloitte.com/pl/pl/services/legal/perspectives/strefa-pracodawcy/jawnosc-wynagrodzen-nowy-projekt-ustawy-i-zmiany-dla-firm.html",
+        "note": "Secondary source on the December 2026 draft.",
+        "opened": "2026-12-27"
+      }
+    ]
+  }
+]

@@ -1,0 +1,43 @@
+<!doctype html>
+<html lang="pl">
+<head>
+<meta charset="utf-8">
+<meta name="review" content="both">
+<title>Twoje opcje prostym językiem</title>
+</head>
+<body>
+<h1>Twoje opcje prostym językiem</h1>
+<p class="meta">Dla: {{participant.name|imię i nazwisko}}. Od: {{company.name|spółka}}. {{explainer_date|data, bez "r."}} r. Ta strona wyjaśnia, ale nie jest umową. Jeżeli różni się od regulaminu albo umowy, powiedz nam o tym.</p>
+
+<section id="what">
+<h2>Co dostajesz</h2>
+<p data-if="instrument=option" data-label="option (akcje w przyszłości) albo virtual (pieniądze przy sprzedaży)">Liczba Twoich opcji: {{units|liczba}}. Każda pozwala kupić jedną akcję za {{strike|cena, z walutą}}, nawet gdy będzie warta więcej. Kupić możesz {{exercise_rule|kiedy, na przykład: w każdym czasie po nabyciu praw albo tylko przy sprzedaży spółki}}. Do tego czasu nie masz akcji. Zakup wszystkich kosztowałby Cię {{strike_total|cena za wszystkie, z walutą}}.</p>
+<p data-if="instrument=virtual">Liczba Twoich jednostek wirtualnych: {{units}}. Jeżeli spółka zostanie sprzedana, każda da Ci tyle, ile przyniesie jeden zwykły udział, minus {{strike}}. Nie stajesz się wspólnikiem i nic nie płacisz.</p>
+<p>Dziś odpowiada to {{percent|na przykład 1,00%}} spółki, licząc wszystkie udziały, opcje i obietnice (razem {{fully_diluted|liczba}}). Procent spadnie, gdy zbierzemy pieniądze od inwestorów. Liczba się nie zmieni.</p>
+</section>
+
+<section id="earn">
+<h2>Jak na to pracujesz</h2>
+<p>Nabywasz prawa, pracując u nas od {{vesting_start|data, bez "r."}} r. do {{vesting_end|data, bez "r."}} r. Pierwsza część ({{cliff_units|liczba}}) będzie Twoja {{cliff_date|data, bez "r."}} r., a potem kolejna co {{vesting_step|miesiąc albo kwartał}}. Jeżeli odejdziesz wcześniej, nie dostaniesz nic. Jeżeli później, zachowasz to, co już nabyte, {{keep_rule|na przykład: do 1 lutego 2037 r. albo: przez 48 miesięcy od odejścia}}, bez względu na to, kto zakończył współpracę. Reszta przepada.<span data-if="breach_rule" data-label="nabyte prawa można stracić za udowodnione poważne naruszenie"> Jedyny wyjątek to przestępstwo na szkodę spółki albo poważna szkoda wyrządzona umyślnie, przyznane lub stwierdzone przez sąd.</span></p>
+</section>
+
+<section id="worth">
+<h2>Ile to może być warte</h2>
+<p>Wiele startupów upada albo zostaje sprzedanych za mniej, niż należy się inwestorom, i wtedy <strong>wartość wynosi zero</strong>. Inwestorzy mają dziś pierwszeństwo do kwoty {{preferences_total|suma uprzywilejowania, z walutą}}. To są przykłady, a nie prognozy, dla sprzedaży dnia {{scenario_date|data przykładu}}, gdy nabyta liczba wynosi {{scenario_units|liczba}}:</p>
+<table>
+<thead><tr><th>Cena spółki, {{currency|na przykład PLN}}</th><th>Po długach i kosztach</th><th>Jeden zwykły udział</th><th>Ty, przed podatkiem</th></tr></thead>
+<tbody>
+<tr data-each="scenarios"><td>{{.price|cena sprzedaży}}</td><td>{{.after|po długach i kosztach}}</td><td>{{.unit|wartość jednego zwykłego udziału}}</td><td>{{.gain|zysk z tego przyznania przed podatkiem}}</td></tr>
+</tbody>
+</table>
+<p>Przykłady pomijają nowe rundy, więc wynik będzie raczej niższy. Nie licz na te pieniądze.</p>
+<aside class="note">Tabelę wypełnia polecenie: python3 scripts/option_book.py explain book.json --grant G-001 --price 0 --price ... --into explainer.json. Skrypt odmówi, jeżeli żaden scenariusz nie daje zera. Pokaż też skromną sprzedaż, w której wszystko bierze inwestor.</aside>
+</section>
+
+<section id="ask">
+<h2>Podatek i ostatnie kroki przed podpisem</h2>
+<p>{{tax_plain|kiedy spodziewamy się podatku, od czego i kto to potwierdził}}. Przeprowadzka za granicę albo przejście na fakturę może to zmienić. Uprzedź nas.</p>
+<p>Przeczytaj regulamin i umowę i pytaj o wszystko. Masz czas do {{decide_by|data, bez "r."}} r., także na rozmowę z prawnikiem. Zachowaj własny egzemplarz i podaj nam prywatny e-mail. Pytania: {{contact|imię, nazwisko i e-mail}}.</p>
+</section>
+</body>
+</html>

@@ -174,6 +174,7 @@ In the reply: the shorter runway in months and as a date, alive or dead, whether
 ## Related skills
 
 - `startup-taxes-europe`: what is owed in VAT, tax and contributions, which this skill subtracts.
+- `financial-model`: three years with hires, VAT, grants and a round, for an investor or a bank.
 - `pricing`: when margin per customer is thin or negative.
 - `metrics-and-pmf`: retention and the weekly metrics behind churn.
 - `fundraising-strategy`: whether to raise at all, and from whom, once the sheet says default dead.

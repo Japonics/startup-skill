@@ -100,8 +100,10 @@ python3 scripts/switch_dates.py 2027-02-01 --notice-months 2 --alternative-days 
 
 python3 scripts/document.py start assets/switching-annex.html startup/legal/data-act/annex-acme.json
 python3 scripts/document.py check assets/switching-annex.html startup/legal/data-act/annex-acme.json
-python3 scripts/document.py render assets/switching-annex.html startup/legal/data-act/annex-acme.json --out startup/legal/data-act/annex-acme --pdf --docx
+python3 scripts/document.py render assets/switching-annex.html startup/legal/data-act/annex-acme.json --out startup/legal/data-act/annex-acme --md
 ```
+
+Markdown is enough to read, correct and discuss. When the founder asks for a file to sign or send, use `--pdf` in place of `--md`; `--docx` makes a Word file if the other side wants one.
 
 - `export_check.py` compares with your list. It cannot find a category nobody listed. An export contains personal data: check it where it is stored, do not paste it into a chat, delete copies afterwards.
 - `switch_dates.py` counts calendar days. Periods that end on a holiday are a question of the contract's law.
@@ -116,7 +118,7 @@ Under `startup/legal/data-act/`:
 | `scope-decision.md` | services, doors, exemptions with facts, duties with owners |
 | `export-specification.md`, `export-list.json` | what is exported, what is not and why, test results |
 | `terms-review.md` | findings against Arts 25 to 31 and 13, with quotes |
-| `annex-<customer>.json`, `.pdf`, `.docx` | the annex, a draft until reviewed |
+| `annex-<customer>.json`, `.md` | the annex, a draft until reviewed |
 | `switching-page.<lang>.md` | public page, after the review |
 | `connected-product-notice.<lang>.md` | device and app, if there is one |
 | `exit-plan-<service>.md`, `switching-request-<vendor>.md` | when someone leaves |

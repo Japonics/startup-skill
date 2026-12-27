@@ -134,7 +134,7 @@ python3 scripts/cookbook_tool.py run first-price price=90 value=450 direct=10 ho
 
 Inputs are per customer and per month, without VAT: `price`, `value` (what the customer gains; 0 if unknown), `direct` (tools, payment fees, contractors), `hours` and `rate` (the founder's time and what an hour would cost to replace), `fixed` (monthly fixed costs), `vat` (the rate that applies; 0 if none is charged). Outputs: cost to serve, what is left per customer, margin, customers needed to cover fixed costs, value against price, and the price with VAT. The 50% margin and two-times value marks in its verdicts are the cookbook's rough guides, not rules. Income tax is not included. The numbers in the example command are invented, the VAT rate included: read the real rate at the source (`references/eu-price-display.md`, section 5). For a project price or an annual price, convert to a monthly figure per customer first and say so. If Python is not available, read `tools/first-price.json` and apply the formulas by hand.
 
-A price sheet or pilot note to send as a document: `python3 scripts/document.py render startup/pricing/pricing.md --review none --out startup/pricing/pricing --pdf --docx`. Remove the cost and margin lines before anything goes to a customer.
+A price sheet or pilot note to send as a document: `python3 scripts/document.py render startup/pricing/pricing.md --review none --out startup/pricing/pricing --pdf`. Remove the cost and margin lines before anything goes to a customer.
 
 ## Output
 

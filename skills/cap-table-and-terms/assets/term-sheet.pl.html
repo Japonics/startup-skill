@@ -1,0 +1,208 @@
+<!doctype html>
+<html lang="pl">
+<head>
+<meta charset="utf-8">
+<meta name="review" content="both">
+<title>Term sheet rundy zalążkowej</title>
+</head>
+<body>
+<h1>Term sheet rundy zalążkowej</h1>
+<p class="meta">{{company.name|pełna firma z KRS}}. Wersja {{ts.version|numer}} z {{ts.date|data}}. Można podpisać do {{ts.valid_until|data}}.</p>
+<aside class="note">Tekst ma dwa zastosowania: jako Wasza propozycja, gdy anioł biznesu albo mały fundusz prosi o warunki, i jako miara obok term sheetu, który przysłał inwestor. W drugim przypadku wypełnij też assets/term-sheet-review-template.md. Dokument dotyczy nowych udziałów lub akcji za pieniądze w polskiej spółce. Do pożyczki konwertowalnej się nie nadaje: references/convertibles.md. Przed podpisaniem czyta go prawnik. Większość tego, co tu stanie, zostanie do końca, chociaż nie wiąże.</aside>
+<aside class="note">Dwa ryzyka w prawie polskim. Po pierwsze, dokument z ceną, liczbą udziałów i podpisami można próbować czytać jako umowę przedwstępną (KC art. 389), stąd wyraźne zastrzeżenie w punkcie 1. Po drugie, kto prowadzi negocjacje z naruszeniem dobrych obyczajów, zwłaszcza bez zamiaru zawarcia umowy, odpowiada za szkodę drugiej strony, nawet jeżeli term sheet nie wiąże (KC art. 72 § 2).</aside>
+<aside class="note" data-if="country!=pl" data-label="kod kraju spółki, w tym wzorze: pl">Ten wzór jest dla spółki polskiej. Dla innego kraju użyj wersji angielskiej.</aside>
+
+<table>
+<tbody>
+<tr><th>Spółka</th><td>{{company.name|pełna firma z KRS}}, {{company.form|forma prawna}}, {{company.register|KRS i sąd rejestrowy}} (<strong>Spółka</strong>)</td></tr>
+<tr data-each="founders"><th>Założyciel</th><td>{{.name|imię i nazwisko}}</td></tr>
+<tr data-each="investors"><th>Inwestor</th><td>{{.name|pełna nazwa albo imię i nazwisko}}, {{.id|rejestr i numer}}</td></tr>
+</tbody>
+</table>
+
+<section class="clause" id="status">
+<h2>Co wiąże, a co nie</h2>
+<p>Część A opisuje transakcję, którą strony chcą zawrzeć. Nikogo nie wiąże. Nie jest ofertą, umową przedwstępną ani przyrzeczeniem zawarcia umowy. Na jej podstawie nikt nie musi inwestować, wydawać Udziałów ani dalej negocjować.</p>
+<p>Część B wiąże od dnia podpisania przez wszystkich: poufność, <span data-if="exclusivity.on">wyłączność, </span>koszty, prawo oraz ten punkt.</p>
+<p>Transakcja wiąże dopiero po podpisaniu dokumentów końcowych w formie wymaganej przez prawo i po zgodzie organów Spółki i Inwestora.</p>
+<p>W tekście <strong>Udziały</strong> oznaczają udziały w spółce z ograniczoną odpowiedzialnością albo akcje prostej spółki akcyjnej.</p>
+<aside class="note">Pilnuj podziału na części. Inwestor, który przenosi punkt z części A do części B, zmienia jego charakter. Czytaj nagłówek, nie tylko treść.</aside>
+</section>
+
+<h2>Część A. Transakcja, bez mocy wiążącej</h2>
+
+<section class="clause" id="money">
+<h2>Pieniądze i cena</h2>
+<table>
+<tbody>
+<tr><th>Kwota rundy</th><td>{{round.amount|kwota}} {{round.currency|waluta}}</td></tr>
+<tr data-if="round.others" data-label="czy w tej samej rundzie są inni inwestorzy"><th>W tym inni inwestorzy</th><td>{{round.others_amount|kwota}} {{round.currency|waluta}}, na tych samych warunkach</td></tr>
+<tr><th>Wycena przed inwestycją (pre-money)</th><td>{{round.pre_money|kwota}} {{round.currency|waluta}}, Pełne Rozwodnienie</td></tr>
+<tr><th>Wycena po inwestycji (post-money)</th><td>{{round.post_money|kwota}} {{round.currency|waluta}}</td></tr>
+<tr><th>Cena jednego Udziału</th><td>{{round.share_price|cena}} {{round.currency|waluta}}</td></tr>
+<tr><th>Nowe Udziały</th><td>{{round.new_shares|liczba}}, rodzaj: {{round.share_class|zwykłe albo uprzywilejowane i w czym}}</td></tr>
+<tr><th>Przeznaczenie pieniędzy</th><td>{{round.use_of_funds|dwa lub trzy cele}}</td></tr>
+</tbody>
+</table>
+<p><strong>Pełne Rozwodnienie</strong> oznacza liczenie tak, jakby wszystkie opcje, obietnice udziałów, cała pula dla zespołu oraz wszystkie pożyczki konwertowalne i podobne instrumenty zostały już zamienione na Udziały.</p>
+<p data-if="convertibles" data-label="czy w tej rundzie pożyczki konwertowalne lub SAFE zamieniają się na udziały">Przy zamknięciu na Udziały zamieniają się instrumenty uwzględnione już w tabelach: {{convertibles_list|wierzyciel, kwota, odsetki i liczba udziałów dla każdego}}.</p>
+<p data-if="round.tranches" data-label="czy pieniądze wpływają w transzach">Pieniądze wpływają w transzach: {{round.tranche_terms|kwota, data i fakt, który każdy może sprawdzić, dla każdej transzy}}. Jeżeli Inwestor nie wpłaci należnej transzy: {{round.tranche_default|co się dzieje z jego Udziałami i prawami}}.</p>
+<aside class="note">Wycena po inwestycji to wycena przed nią plus pieniądze. Cena Udziału to wycena przed inwestycją podzielona przez wszystkie Udziały sprzed rundy przy Pełnym Rozwodnieniu. Sprawdź to skryptem scripts/cap_table.py. W sp. z o.o. liczby muszą pasować do wartości nominalnej udziału, więc przed rundą często trzeba podzielić udziały na mniejsze. Jeżeli pula mieści się w wycenie przed inwestycją, płacicie za nią tylko Wy: pokaż oba warianty. Transze wiąż z datą albo liczbą ze sprawozdania, a nie z oceną inwestora.</aside>
+</section>
+
+<section class="clause" id="table">
+<h2>Kto ile ma przed rundą i po niej</h2>
+<table>
+<thead><tr><th>Kto</th><th>Rola</th><th>Udziały przed</th><th>Procent przed</th><th>Udziały po</th><th>Procent po</th></tr></thead>
+<tbody>
+<tr data-each="cap_table"><td>{{.name|imię i nazwisko, nazwa albo: Pula, zarezerwowana}}</td><td>{{.kind|założyciel, inwestor, pula albo inny}}</td><td>{{.before|liczba}}</td><td>{{.before_pct|liczba}}</td><td>{{.after|liczba}}</td><td>{{.after_pct|liczba}}</td></tr>
+</tbody>
+</table>
+<p>Wszystkie procenty podano przy Pełnym Rozwodnieniu.</p>
+<aside class="note">Tabela najlepiej chroni przed nieporozumieniem. Dołącz ją, nawet jeżeli dokument inwestora jej nie ma. Liczby weź z cap-table.md. Sumy sprawdza scripts/check_sha.py ze skilla shareholders-agreement.</aside>
+</section>
+
+<section class="clause" id="pool">
+<h2>Udziały dla zespołu</h2>
+<p>Po rundzie {{pool.pct|liczba}} procent wszystkich Udziałów, przy Pełnym Rozwodnieniu, jest zarezerwowane dla pracowników i doradców. Sposób utworzenia puli: {{pool.basis|przed inwestycją, w ramach wyceny pre-money, albo: po inwestycji, kosztem wszystkich}}. Forma: {{pool.form|opcje na prawdziwe udziały, udziały wirtualne albo prawdziwe udziały}}.</p>
+<aside class="note">Przynieś plan zatrudnienia z nazwami stanowisk na najbliższe kilkanaście miesięcy i zsumuj, ile potrzeba. Taka liczba zwykle wygrywa z argumentem "dziesięć procent to standard".</aside>
+</section>
+
+<section class="clause" id="preference">
+<h2>Kto dostaje pieniądze pierwszy przy sprzedaży</h2>
+<p data-if="preference.type=none" data-label="preferencja likwidacyjna: none, non_participating, participating albo capped">Nie ma preferencji. Wszyscy dzielą wpływy proporcjonalnie do Udziałów.</p>
+<p data-if="preference.type=non_participating">Przy sprzedaży albo likwidacji Spółki każdy Inwestor otrzymuje wyższą z dwóch kwot: wpłacone pieniądze pomnożone przez {{preference.multiple|liczba}} albo część proporcjonalną do Udziałów. Nigdy nie dostaje obu.</p>
+<p data-if="preference.type=participating">Przy sprzedaży albo likwidacji Spółki każdy Inwestor najpierw otrzymuje wpłacone pieniądze pomnożone przez {{preference.multiple|liczba}}. Potem uczestniczy też w podziale reszty proporcjonalnie do Udziałów.</p>
+<p data-if="preference.type=capped">Przy sprzedaży albo likwidacji Spółki każdy Inwestor najpierw otrzymuje wpłacone pieniądze pomnożone przez {{preference.multiple|liczba}}. Potem uczestniczy w podziale reszty proporcjonalnie do Udziałów, aż dostanie łącznie wpłacone pieniądze pomnożone przez {{preference.cap_multiple|liczba}}. Zamiast tego może wybrać samą część proporcjonalną, jeżeli jest wyższa.</p>
+<p data-if="preference.carve_out" data-label="czy przed preferencją mała część trafia do wszystkich">Wcześniej {{preference.carve_out_pct|liczba}} procent wpływów dzieli się między wszystkich proporcjonalnie do Udziałów.</p>
+<p data-if="preference.type!=none">Od preferencji nie nalicza się odsetek ani stałej dywidendy. W pieniądzach, po kosztach i długach, przy założeniu: {{exit_assumption|które udziały policzono, na przykład: z puli nie wydano żadnych Udziałów}}, wygląda to tak:</p>
+<table data-if="preference.type!=none">
+<thead><tr><th>Cena za całą Spółkę</th><th>Dostają Inwestorzy</th><th>Dostają pozostali</th></tr></thead>
+<tbody><tr data-each="exit_examples"><td>{{.price|cena i waluta}}</td><td>{{.investors|kwota}}</td><td>{{.others|kwota}}</td></tr></tbody>
+</table>
+<aside class="note">Tabela z przykładami kończy spór o słowa. Policz ją poleceniem cap_table.py --exit dla połowy dzisiejszej wyceny, dla dzisiejszej wyceny i dla jej wielokrotności. Punkt wyjścia w publicznych wzorach: jednokrotność, bez udziału w reszcie. Jeżeli inwestor chce udziału w reszcie, zapytaj, dlaczego ma dostać zapłatę dwa razy. Rozwiązanie pośrednie: górny limit.</aside>
+</section>
+
+<section class="clause" id="antidilution">
+<h2>Kolejna runda po niższej cenie</h2>
+<p data-if="antidilution.type=none" data-label="ochrona przed tańszą rundą: none, broad_weighted_average (średnia ważona) albo full_ratchet (pełna korekta)">Nie ma ochrony przed tańszą rundą.</p>
+<p data-if="antidilution.type=broad_weighted_average">Jeżeli do dnia {{antidilution.until|data}} Spółka wyda Udziały poniżej ceny z tej rundy, cenę Inwestorów koryguje się według szerokiej średniej ważonej. Korekta zależy od tego, o ile tańsza i jak duża jest nowa emisja.</p>
+<p data-if="antidilution.type=full_ratchet">Jeżeli do dnia {{antidilution.until|data}} Spółka wyda Udziały poniżej ceny z tej rundy, cena Inwestorów spada do nowej ceny, nawet gdy emisja jest mała.</p>
+<p data-if="antidilution.type!=none">Korekty nie powoduje wydanie Udziałów z puli ani konwersja opisana w tym dokumencie. <span data-if="antidilution.pay_to_play" data-label="czy inwestor traci ochronę, gdy nie bierze udziału w tańszej rundzie">Inwestor, który nie obejmie swojej części tańszej rundy, traci tę ochronę.</span></p>
+</section>
+
+<section class="clause" id="preemption">
+<h2>Nowe Udziały w przyszłości</h2>
+<p>Każdy wspólnik może wziąć udział w kolejnych rundach proporcjonalnie do swoich Udziałów, na tych samych warunkach, w ciągu {{preemption.days|liczba}} dni od propozycji. Nikt nie ma prawa do większej części.</p>
+</section>
+
+<section class="clause" id="board">
+<h2>Rada</h2>
+<p>Organ: {{board.body|rada nadzorcza, rada dyrektorów albo rada doradcza}}. Liczba członków wskazanych przez Założycieli: {{board.founder_seats|liczba}}, przez Inwestorów: {{board.investor_seats|liczba, 0 jeżeli żaden}}<span data-if="board.independent" data-label="czy w radzie jest członek niezależny">, niezależnych, wybranych wspólnie: {{board.independent_seats|liczba}}</span>. <span data-if="board.observer" data-label="czy inwestor może wysłać obserwatora bez prawa głosu">Inwestorzy mogą wskazać jednego obserwatora bez prawa głosu.</span></p>
+<p>Bieżące sprawy nadal prowadzą Założyciele jako zarząd.</p>
+</section>
+
+<section class="clause" id="reserved">
+<h2>Decyzje, do których nie wystarczą Założyciele</h2>
+<p>Większości {{reserved.majority_pct|liczba}} procent wszystkich głosów i zgody Inwestorów mających więcej niż połowę Udziałów wszystkich Inwestorów wymagają: zmiana umowy Spółki, wydanie Udziałów i instrumentów zamiennych, dywidenda, umorzenie Udziałów, połączenie, podział i przekształcenie, zbycie przedsiębiorstwa lub kluczowych praw oraz likwidacja.</p>
+<p>Tylko zgody tych samych Inwestorów, i tylko powyżej progów, wymagają:</p>
+<table>
+<tbody>
+<tr><th>Jednorazowy wydatek poza budżetem</th><td>{{reserved.spend_limit|kwota i waluta}}</td></tr>
+<tr><th>Pożyczki i poręczenia łącznie</th><td>{{reserved.debt_limit|kwota i waluta}}</td></tr>
+<tr><th>Umowy ze wspólnikami i członkami organów, rocznie</th><td>{{reserved.related_limit|kwota i waluta}}</td></tr>
+<tr><th>Wynagrodzenie Założyciela lub członka zarządu, rocznie</th><td>{{reserved.pay_limit|kwota i waluta}}</td></tr>
+</tbody>
+</table>
+<p>Inwestorzy odpowiadają w ciągu {{reserved.answer_days|liczba}} dni. <span data-if="reserved.silence=consent" data-label="co oznacza brak odpowiedzi: consent (zgoda) albo refusal (odmowa)">Brak odpowiedzi oznacza zgodę.</span><span data-if="reserved.silence=refusal">Brak odpowiedzi oznacza odmowę.</span></p>
+<aside class="note">Progi ustaw tak, żeby zwykły miesiąc nigdy ich nie dotknął. Jeżeli inwestor dopisuje zatrudnianie, ceny albo produkt, wykreśl to. Jeżeli chce zatwierdzać cały budżet, zaproponuj zgodę tylko wtedy, gdy planowana strata przekracza ustaloną kwotę.</aside>
+</section>
+
+<section class="clause" id="information">
+<h2>Informacje</h2>
+<p>Spółka wysyła wszystkim Inwestorom jeden raport w ciągu {{info.monthly_days|liczba}} dni po zakończeniu okresu ({{info.period|miesiąc albo kwartał}}), roczne sprawozdanie finansowe w ciągu {{info.annual_days|liczba}} dni po zakończeniu roku, a budżet przed jego początkiem.</p>
+</section>
+
+<section class="clause" id="transfers">
+<h2>Sprzedaż Udziałów</h2>
+<p>Do dnia {{transfer.lock_until|data}} Założyciele nie sprzedają Udziałów. Potem Założyciel może sprzedać do {{transfer.founder_free_pct|liczba}} procent nabytych Udziałów. Przeniesienie do własnej spółki holdingowej jest zawsze możliwe.</p>
+<p>Kto sprzedaje osobie z zewnątrz, najpierw proponuje Udziały pozostałym, którzy mają {{rofr.days|liczba}} dni na odpowiedź. Jeżeli nabywca miałby więcej niż {{tag.threshold_pct|liczba}} procent, każdy może sprzedać na tych samych warunkach (tag along).</p>
+<p>Wspólnicy mający {{drag.majority_pct|liczba}} procent wszystkich głosów mogą sprzedać całą Spółkę i zażądać przyłączenia się pozostałych (drag along)<span data-if="drag.investor_consent" data-label="czy potrzebna jest zgoda inwestora">, jeżeli zgodzą się Inwestorzy</span><span data-if="drag.founder_consent" data-label="czy potrzebna jest zgoda założycieli">, a do dnia {{drag.founder_consent_until|data}} także większość Założycieli</span>. Cena za wszystkie Udziały wynosi co najmniej {{drag.min_price|kwota}} {{drag.currency|waluta}}. Nabywca musi być niezależny. Kto sprzedaje na żądanie, odpowiada tylko za to, że Udziały do niego należą.</p>
+<aside class="note">Porównaj cenę minimalną z sumą preferencji. Jeżeli jest niższa, można sprzedać Waszą spółkę tak, że nie dostaniecie nic. Inwestorzy nie mają prawa żądać odkupienia swoich Udziałów: takie żądanie to pożyczka w przebraniu.</aside>
+</section>
+
+<section class="clause" id="founders">
+<h2>Założyciele</h2>
+<p data-if="vesting.on" data-label="czy założyciele nabywają udziały w czasie (vesting)">Zaliczenie dotychczasowej pracy: {{vesting.credit|na przykład: 25 procent Udziałów każdego Założyciela jest nabyte z dniem zamknięcia, albo: brak}}. Pozostałe Udziały Założyciele nabywają w równych częściach ({{vesting.step|co miesiąc albo co kwartał}}) przez okres {{vesting.months|liczba}} miesięcy od dnia {{vesting.start|data}}, a pierwszą część po upływie {{vesting.cliff_months|liczba}} miesięcy.</p>
+<p data-if="vesting.on">Założyciel, który odchodzi, zachowuje Udziały nabyte, a pozostałe sprzedaje za cenę: {{vesting.unearned_price|na przykład: kwota, którą za nie zapłacił}}. Tylko ten, kto odchodzi z powodu poważnego naruszenia z zamkniętej listy, może być zobowiązany do sprzedaży także nabytych Udziałów poniżej ich wartości.</p>
+<p data-if="vesting.on & vesting.acceleration=single" data-label="co dzieje się z vestingiem przy wyjściu: none, single albo double">Przy sprzedaży Spółki wszystkie Udziały uważa się za nabyte.</p>
+<p data-if="vesting.on & vesting.acceleration=double">Jeżeli w ciągu {{vesting.double_months|liczba}} miesięcy po sprzedaży Spółki Założyciel zostanie zwolniony bez ważnego powodu, wszystkie jego Udziały uważa się za nabyte.</p>
+<p>Założyciele pracują dla Spółki w wymiarze: {{founder_time|pełny wymiar albo liczba godzin}}, i w tym czasie z nią nie konkurują<span data-if="compete.after" data-label="czy zakaz trwa po odejściu założyciela">, a po odejściu przez okres {{compete.after_months|liczba}} miesięcy</span>. Przed zamknięciem wszystkie prawa do produktu należą do Spółki.</p>
+<p data-if="warranties.given" data-label="czy są zapewnienia">Krótkie zapewnienia o Udziałach, sprawozdaniach, prawach, podatkach i sporach składa {{warranties.by|Spółka albo: Spółka i Założyciele}}. Założyciel odpowiada tylko za to, o czym wiedział, i najwyżej do kwoty {{warranties.founder_cap|kwota i waluta}}.</p>
+<aside class="note">Inwestor często zaczyna od vestingu od zera. Pracujecie już od jakiegoś czasu: poproś o zaliczenie. Jak vesting działa w sp. z o.o. i w PSA, opisuje skill founders-agreement, references/country-implementation.md. Nie podpisuj term sheetu z nieograniczoną odpowiedzialnością osobistą w nadziei, że zmienisz to później.</aside>
+</section>
+
+<section class="clause" id="conditions">
+<h2>Przed zamknięciem</h2>
+<p>Strony chcą podpisać dokumenty końcowe, gdy:</p>
+<ol>
+<li data-each="conditions">{{.value|warunek, który da się sprawdzić}}</li>
+</ol>
+<p>Badanie Spółki obejmuje: {{diligence.scope|na przykład: Udziały, prawa do produktu, główne umowy, podatki, dane osobowe}}, i kończy się do dnia {{diligence.until|data}}. Jeżeli Inwestor znajdzie coś, co może zatrzymać transakcję, mówi o tym od razu.</p>
+<aside class="note">Zapytaj prawnika o dwie zgody, które zaskakują startupy: kontrolę inwestycji zagranicznych, gdy pieniądze lub kontrola pochodzą spoza UE, a produkt dotyczy wrażliwej technologii, oraz kontrolę koncentracji przy dużych inwestorach. Zmienione rozporządzenie UE o inwestycjach zagranicznych, (UE) 2026/1386, nakazuje taką kontrolę we wszystkich państwach po okresie przejściowym. Sprawdź obowiązujące dziś przepisy krajowe.</aside>
+</section>
+
+<section class="clause" id="timetable">
+<h2>Harmonogram i dokumenty</h2>
+<table>
+<thead><tr><th>Krok</th><th>Kto</th><th>Do kiedy</th></tr></thead>
+<tbody><tr data-each="timetable"><td>{{.step|krok}}</td><td>{{.who|kto go wykonuje}}</td><td>{{.by|data}}</td></tr></tbody>
+</table>
+<p>Dokumenty końcowe: {{documents|na przykład: umowa inwestycyjna, umowa wspólników, zmiana umowy Spółki, uchwały}}. Pierwszy projekt przygotowuje: {{drafting_side|kto}}.</p>
+<aside class="note">Kto pisze pierwszy projekt, wyznacza punkt wyjścia. Jeżeli robi to inwestor, poproś o porównanie z publicznym wzorem: references/standard-documents.md. W sp. z o.o. od razu zarezerwuj notariusza: uchwała i objęcie udziałów wymagają aktu notarialnego (KSH art. 255 § 3, art. 258 § 2 i art. 259).</aside>
+</section>
+
+<h2>Część B. Wiąże od podpisania</h2>
+
+<section class="clause" id="secrecy">
+<h2>Poufność</h2>
+<p>Przez okres {{secrecy.years|liczba, co najmniej 2}} lat strony zachowują w tajemnicy ten dokument, rozmowy i to, czego dowiedziały się o drugiej stronie. Informacji używają tylko do oceny i zamknięcia tej transakcji.</p>
+<p>Mogą je przekazać doradcom, własnym organom i inwestorom zobowiązanym do poufności, a także gdy wymaga tego prawo lub organ. Spółka może poinformować swoich wspólników.</p>
+<p data-if="nda_exists" data-label="czy strony mają już umowę o poufności">Umowa o poufności z dnia {{nda_date|data}} pozostaje w mocy. Jeżeli jest surowsza, stosuje się ją.</p>
+</section>
+
+<section class="clause" id="exclusivity" data-if="exclusivity.on">
+<h2>Wyłączność</h2>
+<p data-if="exclusivity.on" data-label="czy założyciele wstrzymują rozmowy z innymi inwestorami">Do dnia {{exclusivity.until|data}} Spółka i Założyciele nie szukają innej inwestycji w Udziały lub instrumenty zamienne ani nabywcy Spółki, nie prowadzą o tym rozmów i nie przyjmują takich ofert. Dozwolone są rozmowy z: {{exclusivity.exceptions|wskazani aniołowie z tej rundy, banki, instytucje dotacyjne}}.</p>
+<p>Wyłączność kończy się wcześniej, bez wypowiedzenia, gdy Inwestor:</p>
+<ol>
+<li>oświadczy, że nie zainwestuje,</li>
+<li>zażąda niższej ceny albo gorszego głównego warunku niż w części A, albo</li>
+<li>w ciągu {{exclusivity.stall_days|liczba}} dni po terminie z harmonogramu nie prześle projektów lub uwag.</li>
+</ol>
+<p>Po dniu {{exclusivity.until|data}} wyłączność nie przedłuża się przez milczenie.</p>
+<aside class="note">Zgódź się na wyłączność tylko z datą i tylko wobec inwestora, którego organ decyzyjny już się zgodził albo który mówi, kiedy to zrobi. Inwestor chce 60 lub 90 dni: zapytaj, co tyle trwa. Trzy powody wcześniejszego końca są uczciwe i trudno ich odmówić. Nigdy nie zgadzaj się na zapłatę za zerwanie rozmów.</aside>
+</section>
+
+<section class="clause" id="costs">
+<h2>Koszty</h2>
+<p data-if="costs.type=each" data-label="koszty: each (każdy swoje) albo company_cap (spółka do limitu)">Każda strona ponosi własne koszty, także gdy do transakcji nie dojdzie.</p>
+<p data-if="costs.type=company_cap">Jeżeli transakcja zostanie zamknięta, Spółka pokrywa udokumentowane koszty prawne Inwestorów, łącznie do {{costs.cap|kwota i waluta}} z podatkiem. Jeżeli nie zostanie zamknięta, każda strona ponosi własne koszty.</p>
+</section>
+
+<section class="clause" id="law">
+<h2>Prawo, spory, forma</h2>
+<p>Do tego dokumentu stosuje się prawo: {{law.name|polskie}}. Spory z części B rozstrzyga sąd powszechny, którego okręg obejmuje miasto: {{law.place|miasto}}.</p>
+<p>Część B, poza poufnością, wygasa z dniem {{ts.end|data}} albo wcześniej, gdy zastąpią ją dokumenty końcowe. Zmiany wymagają tekstu podpisanego przez wszystkie strony, co najmniej w formie dokumentowej.</p>
+<aside class="note">Zwykły podpis elektroniczny wystarcza do części B. Umowa o wybór sądu wymaga jednak formy pisemnej (KPC art. 46 § 1), więc jeżeli zależy Ci na sądzie, podpiszcie własnoręcznie albo podpisem kwalifikowanym.</aside>
+</section>
+
+<h2>Podpisy</h2>
+<p>Podpisy wiążą tylko co do punktu 1 i części B.</p>
+<table class="signatures">
+<tr><td><strong>{{company.name|pełna firma z KRS}}</strong><br>{{company.signatory|imię, nazwisko i funkcja}}</td><td><span class="blank"></span><br>Data: <span class="blank"></span></td></tr>
+<tr data-each="founders"><td><strong>{{.name|imię i nazwisko}}</strong><br>Założyciel</td><td><span class="blank"></span><br>Data: <span class="blank"></span></td></tr>
+<tr data-each="investors"><td><strong>{{.name|nazwa albo imię i nazwisko}}</strong><br>{{.signatory|imię, nazwisko i funkcja albo: osobiście}}</td><td><span class="blank"></span><br>Data: <span class="blank"></span></td></tr>
+</table>
+</body>
+</html>

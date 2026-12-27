@@ -1,0 +1,81 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="review" content="lawyer">
+<title>Minutes and resolutions of the management board</title>
+</head>
+<body>
+<h1>Minutes and resolutions of the management board</h1>
+<p class="meta">{{company.name|company name}}, {{company.register|register and number}} · {{date|date}} · {{place|place, video call or "in writing"}}</p>
+<aside class="note"><strong>Form.</strong> Ordinary writing or an electronic document that cannot be changed later; signed by the person who chairs, better by everyone present. In the United Kingdom minutes of directors' meetings are kept for at least 10 years (Companies Act 2006 s. 248). A one-person board writes the same document as a decision: the bank, the auditor and an investor will ask for it.</aside>
+<section class="clause" id="opening">
+<h2>Opening</h2>
+<p data-if="mode=meeting" data-label="meeting or written vote">The board met. All members were told in advance about the time and the agenda.</p>
+<p data-if="mode=written">All board members agreed to vote in writing or by email, and every member received the text of the resolutions.</p>
+<table>
+<thead><tr><th>Board member</th><th>Takes part</th><th>Interest to declare</th></tr></thead>
+<tbody>
+<tr data-each="members"><td>{{.name|name}}</td><td>{{.present|yes, by video, absent}}</td><td>{{.interest|none, or what the interest is}}</td></tr>
+</tbody>
+</table>
+</section>
+
+<aside class="note">Ask about interests at the start, every time, and write "none" when there is none. A member with an interest names it, leaves the discussion and does not vote. In the Netherlands this is a rule of law (BW 2:239(6)), in the United Kingdom the declaration is (Companies Act 2006 s. 177), in Poland both (KSH art. 209).</aside>
+<section class="clause" id="bank" data-if="open_bank" data-label="open a bank account">
+<h2>Bank account</h2>
+<p>The board decides to open an account at {{bank.name|bank}}. These people may use it: {{bank.users|names and what each may do}}. A payment above {{bank.dual_limit|amount and currency}} needs two people.</p>
+<aside class="note">Two people with access from day one. If one is ill, wages still go out. If one account is hijacked, the second approval stops the payment.</aside>
+</section>
+
+<section class="clause" id="accounting" data-if="accounting" data-label="appoint the accountant">
+<h2>Accounting</h2>
+<p>The board appoints {{accountant.name|accounting firm}} to keep the books and prepare the filings listed in the contract. {{accountant.contact|board member}} sends the documents by day {{accountant.day|number}} of each month and answers questions.</p>
+</section>
+
+<section class="clause" id="duties" data-if="duties" data-label="registrations after formation">
+<h2>Registrations and who does them</h2>
+<table>
+<thead><tr><th>Duty</th><th>Who</th><th>By</th><th>Evidence kept</th></tr></thead>
+<tbody>
+<tr data-each="tasks"><td>{{.duty|for example beneficial owner filing}}</td><td>{{.who|name}}</td><td>{{.by|date}}</td><td>{{.evidence|confirmation number or file}}</td></tr>
+</tbody>
+</table>
+</section>
+
+<aside class="note">Fill the dates from scripts/first_month_calendar.py. "The accountant does it" is not an owner: write who in the company checks that it was done.</aside>
+<section class="clause" id="contracts" data-if="contracts" data-label="approve contracts">
+<h2>Contracts the board approves</h2>
+<table>
+<thead><tr><th>Contract</th><th>Other party</th><th>Value</th><th>Who signs</th></tr></thead>
+<tbody>
+<tr data-each="contracts_list"><td>{{.contract|subject}}</td><td>{{.party|name}}</td><td>{{.value|amount or range}}</td><td>{{.signs|name}}</td></tr>
+</tbody>
+</table>
+</section>
+
+<aside class="note">A contract with a board member does not belong in this table. It goes to the shareholders first: template shareholders-resolution.</aside>
+<section class="clause" id="register" data-if="register" data-label="open the share register">
+<h2>Share register</h2>
+<p>The board opens the register of shareholders as of {{register_date|date}} in the form of {{register_form|the template share-register or the official system}}. {{register_owner|name}} keeps it up to date.</p>
+<aside class="note">Who holds the register: the board in Poland (sp. z o.o.), the Netherlands and the United Kingdom; the commercial register in Estonia; the court's list of shareholders in Germany; a register run by an outside entity for a Polish PSA.</aside>
+</section>
+
+<section class="clause" id="other" data-if="other" data-label="other matters">
+<h2>Other decisions</h2>
+<p>{{other_text|text of the resolution}}.</p>
+</section>
+
+<section class="clause" id="votes">
+<h2>Votes</h2>
+<p>{{votes_text|for example: all resolutions were adopted by 2 votes, with none against}}.</p>
+<p data-if="dissent" data-label="a member voted against and wants it recorded">{{dissent_text|who, which resolution and the reason in the member's own words}}.</p>
+</section>
+
+<table class="signatures">
+<tbody>
+<tr data-each="members"><td>{{.name}}</td><td><span class="blank"></span></td></tr>
+</tbody>
+</table>
+</body>
+</html>

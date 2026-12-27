@@ -1,0 +1,352 @@
+<!doctype html>
+<html lang="pl">
+<head>
+<meta charset="utf-8">
+<meta name="review" content="both">
+<title>Umowa założycieli</title>
+</head>
+<body>
+<h1>Umowa założycieli</h1>
+<p class="meta">Data zawarcia: {{date|data ostatniego podpisu}}. Spółka: {{firm.name|firma i forma prawna}} z siedzibą w: {{firm.seat|miejscowość}}.</p>
+
+<aside class="note"><strong>To projekt dla prawnika, a nie umowa gotowa do podpisu.</strong> Jest napisany dla spółki z o.o. i prostej spółki akcyjnej z siedzibą w Polsce. Klauzula odejścia działa tylko wtedy, gdy zgadzają się trzy rzeczy: treść, forma i umowa spółki. Sprawdza to radca prawny albo adwokat. Doradca podatkowy ocenia podział, ceny wykupu i podatek od każdego przeniesienia.</aside>
+<aside class="note"><strong>Forma.</strong> Sp. z o.o.: podpisy poświadczone przez notariusza na całej umowie. Takiej formy wymaga zbycie udziału (art. 180 § 1 KSH). W tej samej formie składa się ofertę i pełnomocnictwo (art. 99 § 1 KC), a tylko umowa przedwstępna w tej formie pozwala żądać przed sądem zawarcia umowy przyrzeczonej (art. 390 § 2 KC). Prosta spółka akcyjna: ustawa wymaga dla rozporządzenia akcją co najmniej formy dokumentowej (art. 300[36] KSH), ale przeniesienie praw autorskich i zakaz konkurencji pracownika wymagają formy pisemnej, więc podpiszcie całość na papierze albo podpisem kwalifikowanym. Akcje przechodzą dopiero z chwilą wpisu do rejestru akcjonariuszy (art. 300[37] KSH).</aside>
+<aside class="note">Prawnik, który pisze tę umowę, działa dla spółki albo dla Was wszystkich razem. Każdy założyciel może potrzebować własnego doradcy, zwłaszcza ten, kto ma najmniej udziałów.</aside>
+
+<table>
+<thead><tr><th>Założyciel</th><th>PESEL albo data urodzenia, albo KRS</th><th>Adres</th><th>E-mail do zawiadomień</th></tr></thead>
+<tbody>
+<tr data-each="founders"><td><strong>{{.name|imię i nazwisko}}</strong></td><td>{{.id|PESEL albo data urodzenia; przy spółce holdingowej KRS}}</td><td>{{.address|adres}}</td><td>{{.email|adres prywatny, nie w domenie spółki}}</td></tr>
+</tbody>
+</table>
+<p data-if="company_stage=exists" data-label="czy spółka już istnieje: exists (tak) albo planned (dopiero powstanie)">Stroną jest także {{firm.name|firma i forma prawna}} z siedzibą w: {{firm.seat|miejscowość}}, {{firm.register|KRS, NIP}} (<strong>Spółka</strong>), którą reprezentuje {{firm.signatory|imię, nazwisko i podstawa umocowania: rada nadzorcza albo pełnomocnik powołany uchwałą wspólników z dnia}}.</p>
+<p data-if="company_stage=planned">Spółka jeszcze nie powstała. Będzie nią {{firm.name|planowana firma i forma prawna}} z siedzibą w: {{firm.seat|miejscowość}} (<strong>Spółka</strong>).</p>
+<p>Wspólnik oznacza także akcjonariusza, <strong>Udziały</strong> oznaczają udziały w spółce z o.o. albo akcje prostej spółki akcyjnej, a umowa spółki to umowa Spółki w brzmieniu wpisanym do rejestru.</p>
+<aside class="note">Gdy założyciele są w zarządzie, nie mogą podpisać tej umowy za spółkę. W sp. z o.o. robi to rada nadzorcza albo pełnomocnik powołany uchwałą wspólników (art. 210 § 1 KSH), w prostej spółce akcyjnej obowiązuje podobna zasada (art. 300[67] KSH). Jeżeli założyciel ma udziały przez własną spółkę, stronami są oboje: spółka jako właściciel udziałów i osoba, która pracuje, odchodzi i nie konkuruje.</aside>
+
+<section class="clause" id="purpose">
+<h2>Cel umowy</h2>
+<p>Prowadzimy razem jedno przedsięwzięcie: {{project|produkt albo usługa w jednym zdaniu}} (<strong>Przedsięwzięcie</strong>). Cel na najbliższe trzy lata: {{goals.aim|jedno lub dwa zdania}}.</p>
+<p>Zysk: {{goals.profit|wypłacany czy inwestowany i według jakiej zasady}}. Inwestorzy zewnętrzni: {{goals.investors|tak, nie albo zdarzenie, które o tym zdecyduje}}.</p>
+<p>Ta umowa wiąże osoby, które ją podpisały. Umowa spółki wiąże także Spółkę i każdego, kto do niej przystąpi. Jeżeli się różnią, w stosunkach między sobą stosujemy tę umowę i głosujemy za odpowiednią zmianą umowy spółki, o ile pozwala na to prawo. Co ma się w niej znaleźć, wymienia załącznik nr <a data-ref="articles"></a>.</p>
+<aside class="note">Najczęstszy błąd to dobra umowa założycieli obok wzorca umowy spółki z S24, w którym nic z tego nie ma. Wzorzec nie pozwala wpisać większości tych postanowień. Poza wzorcem uchwałę o zmianie umowy sp. z o.o. protokołuje notariusz.</aside>
+</section>
+
+<section class="clause" id="company">
+<h2>Spółka</h2>
+<p data-if="company_stage=planned">Zawiążemy Spółkę do dnia {{formation.deadline|data}}, z podziałem z pkt <a data-ref="shares"></a> i z umową spółki, która zawiera postanowienia z załącznika nr <a data-ref="articles"></a>. Koszty założenia ponosimy {{formation.costs|po równo albo jak}}.</p>
+<p data-if="company_stage=planned">Do dnia wpisu Spółki do rejestru nikt bez zgody wszystkich nie działa w jej imieniu, nie wydaje na nią więcej niż {{decisions.limit|kwota i waluta}} i nikomu nie obiecuje Udziałów.</p>
+<p data-if="company_stage=planned" id="confirm">W ciągu {{formation.confirm_days|liczba}} dni od wpisu Spółki do rejestru każdy z nas składa ponownie, w formie wymaganej przez prawo, wszystkie oświadczenia z tej umowy, które dotyczą Udziałów: ofertę albo przyrzeczenie z pkt <a data-ref="route"></a> oraz pełnomocnictwo, jeżeli je przewidzieliśmy. W tym samym terminie doprowadzamy do przystąpienia Spółki do tej umowy.</p>
+<p data-if="company_stage=planned">Jeżeli do tego dnia Spółka nie zostanie wpisana do rejestru, każdy z nas może wypowiedzieć tę umowę ze skutkiem natychmiastowym. Każdy zachowuje wtedy prawa do tego, co stworzył sam, i nie korzysta z tego, co stworzyli inni, bez ich zgody. Uzgodnione koszty dzielimy, a pkt <a data-ref="secrecy"></a> o poufności obowiązuje nadal.</p>
+<p data-if="company_stage=exists">Spółka przyjmuje obowiązki, które nakłada na nią ta umowa, w granicach dopuszczonych przez prawo. Ujawnia w księdze udziałów albo zgłasza do rejestru akcjonariuszy przejście Udziałów dokonane zgodnie z tą umową.</p>
+<aside class="note">Rozporządzenie udziałem przed wpisem spółki do rejestru jest nieważne (art. 16 KSH). Dlatego ofertę i pełnomocnictwo podpisuje się drugi raz po wpisie. Wpiszcie tę datę do kalendarza już dziś, bo o tym kroku łatwo zapomnieć.</aside>
+</section>
+
+<section class="clause" id="roles">
+<h2>Role</h2>
+<table>
+<thead><tr><th>Obszar</th><th>Odpowiada</th><th>Decyduje sam</th><th>Uzgadnia z pozostałymi</th></tr></thead>
+<tbody>
+<tr data-each="areas"><td>{{.area|produkt, sprzedaż, finanse i sprawy prawne}}</td><td>{{.owner|jedna osoba}}</td><td>{{.alone|co}}</td><td>{{.together|co}}</td></tr>
+</tbody>
+</table>
+<p>Osoba odpowiedzialna za obszar ma w nim ostatnie słowo, w ramach budżetu i pkt <a data-ref="decisions"></a>. Pozostali mogą pytać i dostają odpowiedź.</p>
+<p>Zarząd: {{roles.board|imiona}}. Reprezentacja Spółki: {{roles.signing|zasada, tak jak w rejestrze}}.</p>
+<p>Praca, miejsce w zarządzie i Udziały to trzy osobne sprawy. Koniec jednej nie kończy pozostałych. Co dzieje się z każdą z nich, określa pkt <a data-ref="leaving"></a>.</p>
+<aside class="note">Członka zarządu sp. z o.o. można odwołać w każdym czasie uchwałą wspólników, chyba że umowa spółki ogranicza to do ważnych powodów (art. 203 § 1 i 2 KSH). Mniejszościowy założyciel, który chce mieć pewne miejsce w zarządzie, potrzebuje zapisu w umowie spółki, a nie tylko tutaj.</aside>
+</section>
+
+<section class="clause" id="time">
+<h2>Czas pracy i inne zajęcia</h2>
+<table>
+<thead><tr><th>Założyciel</th><th>Godzin tygodniowo teraz</th><th>Pełny wymiar od</th><th>Jeżeli ten termin minie</th></tr></thead>
+<tbody>
+<tr data-each="time"><td>{{.founder|imię}}</td><td>{{.hours|liczba}}</td><td>{{.full_time|data albo warunek}}</td><td>{{.otherwise|co się wtedy dzieje}}</td></tr>
+</tbody>
+</table>
+<p>Inne zajęcia, na które się zgadzamy: {{outside.allowed|przy każdym założycielu albo: brak}}. Nowe płatne zajęcie wymaga zgody pozostałych, wyrażonej na piśmie albo e-mailem. Mogą odmówić tylko wtedy, gdy zajęcie konkuruje z Przedsięwzięciem albo zabiera uzgodniony czas.</p>
+<p>Każdy z nas oświadcza, że praca przy Przedsięwzięciu nie narusza praw pracodawcy, klienta, uczelni ani dawnego wspólnika, z wyjątkiem: {{outside.ties|kto i czego może żądać albo: brak}}.</p>
+<aside class="note">Założyciel, który ma etat, najpierw czyta swoją umowę o pracę: zakaz konkurencji, zgodę na dodatkową pracę i prawa pracodawcy do kodu. O roszczenia byłego pracodawcy pyta każdy inwestor.</aside>
+</section>
+
+<section class="clause" id="pay">
+<h2>Wynagrodzenie, wydatki, pożyczki</h2>
+<p>Wynagrodzenie: {{pay.salary|brak do jakiego zdarzenia, potem ile}}. Podstawę prawną i sposób rozliczenia każdy ustala ze Spółką osobno. Udziały nie są zapłatą za pracę, chyba że dokument mówi inaczej.</p>
+<p>Spółka zwraca uzasadnione wydatki na podstawie rachunków: {{pay.expenses|limit i kto zatwierdza}}.</p>
+<p>Pieniądze wpłacone Spółce przez założyciela są pożyczką tylko wtedy, gdy zawarto pisemną umowę pożyczki. Bez niej uważamy je za świadczenie, które nie podlega zwrotowi i nie zmienia podziału Udziałów.</p>
+<table data-if="has_loans" data-label="założyciele pożyczyli spółce pieniądze">
+<thead><tr><th>Pożyczkodawca</th><th>Kwota</th><th>Warunki i dokument</th></tr></thead>
+<tbody><tr data-each="loans"><td>{{.lender|imię}}</td><td>{{.amount|kwota i waluta}}</td><td>{{.terms|zwrot, odsetki, data umowy pożyczki}}</td></tr></tbody>
+</table>
+<aside class="note">Umowę z członkiem zarządu, także o wynagrodzenie, podpisuje za sp. z o.o. rada nadzorcza albo pełnomocnik (art. 210 § 1 KSH). Pożyczka między spółką a członkiem zarządu wymaga zgody zgromadzenia wspólników (art. 15 § 1 KSH). Pracownik nie może zrzec się prawa do wynagrodzenia (art. 84 KP). Wpłatę bez umowy księgowość musi umieć nazwać: zapytajcie ją, zanim ktoś przeleje pieniądze.</aside>
+</section>
+
+<section class="clause" id="shares">
+<h2>Udziały i wkłady</h2>
+<table>
+<thead><tr><th>Kto</th><th>Liczba Udziałów</th><th>Procent</th><th>Cena zapłacona albo należna, razem</th></tr></thead>
+<tbody>
+<tr data-each="equity"><td>{{.holder|założyciel albo pula dla zespołu}}</td><td>{{.shares|liczba}}</td><td>{{.stake|liczba bez znaku procentu}}</td><td>{{.price|kwota i waluta}}</td></tr>
+</tbody>
+</table>
+<p>Wybraliśmy taki podział, ponieważ {{split.reason|jedno zdanie, które powtórzyłby każdy z Was, zaczęte małą literą}}. Podział nie zmienia się, jeżeli wkład któregoś z nas okaże się inny, niż zakładaliśmy. Wracamy do niego tylko wtedy, gdy nastąpi: {{split.review|zdarzenie albo data}}. Zmiana wymaga zgody każdego założyciela.</p>
+<p data-if="has_contributions" data-label="ktoś wnosi coś poza ceną udziałów">Oprócz ceny Udziałów założyciele wnoszą:</p>
+<table data-if="has_contributions">
+<thead><tr><th>Założyciel</th><th>Co</th><th>Kiedy</th><th>Na jakiej podstawie</th></tr></thead>
+<tbody><tr data-each="contributions"><td>{{.founder|imię}}</td><td>{{.what|pieniądze, sprzęt, domena}}</td><td>{{.when|data}}</td><td>{{.as|wkład na udziały, pożyczka albo świadczenie bez zwrotu}}</td></tr></tbody>
+</table>
+<p>Nowe Udziały dla pracowników albo nowego założyciela: {{split.dilution|wielkość albo zdarzenie i czyj udział maleje}}. Jeżeli nie ustalimy inaczej, nowe Udziały zmniejszają udział wszystkich założycieli proporcjonalnie.</p>
+<aside class="note"><span data-if="legal_form=spzoo" data-label="forma prawna spółki: spzoo albo psa">Praca ani usługi nie mogą być wkładem do spółki z o.o. (art. 14 § 1 KSH). Nie obiecujcie nikomu "udziałów za pracę", zanim prawnik nie wskaże drogi.</span><span data-if="legal_form=psa">W prostej spółce akcyjnej wkładem na akcje może być praca (art. 300[2] § 2 KSH). Opiszcie dokładnie, ile jej jest i przez jaki czas, i zapytajcie doradcę o podatek.</span></aside>
+</section>
+
+<section class="clause" id="rights">
+<h2>Prawa do tego, co tworzymy</h2>
+<p>Wszystko, co którykolwiek z nas tworzy albo rejestruje dla Przedsięwzięcia, ma należeć do Spółki: kod, projekty, teksty, dane, wynalazki, nazwy, domeny i konta.</p>
+<p data-if="ip_mode=signed" data-label="przeniesienie praw: signed (już podpisane) albo promise (zobowiązanie)">Każdy założyciel przeniósł na Spółkę prawa do dotychczasowych prac w osobnej umowie wymienionej w załączniku nr <a data-ref="inventory"></a>. Niniejsza umowa jej nie zastępuje.</p>
+<p data-if="ip_mode=promise">Każdy założyciel zawrze ze Spółką osobną umowę przeniesienia tych praw, do prac istniejących i przyszłych, w ciągu {{ip_days|liczba}} dni od {{ip_from|wpisu Spółki do rejestru albo podpisania tej umowy}}. Nie należy się za to dodatkowe wynagrodzenie, chyba że tamta umowa stanowi inaczej.</p>
+<p>Do czasu przeniesienia praw każdy założyciel zezwala pozostałym, a po powstaniu Spółki także jej, na nieodpłatne korzystanie z tych prac w Przedsięwzięciu. Zezwolenie wygasa dopiero z chwilą przeniesienia praw. Założyciel nie zbywa w tym czasie swoich prac, nie udziela na nie licencji i nie wycofuje ich.</p>
+<p>Załącznik nr <a data-ref="inventory"></a> wymienia to, co istnieje, kto to stworzył i kto tym dziś dysponuje. Konta są założone na Spółkę i mają dwóch administratorów.</p>
+<aside class="note">Ten punkt to zobowiązanie, a nie przeniesienie praw. Umowa przenosząca autorskie prawa majątkowe wymaga formy pisemnej pod rygorem nieważności (art. 53 prawa autorskiego) i wymienienia pól eksploatacji (art. 41 ust. 2). Skorzystajcie z ip-assignment.pl.html w umiejętności ip-and-open-source, osobno dla każdego założyciela.</aside>
+</section>
+
+<section class="clause" id="vesting">
+<h2>Nabywanie Udziałów w czasie (vesting)</h2>
+<p>Wszystkie Udziały należą do założyciela od pierwszego dnia, razem z prawem głosu i prawem do dywidendy. Założyciel <strong>utrwala</strong> je przez {{vesting.period|liczba}} miesięcy, licząc od: {{vesting.start|data}}. Udziały, które w Dniu Odejścia nie są utrwalone, to <strong>Udziały Nieutrwalone</strong>. Pozostałe to <strong>Udziały Utrwalone</strong>.</p>
+<p>Założyciel, który odejdzie przed upływem pełnych {{vesting.cliff|liczba}} miesięcy, nie utrwalił żadnych Udziałów. Później liczba Udziałów Utrwalonych to liczba Udziałów założyciela pomnożona przez liczbę zaliczonych pełnych miesięcy i podzielona przez liczbę miesięcy całego okresu, zaokrąglona w dół do całych Udziałów.</p>
+<p data-if="vesting.steps=monthly" data-label="utrwalanie co miesiąc (monthly) albo co kwartał (quarterly)">Udziały utrwalają się z końcem każdego pełnego miesiąca.</p>
+<p data-if="vesting.steps=quarterly">Po pierwszych {{vesting.cliff|liczba}} miesiącach Udziały utrwalają się z końcem każdych pełnych trzech miesięcy. Niepełne trzy miesiące się nie liczą.</p>
+<p data-if="has_credit" data-label="wcześniejsza praca się liczy">Wcześniejsza praca się liczy. Do miesięcy przepracowanych, także do pierwszych {{vesting.cliff|liczba}} miesięcy, doliczamy:</p>
+<table data-if="has_credit">
+<thead><tr><th>Założyciel</th><th>Doliczone miesiące</th></tr></thead>
+<tbody><tr data-each="credits"><td>{{.founder|imię}}</td><td>{{.months|liczba}}</td></tr></tbody>
+</table>
+<p>Nie liczy się miesiąc, w którym założyciel pracował średnio mniej niż {{pause_hours|liczba}} godzin tygodniowo, chyba że pozostali się na to zgodzili. Choroba oraz urlopy związane z rodzicielstwem i opieką przewidziane w ustawie liczą się jak praca, łącznie do {{leave_months|liczba}} miesięcy, chyba że ustawa chroni dłużej.</p>
+<p data-if="acceleration=none" data-label="sprzedaż spółki a udziały nieutrwalone: none, double (sprzedaż i utrata pracy) albo single (sama sprzedaż)">Sprzedaż Spółki nie zmienia zasad utrwalania Udziałów.</p>
+<p data-if="acceleration=double">Jeżeli ponad połowa Udziałów albo całe przedsiębiorstwo Spółki zostanie sprzedane, a w ciągu {{acceleration_months|liczba}} miesięcy od sprzedaży praca założyciela zakończy się bez przyczyny z pkt <a data-ref="bad"></a> albo jego rola zostanie istotnie ograniczona, wszystkie Udziały tego założyciela uważa się za utrwalone.</p>
+<p data-if="acceleration=single">Jeżeli ponad połowa Udziałów albo całe przedsiębiorstwo Spółki zostanie sprzedane, z tym dniem wszystkie Udziały każdego założyciela uważa się za utrwalone.</p>
+<p>Tak samo utrwalają się Udziały, które powstaną w miejsce tych Udziałów albo zostaną za nie przyznane, na przykład po podziale. Wynik w liczbach pokazuje załącznik nr <a data-ref="schedule"></a>. W razie różnicy rozstrzyga ten punkt.</p>
+<aside class="note">48 miesięcy z progiem 12 miesięcy to zwyczaj spółek finansowanych przez fundusze, a nie wymóg prawa. Inwestor zwykle woli wariant podwójny przy sprzedaży spółki, bo zależy mu, żeby założyciele zostali. Przy rundzie spodziewajcie się prośby, żeby część okresu liczyć od nowa.</aside>
+</section>
+
+<section class="clause" id="leaving">
+<h2>Odejście założyciela</h2>
+<h3>Kiedy stosujemy ten punkt</h3>
+<p id="event">Założyciel odchodzi (<strong>Odchodzący</strong>), gdy nastąpi jedno ze zdarzeń wymienionych w tym punkcie. Lista jest zamknięta. <strong>Dzień Odejścia</strong> to dzień, w którym założyciel przestał pracować przy Przedsięwzięciu, albo dzień śmierci.</p>
+<p id="good"><strong>Dobre odejście</strong> następuje z powodu:</p>
+<ol>
+<li>śmierci;</li>
+<li>choroby lub niepełnosprawności, która uniemożliwiała pracę przez {{illness_months|liczba}} miesięcy w ciągu roku i którą potwierdził lekarz;</li>
+<li>konieczności opieki nad poważnie chorym dzieckiem, partnerem albo rodzicem, odpowiednio potwierdzonej;</li>
+<li>pisemnego porozumienia wszystkich założycieli o dobrym odejściu;</li>
+<li>zakończenia pracy założyciela decyzją Spółki albo pozostałych założycieli bez przyczyny z pkt <a data-ref="bad"></a>;</li>
+<li>rezygnacji założyciela, ponieważ Spółka albo pozostali założyciele poważnie naruszyli tę umowę i nie usunęli naruszenia w ciągu {{cure_days|liczba}} dni od pisemnego wezwania.</li>
+</ol>
+<p id="neutral"><strong>Neutralne odejście</strong> następuje, gdy założyciel rezygnuje z innego powodu<span data-if="late_full_time=neutral" data-label="brak przejścia na pełny wymiar jako odejście: neutral (neutralne), bad (złe) albo none (nie)"> albo gdy nie zaczął pracować w pełnym wymiarze w ciągu {{late_days|liczba}} dni od terminu z pkt <a data-ref="time"></a>, a pozostali założyciele złożą mu o tym oświadczenie</span>.</p>
+<p id="bad"><strong>Złe odejście</strong> następuje, gdy praca założyciela kończy się, bez względu na to, czyją decyzją, ponieważ założyciel:</p>
+<ol>
+<li>umyślnie dopuścił się kradzieży, oszustwa, fałszerstwa albo innego poważnego przestępstwa na szkodę Spółki lub współzałożyciela;</li>
+<li>prowadził działalność konkurencyjną albo ujawnił informacje poufne wbrew pkt <a data-ref="secrecy"></a> lub <a data-ref="competition"></a>;</li>
+<li>zbył albo obciążył Udziały wbrew tej umowie;</li>
+<li>poważnie naruszył inny obowiązek z tej umowy i nie usunął naruszenia w ciągu {{cure_days|liczba}} dni od pisemnego wezwania, które wskazywało naruszenie i ten skutek<span data-if="late_full_time=bad">;</span><span data-if="late_full_time!=bad">.</span></li>
+<li data-if="late_full_time=bad">nie zaczął pracować w pełnym wymiarze w ciągu {{late_days|liczba}} dni od terminu z pkt <a data-ref="time"></a>, a nie zachodzi żadna z przyczyn dobrego odejścia.</li>
+</ol>
+<p id="decide">Pozostali założyciele wskazują na piśmie rodzaj odejścia i jego przyczynę w ciągu {{category_days|liczba}} dni od Dnia Odejścia. Odchodzący może się sprzeciwić w ciągu {{objection_days|liczba}} dni. Jeżeli się nie porozumiemy, rozstrzyga sąd wskazany w pkt <a data-ref="disputes"></a>. Przeniesienie Udziałów nie czeka na to rozstrzygnięcie: niższą cenę płaci się od razu, a różnica zostaje {{difference|złożona do depozytu notarialnego albo na rachunku powierniczym prawnika do czasu rozstrzygnięcia}}. Jeżeli rodzaju odejścia nie wskazano w terminie, nie jest to złe odejście.</p>
+<p data-if="reclassify" data-label="późniejsze ustalenie albo naruszenie zmienia rodzaj odejścia">Jeżeli w ciągu {{reclassify_months|liczba}} miesięcy od Dnia Odejścia okaże się, że w tym dniu istniała przyczyna złego odejścia, albo jeżeli Odchodzący naruszy w tym czasie pkt <a data-ref="secrecy"></a> lub <a data-ref="competition"></a>, stosuje się zasady złego odejścia. Odchodzący zwraca wtedy różnicę w cenie. Jeżeli zatrzymał Udziały Utrwalone, pozostali mogą je jeszcze wykupić na zasadach złego odejścia. Termin z pkt <a data-ref="window"></a> biegnie od dnia, w którym dowiedzieli się o przyczynie.</p>
+<aside class="note">Lista musi być zamknięta. Zwrot "inne działania na szkodę spółki" zamienia cenę w spór o słowa. Usunięcie bez winy zostaje po dobrej stronie: zasadę, według której większość może wyrzucić wspólnika, kiedy chce, i tanio go wykupić, najłatwiej podważyć jako sprzeczną z zasadami współżycia społecznego (art. 58 § 2 i art. 353[1] KC). Nie znaleźliśmy orzeczenia polskiego sądu, które wprost oceniałoby cenę złego odejścia założyciela. Dla porównania: niemiecki Trybunał Federalny uznał 10 lutego 2026 r. (II ZR 71/24), że prawo usunięcia wspólnika według uznania jest co do zasady nieważne, chyba że usprawiedliwiają je szczególne okoliczności.</aside>
+
+<h3>Co dzieje się z Udziałami</h3>
+<table>
+<thead><tr><th>Odejście</th><th>Udziały Nieutrwalone</th><th>Udziały Utrwalone</th></tr></thead>
+<tbody>
+<tr><td>Dobre</td><td><span data-if="unearned_price=cost" data-label="cena udziałów nieutrwalonych: cost (koszt) albo lower (niższa z dwóch wartości)">mogą zostać wykupione po Cenie Nabycia</span><span data-if="unearned_price=lower">mogą zostać wykupione po niższej z dwóch kwot: Cenie Nabycia albo Wartości Godziwej</span></td><td><span data-if="good_earned=keep" data-label="udziały utrwalone przy dobrym odejściu: keep (zostają) albo fair (wykup)">Odchodzący je zatrzymuje</span><span data-if="good_earned=fair">mogą zostać wykupione po Wartości Godziwej</span></td></tr>
+<tr><td>Neutralne</td><td><span data-if="unearned_price=cost">mogą zostać wykupione po Cenie Nabycia</span><span data-if="unearned_price=lower">mogą zostać wykupione po niższej z dwóch kwot: Cenie Nabycia albo Wartości Godziwej</span></td><td><span data-if="neutral_earned=keep" data-label="udziały utrwalone przy neutralnym odejściu: keep (zostają) albo fair (wykup)">Odchodzący je zatrzymuje</span><span data-if="neutral_earned=fair">mogą zostać wykupione po Wartości Godziwej</span></td></tr>
+<tr><td>Złe</td><td><span data-if="unearned_price=cost">mogą zostać wykupione po Cenie Nabycia</span><span data-if="unearned_price=lower">mogą zostać wykupione po niższej z dwóch kwot: Cenie Nabycia albo Wartości Godziwej</span></td><td><span data-if="bad_earned=keep" data-label="udziały utrwalone przy złym odejściu: keep (zostają), discount (wykup z obniżką) albo cost (wykup po koszcie)">Odchodzący je zatrzymuje</span><span data-if="bad_earned=discount">mogą zostać wykupione po Wartości Godziwej obniżonej o {{bad_discount|liczba}} procent, ale nie taniej niż po Cenie Nabycia albo Wartości Godziwej, zależnie od tego, która jest niższa</span><span data-if="bad_earned=cost">mogą zostać wykupione po niższej z dwóch kwot: Cenie Nabycia albo Wartości Godziwej</span></td></tr>
+</tbody>
+</table>
+<p><strong>Cena Nabycia</strong> to kwota, którą Odchodzący zapłacił za te Udziały, razem z wpłatami na kapitał zapasowy dokonanymi za nie.</p>
+<p id="value"><strong>Wartość Godziwa</strong> to cena, którą chętny kupujący zapłaciłby chętnemu sprzedającemu za całą Spółkę w Dniu Odejścia, podzielona przez liczbę wszystkich Udziałów. Nie obniża się jej z tego powodu, że Udziały dają mniejszość albo trudno je sprzedać. Jeżeli niezależny od nas inwestor objął nowe Udziały w ciągu ostatnich {{round_months|liczba}} miesięcy, punktem wyjścia jest cena jednego zwykłego Udziału w tej rundzie.</p>
+<p>Jeżeli nie uzgodnimy Wartości Godziwej w ciągu {{agree_days|liczba}} dni od zawiadomienia o wykupie, ustala ją niezależny biegły. Wybieramy go wspólnie, a gdy się to nie uda, wskazuje go {{expert_body|instytucja, na przykład Polska Izba Biegłych Rewidentów}}. Biegły wysłuchuje obu stron i podaje uzasadnienie. Koszt ponoszą po połowie Odchodzący i kupujący. Kupujący ponoszą całość, jeżeli wycena przekroczy ich propozycję o więcej niż {{cost_shift|liczba}} procent.</p>
+<p>Jeżeli dla wybranej drogi ustawa określa wyższą cenę minimalną, stosuje się tę cenę. Jeżeli sąd uzna cenę z tego punktu za zbyt niską, w jej miejsce wchodzi najniższa cena dopuszczona przez prawo, o ile sąd może tak orzec.</p>
+<aside class="note">Najczęściej spór dotyczy ceny przy złym odejściu. "Symboliczna złotówka za wszystko" to najsłabszy wariant. Obniżkę od wyceny biegłego łatwiej obronić. Przy umorzeniu przymusowym w sp. z o.o. wynagrodzenie nie może być niższe niż wartość aktywów netto przypadająca na udział według ostatniego rocznego sprawozdania, po odjęciu kwoty przeznaczonej do podziału (art. 199 § 2 KSH). W prostej spółce akcyjnej spłata przy umorzeniu przymusowym nie może być niższa niż wartość godziwa akcji (art. 300[45] § 2 KSH), więc ta droga nie da ani ceny nabycia, ani obniżki. Tam oprzyjcie się na ofercie i pełnomocnictwie. Sąd Apelacyjny w Gdańsku przyjął cenę nominalną przy prawie pierwszeństwa, ale w szczególnych okolicznościach spółki pracowniczej (29 stycznia 2019 r., V AGa 165/18). Ceny dla założyciela to nie przesądza.</aside>
+<aside class="note">Cena rynkowa a cena wykupu: jeżeli się różnią, zapytajcie doradcę o podatek dochodowy obu stron i o podatek od czynności cywilnoprawnych.</aside>
+
+<h3>Kto kupuje, jak i do kiedy</h3>
+<p id="buyers"><span data-if="buyer_order=founders" data-label="kto kupuje pierwszy: founders (założyciele) albo company (spółka)">Pierwszeństwo wykupu mają pozostali założyciele, proporcjonalnie do swoich Udziałów. Czego nie kupi jeden, mogą kupić inni. Resztę może nabyć Spółka w celu umorzenia, jeżeli pozwalają na to ustawa i umowa spółki, albo osoba wskazana przez wszystkich pozostałych założycieli.</span><span data-if="buyer_order=company">Pierwszeństwo ma Spółka, która może nabyć Udziały w celu umorzenia, jeżeli pozwalają na to ustawa i umowa spółki. Czego nie nabędzie, mogą kupić pozostali założyciele, proporcjonalnie do swoich Udziałów, albo osoba wskazana przez wszystkich pozostałych.</span></p>
+<p id="window">Uprawnieni korzystają z wykupu przez pisemne zawiadomienie Odchodzącego albo jego spadkobierców w ciągu {{leaving.window|liczba}} dni od Dnia Odejścia, a jeżeli dowiedzieli się o zdarzeniu później, od dnia, w którym się o nim dowiedzieli. Zawiadomienie podaje liczbę Udziałów, kupujących i cenę albo sposób jej ustalenia. Czego nie wykupiono w terminie, zostaje u Odchodzącego na stałe.</p>
+<p id="route" data-if="mechanism=option" data-label="droga prawna: option (nieodwołalna oferta) albo promise (umowa przedwstępna)"><strong>Nieodwołalna oferta.</strong> Każdy założyciel składa niniejszym osobom uprawnionym z pkt <a data-ref="buyers"></a> nieodwołalną ofertę sprzedaży i przeniesienia Udziałów, które na podstawie tego punktu mogą zostać wykupione, po cenie z tego punktu. Oferta wiąże do dnia {{option_end|data po końcu okresu utrwalania powiększonym o termin wykupu}}. Można ją przyjąć dopiero po odejściu założyciela, składając oświadczenie w formie wymaganej do zbycia Udziałów. Liczbę Udziałów i cenę ustala się według tego punktu na dzień przyjęcia oferty.</p>
+<p id="route" data-if="mechanism=promise"><strong>Umowa przedwstępna.</strong> Każdy założyciel zobowiązuje się pod warunkiem swojego odejścia zawrzeć z osobami uprawnionymi z pkt <a data-ref="buyers"></a>, w ciągu {{transfer_days|liczba}} dni od zawiadomienia o wykupie, umowę sprzedaży i przeniesienia Udziałów, które na podstawie tego punktu mogą zostać wykupione, po cenie z tego punktu. Zawarcia tej umowy można żądać najpóźniej do dnia {{option_end|data po końcu okresu utrwalania powiększonym o termin wykupu}}. Jeżeli założyciel się nie stawi albo nie podpisze umowy, uprawnieni mogą żądać orzeczenia, które zastąpi jego oświadczenie (art. 64 i art. 390 § 2 KC).</p>
+<p>Strony podpisują wszystko, co jest potrzebne do przejścia Udziałów, w ciągu {{transfer_days|liczba}} dni od zawiadomienia. <span data-if="legal_form=spzoo">Podpisy poświadcza notariusz. O przejściu Udziałów zawiadamia się Spółkę i przedstawia jej dowód.</span><span data-if="legal_form=psa">Strony niezwłocznie składają podmiotowi, który prowadzi rejestr akcjonariuszy, dokumenty potrzebne do wpisu.</span> Kupujący płacą koszty notariusza, wpisu i podatku od zakupu. Podatek dochodowy każda strona płaci sama.</p>
+<p data-if="attorney" data-label="pełnomocnictwo do podpisania umowy za odchodzącego, który się nie stawi">Każdy założyciel udziela nieodwołalnego pełnomocnictwa osobie: {{attorney_name|osoba neutralna, na przykład wskazany prawnik, i jej zastępca}} do podpisania w jego imieniu umowy przeniesienia Udziałów, które na podstawie tego punktu mogą zostać wykupione. Z pełnomocnictwa można skorzystać tylko po odejściu założyciela, po zawiadomieniu o wykupie i po upływie {{transfer_days|liczba}} dni, i tylko po cenie z tego punktu. Założyciel zrzeka się prawa odwołania pełnomocnictwa z przyczyn uzasadnionych treścią tej umowy. Pełnomocnictwo nie wygasa z chwilą śmierci. Podpisuje się je jako osobny dokument w formie wymaganej do zbycia Udziałów.</p>
+<p data-if="in_articles" data-label="te same zasady wpisane do umowy spółki">Umowa spółki przewiduje przymusowe umorzenie Udziałów w tych samych przypadkach, z tymi samymi terminami i z ceną nie niższą niż ustawowa. Uprawnieni wybierają jedną drogę. Do tych samych Udziałów nie mogą użyć obu.</p>
+<p><span data-if="payment=lump" data-label="zapłata: lump (od razu) albo instalments (raty)">Cenę płaci się w dniu przejścia Udziałów.</span><span data-if="payment=instalments">Cenę płaci się w {{instalments|liczba}} równych miesięcznych ratach. Pierwsza jest płatna w dniu przejścia Udziałów. Od niezapłaconej części należą się odsetki: {{interest|procent rocznie albo odsetki ustawowe}}. Zabezpieczenie: {{security|zastaw na Udziałach, poręczenie albo brak}}. Jeżeli kupujący spóźni się z ratą o ponad 30 dni albo Spółka zostanie sprzedana, cała reszta staje się płatna od razu.</span></p>
+<p data-if="top_up" data-label="dopłata dla odchodzącego przy szybkiej odsprzedaży">Jeżeli w ciągu {{top_up_months|liczba}} miesięcy od przejścia Udziałów kupujący sprzedadzą je drożej albo Spółka zostanie sprzedana po wyższej cenie za Udział, dopłacą różnicę Odchodzącemu przy dobrym lub neutralnym odejściu, po odjęciu swoich kosztów i podatku od niej. Nie dotyczy to Udziałów Nieutrwalonych.</p>
+<aside class="note">Sprawdźcie ten fragment jednym pytaniem: co się stanie, jeżeli Odchodzący nie odbierze telefonu? <strong>Oferta</strong> z terminem wiąże do jego upływu (art. 66 KC), a jej przyjęcie przenosi udziały bez udziału Odchodzącego. Niech prawnik potwierdzi, że liczba udziałów i cena dają się z niej wyliczyć w dniu przyjęcia. <strong>Umowa przedwstępna</strong> musi mieć termin: roszczenia z niej przedawniają się z upływem roku od dnia, w którym umowa przyrzeczona miała być zawarta (art. 390 § 3 KC). Gdy zależy ona od warunku, Sąd Najwyższy liczył roczny termin na wyznaczenie daty od spełnienia warunku (11 marca 2016 r., I CSK 161/15). <strong>Pełnomocnictwo</strong> można uczynić nieodwołalnym i trwającym po śmierci tylko z uzasadnionej przyczyny (art. 101 KC), dlatego przyczyna jest w nim wpisana.</aside>
+<aside class="note">Spółka z o.o. nie może nabywać własnych udziałów poza wyjątkami, głównie w celu umorzenia (art. 200 § 1 KSH). Umorzenie wymaga podstawy w umowie spółki. Data końca oferty musi przypadać po ostatnim miesiącu utrwalania powiększonym o termin wykupu. Sprawdza to skrypt.</aside>
+
+<h3>Zarząd, praca i przekazanie spraw</h3>
+<p>W Dniu Odejścia Odchodzący składa pisemną rezygnację z zarządu i z innych funkcji w Spółce. Spółka zgłasza zmianę do KRS w terminie ustawowym i przesyła Odchodzącemu potwierdzenie. Jeżeli Odchodzący jest jedynym członkiem zarządu, pozostali najpierw powołują następcę.</p>
+<p>Umowa o pracę albo o świadczenie usług kończy się według jej treści i ustawy. Strony robią to, co potrzebne, żeby skończyła się w Dniu Odejścia albo w pierwszym dniu, w którym pozwala na to prawo.</p>
+<p>W ciągu {{handover_days|liczba}} dni Odchodzący przekazuje pracę, kontakty, dokumenty, urządzenia, klucze i konta oraz wyjaśnia, co następca musi wiedzieć. Zanim Odchodzący straci dostęp, na każdym koncie działa drugi, sprawdzony administrator. Potem Odchodzący usuwa dane Spółki z prywatnych urządzeń i potwierdza to na piśmie. Podpisuje także brakujące umowy przeniesienia praw z pkt <a data-ref="rights"></a>.</p>
+<p id="moneyowed">W ciągu {{settle_days|liczba}} dni od Dnia Odejścia Spółka wypłaca zaległe wynagrodzenie i zwraca wydatki. Pożyczki założyciela spłaca zgodnie z ich umowami, a najpóźniej {{loan_months|liczba}} miesięcy od Dnia Odejścia, o ile może to zrobić bez szkody dla innych wierzycieli. Wynagrodzenia chronionego przez prawo nie potrąca się z ceną Udziałów.</p>
+<p>Spółka i pozostali założyciele robią to, czego można rozsądnie oczekiwać, żeby zwolnić Odchodzącego z poręczeń, najmu i kart zaciągniętych dla Przedsięwzięcia. Do tego czasu Spółka zwraca mu to, co musi z ich tytułu zapłacić.</p>
+<p>Zespołowi, klientom i publicznie mówimy to samo zdanie w uzgodnionym dniu. Nikt nie wypowiada się publicznie źle o drugiej stronie. Nie ogranicza to zgłoszeń, na które pozwala prawo, ani zeznań.</p>
+<p>Ten punkt nie wiąże banku, wynajmującego ani urzędu skarbowego. Za czas w zarządzie Odchodzący odpowiada według ustawy.</p>
+<aside class="note">Rezygnację jedynego członka zarządu przyjmuje się inaczej niż zwykłą (art. 202 § 6 KSH). Najpierw konta, potem dostęp: domena albo konto płatnicze na nazwisko Odchodzącego potrafi zatrzymać firmę na tygodnie. Do rzeczywistego odejścia służy umiejętność cofounder-conflict: jest tam porozumienie o odejściu, rejestr przekazania i terminy zgłoszeń.</aside>
+
+<h3>Udziały, które Odchodzący zatrzymuje</h3>
+<p>Odchodzący zachowuje prawa, które ustawa daje każdemu wspólnikowi, i nadal wiążą go pkt <a data-ref="secrecy"></a>, <a data-ref="transfer"></a> i <a data-ref="life"></a>. Do decyzji z pkt <a data-ref="decisions"></a> jego zgoda nie jest już potrzebna.</p>
+<p data-if="kept_votes" data-label="odchodzący głosuje z większością przy sprzedaży spółki">Przy sprzedaży całej Spółki za co najmniej Wartość Godziwą oraz przy podwyższeniu kapitału dostępnym dla wszystkich wspólników na równych warunkach Odchodzący głosuje tak jak większość pozostałych założycieli. Nie musi głosować za wypłatą ani za prawem, które traktuje jego Udziały gorzej niż ich Udziały.</p>
+<aside class="note">Duży pakiet poza spółką bez zasady głosowania to pierwsze, o co zapyta inwestor. Zobowiązanie powinno dotyczyć nazwanych decyzji. Głos oddany wbrew umowie założycieli jest zwykle ważny, a pozostaje odszkodowanie.</aside>
+</section>
+
+<section class="clause" id="secrecy">
+<h2>Poufność</h2>
+<p>Każdy założyciel zachowuje w poufności to, co o Przedsięwzięciu nie jest publicznie znane: {{outside.secret|klienci, kod, ceny, finanse, plany}}. Korzysta z tego tylko dla Spółki i udostępnia tylko tym, którzy tego potrzebują i są zobowiązani do poufności.</p>
+<p>Obowiązek trwa przez czas pracy przy Przedsięwzięciu i {{secrecy_years|liczba}} lat po jej zakończeniu. Tajemnica przedsiębiorstwa jest chroniona, dopóki nią pozostaje. Dane osobowe są chronione zgodnie z przepisami.</p>
+<p>Nic w tej umowie nie zabrania zgłoszenia naruszenia prawa, kontaktu z organem ani rozmowy z doradcą zobowiązanym do tajemnicy.</p>
+</section>
+
+<section class="clause" id="competition">
+<h2>Konkurencja, klienci, zespół</h2>
+<p>Dopóki założyciel pracuje przy Przedsięwzięciu, nie pracuje dla podmiotu, który z nim konkuruje, nie doradza mu i nie ma w nim udziałów. Konkurencja to: {{outside.forbidden|wąska definicja według produktu i rodzaju klienta}}. Wolno mieć mniej niż {{holding_percent|liczba}} procent akcji spółki giełdowej.</p>
+<p data-if="nc_after" data-label="zakaz konkurencji po odejściu">Przez {{nc_months|liczba}} miesięcy od Dnia Odejścia Odchodzący nie robi tego na terytorium: {{nc_territory|państwa}}.</p>
+<p data-if="nc_after & nc_pay=paid" data-label="zakaz po odejściu: paid (płatny) albo unpaid (bez osobnej zapłaty)">Za ten czas Spółka co miesiąc płaci Odchodzącemu: {{nc_amount|kwota albo część ostatniego miesięcznego wynagrodzenia}}. Spółka może zrezygnować z zakazu, zawiadamiając o tym na piśmie {{nc_release|liczba}} dni wcześniej. Z końcem tego terminu wygasa obowiązek zapłaty, chyba że ustawa stanowi inaczej. Jeżeli Spółka spóźni się z zapłatą o ponad 30 dni, zakaz przestaje obowiązywać.</p>
+<p data-if="nc_after & nc_pay=unpaid">Za zakaz nie należy się osobne wynagrodzenie. Uwzględniliśmy to, że zakaz wiąże wszystkich założycieli jednakowo i chroni wartość ich Udziałów. Jeżeli ustawa uzależnia zakaz od odszkodowania, bo założyciel jest także pracownikiem, Spółka płaci ustawowe minimum na podstawie osobnej umowy albo rezygnuje z zakazu.</p>
+<p>Przez {{nonsolicit_months|liczba}} miesięcy od Dnia Odejścia Odchodzący nie zabiega o klientów, z którymi miał kontakt w ostatnim roku, i nie namawia do odejścia osób pracujących dla Spółki. Ogłoszenie skierowane do wszystkich nie jest naruszeniem.</p>
+<p data-if="penalty" data-label="kara umowna">Za każde zawinione naruszenie pkt <a data-ref="secrecy"></a> albo tego punktu założyciel płaci Spółce karę umowną w wysokości {{penalty_amount|kwota i waluta}}. Spółka może żądać odszkodowania przewyższającego karę.</p>
+<aside class="note">Zakaz dla <strong>pracownika</strong> po ustaniu pracy wymaga formy pisemnej, określenia czasu i odszkodowania co najmniej 25% wynagrodzenia sprzed ustania stosunku pracy (art. 101[2] i 101[3] KP). Bez zapłaty przestaje obowiązywać. Założyciel na innej podstawie niż umowa o pracę nie ma tej ochrony wprost, ale całkowicie bezpłatny i szeroki zakaz można podważyć na podstawie art. 58 § 2 i 353[1] KC. Karę umowną można zastrzec tylko za zobowiązania niepieniężne (art. 483 § 1 KC), a sąd może ją obniżyć (art. 484 § 2 KC).</aside>
+<aside class="note">Rozsądny zakres to 6 do 12 miesięcy, jeden rodzaj produktu i kraje, w których sprzedajecie. Jeżeli wystarczy Wam zakaz zabiegania o klientów i zespół, resztę usuńcie.</aside>
+</section>
+
+<section class="clause" id="decisions">
+<h2>Decyzje</h2>
+<p><span data-if="joint=all" data-label="zgoda na sprawy zastrzeżone: all (wszyscy) albo majority (większość)">Zgody każdego założyciela, który nadal pracuje przy Przedsięwzięciu, wymagają:</span><span data-if="joint=majority">Zgody założycieli, którzy nadal pracują przy Przedsięwzięciu i mają razem co najmniej {{joint_percent|liczba}} procent Udziałów wszystkich takich założycieli, wymagają:</span></p>
+<ol>
+<li>zmiana umowy spółki, emisja Udziałów lub praw do nich i przyjęcie nowego wspólnika;</li>
+<li>sprzedaż Spółki, jej przedsiębiorstwa albo składnika, bez którego nie może działać;</li>
+<li>zmiana Przedsięwzięcia albo zakończenie głównego produktu;</li>
+<li>pożyczki, kredyty, poręczenia i zabezpieczenia powyżej {{debt_limit|kwota i waluta}};</li>
+<li>umowa lub zobowiązanie powyżej {{contract_limit|kwota i waluta}} spoza uzgodnionego budżetu;</li>
+<li>wynagrodzenie założycieli oraz umowy Spółki z założycielem albo z bliską mu osobą;</li>
+<li>wszczęcie albo ugodowe zakończenie sporu ważnego dla Spółki;</li>
+<li>wypłata zysku, wniosek o upadłość lub restrukturyzację, którego nie wymaga prawo, i rozwiązanie Spółki<span data-if="has_extra_decision" data-label="jest dodatkowa sprawa zastrzeżona">;</span><span data-if="!has_extra_decision">.</span></li>
+<li data-if="has_extra_decision">{{extra_decision|dodatkowa sprawa}}.</li>
+</ol>
+<p>Każdy założyciel może sam wydać do {{decisions.limit|kwota i waluta, na jedną rzecz albo miesiąc}}. O reszcie decyduje osoba odpowiedzialna za obszar.</p>
+<p>Zgodę można wyrazić e-mailem. Kto nie odpowie w ciągu {{answer_days|liczba}} dni na jasne pytanie, ten się zgodził. Nie dotyczy to spraw z lit. (a), (b) i (h).</p>
+<p>Założyciel, który ma w sprawie własny interes, mówi o tym i nie decyduje sam. Obowiązki zarządu z ustawy, na przykład złożenie w terminie wniosku o upadłość, mają pierwszeństwo przed tym punktem.</p>
+<aside class="note">Krótka lista jest lepsza. Zgoda wszystkich na wszystko zamienia każdy spór w pat. Ten punkt wiąże założycieli. Umowa z klientem podpisana wbrew niemu jest zwykle ważna. Jeżeli ograniczenie ma wiązać organy spółki, trzeba je wpisać do umowy spółki.</aside>
+</section>
+
+<section class="clause" id="deadlock">
+<h2>Gdy nie możemy się porozumieć</h2>
+<p>Jeżeli nie porozumiemy się w sprawie z pkt <a data-ref="decisions"></a>, każdy założyciel może na piśmie ogłosić pat. Spółka działa wtedy według dotychczasowych zasad, a my przechodzimy kolejne kroki:</p>
+<ol>
+<li>przerwa: przez {{pause_days|liczba}} dni nikt nie działa w tej sprawie;</li>
+<li>jedno spotkanie wszystkich założycieli w ciągu następnych 7 dni; każdy przynosi fakty i jedną propozycję na piśmie;</li>
+<li>mediacja, którą prowadzi {{mediator|osoba albo ośrodek}}, co najmniej jedno spotkanie w ciągu {{mediation_days|liczba}} dni, na koszt Spółki;</li>
+<li data-if="casting=owner" data-label="kto rozstrzyga po mediacji: owner (odpowiedzialny za obszar), person (osoba z zewnątrz) albo none (nikt)">rozstrzyga osoba odpowiedzialna za obszar, chyba że chodzi o sprawę z lit. (a), (b), (d) lub (h) w pkt <a data-ref="decisions"></a>;</li>
+<li data-if="casting=person">rozstrzyga {{casting_person|wskazana osoba z zewnątrz, której ufają obie strony}}, chyba że chodzi o sprawę z lit. (a), (b) lub (h) w pkt <a data-ref="decisions"></a>;</li>
+<li>jeżeli sprawa nadal jest otwarta, a Spółka nie może bez decyzji rozsądnie działać, <span data-if="buyout=price_choice" data-label="ostatni krok: price_choice (jeden podaje cenę, drugi wybiera), expert (wycena biegłego) albo none (nic się nie zmienia)">stosuje się zasadę rozstania opisaną niżej</span><span data-if="buyout=expert">każdy założyciel może zaproponować odkupienie Udziałów pozostałych po Wartości Godziwej z pkt <a data-ref="leaving"></a>; jeżeli kupić chce więcej osób, wygrywa oferta najwyższa, nie niższa niż Wartość Godziwa</span><span data-if="buyout=none">wniosek uważa się za odrzucony i zostaje tak, jak było</span>.</li>
+</ol>
+<p data-if="buyout=price_choice">Zasada rozstania. Założyciel podaje na piśmie jedną cenę za Udział i wykazuje, że ma pieniądze. Drugi założyciel w ciągu {{choice_days|liczba}} dni wybiera, czy po tej cenie kupuje, czy sprzedaje. Brak odpowiedzi oznacza sprzedaż. Forma i podpisy jak w pkt <a data-ref="leaving"></a>. Z tej zasady nie można skorzystać przez pierwsze {{no_buyout_months|liczba}} miesięcy tej umowy ani wtedy, gdy założyciel choruje albo jest na urlopie chronionym przez prawo.</p>
+<aside class="note">Zasada "jeden podaje cenę, drugi wybiera" wygląda sprawiedliwie, ale sprzyja temu, kto ma pieniądze. Jeżeli jedno z Was jest wyraźnie zamożniejsze, wybierzcie wycenę biegłego. Przy trzech lub więcej założycielach trzeba ją napisać od nowa. Umowa sp. z o.o. może dać prezesowi zarządu rozstrzygający głos w zarządzie przy równej liczbie głosów (art. 208 § 8 KSH), ale to nie rozwiązuje sporu na zgromadzeniu wspólników.</aside>
+</section>
+
+<section class="clause" id="transfer">
+<h2>Sprzedaż Udziałów</h2>
+<p>Do {{sale.lock|data albo zdarzenie, w dopełniaczu, na przykład: 1 lutego 2031 r.}} żaden założyciel nie sprzedaje, nie daruje, nie zastawia ani w inny sposób nie rozporządza Udziałami, chyba że na podstawie pkt <a data-ref="leaving"></a> albo za zgodą wszystkich założycieli. Można przenieść Udziały na spółkę, która w całości należy do założyciela, jeżeli przystąpi ona do tej umowy i odda Udziały, zanim założyciel straci nad nią kontrolę.</p>
+<p>Później założyciel, który chce sprzedać Udziały, najpierw oferuje je pozostałym założycielom, proporcjonalnie do ich Udziałów, po cenie i na warunkach rzeczywistej pisemnej oferty wskazanego kupującego. Mają oni {{preempt_days|liczba}} dni na jej przyjęcie. Czego nie kupią, można w ciągu {{sell_days|liczba}} dni sprzedać temu kupującemu na warunkach nie lepszych dla niego.</p>
+<p data-if="tag" data-label="prawo przyłączenia się do sprzedaży (tag along)">Jeżeli założyciele sprzedają osobie z zewnątrz ponad {{tag_percent|liczba}} procent wszystkich Udziałów, każdy pozostały założyciel może sprzedać taką samą część swoich Udziałów za tę samą cenę i na tych samych warunkach. Jeżeli kupujący odmówi, sprzedaż się nie odbywa.</p>
+<p data-if="drag" data-label="obowiązek przyłączenia się do sprzedaży (drag along)">Jeżeli mający co najmniej {{drag_percent|liczba}} procent Udziałów przyjmą rzeczywistą ofertę niezależnego kupującego na wszystkie Udziały, pozostali także sprzedają, za tę samą cenę za Udział i na tych samych warunkach. Obowiązek powstaje najwcześniej {{drag_from|data}} i tylko wtedy, gdy cena za całą Spółkę wynosi co najmniej {{drag_floor|kwota i waluta}} i jest płatna w pieniądzu. Przymuszony do sprzedaży zapewnia tylko o swoim prawie do Udziałów i odpowiada najwyżej do kwoty, którą otrzymał. Forma, oferta i pełnomocnictwo z pkt <a data-ref="leaving"></a> obejmują także tę sprzedaż.</p>
+<p>Nabywca Udziałów przed ich przejściem podpisuje oświadczenie z załącznika nr <a data-ref="joining"></a>. Zbycie wbrew temu punktowi jest naruszeniem umowy także wtedy, gdy według ustawy jest skuteczne.</p>
+<aside class="note">Kupującego, który nie podpisał tej umowy, wiąże tylko umowa spółki. Można w niej uzależnić zbycie udziału od zgody spółki albo ograniczyć je w inny sposób (art. 182 § 1 KSH, a dla akcji art. 300[39] KSH). Obowiązek przyłączenia się do sprzedaży bez ceny minimalnej jest groźny dla mniejszego założyciela, a bez pełnomocnictwa słaby dla większego.</aside>
+</section>
+
+<section class="clause" id="life">
+<h2>Śmierć, rodzina, długi</h2>
+<p>Jeżeli założyciel umrze, wobec spadkobierców stosuje się pkt <a data-ref="leaving"></a> jak przy dobrym odejściu. <span data-if="heirs=buy" data-label="czy pozostali mogą kupić od spadkobierców udziały utrwalone: buy (tak) albo same (jak przy dobrym odejściu)">Pozostali założyciele mogą wtedy kupić także Udziały Utrwalone, po Wartości Godziwej. </span><span data-if="heirs=same">Spadkobiercy zatrzymują Udziały Utrwalone, jeżeli przy dobrym odejściu zatrzymuje je Odchodzący. </span>Dopóki spadkobiercy nie wskażą jednego wspólnego przedstawiciela, z tych Udziałów nie wykonuje się prawa głosu, o ile pozwala na to prawo.</p>
+<p>Każdy założyciel informuje pozostałych i prawnika, czy jest w małżeństwie i jaki obowiązuje w nim ustrój majątkowy. Jeżeli Udziały mogą należeć do majątku wspólnego, założyciel przedstawia do dnia {{life.spouse_date|data}} dokument: {{life.spouse|zgoda małżonka na tę umowę, z podpisem poświadczonym przez notariusza}}.</p>
+<p>Jeżeli po podziale majątku, w egzekucji albo z żądania wierzyciela Udziały miałaby dostać inna osoba, pozostali założyciele mogą je kupić po Wartości Godziwej w ciągu {{leaving.window|liczba}} dni od dnia, w którym się o tym dowiedzieli, o ile pozwala na to prawo. Założyciel zawiadamia ich o tym od razu.</p>
+<p>Niewypłacalność założyciela daje takie samo prawo tylko w granicach prawa upadłościowego. Nie jest to przyczyna złego odejścia.</p>
+<aside class="note">Spadkobierca i małżonek nie podpisali tej umowy. Ograniczyć ich wejście do spółki może tylko umowa spółki. Musi ona określać warunki spłaty spadkobierców, bo inaczej ograniczenie jest bezskuteczne (art. 183 § 1 KSH, dla akcji art. 300[41] KSH). Wejście małżonka reguluje art. 183[1] KSH. Postanowienie, które na wypadek ogłoszenia upadłości zmienia albo kończy stosunek prawny, jest nieważne (art. 83 prawa upadłościowego), dlatego upadłości nie ma na liście zdarzeń.</aside>
+</section>
+
+<section class="clause" id="investors">
+<h2>Nowi wspólnicy i inwestorzy</h2>
+<p>Każdy, kto otrzymuje Udziały, przystępuje do tej umowy przez oświadczenie z załącznika nr <a data-ref="joining"></a>, chyba że wszyscy założyciele postanowią inaczej.</p>
+<p>Gdy Udziały obejmie inwestor z zewnątrz, zakładamy zawarcie umowy wspólników między nim, założycielami i Spółką. Od dnia jej wejścia w życie zastępuje ona tę umowę w sprawach, które reguluje. Jeżeli stanowi, że zastępuje ją w całości, tak się dzieje. Do tego czasu ta umowa obowiązuje w całości.</p>
+<p>Tylko wyraźne postanowienie nowej umowy może zmienić: czas już zaliczony do utrwalania Udziałów, prawa do prac z pkt <a data-ref="rights"></a>, roszczenia, które już powstały, i obowiązek poufności.</p>
+<p>Jesteśmy gotowi rozmawiać z inwestorem o nowym okresie utrwalania części naszych Udziałów. Żaden założyciel nie musi się zgodzić na warunki gorsze niż te, które dostają inni w takiej samej sytuacji.</p>
+<aside class="note">Inwestor przyniesie własny dokument. Opisuje go umiejętność shareholders-agreement. Niebezpieczne jest nakładanie się umów: dwie klauzule odejścia i dwie ceny. Nowa umowa powinna wymienić, co zastępuje, a umowę spółki zmienia się tego samego dnia.</aside>
+</section>
+
+<section class="clause" id="disputes">
+<h2>Prawo i spory</h2>
+<p>Do tej umowy stosuje się prawo: {{governing_law|polskie}}.</p>
+<p>Przed pozwem próbujemy mediacji, którą prowadzi {{mediator|osoba albo ośrodek}}, przez najwyżej {{mediation_days|liczba}} dni. Nie wyklucza to wniosku o zabezpieczenie ani czynności potrzebnych do zachowania terminu.</p>
+<p><span data-if="dispute_route=court" data-label="spory: court (sąd) albo arbitration (arbitraż)">Potem spór rozstrzyga sąd właściwy dla miejscowości: {{courts|miejscowość}}.</span><span data-if="dispute_route=arbitration">Potem spór ostatecznie rozstrzyga {{arbitration|sąd polubowny i jego regulamin}}. Liczba arbitrów: {{arbitrators|jeden albo trzech}}. Miejsce: {{arbitration_place|miejscowość}}. Język: {{arbitration_language|język}}.</span></p>
+<aside class="note">Arbitraż jest poufny i szybszy, ale może kosztować więcej, niż są warte udziały. Zapis na sąd polubowny dla sporów ze stosunku spółki powinien się znaleźć w umowie spółki (art. 1163 KPC). Dla dwojga założycieli i młodej spółki prostszy jest sąd poprzedzony mediacją.</aside>
+</section>
+
+<section class="clause" id="closing">
+<h2>Czas trwania i postanowienia końcowe</h2>
+<p>Umowa wchodzi w życie, gdy wszyscy założyciele podpiszą ją w formie wskazanej niżej. Wobec założyciela kończy się, gdy nie ma on już Udziałów i wykonał obowiązki związane z odejściem, a wobec wszystkich najpóźniej {{term_end|data, późniejsza niż koniec oferty}}. Postanowienia, które z natury mają działać dłużej, obowiązują nadal.</p>
+<p>Tej umowy nie można wypowiedzieć przed tym dniem, z wyjątkiem przypadków opisanych w niej i ważnych powodów, w których wypowiedzenia nie da się wyłączyć.</p>
+<p>Wracamy do tej umowy raz w roku, {{review.date|dzień i miesiąc}}, oraz gdy nastąpi: {{review.events|nowa rola, nowy wspólnik, przejście na pełny wymiar}}. Zapisujemy, co się zmieniło.</p>
+<p>Umowę zawieramy w formie: {{form|forma wskazana przez prawnika, na przykład pisemna z podpisami poświadczonymi przez notariusza}}. Zmiana umowy wymaga tej samej formy pod rygorem nieważności. Zawiadomienia wysyłamy na adresy e-mail podane wyżej, chyba że umowa albo ustawa wymaga surowszej formy. Kto zmienia adres, zawiadamia pozostałych.</p>
+<p>Jeżeli część tej umowy jest nieważna, reszta obowiązuje. Nieważną część zastępujemy ważną, najbliższą jej celowi.</p>
+<p>Ta umowa zastępuje wcześniejsze ustalenia założycieli w tych samych sprawach, także wiadomości i listę ustaleń. Każdy założyciel mógł skorzystać z pomocy własnego prawnika i doradcy podatkowego.</p>
+<aside class="note">Zobowiązanie bezterminowe o charakterze ciągłym można wypowiedzieć (art. 365[1] KC). Dlatego umowa ma datę końca, późniejszą niż data końca oferty.</aside>
+</section>
+
+<table class="signatures">
+<tr data-each="founders"><td>{{.name|założyciel}}</td><td><span class="blank"></span><br>miejscowość, data, podpis</td></tr>
+<tr data-if="company_stage=exists"><td>Za Spółkę: {{firm.signatory|imię, nazwisko i podstawa umocowania}}</td><td><span class="blank"></span><br>miejscowość, data, podpis</td></tr>
+</table>
+
+<section class="annex" id="schedule">
+<h2>Udziały utrwalone w czasie</h2>
+<p>Obliczone według pkt <a data-ref="vesting"></a>, z doliczonymi miesiącami i przy założeniu, że liczy się każdy miesiąc.</p>
+<table>
+<thead><tr><th>Założyciel</th><th>Dzień Odejścia</th><th>Udziały Utrwalone</th><th>Udziały Nieutrwalone</th></tr></thead>
+<tbody>
+<tr data-each="schedule"><td>{{.founder|imię}}</td><td>{{.date|data}}</td><td>{{.earned|liczba}}</td><td>{{.unearned|liczba}}</td></tr>
+</tbody>
+</table>
+<aside class="note">Tabelę wypełnia i sprawdza scripts/agreement_data.py. Przeczytajcie ją na głos, każdy za drugą osobę. Wtedy widać, na co się zgadzacie.</aside>
+</section>
+
+<section class="annex" id="inventory">
+<h2>Co istnieje dzisiaj</h2>
+<table>
+<thead><tr><th>Co</th><th>Kto stworzył</th><th>Kto ma dziś</th><th>Umowa</th><th>Co robimy i do kiedy</th></tr></thead>
+<tbody>
+<tr data-each="assets"><td>{{.item|kod, domena, logo, dane, nazwa}}</td><td>{{.maker|imię}}</td><td>{{.holder|konto albo osoba}}</td><td>{{.contract|tytuł i data albo: brak}}</td><td>{{.action|przeniesienie na Spółkę do kiedy}}</td></tr>
+</tbody>
+</table>
+</section>
+
+<section class="annex" id="articles">
+<h2>Postanowienia do umowy spółki</h2>
+<p>Głosujemy za umową spółki, która w granicach prawa zawiera:</p>
+<ol>
+<li>ograniczenia zbywania Udziałów z pkt <a data-ref="transfer"></a>, tak żeby wiązały nabywcę;</li>
+<li data-if="in_articles">przesłanki, tryb i wynagrodzenie przy przymusowym umorzeniu Udziałów w przypadkach z pkt <a data-ref="leaving"></a>;</li>
+<li>podstawę dobrowolnego umorzenia Udziałów, jeżeli kupującym ma być Spółka;</li>
+<li>zasady wejścia spadkobierców i małżonka oraz warunki spłaty z pkt <a data-ref="life"></a>;</li>
+<li>te decyzje z pkt <a data-ref="decisions"></a>, które mają wiązać organy Spółki, i potrzebną do nich większość;</li>
+<li>kto powołuje i odwołuje zarząd i kto reprezentuje Spółkę.</li>
+</ol>
+<aside class="note">Umowa spółki jest jawna w KRS. Ceny i nazwiska zostawcie w umowie założycieli, o ile prawo na to pozwala. W prostej spółce akcyjnej umorzenie przymusowe także wymaga podstawy w umowie spółki (art. 300[45] KSH). Akcje objęte wcześniej obejmie on tylko za zgodą ich właściciela.</aside>
+</section>
+
+<section class="annex" id="joining">
+<h2>Oświadczenie nowego wspólnika</h2>
+<p>Ja, <span class="blank"></span>, nabywam <span class="blank"></span> Udziałów w Spółce od <span class="blank"></span>.</p>
+<p>Otrzymałem lub otrzymałam i znam umowę założycieli z dnia {{date|data}}. Przystępuję do niej jako strona, z prawami i obowiązkami osoby: <span class="blank"></span>. Mój e-mail do zawiadomień: <span class="blank"></span>.</p>
+<p>Data i podpis w formie wymaganej dla tej umowy: <span class="blank"></span></p>
+<p>Przyjęto w imieniu pozostałych stron: <span class="blank"></span></p>
+</section>
+</body>
+</html>

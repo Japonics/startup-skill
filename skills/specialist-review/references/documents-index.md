@@ -7,12 +7,17 @@ Use it to complete the output of `review_pack.py`. The script guesses from folde
 | Specialist | Documents | Made by |
 |---|---|---|
 | **company lawyer**, notary | heads of terms between founders, separation terms, trial agreement between possible founders | `founders-agreement`, `cofounder-conflict`, `cofounder-search` |
+| | founders' agreement with exit clause, founder exit agreement | `founders-agreement`, `cofounder-conflict` |
 | | choice of legal form, articles, first resolutions | `company-formation` |
+| | annual resolutions, owner filings, compliance file | `corporate-compliance`, with the accountant |
 | | sale or closure | `exit-or-shutdown` |
 | **investment lawyer**, tax adviser | term sheet review, cap table | `cap-table-and-terms` |
+| | draft term sheet, shareholders' agreement, deed of adherence | `cap-table-and-terms`, `shareholders-agreement` |
 | | accelerator contract | `accelerator-selection`, `yc-application` |
 | | statements in deck, application and data room | `pitch-deck`, `fundraising-strategy` |
-| **employment lawyer**, payroll | offer, contractor agreement, options for staff | `first-hire`, `company-operating-system` |
+| **employment lawyer**, payroll | contractor agreement | `first-hire`, `company-operating-system` |
+| | offer, employment contract, handbook, staff privacy notice | `employment-documents` |
+| | option plan, grant agreements, resolutions, with the tax adviser and the company lawyer | `employee-options` |
 | **contract lawyer** | NDA, order form, SaaS agreement, service levels, pilot, statement of work, amendment | `b2b-contracts` |
 | | special terms and comments on the other side's contract | `contract-review` |
 | | partner agreement | `partnerships-and-expansion` |
@@ -36,6 +41,7 @@ Use it to complete the output of `review_pack.py`. The script guesses from folde
 | **tax adviser** | tax questions, moving, founder's pay, VAT | `startup-taxes-europe` |
 | | VAT and invoices at checkout | `payments-europe`, `pricing` |
 | **accountant** | cash plan and unit economics before an investor or bank sees them | `runway-and-unit-economics` |
+| | financial model | `financial-model` |
 | | eligible costs and state aid history | `grants-and-programmes` |
 | **insurance broker** | question list on the AI agent | `ai-agent-liability` |
 | **security professional**, not a lawyer | request for a security review, answers in a buyer's questionnaire | `launch-readiness`, `security-questionnaire` |

@@ -22,9 +22,12 @@
 
 <section class="clause" id="background">
 <h2>Background</h2>
-<p data-if="author_role=founder" data-label="who is the author: founder or contractor">The Author is a founder of the Company. The Author has worked on {{project|name of the product, in one sentence what it does}} (the <strong>Project</strong>), also before the Company was registered on {{company_registered|date}}.</p>
+<p data-if="author_role=founder" data-label="who is the author: founder, contractor or employee">The Author is a founder of the Company. The Author has worked on {{project|name of the product, in one sentence what it does}} (the <strong>Project</strong>), also before the Company was registered on {{company_registered|date}}.</p>
 <p data-if="author_role=contractor">The Author has worked or works on {{project|name of the product, in one sentence what it does}} (the <strong>Project</strong>) as an independent contractor under {{service_contract|title and date of the service contract, or none}}.</p>
+<p data-if="author_role=employee">The Author is employed by the Company under {{employment_contract|title and date of the employment contract}} and works on {{project|name of the product, in one sentence what it does}} (the <strong>Project</strong>). Rights that the law gives the Company as employer stay with it. This agreement gives the Company the rights it does not already have, above all in works that are not software and in works made outside the Author's duties.</p>
+<p data-if="board_member" data-label="the author also sits on the board of the company">The Author is also a member of the Company's board. For this agreement the Company is represented by {{proxy|name of the person who may sign instead of the author}}, on the basis of {{proxy_basis|resolution or rule in the articles, with its date}}.</p>
 <p>The parties want the Company to hold all rights in what the Author makes for the Project. Holding shares, being paid or having access to the repository does not give the Company those rights. This agreement does.</p>
+<aside class="note"><strong>Founder, contractor or employee.</strong> Software an employee writes in the course of the job belongs to the employer unless they agreed otherwise (Directive 2009/24/EC, Art. 2(3)). For texts, graphics and other works the national rules differ, so employees sign too when they design, write or work beyond their duties. Do not use this paper in place of the clause in the employment contract. <strong>Board member.</strong> Many laws do not let one person sign for both sides. In Poland a proxy appointed by the shareholders or the supervisory board signs (KSH Art. 210), and a sole shareholder who is the only board member needs a notarial deed.</aside>
 </section>
 
 <section class="clause" id="works">
@@ -47,6 +50,7 @@
 <p data-if="law=ee">The Author transfers to the Company all economic rights in the Works, without limits of purpose, term, territory or manner of use, including the uses listed in Annex <a data-ref="uses"></a>.</p>
 <p data-if="law=uk">The Author assigns to the Company, with full title guarantee, all copyright, database rights and design rights in the Works, throughout the world and for their full term, including rights in New Works as future copyright, and the right to claim for past infringement.</p>
 <p data-if="law=other">{{other_grant|the wording a lawyer of that country gives you: transfer or exclusive licence, and how the uses must be described}}</p>
+<p>If the Works include a database, the Author also gives the Company, in the same way and to the same extent, the rights of the maker of the database, as far as the Author holds them.</p>
 <p>The Company may change the Works, combine them with others, put them into services and products, have all this done by others, and sell or license its rights to anyone, also when the business is sold.</p>
 <aside class="note"><strong>Poland:</strong> written form or the transfer is void (Copyright Act, Art. 53); only uses named in the contract pass (Art. 41(2)) and only uses known on the day (Art. 41(4)); the right over adaptations stays with the author unless the contract says otherwise (Art. 46). <strong>Germany:</strong> copyright cannot be transferred (UrhG § 29(1)), so an "assignment" does not fit; name the types of use, because the purpose of the contract limits what is not named (§ 31(5)); written form for unknown types (§ 31a); passing the rights on needs consent, which is given here (§ 34). <strong>France:</strong> each right separately, with extent, purpose, place and duration (CPI Art. L131-3). <strong>Netherlands:</strong> a deed that itself transfers, and since 2015 a deed for an exclusive licence too (Auteurswet Art. 2). <strong>Estonia:</strong> author's contract in writing (Copyright Act § 49). <strong>United Kingdom:</strong> in writing and signed by the assignor (CDPA 1988 s. 90(3)); future copyright s. 91.</aside>
 </section>
@@ -73,6 +77,14 @@
 <p data-if="law!=uk">The Author keeps the moral rights that the law does not allow to give up. As far as the law allows, the Author agrees that the Company publishes the Works, changes them, and uses them without naming the Author, and does not assert moral rights against that.</p>
 <p data-if="law=uk">The Author waives all moral rights in the Works under Chapter IV of Part I of the Copyright, Designs and Patents Act 1988 in favour of the Company, those it licenses to and those who hold the rights after it.</p>
 <p data-if="credit" data-label="name the author publicly">The Company names the Author as {{credit_text|wording and place}} for as long as the Work is used in a recognisable form. A mistake is corrected without delay after notice.</p>
+</section>
+
+<section class="clause" id="knowhow">
+<h2>Know-how and confidentiality</h2>
+<p>The Author gives the Company the knowledge needed to use, maintain and develop the Works, such as the architecture, algorithms, test data, processes and known faults (the <strong>Know-how</strong>). Only the Company decides who may use it.</p>
+<p>The Author keeps unpublished Works and Know-how confidential and uses them only for the Company, as long as they are secret. This continues after the cooperation ends.</p>
+<p>This does not cover information that is public through no fault of the Author, or a disclosure that the law requires or protects, such as reporting a breach of law. The Author may use general professional skill and experience.</p>
+<aside class="note">Copyright protects how something is expressed, not the idea or the method behind it. The rest is protected only as a trade secret, and only if the Company takes reasonable steps to keep it secret (Directive (EU) 2016/943, Art. 2(1)). The last sentence is what a contractor will ask for, and it is fair: the same directive does not limit the use of experience and skills honestly acquired (Art. 1(3)(b)).</aside>
 </section>
 
 <section class="clause" id="thirdparty">
@@ -109,7 +121,8 @@
 <h2>Handover and further rights</h2>
 <p>Within {{handover_days|number}} days after signing the Author hands over the source files, history, design files, keys and accounts for the Works and keeps no copy outside the Company's systems, except what the law requires.</p>
 <p data-if="names" data-label="also transfer a name, domain or accounts">The Author also transfers to the Company: {{names_list|product name and any trade mark application, domain names, app store and social media accounts}}. The Author does what the registries need for the change.</p>
-<p>If the Works contain an invention or a design that can be registered, only the Company may apply for it. The Author signs the documents needed.</p>
+<p>If the Works contain an invention or a design that can be protected, the Author transfers to the Company the right to apply for that protection, in every country, and signs the documents needed. The Author tells the Company about it at once and does not publish it before an application is filed.</p>
+<aside class="note">Inventions of employees follow national rules, which often require a notice and extra pay: Germany has a separate act. Ask before you rely on this sentence for an employee. The form for transferring a trade mark, a design or an application is in references/trademark-documents-by-country.md. For a trade mark use the separate trademark-assignment template: the register wants a short document that does not show the fee for the code.</aside>
 <p>If a register, an authority or a buyer of the business needs a further signature to prove the transfer, the Author gives it without delay. The Company pays the costs.</p>
 </section>
 

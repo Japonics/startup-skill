@@ -114,6 +114,13 @@ Amount, period, result: "€120,000 for 12 months: a salesperson, integration wi
 
 Do not put the valuation on the slide unless a lead has set it. Do not write "closing soon" unless it is.
 
+## Two more for a seed round
+
+A fund that prices a round will ask for these. Before that, keep them in the appendix.
+
+- **Go-to-market.** Who finds the next hundred customers, step by step, with what each step gave so far. "We will use social media" is not a step. Show the channel that already worked and the one you test next.
+- **Financials.** The last period from the books, then two years as a forecast, in one table: customers, revenue, costs, result. Under it three or four assumptions a reader can attack. The numbers come from the model in `financial-model`; the ask must cover the losses in the months it names, with a reserve. Say what happens in the low case.
+
 ## What to leave out
 
 - A five-year forecast to the euro. Show assumptions instead: customers, price, cost of winning one.

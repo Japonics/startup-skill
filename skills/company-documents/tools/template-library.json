@@ -1,0 +1,123 @@
+{
+  "id": "template-library",
+  "type": "builder",
+  "title": {
+    "pl": "Zlecenie dla prawnika: dostosuj ten wzór",
+    "en": "Brief for a lawyer: adapt this template"
+  },
+  "intro": {
+    "pl": "Dobry opis skraca pracę prawnika. Wypełnij i wyślij razem ze wzorem.",
+    "en": "A good description shortens the lawyer's work. Fill it in and send it with the template."
+  },
+  "fields": [
+    {
+      "id": "doc",
+      "label": {
+        "pl": "Jaki dokument",
+        "en": "Which document"
+      },
+      "placeholder": {
+        "pl": "umowa SaaS dla klientów firmowych",
+        "en": "SaaS agreement for business clients"
+      }
+    },
+    {
+      "id": "source",
+      "label": {
+        "pl": "Skąd jest wzór i jaka licencja",
+        "en": "Where the template is from and its licence"
+      },
+      "placeholder": {
+        "pl": "Common Paper, Cloud Service Agreement, CC BY 4.0",
+        "en": "Common Paper, Cloud Service Agreement, CC BY 4.0"
+      }
+    },
+    {
+      "id": "business",
+      "label": {
+        "pl": "Co robi firma i kto podpisuje",
+        "en": "What the company does and who signs"
+      },
+      "placeholder": {
+        "pl": "aplikacja do grafików pracy, klienci to restauracje w Portugalii i Hiszpanii",
+        "en": "a staff rota app, clients are restaurants in Portugal and Spain"
+      },
+      "multiline": true
+    },
+    {
+      "id": "law",
+      "label": {
+        "pl": "Prawo jakiego kraju",
+        "en": "Which country's law"
+      },
+      "placeholder": {
+        "pl": "prawo portugalskie, klienci także w Hiszpanii",
+        "en": "Portuguese law, clients in Spain as well"
+      }
+    },
+    {
+      "id": "money",
+      "label": {
+        "pl": "Kwoty i czas trwania",
+        "en": "Amounts and duration"
+      },
+      "placeholder": {
+        "pl": "około 70 euro miesięcznie, umowa bezterminowa",
+        "en": "about €70 a month, open-ended"
+      }
+    },
+    {
+      "id": "must",
+      "label": {
+        "pl": "Co musi zostać",
+        "en": "What has to stay"
+      },
+      "placeholder": {
+        "pl": "prosty język, najwyżej 4 strony, limit odpowiedzialności",
+        "en": "plain language, 4 pages at most, a cap on liability"
+      },
+      "multiline": true
+    },
+    {
+      "id": "fear",
+      "label": {
+        "pl": "Czego się obawiasz",
+        "en": "What worries you"
+      },
+      "placeholder": {
+        "pl": "klient nie płaci i żąda wydania danych",
+        "en": "a client stops paying and demands the data"
+      },
+      "multiline": true
+    },
+    {
+      "id": "deadline",
+      "label": {
+        "pl": "Na kiedy",
+        "en": "By when"
+      },
+      "placeholder": {
+        "pl": "15 lutego",
+        "en": "15 February"
+      }
+    }
+  ],
+  "template": {
+    "pl": "Temat: dostosowanie wzoru do naszego prawa\n\nDzień dobry,\n\npotrzebuję dokumentu: [[doc]].\nPunkt startu: [[source]]. Wzór przesyłam w załączniku.\nPrawo, które ma obowiązywać: [[law]].\n\nO firmie: [[business]]\nKwoty i czas: [[money]]\n\nCo powinno zostać:\n[[must]]\n\nCzego się obawiam:\n[[fear]]\n\nProszę o:\n1. listę zapisów, które w tym prawie nie działają lub są nieważne,\n2. poprawioną wersję ze śledzeniem zmian,\n3. informację, jaka forma podpisu jest potrzebna,\n4. wskazanie, co muszę zmienić, gdy klientem będzie konsument,\n5. wycenę przed rozpoczęciem pracy.\n\nTermin: [[deadline]].\n\nPozdrawiam",
+    "en": "Subject: adapting a template to our law\n\nHello,\n\nI need this document: [[doc]].\nStarting point: [[source]]. The template is attached.\nLaw that should apply: [[law]].\n\nAbout the company: [[business]]\nAmounts and duration: [[money]]\n\nWhat should stay:\n[[must]]\n\nWhat worries me:\n[[fear]]\n\nPlease provide:\n1. a list of provisions that do not work or are void under this law,\n2. a corrected version with tracked changes,\n3. the form of signature required,\n4. what I have to change when the client is a consumer,\n5. a quote before you start.\n\nDeadline: [[deadline]].\n\nKind regards"
+  },
+  "article": {
+    "title": {
+      "pl": "Biblioteka wzorów",
+      "en": "Template library"
+    },
+    "url": {
+      "en": "https://japonics.io/startups/cookbook/template-library",
+      "pl": "https://japonics.io/startupy/cookbook/biblioteka-wzorow"
+    },
+    "chapter": "product-law",
+    "checkedOn": "2026-12-22",
+    "validUntil": "2027-06-20",
+    "review": "lawyer"
+  }
+}

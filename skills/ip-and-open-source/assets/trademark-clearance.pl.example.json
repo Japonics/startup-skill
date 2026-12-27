@@ -1,0 +1,61 @@
+{
+  "_note": "Zmyślone osoby, firmy i numery. Pokazuje kompletny plik danych, a nie zalecenie.",
+  "_status": {
+    "reviewed_by": null,
+    "reviewed_on": null
+  },
+  "mark": "ZIMNA LAMPA",
+  "date": "18 grudnia 2026",
+  "searched_by": "Ewa Przykładowa",
+  "has_hits": true,
+  "decision": "ask",
+  "variants": "Zimnalampa, Zimne Lampy, Lampa Zimna, Cold Lamp; człon dominujący: lampa",
+  "goods": "oprogramowanie do układania grafików pracy, aplikacja i usługa online",
+  "classes": "9, 42, sąsiednie 35, 38 i 41",
+  "countries": "Polska, Czechy, Słowacja",
+  "searches": [
+    {
+      "day": "17 grudnia 2026",
+      "source": "TMview",
+      "query": "zimna lampa, identyczne i podobne, urzędy PL, CZ, SK i EUIPO, klasy 9, 35, 38, 41, 42",
+      "hits": "9, zostawiono dwa"
+    },
+    {
+      "day": "18 grudnia 2026",
+      "source": "KRS i CEIDG",
+      "query": "zimna lampa, zimnalampa",
+      "hits": "1, bez znaczenia"
+    },
+    {
+      "day": "18 grudnia 2026",
+      "source": "Dwa sklepy z aplikacjami i wyszukiwarka",
+      "query": "zimna lampa",
+      "hits": "0 istotnych"
+    }
+  ],
+  "hits": [
+    {
+      "mark": "LAMPA",
+      "owner": "Przykład Światło sp. z o.o., Polska",
+      "status": "zarejestrowany, R.000001",
+      "goods": "klasa 11, lampy",
+      "close": "wspólne słowo",
+      "reading": "niskie: odległe towary; do potwierdzenia"
+    },
+    {
+      "mark": "ZIMNA LAMA",
+      "owner": "Wzór Gry s.r.o., Czechy",
+      "status": "zarejestrowany, EUIPO 000000003",
+      "goods": "klasa 9, gra mobilna",
+      "close": "różnica jednej litery",
+      "reading": "średnie: ta sama klasa, inne przeznaczenie"
+    }
+  ],
+  "gaps": "nie szukano logo po obrazie; nie sprawdzono Węgier",
+  "ask_about": "ZIMNA LAMA",
+  "next_name": "nie dotyczy",
+  "reason": "Najbliższy znak różni się jedną literą i dotyczy aplikacji. Przeznaczenie jest inne, ale sami nie potrafimy tego ocenić",
+  "decided_by": "Ewa Przykładowa, prezeska zarządu",
+  "repeat_by": "1 marca 2027",
+  "opinion": "jeszcze nie zlecona"
+}

@@ -1,0 +1,57 @@
+<!doctype html>
+<html lang="pl">
+<head>
+<meta charset="utf-8">
+<meta name="review" content="lawyer">
+<title>Informacja o przetwarzaniu danych osobowych pracownika</title>
+</head>
+<body>
+<h1>Informacja o przetwarzaniu danych osobowych pracownika</h1>
+<p class="meta">Wersja z dnia {{date|data}}</p>
+
+<aside class="note"><strong>Przekaż ją, gdy zbierasz dane</strong>, czyli najpóźniej przy zatrudnieniu (art. 13 RODO). To informacja, nie zgoda: pracownik tylko potwierdza odbiór. Kandydaci dostają inny tekst ze skilla <strong>first-hire</strong>. Zakres danych, których wolno żądać, wyznacza art. 22[1] KP. Usuń cele, których nie masz, i dopisz własne.</aside>
+
+<section class="clause" id="who">
+<h2>Administrator</h2>
+<p>Administratorem Twoich danych jest {{company.name|pełna nazwa spółki}}, {{company.address|adres siedziby}}. W sprawach danych napisz na adres: {{privacy_contact|e-mail}}.</p>
+<p data-if="dpo" data-label="wyznaczono inspektora ochrony danych">Inspektor ochrony danych: {{dpo_contact|imię i nazwisko oraz e-mail}}.</p>
+</section>
+
+<section class="clause" id="purposes">
+<h2>Cele, podstawy i okresy</h2>
+<table>
+<thead><tr><th>Cel</th><th>Dane</th><th>Podstawa prawna</th><th>Okres</th></tr></thead>
+<tbody><tr data-each="purposes"><td>{{.purpose|cel}}</td><td>{{.data|kategorie danych}}</td><td>{{.basis|artykuł RODO i przepis krajowy}}</td><td>{{.keep|okres albo zasada}}</td></tr></tbody>
+</table>
+<p>Prawnie uzasadnione interesy, na które się powołujemy: {{legitimate_interests|każdy interes z nazwy}}.</p>
+<p>Dane o zdrowiu, na przykład ze zwolnienia lekarskiego albo orzeczenia lekarskiego, przetwarzamy tylko w zakresie wymaganym przez prawo pracy i ubezpieczeń społecznych (art. 9 ust. 2 lit. b i h RODO).</p>
+<aside class="note">Dokumentację pracowniczą przechowuje się przez okres zatrudnienia i 10 lat od końca roku kalendarzowego, w którym stosunek pracy ustał, chyba że odrębne przepisy przewidują dłuższy okres (art. 94 pkt 9b KP). Nagrania z monitoringu wizyjnego najwyżej 3 miesiące (art. 22[2] § 3 KP). Zgoda pracownika jest możliwa tylko tam, gdzie odmowa niczego nie zmienia (art. 22[1a] KP).</aside>
+</section>
+
+<section class="clause" id="monitoring">
+<h2>Monitoring i logi</h2>
+<p data-if="monitoring" data-label="firma stosuje monitoring">Stosujemy monitoring: {{monitoring_what|zakres}}. Cel: {{monitoring_why|cel}}. Zapisy przechowujemy przez {{monitoring_keep|okres}}, a dostęp mają: {{monitoring_who|funkcje}}.</p>
+<p data-if="!monitoring">Nie monitorujemy Twojej pracy na ekranie. Systemy zapisują logi bezpieczeństwa: {{logs|rodzaj i okres}}.</p>
+</section>
+
+<section class="clause" id="recipients">
+<h2>Odbiorcy</h2>
+<p>Dane otrzymują organy wskazane w przepisach, w szczególności Zakład Ubezpieczeń Społecznych i urząd skarbowy, a także bank, placówka medycyny pracy oraz dostawcy, którzy działają na nasze zlecenie: {{recipients|biuro rachunkowe, system kadrowy, hosting}}.</p>
+<p data-if="transfer" data-label="dane trafiają poza Europejski Obszar Gospodarczy">Część dostawców przetwarza dane poza Europejskim Obszarem Gospodarczym: {{transfer_detail|dostawca, państwo i zabezpieczenie}}. Kopię zabezpieczeń otrzymasz na prośbę.</p>
+<p data-if="!transfer">Nie przekazujemy danych poza Europejski Obszar Gospodarczy.</p>
+</section>
+
+<section class="clause" id="must">
+<h2>Czy musisz podać dane</h2>
+<p>Danych wymaganych przez Kodeks pracy i inne ustawy nie możemy pominąć: {{required_data|na przykład adres, PESEL, wykształcenie i przebieg zatrudnienia, jeżeli nie podano ich wcześniej, numer rachunku}}. Bez nich nie możemy Cię zatrudnić, zgłosić do ubezpieczeń ani wypłacić wynagrodzenia. Dane oznaczone jako dobrowolne podajesz tylko, jeżeli chcesz.</p>
+<p>Nie podejmujemy wobec Ciebie decyzji wyłącznie w sposób zautomatyzowany, które wywoływałyby skutki prawne lub podobnie istotne.</p>
+</section>
+
+<section class="clause" id="rights">
+<h2>Twoje prawa</h2>
+<p>Możesz żądać dostępu do danych i ich kopii, sprostowania, usunięcia, ograniczenia przetwarzania oraz przeniesienia danych, które nam podano. <strong>Możesz wnieść sprzeciw wobec przetwarzania opartego na prawnie uzasadnionym interesie.</strong> Zgodę możesz wycofać w każdej chwili, a wycofanie nie wpływa na to, co zrobiliśmy wcześniej.</p>
+<p>Możesz złożyć skargę do {{authority|Prezesa Urzędu Ochrony Danych Osobowych, adres strony}}.</p>
+<p>O nowym celu przetwarzania poinformujemy Cię, zanim zaczniemy go realizować.</p>
+</section>
+</body>
+</html>

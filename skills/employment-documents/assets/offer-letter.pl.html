@@ -1,0 +1,68 @@
+<!doctype html>
+<html lang="pl">
+<head>
+<meta charset="utf-8">
+<meta name="review" content="lawyer">
+<title>Oferta zatrudnienia</title>
+</head>
+<body>
+<h1 data-if="offer_effect=binding" data-label="skutek pisma: binding (przyjęcie wiąże obie strony) albo invitation (nic nie jest ustalone do podpisania umowy)">Oferta zatrudnienia</h1>
+<h1 data-if="offer_effect=invitation">Informacja o proponowanych warunkach zatrudnienia</h1>
+<p class="meta">{{date|data pisma}}</p>
+
+<p>{{company.name|pełna nazwa spółki}}, {{company.register|KRS, NIP, REGON}}, {{company.address|adres siedziby}}</p>
+<p>Do: {{employee.name|imię i nazwisko}}, {{employee.address|adres albo e-mail}}</p>
+
+<aside class="note"><strong>Najpierw zdecyduj, czy to pismo ma wiązać.</strong> Oświadczenie woli zawarcia umowy, które określa jej istotne postanowienia, jest ofertą (art. 66 § 1 KC). Po przyjęciu może powstać umowa o pracę albo umowa przedwstępna (art. 389 KC), a firma, która się wycofa, odpowiada za szkodę (art. 390 § 1 KC). Jeżeli pismo spełnia wymagania umowy przyrzeczonej, kandydat może dochodzić jej zawarcia (art. 390 § 2 KC). Kto negocjuje bez zamiaru zawarcia umowy, też odpowiada (art. 72 § 2 KC). Pismo zatytułowane "niewiążące" nie pomoże, jeżeli równocześnie namawiasz kandydata, żeby złożył wypowiedzenie.</aside>
+<aside class="note"><strong>Wynagrodzenie podaje się wcześniej.</strong> Kandydat dostaje kwotę początkową albo przedział w ogłoszeniu, a jeżeli ogłoszenia nie było albo tej informacji nie zawierało, przed rozmową, najpóźniej przed nawiązaniem stosunku pracy, na papierze albo elektronicznie (art. 18[3ca] § 1 i 2 KP). O wynagrodzenie z obecnej i poprzednich prac nie wolno pytać (art. 22[1] § 1 pkt 6 KP).</aside>
+
+<section class="clause" id="role">
+<h2>Stanowisko</h2>
+<p data-if="offer_effect=binding">Proponujemy Pani/Panu zatrudnienie na podstawie umowy o pracę na stanowisku: {{job.title|nazwa neutralna pod względem płci}}. Bezpośredni przełożony: {{job.manager|funkcja}}.</p>
+<p data-if="offer_effect=invitation">Chcemy uzgodnić z Panią/Panem umowę o pracę na stanowisku: {{job.title|nazwa neutralna pod względem płci}}. Bezpośredni przełożony: {{job.manager|funkcja}}.</p>
+<p>Główne zadania: {{job.duties|trzy lub cztery najważniejsze zadania}}.</p>
+</section>
+
+<section class="clause" id="terms">
+<h2>Główne warunki</h2>
+<table>
+<tbody>
+<tr><td><strong>Rodzaj umowy</strong></td><td><span data-if="contract_type=indefinite" data-label="rodzaj umowy: probation (okres próbny), fixed (czas określony), indefinite (czas nieokreślony)">umowa o pracę na czas nieokreślony</span><span data-if="contract_type=fixed">umowa o pracę na czas określony, do dnia {{fixed_end|data}}</span><span data-if="contract_type=probation">umowa o pracę na okres próbny ({{probation_length|na przykład 3 miesiące}}), a po niej, jeżeli obie strony będą chciały dalszej współpracy, {{next_contract|na przykład: umowa na czas nieokreślony}}</span></td></tr>
+<tr><td><strong>Rozpoczęcie pracy</strong></td><td>{{start|data}}</td></tr>
+<tr><td><strong>Wymiar czasu pracy</strong></td><td>{{work_share|na przykład: pełny etat}}, {{work_days|na przykład: od poniedziałku do piątku}}</td></tr>
+<tr><td><strong>Miejsce pracy</strong></td><td>{{place|adres albo zasady pracy zdalnej}}</td></tr>
+<tr><td><strong>Wynagrodzenie zasadnicze</strong></td><td>{{pay_amount|kwota brutto i okres}}. Przedział dla tego stanowiska: {{pay_range|od i do}}. Kryteria: {{pay_criteria|obiektywne i neutralne pod względem płci}}.</td></tr>
+<tr data-if="extras_on" data-label="inne składniki wynagrodzenia lub świadczenia"><td><strong>Inne składniki i świadczenia</strong></td><td>{{extras_summary|każdy z kwotą albo zasadą}}</td></tr>
+<tr><td><strong>Urlop wypoczynkowy</strong></td><td>według Kodeksu pracy: 20 albo 26 dni w roku, zależnie od stażu i wykształcenia (art. 154 i 155), proporcjonalnie do wymiaru etatu i okresu pracy w roku</td></tr>
+</tbody>
+</table>
+<p data-if="equity" data-label="planowane opcje na udziały">Planujemy zaproponować udział w programie {{equity_plan|nazwa programu opcyjnego}} na warunkach: {{equity_terms|liczba opcji, procent w pełnym rozwodnieniu, vesting}}. Przyznanie wymaga: {{equity_approval|uchwała właściwego organu}} oraz odrębnego dokumentu. Do tego czasu prawo do opcji nie powstaje, a ich wartość może wynieść zero.</p>
+<aside class="note">Wpisz tylko to, co znajdzie się w umowie. Umowę na okres próbny dobierz do dalszych planów: do 1 miesiąca, gdy potem ma być umowa na czas określony krótszy niż 6 miesięcy, do 2 miesięcy, gdy na 6 do 12 miesięcy, w pozostałych przypadkach do 3 miesięcy (art. 25 § 2 i 2[2] KP).</aside>
+</section>
+
+<section class="clause" id="conditions" data-if="conditions_on" data-label="propozycja zależy od warunków">
+<h2>Warunki</h2>
+<p>Propozycja zależy od spełnienia poniższych warunków. O spełnieniu albo niespełnieniu każdego z nich informujemy niezwłocznie.</p>
+<table>
+<thead><tr><th>Warunek</th><th>Termin</th></tr></thead>
+<tbody><tr data-each="conditions"><td>{{.condition|jeden warunek, który obie strony mogą sprawdzić}}</td><td>{{.by|data}}</td></tr></tbody>
+</table>
+<p class="plain">Prosimy nie rozwiązywać dotychczasowej umowy, zanim potwierdzimy spełnienie warunków.</p>
+<aside class="note">Dopuszczalne są zwykle: prawo do pracy w Polsce, uprawnienia wymagane przez przepisy, orzeczenie lekarza medycyny pracy (art. 229 KP). Zakres danych kandydata wyznacza art. 22[1] § 1 KP: imię i nazwisko, data urodzenia, kontakt, wykształcenie, kwalifikacje i przebieg zatrudnienia. PESEL i adres dopiero po zatrudnieniu (§ 3). Nie pytaj o ciążę, plany rodzinne, wyznanie, poglądy, związki zawodowe ani zdrowie. Zaświadczenia o niekaralności żądaj tylko wtedy, gdy pozwala na to ustawa: zgoda kandydata nie wystarczy (art. 22[1a] § 1 KP i art. 10 RODO).</aside>
+</section>
+
+<section class="clause" id="answer">
+<h2>Odpowiedź</h2>
+<p data-if="offer_effect=binding">Oferta wiąże nas do dnia {{accept_by|data}}. Aby ją przyjąć, należy odesłać podpisane pismo na adres: {{company.contact|imię, nazwisko i e-mail}}, albo potwierdzić e-mailem przyjęcie oferty bez zmian. Odpowiedź ze zmianami traktujemy jako nową propozycję.</p>
+<p data-if="offer_effect=binding">Przyjęcie oferty zobowiązuje obie strony do zawarcia umowy o pracę na tych warunkach. Umowę na piśmie przekażemy do dnia {{contract_by|data}}, przed dopuszczeniem do pracy.</p>
+<p data-if="offer_effect=invitation">Pismo nie jest ofertą w rozumieniu art. 66 Kodeksu cywilnego ani umową przedwstępną. Żadna ze stron nie nabywa na jego podstawie roszczenia o zawarcie umowy. Umowa o pracę zostanie zawarta dopiero z chwilą podpisania jej przez obie strony. Jeżeli warunki są odpowiednie, prosimy o wiadomość do dnia {{accept_by|data}} na adres: {{company.contact|imię, nazwisko i e-mail}}. Projekt umowy prześlemy do dnia {{contract_by|data}}.</p>
+<p data-if="offer_effect=invitation">Prosimy nie rozwiązywać dotychczasowej umowy i nie rezygnować z innych propozycji w związku z tym pismem.</p>
+<p>Dane z rekrutacji przetwarzamy na zasadach opisanych w informacji dla kandydatów: {{privacy_link|adres strony albo załącznik}}.</p>
+</section>
+
+<table class="signatures">
+<tr><td><strong>Za spółkę</strong></td><td><strong data-if="offer_effect=binding">Przyjmuję ofertę bez zmian</strong><strong data-if="offer_effect=invitation">Potwierdzam otrzymanie</strong></td></tr>
+<tr><td>{{company.signatory|imię, nazwisko i funkcja}}<br><br><span class="blank"></span><br>Data: <span class="blank"></span></td><td>{{employee.name}}<br><br><span class="blank"></span><br>Data: <span class="blank"></span></td></tr>
+</table>
+</body>
+</html>

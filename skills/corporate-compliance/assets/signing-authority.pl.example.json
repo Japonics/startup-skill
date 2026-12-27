@@ -1,0 +1,59 @@
+{
+  "_status": {
+    "reviewed_by": null,
+    "reviewed_on": null
+  },
+  "_note": "Zmyślona spółka, osoby i liczby. Pokazuje kompletny plik danych, nie jest rekomendacją.",
+  "from": "1 marca 2027 r.",
+  "approved_by": "zarząd, 15 lutego 2027 r.",
+  "register_rule": "dwóch członków zarządu łącznie",
+  "rows": [
+    {
+      "what": "umowa z dostawcą w budżecie",
+      "limit": "10 000 zł",
+      "decides": "kierownik zespołu",
+      "signs": "pełnomocnik na podstawie pisemnego pełnomocnictwa",
+      "note": "oferta w aktach"
+    },
+    {
+      "what": "inna umowa z dostawcą",
+      "limit": "100 000 zł",
+      "decides": "zarząd",
+      "signs": "dwóch członków zarządu",
+      "note": "uchwała"
+    },
+    {
+      "what": "umowa z członkiem zarządu",
+      "limit": "każda",
+      "decides": "zgromadzenie wspólników",
+      "signs": "pełnomocnik z uchwały wspólników",
+      "note": "najpierw uchwała, art. 210 KSH"
+    },
+    {
+      "what": "pożyczka, poręczenie, najem ponad rok",
+      "limit": "każda",
+      "decides": "zarząd, a powyżej 100 000 zł wspólnicy",
+      "signs": "dwóch członków zarządu",
+      "note": "opinia księgowego"
+    },
+    {
+      "what": "przeniesienie praw do kodu lub licencja wyłączna",
+      "limit": "każda",
+      "decides": "zgromadzenie wspólników",
+      "signs": "dwóch członków zarządu",
+      "note": "opinia prawnika, forma pisemna"
+    }
+  ],
+  "pay_single": "10 000 zł",
+  "pay_people": "Anna Przykład, Jan Wzorcowy",
+  "cards": true,
+  "card_rules": "Anna Przykład i Jan Wzorcowy, po 4000 zł miesięcznie, dokument w ciągu trzech dni",
+  "reserved": true,
+  "reserved_text": "§ 14 umowy spółki: zmiana umowy, podwyższenie kapitału, zbycie przedsiębiorstwa, zobowiązania powyżej 100 000 zł",
+  "substitute": "Jan Wzorcowy",
+  "revoker": "Anna Przykład",
+  "board_name": "Anna Przykład, Jan Wzorcowy",
+  "company": {
+    "name": "Łąka Labs sp. z o.o."
+  }
+}

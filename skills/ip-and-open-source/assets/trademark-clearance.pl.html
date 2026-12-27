@@ -1,0 +1,58 @@
+<!doctype html>
+<html lang="pl">
+<head>
+<meta charset="utf-8">
+<meta name="review" content="lawyer">
+<title>Protokół poszukiwań znaku towarowego</title>
+</head>
+<body>
+<h1>Protokół poszukiwań znaku towarowego</h1>
+<p class="meta">Badana nazwa: <strong>{{mark|nazwa}}</strong> &middot; Data: {{date|data}} &middot; Wykonanie: {{searched_by|imię i nazwisko}}</p>
+
+<aside class="note">Ten dokument pokazuje, czego, gdzie i którego dnia szukaliście i co z tego wynikło. Pomaga rzecznikowi, a później świadczy o dobrej wierze. Nie dowodzi, że nazwa jest wolna. Wpisz też złe wyniki: protokół, który je ukrywa, szkodzi bardziej niż jego brak. Zapytaj rzecznika, jak przechowywać oceny ryzyka kolizji, bo w sporze druga strona może żądać dokumentów.</aside>
+
+<h2>1. Czego chcemy używać</h2>
+<table>
+<tbody>
+<tr><td><strong>Nazwa i sprawdzone warianty</strong></td><td>{{variants|pisownia, liczba mnoga, łącznie i rozdzielnie, brzmienie w językach rynków, człon dominujący}}</td></tr>
+<tr><td><strong>Towary i usługi</strong></td><td>{{goods|zwykłymi słowami}}</td></tr>
+<tr><td><strong>Klasy, także sąsiednie</strong></td><td>{{classes|numery}}</td></tr>
+<tr><td><strong>Państwa</strong></td><td>{{countries|rynki na najbliższe trzy lata}}</td></tr>
+</tbody>
+</table>
+
+<h2>2. Gdzie szukaliśmy</h2>
+<table>
+<thead><tr><th>Dzień</th><th>Źródło</th><th>Zapytanie i filtry</th><th>Wyniki</th></tr></thead>
+<tbody>
+<tr data-each="searches"><td>{{.day|data}}</td><td>{{.source|TMview, urząd, KRS i CEIDG, wyszukiwarka, sklep z aplikacjami, rejestr domen, media społecznościowe}}</td><td>{{.query|dokładne zapytanie i filtry}}</td><td>{{.hits|liczba i to, co zostawiono}}</td></tr>
+</tbody>
+</table>
+
+<h2>3. Wyniki, które mają znaczenie</h2>
+<table data-if="has_hits" data-label="jest co najmniej jeden wynik wart uwagi">
+<thead><tr><th>Znak lub nazwa</th><th>Uprawniony i państwo</th><th>Stan i numer</th><th>Dla czego</th><th>Podobieństwo</th><th>Ocena</th></tr></thead>
+<tbody>
+<tr data-each="hits"><td>{{.mark|nazwa}}</td><td>{{.owner|uprawniony, państwo}}</td><td>{{.status|zarejestrowany, zgłoszony, wygasły, bez rejestracji; numer}}</td><td>{{.goods|towary i usługi}}</td><td>{{.close|wygląd, brzmienie, znaczenie}}</td><td>{{.reading|ryzyko niskie, średnie albo wysokie i dlaczego}}</td></tr>
+</tbody>
+</table>
+<p data-if="!has_hits">W podanych źródłach i dniach nie znaleziono nazwy identycznej ani podobnej.</p>
+<aside class="note">Porównuj tak jak klient: z pamięci i w pośpiechu. Podobieństwo nazw i podobieństwo towarów się sumują: im bliższe towary, tym mniejsze podobieństwo nazw wystarczy. Znak renomowany może przeszkadzać także przy innych towarach (rozporządzenie (UE) 2017/1001, art. 8 ust. 5). Znak starszy niż pięć lat i nieużywany jest słabszy, bo od uprawnionego można żądać dowodu używania (art. 47 ust. 2).</aside>
+
+<h2>4. Czego te poszukiwania nie pokazują</h2>
+<ul>
+<li>zgłoszeń z ostatnich tygodni oraz zgłoszeń zagranicznych, które przez sześć miesięcy mogą powołać się na wcześniejszą datę;</li>
+<li>nazw używanych bez rejestracji, jeżeli prawo danego państwa je chroni;</li>
+<li>podobieństwa logo, jeżeli nie szukano po obrazie;</li>
+<li>{{gaps|źródła lub języki, których nie sprawdzono, albo: innych luk nie znamy}}.</li>
+</ul>
+
+<h2>5. Decyzja</h2>
+<p data-if="decision=go" data-label="co robimy z nazwą: go (dalej), ask (rzecznik), stop (rezygnacja)">Zostajemy przy nazwie. Rzecznik dostaje ten protokół razem z założeniami do zgłoszenia.</p>
+<p data-if="decision=ask">Nie używamy nazwy publicznie, dopóki rzecznik nie oceni następujących wyników: {{ask_about|nazwy z tabeli}}.</p>
+<p data-if="decision=stop">Rezygnujemy z nazwy. Następna w kolejności: {{next_name|nazwa}}.</p>
+<p>Uzasadnienie: {{reason|dwa zdania}}.</p>
+<p>Decyzję podejmuje {{decided_by|imię, nazwisko i funkcja}}. Poszukiwania powtarzamy w dniu zgłoszenia, nie później niż {{repeat_by|data}}.</p>
+<p>Opinia rzecznika: {{opinion|imię, nazwisko, data i wynik w jednym zdaniu albo: jeszcze nie zlecona}}.</p>
+</body>
+</html>

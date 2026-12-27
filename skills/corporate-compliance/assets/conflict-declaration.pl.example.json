@@ -1,0 +1,39 @@
+{
+  "_status": {
+    "reviewed_by": null,
+    "reviewed_on": null
+  },
+  "_note": "Zmyślona spółka, osoby i liczby. Pokazuje kompletny plik danych, nie jest rekomendacją.",
+  "person": {
+    "name": "Jan Wzorcowy",
+    "role": "członek zarządu"
+  },
+  "as_of": "10 stycznia 2028 r.",
+  "has_interests": true,
+  "has_deals": true,
+  "measures": true,
+  "update_days": 7,
+  "interests": [
+    {
+      "who": "Druk Przykład sp. z o.o.",
+      "link": "właścicielem jest brat",
+      "since": "2024",
+      "deals": "dostawca"
+    }
+  ],
+  "deals": [
+    {
+      "contract": "druk ulotek",
+      "party": "Druk Przykład sp. z o.o.",
+      "value": "3600 zł rocznie",
+      "price": "dwie inne oferty w aktach",
+      "approval": "zarząd bez udziału Jana Wzorcowego, 26 stycznia 2027 r."
+    }
+  ],
+  "consent_body": "zgromadzenie wspólników",
+  "measures_text": "Jan Wzorcowy nie wybiera drukarni, a faktury z tego tytułu zatwierdza Anna Przykład",
+  "received_by": "Anna Przykład",
+  "company": {
+    "name": "Łąka Labs sp. z o.o."
+  }
+}

@@ -1,0 +1,469 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="review" content="both">
+<title>Shareholders' agreement</title>
+</head>
+<body>
+<h1>Shareholders' agreement</h1>
+<p class="meta">{{company.name|full name from the register}}. Version {{agreement_version|version or date of this text}}. Signed on {{agreement_date|date of the last signature}}.</p>
+<aside class="note">This text is for a private company in an EU country or the United Kingdom, under the law of the company's country. For a Polish company use the Polish template: it is drafted under the Polish code. Three questions before anything else. First, the form: in Germany a duty to transfer GmbH shares must be notarised (GmbHG § 15(4)), and drag along, vesting and tag along contain such duties. Signed at a desk, those clauses may be void. Second, the articles: a contract binds only those who sign it, so annex 2 lists what must also be in the articles. Third, who signs for the company when its director is also a shareholder. references/articles-and-form.md has the answers per country.</aside>
+
+<aside class="note" data-if="country=pl" data-label="country code of the company: pl, de, fr, nl, ee, uk or other">Poland: use the Polish template. Sp. z o.o.: transfers need notarially certified signatures (KSH Art. 180 § 1), new shares a notarial deed (Art. 258 § 2 and 259).</aside>
+<aside class="note" data-if="country=de">Germany: this text contains duties to transfer shares, so it needs a notary as it stands (GmbHG § 15(4)). The alternative is to move those duties into the articles, which are notarised anyway (§ 53(3)), and take them out of this text.</aside>
+<aside class="note" data-if="country=fr">France, SAS: restrictions on transfers and any exclusion of a shareholder belong in the statuts. The agreement alone gives damages. Some of these clauses need the consent of every shareholder when they are added later: ask the avocat which.</aside>
+<aside class="note" data-if="country=nl">Netherlands, BV: the agreement itself is an ordinary contract. Every issue and transfer of shares needs a notarial deed (Art. 2:196 BW), and a duty written into the articles cannot be imposed on a shareholder against its will (Art. 2:192(1)).</aside>
+<aside class="note" data-if="country=ee">Estonia, OÜ: the transfer must be notarised (Commercial Code § 149(4)), unless the articles waive this under § 149(6). Ask whether the options and the power of attorney need the same form.</aside>
+<aside class="note" data-if="country=uk">United Kingdom, Ltd: outside the EU. Ordinary signatures are usually enough, and lawyers often use a deed because of the power of attorney. Class rights, transfer rules, drag and tag belong in the articles.</aside>
+<aside class="note" data-if="country=other">Other country: take the nine questions at the end of references/articles-and-form.md to a company lawyer there before you use this text.</aside>
+
+<h2>Parties</h2>
+<table>
+<thead><tr><th>Founder</th><th>Date of birth or register number</th><th>Address</th><th>E-mail for notices</th></tr></thead>
+<tbody>
+<tr data-each="founders"><td><strong>{{.name|full name}}</strong></td><td>{{.id|date of birth, or register number of a holding company}}</td><td>{{.address|address}}</td><td>{{.email|e-mail}}</td></tr>
+</tbody>
+</table>
+<table data-if="has_investor" data-label="is there an outside investor">
+<thead><tr><th>Investor</th><th>Register number</th><th>Address</th><th>E-mail for notices</th></tr></thead>
+<tbody>
+<tr data-each="investors"><td><strong>{{.name|full name from the register}}</strong></td><td>{{.id|register and number, or date of birth}}</td><td>{{.address|address}}</td><td>{{.email|e-mail}}</td></tr>
+</tbody>
+</table>
+<table data-if="has_others" data-label="are there shareholders who are neither founders nor the investor, for example early employees or advisers">
+<thead><tr><th>Other shareholder</th><th>Date of birth or register number</th><th>Address</th><th>E-mail for notices</th></tr></thead>
+<tbody>
+<tr data-each="others"><td><strong>{{.name|full name}}</strong></td><td>{{.id|date of birth or register number}}</td><td>{{.address|address}}</td><td>{{.email|e-mail}}</td></tr>
+</tbody>
+</table>
+<p>The company is {{company.name|full name from the register}}, {{company.form|legal form}}, {{company.register|register and number}}, {{company.address|registered office}}, {{company.email|e-mail for notices}} (the <strong>Company</strong>). {{company.signatory|name and function, or the person authorised for this agreement}} signs for it.</p>
+<aside class="note">Every current shareholder must sign, also the person with half a percent. One missing signature means one person who cannot be dragged into a sale. If a founder holds through a personal holding company, the holding company is the shareholder and the person must sign too, for the clauses on work, vesting and competition: name both in the table. A director who signs for the company with himself or herself on the other side has a conflict of interest. Many countries want another signatory or a shareholders' resolution for this.</aside>
+
+<section class="clause" id="meaning">
+<h2>Words used here</h2>
+<p><strong>Shareholders</strong> are all persons listed in the tables above and everyone who joins later under clause <a data-ref="newcomers"></a>. A <strong>Founder</strong> is a founder listed above.</p>
+<p data-if="has_investor">An <strong>Investor</strong> is an investor listed above. Where this agreement asks for the <strong>Investor Consent</strong>, the consent of the Investors who together hold more than half of the Shares held by all Investors is enough.</p>
+<p><strong>Shares</strong> are all shares in the Company of every class. <strong>Fully Diluted</strong> means counted as if every option, every promise of shares, the whole Pool and every convertible loan or similar instrument had already become Shares.</p>
+<p><strong>Articles</strong> are the articles of association of the Company, whatever they are called in its country.</p>
+<p><strong>Exit</strong> means one transaction or a series of connected transactions in which:</p>
+<ol>
+<li>more than half of the Shares or votes pass to a buyer, or to several buyers acting together;</li>
+<li>the Company sells or exclusively licenses all or most of its business;</li>
+<li>the Company merges and its Shareholders hold less than half of the merged company; or</li>
+<li>the Company is wound up.</li>
+</ol>
+<p class="plain">A financing round in which the Company issues new Shares for money is not an Exit.</p>
+<p>A <strong>Permitted Holder</strong> of a Shareholder is a company that the Shareholder alone controls<span data-if="has_investor">, and for an Investor also a fund managed by the same manager</span>.</p>
+<p>A period in days counts calendar days. If it ends on a day when banks in the country of the Company are closed, it ends on the next day when they are open.</p>
+<aside class="note">Read the definition of Exit twice: it decides when the preference is paid and when vesting speeds up. The last sentence of it matters. Without it a large new round could count as a sale.</aside>
+</section>
+
+<section class="clause" id="capital">
+<h2>Who holds what</h2>
+<p>When this agreement takes effect<span data-if="has_investor"> and the investment in clause <a data-ref="investment"></a> is complete</span>, the Company's capital looks like this, Fully Diluted:</p>
+<table>
+<thead><tr><th>Holder</th><th>Role</th><th>Class</th><th>Shares</th><th>Percent, Fully Diluted</th></tr></thead>
+<tbody>
+<tr data-each="holders"><td>{{.name|name, or: Pool, reserved and not issued}}</td><td>{{.kind|founder, investor, pool or other}}</td><td>{{.class|ordinary, or the class in the articles}}</td><td>{{.shares|number}}</td><td>{{.percent|number without the sign}}</td></tr>
+</tbody>
+</table>
+<p>Each Shareholder confirms that it owns its Shares, that they are paid up as the Articles require, and that nobody else has a right over them. Rights under this agreement and the Articles are excepted.</p>
+<p>The Company confirms that nobody has a right to Shares other than those in the table. This includes options, convertible loans and promises made by message or orally.</p>
+<aside class="note">Take the numbers from the register extract and from startup/funding/cap-table.json. scripts/check_sha.py adds them up. The last paragraph is a real promise: write to everyone who may have been told "you will get two percent" before you sign it. In most European limited companies an unissued pool has no votes, so votes and Fully Diluted percentages differ. The script shows both.</aside>
+</section>
+
+<section class="clause" id="investment" data-if="has_investor">
+<h2>The investment</h2>
+<p data-if="investment_terms=here" data-label="are the terms of the investment in this agreement, or in a separate investment (subscription) agreement">The Investors pay the Company {{round.amount|total amount}} {{round.currency|currency}} for {{round.new_shares|number}} new Shares of class {{round.share_class|class}}, at {{round.share_price|price}} {{round.currency|currency}} for each Share. This price rests on a value of the Company of {{round.pre_money|amount}} {{round.currency|currency}} before the investment, Fully Diluted. The Pool is {{round.pool_basis|included in this number, or: not included in this number}}.</p>
+<p data-if="investment_terms=here">The Shareholders pass the resolutions for the new Shares and the new Articles, in the form the law requires, by {{round.closing_date|date}}. Each Investor subscribes in that form and pays within {{round.payment_days|number}} days after the resolutions.</p>
+<p data-if="investment_terms=here">The Investors need not subscribe before these conditions are met or the Investor Consent waives them:</p>
+<ol data-if="investment_terms=here">
+<li data-each="conditions">{{.value|a condition that somebody can check, for example: the assignment of all code to the Company is signed}}</li>
+</ol>
+<p data-if="investment_terms=here">If the conditions are not met by {{round.long_stop|date}}, each Investor may withdraw by notice until {{round.withdraw_until|last day for a withdrawal}}, and so may the Founders together. Nobody then owes anything under this agreement except confidentiality.</p>
+<p data-if="investment_terms=separate">The amount, the price, the conditions and the date of the investment are in the investment agreement of {{investment_agreement_date|date}} (the <strong>Investment Agreement</strong>). The clauses of this agreement that give rights to an Investor apply from the day that Investor has paid.</p>
+<p>The Company uses the money for {{round.use_of_funds|two or three purposes}}. It does not use it to repay loans to Shareholders or to buy their Shares, unless the Investor Consent allows it.</p>
+<aside class="note">Angels usually sign one document, funds two: an investment agreement for the money and this one for the years after it. A contract to subscribe does not create Shares. The capital increase does, and it has its own form: notarised subscription in Germany (GmbHG § 55(1)), a notarial deed in the Netherlands, a resolution and the register elsewhere. If the investor wants to pay in instalments, tie each to a fact (a date, a number in the accounts), never to "satisfactory progress", and write what happens to the shares if the investor does not pay. Have the money arrive before votes attach where the law allows it.</aside>
+</section>
+
+<section class="clause" id="business">
+<h2>What the Founders put in</h2>
+<p>Each Founder works for the Company {{founder_time|full time, or hours for each founder}} and does not take other paid work of more than {{side_work_hours|number}} hours a month without the consent of the Board. Work that a Founder disclosed in writing before signing is allowed.</p>
+<p>This agreement is not a contract of employment or service. Pay, holidays and notice are in a separate contract between each Founder and the Company.</p>
+<aside class="note">Keep the working contract apart. In several countries an employment court decides about it with rules that protect the employee and that this agreement cannot switch off. List existing side projects now. A project that surfaces later looks like a secret.</aside>
+</section>
+
+<section class="clause" id="board">
+<h2>Management and Board</h2>
+<p>The managing directors run the Company. The <strong>Board</strong> is the {{board.body|board of directors, supervisory board or advisory board, as the articles call it}}. It has these members:</p>
+<ol>
+<li>{{board.founder_seats|number}} named by the Founders who hold more than half of the Shares of all Founders still working for the Company;</li>
+<li data-if="has_investor">{{board.investor_seats|number, 0 if none}} named by the Investor Consent;</li>
+<li data-if="board.independent" data-label="is there an independent board member">{{board.independent_seats|number}} independent, without a business or family tie to any Shareholder, agreed between the Founders<span data-if="has_investor"> and the Investors</span>.</li>
+</ol>
+<p>Whoever names a member may replace that member at any time. The Shareholders vote and sign whatever is needed to appoint and remove the named persons.</p>
+<p>The right to name members ends for {{board.fall_away|for example: a side whose Shares fall below 5 percent of all Shares}}.</p>
+<p data-if="board.observer" data-label="may the investor send an observer without a vote">The Investors may send one observer. The observer receives the papers and may speak, but has no vote. The chair may ask the observer to leave for a topic where a conflict of interest or legal privilege requires it.</p>
+<p>The Board meets at least {{board.meetings|number}} times a year, in person or by video. The papers arrive {{board.papers_days|number}} days earlier. The Board can decide if at least half of its members take part<span data-if="has_investor & board.investor_quorum" data-label="must an investor-named member be present for a quorum">, among them one member named by the Investors. If that member is missing twice in a row, the third meeting can decide without that member</span>.</p>
+<p>The Board decides by a majority of votes cast. If votes are equal, {{board.casting|nobody has a casting vote, or: the chair decides, except on reserved matters}}.</p>
+<p>Every member serves the interest of the Company, not of the Shareholder who named the member.</p>
+<p data-if="board.insurance" data-label="does the company buy liability insurance for directors">The Company buys directors' liability insurance that covers all Board members and managing directors, for at least {{board.insurance_sum|sum insured and currency}}.</p>
+<aside class="note">Check the numbers against each other: two founders, one investor is common at seed, no investor seat at all is common with angels. This is a judgement, not a statistic. An "independent" chosen by the investor alone is an investor seat. Where there are two bodies, a managing director usually cannot also sit on the supervisory board, so the founders name somebody else. The board body differs: GmbH and sp. z o.o. have managing directors and only an optional supervisory or advisory board, a Dutch BV can have one board with non-executives, a UK Ltd has one board of directors. A right to name members works against the company only if the articles say so. The investor may prefer an observer because a real board member carries duties and liability. The last rule about loyalty is the law in most countries. Writing it down helps at the first hard vote.</aside>
+</section>
+
+<section class="clause" id="reserved">
+<h2>Reserved matters</h2>
+<p>The matters in annex <a data-ref="reserved-list"></a>, part A, need a resolution of the Shareholders with at least {{reserved.majority_pct|number}} percent of all votes. If the law or the Articles ask for more, the higher number applies.</p>
+<p data-if="has_investor">The matters in annex <a data-ref="reserved-list"></a>, part A and part B, also need the Investor Consent.</p>
+<p data-if="!has_investor">The matters in annex <a data-ref="reserved-list"></a>, part B, need the consent of the Founders who hold more than half of the Shares of all Founders still working for the Company.</p>
+<p data-if="reserved.founder_consent" data-label="do changes to capital and articles also need the founders' consent">The matters in annex <a data-ref="reserved-list"></a>, part A, also need the consent of the Founders who hold more than half of the Shares of all Founders still working for the Company.</p>
+<p>The Company asks for consent by e-mail with the facts needed to decide. The answer is due within {{reserved.answer_days|number}} days. <span data-if="reserved.silence=consent" data-label="what silence means: consent or refusal">If there is no answer, consent counts as given, provided the request said so.</span><span data-if="reserved.silence=refusal">If there is no answer, consent counts as refused.</span></p>
+<p>Consent is not needed for what the law obliges the Company or its directors to do, for example to file for insolvency.</p>
+<p>A breach of this clause does not make a contract with an outsider void. It is a breach between the parties.</p>
+<aside class="note">Run scripts/check_sha.py: it shows whether one person alone always reaches the majority (then the clause protects nobody), or whether one small holder can block everything. An investor will ask for more matters. Offer thresholds instead: "loans above X outside the budget" rather than "every loan". Refuse consent over hiring in general, prices and product. The rule about silence is worth more than two items on the list. The insolvency exception is needed because directors have a legal duty with deadlines that no shareholder can veto. In a UK company, ask whether the company itself should be bound by a promise about its own statutory powers or only the shareholders.</aside>
+</section>
+
+<section class="clause" id="information">
+<h2>Information</h2>
+<p>The Company sends each Shareholder with at least {{info.min_pct|number}} percent of the Shares:</p>
+<ol>
+<li>{{info.monthly_days|number}} days after the end of each {{info.period|month or quarter}}: cash, revenue, costs and the agreed key numbers, on one page;</li>
+<li>{{info.annual_days|number}} days after the end of the financial year: the annual accounts;</li>
+<li>before each financial year: the budget and the plan;</li>
+<li>at once: a claim, an authority's inquiry, a loss of data or a cash position that endangers the Company.</li>
+</ol>
+<p>One report for all is enough. The rights to information that each Shareholder has by law stay in place.</p>
+<p>The Company may hold back a trade secret from a Shareholder who competes with it or holds a stake of more than {{info.competitor_pct|number}} percent in a competitor, as far as the law allows.</p>
+<aside class="note">Choose reports you already make for yourself. The investor may ask for monthly accounts by an auditor: say what it costs and offer quarterly. Statutory inspection rights of a small shareholder can be wide and are partly mandatory, for example in Germany (GmbHG § 51a(3)), so do not promise to exclude them.</aside>
+</section>
+
+<section class="clause" id="preemption">
+<h2>New Shares</h2>
+<p>When the Company issues new Shares or rights to Shares, each Shareholder may first take as many as it needs to keep its share of all issued Shares, on the same terms as everyone else.</p>
+<p>The Company offers them by e-mail with the price and all terms. Each Shareholder has {{preemption.days|number}} days to answer. What is left goes to the Shareholders who asked for more, in proportion, and then for {{preemption.sell_days|number}} days to others on terms that are not better.</p>
+<p>This right does not apply to:</p>
+<ol>
+<li>the Pool in clause <a data-ref="pool"></a>;</li>
+<li data-if="has_investor">Shares issued under clause <a data-ref="investment"></a>;</li>
+<li data-if="has_investor & antidilution.type!=none">Shares issued under clause <a data-ref="antidilution"></a>;</li>
+<li>Shares issued on a conversion that all Shareholders were told of before they signed;</li>
+<li>a listing on a stock exchange.</li>
+</ol>
+<p>The Shareholders pass the resolutions needed to exclude any wider right to subscribe that the law gives.</p>
+<aside class="note">Most codes already give shareholders a right to subscribe, each with its own period and majority for excluding it. That is why the last paragraph is there. Take the period from the law of the country if it is longer. An investor may ask to take more than its share ("super pro rata"). Refuse: it leaves no room for the next lead investor.</aside>
+</section>
+
+<section class="clause" id="pool">
+<h2>Shares for the team</h2>
+<p>The Company reserves {{pool.pct|number}} percent of the Shares, Fully Diluted, for employees, directors and advisers (the <strong>Pool</strong>). The Pool takes this form: {{pool.form|options on real Shares, virtual shares that pay money on an Exit, or real Shares}}.</p>
+<p>The Board approves the plan and each grant. Unless the Board decides otherwise, a grant is earned over {{pool.vesting_months|number}} months and nothing is earned in the first {{pool.cliff_months|number}} months.</p>
+<p>Whoever receives real Shares joins this agreement first. Payments to holders of virtual shares count as a cost of the sale and reduce the proceeds of all Shareholders in proportion, before clause <a data-ref="proceeds"></a> is applied.</p>
+<p>If the Pool has to be larger for a later round, {{pool.increase|everyone gives up Shares in proportion, or: the holders before that round do}}.</p>
+<aside class="note">The size of the pool is a price term: see cap-table-and-terms. The plan, the grant letter and their tax are in the skill employee-options. The third paragraph answers the question everyone forgets with virtual shares: who pays the team at the sale. Without it the founders alone may.</aside>
+</section>
+
+<section class="clause" id="transfer">
+<h2>Transfers of Shares</h2>
+<p>No Shareholder sells, gives, pledges or otherwise disposes of Shares except as this agreement allows. A transfer that breaks this clause is a breach, and the Shareholders see to it that the Company does not recognise it, as far as the law allows.</p>
+<p>A Founder does not transfer Shares before {{transfer.lock_until|date}}. After that a Founder still working for the Company may sell up to {{transfer.founder_free_pct|number}} percent of his or her earned Shares without other consent, subject to clause <a data-ref="rofr"></a>.</p>
+<p>Always allowed is a transfer:</p>
+<ol>
+<li>to a Permitted Holder, which must transfer the Shares back before it stops being one;</li>
+<li>under the clauses on vesting, joining a sale and the duty to sell.</li>
+</ol>
+<p id="newcomers">Nobody becomes a Shareholder without first signing the deed of adherence attached as annex <a data-ref="adherence"></a>. This also applies to heirs, as far as the law allows. The Company does not issue Shares and does not support a transfer without it. All parties agree in advance to admit whoever signs that deed, and authorise the Company to accept it for them.</p>
+<p>No Shareholder transfers Shares to a competitor of the Company, except in an Exit.</p>
+<aside class="note">A ban in a contract gives damages. A ban in the articles can make the transfer void: Dutch Civil Code Art. 2:195(3) and (4), Estonian Commercial Code § 149(3), and in a French SAS a breach of the articles, according to the guides opened for this skill. So this clause must be mirrored in the articles. The free part for founders (for example 10 percent a year or in total) lets a founder pay tax or a deposit. Investors accept it more easily once a round is behind you. Investors want free transfer to their own group: that is the Permitted Holder.</aside>
+</section>
+
+<section class="clause" id="rofr">
+<h2>Right to buy first</h2>
+<p>A Shareholder who wants to sell to an outsider first offers the Shares to the other Shareholders. The offer names the buyer, the number of Shares, the price and all terms.</p>
+<p>The others have {{rofr.days|number}} days to accept, each in proportion to its Shares. What one leaves, the others may take within another {{rofr.second_days|number}} days.</p>
+<p>If the offer is not accepted for all the Shares, the seller may sell all of them to the named buyer within {{rofr.sell_days|number}} days, at the same price or more and on terms that are not better for the buyer.</p>
+<p>If the price is not in money, or the sale is part of a larger deal, an expert under clause <a data-ref="value"></a> sets the value in money.</p>
+<p>This clause does not apply to a transfer to a Permitted Holder or under clause <a data-ref="drag"></a>.</p>
+<aside class="note">Keep the total time short: a buyer who has to wait three months leaves. An investor sometimes wants to stand first, before the founders. Offer equal rank. Some laws have their own version with their own period, for example one month in Estonia (Commercial Code § 149(2)). The articles can change it.</aside>
+</section>
+
+<section class="clause" id="tag">
+<h2>Right to join a sale</h2>
+<p>If one or more Shareholders want to sell Shares to an outsider, and the buyer would then hold more than {{tag.threshold_pct|number}} percent of the Shares, every other Shareholder may sell to the same buyer at the same time.</p>
+<p data-if="tag.founder_sale" data-label="may the others also join, in proportion, when a founder sells a smaller part">If a Founder sells to an outsider and the threshold is not reached, the others may sell in proportion: each may replace the part of the sale that corresponds to its share. This does not apply to the free part in clause <a data-ref="transfer"></a>.</p>
+<p>The seller tells the others the buyer, the price and the terms at least {{tag.days|number}} days before signing. Whoever wants to join says so within that time.</p>
+<p>The terms are the same for all, with one difference: the proceeds are shared under clause <a data-ref="proceeds"></a>.</p>
+<p>If the buyer does not take the Shares of those who joined, the seller does not sell either, or buys those Shares on the same terms.</p>
+<aside class="note">This protects the small holder, and founders become small holders. Make sure that it works for founders when the investor sells, not only the other way round.</aside>
+</section>
+
+<section class="clause" id="drag">
+<h2>Duty to join a sale</h2>
+<p>Shareholders with at least {{drag.majority_pct|number}} percent of all votes may accept an offer for all Shares and require the others to sell on the same terms. <span data-if="has_investor & drag.investor_consent" data-label="must the investor agree to a drag">This needs the Investor Consent.</span> <span data-if="drag.founder_consent" data-label="must the founders agree to a drag">Until {{drag.founder_consent_until|date}} this also needs the consent of the Founders who hold more than half of the Shares of all Founders still working for the Company.</span></p>
+<p>They may do so only if:</p>
+<ol>
+<li>the buyer is independent of every Shareholder who requires the sale;</li>
+<li>the buyer pays in money or in listed shares that can be sold at once;</li>
+<li>the price for all Shares is at least {{drag.min_price|amount}} {{drag.currency|currency}}, or, after {{drag.min_price_until|date}}, at least the value set by an expert under clause <a data-ref="value"></a>;</li>
+<li>every Shareholder receives the same price and terms for Shares of the same class, and the proceeds are shared under clause <a data-ref="proceeds"></a>;</li>
+<li>nobody receives anything extra from the buyer for the Shares. Normal pay for future work is not extra, and the others are told about it.</li>
+</ol>
+<p>A Shareholder who is required to sell promises the buyer only that it owns the Shares and may sell them. It is liable only for itself and never for more than it received. It accepts no new ban on competition<span data-if="has_investor">. This does not limit what the Founders agree with the buyer about their own future work</span>.</p>
+<p>The others receive the draft contract at least {{drag.days|number}} days before they have to sign. They then sign and do everything needed to transfer the Shares, in the form the law requires.</p>
+<p>If a Shareholder does not sign in time, a person named by the Board may sign for that Shareholder. Each Shareholder grants this power irrevocably for this case only, in the form that a transfer of Shares requires, in a separate document signed together with this agreement. The price is kept for that Shareholder on a separate account.</p>
+<aside class="note">Without this clause a holder of one percent can stop the sale of the company. With a bad one, the founders can be sold at a price at which the preference takes everything. That is why there is a minimum price: compare it with the total of all preferences, scripts/check_sha.py does it. The investor will want to strike the founders' consent: fall back to an end date, then to the minimum price alone. The power of attorney makes the clause work when someone stops answering. Its form: before a notary in Germany (GmbHG § 15), the Netherlands (Art. 2:196) and, unless the articles waive it, Estonia (§ 149). In the Netherlands the articles themselves can oblige a holder to offer the shares and give the company the power to transfer them (Art. 2:192(1)(c) and (5)). Whether an irrevocable power holds for years is a question for the lawyer.</aside>
+</section>
+
+<section class="clause" id="proceeds">
+<h2>How the proceeds are shared</h2>
+<p data-if="!has_investor">On an Exit the Shareholders share the net proceeds in proportion to their Shares.</p>
+<p data-if="has_investor & preference.type=none" data-label="liquidation preference: none, non_participating, participating or capped">On an Exit the Shareholders share the net proceeds in proportion to their Shares. No Investor has a preference.</p>
+<p data-if="has_investor & preference.type=non_participating|participating|capped">On an Exit the net proceeds are shared in the order below. <strong>Net proceeds</strong> are everything that the Shareholders receive for the Shares, or that is left for them in a winding-up, after debts and the costs of the sale.</p>
+<ol data-if="has_investor & preference.type=non_participating">
+<li data-if="preference.carve_out" data-label="is a small part shared among all shareholders before the preference">First, {{preference.carve_out_pct|number}} percent of the net proceeds goes to all Shareholders in proportion to their Shares.</li>
+<li>Then each Investor receives {{preference.multiple|number}} times the amount it paid for its Shares, plus dividends decided but not paid. If the money is not enough, the Investors share it in proportion to these amounts.</li>
+<li>The rest goes to the other Shareholders in proportion to their Shares.</li>
+<li>If an Investor would receive more by sharing all the net proceeds in proportion to Shares, it gives up its preference and does so. Each Investor receives one or the other, never both.</li>
+</ol>
+<ol data-if="has_investor & preference.type=participating|capped">
+<li data-if="preference.carve_out">First, {{preference.carve_out_pct|number}} percent of the net proceeds goes to all Shareholders in proportion to their Shares.</li>
+<li>Then each Investor receives {{preference.multiple|number}} times the amount it paid for its Shares, plus dividends decided but not paid. If the money is not enough, the Investors share it in proportion to these amounts.</li>
+<li>The rest goes to all Shareholders, the Investors included, in proportion to their Shares.</li>
+<li data-if="preference.type=capped">An Investor receives no more than {{preference.cap_multiple|number}} times the amount it paid, in total. If it would receive more by sharing all the net proceeds in proportion to Shares, it gives up its preference and does so.</li>
+</ol>
+<p data-if="has_investor & preference.type=non_participating|participating|capped">In a sale of Shares the sellers divide the price among themselves in this order, whatever the contract with the buyer says about the price of each Share. Money held back or paid later is shared in the same order when it arrives.</p>
+<p data-if="has_investor & preference.type=non_participating|participating|capped">Each Investor's preference ends when the Company's shares are listed on a stock exchange.</p>
+<aside class="note">This is the most expensive clause for founders after the price. Show it in money before you agree: python3 scripts/cookbook_tool.py run term-sheet, and cap_table.py --exit in cap-table-and-terms. The starting point in the public templates and in the 2025 deals counted by Orrick is one times, non-participating. "Participating" pays the investor twice: first the money, then a share. If you cannot avoid it, agree a cap. A share handed to everyone before the preference is a French habit and keeps the team interested in a modest sale. The law: a different order in a winding-up has to be in the articles (for example GmbHG § 72, Estonian Commercial Code § 216(1)). In a sale of shares the contract does the work. Moving money between sellers can be taxed as a gift or income: ask the tax adviser before signing, not at the sale.</aside>
+</section>
+
+<section class="clause" id="antidilution" data-if="has_investor & antidilution.type!=none">
+<h2>Protection against a cheaper round</h2>
+<p>If the Company issues new Shares before {{antidilution.until|date}} at a price below the price the Investors paid (the <strong>Old Price</strong>), each Investor may ask for additional Shares.</p>
+<p data-if="antidilution.type=broad_weighted_average" data-label="protection against a cheaper round: none, broad_weighted_average or full_ratchet">The number is worked out like this:</p>
+<ol data-if="antidilution.type=broad_weighted_average">
+<li>A is the number of all Shares before the new issue, Fully Diluted.</li>
+<li>B is the number of Shares that the new money would have bought at the Old Price.</li>
+<li>C is the number of Shares that it does buy.</li>
+<li>The New Price is the Old Price multiplied by (A + B) and divided by (A + C).</li>
+<li>The Investor receives as many additional Shares as bring its total to the amount it paid divided by the New Price.</li>
+</ol>
+<p data-if="antidilution.type=full_ratchet">The Investor receives as many additional Shares as bring its total to the amount it paid divided by the new, lower price. The size of the new issue does not matter.</p>
+<p>The Investor pays for them the lowest price the law allows. The Shareholders pass the necessary resolutions and give up their own rights to subscribe.</p>
+<p>There is no adjustment for the Pool, for a conversion disclosed before signing, for a split of Shares, or if the Investor Consent waives it. An Investor who does not take its share in the cheaper round under clause <a data-ref="preemption"></a> <span data-if="antidilution.pay_to_play" data-label="does an investor lose the protection if it does not take part in the cheaper round">has no right to an adjustment</span><span data-if="!antidilution.pay_to_play">keeps the right to an adjustment</span>.</p>
+<aside class="note">Weighted average is the mild version, full ratchet the hard one: with a ratchet a tiny cheap issue re-prices the whole investment. Refuse a ratchet, or limit it to a few months. The mechanism is national. Shares at nominal value need enough money for the nominal value and a resolution. In France warrants attached to the shares are usual. In a UK company a bonus issue is common practice, ask the solicitor. Who gives up the shares: with new shares everyone who is not protected, not only the founders.</aside>
+</section>
+
+<section class="clause" id="vesting" data-if="vesting.place=here">
+<h2>Earning the Founders' Shares</h2>
+<p data-if="vesting.place=here" data-label="where vesting is agreed: here, founders_agreement or none">Credit for earlier work: {{vesting.credit|for example: 25 percent of each Founder's Shares are earned at signing, or: none}}. The other Shares of each Founder are earned in equal {{vesting.step|monthly or quarterly}} steps over {{vesting.months|number}} months from {{vesting.start|date}}. None of them is earned in the first {{vesting.cliff_months|number}} months. After that the part for those months is earned at once.</p>
+<p>A Founder has votes and dividends from all his or her Shares, earned or not, until they are transferred.</p>
+<p>A Founder is a <strong>Leaver</strong> on the day on which he or she stops working for the Company in every role. The other Shareholders may then buy:</p>
+<ol>
+<li>the Shares not yet earned, for {{vesting.unearned_price|for example: the amount the Founder paid for them}};</li>
+<li data-if="leaver.bad_earned" data-label="may the others also buy earned shares from a bad leaver">from a Bad Leaver, also the earned Shares, for {{leaver.bad_price|for example: 50 percent of their value under the clause on value}}.</li>
+</ol>
+<p>Every other Leaver keeps the earned Shares. A Founder who dies or can no longer work because of illness keeps the earned Shares and also those that would have been earned in the next {{leaver.hardship_months|number}} months.</p>
+<p id="badleaver">A <strong>Bad Leaver</strong> is a Founder who stops working because he or she:</p>
+<ol>
+<li>committed a crime against the Company or intentionally caused it serious damage;</li>
+<li>broke clause <a data-ref="compete"></a> or <a data-ref="ip"></a> seriously and did not put it right within {{leaver.cure_days|number}} days after a written warning; or</li>
+<li data-if="leaver.early_resignation" data-label="does resigning without a serious reason in an early period count as a bad exit">resigned before {{leaver.early_until|date}} without a serious reason such as illness, care for a close relative, or unpaid salary.</li>
+</ol>
+<p>If the Founder disputes this, the procedure in clause <a data-ref="law"></a> decides. Until then only the Shares that are not earned may be transferred.</p>
+<p>The right to buy is used by notice within {{vesting.call_days|number}} days after the Founder stopped working. First comes whoever the Board names, for a new key person or for the Pool. Then come the other Shareholders in proportion to their Shares. The Founder concerned does not vote on this. The price is paid at the transfer<span data-if="vesting.instalments" data-label="may the price be paid in instalments">, or in {{vesting.instalment_terms|number and dates of instalments, interest}}</span>.</p>
+<p data-if="vesting.acceleration=single" data-label="what happens to vesting on an exit: none, single or double">On an Exit all Shares of the Founders count as earned.</p>
+<p data-if="vesting.acceleration=double">If the Company or the buyer ends a Founder's work within {{vesting.double_months|number}} months after an Exit, and the Founder is not a Bad Leaver, all his or her Shares count as earned. The contract with the buyer must say so.</p>
+<p data-if="vesting.acceleration=none">An Exit does not change the steps. Unearned Shares are sold with the others, and that part of the price is paid out on the dates on which the Shares would have been earned.</p>
+<p>Each Founder offers the Shares on these terms irrevocably until {{vesting.offer_until|date after the end of vesting plus the call period}}, in the form that a transfer of Shares requires.</p>
+<aside class="note">Founders hold their shares from the first day, so vesting is a right to buy back. It works only with a valid form and without the leaver's help. Germany: notarised, because it is a duty to transfer. Netherlands: the transfer needs a notarial deed. Estonia: notarised transfer unless waived in the articles. UK: usually a compulsory transfer in the articles. What the investor says: start again from zero. Your answer: credit for the years already worked. Prices far below value for earned shares are the part courts are most likely to strike out or reduce, above all for a leaver who did nothing wrong. This list is closed on purpose. "Any other harmful act" is an invitation to a dispute. The detail between founders, with calculators and schedules, belongs to the skill founders-agreement. Tax on a purchase below value: ask before signing.</aside>
+</section>
+
+<section class="clause" id="vesting-elsewhere" data-if="vesting.place=founders_agreement">
+<h2>Earning the Founders' Shares</h2>
+<p>How the Founders earn their Shares and what happens when one leaves is in the founders' agreement of {{founders_agreement.date|date}}. It stays in force, and this agreement changes nothing in it.</p>
+<p data-if="has_investor">The Founders do not change, end or waive those rules without the Investor Consent. If the Founders do not use a right to buy Shares within the time given there, the Investors may use it in the following {{vesting.investor_step_in_days|number}} days on the same terms, as far as the law allows.</p>
+</section>
+
+<section class="clause" id="value">
+<h2>Finding the value</h2>
+<p>Where this agreement needs the value of Shares, the parties concerned first try to agree on it within {{value.talk_days|number}} days. If they do not, an independent expert sets it. The expert is chosen by both sides together, or, if they do not agree, by {{value.appointer|a chamber, an institute or a court}}.</p>
+<p>The expert values the whole Company as a going concern and takes the part that belongs to the Shares. There is no reduction for a small stake. The expert takes the order in clause <a data-ref="proceeds"></a> into account.</p>
+<p>The result binds everyone unless it is obviously wrong. The costs are shared half and half<span data-if="value.loser_pays" data-label="does the side that was further away pay the expert">, but the side whose last written offer was further from the result pays all of them</span>.</p>
+<aside class="note">"The price of the last round" is quick but wrong after a year, and it ignores that investors bought a better class of shares. An expert costs money, so parties settle. That is the point.</aside>
+</section>
+
+<section class="clause" id="exit">
+<h2>Selling the Company</h2>
+<p>The parties aim for an Exit, but nobody promises one, and no date is agreed at which it must happen.</p>
+<p data-if="has_investor">If there has been no Exit by {{exit.talk_from|date}}, the Investors may ask the Board to look at the options with an adviser. The Board does so within {{exit.talk_days|number}} days and reports to all Shareholders.</p>
+<p data-if="has_investor">The Investors have no right to make the Company or the Founders buy back their Shares.</p>
+<p>In an Exit each Shareholder helps with what is reasonable: documents, resolutions and signatures. <span data-if="has_investor">An Investor promises the buyer only that it owns its Shares and may sell them.</span></p>
+<aside class="note">If the investor asks for a right to sell the shares back to the company after some years, treat it as a loan with a due date: refuse. Capital rules would often stop the company from paying anyway. The answer to "but how do we get out" is the second paragraph.</aside>
+</section>
+
+<section class="clause" id="ip">
+<h2>Rights to what is created</h2>
+<p>Each Founder has transferred to the Company, in the written form the law requires, all rights in the code, designs, texts, inventions, names, domains and data that he or she made for the business before today. The documents are listed in annex <a data-ref="rights-list"></a>.</p>
+<p>What a Founder creates later for the business belongs to the Company. The Founder signs what is needed for this without extra pay beyond what the law makes mandatory.</p>
+<p>The Company makes sure that every employee and contractor who creates something for it has signed the same before starting.</p>
+<p>Each Founder confirms that no former employer, university or client has a claim to this work, except (if none, it says none): {{ip.exceptions|the exceptions, or: none}}.</p>
+<aside class="note">This clause promises, it does not transfer. In several countries a transfer of copyright needs its own signed document, and in Germany copyright itself cannot be transferred, only rights to use it. Use the skill ip-and-open-source for the assignments, and bring them to the signing. Universities and employers often own more than founders think. Say so now: a disclosed problem is a task, a hidden one is a breach.</aside>
+</section>
+
+<section class="clause" id="compete">
+<h2>Competition</h2>
+<p>While a Founder works for the Company or holds more than {{compete.min_pct|number}} percent of the Shares, he or she does not run, work for or hold more than {{compete.passive_pct|number}} percent of a competitor. A competitor is a business that offers {{compete.scope|the narrow description of the product and customers}} in {{compete.territory|countries where the company really sells}}.</p>
+<p data-if="compete.after" data-label="does a ban continue after the founder leaves">The same applies for {{compete.after_months|number}} months after the Founder stops working for the Company. {{compete.pay|What the Company pays for this time, or: The Company pays nothing for this time}}. In this time the Founder also does not approach the Company's employees and customers to win them for someone else.</p>
+<p data-if="has_investor">The Investors may invest in other companies, competitors included. They do not pass on or use information from the Company for this.</p>
+<aside class="note">A ban that is wider than needed can fall completely. Keep it to the real product, the real countries and a short time. For employees and in some countries for directors a ban after leaving needs pay (for example half of the last pay under HGB § 74(2) for commercial employees in Germany). Whether a founder counts as one is a question for the lawyer. In the UK the courts test whether the restraint is reasonable. A ban among shareholders also has to respect competition law. An investor will not accept a ban for itself, so ask for the rule about information and for no board seat at a competitor.</aside>
+</section>
+
+<section class="clause" id="secrecy">
+<h2>Confidentiality</h2>
+<p>The parties keep this agreement and everything not public about the Company to themselves. This applies while they hold Shares and for {{secrecy.years|number}} years after that. Trade secrets stay protected for as long as they are secret.</p>
+<p>They may tell advisers, banks, serious buyers and new investors who are bound to secrecy, and what the law or an authority requires. <span data-if="has_investor">An Investor may report the usual key numbers to its own investors, who are bound to secrecy.</span></p>
+<p>The parties agree on the text of a public announcement before it goes out.</p>
+</section>
+
+<section class="clause" id="warranties" data-if="has_investor & warranties.given">
+<h2>What the investor may rely on</h2>
+<p data-if="warranties.given" data-label="do the company or the founders give warranties in this agreement">On the day of the investment {{warranties.by|the Company, or: the Company and the Founders}} confirm to the Investors:</p>
+<ol>
+<li>the table in clause <a data-ref="capital"></a> is right and complete;</li>
+<li>the accounts of {{warranties.accounts_date|date}} give a true picture under the rules that apply to them;</li>
+<li>the Company owns, or may use, everything it needs for its product;</li>
+<li>it has filed its tax returns and paid what was due;</li>
+<li>there is no dispute and no authority's inquiry, and none has been threatened in writing;</li>
+<li>it knows of no serious breach of its contracts or of the law, data protection included.</li>
+</ol>
+<p>What is written in annex <a data-ref="disclosures"></a> is not a breach. Plans and forecasts are not promised.</p>
+<p>A claim must be made within {{warranties.months|number}} months after the investment, with the facts. The Company is liable for up to {{warranties.company_cap|amount and currency}} in total<span data-if="warranties.founders_liable" data-label="are the founders personally liable">, and each Founder for his or her own knowledge only and for up to {{warranties.founder_cap|amount and currency}}</span>. These limits do not apply to fraud.</p>
+<aside class="note">Optional and short on purpose: a small round does not need twenty pages of warranties. Money paid by the company to its own investor comes out of the investor's own pocket, so funds ask the founders to sign too. Fallback: only for what the founder knew, a cap related to a year's pay and not to the investment, and a short time. Ask whether the law lets the company pay its shareholder damages at all, capital rules can forbid it. The disclosure list is your protection: write down everything awkward.</aside>
+</section>
+
+<section class="clause" id="deadlock">
+<h2>If nobody can decide</h2>
+<p>A deadlock exists when a matter that needs a decision was voted on twice, at least {{deadlock.gap_days|number}} days apart, without the necessary majority. Until it is solved the Company goes on under the last approved budget.</p>
+<p>Each side then writes one page with its position. The people who decide on each side meet within {{deadlock.meet_days|number}} days. If they do not agree, {{deadlock.mediator|a named person or a mediation centre}} mediates for up to {{deadlock.mediation_days|number}} days.</p>
+<p data-if="deadlock.end=status_quo" data-label="what happens if mediation fails: status_quo, expert or buyout">If that fails, the proposal is rejected and everything stays as it was.</p>
+<p data-if="deadlock.end=expert">If that fails and the matter is a business question, {{deadlock.expert|a named person}} decides. The decision binds the parties. It cannot concern the Articles, Shares, or this agreement.</p>
+<p data-if="deadlock.end=buyout">If that fails and the Company cannot work without a decision, each Founder may within {{deadlock.buyout_days|number}} days offer to buy all the Shares of the other Founder at a price for each Share. The other then chooses within the same time: to sell at this price or to buy at this price.<span data-if="has_investor"> The Shares of the Investors are not affected, and the Investors may ask that the Shares are first offered under clause <a data-ref="rofr"></a>.</span></p>
+<aside class="note">With two founders at 50:50 this is the clause you will need. Buying each other out at a price the other names sounds fair, but it favours the one with money: choose it only if both could pay. Such an offer is a duty to transfer shares, with the form that requires.</aside>
+</section>
+
+<section class="clause" id="articles">
+<h2>This agreement and the Articles</h2>
+<p>Within {{articles.days|number}} days after signing, the Shareholders change the Articles so that they contain the rules listed in annex <a data-ref="articles-list"></a>, in the form the law requires.</p>
+<p>If the Articles and this agreement differ, this agreement applies between the parties, as far as the law allows. They vote so that the Articles are brought into line. Towards everybody else the Articles apply.</p>
+<p>Each Shareholder uses its votes as this agreement requires, also in class votes, and makes sure that a person it named does what this agreement requires, within that person's legal duties.</p>
+<p data-if="founders_agreement.status=replaced" data-label="what happens to the founders' agreement: replaced, kept or none">This agreement replaces the founders' agreement of {{founders_agreement.date|date}}. The transfers of rights to the Company and the duties of secrecy in it stay in force.</p>
+<p data-if="founders_agreement.status=kept">The founders' agreement of {{founders_agreement.date|date}} stays in force between the Founders. If it differs from this agreement, this agreement applies.</p>
+<p data-if="has_investor">This agreement also replaces the term sheet and every earlier letter about the investment.</p>
+<aside class="note">Public or private: articles are open to everyone in the register, this agreement usually is not. So put into the articles what must work against outsiders and against people who did not sign, and leave numbers and preferences between the parties here where the law lets you. When an investor joins, decide consciously what happens to the founders' agreement. Two leaver clauses with different prices are worse than either of them.</aside>
+</section>
+
+<section class="clause" id="breach">
+<h2>If someone breaks this agreement</h2>
+<p>A party that breaks this agreement puts it right within {{breach.cure_days|number}} days after a written warning, if it can be put right, and pays for the damage it caused.</p>
+<p data-if="breach.penalty" data-label="is there a contractual penalty">For a breach of clause <a data-ref="transfer"></a>, <a data-ref="tag"></a>, <a data-ref="drag"></a> or <a data-ref="compete"></a> the party also pays {{breach.penalty_amount|amount and currency}} to the parties affected, for each case. Damage above this amount can still be claimed.</p>
+<p>The parties agree that money alone does not repair a broken duty to vote or to transfer Shares. The others may ask a court to order that it is done.</p>
+<aside class="note">The penalty counts most where damage is hard to prove, as with a secret sale. Too high, and courts can reduce or refuse it: in Germany the reduction of excessive penalties is in BGB § 343, in the UK a penalty out of proportion to any legitimate interest is not enforced. A penalty that indirectly forces someone to transfer German shares can itself need a notary. Treat the amount as negotiable, never copy one.</aside>
+</section>
+
+<section class="clause" id="term">
+<h2>Start, end and changes</h2>
+<p>This agreement takes effect when all parties have signed it. It applies for {{term.years|number}} years and is then extended by {{term.extension_years|number}} years at a time, unless a party objects {{term.notice_months|number}} months before the end. Nobody can end it earlier without a serious reason.</p>
+<p>It ends for a Shareholder who no longer holds Shares. It ends for all with a listing on a stock exchange or when one person holds all Shares. Secrecy, rights to what is created and the ban on competition after leaving continue for their time.</p>
+<p>Changes need the written signature of Shareholders with at least {{term.change_pct|number}} percent of the Shares<span data-if="has_investor"> and the Investor Consent</span>. A change that puts one Shareholder in a worse position than others of the same kind, or adds a duty for that Shareholder, also needs that Shareholder's consent.</p>
+<aside class="note">Do not write "for an indefinite time": in many civil-law countries a contract without an end can be ended by notice, and your investor's protection with it. Ask the lawyer for the longest period that is safe. A stricter form for the agreement usually applies to its changes too.</aside>
+</section>
+
+<section class="clause" id="general">
+<h2>Other rules</h2>
+<p>Notices go by e-mail to the addresses in the list of parties and count from the next day on which banks are open. Notices about buying Shares, a breach or the end of this agreement also go by registered post or courier.</p>
+<p>No party transfers its rights here without its Shares.</p>
+<p>If a clause is invalid, the rest stays in force. The parties replace it with a valid rule that comes closest to its aim.</p>
+<p>Each party pays its own advisers<span data-if="has_investor">, except that the Company pays what the term sheet or the Investment Agreement says about the Investors' costs</span>.</p>
+<p data-if="translation" data-label="is the agreement signed in two languages">This agreement is signed in English and {{translation_language|language}}. The {{translation_prevails|language}} text prevails.</p>
+<p>The parties sign in this form: {{signing.form|the form your lawyer named, for example: notarial deed for the clauses on transfers, ordinary writing for the rest}}.</p>
+</section>
+
+<section class="clause" id="law">
+<h2>Law and disputes</h2>
+<p>The law of {{law.name|country of the company}} applies.</p>
+<p>In a dispute the parties first talk for {{law.talks_days|number}} days. Urgent court orders stay possible at any time.</p>
+<p data-if="law.forum=court" data-label="who decides disputes: court or arbitration">After that the courts of {{law.place|city}} decide.</p>
+<p data-if="law.forum=arbitration">After that {{law.institution|arbitration institution}} decides under its rules, with {{law.arbitrators|number}} arbitrator(s), in {{law.place|city}} and in {{law.language|language}}.</p>
+<aside class="note">Choose the law of the company's country, even if the investor sits elsewhere: the form of transfers and the powers of the meeting follow it anyway. Arbitration is private and can be quicker for foreign investors, but expensive for a founder. Some disputes about resolutions cannot go to arbitration without special wording in the articles. A clause for a founder who counts as a consumer has its own rules in some countries.</aside>
+</section>
+
+<h2>Signatures</h2>
+<table class="signatures">
+<tr data-each="founders"><td><strong>{{.name|full name}}</strong><br>Founder</td><td><span class="blank"></span><br>Date: <span class="blank"></span></td></tr>
+</table>
+<table class="signatures" data-if="has_investor">
+<tr data-each="investors"><td><strong>{{.name|full name}}</strong><br>{{.signatory|name and function, or: in person}}</td><td><span class="blank"></span><br>Date: <span class="blank"></span></td></tr>
+</table>
+<table class="signatures" data-if="has_others">
+<tr data-each="others"><td><strong>{{.name|full name}}</strong><br>Shareholder</td><td><span class="blank"></span><br>Date: <span class="blank"></span></td></tr>
+</table>
+<table class="signatures">
+<tr><td><strong>{{company.name|full name from the register}}</strong><br>{{company.signatory|name and function, or the person authorised for this agreement}}</td><td><span class="blank"></span><br>Date: <span class="blank"></span></td></tr>
+</table>
+
+<section class="annex" id="reserved-list">
+<h2>Reserved matters</h2>
+<h3>Part A: capital and existence</h3>
+<ol>
+<li>changing the Articles;</li>
+<li>issuing Shares, options or convertible instruments, and changing the rights of a class. Grants inside the Pool are excepted;</li>
+<li>buying back or cancelling Shares, except under the rules on vesting;</li>
+<li>paying dividends;</li>
+<li>a merger, a division, a change of legal form or of the country of the Company;</li>
+<li>selling or exclusively licensing the business, the core code or the brand;</li>
+<li>closing or winding up the Company, unless the law requires it.</li>
+</ol>
+<h3>Part B: large decisions in daily business</h3>
+<ol>
+<li>the annual budget, if it plans a loss above {{reserved.budget_loss|amount and currency}};</li>
+<li>spending outside the budget above {{reserved.spend_limit|amount and currency}} in one case;</li>
+<li>loans, guarantees and security above {{reserved.debt_limit|amount and currency}} in total;</li>
+<li>contracts with a Shareholder, a director or a person close to them, except on usual terms up to {{reserved.related_limit|amount and currency}} a year;</li>
+<li>pay of a Founder or director above {{reserved.pay_limit|amount and currency}} a year;</li>
+<li>buying a company or a stake in one, or founding a subsidiary;</li>
+<li>starting or settling a lawsuit worth more than {{reserved.claim_limit|amount and currency}};</li>
+<li>a business outside the current plan that needs more than {{reserved.pivot_pct|number}} percent of the budget.</li>
+</ol>
+<aside class="note">Part A is what almost every investor asks for. Part B is where you negotiate the numbers. Set them so that a normal month never reaches them.</aside>
+</section>
+
+<section class="annex" id="articles-list">
+<h2>What goes into the Articles</h2>
+<table>
+<thead><tr><th>Rule</th><th>Wording agreed with the notary or lawyer</th></tr></thead>
+<tbody><tr data-each="articles_rules"><td>{{.rule|for example: consent of the company for every transfer of shares}}</td><td>{{.where|number of the clause in the draft articles, or: to be drafted}}</td></tr></tbody>
+</table>
+<aside class="note">Start from the table for the company's country in references/articles-and-form.md. Usual candidates: classes and their rights, order in a winding-up, limits on transfers, who appoints directors, majorities, vesting and compulsory transfer where the country works through articles.</aside>
+</section>
+
+<section class="annex" id="adherence">
+<h2>Deed of adherence</h2>
+<p>The text is in the separate document "Deed of adherence" of {{adherence_version|version or date}}. A newcomer signs it in the form that this agreement needs.</p>
+</section>
+
+<section class="annex" id="rights-list">
+<h2>Transfers of rights to the Company</h2>
+<table>
+<thead><tr><th>Work or asset</th><th>From</th><th>Document and date</th></tr></thead>
+<tbody><tr data-each="ip.assignments"><td>{{.item|code, design, name, domain}}</td><td>{{.from|name}}</td><td>{{.document|name and date of the signed document}}</td></tr></tbody>
+</table>
+</section>
+
+<section class="annex" id="disclosures" data-if="has_investor & warranties.given">
+<h2>What the investor has been told</h2>
+<ol>
+<li data-each="disclosures">{{.value|a known problem in one or two sentences}}</li>
+</ol>
+</section>
+</body>
+</html>

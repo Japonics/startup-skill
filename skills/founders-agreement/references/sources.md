@@ -48,6 +48,57 @@ How to read this page: a source under "Opened for this skill" was opened by the 
 - [Poland: Kodeks pracy, consolidated text](https://api.sejm.gov.pl/eli/acts/DU/1974/141/text/U/D19740141Lj.pdf) — Arts. 101[2] and 101[3]: paid non-compete after employment (opened 2026-12-25)
 - [Poland: Copyright and related rights act, consolidated text](https://api.sejm.gov.pl/eli/acts/DU/1994/83/text/U/D19940083Lj.pdf) — Art. 41 fields of use and the ban on transferring all future works, Art. 53 written form (opened 2026-12-25)
 
+### Exit clause: Poland
+- [Family and Guardianship Code, consolidated text](https://api.sejm.gov.pl/eli/acts/DU/1964/59/text/U/D19640059Lj.pdf) — Art. 31, 33, 36, 37: joint property of spouses and acts that need the other spouse's consent (opened 2026-12-27)
+- [Code of Civil Procedure, consolidated text](https://api.sejm.gov.pl/eli/acts/DU/1964/296/text/U/D19640296Lj.pdf) — Art. 1157 and 1163: arbitration clauses, also in the articles of a company (opened 2026-12-27)
+- [Bankruptcy Law, consolidated text](https://api.sejm.gov.pl/eli/acts/DU/2003/535/text/U/D20030535Lj.pdf) — Art. 83: contract clauses that change or end a legal relationship because of a bankruptcy filing are void (opened 2026-12-27)
+- [Supreme Court, 11 March 2016, I CSK 161/15](https://www.saos.org.pl/judgments/244814) — option in the articles treated like a preliminary agreement; the one-year period for a conditional promise (opened 2026-12-27)
+- [Gdańsk Court of Appeal, 29 January 2019, V AGa 165/18](https://orzeczenia.gdansk.sa.gov.pl/content/$N/151000000002503_V_AGa_000165_2018_Uz_2019-01-29_001) — pre-emption at nominal value accepted in the special circumstances of an employee-owned company (opened 2026-12-27)
+
+### Exit clause: Germany
+- [Federal Court of Justice, 10 February 2026, II ZR 71/24](https://www.rws-verlag.de/fileadmin/Volltexte-4/II_ZR__71-24.pdf) — free removal of a shareholder and equal contractual rights in principle void under BGB § 138(1); justification; clause and price tested separately (opened 2026-12-27)
+- [CMS Germany: call option over a manager's stake, April 2026](https://cms.law/de/deu/publication/update-gesellschaftsrecht-april-2026/bgh-billigt-call-option-bei-managerbeteiligung) — commentary on II ZR 71/24 (opened 2026-12-27)
+- [PwC Germany: note on II ZR 71/24](https://blogs.pwc.de/de/steuern-und-recht/article/253635/neue-entscheidung-des-bundesgerichtshofs-zu-leaver-call-optionen-bei-management-beteiligungsprogrammen-manager-modell-ii/) — commentary; book-value clauses and gross disproportion (opened 2026-12-27)
+- [Federal Court of Justice, 23 April 2024, II ZR 99/22](https://www.rws-verlag.de/fileadmin/Volltexte-4/ii_zr__99-22.pdf) — headnote read: managing director's ban after office and loss of compensation (opened 2026-12-27)
+- [GmbHG, German text](https://www.gesetze-im-internet.de/gmbhg/BJNR004770892.html) — §§ 15, 30, 33, 34 (opened 2026-12-27)
+- [BGB § 1365](https://www.gesetze-im-internet.de/bgb/__1365.html) — a spouse's consent when disposing of the whole property (opened 2026-12-27)
+
+### Exit clause: France (decisions known from commentary; Légifrance and the Court's site refused automated reading)
+- [Cabinet Talleux: exclusion of a shareholder, pact and articles](https://www.cabinet-avocat-talleux.fr/publications/exclusion-associe-pacte-associes-clause-statuts/) — reports Court of Cassation, 16 December 2026, no 25-18.171 (opened 2026-12-27)
+- [Fiduciaire Yadan: exclusion clause in a pact](https://www.fiduciaire-yadan.fr/exclure-un-associe-clause-exclusion-pacte-cassation-2026/) — the same decision; combining an exclusion clause and a promise to sell; Commercial Code L.227-18 (opened 2026-12-27)
+- [KPMG Avocats: news on the SAS, June 2026](https://assets.kpmg.com/content/dam/kpmg/av/pdf/2026/06/fr-avocats-actualite-de-la-sas-v2.pdf) — reports a decision of 11 March 2026 on pacts without a term (opened 2026-12-27)
+- [CMS Francis Lefebvre: drafting exclusion clauses in the SAS](https://cms.law/fr/fra/a-la-une/du-soin-qu-il-faut-apporter-a-la-redaction-des-clauses-d-exclusion-dans-la-sas) — the excluded shareholder keeps the vote (opened 2026-12-27)
+- [Pénillet Avocat: the bad leaver clause](https://penilletavocat.com/clause-bad-leaver) — discount as a penalty (civil code 1231-5), price set by a third party (1592), ban on fines against employees (opened 2026-12-27)
+- [Court of Cassation, 15 March 2011, 10-13.824](https://www.dictionnaire-juridique.com/jurisprudence/2011-03-15-Cass-com-15-mars-2011-10-13824.php) — full text: a ban in a pact on a shareholder who is an employee needs payment (opened 2026-12-27)
+
+### Exit clause: Netherlands
+- [Dutch Civil Code Art. 2:192](https://wetboekplus.nl/burgerlijk-wetboek-boek-2-artikel-192-verplichtingen-aandeelhouders/) — duty to offer and transfer, price, suspension of rights, irrevocable power of the company (opened 2026-12-27)
+- [Dutch Civil Code Art. 2:195](https://wetboekplus.nl/burgerlijk-wetboek-boek-2-artikel-195-blokkeringsregelingen/) — offer to the other shareholders by default (opened 2026-12-27)
+- [Dutch Civil Code Art. 2:207](https://wetboekplus.nl/burgerlijk-wetboek-boek-2-artikel-207-verkrijging-van-eigen-aandelen/) — own shares (opened 2026-12-27)
+- [Dutch Civil Code Art. 3:74](https://wetboekplus.nl/burgerlijk-wetboek-boek-3-artikel-74-onherroepelijke-volmacht/) — irrevocable power of attorney (opened 2026-12-27)
+- [Dutch Civil Code Art. 7:653](https://wetboekplus.nl/burgerlijk-wetboek-boek-7-artikel-653-concurrentiebeding/) — non-compete of an employee (opened 2026-12-27)
+- [Amsterdam District Court, 18 October 2023, ECLI:NL:RBAMS:2023:6577](https://data.rechtspraak.nl/uitspraken/content?id=ECLI:NL:RBAMS:2023:6577) — reliance on an early-leaver price refused (opened 2026-12-27)
+- [Amsterdam District Court, 29 October 2025, ECLI:NL:RBAMS:2025:8066](https://data.rechtspraak.nl/uitspraken/content?id=ECLI:NL:RBAMS:2025:8066) — category fixed on the day of the offer event (opened 2026-12-27)
+- [Arnhem-Leeuwarden Court of Appeal, 26 November 2024, ECLI:NL:GHARL:2024:7327](https://data.rechtspraak.nl/uitspraken/content?id=ECLI:NL:GHARL:2024:7327) — call option exercised at no value (opened 2026-12-27)
+- [De Clercq: good leaver receives only nominal value](https://declercq.com/en/blogs/afspraak-is-afspraak-good-leaver-ontvangt-slechts-de-nominale-waarde-voor-zijn-aandelen) — commentary on a price clause applied as worded (opened 2026-12-27)
+
+### Exit clause: Estonia
+- [Explanatory memorandum to the amendment of the Commercial Code](https://www.justdigi.ee/sites/default/files/documents/2021-10/%C3%84riseadustiku%20muutmise%20seaduse%20eeln%C3%B5u%20seletuskiri.pdf) — form required for the disposal only, no longer for the obligation (opened 2026-12-27)
+- [Law of Obligations Act, older English version](https://www.riigiteataja.ee/public-api/api/v1/en/akt/506112013011/blob-html) — § 33(2) preliminary contract, § 162 reduction of a penalty; confirm in the current text (opened 2026-12-27)
+- [Employment Contracts Act, English version in force to end 2022](https://www.riigiteataja.ee/public-api/api/v1/en/akt/522122022001/blob-html) — § 24 ban on competition after employment; confirm in the current text (opened 2026-12-27)
+
+### Exit clause: United Kingdom
+- [Companies Act 2006, s. 658](https://www.legislation.gov.uk/ukpga/2006/46/section/658) — rule against a company acquiring its own shares (opened 2026-12-27)
+- [Companies Act 2006, s. 690](https://www.legislation.gov.uk/ukpga/2006/46/section/690) — power to buy own shares (opened 2026-12-27)
+- [Companies Act 2006, s. 692](https://www.legislation.gov.uk/ukpga/2006/46/section/692) — financing of the purchase (opened 2026-12-27)
+- [Companies Act 2006, s. 709](https://www.legislation.gov.uk/ukpga/2006/46/section/709) — purchase out of capital (opened 2026-12-27)
+- [Powers of Attorney Act 1971, s. 4](https://www.legislation.gov.uk/ukpga/1971/27/section/4) — irrevocable power given as security (opened 2026-12-27)
+- [Supreme Court: Makdessi and ParkingEye [2015] UKSC 67](https://www.supremecourt.uk/cases/uksc-2013-0280) — test for penalties (opened 2026-12-27)
+- [Employment Appeal Tribunal: Nosworthy v Instinctif, UKEAT/0100/18](https://assets.publishing.service.gov.uk/media/5c77cc57e5274a0ec174cded/Miss_E_Nosworthy_v_Instinctif_Partners_Ltd_UKEAT_0100_18_RN.pdf) — bad-leaver terms upheld (opened 2026-12-27)
+- [Pinsent Masons: Scottish court on a bad leaver clause](https://www.pinsentmasons.com/out-law/news/scottish-court-bad-leaver-clause-not-unenforceable-penalty) — Gray v Braid Group, commentary (opened 2026-12-27)
+- [GOV.UK: working paper on reform of non-compete clauses](https://www.gov.uk/government/publications/reform-of-non-compete-clauses-in-employment-contracts-working-paper/working-paper-on-options-for-reform-of-non-compete-clauses-in-employment-contracts) — present law on restraint of trade (opened 2026-12-27)
+- [Lewis Silkin: government plans on non-competes, 9 October 2026](https://www.lewissilkin.com/insights/2026/10/09/government-announces-plans-to-limit-non-competes-in-new-legislation) — reform announced (opened 2026-12-27)
+
 ## From the Startup Cookbook
 
 ### [A founders' agreement without surprises](https://japonics.io/startups/cookbook/founders-agreement)

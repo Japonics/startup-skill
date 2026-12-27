@@ -1,0 +1,66 @@
+{
+  "_status": {
+    "reviewed_by": null,
+    "reviewed_on": null
+  },
+  "_note": "Invented company, people and numbers. Shows a complete data file, not a recommendation.",
+  "from": "1 March 2027",
+  "approved_by": "the board, 15 February 2027",
+  "register_rule": "two board members together",
+  "rows": [
+    {
+      "what": "supplier contract, budgeted",
+      "limit": "EUR 2,000",
+      "decides": "team lead",
+      "signs": "one board member, if the register allows it",
+      "note": "offer in the file"
+    },
+    {
+      "what": "supplier contract, other",
+      "limit": "EUR 20,000",
+      "decides": "the board",
+      "signs": "two board members",
+      "note": "minutes"
+    },
+    {
+      "what": "contract with a founder or board member",
+      "limit": "any",
+      "decides": "shareholders",
+      "signs": "person named in the resolution",
+      "note": "resolution first"
+    },
+    {
+      "what": "loan, guarantee, lease over one year",
+      "limit": "any",
+      "decides": "the board, above EUR 20,000 the shareholders",
+      "signs": "two board members",
+      "note": "accountant asked"
+    },
+    {
+      "what": "transfer or exclusive licence of code",
+      "limit": "any",
+      "decides": "shareholders",
+      "signs": "two board members",
+      "note": "lawyer asked"
+    },
+    {
+      "what": "hire and dismissal",
+      "limit": "within the budget",
+      "decides": "the board",
+      "signs": "two board members",
+      "note": "papers from employment-documents"
+    }
+  ],
+  "pay_single": "EUR 2,000",
+  "pay_people": "Ada Example, Bo Example",
+  "cards": true,
+  "card_rules": "Ada Example and Bo Example, EUR 1,000 a month each, receipt within three days",
+  "reserved": true,
+  "reserved_text": "Articles, clause 6: changing the articles, new shares, sale of the business, loans above EUR 20,000",
+  "substitute": "Bo Example",
+  "revoker": "Ada Example",
+  "board_name": "Ada Example and Bo Example",
+  "company": {
+    "name": "Quaymark OÜ"
+  }
+}

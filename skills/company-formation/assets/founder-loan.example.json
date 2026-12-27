@@ -1,0 +1,58 @@
+{
+  "_status": {
+    "reviewed_by": null,
+    "reviewed_on": null
+  },
+  "_note": "Invented company, people and numbers. Shows a complete data file, not a recommendation.",
+  "date": "28 January 2027",
+  "company": {
+    "name": "Quaymark OÜ",
+    "register": "Estonian commercial register 00000000",
+    "address": "Example Street 4, Tallinn",
+    "signatory": "Cleo Example, appointed by the shareholders on 25 January 2027"
+  },
+  "lender": {
+    "name": "Ada Example",
+    "address": "Example Street 4, Tallinn",
+    "role": "shareholder and board member",
+    "signatory": "Ada Example"
+  },
+  "amount": "EUR 8,000",
+  "purpose": "set-up costs and hosting until the first customer pays",
+  "payout": "once",
+  "past_expenses": true,
+  "interest": "none",
+  "repayment": "notice",
+  "on_round": true,
+  "round_effect": "subordinate",
+  "instalments": 12,
+  "late_days": 14,
+  "round_days": 30,
+  "payout_days": 7,
+  "account": "EE00 0000 0000 0000 0000",
+  "minimum_part": "EUR 1,000",
+  "available_until": "31 December 2027",
+  "past_amount": "EUR 396",
+  "rate": "4 percent",
+  "interest_when": "together with repayment",
+  "repay_by": "31 January 2028",
+  "first_instalment": "1 July 2027",
+  "notice_period": "six months'",
+  "round_minimum": "EUR 100,000",
+  "governing_law": "Estonian",
+  "consent_date": "25 January 2027",
+  "expenses": [
+    {
+      "date": "1 December 2026",
+      "what": "office rent, first month",
+      "to": "Landlord Example OÜ",
+      "amount": "EUR 300"
+    },
+    {
+      "date": "4 December 2026",
+      "what": "domain and hosting",
+      "to": "Host Example",
+      "amount": "EUR 96"
+    }
+  ]
+}

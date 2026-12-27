@@ -1,0 +1,177 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="review" content="both">
+<title>Virtual option plan</title>
+</head>
+<body>
+<h1>{{plan_name|name of the plan, for example Virtual Option Plan 2027}}</h1>
+<p class="meta">Rules of the virtual option plan of {{company.name|full company name}}, {{company.register|register and number}}, {{company.address|registered address}}. Version {{plan_version|number or date of this text}}, approved by the shareholders on {{approved_on|date of the shareholders' resolution}}.</p>
+<aside class="note">Virtual options (also phantom shares, VSOP) are a promise of money, not of shares. They need no notary and no new shareholder, so they suit a German GmbH, a Dutch BV and a Polish sp. z o.o. The price: the payout is usually taxed as pay, with contributions, and the company or the sellers must have the cash. Form: ordinary writing. The rules are standard terms, so courts read doubts against the company.</aside>
+
+<section class="clause" id="purpose">
+<h2>What this plan does</h2>
+<p>The plan lets people who build {{company.short|short name of the company}} (the <strong>Company</strong>) share in the money if the Company is sold. They receive no shares. If the Company is never sold, or the sale brings no more than debts, preferences and the Base Price, there is no payment.</p>
+<p>In this plan:</p>
+<ol>
+<li><strong>Virtual Option</strong> is a right to a payment under clause <a data-ref="payment"></a>, calculated as if the Participant held one Ordinary Share;</li>
+<li><strong>Ordinary Share</strong> is one of the {{share_name|class of shares used for the calculation, for example common shares with a nominal value of EUR 1}} of the Company, without a preference;</li>
+<li><strong>Base Price</strong> is the amount in the Grant Letter that is deducted for each Virtual Option;</li>
+<li><strong>Participant</strong> is a person who has accepted a Grant Letter;</li>
+<li><strong>Grant Letter</strong> is the agreement between the Company and one Participant that names the number of Virtual Options and the Base Price;</li>
+<li><strong>Management</strong> is the management body of the Company or, where the law or the articles say so, another body that acts in its place;</li>
+<li><strong>Work</strong> is the employment, board mandate or other service of the Participant for the Company or a company in its group;</li>
+<li><strong>Exit</strong> is the event described in clause <a data-ref="exit"></a>.</li>
+</ol>
+</section>
+
+<section class="clause" id="pool">
+<h2>The pool</h2>
+<p id="pool-size">At most {{pool_units|number of virtual options}} Virtual Options may be outstanding or paid under this plan. On the day of approval that equals {{pool_percent|for example 10%}} of {{fully_diluted|number}} fully diluted shares, counted as all issued shares, all promised shares and this pool.</p>
+<p data-if="returned_units" data-label="lapsed virtual options go back into the pool">Virtual Options that lapse without payment return to the pool.</p>
+<p data-if="!returned_units">Virtual Options that lapse do not return to the pool.</p>
+<p>An increase of the pool needs a new resolution of the shareholders.</p>
+<aside class="note">Virtual options do not appear in the register, so founders forget them. Put them into the cap table and tell every investor: they lower the price of all other shares in a sale. The shareholders should approve the plan even where the law does not ask for it, because they carry its cost.</aside>
+</section>
+
+<section class="clause" id="people">
+<h2>Who may take part</h2>
+<p>Management chooses Participants among the employees and board members of the Company and its group<span data-if="contractors" data-label="contractors may take part">, and among people who work for them regularly under another contract</span>.</p>
+<p>Management decides by the person's role, its importance for the plans of the Company and the length of the commitment, and writes the reason down. It does not discriminate, and it does not treat part-time or fixed-term workers worse without an objective reason.</p>
+<p>Taking part is voluntary. A grant once does not give a right to another grant.</p>
+<aside class="note">Germany: if there is a works council, it has a say in the rules of distribution (BetrVG § 87(1) no. 10), not in whether the company spends the money.</aside>
+</section>
+
+<section class="clause" id="grant">
+<h2>The grant</h2>
+<p>A Virtual Option exists only when Management has approved the grant by a dated resolution and both sides have signed the Grant Letter. A promise in a message, an offer of employment or a conversation is not a grant.</p>
+<p>The Grant Letter states the date, the number of Virtual Options, the share of the fully diluted total on that day, the Base Price, the start of vesting and any departure from this plan. The Participant receives this plan and the plain explanation at least {{reading_days|for example 7}} days before signing.</p>
+<p>If the Grant Letter and this plan differ, the Grant Letter applies only where it says that it departs from the plan. The Participant pays nothing for Virtual Options.</p>
+</section>
+
+<section class="clause" id="base-price">
+<h2>Base Price</h2>
+<p>Management sets the Base Price in the Grant Letter. It normally equals the market value of an Ordinary Share on the day of the grant, and Management records how it found that value. A lower Base Price, down to zero, is possible if the shareholders' resolution allows it.</p>
+<aside class="note">A Base Price of zero gives the person part of the value that existed before they came. That is a decision about money for all shareholders, so it belongs in the resolution.</aside>
+</section>
+
+<section class="clause" id="vesting">
+<h2>Vesting</h2>
+<p>Virtual Options are earned by work over time. They vest over {{vesting_months|for example 48}} months from the start date in the Grant Letter, in equal parts at the end of each {{vesting_step|month or quarter}}, as long as the Work continues.</p>
+<p>Nothing vests in the first {{cliff_months|for example 12}} months. At the end of that time the part for all those months vests at once.</p>
+<p>Fractions are rounded down. The last part contains the rest.</p>
+</section>
+
+<section class="clause" id="absence">
+<h2>Absence</h2>
+<p>Vesting continues during holiday, illness, maternity, paternity, parental and carers' leave and any other absence the law protects.</p>
+<p data-if="pause_unpaid" data-label="vesting pauses during agreed unpaid leave">If the parties agree on unpaid leave that the law does not require, and it lasts longer than {{pause_after_days|for example 60}} days, vesting stops from the next day until the return and the schedule moves by that time.</p>
+</section>
+
+<section class="clause" id="leaving">
+<h2>When the Work ends</h2>
+<p>Virtual Options that have not vested by the last day of the Work lapse on that day.</p>
+<p id="keep-vested" data-if="leaver_rule=keep" data-label="vested virtual options after leaving: kept until the plan ends, or for a period">The Participant keeps vested Virtual Options until they end under clause <a data-ref="end"></a>, whoever ended the Work and for whatever reason.</p>
+<p data-if="leaver_rule=period">The Participant keeps vested Virtual Options for {{leaver_period|a period not shorter than the vesting time, for example 48 months}} after the last day of the Work, whoever ended it and for whatever reason. After that they lapse. It is enough that the agreement on the Exit was signed within that period.</p>
+<p data-if="breach_rule" data-label="vested virtual options are lost for a proven serious breach">Vested Virtual Options lapse if the Company ends the Work because the Participant intentionally committed a crime against the Company, or intentionally and seriously harmed it, and this is admitted or established by a court. Until then the Company may hold back a payment but keeps the amount aside. Resignation, poor results, illness and dismissal for business reasons are never such a case.</p>
+<p>Vested Virtual Options pass to the heirs of a Participant who dies.</p>
+<aside class="note">Read this before you copy an older plan. The German Federal Labour Court (19 March 2025, 10 AZR 67/24) held void: a clause under which vested virtual options are lost when the employee resigns, and a clause under which they lapse twice as fast as they were earned. They are pay for work already done. A void clause falls away completely, so the company ends up with no rule at all. The court accepted that the chance may end some time after leaving, and found it proportionate to keep it at least as long as it took to earn. Whether a serious breach clause survives is open: some lawyers will advise you to delete it. An investor may ask for "bad leaver loses everything". Answer with this judgment.</aside>
+</section>
+
+<section class="clause" id="exit">
+<h2>Exit</h2>
+<p>An <strong>Exit</strong> is:</p>
+<ol>
+<li>the sale of more than {{exit_percent|for example 50%}} of the shares to one buyer or to buyers acting together, in one step or in connected steps;</li>
+<li>the sale of all or nearly all of the business or its main assets, followed by a payment to the shareholders;</li>
+<li>the first admission of the Company's shares to trading on a stock exchange.</li>
+</ol>
+<p>A financing round in which the Company issues new shares, and a reorganisation after which the same people hold the group, are not an Exit.</p>
+<p>If the Company sells its shares on a stock exchange, it may replace the payment with listed shares of equal value that the Participant can sell without delay.</p>
+<p data-if="dividends" data-label="participants also share in dividends">If the Company pays a dividend to all shareholders before an Exit, each Participant receives for each vested Virtual Option the same amount as for one Ordinary Share, without deduction of the Base Price.</p>
+<p data-if="!dividends">Dividends paid before an Exit give no right to a payment. The Company does not pay a special dividend to avoid this plan. If it does, the dividend counts as proceeds of the Exit.</p>
+</section>
+
+<section class="clause" id="payment">
+<h2>The payment</h2>
+<p>At an Exit the Company pays for each vested Virtual Option the amount by which the Proceeds per Ordinary Share are higher than the Base Price.</p>
+<p><strong>Proceeds per Ordinary Share</strong> is the amount that the holder of one Ordinary Share receives in the Exit after the debts and transaction costs that reduce the price for all sellers and after all liquidation preferences, if the vested Virtual Options are counted as Ordinary Shares.</p>
+<p>If only part of the shares is sold, the payment covers the same part of the vested Virtual Options. The rest stays in force.</p>
+<p>If sellers receive part of the price later, in escrow or depending on results, the Participant receives the same part at the same time and under the same conditions. If sellers receive something other than money, its value in the Exit agreement counts and the Company pays in money, or in the same thing if the Participant can sell it without delay.</p>
+<p>The payment is due {{payment_days|for example 30}} days after the sellers receive their money, together with the next payroll if the law so requires. With it the Company sends a calculation that shows the price, the deductions, the preferences, the Proceeds per Ordinary Share and the number of Virtual Options. The Participant may ask an adviser bound by secrecy to check the figures.</p>
+<p>The Company agrees with the sellers and the buyer before the Exit who provides the cash. A failure to agree does not reduce the Participant's right.</p>
+<aside class="note">The example calculation in the annex is part of the contract, because most disputes are about words like "proceeds". In a share sale the money goes to the sellers and the debt sits in the company the buyer has just bought. Settle in the sale contract that the amount is deducted from the price, employer contributions included.</aside>
+</section>
+
+<section class="clause" id="unvested-at-exit">
+<h2>Unvested Virtual Options at an Exit</h2>
+<p data-if="acceleration=none" data-label="unvested virtual options at an exit: none, double trigger or full acceleration">Unvested Virtual Options continue to vest after the Exit on the original dates. The payment for each part is the one calculated at the Exit and is due at the end of the month in which the part vests.</p>
+<p data-if="acceleration=double">Unvested Virtual Options continue to vest after the Exit on the original dates, with the payment calculated at the Exit. If the buyer or the Company ends the Work without a reason that lies in the Participant's conduct within {{double_months|for example 12}} months after the Exit, all of them vest on that day.</p>
+<p data-if="acceleration=full">All unvested Virtual Options vest immediately before the Exit.</p>
+</section>
+
+<section class="clause" id="changes-in-shares">
+<h2>If the shares change</h2>
+<p>If shares are split or combined, issued out of the Company's own funds, or exchanged in a merger, division or change of legal form, Management adjusts the number of Virtual Options and the Base Price so that the Participant is neither better nor worse off, and informs the Participant.</p>
+<p>A new round at market value is not a reason to adjust. It dilutes Participants like the holders of Ordinary Shares.</p>
+</section>
+
+<section class="clause" id="no-shareholder">
+<h2>No shares</h2>
+<p>Virtual Options give no vote, no right to information as a shareholder, no claim to have shares issued and no partnership with the shareholders.</p>
+<p data-if="replacement" data-label="the company may later offer real shares or options in exchange">The Company may offer to replace Virtual Options with real shares or options of at least equal value. The Participant is free to refuse.</p>
+</section>
+
+<section class="clause" id="transfer">
+<h2>No transfer</h2>
+<p>The Participant may not sell, pledge or otherwise pass on Virtual Options. A claim to a payment that is already due may be transferred as far as the law allows.</p>
+</section>
+
+<section class="clause" id="tax">
+<h2>Tax and contributions</h2>
+<p>All amounts are before tax and before the contributions that the law puts on the Participant. The Company withholds them from the payment. The Company bears the employer's own contributions.</p>
+<p>The Company does not promise a tax result. It tells the Participant before signing when tax is expected and how the income is normally classified in the country of the Work.</p>
+<aside class="note">Usually nothing is taxed at the grant and the payout is taxed as pay: Germany, Estonia and the Netherlands treat it so. In Poland the source of the income is disputed and needs an individual ruling. Calculate the employer's contributions into the cost of an Exit. Check whether the pool is a provision in the accounts.</aside>
+</section>
+
+<section class="clause" id="employment">
+<h2>Relation to the contract of work</h2>
+<p>This plan does not give a right to keep the job and does not limit the right of either side to end it under the law. Rights under this plan are not reduced as a penalty for ending it.</p>
+<p>Virtual Options do not replace the minimum wage or other pay the law guarantees. They do not count when other benefits are calculated, unless the law says that they do.</p>
+<p>If the employer is another company of the group, that company is not bound by this plan unless it has agreed.</p>
+</section>
+
+<section class="clause" id="information">
+<h2>Information and personal data</h2>
+<p>Once a year the Company tells each Participant the number of vested and unvested Virtual Options, the total number of fully diluted shares and the amount of investor preferences that rank first. The Participant keeps this confidential, but may show it to advisers and close family.</p>
+<p>The Company keeps a register of all grants. It uses personal data of Participants to run this plan and to meet legal duties, and shares it only with advisers, authorities and, in a sale or a round, with the other side as far as needed. Details are in the privacy notice for staff.</p>
+</section>
+
+<section class="clause" id="end">
+<h2>End and changes</h2>
+<p>Virtual Options end when they have been paid in full, or {{option_life|for example 15 years}} after the grant if there has been no Exit by then. If an agreement on an Exit was signed before that day, they stay in force until it is completed or abandoned.</p>
+<p>At an Exit in which all shares are sold, Virtual Options with a payment of zero end.</p>
+<p>No Virtual Options are granted later than {{grant_period|for example 5 years}} after approval. The Company may change this plan for future grants. A change that makes granted Virtual Options worse needs the consent of each Participant concerned, except a change that the law requires.</p>
+<p>A person does not vote on their own grant. Grants to members of Management are decided by the shareholders or the body that the law names.</p>
+<p>If a rule of this plan is invalid, the law applies in its place and the other rules stay in force.</p>
+</section>
+
+<section class="clause" id="law">
+<h2>Law, disputes and form</h2>
+<p>{{governing_law|for example German}} law applies to this plan. It does not take away the protection of the mandatory law of the country where the Participant usually works. The courts that the law names decide disputes.</p>
+<p>Notices are sent to {{company.email|email of the company for the plan}} and to the private email address the Participant has given. If a translation differs from this text, the {{language|for example English}} text applies, unless the law requires otherwise.</p>
+</section>
+
+<section class="annex" id="example">
+<h2>Example calculation</h2>
+<p>This example shows the method. It is not a forecast.</p>
+<table>
+<thead><tr><th>Step</th><th>Amount</th></tr></thead>
+<tbody>
+<tr data-each="example_rows"><td>{{.step|step of the calculation}}</td><td>{{.amount|figure}}</td></tr>
+</tbody>
+</table>
+</section>
+</body>
+</html>

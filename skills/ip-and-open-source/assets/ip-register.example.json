@@ -1,0 +1,98 @@
+{
+  "_note": "Invented people, companies and numbers. Shows a complete data file, not a recommendation.",
+  "_status": {
+    "reviewed_by": null,
+    "reviewed_on": null
+  },
+  "company": {
+    "name": "Northlamp B.V.",
+    "register": "KVK 00000000"
+  },
+  "date": "20 December 2026",
+  "keeper": "Bo Example",
+  "has_marks": true,
+  "has_designs": false,
+  "has_in": true,
+  "has_out": false,
+  "has_gaps": true,
+  "marks": [
+    {
+      "mark": "NORTHLAMP (word)",
+      "number": "EUIPO, application 000000000",
+      "owner": "Ada Example, transfer to the company signed 20 December 2026",
+      "classes": "9, 42",
+      "status": "opposition period ends 2 February 2027"
+    }
+  ],
+  "unregistered": "not used",
+  "domains": [
+    {
+      "name": "northlamp.example",
+      "holder": "Northlamp B.V.",
+      "renewal": "1 July 2027",
+      "access": "director and lead developer"
+    }
+  ],
+  "works": [
+    {
+      "work": "Rota, web application",
+      "place": "git.northlamp.example/rota",
+      "authors": "Ada Example, one employee",
+      "document": "Transfer of 18 December 2026, qualified signatures; employment contract of 1 September 2026",
+      "state": "covered"
+    },
+    {
+      "work": "Import module",
+      "place": "git.northlamp.example/import",
+      "authors": "contractor Cy Example",
+      "document": "invoice only",
+      "state": "gap"
+    }
+  ],
+  "ownership_table": "ownership-table, 19 December 2026",
+  "oss_inventory": "open-source-inventory, 19 December 2026",
+  "designs": [
+    {
+      "right": "app icon",
+      "number": "none",
+      "owner": "none",
+      "status": "none"
+    }
+  ],
+  "unregistered_designs": "the new app icon, since 1 October 2026",
+  "licences_in": [
+    {
+      "what": "Map data",
+      "from": "Example Maps AG",
+      "contract": "terms of 1 May 2026, one month notice",
+      "change": "yes"
+    }
+  ],
+  "licences_out": [
+    {
+      "what": "none",
+      "to": "none",
+      "exclusive": "no",
+      "contract": "none"
+    }
+  ],
+  "secrets": [
+    {
+      "name": "Forecast model for sick leave",
+      "who": "director, lead developer",
+      "how": "separate repository, access log, duty in contracts"
+    }
+  ],
+  "disputes": "None known",
+  "gaps": [
+    {
+      "gap": "No transfer of rights for the import module",
+      "risk": "high: part of the product sold today",
+      "repair": "transfer of rights, or rewrite",
+      "owner": "Bo Example, 31 January 2027"
+    }
+  ],
+  "confirmed_by": "Bo Example, director",
+  "checked_on": "20 December 2026",
+  "unchecked": "licence terms of two icon sets"
+}

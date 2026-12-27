@@ -1,0 +1,72 @@
+{
+  "_note": "MADE-UP EXAMPLE. Company, people and figures are invented.",
+  "company": {
+    "name": "Tidelog OÜ",
+    "register": "Estonian Commercial Register, no. 00000000 (invented)",
+    "address": "Example 1, 10000 Tallinn, Estonia"
+  },
+  "resolution_date": "28 January 2027",
+  "resolution_number": "2/2027",
+  "present": "Mari Example, Peeter Sample",
+  "register_entry_needed": true,
+  "first_grants": true,
+  "departures": false,
+  "departures_text": "",
+  "plan_name": "Team Option Plan 2027",
+  "plan_version": "1.0 of 15 January 2027",
+  "pool_units": "120,000",
+  "approved_on": "15 January 2027",
+  "register_entry_date": "22 January 2027",
+  "pool_used": "0",
+  "pool_free": "120,000",
+  "pool_now": "18,000",
+  "pool_left": "102,000",
+  "plan_manager": "Mari Example, member of the management board",
+  "share_value": "EUR 1.50",
+  "valuation_date": "20 January 2027",
+  "valuation_method": "report of an independent valuer of 20 January 2027",
+  "strike": "EUR 1.50",
+  "grants": [
+    {
+      "id": "G-001",
+      "person": "Jaan Sample, developer, employment contract",
+      "units": "12,000",
+      "percent": "1.00%",
+      "start": "1 September 2026",
+      "reason": "First developer, runs the product alone"
+    },
+    {
+      "id": "G-002",
+      "person": "Tiina Test, sales, employment contract",
+      "units": "6,000",
+      "percent": "0.50%",
+      "start": "1 February 2027",
+      "reason": "First sales person, opens a new market"
+    }
+  ],
+  "grant_date": "1 February 2027",
+  "accept_by": "15 February 2027",
+  "checks": [
+    {
+      "question": "Three-year rule of the Income Tax Act § 48(5³) and digital signature",
+      "answer": "Met by the plan, confirmed by Example Tax Advisers, 25 January 2027"
+    },
+    {
+      "question": "Exception from the prospectus for each person",
+      "answer": "Both are employees and receive the grant agreement with the offer details, Example Law Firm, 25 January 2027"
+    },
+    {
+      "question": "Minimum pay",
+      "answer": "Not affected, both have full salaries, Example Law Firm, 25 January 2027"
+    }
+  ],
+  "conflicts": "none",
+  "responsible": "Mari Example",
+  "reports": "none required if signed digitally, confirmed by Example Tax Advisers on 25 January 2027",
+  "signatory_a": "Mari Example, member of the management board",
+  "signatory_b": "Peeter Sample, member of the management board",
+  "_status": {
+    "reviewed_by": null,
+    "reviewed_on": null
+  }
+}

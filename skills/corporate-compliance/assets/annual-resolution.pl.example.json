@@ -1,0 +1,90 @@
+{
+  "_status": {
+    "reviewed_by": null,
+    "reviewed_on": null
+  },
+  "_note": "Zmyślona spółka, osoby i liczby. Pokazuje kompletny plik danych, nie jest rekomendacją.",
+  "year": {
+    "from": "1 stycznia 2027 r.",
+    "to": "31 grudnia 2027 r."
+  },
+  "date": "12 czerwca 2028 r.",
+  "place": "Poznań",
+  "mode": "meeting",
+  "calling": "formal",
+  "management_report": false,
+  "audited": false,
+  "use": "carry",
+  "board_test": false,
+  "serious_loss": false,
+  "discharge": true,
+  "next_year": true,
+  "notice_date": "26 maja 2028 r.",
+  "sent_date": "26 maja 2028 r.",
+  "chair": "Anna Przykład",
+  "minute_taker": "Jan Wzorcowy",
+  "holders": [
+    {
+      "name": "Anna Przykład",
+      "shares": "120",
+      "votes": "120"
+    },
+    {
+      "name": "Jan Wzorcowy",
+      "shares": "80",
+      "votes": "80"
+    }
+  ],
+  "accounts": {
+    "total": "164 800,00 zł",
+    "result_kind": "strata",
+    "result": "12 600,00 zł"
+  },
+  "auditor": "nie dotyczy",
+  "audit_date": "nie dotyczy",
+  "dividend": {
+    "amount": "nie dotyczy",
+    "date": "nie dotyczy",
+    "rest": "nie dotyczy"
+  },
+  "cover_from": "zyski lat przyszłych",
+  "loss_facts": "nie dotyczy",
+  "loss_plan": "nie dotyczy",
+  "board": [
+    {
+      "name": "Anna Przykład",
+      "period": "cały rok",
+      "for": "80",
+      "against": "0",
+      "abstained": "0"
+    },
+    {
+      "name": "Jan Wzorcowy",
+      "period": "cały rok",
+      "for": "120",
+      "against": "0",
+      "abstained": "0"
+    }
+  ],
+  "next_text": "Zarząd pełni funkcję w 2028 r. bez wynagrodzenia",
+  "results": [
+    {
+      "resolution": "Zatwierdzenie sprawozdania finansowego",
+      "for": "200",
+      "against": "0",
+      "abstained": "0"
+    },
+    {
+      "resolution": "Przeniesienie straty na następny rok",
+      "for": "200",
+      "against": "0",
+      "abstained": "0"
+    }
+  ],
+  "objections": "Sprzeciwów nie zgłoszono",
+  "file_by": "27 czerwca 2028 r.",
+  "company": {
+    "name": "Łąka Labs sp. z o.o.",
+    "register": "KRS 0000000000"
+  }
+}

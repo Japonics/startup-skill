@@ -1,0 +1,94 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="review" content="both">
+<title>Grant agreement</title>
+</head>
+<body>
+<h1>Grant agreement</h1>
+<p class="meta">Grant {{grant_id|number in the register of grants, for example G-001}} under {{plan_name|name of the plan}}, version {{plan_version|version of the plan}}. Date of the grant: {{grant_date|date, not before the board resolution}}.</p>
+
+<table>
+<thead><tr><th>Party</th><th>Name</th><th>Address and email</th></tr></thead>
+<tbody>
+<tr><td>Company</td><td>{{company.name|full company name}}, {{company.register|register and number}}, represented by {{company.signatory|name and function of the person who may sign}}</td><td>{{company.address|registered address}}<br>{{company.email|email of the company for the plan}}</td></tr>
+<tr><td>Participant</td><td>{{participant.name|first name and surname}}</td><td>{{participant.address|home address}}<br>{{participant.email|private email address, not the work one}}</td></tr>
+</tbody>
+</table>
+<aside class="note">This agreement works for both plans: set instrument to option or virtual. Form: writing, signed by both sides. For real options check references/form-by-country.md first: a promise to transfer an existing GmbH share needs a notarial deed. Estonia: sign digitally or before a notary. If the Participant is on the board, somebody else must sign for the Company (Poland: KSH art. 210 § 1, art. 300[67] and 300[79]). Use the private email address: people lose the work account on the day they leave.</aside>
+
+<section class="clause" id="terms">
+<h2>The grant in figures</h2>
+<table>
+<tbody>
+<tr data-if="instrument=option" data-label="what is granted: option (right to real shares) or virtual (right to a payment)"><td>What is granted</td><td>Options, each a right to acquire one share of the class: {{share_name|class of shares}}</td></tr>
+<tr data-if="instrument=virtual"><td>What is granted</td><td>Virtual Options, each a right to a payment at an Exit. No shares</td></tr>
+<tr><td>Number</td><td>{{units|number}}</td></tr>
+<tr><td>Share of the whole on the day of the grant</td><td>{{percent|for example 1.00%}} of {{fully_diluted|number}} fully diluted shares. New rounds make it smaller</td></tr>
+<tr data-if="instrument=option"><td>Exercise Price</td><td>{{strike|price for one share, with currency}} for one share, {{strike_total|number multiplied by the price}} for all</td></tr>
+<tr data-if="instrument=virtual"><td>Base Price</td><td>{{strike|amount, with currency}}, deducted for each Virtual Option</td></tr>
+<tr><td>Value of one ordinary share used for the price</td><td>{{share_value|amount, with currency}}, from the record of {{valuation_date|date of the valuation record}}</td></tr>
+<tr><td>Vesting starts</td><td>{{vesting_start|date}}</td></tr>
+<tr><td>First part vests</td><td>{{cliff_date|date at the end of the cliff}}: {{cliff_units|number that vests on that day}}</td></tr>
+<tr><td>Everything has vested</td><td>{{vesting_end|date}}, in parts at the end of each {{vesting_step|month or quarter}}</td></tr>
+<tr><td>Ends at the latest</td><td>{{end_date|last day on which the options or virtual options exist}}</td></tr>
+<tr><td>Approved by</td><td>{{approved_by|board or shareholders}}, resolution of {{board_date|date of the resolution on this grant}}</td></tr>
+</tbody>
+</table>
+<aside class="note">Take the dates and numbers from scripts/option_book.py, and never write a percentage without the total beside it. "You get 1%" in a message, with no total and no date, is the most common start of a dispute.</aside>
+</section>
+
+<section class="clause" id="rules">
+<h2>The plan applies</h2>
+<p>The Company makes this grant and the Participant accepts it. The plan named above is part of this agreement. Words with a capital letter have the meaning given there.</p>
+<p>The Participant received the plan and the plain explanation on {{documents_received_on|date}}, had time to read them and could take advice.</p>
+<p data-if="special_terms" data-label="this grant departs from the plan">This grant departs from the plan in the following: {{special_terms_text|name the clause of the plan and the different rule}}.</p>
+</section>
+
+<section class="clause" id="honest">
+<h2>What the Participant should know</h2>
+<p>This grant can turn out to be worth nothing. That happens if the Company is not sold, or if debts, investor preferences and the price in the table are higher than what a sale brings.</p>
+<p>On the day of the grant investors have a right to receive {{preferences_total|total of liquidation preferences, with currency, or "nothing"}} before holders of ordinary shares. New rounds usually add to that amount.</p>
+<p>Nobody at the Company has promised the Participant a value, a date of a sale or a tax result. The examples in the plain explanation are examples.</p>
+<p data-if="pay_reduced" data-label="the person accepted lower pay in return for the grant">The Participant agreed to a lower salary partly because of this grant. The salary is not below the minimum that the law or a collective agreement requires.</p>
+<aside class="note">If somebody gives up salary for options, courts look at a later loss of vested options even more strictly. Say it openly.</aside>
+</section>
+
+<section class="clause" id="offer-information" data-if="instrument=option">
+<h2>Information about the offer of securities</h2>
+<p>The Company offers the number and class of shares in the table to the Participant to reward work and to let the team share in the growth of the Company. The details of the offer are in this agreement and the plan. No prospectus has been approved for it.</p>
+<aside class="note">In the EU an offer to present or former directors and employees needs no prospectus if they get a document about the number and nature of the securities and the reasons for and details of the offer: Regulation (EU) 2017/1129, Art. 1(4)(i). The UK has a similar exception. Contractors are not in it: count them under the exception for fewer than 150 persons in a country, or ask.</aside>
+</section>
+
+<section class="clause" id="tax">
+<h2>Tax</h2>
+<p data-if="scheme=none" data-label="tax scheme for this grant: none, emi, bspce, nl_startup, ee_option or pl_incentive">The Company does not use a special tax scheme for this grant. It expects tax to arise {{tax_moment|when, for example at the payment, as on salary}}.</p>
+<p data-if="scheme=emi">This option is granted under the provisions of Schedule 5 to the Income Tax (Earnings and Pensions) Act 2003. The Participant confirms that the Participant works for the Company or its group at least 25 hours a week or, if less, 75% of the Participant's working time.</p>
+<p data-if="scheme=bspce">The options are <em>bons de souscription de parts de créateur d'entreprise</em> under Article 163 bis G of the French Tax Code. On the day of the grant the Company meets the conditions of that article, and a record of the check is attached to the board resolution.</p>
+<p data-if="scheme=nl_startup">The options are meant to be share option rights under Article 10b of the Dutch Wages Tax Act 1964. The decision of the Minister is dated {{scheme_fact|the one fact the scheme needs. Netherlands: date of the minister's decision. Poland: title of the income, for example employment contract. Otherwise: not applicable}}. Shares acquired by exercise may not be transferred earlier than two years after the date of the grant, except in an earlier sale or flotation of the business, and only with the written approval of the Company in an agreement signed by the Participant, the Company and the buyer.</p>
+<p data-if="scheme=ee_option">The options are meant to meet subsection 5³ of § 48 of the Estonian Income Tax Act. If the Participant acquires the shares earlier than three years after the date of the grant, tax can arise for the Company, and the exceptions of that provision apply only in the cases it names.</p>
+<p data-if="scheme=pl_incentive">The grant is part of an incentive programme under art. 24(11), (11b) and (12b) of the Polish Personal Income Tax Act. The Participant receives income from the Company under this title: {{scheme_fact}}. The Polish version of this agreement is the one to sign.</p>
+<p>The Company told the Participant this in good faith on the day of the grant. The law can change. The Participant tells the Company if the Participant moves the place of work or tax residence to another country before the grant is settled.</p>
+<aside class="note">One person working from another country can turn a tidy scheme into two tax systems. Ask the tax adviser per person, not per plan.</aside>
+</section>
+
+<section class="clause" id="data">
+<h2>Data and confidentiality</h2>
+<p>The Participant keeps the figures in this agreement confidential, but may show them to advisers and close family, and may talk about their own pay as far as the law protects this. The Company uses the Participant's data as described in the plan and in the privacy notice for staff.</p>
+</section>
+
+<section class="clause" id="final">
+<h2>Final rules</h2>
+<p>This agreement and the plan contain everything the parties agreed about this grant. They replace earlier promises about shares, options or a part of a sale price<span data-if="earlier_promise" data-label="there was an earlier written or spoken promise">, including {{earlier_promise_text|what was promised, when and where}}</span>. A change needs the signature of both sides.</p>
+<p>The law and the rules on disputes named in the plan apply to this agreement.</p>
+</section>
+
+<table class="signatures">
+<tr><th>For the Company</th><th>Participant</th></tr>
+<tr><td>{{company.signatory}}</td><td>{{participant.name}}</td></tr>
+<tr><td>Date: <span class="blank"></span></td><td>Date: <span class="blank"></span></td></tr>
+<tr><td>Signature: <span class="blank"></span></td><td>Signature: <span class="blank"></span></td></tr>
+</table>
+</body>
+</html>

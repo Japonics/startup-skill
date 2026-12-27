@@ -1,0 +1,20 @@
+{
+  "_note": "Wymyślone osoby i firmy. Osoba, która zna ceny i warunki wszystkich dużych klientów.",
+  "_status": { "reviewed_by": null, "reviewed_on": null },
+  "date": "22 stycznia 2027 r.",
+  "company": { "name": "Zielony Grafik sp. z o.o.", "register": "KRS 0000000000, NIP 0000000000", "address": "ul. Przykładowa 1, 60-001 Poznań", "signatory": "Anna Przykładowa, prezes zarządu" },
+  "employee": { "name": "Maria Modelowa", "address": "ul. Wzorcowa 5, 60-002 Poznań" },
+  "contract_date": "22 stycznia 2027 r.",
+  "job": { "title": "dyrektor / dyrektorka sprzedaży" },
+  "scope": "tworzenie i sprzedaż oprogramowania do układania grafików pracy w gastronomii",
+  "area": "Polska i Czechy",
+  "during": true,
+  "consent_days": 14,
+  "after": true,
+  "secrets": "indywidualne warunki cenowe dużych klientów, plan cennika na kolejny rok i lista klientów z terminami końca umów",
+  "noncompete_months": 6,
+  "noncompete_percent": 30,
+  "pay_by": 10,
+  "withdrawal": false,
+  "withdrawal_until": "ostatni dzień zatrudnienia"
+}

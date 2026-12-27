@@ -1,0 +1,71 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="review" content="lawyer">
+<title>Register of shareholders</title>
+</head>
+<body>
+<h1>Register of shareholders</h1>
+<p class="meta">{{company.name|company name}}, {{company.register|register and number}} · kept by {{keeper|name and function}} · state as of {{as_of|date}}</p>
+<aside class="note"><strong>Which record counts.</strong> United Kingdom: the company keeps this register (Companies Act 2006 s. 113). Netherlands: the board keeps it (BW 2:194) and a transfer needs a notarial deed. Germany: the list of shareholders filed with the commercial register decides who counts as a shareholder (GmbHG §§ 16 and 40); this file is only a working copy. Estonia: the list is kept in the commercial register (Commercial Code § 182). France: a register of share movements and individual accounts for an SAS: confirm the form with the lawyer. Poland: the board keeps the share book (KSH art. 188), use the Polish version.</aside>
+<section class="clause" id="capital">
+<h2>Capital</h2>
+<p>Share capital {{capital.total|amount and currency}}, {{capital.shares|number}} shares, nominal value {{capital.nominal|amount}} each. Classes of shares: {{capital.classes|one class, or list with rights}}.</p>
+</section>
+
+<section class="clause" id="holders">
+<h2>Current shareholders</h2>
+<table>
+<thead><tr><th>No.</th><th>Shareholder and address</th><th>Shares and their numbers</th><th>Nominal value</th><th>Share of capital</th><th>Since</th><th>Document</th></tr></thead>
+<tbody>
+<tr data-each="holders"><td>{{.no|1}}</td><td>{{.name|name or company, register number}}<br>{{.address|address}}</td><td>{{.shares|number and range}}</td><td>{{.nominal|total nominal value}}</td><td>{{.percent|percent}}</td><td>{{.since|date}}</td><td>{{.document|deed, date}}</td></tr>
+</tbody>
+</table>
+</section>
+
+<aside class="note">The last column is what an investor reads. A line without a document behind it is a dispute waiting for a date. The percentages must add up to 100.</aside>
+<section class="clause" id="encumbrances" data-if="encumbered" data-label="a pledge or another right on shares">
+<h2>Pledges, usufruct, votes held by others</h2>
+<table>
+<thead><tr><th>Shares</th><th>Right</th><th>In favour of</th><th>Who votes</th><th>Entered</th></tr></thead>
+<tbody>
+<tr data-each="rights"><td>{{.shares|numbers}}</td><td>{{.right|pledge, usufruct}}</td><td>{{.holder|name}}</td><td>{{.votes|name}}</td><td>{{.date|date}}</td></tr>
+</tbody>
+</table>
+</section>
+
+<section class="clause" id="changes">
+<h2>Changes</h2>
+<table>
+<thead><tr><th>Date of entry</th><th>What changed</th><th>From</th><th>To</th><th>Shares</th><th>Document and form</th></tr></thead>
+<tbody>
+<tr data-each="changes"><td>{{.date|date}}</td><td>{{.what|formation, sale, new shares, redemption}}</td><td>{{.from|name}}</td><td>{{.to|name}}</td><td>{{.shares|number}}</td><td>{{.document|title, date, form}}</td></tr>
+</tbody>
+</table>
+</section>
+
+<aside class="note">Add a line, never delete one. For every sale check three things first: the form (notarial deed in Germany for a GmbH and in the Netherlands for a BV), the consent or first right to buy in the articles, and what the register or the tax office must be told. Selling shares before the company is registered is void in some countries, among them Poland (KSH art. 16).</aside>
+<section class="clause" id="options" data-if="promises" data-label="options, convertible loans and vesting">
+<h2>Promises that are not shares yet</h2>
+<table>
+<thead><tr><th>Who</th><th>What</th><th>How many or how calculated</th><th>Document</th></tr></thead>
+<tbody>
+<tr data-each="promised"><td>{{.who|name}}</td><td>{{.what|option, convertible loan, unvested shares}}</td><td>{{.amount|number or formula}}</td><td>{{.document|title, date}}</td></tr>
+</tbody>
+</table>
+</section>
+
+<aside class="note">The legal register does not show these, but the cap table must. Keep both in step.</aside>
+<section class="clause" id="confirm">
+<h2>Confirmation</h2>
+<p>This register is complete and correct as of {{as_of}}.</p>
+</section>
+
+<table class="signatures">
+<tbody>
+<tr data-each="signatories"><td>{{.name|board member}}</td><td><span class="blank"></span></td></tr>
+</tbody>
+</table>
+</body>
+</html>

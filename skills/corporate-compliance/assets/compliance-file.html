@@ -1,0 +1,93 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="review" content="both">
+<title>Compliance file of the company</title>
+</head>
+<body>
+<h1>Compliance file of the company</h1>
+<p class="meta">{{company.name|company name}}, {{company.register|register and number}} · {{company.country|country}} · state as of {{as_of|date}} · next review {{next_review|date, at the latest in a year}}</p>
+<p class="plain">One place for what the company must do, who does it and how it can be proved. The list was sorted from these facts: {{facts.employees|number}} people, turnover {{facts.turnover|amount or range}}, size {{facts.size|small, medium}}, activity: {{facts.activity|what matters for the law}}. If one of them changes, sort again.</p>
+<aside class="note">Fill the first four clauses with scripts/obligations.py --format file. Then translate the rows into the language of the company and put a name, not a department, in every "who" column.</aside>
+<section class="clause" id="applies">
+<h2>What applies</h2>
+<table>
+<thead><tr><th>Duty</th><th>Basis</th><th>Who</th><th>Checks</th><th>When</th><th>Evidence</th></tr></thead>
+<tbody>
+<tr data-each="applies"><td>{{.duty|duty}}</td><td>{{.basis|article}}</td><td>{{.owner|name}}</td><td>{{.checker|lawyer, accountant}}</td><td>{{.when|date or trigger}}</td><td>{{.evidence|file or receipt}}</td></tr>
+</tbody>
+</table>
+</section>
+
+<aside class="note">An obligation without evidence counts as not done when an investor, a bank or an authority asks. Link the file.</aside>
+<section class="clause" id="checks" data-if="has_checks" data-label="open questions">
+<h2>What a specialist must decide</h2>
+<table>
+<thead><tr><th>Question</th><th>Why it is open</th><th>Who answers</th><th>By</th></tr></thead>
+<tbody>
+<tr data-each="checks"><td>{{.duty|question}}</td><td>{{.reason|reason}}</td><td>{{.who|name}}</td><td>{{.by|date}}</td></tr>
+</tbody>
+</table>
+</section>
+
+<section class="clause" id="none">
+<h2>What does not apply, and why</h2>
+<table>
+<thead><tr><th>Duty</th><th>Reason</th></tr></thead>
+<tbody>
+<tr data-each="not_applicable"><td>{{.duty|duty}}</td><td>{{.reason|reason}}</td></tr>
+</tbody>
+</table>
+</section>
+
+<aside class="note">Keep this table. It shows that somebody looked, and it tells the next person when to look again: at 50 people, at the first customer outside the EU, at the first public tender.</aside>
+<section class="clause" id="calendar" data-if="has_calendar" data-label="dates of the year">
+<h2>Dates</h2>
+<table>
+<thead><tr><th>Date</th><th>What</th><th>Basis</th><th>Who</th></tr></thead>
+<tbody>
+<tr data-each="calendar"><td>{{.date|date}}</td><td>{{.what|what}}</td><td>{{.basis|article}}</td><td>{{.owner|name}}</td></tr>
+</tbody>
+</table>
+</section>
+
+<aside class="note">Two people get the reminder. Tax dates are added by the accountant.</aside>
+<section class="clause" id="contracts" data-if="has_contracts" data-label="contracts of the company">
+<h2>Contract register</h2>
+<table>
+<thead><tr><th>Contract and other party</th><th>Value</th><th>Ends or renews</th><th>Last day to give notice</th><th>What we must do</th><th>File</th></tr></thead>
+<tbody>
+<tr data-each="contracts"><td>{{.name|contract}}</td><td>{{.value|amount}}</td><td>{{.ends|date}}</td><td>{{.notice|date}}</td><td>{{.duties|report, insurance, consent}}</td><td>{{.file|link}}</td></tr>
+</tbody>
+</table>
+</section>
+
+<aside class="note">List a contract if it renews by itself, limits the company (exclusivity, non-competition, change of control), brings more than a tenth of the revenue, or was made with an owner or board member. Small online subscriptions do not belong here.</aside>
+<section class="clause" id="insurance" data-if="has_insurance" data-label="insurance policies">
+<h2>Insurance</h2>
+<table>
+<thead><tr><th>Risk</th><th>Insurer and policy</th><th>Limit</th><th>Until</th><th>Who demands it</th></tr></thead>
+<tbody>
+<tr data-each="insurance"><td>{{.risk|professional liability, cyber, directors}}</td><td>{{.policy|insurer, number}}</td><td>{{.limit|amount}}</td><td>{{.until|date}}</td><td>{{.why|law, contract, own choice}}</td></tr>
+</tbody>
+</table>
+</section>
+
+<aside class="note">Look first for cover that the law or a signed contract demands. Then ask what one mistake can cost a customer. Directors' cover is often asked for by an investor. Tell the broker about AI features and customers in the United States: they are often excluded.</aside>
+<section class="clause" id="retention">
+<h2>How long records are kept</h2>
+<table>
+<thead><tr><th>Records</th><th>How long</th><th>Where</th><th>Who deletes</th></tr></thead>
+<tbody>
+<tr data-each="retention"><td>{{.what|records}}</td><td>{{.how_long|period and article}}</td><td>{{.where|place}}</td><td>{{.owner|name}}</td></tr>
+</tbody>
+</table>
+</section>
+
+<aside class="note">Keep what the law asks for, delete the rest. Personal data without a purpose is a liability, not an archive.</aside>
+<table class="signatures">
+<tr><td>Prepared by: {{prepared_by|name}}<br><br><span class="blank"></span></td><td>Seen by the board: {{board_name|name}}<br><br><span class="blank"></span></td></tr>
+</table>
+</body>
+</html>

@@ -4,7 +4,7 @@ description: Decides with a founder whether to raise outside money at all, and i
 license: MIT
 metadata:
   author: Japonics
-  version: "1.1.0"
+  version: "1.1.1"
   knowledge-date: "2026-12-25"
   stage: funding
 ---
@@ -167,7 +167,7 @@ All under `startup/funding/`:
 ## When to bring in a specialist
 
 - **Lawyer, before signing anything** (letter of intent, term sheet, convertible instrument, adviser contract with shares): bring the articles, the cap table, the round plan and the proposed terms. Ask about the form (notary, register), who must consent, and what an investor from another country changes.
-- **Lawyer, before any public call for investors** (a post, a campaign, a platform): rules on public offers of shares differ by country.
+- **Lawyer, before any public call for investors** (a post, a campaign, a platform): rules on public offers of shares differ by country. In Poland, shares of a sp. z o.o. may not be offered or promoted to an unspecified audience at all, and doing so is a crime (KSH Art. 182[1], 257[1], 595[1], 595[2]). A post such as "we are raising, message me" can fall under it: write to named people instead. Details by country are in `pitch-deck`.
 - **Tax adviser:** investor reliefs (SEIS, EIS, INVEST and national schemes), tax on money received under a convertible instrument, grants combined with equity. Bring the instrument and the planned dates.
 - **Accountant:** if the default-alive inputs are guesses. Bring bank statements for six months.
 - **Insolvency lawyer, this week:** if the company cannot pay debts that are due. See `exit-or-shutdown`.

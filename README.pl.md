@@ -1,6 +1,6 @@
 # Founder Skills: zbuduj startup w Europie, od pomysłu do pierwszych klientów
 
-**64 skille dla agentów AI, 129 działających narzędzi, 42 szablony umów i dokumentów oraz neutralny katalog 114 programów finansowania**, oparte na [Japonics Startup Cookbook](https://japonics.io/startupy/cookbook). Prowadzą foundera od pytania „czy ten pomysł ma sens” przez wspólników, spółkę, politykę prywatności i regulamin, które się bronią, stronę z legalną waitlistą, MVP, płatności, pierwsze umowy i pierwszych dziesięciu klientów, aż po granty, akceleratory i rundę.
+**71 skilli dla agentów AI, 129 działających narzędzi, 120 szablonów umów i dokumentów (w tym 55 polskich) oraz neutralny katalog 114 programów finansowania**, oparte na [Japonics Startup Cookbook](https://japonics.io/startupy/cookbook). Prowadzą foundera od pytania „czy ten pomysł ma sens” przez wspólników, spółkę, politykę prywatności i regulamin, które się bronią, stronę z legalną waitlistą, MVP, płatności, pierwsze umowy i pierwszych dziesięciu klientów, aż po granty, akceleratory i rundę.
 
 Pisane najpierw dla Europy: euro, prawo UE, sześć krajów szczegółowo (Polska, Niemcy, Francja, Holandia, Estonia, Wielka Brytania) i ścieżka dla każdego innego. Metoda Y Combinator jest tu wszędzie, ale przełożona na nasze warunki: co się zmienia, gdy pierwszy rynek mówi jednym językiem, a waitlista wymaga zgody.
 
@@ -46,6 +46,7 @@ Zacznij od `startup-navigator`. Ustala, na jakim etapie naprawdę jesteś, pisze
 |---|---|
 | [`startup-navigator`](skills/startup-navigator/) | etap, brief i plan na ten tydzień |
 | [`community-and-support`](skills/community-and-support/) | gdzie szukać pomocy, mentorów, publicznych doradców i innych founderów, z gotowymi wiadomościami. Jest tu też Startup Cookbook i Founders Dojo |
+| [`company-documents`](skills/company-documents/) | których dokumentów potrzebujesz teraz, których później, a których wcale; jeden rejestr ze stanem, formą podpisu i brakami |
 
 ### Pomysł i walidacja
 
@@ -61,9 +62,10 @@ Zacznij od `startup-navigator`. Ustala, na jakim etapie naprawdę jesteś, pisze
 | Skill | Co dostajesz |
 |---|---|
 | [`cofounder-search`](skills/cofounder-search/) | sam czy z kimś, kogo szukasz, jak sprawdzić współpracę przed podziałem udziałów |
-| [`founders-agreement`](skills/founders-agreement/) | podział udziałów, vesting, odejście, role: ustalenia dla prawnika |
-| [`cofounder-conflict`](skills/cofounder-conflict/) | spór między founderami albo odejście jednego z nich |
-| [`company-formation`](skills/company-formation/) | forma prawna i kraj, pierwsze 30 dni, flip do Delaware, EU Inc |
+| [`founders-agreement`](skills/founders-agreement/) | podział udziałów, vesting, role, odejście: najpierw ustalenia, potem pełny projekt umowy z klauzulą wyjścia dla prawnika |
+| [`cofounder-conflict`](skills/cofounder-conflict/) | spór między founderami albo odejście jednego z nich, z projektem porozumienia o odejściu |
+| [`company-formation`](skills/company-formation/) | forma prawna i kraj, dokumenty rejestracyjne w każdym kraju, pierwsze uchwały, pierwsze 30 dni, flip do Delaware, EU Inc |
+| [`corporate-compliance`](skills/corporate-compliance/) | jakie stałe obowiązki ma spółka Twojej wielkości, z terminami, zgłoszeniem beneficjentów i uchwałami rocznymi, oraz które polityki możesz pominąć |
 | [`startup-taxes-europe`](skills/startup-taxes-europe/) | CIT, VAT i OSS, składki foundera: orientacja i pytania do księgowej |
 | [`runway-and-unit-economics`](skills/runway-and-unit-economics/) | na ile starczy pieniędzy, czy klient się zwraca, ile kosztuje technologia |
 
@@ -84,7 +86,7 @@ Każdy z tych skilli mówi wprost: zanim coś opublikujesz, podpiszesz lub zło�
 | [`cookie-consent`](skills/cookie-consent/) | czy baner jest potrzebny, zgodny baner, polityka cookies, audyt |
 | [`data-processing-agreement`](skills/data-processing-agreement/) | umowa powierzenia z klientami i dostawcami, podprocesorzy, rejestr czynności, karta incydentu |
 | [`ai-act-check`](skills/ai-act-check/) | klasyfikacja użycia AI według AI Act, obowiązki, prawa do wyników AI |
-| [`ip-and-open-source`](skills/ip-and-open-source/) | czy spółka ma prawa do kodu i nazwy; licencje open source; znak towarowy |
+| [`ip-and-open-source`](skills/ip-and-open-source/) | czy spółka ma prawa do kodu i nazwy; licencje open source; znak towarowy: badanie, zgłoszenie, licencja, przeniesienie |
 | [`regulated-product-check`](skills/regulated-product-check/) | wstępne sprawdzenie branż regulowanych z pytaniami do specjalisty |
 | [`cyber-resilience-act`](skills/cyber-resilience-act/) | czy aplikację, urządzenie lub bibliotekę obejmuje Cyber Resilience Act; ocena ryzyka, SBOM, zgłaszanie podatności; odpowiedzialność za oprogramowanie jako produkt |
 | [`data-act-and-switching`](skills/data-act-and-switching/) | obowiązki z Data Act dla SaaS i produktów podłączonych do sieci, załącznik o zmianie dostawcy i Twoje prawo do odejścia z chmury |
@@ -120,12 +122,13 @@ Każdy z tych skilli mówi wprost: zanim coś opublikujesz, podpiszesz lub zło�
 | [`positioning`](skills/positioning/) | dla kogo, zamiast czego i dlaczego: ze słów klientów |
 | [`pricing`](skills/pricing/) | pierwsza cena, jej test i zgodne z prawem prezentowanie |
 | [`first-customers`](skills/first-customers/) | pierwszych dziesięciu klientów ręcznie, z kontaktem legalnym w danym kraju |
-| [`b2b-contracts`](skills/b2b-contracts/) | NDA, list design partnera, pilotaż, umowa SaaS, zamówienie, SLA, wdrożenie i aneks jako HTML, PDF i Word, po angielsku i po polsku |
+| [`b2b-contracts`](skills/b2b-contracts/) | NDA, list design partnera, pilotaż, umowa SaaS, zamówienie, SLA, wdrożenie i aneks w Markdownie albo jako PDF, po angielsku i po polsku |
 | [`contract-review`](skills/contract-review/) | umowa klienta punkt po punkcie: przyjąć, zmienić, odmówić; zamienne brzmienie i zasady negocjacji |
 | [`security-questionnaire`](skills/security-questionnaire/) | uczciwe odpowiedzi z dowodami, plan braków, strona o bezpieczeństwie i decyzja o SOC 2 lub ISO 27001 |
 | [`onboarding-and-retention`](skills/onboarding-and-retention/) | od „tak, kupuję” do klienta, który zostaje: pierwsza wartość, start współpracy, odnowienia, uczciwa rezygnacja |
 | [`customer-support`](skills/customer-support/) | jedna skrzynka, którą mały zespół udźwignie: priorytety, szablony odpowiedzi, terminy ustawowe, centrum pomocy, zasady dla chatbota |
 | [`metrics-and-pmf`](skills/metrics-and-pmf/) | jedna główna metryka, przegląd tygodniowy, uczciwy werdykt o product-market fit |
+| [`go-to-market`](skills/go-to-market/) | gdzie szukać pierwszych użytkowników aplikacji: Hacker News, Reddit, Product Hunt, katalogi, z uczciwą oceną, kolejnością, wpisami i dziennikiem wyników |
 | [`marketing-channel`](skills/marketing-channel/) | jeden kanał na 90 dni, PR bez agencji, marka firmy i foundera |
 | [`partnerships-and-expansion`](skills/partnerships-and-expansion/) | pierwszy partner lub sponsor; wejście na drugi rynek w Europie |
 
@@ -133,7 +136,9 @@ Każdy z tych skilli mówi wprost: zanim coś opublikujesz, podpiszesz lub zło�
 
 | Skill | Co dostajesz |
 |---|---|
-| [`first-hire`](skills/first-hire/) | czy zatrudniać, faktura czy etat, opcje w Europie, informacja zwrotna i rozstanie |
+| [`first-hire`](skills/first-hire/) | czy zatrudniać, faktura czy etat, informacja zwrotna i rozstanie |
+| [`employment-documents`](skills/employment-documents/) | list ofertowy, umowa o pracę, zasady HR i informacja o danych pracowników, ze sprawdzeniem limitów w danym kraju |
+| [`employee-options`](skills/employee-options/) | ESOP: opcje prawdziwe lub wirtualne w zależności od kraju, regulamin, uchwały, umowa przyznania i uczciwa strona dla pracownika |
 | [`company-operating-system`](skills/company-operating-system/) | jak mały zespół decyduje, wydaje, spotyka się i zapisuje wiedzę |
 
 ### Finansowanie i programy
@@ -141,8 +146,10 @@ Każdy z tych skilli mówi wprost: zanim coś opublikujesz, podpiszesz lub zło�
 | Skill | Co dostajesz |
 |---|---|
 | [`fundraising-strategy`](skills/fundraising-strategy/) | czy zbierać, od kogo, ile i jak prowadzić proces |
-| [`cap-table-and-terms`](skills/cap-table-and-terms/) | cap table, SAFE i europejskie pożyczki konwertowalne, term sheet punkt po punkcie |
-| [`pitch-deck`](skills/pitch-deck/) | dziesięć slajdów, minutowe wideo, najtrudniejsze pytania |
+| [`cap-table-and-terms`](skills/cap-table-and-terms/) | cap table, SAFE i europejskie pożyczki konwertowalne, projekt term sheetu i ocena tego od inwestora |
+| [`shareholders-agreement`](skills/shareholders-agreement/) | umowa między founderami, inwestorami i spółką, umowa przystąpienia oraz jak czytać tę, którą dostajesz |
+| [`financial-model`](skills/financial-model/) | 36 miesięcy przychodów, ludzi, gotówki i finansowania w trzech scenariuszach, jako czytelny raport |
+| [`pitch-deck`](skills/pitch-deck/) | deck jako konspekt w Markdownie, slajdy na prośbę, minutowe wideo, najtrudniejsze pytania |
 | [`yc-application`](skills/yc-application/) | Y Combinator z Europy: czy, jak, rozmowa, odmowa |
 | [`accelerator-selection`](skills/accelerator-selection/) | akcelerator, inkubator czy nic; ile naprawdę oddajesz; czerwone flagi w umowie |
 | [`grants-and-programmes`](skills/grants-and-programmes/) | europejskie granty i programy: kwalifikowalność, krótka lista, kalendarz, recenzja wniosku |
@@ -171,35 +178,64 @@ Skille prawne mają anonimowe referencje, opracowane na podstawie publicznych do
 
 Pełne przykłady dotyczą zmyślonych firm. To szkice do nauki, a nie teksty do publikacji.
 
-## Umowy jako HTML, PDF i Word
+## Dokumenty, których potrzebuje startup
 
-Umowa to szablon HTML wypełniany z pliku JSON z ustaleniami. Jedno polecenie robi PDF do podpisu i plik Word, o który poprosi prawnik drugiej strony:
+Osiemnaście dokumentów, o które founderzy są pytani, dostosowanych do europejskich realiów. Każdy jest projektem dla Twojego prawnika. `company-documents` mówi, których potrzebujesz dzisiaj. Większość zespołów potrzebuje pięciu lub sześciu, nie osiemnastu.
+
+| Dokument | Skill | Co dostajesz |
+|---|---|---|
+| Umowa founderów, klauzula wyjścia wspólnika | [`founders-agreement`](skills/founders-agreement/) | pełny projekt: dobre, neutralne i złe odejście, cena w każdym przypadku i co się dzieje, gdy odchodzący nie podpisze |
+| Dokumenty rejestracyjne | [`company-formation`](skills/company-formation/) | lista dla kraju z formą i przepisem, arkusz decyzji do umowy spółki, pierwsze uchwały |
+| Umowa wspólników (SHA) | [`shareholders-agreement`](skills/shareholders-agreement/) | z inwestorem albo bez niego |
+| Cap table | [`cap-table-and-terms`](skills/cap-table-and-terms/) | szablon, policzone rundy i sprzedaż spółki |
+| ESOP | [`employee-options`](skills/employee-options/) | opcje lub opcje wirtualne, uchwały, umowa przyznania |
+| NDA | [`b2b-contracts`](skills/b2b-contracts/) | wzajemne albo jednostronne |
+| Przeniesienie praw IP, dokumenty znaku towarowego i IP | [`ip-and-open-source`](skills/ip-and-open-source/) | dla founderów, pracowników i freelancerów; znak unijny, krajowy lub międzynarodowy |
+| Umowy o pracę, listy ofertowe, polityka HR | [`employment-documents`](skills/employment-documents/) | ze sprawdzeniem limitów w Twoim kraju |
+| Regulamin, polityka prywatności | [`terms-of-service`](skills/terms-of-service/), [`privacy-policy`](skills/privacy-policy/) | napisane na podstawie tego, co produkt naprawdę robi |
+| Dokumenty zgodności z prawem | [`corporate-compliance`](skills/corporate-compliance/) | obowiązki według wielkości i działalności oraz to, co możesz pominąć |
+| Pitch deck | [`pitch-deck`](skills/pitch-deck/) | konspekt w Markdownie, slajdy lub PDF na prośbę |
+| Model finansowy | [`financial-model`](skills/financial-model/) | szablon i raport: trzy scenariusze, wyniki roczne, gotówka co miesiąc |
+| Term sheet | [`cap-table-and-terms`](skills/cap-table-and-terms/) | część wiążąca oddzielona od niewiążącej |
+
+Wszystko dostajesz w Markdownie. O PDF, HTML, slajdy albo inny format poproś, gdy będzie potrzebny.
+
+**To nie jest porada prawna, a szablonów nie sprawdzał prawnik.** Wersje polskie powstały pod polskie prawo. Wersje angielskie to podstawa dla prawnika w Twoim kraju: przepisy krajowe o formie i treści mają pierwszeństwo.
+
+## Umowy
+
+Umowa to szablon wypełniany z pliku JSON z ustaleniami. Dostajesz ją w Markdownie, do czytania i poprawiania. Bez pliku JSON to samo polecenie daje pusty szablon. Gdy potrzebujesz pliku do podpisu lub wysłania, użyj `--pdf`, a jeśli druga strona chce Worda, `--docx`:
 
 ```bash
 python3 scripts/document.py start   assets/pilot-agreement.pl.html startup/contracts/acme/pilot.json
-python3 scripts/document.py render  assets/pilot-agreement.pl.html startup/contracts/acme/pilot.json --out startup/contracts/acme/pilot --pdf --docx
-python3 scripts/document.py compare startup/contracts/acme/pilot.html odeslane-przez-klienta.docx
+python3 scripts/document.py render  assets/pilot-agreement.pl.html startup/contracts/acme/pilot.json --out startup/contracts/acme/pilot --md
+python3 scripts/document.py render  assets/pilot-agreement.pl.html startup/contracts/acme/pilot.json --out startup/contracts/acme/pilot --pdf
 ```
 
 - Klauzule, których nie wybierasz, znikają, a numery i odesłania się przeliczają. Brakujące dane i otwarte decyzje są zaznaczone w tekście.
 - Na dokumencie jest napis PROJEKT, dopóki nie podasz, kto i kiedy go sprawdził. `--final` odrzuca wszystko, co niekompletne.
 - Uwagi do klauzul wyjaśniają, po co są, co powie druga strona i z czego można ustąpić. Bez Twojej decyzji nie trafią do wersji dla drugiej strony.
-- `compare` pokazuje każdą zmianę w odesłanym pliku Word, także zrobioną bez śledzenia zmian.
+- `compare` pokazuje każdą zmianę w odesłanej wersji, także taką, której nikt nie oznaczył.
 - Wszystko działa na Twoim komputerze. Do PDF potrzebny jest Chrome, Chromium, Edge lub Brave (albo WeasyPrint lub LibreOffice).
 
 | Dokumenty | Skill | Wersja polska |
 |---|---|---|
 | NDA, list design partnera, pilotaż, umowa SaaS, zamówienie, SLA, wdrożenie, aneks | [`b2b-contracts`](skills/b2b-contracts/) | tak |
 | Umowa powierzenia przetwarzania danych | [`data-processing-agreement`](skills/data-processing-agreement/) | tak |
-| Przeniesienie praw na spółkę | [`ip-and-open-source`](skills/ip-and-open-source/) | tak |
+| Przeniesienie praw na spółkę; znak towarowy: badanie, zgłoszenie, licencja, przeniesienie, współistnienie; rejestr IP | [`ip-and-open-source`](skills/ip-and-open-source/) | tak |
 | Umowa z freelancerem | [`first-hire`](skills/first-hire/) | tak |
-| Ustalenia wspólników | [`founders-agreement`](skills/founders-agreement/) | tak |
+| Ustalenia i umowa founderów z klauzulą wyjścia; porozumienie o odejściu | [`founders-agreement`](skills/founders-agreement/), [`cofounder-conflict`](skills/cofounder-conflict/) | tak |
+| Arkusz decyzji do umowy spółki, pierwsze uchwały, zgoda członka zarządu, księga udziałów, pożyczka od foundera | [`company-formation`](skills/company-formation/) | tak |
+| Term sheet, oświadczenie o cap table, umowa wspólników, umowa przystąpienia | [`cap-table-and-terms`](skills/cap-table-and-terms/), [`shareholders-agreement`](skills/shareholders-agreement/) | tak |
+| Regulamin opcji, plan wirtualny, umowa przyznania, uchwały, wykonanie opcji | [`employee-options`](skills/employee-options/) | tak |
+| List ofertowy, umowa o pracę, aneks, zakaz konkurencji, zasady HR, informacja o danych pracowników | [`employment-documents`](skills/employment-documents/) | tak |
+| Dokumentacja zgodności, uchwała roczna, beneficjenci, uprawnienia do podpisu, konflikt interesów, polityka uczciwości, sygnaliści, sankcje | [`corporate-compliance`](skills/corporate-compliance/) | tak |
 | Zgoda na publikację opinii | [`honest-marketing`](skills/honest-marketing/) | tak |
-| Okres próbny ze wspólnikiem, rozstanie, umowa partnerska | [`cofounder-search`](skills/cofounder-search/), [`cofounder-conflict`](skills/cofounder-conflict/), [`partnerships-and-expansion`](skills/partnerships-and-expansion/) | |
+| Okres próbny ze wspólnikiem, punkty do rozstania, umowa partnerska | [`cofounder-search`](skills/cofounder-search/), [`cofounder-conflict`](skills/cofounder-conflict/), [`partnerships-and-expansion`](skills/partnerships-and-expansion/) | |
 | Załącznik o agencie AI, załącznik o zmianie dostawcy, brief dla prawnika | [`ai-agent-liability`](skills/ai-agent-liability/), [`data-act-and-switching`](skills/data-act-and-switching/), [`specialist-review`](skills/specialist-review/) | |
 | Zgłoszenie naruszenia, list do osób, zawiadomienie klienta, plan na incydent | [`incident-and-breach-response`](skills/incident-and-breach-response/) | dwa pierwsze |
 
-To samo polecenie zamienia na PDF lub Word każdy dokument Markdown z pozostałych skilli. Jak pisać szablony: [docs/DOCUMENTS.md](docs/DOCUMENTS.md).
+To samo polecenie zamienia na PDF każdy dokument Markdown z pozostałych skilli. Jak pisać szablony: [docs/DOCUMENTS.md](docs/DOCUMENTS.md).
 
 ## Jak wygląda praca
 
@@ -249,10 +285,11 @@ python3 scripts/programmes.py --region eu,pl --stage idea --lang pl    # 114 pro
 | Karta oceny | 19 | deck, dostępność, kod od AI przed premierą, czerwone flagi akceleratora |
 | Checklista | 12 | pierwsze 30 dni spółki, bezpieczeństwo w jedno popołudnie, co musi być na stronie |
 
-Skille mają też 60 własnych skryptów w czystym Pythonie, między innymi:
+Skille mają też 72 własne skrypty w czystym Pythonie, między innymi:
 
 | Skill | Skrypt | Co robi |
 |---|---|---|
+| `go-to-market` | `launch_plan.py` | które miejsca pasują do produktu, oznaczone linki i co przyniosło każde miejsce |
 | `legal-docs-audit` | `site_scan.py` | cookies ustawiane przed zgodą, zewnętrzne hosty, trackery, linki do dokumentów i pola formularzy na Twojej stronie |
 | `launch-compliance-check` | `launch_scan.py` | wstępnie wypełnia arkusz „start czy stop” na podstawie Twoich stron |
 | `data-map-and-vendors` | `vendor_scan.py` | do jakich firm kod, wtyczki i osadzone usługi prawdopodobnie wysyłają dane |
@@ -276,7 +313,15 @@ Skille mają też 60 własnych skryptów w czystym Pythonie, między innymi:
 | `launch-readiness` | `repo_scan.py`, `site_check.py` | sekrety w plikach i historii gita, brak zabezpieczeń na poziomie wierszy, wystawione pliki, nagłówki bezpieczeństwa |
 | `ip-and-open-source` | `license_inventory.py` | licencje zależności z plików lock, z ryzykiem copyleft |
 | `cap-table-and-terms` | `cap_table.py` | rundy, pula opcji, konwersja SAFE i pożyczek konwertowalnych |
-| `founders-agreement` | `vesting_schedule.py`, `check_term_sheet.py` | vesting miesiąc po miesiącu; otwarte punkty w ustaleniach |
+| `founders-agreement` | `vesting_schedule.py`, `check_term_sheet.py`, `agreement_data.py` | vesting miesiąc po miesiącu; otwarte punkty w ustaleniach; sprzeczności w projekcie umowy |
+| `company-documents` | `documents.py` | które dokumenty są potrzebne teraz, które przed kolejnym krokiem, a które wcale, i co jest nie tak z tymi, które masz |
+| `company-formation` | `incorporation_documents.py` | dokumenty do rejestracji spółki w Twoim kraju: kto podpisuje, w jakiej formie, dokąd trafiają |
+| `corporate-compliance` | `obligations.py` | obowiązki, które Cię dotyczą, nie dotyczą albo wymagają specjalisty, z podaniem przepisu |
+| `employment-documents` | `check_contract.py` | braki i wartości poza limitami danego kraju |
+| `employee-options` | `option_book.py` | vesting, pula, odejścia i scenariusze sprzedaży, także ten z zerem |
+| `shareholders-agreement` | `check_sha.py` | kto sam osiąga lub blokuje każdą większość; różnice względem term sheetu |
+| `financial-model` | `build_model.py` | 36 miesięcy w trzech scenariuszach i założenia, które najmocniej zmieniają wynik |
+| `pitch-deck` | `deck_check.py` | nagłówki, które nic nie mówią, liczby bez daty, klienci wymienieni bez zgody |
 | `market-and-competitors` | `eurostat_enterprises.py`, `market_size.py` | liczba firm według działalności i kraju z Eurostatu; rynek liczony od dołu |
 | `metrics-and-pmf` | `cohorts.py` | retencja w kohortach z pliku CSV |
 | `skill-authoring` | `vet_skill.py` | raport formatu i ryzyka dla dowolnego skilla przed instalacją |
@@ -285,7 +330,7 @@ Skrypty, które łączą się z siecią, mówią o tym wprost i pobierają tylko
 
 ## Źródła
 
-Skille stoją na **966 odwołaniach do źródeł ze Startup Cookbook** oraz na **2046 kolejnych, otwartych przez autorów skilli podczas pisania** (razem około 1900 różnych stron, z czego około 90 to Y Combinator i Paul Graham). Lista z datą otwarcia jest w `references/sources.md` każdego skilla.
+Skille stoją na **966 odwołaniach do źródeł ze Startup Cookbook** oraz na **2417 kolejnych, otwartych przez autorów skilli podczas pisania** (razem około 2180 różnych stron, z czego około 90 to Y Combinator i Paul Graham). Lista z datą otwarcia jest w `references/sources.md` każdego skilla.
 
 - **Prawo i regulatorzy:** EUR-Lex, EROD, Komisja Europejska, ustawy krajowe i organy (UODO, CNIL, ICO, organy niemieckie, holenderskie i estońskie), rejestry spółek i urzędy skarbowe.
 - **Metoda:** biblioteka, Startup School i blog Y Combinator, eseje Paula Grahama, wystąpienia z YC Startup School 2026. Linkujemy i piszemy własne wnioski: regulamin YC zakazuje kopiowania i utworów zależnych, a streszczenie nie zastąpi oryginału.
@@ -296,7 +341,7 @@ Trzy zasady: źródła, którego nikt nie otworzył, nie ma na liście. Liczby, 
 ## Ograniczenia, o których trzeba wiedzieć
 
 - **Wynik musi sprawdzić prawnik i księgowość.** To nie jest porada prawna, podatkowa, finansowa ani medyczna, a skilli nie przeglądał prawnik, doradca podatkowy ani psycholog. Powstają szkice i listy punktów dla specjalisty. Każdy skill, który dotyka prawa, podatków lub pieniędzy, mówi o tym na początku, powtarza to w odpowiedzi i zostawia na dokumencie status szkicu, dopóki nie podasz, kto go sprawdził.
-- **Stan wiedzy: 25 grudnia 2026.** Prawo się zmienia. Pięć kalkulatorów podatków i opłat urzędowych liczy na stawkach historycznych, żeby pokazać metodę, i mówi o tym w wyniku.
+- **Stan wiedzy: 25–27 grudnia 2026.** Prawo się zmienia. Pięć kalkulatorów podatków i opłat urzędowych liczy na stawkach historycznych, żeby pokazać metodę, i mówi o tym w wyniku.
 - **Sześć krajów szczegółowo.** Dla pozostałych skille mówią, co sprawdzić i kogo zapytać.
 - **Japonics buduje oprogramowanie dla startupów.** Tam, gdzie skill tego dotyka (wybór wykonawcy MVP), mówi o tym otwarcie i porównuje uczciwie. Nic tutaj nie wymaga zostania klientem.
 

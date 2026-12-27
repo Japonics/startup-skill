@@ -1,0 +1,125 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="review" content="both">
+<title>Trade mark licence</title>
+</head>
+<body>
+<h1>Trade mark licence</h1>
+<p class="meta">Date: {{date|date of the last signature}}</p>
+
+<aside class="note"><strong>Think twice.</strong> If a founder owns the company's main brand, the clean answer is a transfer (trademark-assignment). Investors and buyers ask for it. A licence fits when a holding owns brands for several companies, when a transfer needs time, or when the owner is outside the group. Without any paper the company uses the mark on sufferance, and its use may be hard to count as use with the owner's consent (Regulation (EU) 2017/1001, Art. 18(2)).</aside>
+<aside class="note"><strong>Form.</strong> Poland: written form or void (Industrial Property Law, Art. 163(1) with Art. 76(1)). United Kingdom: in writing, signed by or for the owner (Trade Marks Act 1994, s. 28(2)). For an EU mark, Benelux and German marks the texts we read name no form for the contract, but the register asks for proof. Paper or qualified electronic signatures are the cautious choice. Table: references/trademark-documents-by-country.md.</aside>
+<aside class="note">A trade mark attorney checks marks, exclusivity and quality control. A tax adviser checks the fee: between a founder or holding and the company it must be one that strangers would agree, and royalties paid abroad can be taxed at source.</aside>
+
+<table>
+<thead><tr><th>Party</th><th>Name and number</th><th>Address</th><th>Signs</th></tr></thead>
+<tbody>
+<tr><td><strong>The Owner</strong></td><td>{{owner.name|name exactly as in the trade mark register}}, {{owner.register|register number, or date of birth}}</td><td>{{owner.address|address}}</td><td>{{owner.signatory|name and function}}</td></tr>
+<tr><td><strong>The Company</strong></td><td>{{company.name|full company name}}, {{company.register|register and number}}</td><td>{{company.address|registered address}}</td><td>{{company.signatory|name and function; not the owner, if the law forbids a person to sign for both sides}}</td></tr>
+</tbody>
+</table>
+
+<section class="clause" id="background">
+<h2>Background</h2>
+<p data-if="owner_kind=founder" data-label="who owns the marks">The Owner is a founder and shareholder of the Company and holds the marks listed in Annex <a data-ref="marks"></a> (the <strong>Marks</strong>). The Company builds its business under them.</p>
+<p data-if="owner_kind=holding">The Owner holds the marks listed in Annex <a data-ref="marks"></a> (the <strong>Marks</strong>) for the companies of its group. The Company is one of them.</p>
+<p data-if="owner_kind=other">The Owner holds the marks listed in Annex <a data-ref="marks"></a> (the <strong>Marks</strong>). The Owner and the Company are independent of each other.</p>
+</section>
+
+<section class="clause" id="grant">
+<h2>Permission</h2>
+<p data-if="exclusivity=exclusive" data-label="who else may use the marks">The Owner gives the Company an exclusive licence to use the Marks. Neither the Owner nor anyone else may use them for the goods and services and in the territory below.</p>
+<p data-if="exclusivity=sole">The Owner gives the Company a sole licence to use the Marks. The Owner may also use them, but gives no licence to anyone else for the goods and services and in the territory below.</p>
+<p data-if="exclusivity=open">The Owner gives the Company a licence to use the Marks that is not exclusive. The Owner may use them and may license others.</p>
+<p>The licence covers: {{goods|goods and services from the register, those the company sells or plans to sell}}.</p>
+<p>The territory is {{territory|countries, or the European Union}}. Use on the internet is allowed if it is directed at that territory.</p>
+<p data-if="sublicence" data-label="the company may let others use the marks">The Company may give sub-licences to its subsidiaries, distributors and resellers to the extent they need to sell its products. The Company answers for them.</p>
+<p data-if="!sublicence">The Company may not give sub-licences. Resellers may name the Marks to sell the Company's own products.</p>
+<p data-if="company_name" data-label="the company uses the mark in its own company name or domain">The Company may use the word {{name_word|word}} in its company name and domain names while this licence lasts.</p>
+<aside class="note">For the company, exclusive is the right choice if the brand is its main one. If the owner refuses, ask for sole. An exclusive licence stops the founder from starting a second business under the same name.</aside>
+</section>
+
+<section class="clause" id="quality">
+<h2>How the Marks are used</h2>
+<p>The Company uses the Marks in the form in which they are registered. A new version needs the Owner's consent, which the Owner may refuse only for a good reason.</p>
+<p>The Company keeps its goods and services at the quality described here: {{quality|a standard that can be checked, for example the service level and the complaints rate}}. It obeys the law that applies to them.</p>
+<p>The Owner may ask once a year for samples, screenshots and complaints, and more often if there is a concrete reason.</p>
+<p>The Company keeps proof of use, such as dated invoices, adverts and screenshots, and gives the Owner a copy each year. All goodwill from the use belongs to {{goodwill|the Owner, or the Company}}.</p>
+<aside class="note">Proof of use protects both sides: a mark not used for five years can be revoked (Regulation (EU) 2017/1001, Arts 18 and 58). Some quality control is needed, because a mark that misleads the public through the use made of it, with the owner's consent, can also be revoked (Art. 58(1)(c)). Who owns the goodwill matters if the licence ends. In a founder's licence ask for the Company.</aside>
+</section>
+
+<section class="clause" id="fee">
+<h2>Fee</h2>
+<p data-if="fee_kind=fixed" data-label="what the company pays">The Company pays {{fee_amount|amount and currency}} for each {{fee_period|year or month}}, within {{pay_days|number}} days after it receives an invoice.</p>
+<p data-if="fee_kind=royalty">The Company pays {{royalty_rate|per cent}} of {{royalty_base|for example net sales of products sold under the Marks, without VAT, discounts and returns}}. It sends a statement within {{pay_days|number}} days after the end of each quarter and pays at the same time.</p>
+<p data-if="fee_kind=none">The Company pays no fee.</p>
+<p>The fees of the offices for renewing the Marks are paid by {{who_renews|the Owner or the Company}}.</p>
+<aside class="note">A founder who takes a royalty from the company they run is a red flag in due diligence and a tax question. A free licence can be a tax question too.</aside>
+</section>
+
+<section class="clause" id="keep">
+<h2>Keeping and defending the Marks</h2>
+<p>The Owner keeps the Marks registered for as long as this licence lasts, and tells the Company at least {{renewal_notice|number}} months before it lets one lapse. The Company may then pay the renewal itself.</p>
+<p>Each party tells the other when it learns of an infringement or an attack on the Marks.</p>
+<p>The Owner decides first whether to act. If the Owner does nothing within {{act_days|number}} days after a written request, the Company may act in its own name and at its own cost, and the Owner agrees to this now. What the Company recovers is its own.</p>
+<p>The Company does not claim the Marks as its own and does not file a similar mark. This does not stop the Company from raising an objection that competition law does not allow it to give up.</p>
+<aside class="note">Without this consent the licensee of an EU mark may not sue; only an exclusive licensee may, after a formal notice and a reasonable wait (Regulation (EU) 2017/1001, Art. 25(3)). National rules are similar in Poland (Art. 163(1[1])).</aside>
+</section>
+
+<section class="clause" id="register">
+<h2>Register</h2>
+<p>Either party may have this licence entered in the registers. The Owner gives the consent that the offices need. {{who_records|The Company or the Owner}} applies within {{record_days|number}} days after signing and pays the fee.</p>
+<aside class="note">Do it. An EU licence binds someone who buys the mark later only after the entry, or if they knew of it (Art. 27(1)). In some countries, among them Germany (MarkenG § 30(5)), an earlier licence survives anyway.</aside>
+</section>
+
+<section class="clause" id="term">
+<h2>Term and end</h2>
+<p data-if="term_kind=open" data-label="how long the licence lasts">The licence starts on {{start_date|date}} and has no end date. The Company may end it with {{company_notice|number}} months' notice. The Owner may end it only for the reasons in this clause.</p>
+<p data-if="term_kind=fixed">The licence starts on {{start_date|date}} and ends on {{end_date|date}}. It continues for {{renewal_term|for example two years}} each time, unless a party says no at least {{company_notice|number}} months before the end.</p>
+<p>A party may end the licence if the other seriously breaks it and does not repair the breach within {{cure_days|number}} days after a written notice that names it. For the Company, serious means above all: use outside the permission, quality below clause <a data-ref="quality"></a>, or a fee that stays unpaid.</p>
+<p data-if="owner_kind=founder">The licence does not end because the Owner sells their shares, stops working for the Company or argues with the other shareholders.</p>
+<p data-if="owner_kind=holding">If the Company leaves the group, the licence continues for {{leave_months|number}} months, so that the Company can change its name.</p>
+<p>When the licence ends, the Company stops using the Marks within {{selloff_months|number}} months. In that time it may sell its stock and rename its services, on the terms of this agreement. It changes a company name or domain that contains a Mark in the same time.</p>
+<aside class="note">The dangerous case is a founder who leaves on bad terms and takes the brand along. That is why the licence says it survives, and why the next clause gives the Company a right to buy.</aside>
+</section>
+
+<section class="clause" id="option" data-if="option" data-label="the company may buy the marks">
+<h2>Right to buy the Marks</h2>
+<p>The Company may ask the Owner to transfer the Marks to it at any time while this licence lasts, and in particular when: {{option_events|for example a funding round, the departure of the founder, a sale of the company}}.</p>
+<p>The price is {{option_price|amount, or how an independent valuer fixes it}}.</p>
+<p>The parties sign the transfer within {{option_days|number}} days after the request, in the form the law requires.</p>
+<p>The Owner does not sell or pledge the Marks to anyone else without first offering them to the Company on the same terms.</p>
+<aside class="note">Ask the lawyer in which form a promise to transfer must be given, so that a court can enforce it. In Poland a preliminary contract that meets the form of the final one can be enforced in court (Civil Code Art. 390 § 2).</aside>
+</section>
+
+<section class="clause" id="transfer">
+<h2>Change of owner</h2>
+<p>If the Owner transfers a Mark, the Owner makes sure that the buyer takes over this licence.</p>
+<p>The Company may pass this licence to someone who takes over its business, and tells the Owner. In every other case it needs the Owner's consent.</p>
+</section>
+
+<section class="clause" id="final">
+<h2>Law and form</h2>
+<p>The Owner confirms that it owns the Marks and knows of no claim against them, apart from: {{disputes|short description, or none}}. The Owner does not promise that nobody can attack them.</p>
+<p>The law of {{governing_law|country}} applies. Disputes go to the courts of {{courts|city}}.</p>
+<p>The parties sign {{signature_form|by hand on paper, or with qualified electronic signatures}}. Changes need the same form.</p>
+</section>
+
+<table class="signatures">
+<tr><td><strong>The Owner</strong></td><td><strong>The Company</strong></td></tr>
+<tr><td>{{owner.signatory}}<br><br><span class="blank"></span></td><td>{{company.signatory}}<br><br><span class="blank"></span></td></tr>
+</table>
+
+<section class="annex" id="marks">
+<h2>The Marks</h2>
+<table>
+<thead><tr><th>Mark</th><th>Office and number</th><th>Classes</th><th>Renewal due</th></tr></thead>
+<tbody>
+<tr data-each="marks"><td>{{.mark|the word, or a description of the logo}}</td><td>{{.number|office, application or registration number}}</td><td>{{.classes|Nice classes}}</td><td>{{.renewal|date}}</td></tr>
+</tbody>
+</table>
+</section>
+</body>
+</html>

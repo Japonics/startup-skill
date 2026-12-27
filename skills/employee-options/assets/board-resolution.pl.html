@@ -1,0 +1,72 @@
+<!doctype html>
+<html lang="pl">
+<head>
+<meta charset="utf-8">
+<meta name="review" content="both">
+<title>Uchwała zarządu o przyznaniu praw z programu</title>
+</head>
+<body>
+<h1>Uchwała zarządu nr {{resolution_number|numer}} o przyznaniu praw z programu</h1>
+<p class="meta">{{company.name|pełna firma z rejestru}}, {{company.register|rejestr i numer}}, {{company.address|adres siedziby}}. {{resolution_date|data, bez "r."}} r. W głosowaniu biorą udział: {{present|imiona i nazwiska}}.</p>
+<aside class="note">Jedna uchwała na każdą turę przyznań, zanim ktokolwiek podpisze umowę i nigdy z wcześniejszą datą. Forma: protokół albo zwykła forma pisemna. Zarząd nie przyznaje niczego swoim członkom: to osobna uchwała wspólników albo akcjonariuszy. W PSA z radą dyrektorów zmień nazwę organu.</aside>
+
+<section class="clause" id="basis">
+<h2>Podstawa</h2>
+<p>Podstawą jest {{plan_name|nazwa programu}}, wersja {{plan_version|wersja}}, z pulą {{pool_units|liczba}} jednostek albo opcji. Przyjęto go uchwałą wspólników albo walnego zgromadzenia z dnia {{approved_on|data, bez "r."}} r.</p>
+<p data-if="register_entry_needed" data-label="emisja warunkowa wymagała wcześniejszego wpisu do rejestru">Warunkową emisję akcji wpisano do rejestru przedsiębiorców dnia {{register_entry_date|data, bez "r."}} r., przed podjęciem tej uchwały (KSH art. 300<sup>116</sup> § 2).</p>
+<p>Stan puli przed uchwałą: wykorzystane {{pool_used|liczba}}, wolne {{pool_free|liczba}}. Ta uchwała wykorzystuje {{pool_now|liczba}}. Po niej zostaje {{pool_left|liczba}}.</p>
+</section>
+
+<section class="clause" id="opening" data-if="first_grants" data-label="to pierwsza uchwała w ramach programu">
+<h2>Uruchomienie programu</h2>
+<p>Zarząd uruchamia program. Ewidencję przyznań, zapisy wycen i kalendarz zgłoszeń prowadzi {{plan_manager|imię, nazwisko i funkcja}}, i ta osoba odpowiada na pytania zespołu.</p>
+</section>
+
+<section class="clause" id="price">
+<h2>Wartość i cena</h2>
+<p>Zarząd ustala wartość jednego zwykłego udziału albo akcji na {{share_value|kwota, z walutą}} według stanu z dnia {{valuation_date|data, bez "r."}} r. Metoda i dokumenty: {{valuation_method|na przykład opinia niezależnego biegłego albo cena ostatniej rundy pomniejszona o wartość uprzywilejowania}}. Od tego dnia nie wydarzyło się nic, co zmienia wartość.</p>
+<p>Cena przy przyznaniach z tej uchwały wynosi {{strike|kwota, z walutą}} za jedną jednostkę albo opcję.</p>
+</section>
+
+<section class="clause" id="grants">
+<h2>Przyznania</h2>
+<p>Zarząd zatwierdza następujące przyznania na zasadach regulaminu:</p>
+<table>
+<thead><tr><th>Nr</th><th>Osoba i umowa</th><th>Liczba</th><th>Pełne rozwodnienie</th><th>Początek nabywania praw</th><th>Uzasadnienie</th></tr></thead>
+<tbody>
+<tr data-each="grants"><td>{{.id|numer przyznania}}</td><td>{{.person|imię, nazwisko, rola, rodzaj umowy}}</td><td>{{.units|liczba}}</td><td>{{.percent|procent}}</td><td>{{.start|data}}</td><td>{{.reason|dlaczego ta osoba i ta liczba}}</td></tr>
+</tbody>
+</table>
+<p>Przyznanie jest skuteczne z dniem {{grant_date|data umów przyznania, bez "r."}} r., jeżeli osoba podpisze umowę do dnia {{accept_by|data, bez "r."}} r. Niepodpisana w tym terminie propozycja wygasa, a jej liczba zostaje w puli.</p>
+<p data-if="departures" data-label="niektóre przyznania odstępują od regulaminu">Odstępstwa od regulaminu: {{departures_text|które przyznanie, co i dlaczego}}.</p>
+</section>
+
+<section class="clause" id="checks">
+<h2>Sprawdzenia przed podpisem</h2>
+<table>
+<thead><tr><th>Pytanie</th><th>Odpowiedź i kto ją potwierdził</th></tr></thead>
+<tbody>
+<tr data-each="checks"><td>{{.question|co sprawdzono}}</td><td>{{.answer|wynik, nazwisko doradcy, data}}</td></tr>
+</tbody>
+</table>
+<aside class="note">Co najmniej: interpretacja podatkowa, tytuł, z którego osoba dostaje wynagrodzenie (praca, powołanie, zlecenie albo faktura), składki ZUS, wyjątek od prospektu dla każdej osoby, minimalne wynagrodzenie. Wiersz bez nazwiska nie jest sprawdzeniem.</aside>
+</section>
+
+<section class="clause" id="conflicts">
+<h2>Konflikt interesów</h2>
+<p>Ta uchwała nie przyznaje niczego członkom zarządu. Osoby z osobistym interesem nie głosowały: {{conflicts|nazwiska albo "brak"}}.</p>
+</section>
+
+<section class="clause" id="tasks">
+<h2>Dalsze kroki</h2>
+<p>Osoba odpowiedzialna: {{responsible|imię i nazwisko}}. Przygotowuje umowy przyznania, daje każdemu regulamin i proste wyjaśnienie ze scenariuszami, w dniu podpisu aktualizuje ewidencję i tabelę udziałową oraz składa następujące zgłoszenia: {{reports|urząd, zgłoszenie i termin albo "brak, potwierdził doradca podatkowy"}}.</p>
+</section>
+
+<table class="signatures">
+<tr><th>Członek zarządu</th><th>Członek zarządu</th></tr>
+<tr><td>{{signatory_a|imię, nazwisko i funkcja}}</td><td>{{signatory_b|imię, nazwisko i funkcja albo kreska}}</td></tr>
+<tr><td>Data: <span class="blank"></span></td><td>Data: <span class="blank"></span></td></tr>
+<tr><td>Podpis: <span class="blank"></span></td><td>Podpis: <span class="blank"></span></td></tr>
+</table>
+</body>
+</html>

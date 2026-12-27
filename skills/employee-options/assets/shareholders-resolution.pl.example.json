@@ -1,0 +1,73 @@
+{
+  "_note": "PRZYKŁAD ZMYŚLONY. Spółka, osoby i liczby nie istnieją.",
+  "company": {
+    "name": "Notatnik P.S.A.",
+    "register": "KRS 0000000000 (numer zmyślony)",
+    "address": "ul. Przykładowa 1, 00-000 Warszawa"
+  },
+  "resolution_place": "Warszawa",
+  "resolution_date": "15 stycznia 2027",
+  "resolution_number": "1/2027",
+  "procedure": "meeting",
+  "represented": "100%",
+  "instrument": "option",
+  "pool_percent": "10%",
+  "capital_step": "conditional",
+  "existing_source": "",
+  "authorised_body": "",
+  "preemption_excluded": true,
+  "low_price_allowed": false,
+  "lowest_price": "",
+  "management_grants": false,
+  "notice_date": "28 grudnia 2026",
+  "chair": "Anna Przykładowa",
+  "plan_name": "Program Opcji 2027",
+  "plan_version": "1.0 z 15 stycznia 2027",
+  "share_name": "akcje zwykłe serii C",
+  "pool_units": "120 000",
+  "fully_diluted": "1 200 000",
+  "holders": [
+    {
+      "name": "Anna Przykładowa",
+      "units": "504 000",
+      "before": "46,67%",
+      "after": "42,00%"
+    },
+    {
+      "name": "Piotr Zmyślony",
+      "units": "336 000",
+      "before": "31,11%",
+      "after": "28,00%"
+    },
+    {
+      "name": "Fundusz Przykład",
+      "units": "240 000",
+      "before": "22,22%",
+      "after": "20,00%"
+    },
+    {
+      "name": "Pula",
+      "units": "120 000",
+      "before": "0,00%",
+      "after": "10,00%"
+    }
+  ],
+  "conditional_amount": "720 000 zł",
+  "authority_until": "31 grudnia 2042",
+  "circle": "pracownicy, zleceniobiorcy i członkowie organów spółki wskazani zgodnie z regulaminem",
+  "issue_price": "6,00 zł",
+  "administrator": "zarząd",
+  "management_grant_rows": [],
+  "special_signatory": "",
+  "votes_for": "1 080 000",
+  "votes_against": "0",
+  "votes_abstain": "0",
+  "majority": "cztery piąte głosów",
+  "effective": "z chwilą wpisu do rejestru",
+  "signatory_a": "Anna Przykładowa, 504 000 akcji",
+  "signatory_b": "Piotr Zmyślony, 336 000 akcji",
+  "_status": {
+    "reviewed_by": null,
+    "reviewed_on": null
+  }
+}

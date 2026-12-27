@@ -87,6 +87,7 @@ def check_templates(folder, ships):
             document = tool.prepare(path, data)
             errors += [f"{name} with its example: {line.replace('warning: ', '')}" for line in tool.report(document, path, data)]
             tool.docx(document, False)
+            tool.md(document, False)
         except (tool.Problem, ValueError) as error:
             errors.append(f"{name}: {error}")
     return errors

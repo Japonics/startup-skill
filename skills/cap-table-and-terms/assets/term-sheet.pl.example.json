@@ -1,0 +1,231 @@
+{
+  "_status": {
+    "reviewed_by": null,
+    "reviewed_on": null
+  },
+  "_comment": "PRZYKŁAD ZMYŚLONY. Liczby zgadzają się z przykładem umowy wspólników.",
+  "ts": {
+    "version": "2",
+    "date": "8 lutego 2027 r.",
+    "valid_until": "19 lutego 2027 r.",
+    "end": "30 kwietnia 2027 r."
+  },
+  "country": "pl",
+  "company": {
+    "name": "Szklarnia Labs sp. z o.o.",
+    "form": "spółka z ograniczoną odpowiedzialnością",
+    "register": "KRS 0000000000, Sąd Rejonowy w Przykładowie",
+    "signatory": "Lena Wzorcowa, prezes zarządu"
+  },
+  "founders": [
+    {
+      "name": "Lena Wzorcowa"
+    },
+    {
+      "name": "Marek Próbny"
+    }
+  ],
+  "investors": [
+    {
+      "name": "Północny Wiatr Seed ASI sp. z o.o.",
+      "id": "KRS 0000000001",
+      "signatory": "Anna Zmyślona, prezes zarządu"
+    }
+  ],
+  "round": {
+    "amount": "1 000 000",
+    "currency": "zł",
+    "others": false,
+    "pre_money": "4 000 000",
+    "post_money": "5 000 000",
+    "share_price": "5 000",
+    "new_shares": "200",
+    "share_class": "udziały uprzywilejowane co do podziału majątku",
+    "use_of_funds": "rozwój produktu, zatrudnienie dwóch osób w sprzedaży i certyfikację",
+    "tranches": false
+  },
+  "convertibles": false,
+  "cap_table": [
+    {
+      "name": "Lena Wzorcowa",
+      "kind": "założyciel",
+      "before": "420",
+      "before_pct": "52,5",
+      "after": "420",
+      "after_pct": "42"
+    },
+    {
+      "name": "Marek Próbny",
+      "kind": "założyciel",
+      "before": "280",
+      "before_pct": "35",
+      "after": "280",
+      "after_pct": "28"
+    },
+    {
+      "name": "Pula, zarezerwowana",
+      "kind": "pula",
+      "before": "100",
+      "before_pct": "12,5",
+      "after": "100",
+      "after_pct": "10"
+    },
+    {
+      "name": "Północny Wiatr Seed ASI sp. z o.o.",
+      "kind": "inwestor",
+      "before": "0",
+      "before_pct": "0",
+      "after": "200",
+      "after_pct": "20"
+    }
+  ],
+  "pool": {
+    "pct": 10,
+    "basis": "przed inwestycją, w ramach wyceny pre-money",
+    "form": "opcje na prawdziwe udziały"
+  },
+  "preference": {
+    "type": "non_participating",
+    "multiple": 1,
+    "carve_out": true,
+    "carve_out_pct": 10
+  },
+  "exit_examples": [
+    {
+      "price": "2 500 000 zł",
+      "investors": "1 055 556 zł",
+      "others": "1 444 444 zł"
+    },
+    {
+      "price": "5 000 000 zł",
+      "investors": "1 111 111 zł",
+      "others": "3 888 889 zł"
+    },
+    {
+      "price": "15 000 000 zł",
+      "investors": "3 333 333 zł",
+      "others": "11 666 667 zł"
+    }
+  ],
+  "antidilution": {
+    "type": "broad_weighted_average",
+    "until": "18 marca 2030 r.",
+    "pay_to_play": true
+  },
+  "preemption": {
+    "days": 30
+  },
+  "board": {
+    "body": "rada nadzorcza",
+    "founder_seats": 2,
+    "investor_seats": 1,
+    "independent": false,
+    "observer": false
+  },
+  "reserved": {
+    "majority_pct": 67,
+    "spend_limit": "40 000 zł",
+    "debt_limit": "75 000 zł",
+    "related_limit": "10 000 zł",
+    "pay_limit": "180 000 zł",
+    "answer_days": 10,
+    "silence": "consent"
+  },
+  "info": {
+    "period": "miesiąc",
+    "monthly_days": 20,
+    "annual_days": 120
+  },
+  "transfer": {
+    "lock_until": "18 marca 2030 r.",
+    "founder_free_pct": 10
+  },
+  "rofr": {
+    "days": 30
+  },
+  "tag": {
+    "threshold_pct": 50
+  },
+  "drag": {
+    "majority_pct": 60,
+    "investor_consent": true,
+    "founder_consent": true,
+    "founder_consent_until": "18 marca 2030 r.",
+    "min_price": "8 000 000",
+    "currency": "zł"
+  },
+  "vesting": {
+    "on": true,
+    "step": "co miesiąc",
+    "months": 48,
+    "start": "18 marca 2027 r.",
+    "cliff_months": 12,
+    "credit": "25 procent Udziałów każdego Założyciela jest nabyte z dniem podpisania umowy",
+    "unearned_price": "kwota, którą Założyciel za nie zapłacił",
+    "acceleration": "double",
+    "double_months": 12
+  },
+  "founder_time": "pełny wymiar",
+  "compete": {
+    "after": true,
+    "after_months": 12
+  },
+  "warranties": {
+    "given": true,
+    "by": "Spółka i Założyciele",
+    "founder_cap": "120 000 zł"
+  },
+  "conditions": [
+    "badanie Spółki nie wykazało niczego, co zmienia cenę lub ryzyko",
+    "wszystkie prawa do produktu są przeniesione na Spółkę",
+    "wspólnicy uzgodnili nową treść umowy Spółki",
+    "komitet inwestycyjny Inwestora zatwierdził dokumenty końcowe"
+  ],
+  "diligence": {
+    "scope": "Udziały, prawa do produktu, umowy z klientami, podatki i dane osobowe",
+    "until": "5 marca 2027 r."
+  },
+  "timetable": [
+    {
+      "step": "Dokumenty do badania są w repozytorium",
+      "who": "Spółka",
+      "by": "12 lutego 2027 r."
+    },
+    {
+      "step": "Pierwsze projekty dokumentów końcowych",
+      "who": "prawnik Inwestora",
+      "by": "26 lutego 2027 r."
+    },
+    {
+      "step": "Podpisanie umowy wspólników z podpisami poświadczonymi przez notariusza",
+      "who": "wszyscy",
+      "by": "18 marca 2027 r."
+    },
+    {
+      "step": "Uchwała i objęcie Udziałów u notariusza, wpłata, wniosek do KRS",
+      "who": "wszyscy",
+      "by": "30 kwietnia 2027 r."
+    }
+  ],
+  "documents": "umowa wspólników z warunkami inwestycji, uchwała o podwyższeniu kapitału i zmianie umowy Spółki",
+  "drafting_side": "prawnik Inwestora",
+  "secrecy": {
+    "years": 2
+  },
+  "nda_exists": false,
+  "exclusivity": {
+    "on": true,
+    "until": "26 marca 2027 r.",
+    "exceptions": "dwaj aniołowie wskazani w repozytorium, banki i instytucje dotacyjne",
+    "stall_days": 7
+  },
+  "costs": {
+    "type": "company_cap",
+    "cap": "30 000 zł"
+  },
+  "law": {
+    "name": "polskie",
+    "place": "Warszawa"
+  },
+  "exit_assumption": "z puli nie wydano żadnych Udziałów"
+}

@@ -1,0 +1,96 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="review" content="lawyer">
+<title>Register of intellectual property</title>
+</head>
+<body>
+<h1>Register of intellectual property</h1>
+<p class="meta">{{company.name|full company name}}, {{company.register|register and number}} &middot; State on {{date|date}} &middot; Kept by {{keeper|name}}</p>
+
+<aside class="note"><strong>What it is for.</strong> The list an investor, a buyer or a bank asks for, and the schedule that goes behind the warranties in an investment agreement. Update it every quarter and before every round. <strong>Tell the truth about gaps.</strong> A gap you disclose is a task. A gap they find is a reason to lower the price or a claim after closing. The lawyer checks it before it goes into the data room.</aside>
+<aside class="note"><strong>What stays out.</strong> No source code, no passwords, no content of a trade secret, no private addresses. Name the secret, do not explain it.</aside>
+
+<h2>1. Trade marks</h2>
+<table data-if="has_marks" data-label="the company owns or uses registered marks or applications">
+<thead><tr><th>Mark</th><th>Office and number</th><th>Owner in the register</th><th>Classes</th><th>Status and next date</th></tr></thead>
+<tbody>
+<tr data-each="marks"><td>{{.mark|name or logo}}</td><td>{{.number|office and number}}</td><td>{{.owner|exact name}}</td><td>{{.classes|numbers}}</td><td>{{.status|registered, applied for, opposed; renewal or deadline}}</td></tr>
+</tbody>
+</table>
+<p data-if="!has_marks">None. Names in use without registration: {{unregistered|names and since when}}.</p>
+
+<h2>2. Domains and accounts</h2>
+<table>
+<thead><tr><th>Domain or account</th><th>Holder of record</th><th>Renewal</th><th>Who has access</th></tr></thead>
+<tbody>
+<tr data-each="domains"><td>{{.name|domain, app store or social media account}}</td><td>{{.holder|company, not a person}}</td><td>{{.renewal|date}}</td><td>{{.access|role, at least two people}}</td></tr>
+</tbody>
+</table>
+
+<h2>3. Software and other works</h2>
+<table>
+<thead><tr><th>Work</th><th>Where</th><th>Authors</th><th>Document that gives the company the rights</th><th>State</th></tr></thead>
+<tbody>
+<tr data-each="works"><td>{{.work|product, module, design, content}}</td><td>{{.place|repository or folder}}</td><td>{{.authors|roles or names}}</td><td>{{.document|title, date, form of signature}}</td><td>{{.state|covered, gap or unknown}}</td></tr>
+</tbody>
+</table>
+<p>Details for each author: {{ownership_table|file and date of the ownership table}}. Open-source components: {{oss_inventory|file and date of the inventory}}.</p>
+<aside class="note">Employees are covered by law only for software written in the course of the job. Everyone else needs a signed document in the right form. See references/ownership-by-country.md.</aside>
+
+<h2>4. Designs, patents and utility models</h2>
+<table data-if="has_designs" data-label="registered or filed designs, patents or utility models exist">
+<thead><tr><th>Right</th><th>Office and number</th><th>Owner</th><th>Status and next date</th></tr></thead>
+<tbody>
+<tr data-each="designs"><td>{{.right|what it protects}}</td><td>{{.number|office and number}}</td><td>{{.owner|exact name}}</td><td>{{.status|status, next fee or deadline}}</td></tr>
+</tbody>
+</table>
+<p data-if="!has_designs">None registered or filed.</p>
+<p>Designs shown to the public in the last twelve months and not registered: {{unregistered_designs|what and since when, or none}}.</p>
+<aside class="note">In the EU a design can still be registered within twelve months after its own designer first showed it (Regulation (EU) 2026/715, Art. 8(2)). The date matters, so keep it here. Patents have no such general period in Europe: do not show an invention before you have asked a patent attorney.</aside>
+
+<h2>5. Rights we use from others</h2>
+<table data-if="has_in" data-label="the product depends on licences from others">
+<thead><tr><th>What</th><th>From whom</th><th>Contract and end</th><th>Survives a sale of the company?</th></tr></thead>
+<tbody>
+<tr data-each="licences_in"><td>{{.what|software, data, model, brand, font}}</td><td>{{.from|name}}</td><td>{{.contract|title, date, end}}</td><td>{{.change|yes, no, or needs consent}}</td></tr>
+</tbody>
+</table>
+<p data-if="!has_in">None, apart from ordinary standard software and open source.</p>
+
+<h2>6. Rights we gave to others</h2>
+<table data-if="has_out" data-label="others hold licences, pledges or options over the company's rights">
+<thead><tr><th>What</th><th>To whom</th><th>Exclusive?</th><th>Contract and end</th></tr></thead>
+<tbody>
+<tr data-each="licences_out"><td>{{.what|right}}</td><td>{{.to|name, or kind of customer}}</td><td>{{.exclusive|yes or no}}</td><td>{{.contract|title, date, end}}</td></tr>
+</tbody>
+</table>
+<p data-if="!has_out">Only ordinary, non-exclusive use by customers under the company's terms.</p>
+
+<h2>7. Trade secrets</h2>
+<table>
+<thead><tr><th>Secret, by name only</th><th>Who knows it</th><th>How it is protected</th></tr></thead>
+<tbody>
+<tr data-each="secrets"><td>{{.name|for example: pricing model, or none}}</td><td>{{.who|roles}}</td><td>{{.how|access rights, marking, confidentiality duties}}</td></tr>
+</tbody>
+</table>
+<aside class="note">Without reasonable steps there is no trade secret in law (Directive (EU) 2016/943, Art. 2(1)(c)). This table is part of the proof.</aside>
+
+<h2>8. Disputes and claims</h2>
+<p>{{disputes|oppositions, warning letters, court cases, claims by former founders, employers, universities or funding bodies, or none known}}</p>
+
+<h2>9. Open gaps</h2>
+<table data-if="has_gaps" data-label="something is missing or uncertain">
+<thead><tr><th>Gap</th><th>Risk</th><th>Repair</th><th>Who and by when</th></tr></thead>
+<tbody>
+<tr data-each="gaps"><td>{{.gap|what is missing}}</td><td>{{.risk|high, medium or low, and why}}</td><td>{{.repair|document or step}}</td><td>{{.owner|name, date}}</td></tr>
+</tbody>
+</table>
+<p data-if="!has_gaps">None known on the date above.</p>
+
+<h2>10. Confirmation</h2>
+<p>{{confirmed_by|name and function}} compared every line with the document or the public register on {{checked_on|date}}. What could not be checked: {{unchecked|points, or none}}.</p>
+<aside class="note">This is a working record, not a warranty. The warranties are in the investment agreement, and the lawyer decides how this list is attached to it.</aside>
+</body>
+</html>

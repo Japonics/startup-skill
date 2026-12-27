@@ -112,11 +112,11 @@ To hand a document over, export it. The script reads Markdown, needs no installa
 
 ```bash
 python3 scripts/document.py check startup/legal/privacy-policy.<lang>.md                                  # text in [square brackets] is still missing
-python3 scripts/document.py render startup/legal/privacy-policy.<lang>.md --out startup/legal/privacy-policy.<lang> --pdf --docx --lang <lang>
+python3 scripts/document.py render startup/legal/privacy-policy.<lang>.md --out startup/legal/privacy-policy.<lang> --pdf --lang <lang>
 python3 scripts/document.py compare startup/legal/privacy-policy.<lang>.md returned.docx --out startup/legal/changes.md
 ```
 
-Before the final export move the change log, the lawyer list and the gaps into `privacy/lawyer-brief.md`: the script prints everything in the file. The policy itself is published as a web page; the PDF and Word file are for the lawyer and the version archive. `--lang` takes en, pl, de, fr, nl or et. The export stays marked as a draft. `--final` works only when nothing is missing and `--reviewed-by` and `--reviewed-on` carry the name and date the founder gave you; never fill them in yourself. After `compare`, go through every difference: accept, refuse or answer. It also lists changes made in Word without tracking.
+Before the final export move the change log, the lawyer list and the gaps into `privacy/lawyer-brief.md`: the script prints everything in the file. The policy itself is published as a web page; a PDF is for the lawyer and the version archive, made when it is needed. `--lang` takes en, pl, de, fr, nl or et. The export stays marked as a draft. `--final` works only when nothing is missing and `--reviewed-by` and `--reviewed-on` carry the name and date the founder gave you; never fill them in yourself. After `compare`, go through every difference: accept, refuse or answer. It also lists changes made in Word without tracking.
 
 ## Output
 

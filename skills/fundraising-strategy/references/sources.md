@@ -44,6 +44,9 @@ How to read this page: a source under "Opened for this skill" was opened by the 
 - [MongoDB for Startups](https://www.mongodb.com/solutions/startups) — Eligibility, no agencies, validity from activation. (opened 2026-12-25)
 - [NVIDIA Inception](https://www.nvidia.com/en-us/startups/) — What the programme offers. (opened 2026-12-25)
 
+### Public offers in Poland
+- [Kodeks spółek handlowych, Dz.U. 2024 item 18](https://api.sejm.gov.pl/eli/acts/DU/2024/18/text.pdf) — Art. 182[1], 257[1], 595[1], 595[2]: no offer or promotion of sp. z o.o. shares to an unspecified audience (opened 2026-12-27)
+
 ## From the Startup Cookbook
 
 ### [Do you need funding at all](https://japonics.io/startups/cookbook/do-you-need-funding)

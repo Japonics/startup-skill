@@ -1,0 +1,121 @@
+{
+  "_status": {
+    "reviewed_by": null,
+    "reviewed_on": null
+  },
+  "_note": "Invented company, people and numbers. Shows a complete data file, not a recommendation.",
+  "as_of": "4 January 2028",
+  "next_review": "10 January 2029",
+  "facts": {
+    "employees": 4,
+    "turnover": "EUR 0.3 million",
+    "size": "small",
+    "activity": "business customers in the EU, AI feature"
+  },
+  "applies": [
+    {
+      "duty": "Annual report: approve and file",
+      "basis": "Commercial Code § 179(4)",
+      "owner": "Ada Example",
+      "checker": "accountant",
+      "when": "30 June 2028",
+      "evidence": "register confirmation"
+    },
+    {
+      "duty": "Beneficial owners: yearly check",
+      "basis": "Regulation (EU) 2024/1624 Art. 63",
+      "owner": "Bo Example",
+      "checker": "lawyer",
+      "when": "10 January 2028",
+      "evidence": "owner-record.pdf"
+    },
+    {
+      "duty": "Record of processing activities",
+      "basis": "GDPR Art. 30",
+      "owner": "Bo Example",
+      "checker": "lawyer",
+      "when": "kept current",
+      "evidence": "data-map.md"
+    }
+  ],
+  "has_checks": true,
+  "checks": [
+    {
+      "duty": "Does the AI feature create duties under the AI Act?",
+      "reason": "it ranks applicants for berths",
+      "who": "lawyer",
+      "by": "31 January 2028"
+    }
+  ],
+  "not_applicable": [
+    {
+      "duty": "Internal reporting channel",
+      "reason": "4 people, threshold 50"
+    },
+    {
+      "duty": "NIS2",
+      "reason": "cloud service, but a small enterprise"
+    },
+    {
+      "duty": "CSRD",
+      "reason": "far below both thresholds"
+    }
+  ],
+  "has_calendar": true,
+  "calendar": [
+    {
+      "date": "31 March 2028",
+      "what": "Draft accounts from the accountant",
+      "basis": "own plan",
+      "owner": "Ada Example"
+    },
+    {
+      "date": "30 June 2028",
+      "what": "Annual report filed",
+      "basis": "Commercial Code § 179(4)",
+      "owner": "Ada Example"
+    }
+  ],
+  "has_contracts": true,
+  "contracts": [
+    {
+      "name": "Pilot, Port Example AS",
+      "value": "EUR 24,000 a year",
+      "ends": "renews 1 September 2028",
+      "notice": "1 July 2028",
+      "duties": "liability insurance, monthly report",
+      "file": "contracts/port.pdf"
+    }
+  ],
+  "has_insurance": true,
+  "insurance": [
+    {
+      "risk": "professional liability and cyber",
+      "policy": "Insurer Example, 0001",
+      "limit": "EUR 500,000",
+      "until": "31 August 2028",
+      "why": "contract with Port Example AS"
+    }
+  ],
+  "retention": [
+    {
+      "what": "Accounts, vouchers, contracts",
+      "how_long": "7 years, Accounting Act § 12",
+      "where": "accountant and company folder",
+      "owner": "Ada Example"
+    },
+    {
+      "what": "Applications of rejected candidates",
+      "how_long": "as set in the notice to candidates",
+      "where": "recruitment mailbox",
+      "owner": "Bo Example"
+    }
+  ],
+  "prepared_by": "Bo Example",
+  "board_name": "Ada Example",
+  "company": {
+    "name": "Quaymark OÜ",
+    "register": "Estonian commercial register 00000000",
+    "country": "Estonia"
+  }
+}

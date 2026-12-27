@@ -9,7 +9,7 @@ No prices here: they differ by country, city and field, and they change. Ask thr
 | gaps in the draft | questions back and forth | `python3 scripts/review_pack.py scan startup` and fill the gaps |
 | no question asked | the reviewer checks everything | numbered questions, risks first |
 | ten versions by email | reading twice | one version, named, with SHA-256 |
-| PDF only | retyping | Word file for changes, PDF for reading |
+| PDF only | retyping | a file the reviewer can edit, PDF for reading |
 | decisions still open | drafting variants | decide first, or ask that one question only |
 | everything at once | no priority | order from `priority-order.md` |
 | urgent | surcharge and mistakes | send it when the draft is ready, not when the customer waits |

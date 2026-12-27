@@ -1,0 +1,324 @@
+{
+  "_note": "Osoby i spółka są zmyślone. Trzy rzeczy do zauważenia: spółka dopiero powstanie, więc ofertę podpisuje się drugi raz po wpisie do rejestru; Jan ma jeszcze etat; sp. z o.o. wymaga podpisów poświadczonych przez notariusza.",
+  "_status": {
+    "reviewed_by": null,
+    "reviewed_on": null
+  },
+  "legal_form": "spzoo",
+  "governing_law": "polskie",
+  "date": "15 stycznia 2027 r.",
+  "company_stage": "planned",
+  "founders": [
+    {
+      "name": "Anna Przykładowa",
+      "id": "ur. 3 marca 1990 r.",
+      "address": "Poznań",
+      "email": "anna@example.org"
+    },
+    {
+      "name": "Jan Przykładowy",
+      "id": "ur. 9 czerwca 1988 r.",
+      "address": "Gniezno",
+      "email": "jan@example.org"
+    }
+  ],
+  "firm": {
+    "name": "Northlamp sp. z o.o.",
+    "seat": "Poznań",
+    "register": "KRS 0000000000",
+    "signatory": "Cezary Przykładowy, pełnomocnik powołany uchwałą wspólników z dnia 14 stycznia 2027 r."
+  },
+  "formation": {
+    "deadline": "1 marca 2027 r.",
+    "costs": "proporcjonalnie do Udziałów",
+    "confirm_days": 14
+  },
+  "project": "internetowe narzędzie do układania grafików w gabinetach stomatologicznych",
+  "goals": {
+    "aim": "z narzędzia korzysta 500 gabinetów, a Spółka utrzymuje się z klientów",
+    "profit": "inwestowany, dopóki na koncie nie ma dwunastu miesięcznych kosztów",
+    "investors": "tylko jeżeli wszyscy założyciele zdecydują o wejściu do drugiego kraju"
+  },
+  "areas": [
+    {
+      "area": "Produkt i kod",
+      "owner": "Jan",
+      "alone": "technologia, kolejność prac",
+      "together": "zakończenie linii produktu"
+    },
+    {
+      "area": "Klienci i sprzedaż",
+      "owner": "Anna",
+      "alone": "rabaty do 20%",
+      "together": "umowy dłuższe niż dwa lata"
+    },
+    {
+      "area": "Finanse i sprawy prawne",
+      "owner": "Anna",
+      "alone": "płatności w budżecie",
+      "together": "pożyczki, poręczenia"
+    }
+  ],
+  "roles": {
+    "board": "Anna i Jan",
+    "signing": "dwóch członków zarządu łącznie"
+  },
+  "time": [
+    {
+      "founder": "Anna",
+      "hours": 40,
+      "full_time": "od teraz",
+      "otherwise": "nie dotyczy"
+    },
+    {
+      "founder": "Jan",
+      "hours": 20,
+      "full_time": "1 kwietnia 2027 r.",
+      "otherwise": "po dalszych 60 dniach zasady odejścia"
+    }
+  ],
+  "outside": {
+    "allowed": "obecny etat Jana do 31 marca 2027 r.",
+    "ties": "brak",
+    "secret": "dane klientów, kod, ceny, finanse i plany",
+    "forbidden": "oprogramowanie do układania grafików dla gabinetów lekarskich i stomatologicznych"
+  },
+  "pay": {
+    "salary": "brak, dopóki miesięczne przychody nie pokryją kosztów przez trzy kolejne miesiące, potem równe dla obojga",
+    "expenses": "powyżej limitu z pkt o decyzjach zgodę daje wcześniej drugi założyciel"
+  },
+  "has_loans": true,
+  "loans": [
+    {
+      "lender": "Anna",
+      "amount": "24 000 zł",
+      "terms": "umowa pożyczki zawarta po wpisie Spółki, zwrot do 31 grudnia 2028 r., bez odsetek"
+    }
+  ],
+  "equity": [
+    {
+      "holder": "Anna",
+      "shares": 55,
+      "stake": 55,
+      "price": "2 750 zł"
+    },
+    {
+      "holder": "Jan",
+      "shares": 45,
+      "stake": 45,
+      "price": "2 250 zł"
+    }
+  ],
+  "split": {
+    "reason": "Anna pracuje nad tym w pełnym wymiarze o pół roku dłużej, a Jan dołącza na pełny wymiar w kwietniu",
+    "review": "Jan nie zacznie pracować w pełnym wymiarze do 31 maja 2027 r.",
+    "dilution": "pula 10% po zatrudnieniu pierwszego pracownika, maleje udział obojga"
+  },
+  "has_contributions": true,
+  "contributions": [
+    {
+      "founder": "Jan",
+      "what": "dwa serwery testowe",
+      "when": "15 marca 2027 r.",
+      "as": "świadczenie bez zwrotu"
+    }
+  ],
+  "ip_mode": "promise",
+  "ip_days": 14,
+  "ip_from": "wpisu Spółki do rejestru",
+  "assets": [
+    {
+      "item": "Repozytorium kodu",
+      "maker": "Jan",
+      "holder": "prywatne konto Jana",
+      "contract": "brak",
+      "action": "przeniesienie na Spółkę w ciągu 14 dni od wpisu"
+    },
+    {
+      "item": "Domena",
+      "maker": "Anna",
+      "holder": "Anna",
+      "contract": "brak",
+      "action": "przeniesienie na Spółkę w ciągu 14 dni od wpisu"
+    },
+    {
+      "item": "Logo",
+      "maker": "Cyryl, freelancer",
+      "holder": "Anna",
+      "contract": "zamówienie z 5 listopada 2026 r.",
+      "action": "pisemne przeniesienie praw przez Cyryla do 29 stycznia 2027 r."
+    }
+  ],
+  "vesting": {
+    "period": 48,
+    "cliff": 12,
+    "start": "1 lutego 2027 r.",
+    "steps": "monthly"
+  },
+  "has_credit": true,
+  "credits": [
+    {
+      "founder": "Anna",
+      "months": 6
+    },
+    {
+      "founder": "Jan",
+      "months": 0
+    }
+  ],
+  "pause_hours": 15,
+  "leave_months": 6,
+  "acceleration": "double",
+  "acceleration_months": 12,
+  "illness_months": 6,
+  "cure_days": 21,
+  "late_full_time": "neutral",
+  "late_days": 60,
+  "category_days": 30,
+  "objection_days": 21,
+  "difference": "złożona do depozytu notarialnego do czasu rozstrzygnięcia",
+  "reclassify": true,
+  "reclassify_months": 12,
+  "unearned_price": "lower",
+  "good_earned": "keep",
+  "neutral_earned": "keep",
+  "bad_earned": "discount",
+  "bad_discount": 30,
+  "round_months": 12,
+  "agree_days": 21,
+  "expert_body": "Polska Izba Biegłych Rewidentów",
+  "cost_shift": 20,
+  "buyer_order": "founders",
+  "leaving": {
+    "window": 90
+  },
+  "mechanism": "option",
+  "option_end": "30 czerwca 2031 r.",
+  "transfer_days": 30,
+  "attorney": true,
+  "attorney_name": "Dorota Przykładowa, radczyni prawna, a w razie przeszkody jej wskazany zastępca",
+  "in_articles": true,
+  "payment": "instalments",
+  "instalments": 12,
+  "interest": "odsetki ustawowe",
+  "security": "zastaw na przeniesionych Udziałach",
+  "top_up": true,
+  "top_up_months": 12,
+  "handover_days": 14,
+  "settle_days": 30,
+  "loan_months": 12,
+  "kept_votes": true,
+  "secrecy_years": 3,
+  "holding_percent": 2,
+  "nc_after": true,
+  "nc_months": 6,
+  "nc_territory": "Polska i Czechy",
+  "nc_pay": "paid",
+  "nc_amount": "połowa średniego miesięcznego wynagrodzenia z ostatniego roku",
+  "nc_release": 30,
+  "nonsolicit_months": 12,
+  "penalty": true,
+  "penalty_amount": "20 000 zł",
+  "joint": "all",
+  "joint_percent": 75,
+  "debt_limit": "20 000 zł",
+  "contract_limit": "40 000 zł",
+  "has_extra_decision": true,
+  "extra_decision": "otwarcie biura albo zatrudnienie poza Polską",
+  "decisions": {
+    "limit": "2 000 zł na jedną rzecz"
+  },
+  "answer_days": 7,
+  "pause_days": 7,
+  "mediator": "mediator z listy ośrodka przy izbie radców prawnych",
+  "mediation_days": 21,
+  "casting": "owner",
+  "casting_person": "Dorota Przykładowa",
+  "buyout": "expert",
+  "choice_days": 45,
+  "no_buyout_months": 24,
+  "sale": {
+    "lock": "1 lutego 2031 r."
+  },
+  "preempt_days": 30,
+  "sell_days": 90,
+  "tag": true,
+  "tag_percent": 25,
+  "drag": true,
+  "drag_percent": 75,
+  "drag_from": "1 lutego 2029 r.",
+  "drag_floor": "4 000 000 zł",
+  "heirs": "buy",
+  "life": {
+    "spouse": "zgoda małżonka na tę umowę, z podpisem poświadczonym przez notariusza",
+    "spouse_date": "29 stycznia 2027 r."
+  },
+  "dispute_route": "court",
+  "courts": "Poznań",
+  "arbitration": "sąd arbitrażowy przy izbie gospodarczej, według swojego regulaminu",
+  "arbitrators": "jeden",
+  "arbitration_place": "Poznań",
+  "arbitration_language": "polski",
+  "term_end": "31 grudnia 2036 r.",
+  "review": {
+    "date": "1 lutego",
+    "events": "nowa rola, nowy wspólnik, przejście Jana na pełny wymiar"
+  },
+  "form": "pisemna z podpisami poświadczonymi przez notariusza",
+  "schedule": [
+    {
+      "founder": "Anna",
+      "date": "1 sierpnia 2027 r.",
+      "earned": 13,
+      "unearned": 42
+    },
+    {
+      "founder": "Anna",
+      "date": "1 lutego 2028 r.",
+      "earned": 20,
+      "unearned": 35
+    },
+    {
+      "founder": "Anna",
+      "date": "1 lutego 2029 r.",
+      "earned": 34,
+      "unearned": 21
+    },
+    {
+      "founder": "Anna",
+      "date": "1 lutego 2030 r.",
+      "earned": 48,
+      "unearned": 7
+    },
+    {
+      "founder": "Anna",
+      "date": "1 sierpnia 2030 r.",
+      "earned": 55,
+      "unearned": 0
+    },
+    {
+      "founder": "Jan",
+      "date": "1 lutego 2028 r.",
+      "earned": 11,
+      "unearned": 34
+    },
+    {
+      "founder": "Jan",
+      "date": "1 lutego 2029 r.",
+      "earned": 22,
+      "unearned": 23
+    },
+    {
+      "founder": "Jan",
+      "date": "1 lutego 2030 r.",
+      "earned": 33,
+      "unearned": 12
+    },
+    {
+      "founder": "Jan",
+      "date": "1 lutego 2031 r.",
+      "earned": 45,
+      "unearned": 0
+    }
+  ]
+}

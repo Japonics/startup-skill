@@ -1,11 +1,11 @@
 ---
 name: ip-and-open-source
-description: Checks that a startup owns what it sells and produces three things - an IP ownership table with gaps and the fix for each, an open-source inventory with licence risks and a team licence policy, and a trademark plan with offices, classes and dated fees. Use when a founder asks "does the company own the code", "our freelancer wrote the app, is it ours", "we built it before incorporating", "do I need an IP assignment", "can I use this GPL or AGPL library", "what licences are in our dependencies", "which licence should we open-source under", "should I register a trademark", "EUIPO or national", or when an investor asks for proof of IP. Covers employees, contractors and founders in Poland, Germany, France, the Netherlands, Estonia and the UK, AI-generated code, SBOMs and the SME Fund. Includes an offline script that lists dependency licences. Not for patents. Not for who owns AI output as such, use `ai-act-check`. Not for the founders' agreement, use `founders-agreement`.
+description: Checks that a startup owns what it sells and prepares the papers - an IP ownership table with fixes, transfers of rights from founders, contractors and employees, an open-source inventory and licence policy, and the trademark file (clearance record, filing brief, transfer, licence, coexistence agreement, IP register for the data room, plan for a warning letter). Use when a founder asks "does the company own the code", "our freelancer wrote the app, is it ours", "do I need an IP assignment", "can I use this GPL or AGPL library", "should I register a trademark", "EUIPO or national", "the trademark is in my name, move it to the company", "we got a cease and desist letter", or when an investor asks for proof of IP. Covers Poland, Germany, France, the Netherlands, Estonia and the UK, AI-generated code, SBOMs and the SME Fund. Includes an offline licence script. Not for patents. Not for who owns AI output as such, use `ai-act-check`. Not for the founders' agreement, use `founders-agreement`.
 license: MIT
 metadata:
   author: Japonics
-  version: "1.2.0"
-  knowledge-date: "2026-12-25"
+  version: "1.3.0"
+  knowledge-date: "2026-12-27"
   stage: legal
 ---
 
@@ -35,13 +35,13 @@ The cookbook articles behind this skill have not yet been reviewed by a lawyer. 
 
 Read `startup/brief.md`, `startup/founders/`, `startup/company/`, `startup/build/` and `startup/legal/` if they exist. If you have access to the repository, read its history and manifests yourself instead of asking.
 
-Three parts. Run the ones the request needs; an investor's due diligence needs all three.
+Three parts. Run the ones the request needs; an investor's due diligence needs all three, and the IP register (step C6) on top.
 
 | Part | Question | Result |
 |---|---|---|
 | A. Ownership | Did everyone who made the product transfer their rights to the company, validly? | Ownership table with gaps |
 | B. Open source | Whose code is inside, and do its licences allow how we ship? | Inventory, risks, policy |
-| C. Trademark | Is the name free and where do we protect it? | Trademark plan |
+| C. Trademark | Is the name free, where do we protect it, and does the company own the mark? | Trademark plan and papers |
 
 Ask only what you cannot find:
 
@@ -70,7 +70,7 @@ Commit authors are evidence, not the full list: pair programming, squashed merge
 
 **A4. Check the special cases** (same reference, sections 8 to 10): work before incorporation; work done while employed elsewhere or at a university; code produced with AI assistants; code from a previous startup; open-source contributions by outsiders to the company's repository.
 
-**A5. Write the table and the repair plan.** Use `assets/ownership-table.md`. Each gap gets a severity, the fix, and who signs. Load `references/assignment-checklist.md` for what the repairing document must contain per country, and prepare the brief for the lawyer: authors, countries, contract types, repositories, dates. Where the gap is a missing or doubtful transfer, fill in `assets/ip-assignment.html` (Tools), one document for each author: it covers work made before and after formation, by a founder or a contractor, with the wording switched by the author's country. In Germany it grants exclusive rights of use, because copyright cannot be transferred there. Order the repair as the cookbook advises: start with people still on good terms, sign a transfer of existing work listing repositories and a cut-off date, and if someone refuses, estimate the cost of rewriting their part.
+**A5. Write the table and the repair plan.** Use `assets/ownership-table.md`. Each gap gets a severity, the fix, and who signs. Load `references/assignment-checklist.md` for what the repairing document must contain per country, and prepare the brief for the lawyer: authors, countries, contract types, repositories, dates. Where the gap is a missing or doubtful transfer, fill in `assets/ip-assignment.html` (Tools), one document for each author: it covers work made before and after formation, by a founder, a contractor or an employee, with the wording switched by the author's country. In Germany it grants exclusive rights of use, because copyright cannot be transferred there. Order the repair as the cookbook advises: start with people still on good terms, sign a transfer of existing work listing repositories and a cut-off date, and if someone refuses, estimate the cost of rewriting their part.
 
 Also check that the company holds the keys: repository, cloud, domain and app store accounts in the company's name. Access is not a right, and a right without access is not much use. `launch-readiness` covers accounts.
 
@@ -108,7 +108,21 @@ Load `references/trademarks.md`.
 
 **C5. Plan.** Word mark before logo; file in the company's name; check at EUIPO whether an SME Fund call is open before paying; put the opposition period and the renewal date in the calendar. Write `assets/trademark-plan.md`.
 
-Done when: the plan states the name's registrability risk, the search result with date, classes, offices, fees with the page and day read, and the next action with its owner.
+**C6. Prepare the papers the case needs.** Load `references/trademark-documents-by-country.md` first: a transfer in the wrong form is void.
+
+| Situation | Document |
+|---|---|
+| Before money is spent on a name | `trademark-clearance`: what was searched, where, when, and the decision |
+| Handing the filing to an attorney | `trademark-filing-brief`: owner, mark, goods in plain words, countries, priority |
+| The mark is in a founder's, a holding's or an agency's name | `trademark-assignment`: moves it to the company. The better answer for the main brand |
+| The owner keeps the mark | `trademark-licence`: the company may use it, also after a founder leaves, with a right to buy |
+| An opposition or a dispute ends in a settlement | `trademark-coexistence`. Lawyer first, the other side second |
+| An investor, a buyer or a bank asks what the company owns | `ip-register`: with the gaps, never without them |
+| A warning letter arrived | `assets/warning-letter-plan.md`. First line of your reply: do not answer it, do not sign, call a lawyer today, note the deadline |
+
+A logo carries copyright too. The mark's transfer does not move it: the designer signs `ip-assignment`. A design (icon, screen, packaging) can be registered within twelve months after the designer first showed it in public, so ask for that date.
+
+Done when: the plan states the name's registrability risk, the search result with date, classes, offices, fees with the page and day read, and the next action with its owner; and each paper from C6 is a draft with the form of signature named for its country.
 
 ### Hand over
 
@@ -143,12 +157,32 @@ The transfer of rights, one file for each author:
 ```bash
 python3 scripts/document.py start assets/ip-assignment.html startup/legal/ip/ip-assignment-<author>.json     # empty data file with every field
 python3 scripts/document.py check assets/ip-assignment.html startup/legal/ip/ip-assignment-<author>.json     # what is missing
-python3 scripts/document.py render assets/ip-assignment.html startup/legal/ip/ip-assignment-<author>.json --out startup/legal/ip/ip-assignment-<author> --pdf --docx
+python3 scripts/document.py render assets/ip-assignment.html startup/legal/ip/ip-assignment-<author>.json --out startup/legal/ip/ip-assignment-<author> --md
 ```
 
-If the author works in Poland, use the Polish agreement `assets/ip-assignment.pl.html` in all three commands: `python3 scripts/document.py render assets/ip-assignment.pl.html startup/legal/ip/ip-assignment-<author>.json --out startup/legal/ip/ip-assignment-<author> --pdf --docx`. It has no `law` and adds `board_member` (a board member needs a proxy on the company's side). Dates are written out (`20 grudnia 2026 roku`), so that a sentence does not end with two full stops.
+Markdown is enough to read, correct and discuss. When the founder asks for a file to sign or send, use `--pdf` in place of `--md`; `--docx` makes a Word file if the other side wants one.
 
-Decisions: `law` (pl, de, fr, nl, ee, uk, other: the author's country), founder or contractor, existing and future work, when the rights pass, how the fee is set. The filled example next to the template shows every field; its companies are invented. Take values from the founder, leave unknown ones null, and never fill in `_status.reviewed_by` yourself. `--notes` prints an internal copy with the explanations: it does not go to the other side.
+If the author works in Poland, use the Polish agreement `assets/ip-assignment.pl.html` in all three commands: `python3 scripts/document.py render assets/ip-assignment.pl.html startup/legal/ip/ip-assignment-<author>.json --out startup/legal/ip/ip-assignment-<author> --md`. It has no `law`. In both, `board_member` adds the person who signs for the company in place of an author who sits on its board. Dates are written out (`20 grudnia 2026 roku`), so that a sentence does not end with two full stops.
+
+Decisions: `law` (pl, de, fr, nl, ee, uk, other: the author's country), founder, contractor or employee, existing and future work, when the rights pass, how the fee is set. The trademark papers work the same way. Each has an English version for a company in an EU country and a Polish one under Polish law (`.pl.html`):
+
+```bash
+python3 scripts/document.py start  assets/trademark-assignment.html startup/legal/ip/trademark-assignment.json
+python3 scripts/document.py render assets/trademark-assignment.html startup/legal/ip/trademark-assignment.json --out startup/legal/ip/trademark-assignment --md
+```
+
+| Template | Polish | Who checks |
+|---|---|---|
+| `assets/trademark-clearance.html` | `assets/trademark-clearance.pl.html` | trade mark attorney |
+| `assets/trademark-filing-brief.html` | `assets/trademark-filing-brief.pl.html` | trade mark attorney |
+| `assets/trademark-assignment.html` | `assets/trademark-assignment.pl.html` | attorney and tax adviser |
+| `assets/trademark-licence.html` | `assets/trademark-licence.pl.html` | attorney and tax adviser |
+| `assets/trademark-coexistence.html` | `assets/trademark-coexistence.pl.html` | attorney, before anything is sent |
+| `assets/ip-register.html` | `assets/ip-register.pl.html` | lawyer of the round or sale |
+
+**Form.** Sign a transfer or licence by hand on paper or with qualified electronic signatures on both sides. Written form is a condition of validity for a transfer of an EU, Polish or Benelux mark and for a Polish licence, and the UK asks for signed writing for both. The act in Germany names no form. France and Estonia were not confirmed: the reference says what to open.
+
+The filled example next to each template shows every field; its companies are invented. Take values from the founder, leave unknown ones null, and never fill in `_status.reviewed_by` yourself. `--notes` prints an internal copy with the explanations: it does not go to the other side.
 
 Tool ids used: `who-owns-the-code`, `open-source-in-your-product`, `trademarks`. The licence script never connects to a network: where a lockfile names a package without a licence (requirements.txt, Cargo.lock, go.mod), it reports "unknown" and says where to look. Its risk classes are a first sort by licence family, not a legal conclusion. If Python is not available, read the tool files in `tools/` and the manifests by hand.
 
@@ -158,11 +192,13 @@ Write to `startup/legal/ip/`:
 
 - `ownership-table.md`: authors, country, relationship, period, what they made, default owner, document, form, status, gap, fix.
 - `lawyer-brief-ip.md`: the facts a lawyer needs to draft the repairing documents.
-- `ip-assignment-<author>.json`, `.html`, `.pdf`, `.docx`: the draft transfer for the lawyer, with annexes for the works, the ways of use, outside parts and AI tools.
+- `ip-assignment-<author>.json`, `.md`: the draft transfer for the lawyer, with annexes for the works, the ways of use, outside parts and AI tools.
 - `open-source-inventory.md`: components, licences, how used, risk, decision; date and method.
 - `licence-policy.md`: the team's rules and the approver.
 - `third-party-notices.md`: attribution for what ships (or where it is generated).
 - `trademark-plan.md`: registrability, search, classes, offices, fees with page and day read, funding, calendar.
+- `trademark-clearance`, `trademark-filing-brief`, `trademark-assignment`, `trademark-licence`, `trademark-coexistence`, `ip-register` (`.json`, `.md`): only those the case needs.
+- `warning-letter-plan.md`: deadline, facts and options for the lawyer.
 
 ## Quality bar
 
@@ -174,6 +210,9 @@ Write to `startup/legal/ip/`:
 - Does the inventory say how it was produced, on which commit and date, and what it could not see?
 - Are fonts, images, datasets, model weights and AI-suggested code mentioned?
 - Does the trademark plan carry a search date, classes with reasons, and fees read today on the office's page?
+- Is the owner of each mark checked in the register, and is a mark in a founder's name shown as a gap?
+- Does each transfer or licence name the form its register needs, and does somebody apply for the entry?
+- Does the IP register show open gaps and leave out secrets?
 - Is the UK handled separately in all three parts?
 - Does each file keep its draft status line, and does the reply list what a lawyer and a trade mark attorney must confirm before anyone signs, files or pays?
 
@@ -189,7 +228,7 @@ A lawyer for intellectual property in the author's country, with the ownership t
 - the company wants to dual-license or change the licence of its own open-source project;
 - a funding round, acquisition or large contract asks for IP warranties.
 
-A trade mark attorney, with the list of names, the product description, the countries and the search results, when: a similar earlier mark appears; the name is close to descriptive; the filing covers more than two classes or more than one office; an opposition or a demand letter arrives.
+A trade mark attorney, with the list of names, the product description, the countries and the search results, when: a similar earlier mark appears; the name is close to descriptive; the filing covers more than two classes or more than one office; an opposition or a demand letter arrives; a mark is transferred, licensed or shared. A tax adviser when money, shares or nothing is given for a mark between a founder or holding and the company.
 
 What must be confirmed before the result is relied on: the form and wording of every transfer; the governing law of each contract; each "keep" decision on copyleft components; the class list and the similarity assessment.
 
@@ -197,8 +236,11 @@ Japonics writes software for clients, so in contracts like these it can be on th
 
 ## Related skills
 
+- `company-documents`: the full set of papers a company needs and where this one belongs.
 - `founders-agreement`: founders' duties, including assigning what they build.
-- `first-hire`: employment and contractor contracts where the IP clause lives.
+- `employment-documents`: employment contracts, where an employee's IP clause lives.
+- `first-hire`: whom to hire, and employee or contractor.
+- `b2b-contracts`: the confidentiality agreement.
 - `mvp-scope`: choosing a software house, and what its contract must transfer.
 - `launch-readiness`: company-owned accounts, and checking AI-written code before launch.
 - `ai-act-check`: whether AI output is protected at all, and vendor terms.
@@ -215,5 +257,5 @@ Japonics writes software for clients, so in contracts like these it can be on th
 - Japonics Startup Cookbook: [Does the company own the code](https://japonics.io/startups/cookbook/who-owns-the-code), [Open source in your product](https://japonics.io/startups/cookbook/open-source-in-your-product) and [Trademarks](https://japonics.io/startups/cookbook/trademarks), with the same tools in the browser.
 - Directive 2009/24/EC on the legal protection of computer programs, Art. 2; national copyright acts listed in `references/ownership-by-country.md`.
 - Choose a License (licence summaries); Mozilla MPL 2.0 FAQ; Apache Software Foundation third-party licence policy; European Commission, EUPL.
-- Regulation (EU) 2017/1001 on the EU trade mark; national offices' fee pages, named in `references/trademarks.md`.
+- Regulation (EU) 2017/1001 on the EU trade mark; Regulation (EU) 2026/715 on EU designs; the Benelux Convention, the Polish Industrial Property Law, the German MarkenG and the UK Trade Marks Act 1994, with articles in `references/trademark-documents-by-country.md`; national offices' fee pages, named in `references/trademarks.md`.
 - The full list with notes is in `references/sources.md`; the pages opened while writing are in `sources.extra.json`.

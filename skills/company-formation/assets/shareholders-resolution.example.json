@@ -1,0 +1,102 @@
+{
+  "_status": {
+    "reviewed_by": null,
+    "reviewed_on": null
+  },
+  "_note": "Invented company, people and numbers. Shows a complete data file, not a recommendation.",
+  "company": {
+    "name": "Quaymark OÜ",
+    "register": "Estonian commercial register 00000000",
+    "seat": "Tallinn"
+  },
+  "date": "25 January 2027",
+  "place": "Tallinn",
+  "mode": "meeting",
+  "calling": "universal",
+  "prior_acts": true,
+  "appoint_board": true,
+  "board_pay": true,
+  "pay_kind": "none",
+  "founder_loan": true,
+  "proxy": true,
+  "other": false,
+  "notice_date": "not needed",
+  "chair": "Ada Example",
+  "minute_taker": "Bo Example",
+  "holders": [
+    {
+      "name": "Ada Example",
+      "shares": "1,500",
+      "votes": "1,500"
+    },
+    {
+      "name": "Bo Example",
+      "shares": "1,000",
+      "votes": "1,000"
+    }
+  ],
+  "prior": [
+    {
+      "act": "office lease",
+      "by": "Ada Example",
+      "date": "1 December 2026",
+      "amount": "EUR 300 a month"
+    },
+    {
+      "act": "domain and hosting account",
+      "by": "Bo Example",
+      "date": "4 December 2026",
+      "amount": "EUR 96 a year"
+    }
+  ],
+  "appointees": [
+    {
+      "name": "Ada Example",
+      "role": "member of the board",
+      "from": "25 January 2027",
+      "term": "indefinite"
+    },
+    {
+      "name": "Bo Example",
+      "role": "member of the board",
+      "from": "25 January 2027",
+      "term": "indefinite"
+    }
+  ],
+  "pay_terms": "none",
+  "loan": {
+    "lender": "Ada Example",
+    "amount": "EUR 8,000",
+    "terms": "no interest, repayment on six months' notice, no security"
+  },
+  "proxy_name": "Cleo Example",
+  "proxy_contracts": "loan agreement with Ada Example; transfer of copyright from Bo Example",
+  "other_text": "none",
+  "results": [
+    {
+      "resolution": "Acts before registration",
+      "for": "2,500",
+      "against": "0",
+      "abstained": "0"
+    },
+    {
+      "resolution": "Appointment of the board",
+      "for": "2,500",
+      "against": "0",
+      "abstained": "0"
+    },
+    {
+      "resolution": "Loan from Ada Example and representative (Ada Example does not vote)",
+      "for": "1,000",
+      "against": "0",
+      "abstained": "0"
+    },
+    {
+      "resolution": "Representative for the contract with Bo Example (Bo Example does not vote)",
+      "for": "1,500",
+      "against": "0",
+      "abstained": "0"
+    }
+  ],
+  "objections": "No objection was recorded"
+}

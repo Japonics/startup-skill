@@ -1,0 +1,64 @@
+{
+  "_note": "Invented people, companies and numbers. Shows a complete data file, not a recommendation.",
+  "_status": {
+    "reviewed_by": null,
+    "reviewed_on": null
+  },
+  "date": "20 December 2026",
+  "owner_kind": "founder",
+  "exclusivity": "exclusive",
+  "sublicence": true,
+  "company_name": true,
+  "fee_kind": "none",
+  "term_kind": "open",
+  "option": true,
+  "owner": {
+    "name": "Ada Example",
+    "register": "born 1 January 1990",
+    "address": "Sample Lane 2, Utrecht, Netherlands",
+    "signatory": "Ada Example"
+  },
+  "company": {
+    "name": "Northlamp B.V.",
+    "register": "KVK 00000000",
+    "address": "Example Street 1, Utrecht, Netherlands",
+    "signatory": "Bo Example, director appointed for this contract"
+  },
+  "goods": "software for planning staff shifts, as a download and as an online service, and support for it",
+  "territory": "the European Union",
+  "name_word": "Northlamp",
+  "quality": "the service level in the Company's terms for customers, and an answer to every complaint within five working days",
+  "goodwill": "the Company",
+  "fee_amount": "EUR 100",
+  "fee_period": "year",
+  "pay_days": 14,
+  "royalty_rate": "1%",
+  "royalty_base": "net sales under the Marks, without VAT, discounts and returns",
+  "who_renews": "the Company",
+  "renewal_notice": 6,
+  "act_days": 30,
+  "who_records": "The Company",
+  "record_days": 14,
+  "start_date": "1 January 2027",
+  "end_date": "31 December 2031",
+  "company_notice": 3,
+  "renewal_term": "two years",
+  "cure_days": 30,
+  "leave_months": 12,
+  "selloff_months": 6,
+  "option_events": "a funding round, the departure of the Owner from the Company, or a sale of the Company",
+  "option_price": "EUR 1,500",
+  "option_days": 30,
+  "disputes": "none",
+  "governing_law": "the Netherlands",
+  "courts": "Utrecht",
+  "signature_form": "with qualified electronic signatures",
+  "marks": [
+    {
+      "mark": "NORTHLAMP (word)",
+      "number": "EUIPO, application 000000000",
+      "classes": "9, 42",
+      "renewal": "3 June 2036"
+    }
+  ]
+}

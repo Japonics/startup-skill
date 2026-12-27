@@ -1,0 +1,38 @@
+{
+  "_status": {
+    "reviewed_by": null,
+    "reviewed_on": null
+  },
+  "_note": "Zmyślona spółka, osoby i liczby. Pokazuje kompletny plik danych, nie jest rekomendacją.",
+  "from": "1 marca 2027 r.",
+  "approved_by": "zarząd uchwałą z 15 lutego 2027 r.",
+  "areas": "korupcja, ochrona danych osobowych, bezpieczeństwo sieci i systemów, ochrona konsumentów, zamówienia publiczne",
+  "wider": false,
+  "oral": true,
+  "anonymous": true,
+  "outsourced": false,
+  "meeting_days": 14,
+  "wider_areas": "nie dotyczy",
+  "grievance_contact": "Ewa Wzór, kierowniczka zespołu ds. pracowniczych",
+  "receiver": {
+    "name": "Dorota Przykład",
+    "role": "radca prawny spółki"
+  },
+  "substitute": "Emil Wzorcowy, dyrektor finansowy",
+  "channel": {
+    "written": "zgloszenia.laka.example albo pocztą z dopiskiem „zgłoszenie”",
+    "phone": "+48 000 000 000"
+  },
+  "provider": "nie dotyczy",
+  "decision_maker": "Dorota Przykład",
+  "alternative_decision_maker": "Emil Wzorcowy",
+  "authorised": "Dorota Przykład, Emil Wzorcowy",
+  "retention": "3 lata po zakończeniu roku kalendarzowego, w którym zakończono działania następcze",
+  "authorities": "Rzecznik Praw Obywatelskich, Prezes UODO, Prezes UOKiK: adresy na stronie intranetowej",
+  "register_keeper": "Dorota Przykład",
+  "review": "1 marca 2028 r.",
+  "board_name": "Anna Przykład",
+  "company": {
+    "name": "Łąka Labs sp. z o.o."
+  }
+}

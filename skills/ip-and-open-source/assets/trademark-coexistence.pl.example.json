@@ -1,0 +1,45 @@
+{
+  "_note": "Zmyślone osoby, firmy i numery. Pokazuje kompletny plik danych, a nie zalecenie.",
+  "_status": {
+    "reviewed_by": null,
+    "reviewed_on": null
+  },
+  "date": "20 grudnia 2026",
+  "look": true,
+  "withdraw": true,
+  "payment": false,
+  "ours": {
+    "short": "Zimna Lampa",
+    "name": "Zimna Lampa sp. z o.o.",
+    "register": "KRS 0000000000, NIP 0000000000",
+    "address": "ul. Przykładowa 1, 60-000 Poznań",
+    "signatory": "Ewa Przykładowa, prezeska zarządu",
+    "mark": "ZIMNA LAMPA, Urząd Patentowy RP, zgłoszenie Z.000000",
+    "field": "oprogramowanie do układania grafików pracy oraz jego obsługa",
+    "look": "z symbolem lampy"
+  },
+  "theirs": {
+    "short": "Wzór Gry",
+    "name": "Wzór Gry sp. z o.o.",
+    "register": "KRS 0000000001",
+    "address": "ul. Testowa 3, 00-000 Warszawa",
+    "signatory": "Filip Przykładowy, prezes zarządu",
+    "mark": "ZIMNA LAMA, EUIPO, prawo nr 000000003",
+    "field": "gry komputerowe i mobilne oraz ich obsługa",
+    "look": "z rysunkiem lamy"
+  },
+  "occasion": "sprzeciw nr 000 z 1 grudnia 2026",
+  "territory": "Unia Europejska",
+  "withdrawing": "Wzór Gry",
+  "case": "sprzeciw nr 000",
+  "withdraw_days": 10,
+  "limiting": "Zimna Lampa",
+  "limited_list": "klasa 9: oprogramowanie do pobrania do układania grafików pracy; klasa 42: oprogramowanie jako usługa do układania grafików pracy",
+  "talk_days": 30,
+  "payer": "nie dotyczy",
+  "payment_amount": "nie dotyczy",
+  "payment_date": "nie dotyczy",
+  "cure_days": 30,
+  "courts": "sąd powszechny właściwy dla siedziby pozwanego",
+  "signature_form": "elektroniczna, kwalifikowane podpisy elektroniczne obu stron"
+}

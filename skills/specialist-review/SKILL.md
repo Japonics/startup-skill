@@ -102,7 +102,7 @@ If the founder wants to sign one of the five unreviewed, say no plainly, show th
 | facts sheet | `assets/facts-sheet.md` | known, assumed, unknown |
 | decisions with reasons | `assets/decisions-with-reasons.md` | attack the dangerous ones, leave the rest |
 | questions | `assets/question-list.md`, or the list of the skill that made the document | most expensive risk first, with document, version and clause |
-| documents | PDF to read, Word to change | one version, with SHA-256 in the index |
+| documents | PDF to read, Markdown or the format the reviewer asks for to change | one version, with SHA-256 in the index |
 
 Many skills have their own hand-off file. Use it and do not write a second one: `references/documents-index.md`, section 2.
 

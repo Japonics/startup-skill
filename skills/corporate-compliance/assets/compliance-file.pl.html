@@ -1,0 +1,90 @@
+<!doctype html>
+<html lang="pl">
+<head>
+<meta charset="utf-8">
+<meta name="review" content="both">
+<title>Rejestr obowiązków spółki</title>
+</head>
+<body>
+<h1>Rejestr obowiązków spółki</h1>
+<p class="meta">{{company.name|firma spółki}}, {{company.register|numer KRS}} · {{company.country|kraj}} · stan na {{as_of|data}} · następny przegląd {{next_review|data, najpóźniej za rok}}</p>
+<p class="plain">Jedno miejsce na to, co spółka musi zrobić, kto to robi i jak to udowodnić. Podstawa kwalifikacji: liczba osób {{facts.employees|liczba}}, przychody {{facts.turnover|kwota lub przedział}}, wielkość {{facts.size|mała, średnia}}, działalność: {{facts.activity|okoliczności istotne prawnie}}. Po zmianie któregoś z tych faktów kwalifikację trzeba powtórzyć.</p>
+<aside class="note">Pierwsze cztery punkty wypełnia scripts/obligations.py --format file. Wiersze trzeba potem przetłumaczyć na polski i w każdej kolumnie „kto” wpisać nazwisko.</aside>
+<section class="clause" id="applies">
+<h2>Obowiązki, które dotyczą spółki</h2>
+<table>
+<thead><tr><th>Obowiązek</th><th>Podstawa</th><th>Kto</th><th>Kto sprawdza</th><th>Kiedy</th><th>Dowód</th></tr></thead>
+<tbody>
+<tr data-each="applies"><td>{{.duty|obowiązek}}</td><td>{{.basis|przepis}}</td><td>{{.owner|imię i nazwisko}}</td><td>{{.checker|prawnik, księgowy}}</td><td>{{.when|data lub zdarzenie}}</td><td>{{.evidence|plik lub potwierdzenie}}</td></tr>
+</tbody>
+</table>
+</section>
+
+<section class="clause" id="checks" data-if="has_checks" data-label="pytania otwarte">
+<h2>Sprawy do rozstrzygnięcia przez specjalistę</h2>
+<table>
+<thead><tr><th>Pytanie</th><th>Dlaczego otwarte</th><th>Kto odpowiada</th><th>Do kiedy</th></tr></thead>
+<tbody>
+<tr data-each="checks"><td>{{.duty|pytanie}}</td><td>{{.reason|powód}}</td><td>{{.who|imię i nazwisko}}</td><td>{{.by|data}}</td></tr>
+</tbody>
+</table>
+</section>
+
+<section class="clause" id="none">
+<h2>Obowiązki, które spółki nie dotyczą</h2>
+<table>
+<thead><tr><th>Obowiązek</th><th>Powód</th></tr></thead>
+<tbody>
+<tr data-each="not_applicable"><td>{{.duty|obowiązek}}</td><td>{{.reason|powód}}</td></tr>
+</tbody>
+</table>
+</section>
+
+<aside class="note">Tej tabeli się nie usuwa. Pokazuje, że ktoś sprawdził, i kiedy sprawdzić ponownie: przy 50 osobach, przy pierwszym kliencie spoza UE, przy pierwszym przetargu.</aside>
+<section class="clause" id="calendar" data-if="has_calendar" data-label="terminy w roku">
+<h2>Terminy</h2>
+<table>
+<thead><tr><th>Data</th><th>Czynność</th><th>Podstawa</th><th>Kto</th></tr></thead>
+<tbody>
+<tr data-each="calendar"><td>{{.date|data}}</td><td>{{.what|czynność}}</td><td>{{.basis|przepis}}</td><td>{{.owner|imię i nazwisko}}</td></tr>
+</tbody>
+</table>
+</section>
+
+<aside class="note">Sprawozdanie: 3 miesiące na sporządzenie, 6 na zatwierdzenie, 15 dni od zatwierdzenia na złożenie w KRS (art. 52, 53 i 69 ustawy o rachunkowości). Terminy podatkowe dopisuje księgowy.</aside>
+<section class="clause" id="contracts" data-if="has_contracts" data-label="umowy spółki">
+<h2>Rejestr umów</h2>
+<table>
+<thead><tr><th>Umowa i druga strona</th><th>Wartość</th><th>Koniec lub odnowienie</th><th>Ostatni dzień wypowiedzenia</th><th>Nasze obowiązki</th><th>Plik</th></tr></thead>
+<tbody>
+<tr data-each="contracts"><td>{{.name|umowa}}</td><td>{{.value|kwota}}</td><td>{{.ends|data}}</td><td>{{.notice|data}}</td><td>{{.duties|raport, polisa, zgoda}}</td><td>{{.file|link}}</td></tr>
+</tbody>
+</table>
+</section>
+
+<section class="clause" id="insurance" data-if="has_insurance" data-label="polisy">
+<h2>Ubezpieczenia</h2>
+<table>
+<thead><tr><th>Ryzyko</th><th>Ubezpieczyciel i polisa</th><th>Suma</th><th>Do kiedy</th><th>Kto wymaga</th></tr></thead>
+<tbody>
+<tr data-each="insurance"><td>{{.risk|OC zawodowe, cyber, D&O}}</td><td>{{.policy|ubezpieczyciel, numer}}</td><td>{{.limit|kwota}}</td><td>{{.until|data}}</td><td>{{.why|ustawa, umowa, własny wybór}}</td></tr>
+</tbody>
+</table>
+</section>
+
+<section class="clause" id="retention">
+<h2>Okresy przechowywania</h2>
+<table>
+<thead><tr><th>Dokumenty</th><th>Jak długo</th><th>Gdzie</th><th>Kto usuwa</th></tr></thead>
+<tbody>
+<tr data-each="retention"><td>{{.what|dokumenty}}</td><td>{{.how_long|okres i przepis}}</td><td>{{.where|miejsce}}</td><td>{{.owner|imię i nazwisko}}</td></tr>
+</tbody>
+</table>
+</section>
+
+<aside class="note">Zatwierdzone sprawozdania: co najmniej 5 lat od początku roku następującego po roku obrotowym, w którym je zatwierdzono; księgi: 5 lat (art. 74 ustawy o rachunkowości). Rejestr zgłoszeń wewnętrznych: 3 lata po zakończeniu roku (art. 29 ustawy o ochronie sygnalistów). Dokumentację pracowniczą i podatkową ustala księgowy.</aside>
+<table class="signatures">
+<tr><td>Sporządził(a): {{prepared_by|imię i nazwisko}}<br><br><span class="blank"></span></td><td>Zapoznał się zarząd: {{board_name|imię i nazwisko}}<br><br><span class="blank"></span></td></tr>
+</table>
+</body>
+</html>

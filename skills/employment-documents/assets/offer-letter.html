@@ -1,0 +1,71 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="review" content="lawyer">
+<title>Job offer</title>
+</head>
+<body>
+<h1 data-if="offer_effect=binding" data-label="effect: binding (acceptance commits both sides) or invitation (nothing is agreed until the contract is signed)">Job offer</h1>
+<h1 data-if="offer_effect=invitation">Outline of terms for a future employment contract</h1>
+<p class="meta">{{date|date of the letter}}</p>
+
+<p>{{company.name|full company name}}, {{company.register|register and number}}, {{company.address|registered address}}</p>
+<p>To: {{employee.name|name of the candidate}}, {{employee.address|address or email}}</p>
+
+<aside class="note"><strong>Decide first whether you mean it.</strong> In many European countries an offer that names the essential terms and is accepted is already a contract, even by email and without the word "contract". Withdrawing it afterwards can cost damages. Poland: Civil Code Art. 66 § 1 and Arts. 389 and 390. United Kingdom: gov.uk says an accepted unconditional offer is a legally binding contract. So choose "binding" and stand by it, or choose "invitation" and write the letter so that nobody can read a promise into it. Calling a letter non-binding does not help if you then tell the person to resign from their job.</aside>
+<aside class="note"><strong>Before this letter.</strong> In countries that have put Directive (EU) 2023/970 Art. 5 into national law, the pay or its range was due earlier: in the ad or before the interview (Poland: Labour Code Art. 18[3ca]; Estonia: Employment Contracts Act § 11). You may not ask what the person earned before. Do not ask here either, and do not make a payslip from the last job a condition.</aside>
+
+<section class="clause" id="role">
+<h2>The job</h2>
+<p data-if="offer_effect=binding">We offer you the job of {{job.title|gender-neutral job title}}. You would report to {{job.manager|function}}.</p>
+<p data-if="offer_effect=invitation">We would like to agree an employment contract with you for the job of {{job.title|gender-neutral job title}}. You would report to {{job.manager|function}}.</p>
+<p>The main tasks are: {{job.duties|three or four main tasks}}.</p>
+</section>
+
+<section class="clause" id="terms">
+<h2>Main terms</h2>
+<p class="plain">These are the terms we have in mind. The employment contract sets them out in full.</p>
+<table>
+<tbody>
+<tr><td><strong>Contract</strong></td><td><span data-if="contract_type=indefinite" data-label="contract: indefinite or fixed">for an indefinite period</span><span data-if="contract_type=fixed">for a fixed term until {{fixed_end|date}}, because {{fixed_reason|reason for the fixed term}}</span></td></tr>
+<tr><td><strong>First day</strong></td><td>{{start|date}}</td></tr>
+<tr data-if="probation" data-label="probation period"><td><strong>Probation</strong></td><td>{{probation_length|for example 3 months}}</td></tr>
+<tr><td><strong>Working time</strong></td><td>{{hours_week|number}} hours a week, {{work_days|for example Monday to Friday}}</td></tr>
+<tr><td><strong>Place</strong></td><td>{{place|address, or the country and town of remote work}}</td></tr>
+<tr><td><strong>Base pay</strong></td><td>{{pay_amount|gross amount, currency and period}}. The range for this job is {{pay_range|from and to}}. It is based on {{pay_criteria|objective, gender-neutral criteria}}.</td></tr>
+<tr data-if="extras_on" data-label="other pay or benefits"><td><strong>Other pay and benefits</strong></td><td>{{extras_summary|each with its amount or rule}}</td></tr>
+<tr><td><strong>Paid leave</strong></td><td>{{leave_days|number}} working days a year, plus public holidays</td></tr>
+<tr data-if="collective_agreement" data-label="a collective agreement applies"><td><strong>Collective agreement</strong></td><td>{{collective_name|name of the agreement}}</td></tr>
+</tbody>
+</table>
+<p data-if="equity" data-label="share options are planned">We plan to propose a grant under {{equity_plan|name of the option plan}}: {{equity_terms|number of options, share of the fully diluted total, vesting}}. The grant needs {{equity_approval|the decision of the body that approves it}} and its own document. Until then you have no right to it, and the value may be zero.</p>
+<aside class="note">Every number here will be quoted back to you. State only what the contract will say. Equity: a vague promise in an offer is the most common source of later disputes. Give the number and the percentage, or leave the row out. The plan and the grant letter are in the skill <strong>employee-options</strong>.</aside>
+</section>
+
+<section class="clause" id="conditions" data-if="conditions_on" data-label="the offer depends on conditions">
+<h2>Conditions</h2>
+<p>The offer depends on the following. We tell you straight away when each one is met or not met.</p>
+<table>
+<thead><tr><th>Condition</th><th>Until when</th></tr></thead>
+<tbody><tr data-each="conditions"><td>{{.condition|one condition both sides can check}}</td><td>{{.by|date}}</td></tr></tbody>
+</table>
+<p class="plain">Please do not resign from your present job before we have confirmed that the conditions are met.</p>
+<aside class="note">Allowed as a rule: the right to work in the country, a licence the law requires, the medical check where the law requires one, references the candidate agreed to. Not allowed or risky: a pregnancy test, questions about family plans, religion, union membership or party, health beyond what the job requires, a criminal record without a legal basis (GDPR Art. 10), consent to a personality test as a formality. A condition that depends only on your own mood ("final approval by the CEO") is no condition. Get the approval before you send the letter.</aside>
+</section>
+
+<section class="clause" id="answer">
+<h2>Your answer</h2>
+<p data-if="offer_effect=binding">The offer is open until {{accept_by|date}}. If you accept, sign this letter and return it to {{company.contact|name and email}}, or confirm by email that you accept it as it stands. An answer with changes is a new proposal, and we will reply to it.</p>
+<p data-if="offer_effect=binding">Your acceptance commits both of us to conclude the employment contract on these terms. You receive the contract by {{contract_by|date}}, before your first day.</p>
+<p data-if="offer_effect=invitation">This letter is not an offer that can be accepted. It gives neither of us a right to a contract. The employment contract comes into being only when both of us have signed it. If the terms suit you, tell {{company.contact|name and email}} by {{accept_by|date}}, and we will send you the contract by {{contract_by|date}}.</p>
+<p data-if="offer_effect=invitation">Please do not resign from your present job, move house or turn down other work because of this letter.</p>
+<p>We use your data from the recruitment as described in our information for candidates: {{privacy_link|link or attachment}}.</p>
+</section>
+
+<table class="signatures">
+<tr><td><strong>For {{company.name}}</strong></td><td><strong data-if="offer_effect=binding">I accept this offer</strong><strong data-if="offer_effect=invitation">Received</strong></td></tr>
+<tr><td>{{company.signatory|name and function}}<br><br><span class="blank"></span><br>Date: <span class="blank"></span></td><td>{{employee.name}}<br><br><span class="blank"></span><br>Date: <span class="blank"></span></td></tr>
+</table>
+</body>
+</html>

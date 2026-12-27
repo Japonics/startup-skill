@@ -8,6 +8,7 @@ Every skill in the collection, by stage: when to use it and which Startup Cookbo
 |---|---|---|
 | `startup-navigator` | stage, brief and this week's plan | `stage-quiz` |
 | `community-and-support` | where to find help, mentors, advice lines and other founders, with messages to send | `asking-for-help`, `where-to-get-help` |
+| `company-documents` | which documents you need now, later or not at all, in one register with state, form of signature and gaps | `template-library`, `first-30-days-of-a-company` |
 
 ## Idea and validation
 
@@ -23,9 +24,10 @@ Every skill in the collection, by stage: when to use it and which Startup Cookbo
 | Skill | Use it for | Cookbook tools shipped |
 |---|---|---|
 | `cofounder-search` | solo or with someone, whom you need, how to test working together | `solo-or-co-founder`, `technical-co-founder` |
-| `founders-agreement` | equity split, vesting, leaving, roles: agreed points for a lawyer | `founders-agreement`, `how-to-split-equity`, `vesting` |
-| `cofounder-conflict` | a dispute between founders, or a founder leaving | `co-founder-conflict`, `when-a-founder-leaves` |
-| `company-formation` | legal form and country, first 30 days, Delaware flip, EU Inc | `legal-form`, `first-30-days-of-a-company`, `delaware-flip`, `uk-estonia-taxes`, `eu-inc` |
+| `founders-agreement` | equity split, vesting, roles, leaving: agreed terms first, then a full draft agreement with an exit clause for the lawyer | `founders-agreement`, `how-to-split-equity`, `vesting` |
+| `cofounder-conflict` | a dispute between founders, or a founder leaving, with a draft exit agreement | `co-founder-conflict`, `when-a-founder-leaves` |
+| `company-formation` | legal form and country, the incorporation documents of each country, first resolutions, first 30 days, Delaware flip, EU Inc | `legal-form`, `first-30-days-of-a-company`, `delaware-flip`, `uk-estonia-taxes`, `eu-inc` |
+| `corporate-compliance` | which standing duties a company of your size has, with dates, owner filings, annual resolutions, and which policies you can skip | `first-30-days-of-a-company` |
 | `startup-taxes-europe` | corporate tax, VAT and OSS, founder's social insurance: orientation and questions for the accountant | `company-taxes`, `vat-and-oss`, `founder-social-insurance` |
 | `runway-and-unit-economics` | how long the money lasts, whether a customer pays back, what technology costs | `runway`, `unit-economics`, `technology-costs` |
 
@@ -39,7 +41,7 @@ Every skill in the collection, by stage: when to use it and which Startup Cookbo
 | `cookie-consent` | whether a banner is needed, a lawful banner, the cookie policy, an audit | `cookies-and-consent` |
 | `data-processing-agreement` | DPA with customers and vendors, sub-processors, records of processing, breach sheet | `privacy-policy`, `customer-data-in-ai` |
 | `ai-act-check` | classify AI use under the EU AI Act, duties and where to read their dates, who owns AI output | `ai-act-for-small-companies`, `who-owns-ai-output` |
-| `ip-and-open-source` | does the company own its code and name; open-source licences; trademarks | `who-owns-the-code`, `open-source-in-your-product`, `trademarks` |
+| `ip-and-open-source` | does the company own its code and name; open-source licences; trademark search, filing brief, licence and transfer | `who-owns-the-code`, `open-source-in-your-product`, `trademarks` |
 | `regulated-product-check` | early screen for licensed or regulated areas, with questions for a specialist | `regulated-industries` |
 | `launch-compliance-check` | one go or no-go over the whole site before launch, with the local rules of each country | `documents-your-site-needs` |
 | `consent-and-forms` | which consents are needed and which are not; wording, code and proof for every form | `cookies-and-consent` |
@@ -80,12 +82,13 @@ Every skill in the collection, by stage: when to use it and which Startup Cookbo
 | `positioning` | who it is for, against what, and why: from customers' words | `positioning` |
 | `pricing` | the first price, how to test it and show it lawfully | `first-price` |
 | `first-customers` | the first ten customers by hand, with outreach that is legal in the country | `first-10-customers`, `selling-when-you-dislike-it`, `first-crm` |
-| `b2b-contracts` | NDA, design partner letter, pilot, SaaS agreement, order form, SLA, statement of work and amendment as HTML, PDF and Word | `first-10-customers`, `first-price` |
+| `b2b-contracts` | NDA, design partner letter, pilot, SaaS agreement, order form, SLA, statement of work and amendment, in Markdown or as PDF | `first-10-customers`, `first-price` |
 | `contract-review` | the customer's contract clause by clause: accept, change, refuse; replacement wording and a negotiation playbook | `first-10-customers` |
 | `security-questionnaire` | honest answers with evidence, a gap plan, a trust page, and whether you need SOC 2 or ISO 27001 | `security`, `customer-data-in-ai` |
 | `onboarding-and-retention` | from the yes to a customer who stays: first value, kickoff, renewals, an honest cancellation flow | `first-metrics`, `product-market-fit` |
 | `customer-support` | one inbox a small team can keep: triage, reply templates, legal deadlines, help centre, chatbot rules | `first-crm`, `interface-copy` |
 | `metrics-and-pmf` | one main metric, weekly review, an honest product-market fit verdict | `first-metrics`, `product-market-fit` |
+| `go-to-market` | where the first users are online, launch order, listing kit, posts, results log | `first-10-customers`, `one-marketing-channel` |
 | `marketing-channel` | one channel for 90 days, PR without an agency, company and founder brand | `one-marketing-channel`, `pr-without-an-agency`, `company-and-founder-brand` |
 | `partnerships-and-expansion` | first partner or sponsor; entering a second European market | `first-partner`, `second-market` |
 
@@ -93,7 +96,9 @@ Every skill in the collection, by stage: when to use it and which Startup Cookbo
 
 | Skill | Use it for | Cookbook tools shipped |
 |---|---|---|
-| `first-hire` | whether to hire, contractor or employee, options in Europe, feedback and parting | `first-hire`, `contractor-or-employee`, `stock-options`, `feedback-and-letting-go` |
+| `first-hire` | whether to hire, contractor or employee, feedback and parting | `first-hire`, `contractor-or-employee`, `stock-options`, `feedback-and-letting-go` |
+| `employment-documents` | offer letter, employment contract, HR handbook and staff privacy notice, with a check against the limits of the country | `first-hire`, `contractor-or-employee`, `feedback-and-letting-go` |
+| `employee-options` | ESOP: real or virtual options by country, plan, resolutions, grant agreement, and an honest page for the employee | `stock-options`, `cap-table` |
 | `company-operating-system` | how a small team decides, spends, meets and writes things down | `how-you-work`, `company-knowledge-base` |
 
 ## Funding and programmes
@@ -101,8 +106,10 @@ Every skill in the collection, by stage: when to use it and which Startup Cookbo
 | Skill | Use it for | Cookbook tools shipped |
 |---|---|---|
 | `fundraising-strategy` | whether to raise, from whom, how much, and how to run the process | `do-you-need-funding`, `money-map`, `european-funds-and-angels`, `asking-for-help`, `cloud-credits` |
-| `cap-table-and-terms` | cap table, SAFE and European convertibles, term sheet clause by clause | `cap-table`, `safe-and-convertible-loan`, `term-sheet` |
-| `pitch-deck` | ten slides, a one-minute video, the hardest questions | `pitch-deck`, `founder-video` |
+| `cap-table-and-terms` | cap table, SAFE and European convertibles, a draft term sheet and a review of the investor's | `cap-table`, `safe-and-convertible-loan`, `term-sheet` |
+| `shareholders-agreement` | agreement between founders, investors and the company, deed of adherence, and how to read one you received | `term-sheet`, `founders-agreement`, `vesting` |
+| `financial-model` | 36 months of revenue, people, cash and funding in three scenarios, as a Markdown report | `runway`, `unit-economics`, `technology-costs` |
+| `pitch-deck` | the deck as a Markdown outline and slides when asked, a one-minute video, the hardest questions | `pitch-deck`, `founder-video` |
 | `yc-application` | Y Combinator from Europe: whether, how, interview, rejection | `y-combinator-application`, `y-combinator-from-europe`, `application-answer-bank`, `interview`, `rejected-what-next`, `us-fellowships` |
 | `accelerator-selection` | accelerator, incubator or none; what each takes; red flags in the agreement | `accelerator-or-incubator`, `what-you-give-up`, `accelerator-red-flags` |
 | `grants-and-programmes` | European grants and programmes: eligibility, shortlist, calendar, application review | programme catalogue (114 entries), `grant-glossary`, `grant-adviser`, `eic-pre-accelerator`, `eic-accelerator`, `eit`, `programmes-for-women-founders`, `open-source-grants`, `germany-programmes` and 11 more |
@@ -119,13 +126,13 @@ Every skill in the collection, by stage: when to use it and which Startup Cookbo
 ## The whole route, with gates
 
 1. **Idea.** `startup-ideas` if needed, then `customer-interviews` and `idea-validation`, with `market-and-competitors` beside them. Check money early with `runway-and-unit-economics`. Gate: five strangers confirmed the problem and a test met its threshold.
-2. **Founders and company.** `cofounder-search` or straight to `founders-agreement`; `ip-and-open-source` for what already exists; `company-formation` and `startup-taxes-europe` when a company is needed. Gate: written terms, IP in the company, a form chosen for a reason.
+2. **Founders and company.** `cofounder-search` or straight to `founders-agreement`; `ip-and-open-source` for what already exists; `company-formation` and `startup-taxes-europe` when a company is needed, then `corporate-compliance` for its standing duties. Gate: written terms, IP in the company, a form chosen for a reason.
 3. **Website.** `positioning`, then `domain-and-email`, `landing-page`, `waitlist`, with `data-map-and-vendors`, `privacy-policy`, `consent-and-forms`, `cookie-consent` and `web-analytics` before the page goes public, and `honest-marketing` over the copy. `launch-compliance-check` gives the go or no-go. Gate: a page that says what it does, collects sign-ups lawfully and teaches something.
 4. **Build.** `mvp-scope`, then build; `payments-europe`, `terms-of-service`, `returns-and-refunds` if you sell, `data-processing-agreement` if you process customers' data, `ai-act-check` if AI is in the product, `ai-agent-liability` if it acts by itself, `cyber-resilience-act` if you ship an app, device or library, `data-act-and-switching` for SaaS sold to companies, `regulated-product-check` if in doubt; `app-store-launch` for a mobile app; `launch-readiness`, `accessibility-check`, `legal-docs-audit` and `launch-compliance-check` before real users. Gate: something a customer can use, safely and lawfully.
-5. **First customers.** `pricing`, `first-customers`, `b2b-contracts` or `contract-review` when a company buys, `security-questionnaire` when it asks, `onboarding-and-retention`, `customer-support`, `metrics-and-pmf`, then `marketing-channel`, `seo-and-ai-search`, `brand-and-interface-copy`. Gate: ten paying customers and a first reading of retention.
-6. **Team.** `company-operating-system`, `first-hire`, `ai-for-founders`, `skill-authoring`.
-7. **Funding and growth.** `fundraising-strategy` first, then `grants-and-programmes`, `accelerator-selection`, `yc-application`, `pitch-deck`, `cap-table-and-terms`; later `partnerships-and-expansion`, and when it is time, `exit-or-shutdown`.
-8. **Throughout.** `incident-and-breach-response` the moment something leaks or breaks, `specialist-review` before every visit to a lawyer or accountant, `founder-wellbeing`, and `cofounder-conflict` when needed. For people rather than documents, `community-and-support`: it includes the [Startup Cookbook](https://japonics.io/startups/cookbook) and [Founders Dojo](https://japonics.io/startups/founders-dojo).
+5. **First customers.** `pricing`, `first-customers`, `b2b-contracts` or `contract-review` when a company buys, `security-questionnaire` when it asks, `onboarding-and-retention`, `customer-support`, `metrics-and-pmf`, then `go-to-market` when the product can be tried online, `marketing-channel`, `seo-and-ai-search`, `brand-and-interface-copy`. Gate: ten paying customers and a first reading of retention.
+6. **Team.** `company-operating-system`, `first-hire`, `employment-documents` before the first working day, `employee-options` before anyone is promised shares, `ai-for-founders`, `skill-authoring`.
+7. **Funding and growth.** `fundraising-strategy` first, then `grants-and-programmes`, `accelerator-selection`, `yc-application`, `financial-model`, `pitch-deck`, `cap-table-and-terms`, `shareholders-agreement`; later `partnerships-and-expansion`, and when it is time, `exit-or-shutdown`.
+8. **Throughout.** `company-documents` whenever the question is which paper is missing, `incident-and-breach-response` the moment something leaks or breaks, `specialist-review` before every visit to a lawyer or accountant, `founder-wellbeing`, and `cofounder-conflict` when needed. For people rather than documents, `community-and-support`: it includes the [Startup Cookbook](https://japonics.io/startups/cookbook) and [Founders Dojo](https://japonics.io/startups/founders-dojo).
 
 ## Where each skill writes
 
@@ -140,18 +147,21 @@ All paths are inside `startup/` in the founder's project. Read a related skill's
 | `brand/` | `brand-and-interface-copy` |
 | `build/` | `mvp-scope` |
 | `company/` | `company-formation` |
+| `compliance/` | `corporate-compliance` |
+| `documents/` | `company-documents` |
 | `domain-and-email/` | `domain-and-email` |
 | `exit/` | `exit-or-shutdown` |
 | `expansion/` | `partnerships-and-expansion` |
 | `founder/` | `founder-wellbeing` |
 | `founders/` | `cofounder-conflict`, `cofounder-search`, `founders-agreement` |
-| `funding/` | `accelerator-selection`, `cap-table-and-terms`, `fundraising-strategy`, `grants-and-programmes`, `pitch-deck`, `yc-application` |
+| `funding/` | `accelerator-selection`, `cap-table-and-terms`, `financial-model`, `fundraising-strategy`, `grants-and-programmes`, `pitch-deck`, `shareholders-agreement`, `yc-application` |
 | `ideas/` | `startup-ideas` |
 | `interviews/` | `customer-interviews` |
 | `landing-page/` | `landing-page` |
 | `launch/` | `launch-readiness` |
 | `legal/` | `ai-act-check`, `cookie-consent`, `data-processing-agreement`, `ip-and-open-source`, `legal-docs-audit`, `privacy-policy`, `regulated-product-check`, `terms-of-service` |
 | `market/` | `market-and-competitors` |
+| `gtm/` | `go-to-market` |
 | `marketing/` | `marketing-channel` |
 | `metrics/` | `metrics-and-pmf` |
 | `numbers/` | `runway-and-unit-economics` |
@@ -164,6 +174,6 @@ All paths are inside `startup/` in the founder's project. Read a related skill's
 | `search/` | `seo-and-ai-search` |
 | `skills/` | `skill-authoring` |
 | `taxes/` | `startup-taxes-europe` |
-| `team/` | `first-hire` |
+| `team/` | `first-hire`, `employment-documents`, `employee-options` |
 | `validation/` | `idea-validation` |
 | `waitlist/` | `waitlist` |

@@ -1,0 +1,54 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="review" content="lawyer">
+<title>Declaration of interests</title>
+</head>
+<body>
+<h1>Declaration of interests</h1>
+<p class="meta">{{company.name|company name}} · {{person.name|name}}, {{person.role|function}} · state as of {{as_of|date}}</p>
+<aside class="note"><strong>Form.</strong> Ordinary writing or email, once a year and after every change. For whom: board members, founders who buy for the company, anyone who chooses suppliers or hires. A three-person company asks the question at the start of each board meeting and notes the answer: it does not need this page yet.</aside>
+<section class="clause" id="interests">
+<h2>My interests outside the company</h2>
+<p data-if="has_interests" data-label="there is something to declare">I declare the following:</p>
+<table data-if="has_interests">
+<thead><tr><th>Business or person</th><th>My link</th><th>Since</th><th>Does it deal with the company?</th></tr></thead>
+<tbody>
+<tr data-each="interests"><td>{{.who|name}}</td><td>{{.link|owner, board member, employee, creditor, spouse, sibling}}</td><td>{{.since|date}}</td><td>{{.deals|no, supplier, customer, competitor}}</td></tr>
+</tbody>
+</table>
+</section>
+
+<p data-if="!has_interests">I have no interest outside the company that could influence my decisions here.</p>
+<aside class="note">Ask about: shares and board seats, paid work, loans, inventions and code made for others, and close people: spouse or partner, children, parents, siblings, and people one shares a home or business with. Polish law names spouse, relatives and in-laws to the second degree and personal ties (KSH art. 209).</aside>
+<section class="clause" id="related">
+<h2>Deals between the company and me or people close to me</h2>
+<p data-if="has_deals" data-label="such deals exist">These contracts exist or are planned:</p>
+<table data-if="has_deals">
+<thead><tr><th>Contract</th><th>With whom</th><th>Value</th><th>Price checked how</th><th>Approved by, date</th></tr></thead>
+<tbody>
+<tr data-each="deals"><td>{{.contract|subject}}</td><td>{{.party|name}}</td><td>{{.value|amount}}</td><td>{{.price|two other offers, rate table}}</td><td>{{.approval|body and date}}</td></tr>
+</tbody>
+</table>
+</section>
+
+<p data-if="!has_deals">There are no contracts between the company and me or people close to me, and none is planned.</p>
+<aside class="note">For each deal check three things: market price with proof, the right person signs for the company, and the shareholders agreed where the law asks for it. The accountant needs the list for the notes to the accounts and for transfer pricing.</aside>
+<section class="clause" id="rules">
+<h2>What I will do</h2>
+<p>I name a new interest before the matter is discussed. I do not take part in the discussion or the vote, and I ask for a note in the minutes.</p>
+<p>I do not take for myself a business opportunity that I learned about in this role, unless {{consent_body|the shareholders}} agree.</p>
+<p>I update this declaration within {{update_days|number}} days of any change.</p>
+</section>
+
+<section class="clause" id="measures" data-if="measures" data-label="the board sets limits">
+<h2>Measures agreed</h2>
+<p>The board and I agree: {{measures_text|for example: B. does not choose printing suppliers; A. approves these invoices}}.</p>
+</section>
+
+<table class="signatures">
+<tr><td>{{person.name}}<br><br><span class="blank"></span></td><td>Received by: {{received_by|name}}<br><br><span class="blank"></span></td></tr>
+</table>
+</body>
+</html>

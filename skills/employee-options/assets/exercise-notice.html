@@ -1,0 +1,52 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="review" content="both">
+<title>Exercise notice</title>
+</head>
+<body>
+<h1>Exercise notice</h1>
+<p class="meta">To {{company.name|full company name}}, {{company.register|register and number}}, {{company.address|registered address}}, {{company.email|email of the company for the plan}}. Grant {{grant_id|number of the grant}} of {{grant_date|date of the grant}} under {{plan_name|name of the plan}}.</p>
+<aside class="note">For real options only: virtual options are paid at an Exit and need no notice. In several countries this paper starts the process but does not make anybody a shareholder. Netherlands: notarial deed of issue (BW 2:196). Germany: takeover declaration, notarially recorded or certified, plus the entry of the capital increase. Poland, PSA: this written declaration, then the entry in the shareholder register. Estonia: money contribution and entry in the register. See references/form-by-country.md.</aside>
+
+<section class="clause" id="notice">
+<h2>What I exercise</h2>
+<table>
+<tbody>
+<tr><td>Vested options I hold today</td><td>{{vested_units|number}}</td></tr>
+<tr><td>Options I exercise now</td><td>{{exercised_units|number}}</td></tr>
+<tr><td>Shares</td><td>{{share_name|class of shares}}</td></tr>
+<tr><td>Exercise Price for one share</td><td>{{strike|amount, with currency}}</td></tr>
+<tr><td>Total to pay</td><td>{{total_price|number multiplied by the price, with currency}}</td></tr>
+</tbody>
+</table>
+<p>I exercise these options and take up the shares on the terms of the plan, the grant agreement, the articles of the Company and the resolution on their issue.</p>
+<p data-if="conditional_on_exit" data-label="the exercise depends on a sale of the company">This notice takes effect only if the following sale is completed: {{exit_description|buyer and date of the agreement}}. If it is not completed by {{exit_long_stop|date}}, the notice lapses and the options continue.</p>
+</section>
+
+<section class="clause" id="payment">
+<h2>Payment</h2>
+<p data-if="payment=transfer" data-label="payment: transfer before delivery, or from the sale price">I transfer the total to the Company's account {{bank_account|account number of the company}} by {{payment_date|date}}, with the number of the grant as reference.</p>
+<p data-if="payment=proceeds">The total is deducted from the price I receive in the sale. The parties to the sale have agreed to this.</p>
+<p data-if="tax_due" data-label="the company must withhold tax now">The Company has told me that it must withhold {{tax_amount|amount, with currency}} in tax and contributions. I provide this amount together with the total above.</p>
+<aside class="note">Money for new shares must often be free and in the company's account before registration. Ask before you set it off against the sale price.</aside>
+</section>
+
+<section class="clause" id="statements">
+<h2>What I know and confirm</h2>
+<p>I have received from the Company, not older than {{information_age|for example 30 days}}: the number of fully diluted shares, the amount of investor preferences and the latest value used under the plan.</p>
+<p>I know that I may lose the money I pay, that there is no market for the shares and that I may be unable to sell them for years.</p>
+<p>The Company has told me when it expects tax to arise from this exercise. I could ask my own adviser.</p>
+<p data-if="shareholders_agreement" data-label="I must join the shareholders' agreement">I join the shareholders' agreement in the part that applies to participants of the plan. I have received its text.</p>
+<p>I know that my name and the number of my shares may appear in a shareholder list or a public register.</p>
+</section>
+
+<table class="signatures">
+<tr><th>Participant</th><th>Received by the Company</th></tr>
+<tr><td>{{participant.name|first name and surname}}<br>{{participant.address|home address}}</td><td>{{company.signatory|name and function}}</td></tr>
+<tr><td>Date: <span class="blank"></span></td><td>Date: <span class="blank"></span></td></tr>
+<tr><td>Signature: <span class="blank"></span></td><td>Signature: <span class="blank"></span></td></tr>
+</table>
+</body>
+</html>

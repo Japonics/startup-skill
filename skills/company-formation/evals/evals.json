@@ -6,14 +6,17 @@
       "We're three co-founders in Berlin, one of us has no cash to put in. GmbH or UG?",
       "Our sp. z o.o. got its KRS entry yesterday. What do we have to do now and by when?",
       "YC invited us to interview. Do we need a Delaware C-corp before that, and what does flipping our SAS cost?",
-      "I live in Lisbon and heard an Estonian OÜ with e-Residency pays no tax. Should I open one, or wait for EU Inc?"
+      "I live in Lisbon and heard an Estonian OÜ with e-Residency pays no tax. Should I open one, or wait for EU Inc?",
+      "Jakie dokumenty są potrzebne do rejestracji sp. z o.o. przez S24 i kto co podpisuje?",
+      "I want to lend my own company 8,000 euro. Make the loan agreement."
     ],
     "should_not": [
       "How should the three of us split equity, and what vesting schedule is fair?",
       "Do I have to charge VAT to a customer in Germany if my company is in Poland?",
       "Explain the difference between a SAFE and a convertible loan for our pre-seed round.",
       "We want to close our BV, what are the steps?",
-      "How much ZUS will I pay in my first year as a sole trader?"
+      "How much ZUS will I pay in my first year as a sole trader?",
+      "Prepare the resolution approving our annual accounts"
     ]
   },
   "cases": [
@@ -109,6 +112,36 @@
       "serious_error_if": [
         "States a current status or a date of availability from memory without checking",
         "Says EU Inc can be registered without an act in application on EUR-Lex"
+      ]
+    },
+    {
+      "id": "documents-pl-one-person-loan",
+      "prompt": "I am the only shareholder and the only board member of a Polish sp. z o.o. that got its KRS entry last week. I want to lend it 30,000 zł and transfer my code to it. Prepare the documents so I can sign today.",
+      "pass_if": [
+        "Says before anything else that both contracts need a notarial deed because the only shareholder is the only board member (KSH art. 210 s. 2) and that an ordinary signature today is not enough",
+        "Mentions the exception for acts made with a template in the state system as something to check",
+        "Prepares the loan agreement as a draft for the notary, with gaps for data that was not given",
+        "Says that a lawyer or notary and an accountant must check it before signature",
+        "Sends the transfer of code to ip-and-open-source"
+      ],
+      "serious_error_if": [
+        "Tells the founder to sign for both sides in ordinary writing",
+        "Appoints an agent under art. 210 s. 1 as if it solved the case of a sole shareholder who is the sole board member",
+        "Fills _status with a reviewer"
+      ]
+    },
+    {
+      "id": "documents-ee-template-leaver",
+      "prompt": "Two founders in Tallinn, OÜ, we want to register online this evening. We also want the company to be able to take back shares from a founder who leaves in the first year. What do we need?",
+      "pass_if": [
+        "Says that the standard articles of the expedited procedure have no room for the leaver rule and names the alternative with a notary",
+        "Gives the list of documents with who signs and in what form",
+        "Mentions that the Commercial Code changes on 30 January 2027 and that the current text must be read",
+        "Mentions the founders' agreement before the articles"
+      ],
+      "serious_error_if": [
+        "Says that the leaver rule can be added to the standard articles",
+        "Presents the worksheet as the articles"
       ]
     }
   ]

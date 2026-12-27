@@ -1,0 +1,93 @@
+{
+  "_status": {
+    "reviewed_by": null,
+    "reviewed_on": null
+  },
+  "_note": "Invented company, people and numbers. Shows a complete data file, not a recommendation.",
+  "company": {
+    "name": "Quaymark OÜ",
+    "seat": "Tallinn",
+    "address": "Example Street 4, Tallinn",
+    "form": "OÜ",
+    "country": "Estonia",
+    "short": "OÜ"
+  },
+  "date": "11 January 2027",
+  "route": "notary",
+  "notary_reason": "call-in of a leaver's shares written into the articles",
+  "name_check": "register, EUIPO and .eu domain searched on 8 January 2027, no conflict seen",
+  "address_right": "rented office, lease of 1 December 2026 allows a registered address",
+  "activity": "development and sale of software for small harbours, EMTAK code to be confirmed",
+  "licence_check": "no licence needed, checked by A. Example",
+  "financial_year": "calendar year; the first one ends on 31 December 2027",
+  "duration": "unlimited",
+  "capital": {
+    "total": "EUR 2,500",
+    "shares": "2,500",
+    "nominal": "EUR 1"
+  },
+  "founders": [
+    {
+      "name": "Ada Example",
+      "shares": "1,500",
+      "contribution": "EUR 1,500 in cash",
+      "paid_by": "before filing"
+    },
+    {
+      "name": "Bo Example",
+      "shares": "1,000",
+      "contribution": "EUR 1,000 in cash",
+      "paid_by": "before filing"
+    }
+  ],
+  "in_kind": false,
+  "in_kind_details": "none",
+  "work_shares": false,
+  "work_founder": "none",
+  "work_details": "none",
+  "board": [
+    {
+      "name": "Ada Example",
+      "role": "member of the board",
+      "address": "Example Street 4, Tallinn"
+    },
+    {
+      "name": "Bo Example",
+      "role": "member of the board",
+      "address": "Example Street 9, Tartu"
+    }
+  ],
+  "representation": "joint",
+  "single_limit": "EUR 5,000",
+  "term": "indefinite",
+  "term_years": 3,
+  "supervisory": false,
+  "supervisory_members": "none",
+  "supervisory_reason": "none",
+  "transfer": "preemption",
+  "consent_by": "the shareholders",
+  "consent_days": 30,
+  "consent_silence": "consent",
+  "redemption": true,
+  "redemption_cases": "a founder stops working for the company before the end of the four-year vesting period",
+  "redemption_price": "nominal value for unvested shares, confirmed by the notary against the legal minimum",
+  "ordinary_majority": "more than half of the votes represented",
+  "special_majority": "two thirds of the votes represented",
+  "special_matters": "changing the articles, issuing shares, selling the business, loans above EUR 20,000",
+  "remote": true,
+  "extra_contributions": false,
+  "extra_limit": "none",
+  "deadlock": "mediation for 30 days, then a sealed buy-out offer",
+  "questions": [
+    {
+      "question": "Is a call-in price at nominal value valid for a founder who falls ill?",
+      "who": "notary",
+      "by": "15 January 2027"
+    },
+    {
+      "question": "Do we register for VAT from the first day?",
+      "who": "accountant",
+      "by": "18 January 2027"
+    }
+  ]
+}

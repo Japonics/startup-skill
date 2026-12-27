@@ -1,0 +1,220 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="review" content="both">
+<title>Founder exit agreement</title>
+</head>
+<body>
+<h1>Founder exit agreement</h1>
+<p class="meta">Date: {{date|date of the last signature}}. Company: {{firm.name|name and legal form}}, {{firm.seat|city and country}}.</p>
+
+<aside class="note"><strong>A draft for a lawyer to edit. Nobody signs it as it is.</strong> It is the document for a founder who is really leaving, after the talks. Fill in separation-heads.html first: it holds what is agreed and what is open. This agreement gives up claims for good, so the leaver needs a lawyer who acts for the leaver. The company's lawyer acts for the company. A tax adviser checks the price for both sides before anyone signs.</aside>
+<aside class="note"><strong>Form.</strong> Germany: a promise to transfer GmbH shares and the transfer itself need a notary (GmbHG § 15(3) and (4)). Poland: use founder-exit-agreement.pl.html; notarised signatures for an sp. z o.o. (KSH Art. 180). Netherlands: the share passes by a deed before a Dutch notary (BW 2:196); this agreement is the basis for it. Estonia: the disposal needs a notary unless the articles waive that (Commercial Code § 149(4) and (6)). France: writing, then the entry in the company's share records and registration for tax. United Kingdom: a stock transfer form for the shares, and this agreement as a deed because claims are given up. Elsewhere: ask first. See references/country-filings.md for the filings.</aside>
+
+<table>
+<thead><tr><th>Party</th><th>Name</th><th>Date of birth or register number</th><th>Address and email</th></tr></thead>
+<tbody>
+<tr><td><strong>Leaver</strong></td><td>{{leaver|full name}}</td><td>{{leaver_id|date of birth}}</td><td>{{leaver_address|address and private email}}</td></tr>
+<tr data-each="buyers"><td><strong>Remaining Founder</strong></td><td>{{.name|full name}}</td><td>{{.id|date of birth}}</td><td>{{.address|address and email}}</td></tr>
+<tr><td><strong>Company</strong></td><td>{{firm.name|name and legal form}}, represented by {{firm.signatory|name and function; never the Leaver}}</td><td>{{firm.register|register and number}}</td><td>{{firm.address|address and email}}</td></tr>
+</tbody>
+</table>
+<aside class="note">Every remaining shareholder signs, also one who buys nothing. If the shares sit in a holding company, add it as a seller. Check who may sign for the company when the other side is a director: in Poland and in several other countries it is not the colleague on the board.</aside>
+
+<section class="clause" id="background">
+<h2>What this agreement settles</h2>
+<p>{{leaver|name}} leaves the business of the Company on {{leaving_date|date}} (the <strong>Leaving Date</strong>). This agreement settles everything between the parties that follows from it.</p>
+<p data-if="has_agreement" data-label="is there a founders' or shareholders' agreement">The parties are bound by {{agreement|title and date of the founders' or shareholders' agreement}} (the <strong>Founders' Agreement</strong>). They treat the departure as {{shares.leaver_kind|good, neutral or bad leaver, and the clause}}. Where the two differ, this agreement applies. The rest of the Founders' Agreement stays in force for the Leaver only in these points: {{agreement_stays|clauses that go on, for example transfer limits on kept shares; or none}}.</p>
+<p data-if="!has_agreement">No written agreement says what happens to the Leaver's shares. The parties have negotiated the terms below freely.</p>
+<aside class="note">Without a written rule the leaver owns the shares and need not sell any. Do not write as if there were a duty. If there is a rule, check the last day for using it before you negotiate: talks do not stop that time from running unless both sides agree so in writing.</aside>
+</section>
+
+<section class="clause" id="roles">
+<h2>Roles that end</h2>
+<table>
+<thead><tr><th>Role</th><th>Ends on</th><th>How</th></tr></thead>
+<tbody>
+<tr data-each="roles"><td>{{.role|day-to-day work, board, shareholder, employee}}</td><td>{{.ends|date, or "stays"}}</td><td>{{.how|written resignation, resolution, sale, end of contract}}</td></tr>
+</tbody>
+</table>
+<p data-if="on_board" data-label="is the leaver a director or board member">The Leaver signs the resignation in Annex <a data-ref="resignation"></a> together with this agreement. The Company files the change with the register within the time the law sets, at the latest on {{filing_date|date}}, and sends the Leaver the proof. If it does not, the Leaver may file it where the law allows that.</p>
+<p data-if="employed" data-label="is the leaver an employee">The employment contract ends by agreement on {{employment_end|date}}. The Company pays wages, unused leave and everything else the law gives an employee on that day. Nothing in this agreement reduces it.</p>
+<p>From the Leaving Date the Leaver does not act for the Company and does not appear to. The Company removes the Leaver from its website, mandates and bank authorities by {{removal_date|date}}.</p>
+<aside class="note">Until the register shows the change, outsiders may rely on the old entry in many countries. If the leaver is the only director, appoint the successor first. An agreed end of employment can affect unemployment benefit and has its own form in some countries, for example writing on paper in Germany (BGB § 623): the leaver asks about both.</aside>
+</section>
+
+<section class="clause" id="shares">
+<h2>Shares</h2>
+<p>The Leaver holds {{count.held|number}} shares in the Company, {{shares.stake|percent}} of the total. <span data-if="vesting_applies" data-label="is there a written vesting rule">On the Leaving Date {{count.earned|number}} of them are earned and {{count.unearned|number}} are not.</span></p>
+<p data-if="buyback" data-label="are shares bought back">The Leaver sells {{count.sold|number}} shares (the <strong>Sold Shares</strong>) to these buyers, with all rights to profit not yet resolved on:</p>
+<table data-if="buyback">
+<thead><tr><th>Buyer</th><th>Number of shares</th><th>Price in total</th></tr></thead>
+<tbody>
+<tr data-each="sales"><td>{{.buyer|name, or the Company if the law allows it}}</td><td>{{.shares|number}}</td><td>{{.price|amount and currency}}</td></tr>
+</tbody>
+</table>
+<p data-if="buyback">The price follows from: {{shares.price|the clause and its calculation, an expert's value, or negotiation}}. No party may ask for a different price later because the value turns out higher or lower<span data-if="top_up" data-label="extra payment if the company is sold soon">, except under clause <a data-ref="topup"></a></span>.</p>
+<p data-if="buyback & transfer=here" data-label="do the shares pass with this agreement or by a separate deed">The Leaver transfers the Sold Shares to the buyers with this agreement, and the buyers accept. They pass on {{transfer_date|the day of signature, or the day the first payment arrives}}.</p>
+<p data-if="buyback & transfer=deed">The parties sign the deed of transfer by {{transfer_date|date}} in this form: {{shares.form|notary, notarised signatures, stock transfer form}}. The Sold Shares pass by that deed. Until then the Leaver does not use the votes from them against this agreement and does not dispose of them.</p>
+<p data-if="buyback"><span data-if="payment=lump" data-label="how the price is paid">Each buyer pays the price to the Leaver's account {{account|account number}} on the day the shares pass.</span><span data-if="payment=instalments">Each buyer pays the price to the Leaver's account {{account|account number}} in {{instalments|number}} equal monthly instalments, the first on the day the shares pass. The unpaid part carries interest of {{interest|rate, or the statutory rate}}. Security: {{security|pledge of the Sold Shares, guarantee, or none}}. If an instalment is more than 30 days late, or if the Company is sold, the whole rest is due.</span></p>
+<p data-if="buyback & top_up" id="topup">If a buyer sells Sold Shares, or the Company is sold, before {{top_up_until|date}} at a higher price per share, the buyer pays the Leaver {{top_up_percent|number}} percent of the difference, after costs and tax on it. The buyers tell the Leaver of any such sale within 7 days, and of any talks about one that are under way today.</p>
+<p data-if="buyback">The Leaver warrants that the Sold Shares belong to the Leaver alone, are paid up as stated here: {{paid_up|fully paid, or the open amount}}, carry no pledge or other right of a third party, and that everyone whose consent is needed has given it: {{consents|spouse, company, other shareholders; or none needed}}. The Leaver gives no warranty about the business.</p>
+<p data-if="!buyback">The Leaver sells no shares under this agreement.</p>
+<aside class="note">The company itself may buy its own shares only within limits of company law, often only from free reserves and after a resolution. If the money is not there, the founders buy. When a buyer knows of talks about a sale and says nothing, the leaver may later attack the deal. That is why the talks are disclosed.</aside>
+</section>
+
+<section class="clause" id="kept" data-if="keeps_shares" data-label="does the leaver keep shares">
+<h2>Shares the Leaver keeps</h2>
+<p>The Leaver keeps {{count.kept|number}} shares, with the rights the law and the articles give them. The Company sends the Leaver the yearly accounts and the invitations to meetings.</p>
+<p>Voting: {{shares.voting|narrow rule, for example: with the majority on a sale of the whole company at or above expert value}}.</p>
+<p>If the Leaver wants to sell: {{shares.first_refusal|who may buy first, within which time and at which price}}. Joining a sale or being taken along: {{shares.tag_drag|terms, or as in the founders' agreement}}.</p>
+<p>The Remaining Founders do not change the articles so that the kept shares are treated worse than their own without the Leaver's consent.</p>
+<aside class="note">Investors ask about this stake first. A narrow voting rule and a right to be bought at expert value on a round serve both sides better than a general promise to vote as told.</aside>
+</section>
+
+<section class="clause" id="money">
+<h2>Money between us</h2>
+<table data-if="has_money" data-label="unpaid pay, expenses or loans between the parties">
+<thead><tr><th>What for</th><th>From</th><th>To</th><th>Amount</th><th>By</th></tr></thead>
+<tbody>
+<tr data-each="money_items"><td>{{.item|unpaid pay, expenses, loan}}</td><td>{{.from|who pays}}</td><td>{{.to|who receives}}</td><td>{{.amount|amount and currency}}</td><td>{{.when|date}}</td></tr>
+</tbody>
+</table>
+<p data-if="has_money">These amounts are final. With their payment the open accounts between the Leaver and the Company are settled.</p>
+<p data-if="!has_money">The Leaver and the Company owe each other no pay, expenses or loans.</p>
+<p>A payment that is late carries statutory interest. Nobody sets a payment off against another without written consent.</p>
+<aside class="note">Gross or net: say it for each payment. Pay, repayment of a loan and price of shares are taxed differently, so do not mix them in one sum. A price far above or below value can be treated as pay or as a gift.</aside>
+</section>
+
+<section class="clause" id="guarantees">
+<h2>Guarantees and contracts in the Leaver's name</h2>
+<table data-if="has_guarantees" data-label="has the leaver guaranteed or signed anything personally">
+<thead><tr><th>What</th><th>To whom</th><th>What happens</th><th>By</th></tr></thead>
+<tbody>
+<tr data-each="guarantees"><td>{{.item|guarantee, lease, loan, card}}</td><td>{{.party|bank, landlord}}</td><td>{{.action|release or replacement, consent needed}}</td><td>{{.by|date}}</td></tr>
+</tbody>
+</table>
+<p data-if="has_guarantees">Until the Leaver is released, the Company pays on time what these contracts require, takes on no new debt under them, and repays within 7 days what the Leaver had to pay. <span data-if="personal_cover" data-label="do the remaining founders stand behind this promise personally">The Remaining Founders are liable for this together with the Company.</span></p>
+<p data-if="!has_guarantees">The Leaver knows of no guarantee, lease, loan or card in the Leaver's own name for the Company. If one appears, the Company repays within 7 days what the Leaver had to pay under it.</p>
+<aside class="note">The bank or landlord decides on the release. For the leaver this can be the largest risk in the whole document: a promise by a company without money is worth little. Ask for the release before the shares pass, or for a security.</aside>
+</section>
+
+<section class="clause" id="rights">
+<h2>Rights to the work</h2>
+<p data-if="ip_mode=confirmed" data-label="have the rights been transferred already">The Leaver transferred the rights to the work done for the Company on {{ip_date|date of the agreement}} and confirms that nothing made for the Company is left out. Work done since then is covered by {{ip_list|title and date of the confirming list}}.</p>
+<p data-if="ip_mode=sign">The Leaver signs the separate agreement on the transfer of rights together with this one. The two take effect only together.</p>
+<p>Domains, accounts, trade marks and app store entries that stand in the Leaver's name pass to the Company by {{rights.registered|date}}. The Leaver signs what the registrar or provider needs.</p>
+<p>Material that belongs to the Leaver and stays with the Leaver: {{own_material|list, or none}}. The Company may go on using what is already part of the product, without time limit and without payment.</p>
+<aside class="note">Use ip-assignment.html from the skill ip-and-open-source. A sentence in this agreement is often not enough: Poland needs the uses listed and writing, and Germany grants rights of use instead of transferring copyright. After this day the leaver has no reason to sign anything any more.</aside>
+</section>
+
+<section class="clause" id="handover">
+<h2>Handover and access</h2>
+<p>The Leaver completes the handover in Annex <a data-ref="register"></a> by {{rights.handover|date}} and answers short questions until {{questions_until|date}}, up to {{questions_hours|number}} hours in total without pay.</p>
+<p>A second administrator works in every account before the Leaver's access ends on {{rights.access|date}}. By {{rights.property|date}} the Leaver returns equipment, keys and documents, deletes the Company's data from private devices and accounts, and confirms it in writing.</p>
+<p>The Leaver may keep copies of the Leaver's own contracts, pay slips, tax papers and the documents needed to defend a claim from the time on the board. These stay confidential.</p>
+<p>The Company hands over the Leaver's private data and files from its devices on request before it deletes the account.</p>
+</section>
+
+<section class="clause" id="after">
+<h2>Confidentiality and competition</h2>
+<p>The Leaver keeps confidential: {{after.secret|what, for how long}}. This does not cover what is public, what the law requires to be disclosed, reports of a breach of law, or talks with advisers bound to secrecy.</p>
+<p data-if="competition=none" data-label="ban on competition after leaving">The Leaver may work wherever the Leaver wants, also for a competitor, within the limits of this clause on confidentiality.</p>
+<p data-if="competition=customers">For {{competition_months|number}} months after the Leaving Date the Leaver does not try to win over customers the Leaver dealt with in the last year and does not try to hire the Company's people. A general advertisement is not a breach.</p>
+<p data-if="competition=full">For {{competition_months|number}} months after the Leaving Date the Leaver does not work for, own or advise a business that offers {{competition_scope|the competing product, narrowly}} in {{competition_territory|countries}}, does not try to win over customers the Leaver dealt with in the last year, and does not try to hire the Company's people.</p>
+<p data-if="competition!=none & competition_paid" data-label="is the ban paid for">For this the Company pays {{competition_pay|amount}} each month, for as long as the ban runs. If a payment is more than 30 days late, the Leaver is free.</p>
+<p data-if="competition!=none & !competition_paid">The parties have taken this ban into account in the price and in the other terms of this agreement. No separate payment is due.</p>
+<aside class="note">If the leaver was an employee, an unpaid ban on competition usually fails (Germany HGB § 74(2), Poland Labour Code Art. 101[2], France case law, Estonia Employment Contracts Act § 24), and "it is in the price" may not help. A ban on approaching customers can count as a ban on competition too. For everyone else courts look at length, place and scope. See references/exit-clause-by-country.md in the skill founders-agreement.</aside>
+</section>
+
+<section class="clause" id="messages">
+<h2>What we say</h2>
+<p>The parties use the texts in Annex <a data-ref="texts"></a> on the dates given there. Nobody says publicly anything that contradicts them or speaks badly of another party.</p>
+<p>The Company gives the Leaver a reference that is true and fair. It may say, and the Leaver may say, that the Leaver was a founder of the Company, from when to when.</p>
+<p>Truthful statements to a court, an authority or an adviser, and what the law protects, stay free.</p>
+</section>
+
+<section class="clause" id="release" data-if="release" data-label="do the parties give up claims against each other">
+<h2>Claims are settled</h2>
+<p>When every payment due under this agreement has arrived and the shares have passed, the Leaver, the Remaining Founders and the Company have no further claims against each other from their work together, the shares or the Leaver's offices, whether known or not, as far as the law allows them to give up such claims. Each accepts this from the others.</p>
+<p>These claims stay:</p>
+<ol>
+<li>claims under this agreement;</li>
+<li>claims from intentional harm, fraud or facts that a party knew and kept silent about when signing;</li>
+<li>wages and other rights an employee cannot give up;</li>
+<li>claims that belong to creditors, tax offices or social insurance, and the Company's claims that the law does not let it waive;</li>
+<li data-if="has_known_claims" data-label="is there a known claim that stays">{{known_claims|the claim that stays open}}.</li>
+</ol>
+<p data-if="on_board">The Remaining Founders vote for {{discharge|a resolution that approves the Leaver's work on the board, for the time and facts known today}} by {{discharge_date|date}}, unless facts come to light that speak against it.</p>
+<p data-if="on_board">If a third party makes a claim against the Leaver from the time on the board, the Company tells the Leaver at once and gives access to the documents needed for the defence. Insurance: {{insurance|directors' cover goes on until when, or none}}.</p>
+<aside class="note">This is the clause that costs the most when it is wrong. The leaver gives up claims for good, so payment comes first. A company's waiver of claims against a director often needs a shareholders' resolution, may not harm creditors, and may not cover unpaid tax. A release that covers "everything" is read narrowly by some courts and very widely by others: name what you know about.</aside>
+</section>
+
+<section class="clause" id="tax">
+<h2>Tax and costs</h2>
+<p>Each party pays its own income tax and its own advisers. The cost of the transfer, the register and any duty on the purchase: {{costs|the buyers, or how it is shared}}.</p>
+<p>Filings that follow from this agreement:</p>
+<table>
+<thead><tr><th>What</th><th>Where</th><th>Due</th><th>Who files</th></tr></thead>
+<tbody>
+<tr data-each="filings"><td>{{.what|board change, list of shareholders, beneficial owner, tax on the transfer}}</td><td>{{.where|register or office}}</td><td>{{.due|date, checked in the current law}}</td><td>{{.who|name or notary}}</td></tr>
+</tbody>
+</table>
+</section>
+
+<section class="clause" id="default">
+<h2>If a party does not do its part</h2>
+<p>If a party misses a date, the other sends a written reminder with {{grace_days|number}} days to put it right. After that the other may demand performance and damages.</p>
+<p data-if="buyback">If the price is not paid within that time, the Leaver may withdraw from the sale of the shares not yet paid for. The settlement of claims then does not take effect. This right ends on {{withdraw_until|date}}.</p>
+<p data-if="attorney & buyback" data-label="power of attorney if the leaver does not appear for the transfer">For the case that the Leaver does not appear for the transfer, the Leaver irrevocably authorises {{attorney_name|a neutral person}} to sign it, only on the terms of this agreement and only after the price has been paid or deposited. The power is signed as a separate document in the form the transfer needs.</p>
+<p>A small breach by one side does not free the other from the whole agreement.</p>
+</section>
+
+<section class="clause" id="disputes">
+<h2>Law and disputes</h2>
+<p>The law of {{governing_law|country of the company}} applies. First we try {{later.first|mediation, with whom or how the mediator is chosen}}. Then {{later.then|court or arbitration, where}} decides. Urgent protection by a court stays possible at any time.</p>
+</section>
+
+<section class="clause" id="closing">
+<h2>Closing points</h2>
+<p>This agreement takes effect when all parties have signed it in this form: {{form|form named by the lawyer}}. Changes need the same form.</p>
+<p>Each party had at least {{thinking_days|number}} days to think about this agreement and was free to take advice. The Leaver was advised by {{leaver_adviser|name of the lawyer, or: chose not to take a lawyer}}. The Company was advised by {{company_adviser|name of the lawyer}}.</p>
+<p>The terms stay confidential between the parties, except towards advisers, banks, investors bound to secrecy, authorities and courts.</p>
+<p>If a part of this agreement is invalid, the rest stays, unless the invalid part is the price, the transfer of shares or the settlement of claims. In that case the parties negotiate that part again in good faith, and neither relies on the other two in the meantime.</p>
+<aside class="note">Do not press for a signature the same day. Pressure, or a leaver who is ill or in a crisis, is a ground to attack the agreement later. If either is the case, wait and involve a lawyer.</aside>
+</section>
+
+<table class="signatures">
+<tr><td>Leaver: {{leaver|name}}</td><td><span class="blank"></span><br>place, date, signature</td></tr>
+<tr data-each="buyers"><td>Remaining Founder: {{.name|name}}</td><td><span class="blank"></span><br>place, date, signature</td></tr>
+<tr><td>The Company: {{firm.signatory|name and function}}</td><td><span class="blank"></span><br>place, date, signature</td></tr>
+</table>
+
+<section class="annex" id="register">
+<h2>Handover</h2>
+<table>
+<thead><tr><th>Task, customer, account or item</th><th>New owner</th><th>By</th><th>Done</th></tr></thead>
+<tbody>
+<tr data-each="handover"><td>{{.item|what; never a password}}</td><td>{{.to|name}}</td><td>{{.by|date}}</td><td>{{.done|yes or open}}</td></tr>
+</tbody>
+</table>
+</section>
+
+<section class="annex" id="resignation" data-if="on_board">
+<h2>Resignation from the board</h2>
+<p>To {{firm.name|name of the company}}, {{resign_to|the body that receives a resignation under the law and the articles}}.</p>
+<p>I resign from my office as {{office|director, member of the board}} with effect from {{board_end|date}}. Please file the change with the register and send me the proof.</p>
+<p>{{leaver|name}}</p>
+<p>Date and signature: <span class="blank"></span></p>
+<aside class="note">Never date it back. Who must receive it differs, and a sole director often has extra steps: in Poland the resignation goes to the shareholders together with an invitation to their meeting (KSH Art. 202 § 6).</aside>
+</section>
+
+<section class="annex" id="texts">
+<h2>Agreed texts</h2>
+<p>To the team on {{say.team_date|date}}: "{{say.team|one sentence both can say}}"</p>
+<p>To customers on {{say.customers_date|date}}: "{{say.customers|one sentence, and who looks after them now}}"</p>
+<p>In public: "{{say.public|one sentence}}"</p>
+</section>
+</body>
+</html>

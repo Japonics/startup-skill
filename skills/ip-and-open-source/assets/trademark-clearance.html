@@ -1,0 +1,58 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="review" content="lawyer">
+<title>Trade mark clearance record</title>
+</head>
+<body>
+<h1>Trade mark clearance record</h1>
+<p class="meta">Name searched: <strong>{{mark|name}}</strong> &middot; Date: {{date|date}} &middot; Searched by: {{searched_by|name}}</p>
+
+<aside class="note">This paper shows what you looked for, where, on which day, and what you decided. It helps the attorney and it shows good faith later. It does not prove that the name is free. Write down the bad hits too: a record that hides them is worse than none. Ask the attorney how to handle sensitive opinions about a conflict, because in a dispute the other side may ask for papers.</aside>
+
+<h2>1. What we want to use</h2>
+<table>
+<tbody>
+<tr><td><strong>Name and variants searched</strong></td><td>{{variants|spelling, plural, split and joined, sound in the languages of the markets, dominant part}}</td></tr>
+<tr><td><strong>Goods and services</strong></td><td>{{goods|in plain words}}</td></tr>
+<tr><td><strong>Classes, neighbours included</strong></td><td>{{classes|numbers}}</td></tr>
+<tr><td><strong>Countries</strong></td><td>{{countries|countries of the next three years}}</td></tr>
+</tbody>
+</table>
+
+<h2>2. Where we looked</h2>
+<table>
+<thead><tr><th>Day</th><th>Source</th><th>Search and filters</th><th>Hits</th></tr></thead>
+<tbody>
+<tr data-each="searches"><td>{{.day|date}}</td><td>{{.source|TMview, office, company register, search engine, app store, domain register, social media}}</td><td>{{.query|exact query, filters}}</td><td>{{.hits|number, and what was kept}}</td></tr>
+</tbody>
+</table>
+
+<h2>3. Hits that matter</h2>
+<table data-if="has_hits" data-label="at least one hit is worth a look">
+<thead><tr><th>Mark or name</th><th>Owner and country</th><th>Status and number</th><th>For what</th><th>How close</th><th>Reading</th></tr></thead>
+<tbody>
+<tr data-each="hits"><td>{{.mark|name}}</td><td>{{.owner|owner, country}}</td><td>{{.status|registered, applied for, expired, not registered; number}}</td><td>{{.goods|goods and services}}</td><td>{{.close|look, sound, meaning}}</td><td>{{.reading|low, medium or high risk, and why}}</td></tr>
+</tbody>
+</table>
+<p data-if="!has_hits">No identical or similar name was found in the sources above on the days shown.</p>
+<aside class="note">Compare as a customer would: from memory, in a hurry. A similar name and similar goods add up, and the closer the goods, the smaller the likeness that is enough. A well-known mark can be a problem even for different goods (Regulation (EU) 2017/1001, Art. 8(5)). A mark older than five years that is not used is weaker, because its owner can be asked to prove use (Art. 47(2)).</aside>
+
+<h2>4. What this search cannot see</h2>
+<ul>
+<li>applications filed in the last weeks, and applications abroad that can still claim an earlier date for six months;</li>
+<li>names in use without registration, where the country protects them;</li>
+<li>likeness between logos, unless an image search was made;</li>
+<li>{{gaps|sources or languages that were not covered, or none}}.</li>
+</ul>
+
+<h2>5. Decision</h2>
+<p data-if="decision=go" data-label="what we do with the name">We go on with the name. The attorney gets this record together with the filing brief.</p>
+<p data-if="decision=ask">We do not use the name in public before the attorney has given an opinion on these hits: {{ask_about|names of the hits}}.</p>
+<p data-if="decision=stop">We drop the name. The next candidate is {{next_name|name}}.</p>
+<p>Reason: {{reason|two sentences}}.</p>
+<p>Decided by {{decided_by|name and function}}. The search is repeated on the day of filing, and not later than {{repeat_by|date}}.</p>
+<p>Attorney's opinion: {{opinion|name, date and result in one sentence, or not asked yet}}.</p>
+</body>
+</html>

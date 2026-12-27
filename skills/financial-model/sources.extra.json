@@ -1,0 +1,189 @@
+[
+  {
+    "topic": "Method",
+    "sources": [
+      {
+        "title": "Paul Graham: Default Alive or Default Dead?",
+        "url": "https://paulgraham.com/aord.html",
+        "note": "Ask first whether the company reaches profit on the money it has; the rest of the plan depends on it.",
+        "opened": "2026-12-27"
+      },
+      {
+        "title": "Paul Graham: How to Raise Money",
+        "url": "https://paulgraham.com/fr.html",
+        "note": "Rule of thumb for the size of a round: people to hire x cost of one x 18 months. His cost per person is a US figure.",
+        "opened": "2026-12-27"
+      },
+      {
+        "title": "GOV.UK: Write a business plan",
+        "url": "https://www.gov.uk/write-business-plan",
+        "note": "A plan with financial forecasts is needed for an investment or a bank loan.",
+        "opened": "2026-12-27"
+      }
+    ]
+  },
+  {
+    "topic": "VAT",
+    "sources": [
+      {
+        "title": "Directive 2006/112/EC, Article 252 (copy on legislation.gov.uk, not updated after 2020)",
+        "url": "https://www.legislation.gov.uk/eudr/2006/112/article/252",
+        "note": "Tax periods of one, two or three months or up to a year; return at most two months after the period.",
+        "opened": "2026-12-27"
+      },
+      {
+        "title": "Directive 2006/112/EC, Article 183 (same copy)",
+        "url": "https://www.legislation.gov.uk/eudr/2006/112/article/183",
+        "note": "Excess VAT is refunded or carried forward under national conditions.",
+        "opened": "2026-12-27"
+      },
+      {
+        "title": "Directive 2006/112/EC, Article 196 (same copy)",
+        "url": "https://www.legislation.gov.uk/eudr/2006/112/article/196",
+        "note": "Reverse charge for services from another country to a business.",
+        "opened": "2026-12-27"
+      },
+      {
+        "title": "Ustawa o podatku od towarów i usług (consolidated text, December 2026)",
+        "url": "https://api.sejm.gov.pl/eli/acts/DU/2004/535/text/U/D20040535Lj.pdf",
+        "note": "Art. 87 (refund or carry forward) and art. 99 (monthly and quarterly periods).",
+        "opened": "2026-12-27"
+      },
+      {
+        "title": "Umsatzsteuergesetz § 18",
+        "url": "https://www.gesetze-im-internet.de/ustg_1980/__18.html",
+        "note": "Quarterly or monthly period, due day, special treatment of new businesses for periods up to 2026.",
+        "opened": "2026-12-27"
+      },
+      {
+        "title": "Service Public Entreprendre: TVA",
+        "url": "https://entreprendre.service-public.gouv.fr/vosdroits/F23566",
+        "note": "The simplified VAT regime ends on 1 January 2027.",
+        "opened": "2026-12-27"
+      },
+      {
+        "title": "Belastingdienst: Btw-aangifte doen en betalen",
+        "url": "https://www.belastingdienst.nl/wps/wcm/connect/bldcontentnl/belastingdienst/zakelijk/btw/btw_aangifte_doen_en_betalen/",
+        "note": "Returns per month, quarter or year.",
+        "opened": "2026-12-27"
+      },
+      {
+        "title": "Estonian Tax and Customs Board: Filing VAT returns and reports",
+        "url": "https://www.emta.ee/en/business-client/taxes-and-payment/value-added-tax/filing-vat-returns-and-reports",
+        "note": "Calendar month as the period, due in the following month, data-based return from 2027.",
+        "opened": "2026-12-27"
+      },
+      {
+        "title": "GOV.UK: Submit your VAT Return",
+        "url": "https://www.gov.uk/submit-vat-return",
+        "note": "Three-month periods, due one calendar month and 7 days after.",
+        "opened": "2026-12-27"
+      }
+    ]
+  },
+  {
+    "topic": "Payroll and corporate tax",
+    "sources": [
+      {
+        "title": "Ustawa o podatku dochodowym od osób prawnych (consolidated text, November 2026)",
+        "url": "https://api.sejm.gov.pl/eli/acts/DU/1992/86/text/U/D19920086Lj.pdf",
+        "note": "Art. 7(5) on losses, art. 25 on advance payments.",
+        "opened": "2026-12-27"
+      },
+      {
+        "title": "Einkommensteuergesetz § 10d",
+        "url": "https://www.gesetze-im-internet.de/estg/__10d.html",
+        "note": "Loss carried forward without a time limit, with a limit above an amount.",
+        "opened": "2026-12-27"
+      },
+      {
+        "title": "Einkommensteuergesetz § 41a",
+        "url": "https://www.gesetze-im-internet.de/estg/__41a.html",
+        "note": "When wage tax is reported and paid.",
+        "opened": "2026-12-27"
+      },
+      {
+        "title": "Service Public Entreprendre: report de déficit",
+        "url": "https://entreprendre.service-public.gouv.fr/vosdroits/F23628",
+        "note": "Carry forward without a time limit and its yearly ceiling, carry-back.",
+        "opened": "2026-12-27"
+      },
+      {
+        "title": "Belastingdienst: verrekenen van verliezen",
+        "url": "https://www.belastingdienst.nl/wps/wcm/connect/bldcontentnl/belastingdienst/zakelijk/winst/vennootschapsbelasting/verrekenen_van_verliezen/",
+        "note": "First back one year, then forward, with a maximum above an amount.",
+        "opened": "2026-12-27"
+      },
+      {
+        "title": "Estonian Tax and Customs Board: Income and social taxes",
+        "url": "https://www.emta.ee/en/business-client/taxes-and-payment/income-and-social-taxes",
+        "note": "A company's tax arises when profit is distributed.",
+        "opened": "2026-12-27"
+      },
+      {
+        "title": "GOV.UK: Corporation Tax, calculating and claiming a loss",
+        "url": "https://www.gov.uk/guidance/corporation-tax-calculating-and-claiming-a-loss",
+        "note": "Carry back, carry forward and the restriction above an allowance.",
+        "opened": "2026-12-27"
+      },
+      {
+        "title": "GOV.UK: Pay your Corporation Tax bill",
+        "url": "https://www.gov.uk/pay-corporation-tax",
+        "note": "Due 9 months and 1 day after the accounting period for smaller profits.",
+        "opened": "2026-12-27"
+      },
+      {
+        "title": "GOV.UK: Running payroll, paying HMRC",
+        "url": "https://www.gov.uk/running-payroll/paying-hmrc",
+        "note": "PAYE is due in the following month.",
+        "opened": "2026-12-27"
+      }
+    ]
+  },
+  {
+    "topic": "Accounting",
+    "sources": [
+      {
+        "title": "Directive 2013/34/EU, Article 12 (copy on legislation.gov.uk, not updated after 2020)",
+        "url": "https://www.legislation.gov.uk/eudr/2013/34/article/12",
+        "note": "Writing off intangible assets; no distribution while development costs are not covered by reserves.",
+        "opened": "2026-12-27"
+      },
+      {
+        "title": "Handelsgesetzbuch § 248",
+        "url": "https://www.gesetze-im-internet.de/hgb/__248.html",
+        "note": "Choice to show own intangible assets, with exclusions.",
+        "opened": "2026-12-27"
+      },
+      {
+        "title": "IFRS Foundation: IAS 38 Intangible Assets",
+        "url": "https://www.ifrs.org/issued-standards/list-of-standards/ias-38-intangible-assets/",
+        "note": "Research is an expense, development an asset when criteria are met.",
+        "opened": "2026-12-27"
+      },
+      {
+        "title": "IFRS Foundation: IFRS 15 Revenue from Contracts with Customers",
+        "url": "https://www.ifrs.org/issued-standards/list-of-standards/ifrs-15-revenue-from-contracts-with-customers/",
+        "note": "Five steps; services are typically earned over time.",
+        "opened": "2026-12-27"
+      },
+      {
+        "title": "IFRS Foundation: IAS 20 Government Grants",
+        "url": "https://www.ifrs.org/issued-standards/list-of-standards/ias-20-accounting-for-government-grants-and-disclosure-of-government-assistance/",
+        "note": "Grants enter income over the periods of the costs they cover.",
+        "opened": "2026-12-27"
+      }
+    ]
+  },
+  {
+    "topic": "Grants",
+    "sources": [
+      {
+        "title": "European Commission: Horizon Europe unit model grant agreement",
+        "url": "https://ec.europa.eu/info/funding-tenders/opportunities/docs/2021-2027/horizon/agr-contr/unit-mga_he_en.pdf",
+        "note": "Art. 22 and the data sheet: pre-financing as a float, contribution to the insurance mechanism, balance after the final report.",
+        "opened": "2026-12-27"
+      }
+    ]
+  }
+]

@@ -1,11 +1,11 @@
 ---
 name: first-hire
-description: Takes a founder in Europe through the first hire and produces a role sheet defined by outcomes, a job ad, an interview plan with a scorecard, a 12-month cost comparison of employee against contractor, a misclassification check for the country, an equity decision, an onboarding plan and questions for the employment lawyer. Also prepares a feedback conversation and a lawful, decent parting. Covers Poland, Germany, France, the Netherlands, Estonia and the United Kingdom. Use when a founder says "should I hire someone", "write a job ad", "what can I ask a candidate", "contractor or employee", "B2B or employment contract", "how much does an employee cost", "options or shares", "ESOP, VSOP, BSPCE, EMI", "how do I give feedback" or "how do I let someone go". Not for a co-founder, use `cofounder-search`. Not for option pool arithmetic, use `cap-table-and-terms`. Not for who owns a freelancer's code, use `ip-and-open-source`. Not for team rules, use `company-operating-system`.
+description: Takes a founder in Europe through the first hire and produces a role sheet defined by outcomes, a job ad, an interview plan with a scorecard, a 12-month cost comparison of employee against contractor, a misclassification check for the country, an equity decision, an onboarding plan and questions for the employment lawyer. Also prepares feedback and a decent parting. Covers Poland, Germany, France, the Netherlands, Estonia and the United Kingdom. Use when a founder says "should I hire someone", "write a job ad", "what can I ask a candidate", "contractor or employee", "B2B or employment contract", "what does an employee cost", "options or shares", "ESOP, VSOP, BSPCE, EMI", "how do I give feedback" or "how do I let someone go". Not for the offer letter, employment contract or handbook, use `employment-documents`. Not for a co-founder, use `cofounder-search`. Not for option pools, use `cap-table-and-terms`. Not for who owns code, use `ip-and-open-source`. Not for team rules, use `company-operating-system`.
 license: MIT
 metadata:
   author: Japonics
-  version: "1.2.0"
-  knowledge-date: "2026-12-25"
+  version: "1.3.0"
+  knowledge-date: "2026-12-27"
   stage: team
 ---
 
@@ -57,7 +57,7 @@ Ask only what the files do not answer, five questions at most:
 
 5. **Find people and interview them fairly.** Load `references/find-and-interview.md`. Copy `assets/interview-plan.md`: the same steps, the same questions and the same scoring for everyone; a paid work sample of two hours at most on invented data; scores written separately before discussion; references only with the candidate's permission. Give candidates the privacy information (`assets/candidate-privacy-notice.md`), collect only what the role needs, and set a deletion date for unsuccessful candidates' data. Check the list of what may not be asked. Done when the plan, the scorecard and the notice are ready before the first candidate is contacted.
 
-6. **Make the offer.** Load `references/hiring-law-by-country.md` (what must be in writing, by when; trial periods; registration) and, if equity is on the table, `references/employee-equity-europe.md`. Run the stock-options decision tool (see Tools). State equity as a number of options or shares, the percentage of the fully diluted total, the vesting, what happens on leaving, and three sale prices including a poor one; never as "a percentage one day". A lawyer writes the plan and a tax adviser checks it before the first promise. The contract itself (employment terms, the transfer of rights to what the person creates, confidentiality) is the lawyer's work: this skill produces the term list and the questions, see `references/onboarding-feedback-letting-go.md` section 1. Done when `startup/team/<role>/offer-terms.md` lists the terms and `lawyer-questions.md` lists what the lawyer must answer.
+6. **Make the offer.** Load `references/hiring-law-by-country.md` (what must be in writing, by when; trial periods; registration) and, if equity is on the table, `references/employee-equity-europe.md`. Run the stock-options decision tool (see Tools). State equity as a number of options or shares, the percentage of the fully diluted total, the vesting, what happens on leaving, and three sale prices including a poor one; never as "a percentage one day". A lawyer writes the plan and a tax adviser checks it before the first promise. Once the terms are settled, `employment-documents` drafts the offer letter, the employment contract and the papers for the first day, and checks the contract against the country's limits; a lawyer reviews all of them. This skill produces the term list and the questions, see `references/onboarding-feedback-letting-go.md` section 1. Done when `startup/team/<role>/offer-terms.md` lists the terms and `lawyer-questions.md` lists what the lawyer must answer.
 
 7. **Plan the first 30 days.** From `references/onboarding-feedback-letting-go.md`: accounts and equipment ready before day one, one small task that can be finished in the first week, three conversations (after one week, two weeks, a month), and the pages of the knowledge base the person reads first (`company-operating-system`). Done when `startup/team/<role>/onboarding.md` has dates.
 
@@ -95,10 +95,12 @@ The agreement with a contractor:
 ```bash
 python3 scripts/document.py start assets/contractor-agreement.html startup/team/<role>/contractor-agreement.json     # empty data file with every field
 python3 scripts/document.py check assets/contractor-agreement.html startup/team/<role>/contractor-agreement.json     # what is missing
-python3 scripts/document.py render assets/contractor-agreement.html startup/team/<role>/contractor-agreement.json --out startup/team/<role>/contractor-agreement --pdf --docx
+python3 scripts/document.py render assets/contractor-agreement.html startup/team/<role>/contractor-agreement.json --out startup/team/<role>/contractor-agreement --md
 ```
 
-For a sole trader in Poland, use the Polish agreement `assets/contractor-agreement.pl.html` in all three commands: `python3 scripts/document.py render assets/contractor-agreement.pl.html startup/team/<role>/contractor-agreement.json --out startup/team/<role>/contractor-agreement --pdf --docx`. It has no `law` and adds `contract_type` (dzielo: a defined result, uslugi: services with a record of hours). Dates are written out (`20 grudnia 2026 roku`), so that a sentence does not end with two full stops.
+Markdown is enough to read, correct and discuss. When the founder asks for a file to sign or send, use `--pdf` in place of `--md`; `--docx` makes a Word file if the other side wants one.
+
+For a sole trader in Poland, use the Polish agreement `assets/contractor-agreement.pl.html` in all three commands: `python3 scripts/document.py render assets/contractor-agreement.pl.html startup/team/<role>/contractor-agreement.json --out startup/team/<role>/contractor-agreement --md`. It has no `law` and adds `contract_type` (dzielo: a defined result, uslugi: services with a record of hours). Dates are written out (`20 grudnia 2026 roku`), so that a sentence does not end with two full stops.
 
 Decisions: `law` (the contractor's country), substitute allowed or not, fixed or time-based fee, when the rights pass, AI tools, access to personal data. The filled example next to the template shows every field; its companies are invented. Take values from the founder, leave unknown ones null, and never fill in `_status.reviewed_by` yourself. `--notes` prints an internal copy with the explanations: it does not go to the other side.
 
@@ -114,7 +116,7 @@ All files go to `startup/team/<role>/` unless stated.
 | `role-sheet.md` | Result after three months; weekly work; needed on day one; reports to; decides alone; pay range; place and hours (from `assets/role-sheet.md`) |
 | `job-ad.md` | Output of the `first-hire` tool, with the pay range |
 | `contract-type.md` | Scorecard answers from both sides; the country's tests; the decision; review date |
-| `contractor-agreement.json`, `.html`, `.pdf`, `.docx` | Only for genuine contract work: results with a test for done, independence, fee, rights, confidentiality, end. For the lawyer and the accountant |
+| `contractor-agreement.json`, `.md` | Only for genuine contract work: results with a test for done, independence, fee, rights, confidentiality, end. For the lawyer and the accountant |
 | `cost-comparison.md` | Employee and contractor over twelve months; assumptions with the official page and the day read; runway after the hire |
 | `interview-plan.md` | Steps, questions, work sample, scorecard, who scores, what is not asked (from `assets/interview-plan.md`) |
 | `candidate-privacy-notice.md` | Who the controller is, purposes and lawful basis, recipients, retention, rights |
@@ -148,6 +150,8 @@ All files go to `startup/team/<role>/` unless stated.
 
 ## Related skills
 
+- `employment-documents`: offer letter, employment contract, information on conditions, handbook and staff privacy notice, once this skill has settled the terms.
+- `employee-options`: the option plan and the grant letter.
 - `runway-and-unit-economics`: the runway with the new salary.
 - `ai-for-founders`: what to hand to AI before hiring for it.
 - `company-operating-system`: decision rights, spending limits and the knowledge base the new person reads.

@@ -1,0 +1,96 @@
+<!doctype html>
+<html lang="pl">
+<head>
+<meta charset="utf-8">
+<meta name="review" content="lawyer">
+<title>Rejestr własności intelektualnej</title>
+</head>
+<body>
+<h1>Rejestr własności intelektualnej</h1>
+<p class="meta">{{company.name|pełna firma}}, {{company.register|KRS i NIP}} &middot; Stan na dzień {{date|data}} &middot; Prowadzi: {{keeper|imię i nazwisko}}</p>
+
+<aside class="note"><strong>Do czego służy.</strong> O tę listę pyta inwestor, kupujący i bank. Bywa też załącznikiem do oświadczeń i zapewnień w umowie inwestycyjnej. Aktualizuj ją co kwartał i przed każdą rundą. <strong>Pisz prawdę o lukach.</strong> Luka, którą ujawnisz, jest zadaniem. Luka, którą znajdą sami, obniża cenę albo wraca jako roszczenie po transakcji. Zanim lista trafi do data room, sprawdza ją prawnik.</aside>
+<aside class="note"><strong>Czego tu nie wpisywać.</strong> Kodu źródłowego, haseł, treści tajemnic ani prywatnych adresów. Tajemnicę nazwij, ale jej nie opisuj.</aside>
+
+<h2>1. Znaki towarowe</h2>
+<table data-if="has_marks" data-label="spółka ma albo używa znaków zarejestrowanych lub zgłoszonych">
+<thead><tr><th>Znak</th><th>Urząd i numer</th><th>Uprawniony według rejestru</th><th>Klasy</th><th>Stan i najbliższy termin</th></tr></thead>
+<tbody>
+<tr data-each="marks"><td>{{.mark|nazwa albo logo}}</td><td>{{.number|urząd i numer}}</td><td>{{.owner|dokładna nazwa}}</td><td>{{.classes|numery}}</td><td>{{.status|zarejestrowany, zgłoszony, w sprzeciwie; odnowienie albo termin}}</td></tr>
+</tbody>
+</table>
+<p data-if="!has_marks">Brak. Nazwy używane bez rejestracji: {{unregistered|nazwy i od kiedy}}.</p>
+
+<h2>2. Domeny i konta</h2>
+<table>
+<thead><tr><th>Domena albo konto</th><th>Abonent</th><th>Odnowienie</th><th>Kto ma dostęp</th></tr></thead>
+<tbody>
+<tr data-each="domains"><td>{{.name|domena, konto w sklepie z aplikacjami albo w mediach społecznościowych}}</td><td>{{.holder|spółka, nie osoba}}</td><td>{{.renewal|data}}</td><td>{{.access|funkcja, co najmniej dwie osoby}}</td></tr>
+</tbody>
+</table>
+
+<h2>3. Oprogramowanie i inne utwory</h2>
+<table>
+<thead><tr><th>Utwór</th><th>Gdzie</th><th>Twórcy</th><th>Dokument, który daje spółce prawa</th><th>Stan</th></tr></thead>
+<tbody>
+<tr data-each="works"><td>{{.work|produkt, moduł, projekt graficzny, treści}}</td><td>{{.place|repozytorium albo folder}}</td><td>{{.authors|funkcje albo nazwiska}}</td><td>{{.document|tytuł, data, forma podpisu}}</td><td>{{.state|pokryte, luka albo nieznane}}</td></tr>
+</tbody>
+</table>
+<p>Szczegóły dla każdego twórcy: {{ownership_table|plik i data tabeli praw}}. Składniki open source: {{oss_inventory|plik i data spisu}}.</p>
+<aside class="note">Prawa do programu napisanego przez pracownika w ramach obowiązków ma pracodawca (art. 74 ust. 3 prawa autorskiego). Każdy inny twórca potrzebuje umowy w formie pisemnej, bo inaczej przeniesienie jest nieważne (art. 53).</aside>
+
+<h2>4. Wzory, patenty i wzory użytkowe</h2>
+<table data-if="has_designs" data-label="są zarejestrowane albo zgłoszone wzory, patenty lub wzory użytkowe">
+<thead><tr><th>Prawo</th><th>Urząd i numer</th><th>Uprawniony</th><th>Stan i najbliższy termin</th></tr></thead>
+<tbody>
+<tr data-each="designs"><td>{{.right|co chroni}}</td><td>{{.number|urząd i numer}}</td><td>{{.owner|dokładna nazwa}}</td><td>{{.status|stan, najbliższa opłata albo termin}}</td></tr>
+</tbody>
+</table>
+<p data-if="!has_designs">Brak praw zarejestrowanych i zgłoszonych.</p>
+<p>Wzory pokazane publicznie w ostatnich dwunastu miesiącach i niezarejestrowane: {{unregistered_designs|co i od kiedy albo: brak}}.</p>
+<aside class="note">W Unii można zarejestrować wzór w ciągu dwunastu miesięcy od dnia, w którym twórca sam go pokazał (rozporządzenie (UE) 2026/715, art. 8 ust. 2). Dlatego zapisz tę datę. Przy wynalazkach nie licz na taki okres: przed pokazaniem wynalazku zapytaj rzecznika patentowego.</aside>
+
+<h2>5. Prawa, z których korzystamy od innych</h2>
+<table data-if="has_in" data-label="produkt zależy od licencji innych podmiotów">
+<thead><tr><th>Co</th><th>Od kogo</th><th>Umowa i koniec</th><th>Czy przetrwa sprzedaż spółki?</th></tr></thead>
+<tbody>
+<tr data-each="licences_in"><td>{{.what|oprogramowanie, dane, model, marka, krój pisma}}</td><td>{{.from|nazwa}}</td><td>{{.contract|tytuł, data, koniec}}</td><td>{{.change|tak, nie albo potrzebna zgoda}}</td></tr>
+</tbody>
+</table>
+<p data-if="!has_in">Brak, poza zwykłym oprogramowaniem standardowym i open source.</p>
+
+<h2>6. Prawa, które daliśmy innym</h2>
+<table data-if="has_out" data-label="inni mają licencje, zastawy albo opcje na prawach spółki">
+<thead><tr><th>Co</th><th>Komu</th><th>Wyłączność</th><th>Umowa i koniec</th></tr></thead>
+<tbody>
+<tr data-each="licences_out"><td>{{.what|prawo}}</td><td>{{.to|nazwa albo rodzaj klienta}}</td><td>{{.exclusive|tak albo nie}}</td><td>{{.contract|tytuł, data, koniec}}</td></tr>
+</tbody>
+</table>
+<p data-if="!has_out">Tylko zwykłe, niewyłączne korzystanie przez klientów na podstawie regulaminu lub umowy.</p>
+
+<h2>7. Tajemnice przedsiębiorstwa</h2>
+<table>
+<thead><tr><th>Tajemnica, tylko nazwa</th><th>Kto ją zna</th><th>Jak jest chroniona</th></tr></thead>
+<tbody>
+<tr data-each="secrets"><td>{{.name|na przykład: model cen albo: brak}}</td><td>{{.who|funkcje}}</td><td>{{.how|uprawnienia, oznaczenia, zobowiązania do poufności}}</td></tr>
+</tbody>
+</table>
+<aside class="note">Bez starań o poufność nie ma tajemnicy przedsiębiorstwa (art. 11 ust. 2 ustawy o zwalczaniu nieuczciwej konkurencji). Ta tabela jest częścią dowodu.</aside>
+
+<h2>8. Spory i roszczenia</h2>
+<p>{{disputes|sprzeciwy, wezwania, procesy, roszczenia byłych wspólników, pracodawców, uczelni lub instytucji finansujących albo: brak znanych}}</p>
+
+<h2>9. Otwarte luki</h2>
+<table data-if="has_gaps" data-label="czegoś brakuje albo coś jest niepewne">
+<thead><tr><th>Luka</th><th>Ryzyko</th><th>Naprawa</th><th>Kto i do kiedy</th></tr></thead>
+<tbody>
+<tr data-each="gaps"><td>{{.gap|czego brakuje}}</td><td>{{.risk|wysokie, średnie albo niskie i dlaczego}}</td><td>{{.repair|dokument albo krok}}</td><td>{{.owner|osoba, data}}</td></tr>
+</tbody>
+</table>
+<p data-if="!has_gaps">W podanym dniu nie znamy żadnych luk.</p>
+
+<h2>10. Potwierdzenie</h2>
+<p>Każdy wiersz porównano z dokumentem albo z publicznym rejestrem. Sprawdzenie: {{confirmed_by|imię, nazwisko i funkcja}}, dzień: {{checked_on|data}}. Czego nie udało się sprawdzić: {{unchecked|punkty albo: brak}}.</p>
+<aside class="note">To dokument roboczy, a nie zapewnienie wobec inwestora. Zapewnienia są w umowie inwestycyjnej, a o tym, jak dołączyć do niej tę listę, decyduje prawnik.</aside>
+</body>
+</html>

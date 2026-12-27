@@ -10,13 +10,14 @@
 <p class="meta">Date: {{date|date of the last signature}}</p>
 
 <table>
-<thead><tr><th>Party</th><th>Company and register number</th><th>Address and email for notices</th><th>Represented by</th></tr></thead>
+<thead><tr><th>Party</th><th>Name and register number</th><th>Address and email for notices</th><th>Represented by</th></tr></thead>
 <tbody>
 <tr><td><strong>{{ours.short|short name of our company}}</strong></td><td>{{ours.name|full company name}}, {{ours.register|register and number}}</td><td>{{ours.address|registered address}}<br>{{ours.email|email that is read every working day}}</td><td>{{ours.signatory|name and function}}</td></tr>
-<tr><td><strong>{{theirs.short|short name of the other company}}</strong></td><td>{{theirs.name|full company name}}, {{theirs.register|register and number}}</td><td>{{theirs.address|registered address}}<br>{{theirs.email|email of the other side for notices}}</td><td>{{theirs.signatory|name and function}}</td></tr>
+<tr><td><strong>{{theirs.short|short name of the other party}}</strong></td><td>{{theirs.name|full company name, or full name of a private person}}, {{theirs.register|register and number; for a private person the date of birth}}</td><td>{{theirs.address|registered address}}<br>{{theirs.email|email of the other side for notices}}</td><td>{{theirs.signatory|name and function}}</td></tr>
 </tbody>
 </table>
 <aside class="note">Copy the names and numbers from the register, not from an email footer. Check there who may sign and whether one signature is enough: references/form-and-signature.md, section 4.</aside>
+<aside class="note"><strong>Who is on the other side?</strong> <strong>A possible co-founder:</strong> mutual version, the person signs, and before the company exists each founder signs for themselves. This paper does not decide who owns what you build together: that is the founders' agreement and a transfer of rights. <strong>A contractor:</strong> the service contract should already contain confidentiality. This paper transfers no rights and must not carry a ban on other clients. For code and design use the IP assignment of the skill ip-and-open-source. <strong>An investor:</strong> most will not sign to read a deck. Do not insist. Send material without secrets, and ask for the one-way version when a serious investor wants source code, customer contracts or the data room. Keep a list of what you showed, to whom and when.</aside>
 
 <section class="clause" id="purpose">
 <h2>Purpose</h2>
@@ -40,11 +41,13 @@
 <section class="clause" id="duties">
 <h2>What the Recipient does and does not do</h2>
 <p>The Recipient uses Confidential Information only for the Purpose, protects it at least as carefully as its own confidential information, and shares it only with employees, contractors, group companies and advisers who need it for the Purpose and are bound to keep it confidential.</p>
+<p>The Recipient does not take apart, decompile or test a product, sample or software it receives in order to find out how it works, unless the law gives it that right.</p>
 <p>The Recipient answers for the people and companies it shares the information with.</p>
 <p data-if="ai_tools_limited" data-label="forbid feeding the information into AI tools that train on it">The Recipient does not enter Confidential Information into an AI service whose provider may use it to train models or for any purpose of its own.</p>
 <p>If a law, a court or an authority requires disclosure, the Recipient discloses only what is required and, where the law allows it, tells the Discloser first.</p>
 <p>If the Recipient learns that Confidential Information was lost, or was seen or used by someone who had no right to it, it tells the Discloser without undue delay and helps to limit the damage.</p>
-<p>Nothing in this agreement stops anyone from reporting a breach of law to an authority or in another way that the law protects.</p>
+<p>Nothing in this agreement stops anyone from reporting a breach of law, inside an organisation, to an authority or in another way that the law protects, and nobody suffers a penalty under it for doing so.</p>
+<aside class="note">Do not delete the last sentence. A confidentiality agreement cannot take away the right to report a breach (Directive (EU) 2019/1937, Art. 24), and disclosing a trade secret to reveal misconduct in the public interest is protected (Directive (EU) 2016/943, Art. 5(b)). The sentence about taking a product apart is needed because studying a product you lawfully hold is otherwise allowed (same directive, Art. 3(1)(b)). Part of the right to study and decompile software cannot be excluded by contract, hence "unless the law gives it that right".</aside>
 <aside class="note">Check that you can keep the AI clause yourself: note takers in meetings and coding assistants count. If a tool on your side may train on what you enter, change the setting or the tool before you sign.</aside>
 </section>
 
@@ -53,14 +56,14 @@
 <p>This agreement covers information shared within {{sharing_period|for example 12 months}} from its date. Either party may end this period earlier with {{end_notice_days|number}} days' notice.</p>
 <p>The duties in clause <a data-ref="duties"></a> last for {{confidentiality_period|for example 3 years}} from the day the information was shared, and for a trade secret as long as it remains one.</p>
 <p>When the Discloser asks, the Recipient deletes or returns the information within {{return_days|number}} days. It may keep copies that the law requires, and routine backups until they are overwritten, under the same duties.</p>
-<aside class="note">Rule of thumb: two to five years. The other side may ask for "unlimited". Fallback: unlimited for source code and trade secrets, a fixed period for the rest.</aside>
+<aside class="note">Rule of thumb: two to five years. The other side may ask for "unlimited". Fallback: unlimited for source code and trade secrets, a fixed period for the rest. In some countries a duty without an end can be cancelled with notice, in Poland under Civil Code Art. 365[1]. For the most important secrets ask the lawyer about a long fixed period instead. A fixed period alone is a trap: once it ends, a secret you shared can be used.</aside>
 </section>
 
 <section class="clause" id="rights">
 <h2>What this agreement does not do</h2>
 <p>Nobody transfers or licenses any rights in the information. Nobody is obliged to share anything or to sign a further contract. The information is provided as it is.</p>
 <p>Each party may work with the other's competitors and may develop similar products, as long as it does not use the other's Confidential Information.</p>
-<p>Personal data is not shared under this agreement. If it becomes necessary, the parties first sign the documents data protection law requires.</p>
+<p>Personal data is not shared under this agreement, apart from the business contact details of the people who take part in the talks. If other personal data is needed, the parties first sign the documents data protection law requires.</p>
 <aside class="note">The second paragraph matters to a startup. An NDA that also forbids competing products, or hands over ideas you have during the talks, is a different contract. Refuse those parts.</aside>
 </section>
 

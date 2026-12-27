@@ -1,0 +1,176 @@
+<!doctype html>
+<html lang="pl">
+<head>
+<meta charset="utf-8">
+<meta name="review" content="both">
+<title>Regulamin programu udziałów wirtualnych</title>
+</head>
+<body>
+<h1>{{plan_name|nazwa programu, na przykład Program Udziałów Wirtualnych 2027}}</h1>
+<p class="meta">Regulamin programu motywacyjnego spółki {{company.name|pełna firma z rejestru}}, {{company.register|rejestr i numer}}, {{company.address|adres siedziby}}. Wersja {{plan_version|numer albo data tego tekstu}}, przyjęta uchwałą wspólników z dnia {{approved_on|data uchwały, bez "r."}} r.</p>
+<aside class="note">Jednostka wirtualna to obietnica pieniędzy, a nie udziału. Nie wymaga notariusza ani zmiany listy wspólników, więc pasuje do spółki z o.o. Działa tak samo w PSA. Forma: zwykła pisemna albo dokumentowa, ale zadbaj o podpis obu stron na Umowie Przyznania. Ulga z art. 24 ust. 11 ustawy o PIT takich programów nie obejmuje, bo nikt nie obejmuje akcji. Źródło przychodu (praca czy kapitały pieniężne) jest sporne: przed startem wystąp o interpretację indywidualną i osobno zapytaj o składki ZUS.</aside>
+
+<section class="clause" id="purpose">
+<h2>Cel programu</h2>
+<p>Program daje osobom, które budują {{company.short|skrócona nazwa spółki}} (<strong>Spółka</strong>), udział w pieniądzach ze sprzedaży Spółki. Nie dostają one udziałów ani akcji. Jeżeli Spółka nigdy nie zostanie sprzedana albo cena nie przewyższy długów, uprzywilejowania i Ceny Bazowej, wypłaty nie będzie.</p>
+<p>W regulaminie:</p>
+<ol>
+<li><strong>Jednostka</strong> to prawo do wypłaty na podstawie pkt <a data-ref="payment"></a>, obliczanej tak, jakby Uczestnik miał jeden Udział Zwykły;</li>
+<li><strong>Udział Zwykły</strong> to przyjęty do obliczeń udział albo akcja Spółki bez uprzywilejowania: {{share_name|opis, na przykład udział o wartości nominalnej 50 zł}};</li>
+<li><strong>Cena Bazowa</strong> to kwota z Umowy Przyznania, którą odejmuje się od wypłaty za każdą Jednostkę;</li>
+<li><strong>Uczestnik</strong> to osoba, która zawarła Umowę Przyznania;</li>
+<li><strong>Umowa Przyznania</strong> to umowa między Spółką a Uczestnikiem, która określa liczbę Jednostek i Cenę Bazową;</li>
+<li><strong>Zarząd</strong> to zarząd Spółki, a w sprawach jego członków ten, kto reprezentuje wobec nich Spółkę zgodnie z ustawą;</li>
+<li><strong>Współpraca</strong> to stosunek pracy, powołanie do organu albo inna umowa, na podstawie której Uczestnik pracuje dla Spółki lub spółki z jej grupy;</li>
+<li><strong>Wyjście</strong> to zdarzenie opisane w pkt <a data-ref="exit"></a>.</li>
+</ol>
+</section>
+
+<section class="clause" id="pool">
+<h2>Pula</h2>
+<p id="pool-size">Na podstawie programu może istnieć albo zostać wypłaconych najwyżej {{pool_units|liczba jednostek}} Jednostek. W dniu przyjęcia programu odpowiada to {{pool_percent|na przykład 10%}} z {{fully_diluted|liczba}} udziałów w pełnym rozwodnieniu, czyli wszystkich udziałów istniejących, obiecanych i tej puli.</p>
+<p data-if="returned_units" data-label="wygasłe jednostki wracają do puli">Jednostki, które wygasły bez wypłaty, wracają do puli.</p>
+<p data-if="!returned_units">Jednostki, które wygasły bez wypłaty, nie wracają do puli.</p>
+<p>Zwiększenie puli wymaga nowej uchwały wspólników.</p>
+<aside class="note">Jednostek nie widać w KRS, więc łatwo o nich zapomnieć. Wpisz je do tabeli udziałowej i powiedz o nich każdemu inwestorowi. Uchwała wspólników jest potrzebna także z powodu art. 230 KSH: zobowiązanie o wartości ponad dwukrotnie wyższej niż kapitał zakładowy wymaga uchwały, chyba że umowa spółki stanowi inaczej. Przy małym kapitale program łatwo przekracza ten próg.</aside>
+</section>
+
+<section class="clause" id="people">
+<h2>Kto może uczestniczyć</h2>
+<p>Zarząd wybiera Uczestników spośród pracowników i członków organów Spółki i spółek z jej grupy<span data-if="contractors" data-label="także osoby na innych umowach">, a także spośród osób, które stale dla nich pracują na podstawie innej umowy</span>.</p>
+<p>Zarząd bierze pod uwagę rolę osoby, jej znaczenie dla planów Spółki i długość zaangażowania, i zapisuje uzasadnienie. Nie dyskryminuje, a pracowników na część etatu i na czas określony nie traktuje gorzej bez obiektywnego powodu.</p>
+<p>Udział jest dobrowolny. Jednorazowe przyznanie Jednostek nie daje prawa do następnych.</p>
+</section>
+
+<section class="clause" id="grant">
+<h2>Przyznanie jednostek</h2>
+<p>Jednostka powstaje dopiero wtedy, gdy Zarząd podejmie uchwałę o jej przyznaniu z podaną datą, a obie strony podpiszą Umowę Przyznania. Obietnica w wiadomości, w ofercie pracy albo w rozmowie nie jest przyznaniem Jednostek.</p>
+<p>Umowa Przyznania podaje datę, liczbę Jednostek, ich udział w pełnym rozwodnieniu na ten dzień, Cenę Bazową, początek nabywania praw i każde odstępstwo od regulaminu. Uczestnik dostaje regulamin i proste wyjaśnienie co najmniej {{reading_days|na przykład 7}} dni przed podpisem.</p>
+<p>Jeżeli Umowa Przyznania różni się od regulaminu, ma pierwszeństwo tylko tam, gdzie wyraźnie od niego odstępuje. Za Jednostki Uczestnik nic nie płaci.</p>
+<aside class="note">Umowę z członkiem zarządu spółki z o.o. zawiera rada nadzorcza albo pełnomocnik powołany uchwałą wspólników (KSH art. 210 § 1). Dotyczy to także założyciela w zarządzie.</aside>
+</section>
+
+<section class="clause" id="base-price">
+<h2>Cena bazowa</h2>
+<p>Zarząd ustala Cenę Bazową w Umowie Przyznania. Zwykle równa się ona wartości rynkowej Udziału Zwykłego w dniu przyznania, a Zarząd zapisuje, jak tę wartość ustalił. Niższa Cena Bazowa, nawet zerowa, jest możliwa, jeżeli pozwala na to uchwała wspólników.</p>
+</section>
+
+<section class="clause" id="vesting">
+<h2>Nabywanie praw (vesting)</h2>
+<p>Uczestnik zarabia na Jednostki pracą. Nabywa prawa z nich przez {{vesting_months|na przykład 48}} miesięcy od daty wskazanej w Umowie Przyznania, w równych częściach na koniec każdego okresu: {{vesting_step|miesiąc albo kwartał}}, dopóki trwa Współpraca.</p>
+<p>Przez pierwszych {{cliff_months|na przykład 12}} miesięcy Uczestnik nie nabywa praw. Z upływem tego okresu nabywa je od razu za wszystkie te miesiące.</p>
+<p>Ułamki zaokrągla się w dół. Ostatnia część obejmuje resztę.</p>
+</section>
+
+<section class="clause" id="absence">
+<h2>Nieobecność</h2>
+<p>Urlop wypoczynkowy, choroba, urlop macierzyński, ojcowski, rodzicielski, wychowawczy i opiekuńczy oraz każda inna nieobecność chroniona przez prawo nie wstrzymują nabywania praw.</p>
+<p data-if="pause_unpaid" data-label="uzgodniony urlop bezpłatny wstrzymuje nabywanie praw">Jeżeli strony uzgodnią urlop bezpłatny albo inną przerwę, której prawo nie wymaga, i trwa ona dłużej niż {{pause_after_days|na przykład 60}} dni, od następnego dnia do powrotu Uczestnik nie nabywa praw, a harmonogram przesuwa się o ten czas.</p>
+</section>
+
+<section class="clause" id="leaving">
+<h2>Zakończenie współpracy</h2>
+<p>Jednostki, z których Uczestnik nie nabył praw do ostatniego dnia Współpracy, wygasają w tym dniu.</p>
+<p id="keep-vested" data-if="leaver_rule=keep" data-label="nabyte jednostki po odejściu: keep (zostają) albo period (przez pewien czas)">Nabyte Jednostki Uczestnik zachowuje do ich wygaśnięcia zgodnie z pkt <a data-ref="end"></a>, bez względu na to, kto i dlaczego zakończył Współpracę.</p>
+<p data-if="leaver_rule=period">Nabyte Jednostki Uczestnik zachowuje przez następujący czas od ostatniego dnia Współpracy: {{leaver_period|nie krócej, niż trwało nabywanie praw, na przykład 48 miesięcy}}, bez względu na to, kto i dlaczego ją zakończył. Potem wygasają. Wystarczy, że umowę o Wyjściu podpisano w tym czasie.</p>
+<p data-if="breach_rule" data-label="utrata nabytych jednostek za udowodnione poważne naruszenie">Nabyte Jednostki wygasają, jeżeli Spółka zakończyła Współpracę, ponieważ Uczestnik umyślnie popełnił przestępstwo na szkodę Spółki albo umyślnie wyrządził jej poważną szkodę, a okoliczność tę przyznał lub stwierdził ją sąd prawomocnym orzeczeniem. Do tego czasu Spółka może wstrzymać wypłatę, ale odkłada jej kwotę. Wypowiedzenie przez Uczestnika, słabe wyniki, choroba i zwolnienie z przyczyn dotyczących Spółki nigdy nie są takim przypadkiem.</p>
+<p>Po śmierci Uczestnika nabyte Jednostki przechodzą na spadkobierców.</p>
+<aside class="note">Niemiecki Federalny Sąd Pracy (19 marca 2025, 10 AZR 67/24) uznał za nieważny zapis wzorca, który odbierał nabyte jednostki pracownikowi po jego wypowiedzeniu. Wyrok nie wiąże w Polsce, a polskiego orzeczenia w takiej sprawie autorzy nie znaleźli. W Polsce prawnik oceni, czy wypłata jest wynagrodzeniem za pracę, którego pracownik nie może się zrzec (KP art. 84), i czy zapis nie jest mniej korzystny niż przepisy (KP art. 18).</aside>
+</section>
+
+<section class="clause" id="exit">
+<h2>Wyjście</h2>
+<p><strong>Wyjściem</strong> jest:</p>
+<ol>
+<li>sprzedaż więcej niż {{exit_percent|na przykład 50%}} udziałów jednemu kupującemu albo kupującym działającym wspólnie, od razu albo w powiązanych krokach;</li>
+<li>sprzedaż całego albo prawie całego przedsiębiorstwa lub jego głównych składników, po której następuje wypłata dla wspólników;</li>
+<li>pierwsze dopuszczenie akcji Spółki lub jej następcy prawnego do obrotu na giełdzie.</li>
+</ol>
+<p>Runda finansowania, w której Spółka tworzy nowe udziały, i reorganizacja, po której grupę kontrolują te same osoby, nie są Wyjściem.</p>
+<p>Jeżeli Spółka wchodzi na giełdę, może zamiast wypłaty wydać notowane akcje o równej wartości, które Uczestnik może od razu sprzedać.</p>
+<p data-if="dividends" data-label="uczestnicy mają udział w dywidendzie">Jeżeli przed Wyjściem Spółka wypłaca dywidendę wszystkim wspólnikom, Uczestnik otrzymuje za każdą nabytą Jednostkę tyle, ile przypada na jeden Udział Zwykły, bez odejmowania Ceny Bazowej.</p>
+<p data-if="!dividends">Dywidendy wypłacone przed Wyjściem nie dają prawa do wypłaty. Spółka nie wypłaca nadzwyczajnej dywidendy po to, aby ominąć program. Jeżeli to zrobi, dywidendę dolicza się do wpływów z Wyjścia.</p>
+</section>
+
+<section class="clause" id="payment">
+<h2>Wypłata</h2>
+<p>Przy Wyjściu Spółka wypłaca za każdą nabytą Jednostkę kwotę, o którą Wpływ na Udział Zwykły przewyższa Cenę Bazową.</p>
+<p><strong>Wpływ na Udział Zwykły</strong> to kwota, którą posiadacz jednego Udziału Zwykłego otrzymuje z Wyjścia po odjęciu długów i kosztów transakcji obniżających cenę wszystkim sprzedającym oraz po zaspokojeniu uprzywilejowania inwestorów, przy założeniu, że nabyte Jednostki liczy się jak Udziały Zwykłe.</p>
+<p>Jeżeli sprzedawana jest część udziałów, wypłata dotyczy takiej samej części nabytych Jednostek. Pozostałe trwają dalej.</p>
+<p>Jeżeli sprzedający dostają część ceny później, z rachunku zastrzeżonego albo zależnie od wyników, Uczestnik dostaje taką samą część w tym samym czasie i na tych samych warunkach. Jeżeli zapłatą nie są pieniądze, liczy się wartość z umowy o Wyjściu, a Spółka płaci pieniędzmi albo tym samym, o ile Uczestnik może to od razu sprzedać.</p>
+<p>Wypłata następuje w ciągu {{payment_days|na przykład 30}} dni od dnia, w którym sprzedający otrzymali pieniądze. Razem z nią Spółka przesyła obliczenie, które pokazuje cenę, odliczenia, uprzywilejowanie, Wpływ na Udział Zwykły i liczbę Jednostek. Uczestnik może zlecić sprawdzenie liczb doradcy związanemu tajemnicą.</p>
+<p>Przed Wyjściem Spółka uzgadnia ze sprzedającymi i kupującym, kto dostarczy pieniądze. Brak uzgodnienia nie zmniejsza prawa Uczestnika.</p>
+<aside class="note">Przykład w załączniku jest częścią umowy, bo większość sporów dotyczy słów takich jak "wpływy". Przy sprzedaży udziałów pieniądze dostają wspólnicy, a dług wobec zespołu zostaje w spółce, którą kupujący właśnie przejął. Zapisz w umowie sprzedaży, że kwotę tę, razem ze składkami pracodawcy, odejmuje się od ceny.</aside>
+</section>
+
+<section class="clause" id="unvested-at-exit">
+<h2>Nienabyte jednostki przy wyjściu</h2>
+<p data-if="acceleration=none" data-label="nienabyte jednostki przy wyjściu: none, double albo full">Po Wyjściu Uczestnik nabywa prawa z pozostałych Jednostek w pierwotnych terminach. Wypłata za każdą część jest taka, jak obliczono przy Wyjściu, i następuje na koniec miesiąca nabycia praw.</p>
+<p data-if="acceleration=double">Po Wyjściu Uczestnik nabywa prawa z pozostałych Jednostek w pierwotnych terminach, a wypłata jest taka, jak obliczono przy Wyjściu. Jeżeli w ciągu {{double_months|na przykład 12}} miesięcy po Wyjściu kupujący albo Spółka zakończy Współpracę z przyczyn, które nie leżą w zachowaniu Uczestnika, nabywa on wszystkie prawa w tym dniu.</p>
+<p data-if="acceleration=full">Bezpośrednio przed Wyjściem Uczestnik nabywa prawa ze wszystkich Jednostek.</p>
+</section>
+
+<section class="clause" id="changes-in-shares">
+<h2>Zmiany w udziałach</h2>
+<p>Przy podziale albo scaleniu udziałów, podwyższeniu kapitału ze środków Spółki, a także przy połączeniu, podziale i przekształceniu Zarząd dostosowuje liczbę Jednostek i Cenę Bazową tak, aby sytuacja Uczestnika nie była ani lepsza, ani gorsza, i zawiadamia go o tym.</p>
+<p>Nowa runda po cenie rynkowej nie jest powodem zmiany. Rozwadnia Uczestników tak samo jak posiadaczy Udziałów Zwykłych.</p>
+</section>
+
+<section class="clause" id="no-shareholder">
+<h2>Brak udziałów</h2>
+<p>Jednostki nie dają prawa głosu, prawa wspólnika do informacji ani roszczenia o wydanie udziałów i nie tworzą spółki ze wspólnikami.</p>
+<p data-if="replacement" data-label="spółka może zaproponować zamianę na prawdziwe udziały lub opcje">Spółka może zaproponować zamianę Jednostek na prawdziwe udziały, akcje albo opcje o co najmniej równej wartości. Uczestnik może odmówić.</p>
+<aside class="note">Zamiana przydaje się, gdy spółka z o.o. przekształci się w PSA i będzie chciała skorzystać z programu akcyjnego. Skutki podatkowe zamiany oceni doradca.</aside>
+</section>
+
+<section class="clause" id="transfer">
+<h2>Zakaz przenoszenia</h2>
+<p>Uczestnik nie może sprzedać, zastawić ani w inny sposób przenieść Jednostek. Wymagalną wypłatę może przenieść w granicach, na które pozwala prawo.</p>
+</section>
+
+<section class="clause" id="tax">
+<h2>Podatki i składki</h2>
+<p>Wszystkie kwoty są podane przed podatkiem i składkami, które prawo nakłada na Uczestnika. Spółka jako płatnik potrąca je z wypłaty, jeżeli ma taki obowiązek. Składki, które prawo nakłada na pracodawcę, ponosi Spółka.</p>
+<p>Spółka nie obiecuje skutku podatkowego. Przed podpisem mówi Uczestnikowi, kiedy spodziewa się podatku i do jakiego źródła zalicza przychód, oraz czy ma w tej sprawie interpretację indywidualną.</p>
+</section>
+
+<section class="clause" id="employment">
+<h2>Program a umowa o pracę</h2>
+<p>Program nie daje prawa do dalszego zatrudnienia i nie ogranicza prawa żadnej ze stron do jego zakończenia zgodnie z ustawą. Uprawnień z programu nie odbiera się za karę za jego zakończenie.</p>
+<p>Jednostki nie zastępują minimalnego wynagrodzenia ani innych świadczeń gwarantowanych przez prawo. Nie wlicza się ich do podstawy innych świadczeń, chyba że wymaga tego ustawa.</p>
+<p>Jeżeli pracodawcą jest inna spółka z grupy, nie jest ona związana programem, dopóki się na to nie zgodzi.</p>
+</section>
+
+<section class="clause" id="information">
+<h2>Informacje i dane osobowe</h2>
+<p>Raz w roku Spółka podaje każdemu Uczestnikowi liczbę nabytych i nienabytych Jednostek, liczbę wszystkich udziałów w pełnym rozwodnieniu i kwotę uprzywilejowania inwestorów, która ma pierwszeństwo. Uczestnik zachowuje te informacje w poufności, ale może je pokazać doradcom i najbliższej rodzinie.</p>
+<p>Spółka prowadzi ewidencję wszystkich przyznań. Przetwarza dane Uczestników, aby prowadzić program i wykonywać obowiązki prawne. Przekazuje je tylko doradcom, urzędom, a przy rundzie albo sprzedaży drugiej stronie, w niezbędnym zakresie. Szczegóły są w informacji o danych dla zespołu.</p>
+</section>
+
+<section class="clause" id="end">
+<h2>Wygaśnięcie i zmiany</h2>
+<p>Jednostki wygasają po pełnej wypłacie albo gdy od ich przyznania minie {{option_life|na przykład 15 lat}}, a Wyjście nie nastąpiło. Jeżeli przed tym dniem podpisano umowę o Wyjściu, trwają do jej wykonania albo do rezygnacji z transakcji.</p>
+<p>Jeżeli przy Wyjściu sprzedawane są wszystkie udziały, wygasają także Jednostki, za które wypłata wynosi zero.</p>
+<p>Jednostki można przyznawać przez następujący czas od przyjęcia programu: {{grant_period|na przykład 5 lat}}. Spółka może zmienić regulamin na przyszłość. Zmiana, która pogarsza Jednostki już przyznane, wymaga zgody każdego Uczestnika, którego dotyczy, chyba że wymaga jej prawo.</p>
+<p>Nikt nie głosuje nad przyznaniem Jednostek samemu sobie. O Jednostkach dla członków Zarządu decydują wspólnicy albo organ wskazany w ustawie.</p>
+<p>Jeżeli postanowienie regulaminu jest nieważne, w jego miejsce stosuje się ustawę, a reszta pozostaje w mocy.</p>
+</section>
+
+<section class="clause" id="law">
+<h2>Prawo, spory i język</h2>
+<p>Do programu stosuje się prawo {{governing_law|na przykład polskie}}. Nie odbiera to Uczestnikowi ochrony, którą dają mu bezwzględnie obowiązujące przepisy kraju, w którym zwykle pracuje. Spory rozstrzyga sąd właściwy według ustawy.</p>
+<p>Zawiadomienia wysyła się na adres {{company.email|e-mail spółki do spraw programu}} oraz na prywatny adres e-mail podany przez Uczestnika. Językiem rozstrzygającym jest {{language|na przykład język polski}}, chyba że prawo wymaga inaczej.</p>
+</section>
+
+<section class="annex" id="example">
+<h2>Przykład obliczenia</h2>
+<p>Przykład pokazuje metodę. Nie jest prognozą.</p>
+<table>
+<thead><tr><th>Krok</th><th>Kwota</th></tr></thead>
+<tbody>
+<tr data-each="example_rows"><td>{{.step|krok obliczenia}}</td><td>{{.amount|liczba}}</td></tr>
+</tbody>
+</table>
+</section>
+</body>
+</html>

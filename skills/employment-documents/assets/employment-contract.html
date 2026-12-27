@@ -1,0 +1,209 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="review" content="both">
+<title>Employment contract</title>
+</head>
+<body>
+<h1>Employment contract</h1>
+<p class="meta">Date: {{date|date of the last signature, before the first working day}}</p>
+
+<table>
+<thead><tr><th>Party</th><th>Name and register</th><th>Address</th><th>Signs</th></tr></thead>
+<tbody>
+<tr><td><strong>Employer</strong></td><td>{{company.name|full company name}}, {{company.register|register and number}}</td><td>{{company.address|registered place of business}}</td><td>{{company.signatory|name and function}}</td></tr>
+<tr><td><strong>Employee</strong></td><td>{{employee.name|full name}}</td><td>{{employee.address|home address}}</td><td>the Employee in person</td></tr>
+</tbody>
+</table>
+
+<aside class="note"><strong>Draft for a local lawyer.</strong> The terms follow the list in Article 4 of Directive (EU) 2019/1152, which every EU country has turned into its own law. National law, and often a collective agreement, adds to it and overrides this text. For Poland use employment-contract.pl.html. In Germany, France, the Netherlands and Estonia start from a local lawyer's contract if you have one, and use this draft to check that nothing is missing. The law of the country where the person habitually works protects them even if the contract names another law (Rome I Regulation, Art. 8).</aside>
+<aside class="note"><strong>Form and language.</strong> Sign before the first day. Germany: the fixed term and a post-contract non-compete need signatures in writing (TzBfG § 14(4), HGB § 74). France: the contract must be drafted in French (Code du travail Art. L1221-3), with a translation on request for a foreign employee. Poland: Polish, or two languages. Netherlands: probation and non-compete only in writing (BW 7:652, 7:653). Estonia: written contract (TLS § 4). See references/offers-and-contracts-by-country.md.</aside>
+
+<section class="clause" id="start">
+<h2>Start and type of contract</h2>
+<p>The employment starts on {{start|date of the first working day}}.</p>
+<p data-if="contract_type=indefinite" data-label="contract: indefinite or fixed">The contract is for an indefinite period.</p>
+<p data-if="contract_type=fixed">The contract is for a fixed term. It ends on {{fixed_end|last day}} without notice being needed.</p>
+<p data-if="contract_type=fixed &amp; fixed_reason_given" data-label="the fixed term rests on a stated reason">The reason for the fixed term is: {{fixed_reason|the real, checkable reason}}.</p>
+<p data-if="contract_type=fixed &amp; fixed_early_exit" data-label="the fixed term may be ended early by notice">Either party may end the contract before that date by giving the notice in clause <a data-ref="ending"></a>.</p>
+<p data-if="country=uk" data-label="country of work: de, fr, nl, ee, uk, other">No employment with an earlier employer counts as part of the Employee's continuous employment, which begins on the date in the first sentence of this clause.</p>
+<aside class="note">A fixed term is an exception in most countries, not a longer probation. Germany: up to two years without a reason, with up to three extensions, and never after an earlier job with you; a company in its first four years has up to four years (TzBfG § 14(2) and (2a)). France: only for the cases the law lists, with the precise reason in the contract, or it becomes indefinite (Art. L1242-12). Netherlands: at most three contracts and 36 months in a chain (BW 7:668a). Estonia: a good reason and at most five years (TLS § 9). In Germany and the Netherlands a fixed term can be ended early only if the contract says so.</aside>
+</section>
+
+<section class="clause" id="trial" data-if="probation" data-label="probation period">
+<h2>Probation</h2>
+<p>The first {{probation_length|number of months or weeks}} are a probation period. During it either party may end the contract with notice of {{probation_notice|period under national law}}.</p>
+<p>By the middle of the period {{job.manager|function of the manager}} tells the Employee in a meeting what is going well and what is missing. The Employer gives its decision before the period ends.</p>
+<p>If the parties sign another contract for the same work, there is no second probation.</p>
+<aside class="note">The EU ceiling is six months, and for a fixed term the period must be in proportion to its length (Directive 2019/1152, Art. 8). National limits are often shorter. Germany: six months, two weeks' notice (BGB § 622(3)). France: two, three or four months for an indefinite contract depending on the category; days or weeks for a fixed term (Arts. L1221-19 and L1242-10). Netherlands: none in a contract of six months or less, one month up to two years, two months otherwise; anything longer makes the whole clause void (BW 7:652). Estonia: four months, and it applies unless you agree to less (TLS § 10[1]). Run scripts/check_contract.py. Protection against discrimination and for pregnancy applies from day one.</aside>
+</section>
+
+<section class="clause" id="job">
+<h2>Job</h2>
+<p>The Employee works as {{job.title|gender-neutral job title}} and reports to {{job.manager|function of the manager}}.</p>
+<p>The work is: {{job.duties|short description that a stranger would understand}}.</p>
+<p>The Employer may also ask for other work that fits the Employee's skills and position, if it does not lower the pay or change the character of the job.</p>
+<aside class="note">The other side will ask how far the last sentence goes. Fallback: other tasks for a limited time, at most a stated number of weeks a year.</aside>
+</section>
+
+<section class="clause" id="place">
+<h2>Place of work</h2>
+<p data-if="place_type=fixed" data-label="place: fixed (one address), several, or free (employee chooses)">The place of work is {{place|address}}.</p>
+<p data-if="place_type=several">The Employee works at more than one place: {{place|list of places}}. The Employer names the place at least {{place_notice|number of days}} days ahead. Travel between the places during the day is working time.</p>
+<p data-if="place_type=free">The Employee may choose the place of work within {{place|country or area}}. The Employer's registered place of business is the address given above.</p>
+<p data-if="abroad" data-label="work abroad for more than four weeks in a row is planned">Before any period of more than four consecutive weeks of work abroad, the Employee receives a document with the country, the duration, the currency of pay, allowances and the conditions of return.</p>
+</section>
+
+<section class="clause" id="remote" data-if="remote" data-label="remote work is agreed">
+<h2>Remote work</h2>
+<p>The Employee may work from {{remote_place|home address or another agreed place}} on {{remote_days|which days or how many a week}}.</p>
+<p>The Employer provides {{remote_equipment|computer, screen, software and so on}}. For the costs of remote work it pays {{remote_costs|amount or rule under national law}}.</p>
+<p>The Employee keeps the workplace safe, follows the Employer's security rules and tells the Employer about accidents and lost devices straight away.</p>
+<p>The Employee works from another country only after written consent from the Employer.</p>
+<p>Either party may end the remote work arrangement in writing with {{remote_end_notice|number of days}} days' notice. National rights to flexible or remote work stay in force.</p>
+<aside class="note">Remote work across a border changes the country of social security, the mandatory employment law, income tax and possibly the company's tax presence. That is why consent comes first. See references/before-the-first-day.md. Many countries regulate costs and inspections of a home workplace, so ask the lawyer what the national rule is.</aside>
+</section>
+
+<section class="clause" id="hours">
+<h2>Working time</h2>
+<p data-if="pattern=predictable" data-label="working pattern: predictable or unpredictable">The Employee works {{hours_day|number}} hours a day and {{hours_week|number}} hours a week, {{work_days|which days, and core hours if any}}.</p>
+<p data-if="pattern=unpredictable">The working time varies. The Employer guarantees and pays at least {{guaranteed_hours|number and period}}. Work may be required only within these reference hours and days: {{reference_hours|days and hours}}. The Employer announces each assignment at least {{assignment_notice|period}} ahead. If it cancels later than {{cancel_deadline|period}} before the start, it pays for the assignment.</p>
+<p>Overtime needs the Employer's request or consent. It is compensated as follows: {{overtime|rate or time off, at least what national law requires}}.</p>
+<p data-if="shifts" data-label="shift work">Shift changes work as follows: {{shift_rules|rule}}.</p>
+<p>Daily and weekly rest, breaks and the limits on weekly working time follow national law. The Employee records working time in {{time_record|tool or method}}.</p>
+<aside class="note">Do not write "overtime is included in the salary" without a limit. Courts strike it down or read it narrowly, and it can push pay below the minimum wage. Part-time staff may not be treated worse than comparable full-time staff.</aside>
+</section>
+
+<section class="clause" id="pay">
+<h2>Pay</h2>
+<p>The gross base pay is {{pay_amount|amount, currency and period}}.</p>
+<table data-if="extras_on" data-label="other pay or benefits">
+<thead><tr><th>Other pay or benefit</th><th>Amount or rule</th></tr></thead>
+<tbody><tr data-each="extras"><td>{{.item|component}}</td><td>{{.rule|amount, conditions and when it is paid}}</td></tr></tbody>
+</table>
+<p>The Employer pays {{pay_frequency|monthly or other}}, at the latest on {{pay_day|day}}, by transfer to the account the Employee names.</p>
+<p>The Employee may talk about their own pay with others.</p>
+<aside class="note">List each component separately with its amount: the directive asks for that (Art. 4(2)(k)). Never leave a bonus as "discretionary" if you described it as part of the package. Pay secrecy clauses are banned by Directive (EU) 2023/970, Art. 7(5), once it is in national law. Check the national minimum wage and the collective agreement on the day of signature.</aside>
+</section>
+
+<section class="clause" id="equity" data-if="equity" data-label="share options are planned">
+<h2>Share options</h2>
+<p>The parties plan a grant under {{equity_plan|name of the plan}}. The grant needs {{equity_approval|decision and body}} and a separate grant document, which alone sets its terms.</p>
+<p>Options are not part of the base pay. This contract does not itself create a right to them.</p>
+<aside class="note">Keep numbers out of this contract, or the plan and the contract will say different things. The plan and the grant letter belong to the skill <strong>employee-options</strong>. Whether options count towards severance or compensation for a non-compete is a national question for the lawyer.</aside>
+</section>
+
+<section class="clause" id="leave">
+<h2>Paid leave</h2>
+<p>The Employee has {{leave_days|number}} working days of paid leave for each full calendar year, plus public holidays at the place of work. In the first and last year the leave is proportional, unless national law gives more.</p>
+<p>The Employee asks for leave at least {{leave_notice|number of days}} days ahead. The Employer answers within five working days and refuses only for an important operational reason.</p>
+<p>Leave for parents and carers, and other absence protected by law, follows national law.</p>
+<aside class="note">The statutory minimum differs: check that the number is not below it for a five-day week or for part-time work. Four weeks is the EU floor.</aside>
+</section>
+
+<section class="clause" id="sick">
+<h2>Sickness</h2>
+<p>If the Employee cannot work because of illness, they tell {{job.manager|function of the manager}} before the usual start of work if they can, and say how long it may last. They do not have to name the illness.</p>
+<p>A medical certificate and sick pay follow national law. {{sick_rule|the rule at your company, for example: certificate from the fourth day}}.</p>
+</section>
+
+<section class="clause" id="training">
+<h2>Training</h2>
+<p>{{training|the training the Employer provides, or: The Employer provides the training that the work requires}}. Training that the law or a collective agreement requires is free for the Employee, counts as working time and takes place during working hours where possible.</p>
+<aside class="note">A clause that makes the person pay back training costs is limited in most countries and void for mandatory training (Directive 2019/1152, Art. 13). It is left out on purpose.</aside>
+</section>
+
+<section class="clause" id="social">
+<h2>Social security</h2>
+<p>The Employer registers the Employee and pays social security contributions to: {{social_institutions|names of the institutions}}.</p>
+<p data-if="social_extra_on" data-label="pension or insurance through the employer">The Employer also provides: {{social_extra|occupational pension, insurance or other protection}}.</p>
+</section>
+
+<section class="clause" id="confidentiality">
+<h2>Confidentiality</h2>
+<p>The Employee keeps secret all information about the Employer, its customers and its partners that is not public and that is marked as confidential or is clearly so. Examples are source code, customer data, prices, unreleased plans and access credentials.</p>
+<p>The duty continues after the contract ends, for as long as the information stays a trade secret. Other confidential information stays protected for {{confidentiality_years|number}} years after the end.</p>
+<p>The duty does not cover general skills and experience, information that has become public without a breach, or the Employee's own pay. It does not stop anyone from reporting a breach of law through a lawful channel, talking to an authority, a court, a lawyer or a staff representative, or giving evidence.</p>
+<aside class="note">A clause that covers "everything, for ever" is weak in court. It also must not work as a hidden non-compete. The exceptions in the last sentence protect you too: a clause that silences whistleblowers is void in the EU (Directive (EU) 2019/1937, Art. 24).</aside>
+</section>
+
+<section class="clause" id="ip">
+<h2>Work results</h2>
+<p><strong>Work Results</strong> are everything the Employee creates in the course of their duties or on the Employer's instructions: software, designs, texts, databases, documentation, inventions and know-how, finished or not.</p>
+<p>The economic rights in software that the Employee writes in the course of their duties belong to the Employer alone.</p>
+<p data-if="ip_model=assign" data-label="other works: assign (transfer), licence (exclusive right of use, Germany), per_work (signed per work, France)">The Employee transfers to the Employer the economic rights in all other Work Results at the moment they are created, for the whole period of protection and for all countries. The Employer may copy, change, combine, publish, sell and license them.</p>
+<p data-if="ip_model=licence">For all other Work Results the Employee grants the Employer, at the moment they are created, the exclusive right to use them in every known way, without limits of time or place. The Employer may copy, change, combine, publish, make available online, transfer the right and grant licences.</p>
+<p data-if="ip_model=per_work">For other Work Results protected by copyright the parties sign an assignment every {{ip_record_period|for example quarter}}. It lists the works that exist by then and, for each right assigned, its extent, purpose, place and duration.</p>
+<p>The base pay covers these rights, unless mandatory law gives the Employee further payment. The Employee keeps the rights that by law cannot be given up.</p>
+<p>The Employee reports every invention without delay. The national law on employee inventions decides who may claim it and what is paid for it.</p>
+<p data-if="prior_works" data-label="the employee brings own earlier works">Annex <a data-ref="prior"></a> lists the Employee's own earlier works. They stay with the Employee. The Employee does not put them into the product without a written licence.</p>
+<p>The Employee adds third-party or open source components, and AI-generated material, only as the Employer's rules allow.</p>
+<aside class="note">Software: the employer owns it by law across the EU (Directive 2009/24/EC, Art. 2(3)), for example UrhG § 69b in Germany and CPI Art. L113-9 in France. Designs and texts differ. Germany: copyright cannot be transferred, so choose "licence" (UrhG § 29). France: a general assignment of future works is void, so choose "per_work" (CPI Arts. L131-1 and L131-3). Netherlands and United Kingdom: the employer owns works made in the job (Auteurswet Art. 7; CDPA 1988 s. 11(2)), and "assign" confirms it. German inventions: ArbnErfG applies and cannot be contracted away in advance. Work made before the first day, or as a contractor, is not covered: use the skill <strong>ip-and-open-source</strong>.</aside>
+</section>
+
+<section class="clause" id="otherwork">
+<h2>Other work and conflicts of interest</h2>
+<p>The Employee may work for others or run a business outside working time.</p>
+<p>The Employee tells the Employer beforehand about other work that competes with the Employer, serves its customers or suppliers, or together with this job exceeds the legal limits on working time. The Employer may object for an objective reason, such as health and safety, business confidentiality or a conflict of interest, and gives that reason in writing.</p>
+<p>During the employment the Employee does not compete with the Employer, as far as national law allows such a duty.</p>
+<p>The Employee tells the Employer about a personal interest in a decision they take part in, for example a supplier owned by a relative, and stays out of that decision.</p>
+<aside class="note">A total ban on second jobs is not allowed: Directive 2019/1152, Art. 9. A ban needs an objective reason.</aside>
+</section>
+
+<section class="clause" id="noncompete" data-if="noncompete" data-label="non-compete after the contract ends (paid)">
+<h2>No competition after the contract</h2>
+<p>For {{noncompete_months|number}} months after the contract ends the Employee does not work for or run a business that offers {{noncompete_scope|the narrow, concrete activity}} in {{noncompete_area|countries or region}}.</p>
+<p>The legitimate interest behind this duty is: {{noncompete_reason|the specific secrets or customer relations that need protection}}.</p>
+<p>For each month of the duty the Employer pays the Employee {{noncompete_percent|number}} percent of the last average monthly pay, including variable parts and benefits. It pays at the end of each month.</p>
+<p>The duty ends early if the Employer does not pay within {{noncompete_grace|number}} days of a written reminder. The Employer may waive the duty in writing {{noncompete_waiver|when and with what effect under national law}}.</p>
+<aside class="note"><strong>Leave this out for most people.</strong> It costs money, and an unlawful one protects nothing. Confidentiality usually does the job. Germany: a signed original handed over, at least half of the last contractual benefits, at most two years, a legitimate business interest (GewO § 110; HGB §§ 74, 74a). France: courts require limits of time, place and activity, a legitimate interest and money. Netherlands: in writing with an adult; in a fixed-term contract only with a written statement of weighty interests (BW 7:653); a reform is before parliament. Estonia: in writing, at most one year, monthly compensation (TLS §§ 23 to 25). Poland: a separate agreement, non-compete.pl.html. Several countries also have penalty rules. A lawyer in the country must see this clause.</aside>
+</section>
+
+<section class="clause" id="data">
+<h2>Personal data and systems</h2>
+<p>The Employer processes the Employee's data as described in the privacy notice for staff, which the Employee has received. The notice also describes any monitoring. It is information and not consent.</p>
+<p>The Employee follows the Employer's rules on data protection, information security and AI tools.</p>
+</section>
+
+<section class="clause" id="ending">
+<h2>Ending the contract</h2>
+<p>After probation, if any, the notice period is {{notice_employee|period}} for the Employee and {{notice_employer|period and how it grows with service}} for the Employer. A longer statutory period prevails.</p>
+<p>Notice must be given {{notice_form|in writing on paper with a signature, or the form national law allows}}. The Employer follows the national procedure, which may include a meeting, reasons, a permit or hearing the works council.</p>
+<p>Either party may end the contract without notice only where the law allows it.</p>
+<p>An employee who wants to challenge a dismissal must act within {{challenge_period|period and court under national law}}.</p>
+<p data-if="garden" data-label="the employer may release the employee during notice">During the notice period the Employer may release the Employee from work with full pay, if it has a good reason and national law allows it.</p>
+<p>On the last day the Employee returns devices, documents and access. The Employer pays what is due, including unused leave, and issues the documents the law requires.</p>
+<aside class="note">Germany: notice and termination agreements need a paper original with a signature, email is void (BGB § 623), and a claim must be filed within three weeks of receipt (KSchG § 4). Basic periods: BGB § 622. Netherlands: one to four months for the employer by length of service, one month for the employee (BW 7:672). Do not write a termination letter yourself: see references/limits-by-country.md, "Ending a contract".</aside>
+</section>
+
+<section class="clause" id="collective">
+<h2>Collective agreements and policies</h2>
+<p data-if="collective_agreement" data-label="a collective agreement applies">This collective agreement applies: {{collective_name|name and parties}}. Its better terms prevail over this contract.</p>
+<p data-if="!collective_agreement">No collective agreement applies on the date of this contract.</p>
+<p>The staff handbook describes how the company works day to day. It does not reduce rights under this contract. The Employer may update it and announces changes at least two weeks ahead.</p>
+<aside class="note">In France, the Netherlands and many other countries a sector agreement can bind you even if you never signed it. Check before you choose "none".</aside>
+</section>
+
+<section class="clause" id="final">
+<h2>Final terms</h2>
+<p>This contract is governed by the law of {{law|country where the Employee habitually works}}.</p>
+<p>Changes need the written agreement of both parties. The Employee receives a document with every change of terms at the latest on the day it takes effect.</p>
+<p>If one term is invalid, the rest stays in force and the statutory rule applies instead.</p>
+<p>This contract replaces earlier offers and talks about the same job. Each party receives one signed copy.</p>
+</section>
+
+<table class="signatures">
+<tr><td><strong>For the Employer</strong></td><td><strong>Employee</strong></td></tr>
+<tr><td>{{company.signatory}}<br><br><span class="blank"></span><br>Place and date: <span class="blank"></span></td><td>{{employee.name}}<br><br><span class="blank"></span><br>Place and date: <span class="blank"></span></td></tr>
+</table>
+
+<section class="annex" id="prior" data-if="prior_works">
+<h2>The Employee's earlier works</h2>
+<table>
+<thead><tr><th>Work</th><th>Where it can be seen</th><th>Since</th></tr></thead>
+<tbody><tr data-each="prior_list"><td>{{.work|name and one sentence}}</td><td>{{.where|repository or address}}</td><td>{{.since|year}}</td></tr></tbody>
+</table>
+</section>
+</body>
+</html>

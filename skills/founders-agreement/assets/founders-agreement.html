@@ -1,0 +1,356 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="review" content="both">
+<title>Founders' agreement</title>
+</head>
+<body>
+<h1>Founders' agreement</h1>
+<p class="meta">Date: {{date|date of the last signature}}. Company: {{firm.name|name and legal form}}, {{firm.seat|city and country}}.</p>
+
+<aside class="note"><strong>A draft for your lawyer to edit, not a contract to sign as it is.</strong> It is written for a company in a European country. Whether the exit clause works depends on the form of signature and on the articles, and both are national law. A company lawyer in the country of the company adapts it. A tax adviser checks the split, the buyback prices and the duty on each transfer.</aside>
+<aside class="note"><strong>Form of this document.</strong> Germany: before a notary, because it obliges founders to transfer shares (GmbHG § 15(4)). Poland: use founders-agreement.pl.html; the signatures are certified by a notary for an sp. z o.o. (KSH Art. 180, civil code Art. 390 § 2). Netherlands: ordinary writing binds, but the share passes only by a deed before a Dutch notary (BW 2:196), so the power of attorney and the articles go to that notary. Estonia: since 2020 only the disposal of the share needs a notary (Commercial Code § 149(4)), and the articles may waive that (§ 149(6)). France: ordinary writing; exclusion of a shareholder works only from the articles. United Kingdom: signed as a deed, because it holds a power of attorney and promises without payment. Any other country: ask before you sign. Details: references/exit-clause-by-country.md.</aside>
+<aside class="note">Every founder may need their own adviser. The lawyer who drafts this acts for the company or for all of you together, not for the one with the smallest stake.</aside>
+
+<table>
+<thead><tr><th>Founder</th><th>Date of birth or register number</th><th>Address</th><th>Email for notices</th></tr></thead>
+<tbody>
+<tr data-each="founders"><td><strong>{{.name|full name}}</strong></td><td>{{.id|date of birth, or register number of a holding company}}</td><td>{{.address|address}}</td><td>{{.email|private email, not one on the company's domain}}</td></tr>
+</tbody>
+</table>
+<p data-if="company_stage=exists" data-label="does the company exist">The company {{firm.name|name and legal form}}, {{firm.register|register and number}}, {{firm.seat|city and country}} (the <strong>Company</strong>), represented by {{firm.signatory|name and function; check who may sign when the directors are the founders}}, is also a party.</p>
+<p data-if="company_stage=planned">The company is not formed yet. It will be {{firm.name|planned name and legal form}} with its seat in {{firm.seat|city and country}} (the <strong>Company</strong>).</p>
+<aside class="note">If a founder holds shares through a holding company, name both: the holding as the owner of the shares and the person as the one who works, leaves and competes. Otherwise the person can leave while the holding stays.</aside>
+
+<section class="clause" id="purpose">
+<h2>Why we sign this</h2>
+<p>We run one business together: {{project|the product or service in one sentence}} (the <strong>Business</strong>). For the next three years we aim for this: {{goals.aim|one or two sentences}}.</p>
+<p>Profit: {{goals.profit|paid out or reinvested, and the rule}}. Outside investors: {{goals.investors|yes, no, or the event that decides it}}.</p>
+<p>This agreement binds the people who sign it. The articles of association bind the Company and everyone who joins it. If the two differ, we follow this agreement among ourselves and vote to change the articles, as far as the law allows. Annex <a data-ref="articles"></a> lists what goes into the articles.</p>
+<aside class="note">The usual failure is a good private agreement next to standard articles that say something else. A clause that must bind a buyer, an heir or the Company belongs in the articles. In France, law firms report, the Court of Cassation held on 16 December 2026 (no 25-18.171) that a clause excluding a shareholder is valid only in the articles.</aside>
+</section>
+
+<section class="clause" id="company">
+<h2>The Company</h2>
+<p data-if="company_stage=planned">We form the Company by {{formation.deadline|date}} with the shares in clause <a data-ref="shares"></a> and with articles that contain the points in Annex <a data-ref="articles"></a>. We share the costs of formation {{formation.costs|equally, or how}}.</p>
+<p data-if="company_stage=planned">Until the Company is registered, nobody signs for it, spends more than {{decisions.limit|amount and currency}} on it or promises shares to anyone without the consent of all of us.</p>
+<p data-if="company_stage=planned" id="confirm">Within {{formation.confirm_days|number}} days after registration each of us signs again, in the form the law requires, everything in this agreement that concerns shares: the option or promise in clause <a data-ref="route"></a> and the power of attorney, if we agreed one. We also have the Company join this agreement within that time.</p>
+<p data-if="company_stage=planned">If the Company is not registered by that date, any of us may end this agreement by notice. Each of us then keeps the rights to what that person made alone. Nobody uses what others made without their consent. We share the agreed costs, and clause <a data-ref="secrecy"></a> on confidentiality stays in force.</p>
+<p data-if="company_stage=exists">The Company takes on the duties this agreement names for it, as far as company law allows. It gives effect to a transfer of shares that follows this agreement and refuses to record one that breaks it.</p>
+<aside class="note">Shares that do not exist yet often cannot be transferred. In Poland a disposal of shares before the company is registered is void (KSH Art. 16). That is why the option is signed a second time after registration. Put the date in the calendar today: this is the step people forget.</aside>
+</section>
+
+<section class="clause" id="roles">
+<h2>Roles</h2>
+<table>
+<thead><tr><th>Area</th><th>Owner</th><th>Decides alone</th><th>Needs the others</th></tr></thead>
+<tbody>
+<tr data-each="areas"><td>{{.area|product, sales, money and legal}}</td><td>{{.owner|one name}}</td><td>{{.alone|what}}</td><td>{{.together|what}}</td></tr>
+</tbody>
+</table>
+<p>The owner of an area has the last word in it, within the budget and the limits of clause <a data-ref="decisions"></a>. The others may ask questions and get answers.</p>
+<p>Board or managing directors: {{roles.board|names}}. The Company is represented as follows: {{roles.signing|rule, as it will stand in the register}}.</p>
+<p>Work, board seat and shares are three separate things. The end of one does not end the others by itself. Clause <a data-ref="leaving"></a> says what happens to each.</p>
+<aside class="note">In most countries the shareholders can remove a director by majority whatever this agreement says, as in the United Kingdom under s. 168 of the Companies Act 2006. A smaller founder who wants a seat that cannot be voted away asks the lawyer for a right in the articles.</aside>
+</section>
+
+<section class="clause" id="time">
+<h2>Time and other work</h2>
+<table>
+<thead><tr><th>Founder</th><th>Hours a week now</th><th>Full time from</th><th>If that date passes</th></tr></thead>
+<tbody>
+<tr data-each="time"><td>{{.founder|name}}</td><td>{{.hours|number}}</td><td>{{.full_time|date or condition}}</td><td>{{.otherwise|what happens}}</td></tr>
+</tbody>
+</table>
+<p>Other work we have agreed to: {{outside.allowed|for each founder, or none}}. New paid work needs the consent of the other founders, given in writing or by email. They refuse only if it competes with the Business or takes the agreed hours.</p>
+<p>Each of us confirms that no employer, client, university or earlier business partner has a right that this work would break, apart from: {{outside.ties|names and what they may claim, or none}}.</p>
+<aside class="note">A founder with a job reads the employment contract first: non-compete, side work, and the employer's rights in code. A claim by a former employer is a question every investor asks.</aside>
+</section>
+
+<section class="clause" id="pay">
+<h2>Pay, expenses, loans</h2>
+<p>Pay: {{pay.salary|none until which event, then how much}}. The contract and the tax form are agreed separately with the Company. Shares are not pay for past or future work unless a document says so.</p>
+<p>The Company repays reasonable expenses against receipts: {{pay.expenses|limit and who approves}}.</p>
+<p>Money a founder gives to the Company is a loan only if a written loan agreement says so. Without one it counts as a contribution that is not repaid and does not change the split.</p>
+<table data-if="has_loans" data-label="are there founder loans to the company">
+<thead><tr><th>Lender</th><th>Amount</th><th>Terms and document</th></tr></thead>
+<tbody><tr data-each="loans"><td>{{.lender|name}}</td><td>{{.amount|amount and currency}}</td><td>{{.terms|repayment, interest, date of the loan agreement}}</td></tr></tbody>
+</table>
+<aside class="note">Unpaid work by a founder who runs the company is treated differently in each country, for tax and for social security. Ask the accountant before you write "no pay". An open balance of unpaid salary is a debt: record it or give it up in writing, because it comes back when somebody leaves.</aside>
+</section>
+
+<section class="clause" id="shares">
+<h2>Shares and contributions</h2>
+<table>
+<thead><tr><th>Holder</th><th>Number of shares</th><th>Percent</th><th>Total price paid or due</th></tr></thead>
+<tbody>
+<tr data-each="equity"><td>{{.holder|founder, or team pool}}</td><td>{{.shares|number}}</td><td>{{.stake|number without the sign}}</td><td>{{.price|amount and currency}}</td></tr>
+</tbody>
+</table>
+<p>We chose this split because {{split.reason|one sentence that everyone would repeat, starting with a small letter}}. It stays as it is even if contributions turn out differently. We talk about it again only if this happens: {{split.review|event or date}}. A change needs the consent of every founder.</p>
+<p data-if="has_contributions" data-label="does anyone contribute more than the price of the shares">Besides the price of the shares the founders contribute:</p>
+<table data-if="has_contributions">
+<thead><tr><th>Founder</th><th>What</th><th>When</th><th>Treated as</th></tr></thead>
+<tbody><tr data-each="contributions"><td>{{.founder|name}}</td><td>{{.what|money, equipment, domain}}</td><td>{{.when|date}}</td><td>{{.as|price of shares, loan, or contribution without repayment}}</td></tr></tbody>
+</table>
+<p>New shares for employees or a new founder: {{split.dilution|size or event, and who gives up shares for it}}. Unless we write otherwise, new shares dilute all founders in proportion.</p>
+<aside class="note">Work is usually not a permitted contribution to the capital of a limited company. In Poland it is excluded for an sp. z o.o. (KSH Art. 14 § 1) and possible for shares of a simple joint-stock company. In a French SAS it stands outside the capital. Promise nobody "shares for work" before the lawyer has named the route.</aside>
+</section>
+
+<section class="clause" id="rights">
+<h2>Rights to what we make</h2>
+<p>The Business belongs to the Company: the code, designs, texts, data, inventions, names, domains and accounts that any of us makes or registers for it.</p>
+<p data-if="ip_mode=signed" data-label="are the rights transferred now or later">Each founder has transferred the rights to existing work to the Company in a separate agreement, listed in Annex <a data-ref="inventory"></a>. This agreement does not replace it.</p>
+<p data-if="ip_mode=promise">Each founder signs a separate agreement that transfers these rights to the Company, for existing and for future work, within {{ip_days|number}} days after {{ip_from|registration of the Company, or signature of this agreement}}. No further payment is due for it unless that agreement says so.</p>
+<p>Until the transfer is signed, each founder gives the others and, once it exists, the Company the right to use the work for the Business without payment. That right ends only when the transfer takes its place. A founder does not sell, license or withdraw the work in the meantime.</p>
+<p>Annex <a data-ref="inventory"></a> lists what exists, who made it and who holds it today. Accounts are registered to the Company and have two administrators.</p>
+<aside class="note">This clause is a promise, not the transfer. The transfer needs its own document and often its own form. Use ip-assignment.html from the skill ip-and-open-source, one for each founder. In Poland a transfer of copyright without written form is void (Copyright Act Art. 53). Germany knows no transfer of copyright as such: the document grants exclusive rights of use.</aside>
+</section>
+
+<section class="clause" id="vesting">
+<h2>How shares are earned</h2>
+<p>Each founder holds all of their shares from the first day, with votes and dividends. The founder <strong>earns</strong> them over {{vesting.period|number}} months from {{vesting.start|date}}. Shares not yet earned on the Leaving Date are <strong>Unearned Shares</strong>. The others are <strong>Earned Shares</strong>.</p>
+<p>A founder who leaves before {{vesting.cliff|number}} months are complete has earned nothing. After that the Earned Shares are the founder's shares multiplied by the full months counted and divided by the months of the whole period, rounded down to whole shares.</p>
+<p data-if="vesting.steps=monthly" data-label="earned month by month or quarter by quarter">Shares are earned at the end of each full month.</p>
+<p data-if="vesting.steps=quarterly">After the first {{vesting.cliff|number}} months, shares are earned at the end of each full three months. Months in between do not count until the three are complete.</p>
+<p data-if="has_credit" data-label="does earlier work count">Earlier work counts. These months are added to the months worked, also for the first {{vesting.cliff|number}} months:</p>
+<table data-if="has_credit">
+<thead><tr><th>Founder</th><th>Months credited</th></tr></thead>
+<tbody><tr data-each="credits"><td>{{.founder|name}}</td><td>{{.months|number}}</td></tr></tbody>
+</table>
+<p>A month in which a founder works less than {{pause_hours|number}} hours a week on average does not count, unless the founders agreed to it. Illness and statutory parental or care leave count as work for up to {{leave_months|number}} months in total. The law may protect longer.</p>
+<p data-if="acceleration=none" data-label="what happens to unearned shares when the company is sold">A sale of the Company does not change how shares are earned.</p>
+<p data-if="acceleration=double">If more than half of the shares in the Company, or its whole business, is sold, and within {{acceleration_months|number}} months after that a founder's work is ended without a Bad Leaver reason or the role is materially reduced, all shares of that founder count as earned.</p>
+<p data-if="acceleration=single">If more than half of the shares in the Company, or its whole business, is sold, all shares of every founder count as earned on that day.</p>
+<p>Shares issued later in place of these shares or because of them, for example after a split, are earned in the same way. Annex <a data-ref="schedule"></a> shows the result in numbers. If the annex and this clause differ, this clause applies.</p>
+<aside class="note">48 months with a cliff of 12 is common in venture-backed companies. It is a habit, not a law. Investors usually prefer the double trigger, because they need founders to stay after a sale. Expect a request to start part of the clock again at a funding round.</aside>
+</section>
+
+<section class="clause" id="leaving">
+<h2>When a founder leaves</h2>
+<h3>When this clause applies</h3>
+<p id="event">A founder leaves (the <strong>Leaver</strong>) when one of the events in this clause happens. The list is closed. The <strong>Leaving Date</strong> is the day the founder stops working for the Business, or the day of death.</p>
+<p id="good"><strong>Good Leaver.</strong> A founder is a Good Leaver if the reason is:</p>
+<ol>
+<li>death;</li>
+<li>illness or disability that has stopped the founder from working for {{illness_months|number}} months within a year, confirmed by a doctor;</li>
+<li>care for a child, partner or parent who is seriously ill, confirmed in a suitable way;</li>
+<li>a written agreement of all founders that the founder leaves as a Good Leaver;</li>
+<li>the end of the founder's work by decision of the Company or the other founders, without a Bad Leaver reason;</li>
+<li>resignation because the Company or the other founders seriously broke this agreement and did not put it right within {{cure_days|number}} days after written notice.</li>
+</ol>
+<p id="neutral"><strong>Neutral Leaver.</strong> A founder is a Neutral Leaver if the founder resigns for any other reason<span data-if="late_full_time=neutral" data-label="is missing the full-time date a leaving event (none: no)">, or has not started full time within {{late_days|number}} days after the date in clause <a data-ref="time"></a> and the other founders give notice of it</span>.</p>
+<p id="bad"><strong>Bad Leaver.</strong> A founder is a Bad Leaver if the founder's work ends, by whoever's decision, because the founder:</p>
+<ol>
+<li>intentionally committed theft, fraud, forgery or another serious offence against the Company or a co-founder;</li>
+<li>competed with the Business or passed on its confidential information against clause <a data-ref="secrecy"></a> or <a data-ref="competition"></a>;</li>
+<li>transferred or pledged shares against this agreement;</li>
+<li>seriously broke another duty in this agreement and did not put it right within {{cure_days|number}} days after a written notice that named the breach and this consequence<span data-if="late_full_time=bad">;</span><span data-if="late_full_time!=bad">.</span></li>
+<li data-if="late_full_time=bad">has not started full time within {{late_days|number}} days after the date in clause <a data-ref="time"></a>, without a Good Leaver reason.</li>
+</ol>
+<p id="decide">The other founders name the category and the reason in writing within {{category_days|number}} days after the Leaving Date. The Leaver may object within {{objection_days|number}} days. If we do not agree, the tribunal or court in clause <a data-ref="disputes"></a> decides. The transfer of the shares does not wait for that decision: the lower price is paid at once and the difference is {{difference|paid into a notary's or lawyer's escrow account until the decision}}. A Leaver whose category is not named in time is not a Bad Leaver.</p>
+<p data-if="reclassify" data-label="can a later discovery or breach change the category">If it becomes known within {{reclassify_months|number}} months after the Leaving Date that a Bad Leaver reason existed on that date, or if the Leaver breaks clause <a data-ref="secrecy"></a> or <a data-ref="competition"></a> in that time, the Leaver counts as a Bad Leaver. The Leaver then pays back the difference in price. If the Leaver kept Earned Shares, the others may still buy them on the Bad Leaver terms. The time in clause <a data-ref="window"></a> runs from the day they learned of the reason.</p>
+<aside class="note">Keep the list closed. "Any other harmful conduct" turns the price into an argument about words. "Removed without fault" stays on the good side: a rule that lets a majority throw out a founder at will and buy cheaply is the version courts attack. In Germany such a clause is in principle void under BGB § 138 unless special circumstances justify it (Federal Court of Justice, 10 February 2026, II ZR 71/24). In the Netherlands a court did not let an investor rely on an early-leaver price in the circumstances of the case (Amsterdam District Court, 18 October 2023, ECLI:NL:RBAMS:2023:6577).</aside>
+<aside class="note">Without the paragraph on later discovery, what happens after the Leaving Date may not count. In a case about depositary receipts the Amsterdam court looked only at the day of leaving and left later breaches aside, because the contract said nothing about them (29 October 2025, ECLI:NL:RBAMS:2025:8066).</aside>
+
+<h3>What happens to the shares</h3>
+<table>
+<thead><tr><th>Category</th><th>Unearned Shares</th><th>Earned Shares</th></tr></thead>
+<tbody>
+<tr><td>Good Leaver</td><td><span data-if="unearned_price=cost" data-label="price of unearned shares">may be bought at the Cost Price</span><span data-if="unearned_price=lower">may be bought at the lower of Cost Price and Fair Value</span></td><td><span data-if="good_earned=keep" data-label="earned shares of a good leaver">the Leaver keeps them</span><span data-if="good_earned=fair">may be bought at Fair Value</span></td></tr>
+<tr><td>Neutral Leaver</td><td><span data-if="unearned_price=cost">may be bought at the Cost Price</span><span data-if="unearned_price=lower">may be bought at the lower of Cost Price and Fair Value</span></td><td><span data-if="neutral_earned=keep" data-label="earned shares of a neutral leaver">the Leaver keeps them</span><span data-if="neutral_earned=fair">may be bought at Fair Value</span></td></tr>
+<tr><td>Bad Leaver</td><td><span data-if="unearned_price=cost">may be bought at the Cost Price</span><span data-if="unearned_price=lower">may be bought at the lower of Cost Price and Fair Value</span></td><td><span data-if="bad_earned=keep" data-label="earned shares of a bad leaver">the Leaver keeps them</span><span data-if="bad_earned=discount">may be bought at Fair Value less {{bad_discount|number}} percent, but not below the Cost Price or Fair Value, whichever is lower</span><span data-if="bad_earned=cost">may be bought at the lower of Cost Price and Fair Value</span></td></tr>
+</tbody>
+</table>
+<p>The <strong>Cost Price</strong> is what the Leaver paid for the shares concerned, including money paid into reserves for them.</p>
+<p id="value">The <strong>Fair Value</strong> is the price a willing buyer would pay a willing seller for the whole Company on the Leaving Date, divided by all shares. No amount is taken off because the shares are a minority or hard to sell. If a buyer independent of us paid for new shares within the last {{round_months|number}} months, that price per ordinary share is the starting point.</p>
+<p>If we do not agree on the Fair Value within {{agree_days|number}} days after the notice, an independent valuer decides. We choose the valuer together. If we cannot, {{expert_body|body that appoints, for example a chamber of auditors}} does. The valuer hears both sides and gives reasons. The Leaver and the buyers each pay half of the cost, and the buyers pay all of it if the valuer's figure is more than {{cost_shift|number}} percent above their offer.</p>
+<p>If the law sets a higher minimum price for the route used, that minimum applies. If a court finds a price in this clause too low, the lowest price the law allows takes its place, as far as a court may do that.</p>
+<aside class="note">The bad-leaver price is the clause most often fought over. "One euro for everything" is the weakest version. A discount to an expert's value, with a reason for it, is easier to defend. German courts look at the price separately from the right to buy. French courts can reduce a discount they treat as a penalty (civil code Art. 1231-5). In the United Kingdom the rule on penalties reaches only a price that is triggered by a breach. The last sentence is a safety net, not a promise: some courts strike out the whole clause instead of repairing it.</aside>
+<aside class="note">Cost Price for Unearned Shares is the heart of vesting. For Earned Shares let the Good and Neutral Leaver keep them, or pay Fair Value. The other side's lawyer will ask for the same rules for every founder. That is right.</aside>
+
+<h3>Who buys, how and by when</h3>
+<p id="buyers"><span data-if="buyer_order=founders" data-label="who may buy first">The other founders may buy first, each in proportion to their shares. What one does not take, the others may. What is left may be bought by the Company, as far as the law allows a company to buy its own shares, or by a person all other founders name.</span><span data-if="buyer_order=company">The Company may buy first, as far as the law allows a company to buy its own shares. What it does not take may be bought by the other founders, each in proportion to their shares, or by a person all other founders name.</span></p>
+<p id="window">They use the right by written notice to the Leaver or the Leaver's heirs within {{leaving.window|number}} days after the Leaving Date or, if they learn of the event later, after the day they learn of it. The notice names the number of shares, the buyers and the price or how it will be found. What is not bought within that time stays with the Leaver for good.</p>
+<p id="route" data-if="mechanism=option" data-label="legal route: option, or promise to conclude a sale"><strong>Call option.</strong> Each founder irrevocably offers now to sell and transfer to the buyers named above the shares that may be bought under this clause, at the price it sets. The offer is open until {{option_end|date after the end of the vesting period plus the buying window}} and can be accepted only after the founder has left. Acceptance needs the form that the law requires for a transfer of shares.</p>
+<p id="route" data-if="mechanism=promise"><strong>Promise to sell.</strong> Each founder promises to conclude, within {{transfer_days|number}} days after the notice, a contract that sells and transfers to the buyers the shares that may be bought under this clause, at the price it sets. The right to demand this contract can be used until {{option_end|date after the end of the vesting period plus the buying window}}. If the founder does not appear or sign, the buyers may ask the court for a judgment that takes the place of the signature, where the law allows it.</p>
+<p>The parties sign everything the transfer needs within {{transfer_days|number}} days after the notice, before a notary if the law requires one. The buyers pay the notary, the register and any duty on the purchase. Each side pays its own income tax.</p>
+<p data-if="attorney" data-label="power of attorney to sign the transfer for a leaver who does not appear">Each founder irrevocably authorises {{attorney_name|a neutral person, for example a named lawyer or notary's clerk, and a substitute}} to sign, in that founder's name, the transfer of the shares that may be bought under this clause. The power may be used only after a founder has left, a notice has been given and {{transfer_days|number}} days have passed, and only at the price under this clause. It stays valid after death or loss of capacity as far as the law allows. It is signed as a separate document in the form the transfer needs.</p>
+<p data-if="in_articles" data-label="mirror the exit rules in the articles">The articles contain the same leaving events, prices and deadlines as a duty to transfer shares or as grounds for cancelling them. The buyers choose which route they use. They cannot use both for the same shares.</p>
+<p><span data-if="payment=lump" data-label="how the price is paid">The price is paid when the shares pass.</span><span data-if="payment=instalments">The price is paid in {{instalments|number}} equal monthly instalments. The first is due when the shares pass. The unpaid part carries interest of {{interest|percent a year, or the statutory rate}} and is secured by {{security|pledge of the shares, personal guarantee, or none}}. If an instalment is more than 30 days late, or if the Company is sold, the whole rest is due at once.</span></p>
+<p data-if="top_up" data-label="protect the leaver against a quick resale">If the buyers sell the shares, or the Company is sold, within {{top_up_months|number}} months after the transfer at a higher price per share, they pay the difference to a Good or Neutral Leaver, after their own costs and tax on it. This does not apply to Unearned Shares.</p>
+<aside class="note">Test this part with one question: what happens if the Leaver does not answer the phone? If the answer is "we go to court", the form, the power of attorney or the articles are missing. <strong>Germany:</strong> option and acceptance before a notary. <strong>France:</strong> a personal, unilateral promise to sell with a named buyer, a price that can be worked out and a time to exercise it, plus an exclusion clause in the articles. <strong>Netherlands:</strong> put the duty to offer, the price rule and the Company's irrevocable power to transfer into the articles (BW 2:192(1)(c), (3) and (5)); a shareholder must have agreed to it. <strong>Estonia:</strong> decide at formation whether the articles waive the notary. <strong>United Kingdom:</strong> compulsory transfer in the articles, with an authority for a director to sign.</aside>
+<aside class="note">A right with no end date can lapse and one that ends too early is worthless. The end date must lie after the last vesting month plus the buying window. The check script tests this.</aside>
+
+<h3>Board, work and handover</h3>
+<p>On the Leaving Date the Leaver resigns in writing from every board seat and office in the Company. The Company files the change with the register within the time the law sets and sends the Leaver the proof. If the Leaver is the only director, the others appoint a successor first.</p>
+<p>The end of an employment or service contract follows that contract and the law. The parties take the steps needed so that it ends on the Leaving Date, or on the first date the law allows.</p>
+<p>Within {{handover_days|number}} days the Leaver hands over work, contacts, documents, devices, keys and accounts, and explains what a successor must know. A second administrator is set up and tested on every account before the Leaver's access ends. The Leaver then deletes the Company's data from private devices and confirms it in writing. The Leaver signs any transfer of rights under clause <a data-ref="rights"></a> that is still missing.</p>
+<p id="moneyowed">Within {{settle_days|number}} days after the Leaving Date the Company pays salary and expenses it owes. Founder loans are repaid as their agreement says, and at the latest {{loan_months|number}} months after the Leaving Date, if the Company can pay without putting its other creditors at risk. Pay that the law protects is not set off against the price of shares.</p>
+<p>The Company and the remaining founders do what they reasonably can to free the Leaver from guarantees, leases and cards given for the Business. Until that happens the Company covers what the Leaver has to pay under them.</p>
+<p>We tell the team, customers and the public the same sentence on an agreed day. Nobody speaks badly of the other in public. What the law allows someone to report, or what must be said in court, stays free.</p>
+<p>A bank, a landlord or a tax office is not bound by this clause. A Leaver stays liable by law for the time in office.</p>
+<aside class="note">Accounts first, access second. A domain or payment account in the Leaver's name can stop the Business for weeks. For an actual departure the skill cofounder-conflict has the exit agreement, a handover register and the filing dates.</aside>
+
+<h3>Shares the Leaver keeps</h3>
+<p>The Leaver keeps the rights the law gives every shareholder and stays bound by clauses <a data-ref="secrecy"></a>, <a data-ref="transfer"></a> and <a data-ref="life"></a>. The consent of a Leaver is no longer needed for the decisions in clause <a data-ref="decisions"></a>.</p>
+<p data-if="kept_votes" data-label="does a leaver vote with the majority on a sale">On a sale of the whole Company at Fair Value or more, and on a capital increase open to all shareholders on equal terms, the Leaver votes as the majority of the remaining founders does. The Leaver need not vote for a payment or right that treats the kept shares worse than theirs.</p>
+<aside class="note">A large stake outside the Company with no voting rule is what investors ask about first. Keep the commitment narrow. A general promise to vote as told is weaker in many countries than one tied to named decisions.</aside>
+</section>
+
+<section class="clause" id="secrecy">
+<h2>Confidentiality</h2>
+<p>Each founder keeps confidential what is not public about the Business: {{outside.secret|customers, code, prices, finances, plans}}. A founder uses it only for the Company and shows it only to people who need it and are bound to keep it secret.</p>
+<p>This applies while the founder works for the Business and for {{secrecy_years|number}} years after. A trade secret stays protected for as long as it is one. Personal data stays protected as the law says.</p>
+<p>Nothing here stops anyone from reporting a breach of law, talking to an authority or taking advice from someone bound to secrecy.</p>
+</section>
+
+<section class="clause" id="competition">
+<h2>Competition, customers, team</h2>
+<p>While a founder works for the Business, the founder does not work for, own or advise a business that competes with it. Competing means: {{outside.forbidden|narrow definition by product and type of customer}}. Holding less than {{holding_percent|number}} percent of a listed company is allowed.</p>
+<p data-if="nc_after" data-label="non-compete after leaving">For {{nc_months|number}} months after the Leaving Date the Leaver does not do so in {{nc_territory|countries}}.</p>
+<p data-if="nc_after & nc_pay=paid" data-label="is the ban after leaving paid">For that time the Company pays the Leaver each month: {{nc_amount|amount, or share of the last monthly pay}}. The Company may give up the ban by written notice {{nc_release|number}} days in advance. The duty to pay ends with that notice period unless the law says otherwise. If the Company is more than 30 days late with a payment, the Leaver is free.</p>
+<p data-if="nc_after & nc_pay=unpaid">No separate payment is due for this. The parties have considered that the founders bind each other equally and to protect the value of their shares. If the law makes the ban depend on payment for a founder who is also an employee or director, the Company pays the statutory minimum or gives up the ban.</p>
+<p>For {{nonsolicit_months|number}} months after the Leaving Date the Leaver does not try to win over the customers the Leaver dealt with in the last year, and does not try to hire people who work for the Company. A general advertisement is not a breach.</p>
+<p data-if="penalty" data-label="contractual penalty for breach">For each breach of clause <a data-ref="secrecy"></a> or of this clause that the founder is at fault for, the founder pays the Company {{penalty_amount|amount and currency}}. The Company may claim further damage, less the penalty. A court may reduce a penalty that is too high.</p>
+<aside class="note">Which rules apply depends on the hat the founder wears. For an <strong>employee</strong> an unpaid ban after the end of work fails in Germany (HGB § 74(2): at least half of the last pay), Poland (Labour Code Art. 101[2] § 3: at least 25%), France (case law) and Estonia (Employment Contracts Act § 24: written, at most one year, reasonable monthly pay). For a <strong>German managing director</strong> payment is not a condition as such, and the ban is tested under BGB § 138 (Federal Court of Justice, 23 April 2024, II ZR 99/22). For a <strong>French founder who was also an employee</strong> when signing, the ban in a shareholders' pact needs payment too (Court of Cassation, 15 March 2011, 10-13.824). In the <strong>Netherlands</strong> BW 7:653 sets the conditions for employees, and a bill to tighten it was pending in late 2026. In the <strong>United Kingdom</strong> a ban is void unless reasonable, and reform was announced in October 2026. Check the current state.</aside>
+<aside class="note">Six to twelve months, one product field, the countries where you sell. A wide ban gives less protection, because courts strike it out. If you can live with the ban on approaching customers and staff alone, leave the rest out.</aside>
+</section>
+
+<section class="clause" id="decisions">
+<h2>Decisions</h2>
+<p><span data-if="joint=all" data-label="who must agree to a reserved matter">These matters need the consent of every founder who still works for the Business:</span><span data-if="joint=majority">These matters need the consent of founders who still work for the Business and together hold at least {{joint_percent|number}} percent of the shares of all such founders:</span></p>
+<ol>
+<li>changing the articles, issuing shares or rights to shares, and admitting a shareholder;</li>
+<li>selling the Company, its business or an asset it cannot work without;</li>
+<li>changing the Business or stopping its main product;</li>
+<li>loans, guarantees and security above {{debt_limit|amount and currency}};</li>
+<li>a contract or commitment above {{contract_limit|amount and currency}} that is not in the agreed budget;</li>
+<li>pay of founders and contracts between the Company and a founder or a person close to a founder;</li>
+<li>starting or settling a lawsuit of importance to the Company;</li>
+<li>paying out profit, insolvency filings that the law does not require, and closing the Company<span data-if="has_extra_decision" data-label="is there a further reserved matter">;</span><span data-if="!has_extra_decision">.</span></li>
+<li data-if="has_extra_decision">{{extra_decision|the further matter}}.</li>
+</ol>
+<p>One founder alone may spend up to {{decisions.limit|amount and currency, for each item or month}}. Everything else belongs to the owner of the area.</p>
+<p>Consent may be given by email. A founder who does not answer within {{answer_days|number}} days after a clear request has agreed, except for items (a), (b) and (h).</p>
+<p>A founder with a personal interest in a matter says so and does not decide on it alone. A duty that the law puts on directors, such as filing for insolvency in time, comes before this clause.</p>
+<aside class="note">Keep the list short. Consent of all for everything turns each argument into a deadlock. This clause binds the founders, not the Company towards outsiders: a contract signed by one director against it is usually valid. To bind the Company's bodies, the list goes into the articles or the board rules.</aside>
+</section>
+
+<section class="clause" id="deadlock">
+<h2>When we cannot agree</h2>
+<p>If we do not agree on a matter in clause <a data-ref="decisions"></a>, each founder may declare a deadlock in writing. Then these steps follow, and the Company goes on under its existing rules:</p>
+<ol class="plain">
+<li>Pause: {{pause_days|number}} days in which nobody acts on the matter.</li>
+<li>One meeting of all founders within the next 7 days. Each brings the facts and one proposal in writing.</li>
+<li>Mediation with {{mediator|named person or centre}}, at least one session within {{mediation_days|number}} days. The Company pays for it.</li>
+<li data-if="casting=owner" data-label="who decides after mediation (none: nobody)">The owner of the area decides, if the matter is not one of items (a), (b), (d) or (h) in clause <a data-ref="decisions"></a>.</li>
+<li data-if="casting=person">{{casting_person|a named outside person both sides trust}} decides, if the matter is not one of items (a), (b) or (h) in clause <a data-ref="decisions"></a>.</li>
+<li>If the matter is still open and the Company cannot reasonably go on without a decision, <span data-if="buyout=price_choice" data-label="last step">the parting rule below applies</span><span data-if="buyout=expert">each founder may offer to buy the others' shares at Fair Value under clause <a data-ref="leaving"></a>; if several want to buy, the highest offer at or above Fair Value wins</span><span data-if="buyout=none">nothing changes: the proposal is rejected and the existing rules stay</span>.</li>
+</ol>
+<p data-if="buyout=price_choice">Parting rule. A founder names one price per share in writing and shows that the money is available. The other founder chooses within {{choice_days|number}} days to buy at that price or to sell at it. No answer counts as a decision to sell. The transfer follows clause <a data-ref="leaving"></a> on form and signature. This rule may not be used in the first {{no_buyout_months|number}} months of this agreement, nor while a founder is ill or on leave protected by law.</p>
+<aside class="note">The buy-or-sell rule looks fair and favours the founder with money. A founder without savings can be forced out at a low price. If one of you is clearly richer, choose the expert value. With three or more founders the rule needs redrafting: say who may trigger it against whom. It also creates a duty to transfer shares, so it needs the same form as the option.</aside>
+<aside class="note">Mediation is not binding, and that is its strength. A chair's casting vote in the board does not settle a dispute between shareholders and may need a clause in the articles.</aside>
+</section>
+
+<section class="clause" id="transfer">
+<h2>Selling shares</h2>
+<p>Until {{sale.lock|date or event}} no founder sells, gives away, pledges or otherwise disposes of shares, except under clause <a data-ref="leaving"></a> or with the consent of all founders. A transfer to a company the founder wholly owns is allowed if that company joins this agreement and gives the shares back before the founder loses control of it.</p>
+<p>After that a founder who wants to sell first offers the shares to the other founders, in proportion to their shares, at the price and terms of a real written offer from a named buyer. They have {{preempt_days|number}} days to accept. What they do not take may go to that buyer within {{sell_days|number}} days on terms that are no better.</p>
+<p data-if="tag" data-label="right to join a sale (tag along)">If founders sell more than {{tag_percent|number}} percent of all shares to an outside buyer, every other founder may sell the same proportion of their shares at the same price and terms. If the buyer refuses, the sale does not take place.</p>
+<p data-if="drag" data-label="duty to join a sale (drag along)">If holders of at least {{drag_percent|number}} percent of the shares accept a real offer from an independent buyer for all shares, the others sell too, at the same price per share and terms. This applies only from {{drag_from|date}} and only if the price for the whole Company is at least {{drag_floor|amount and currency}}, paid in money. Those who must join give no warranties beyond their own title to the shares and are liable only up to what they receive. Clause <a data-ref="leaving"></a> on form and power of attorney applies to this sale in the same way.</p>
+<p>A new holder of shares signs the declaration in Annex <a data-ref="joining"></a> before the shares pass. A transfer that breaks this clause is a breach of this agreement even where the law treats the transfer as valid.</p>
+<aside class="note">Only the articles bind a buyer who has not signed this agreement. Consent and pre-emption clauses are available in the articles in most countries: GmbHG § 15(5), KSH Art. 182, the French agrément, and by default in the Estonian OÜ (Commercial Code § 149(2)) and the Dutch BV (BW 2:195). A drag clause without a minimum price is dangerous for the smaller founder. Without a working power of attorney it is weak for the larger one.</aside>
+</section>
+
+<section class="clause" id="life">
+<h2>Death, family, debts</h2>
+<p>If a founder dies, clause <a data-ref="leaving"></a> applies to the heirs as it does to a Good Leaver. <span data-if="heirs=buy" data-label="may the others buy the earned shares from the heirs">In this case the other founders may also buy the Earned Shares, at Fair Value. </span><span data-if="heirs=same">The heirs may keep the Earned Shares if a Good Leaver may keep them. </span>Until the heirs have named one joint representative, votes from those shares are not used, as far as the law allows.</p>
+<p>Each founder tells the others and the lawyer whether they are married and which property rules apply. A founder whose shares may belong to both spouses brings {{life.spouse|the spouse's written consent to this agreement, or a declaration in the form the law requires}} by {{life.spouse_date|date}}.</p>
+<p>If a divorce settlement, a creditor or an execution would give shares to someone else, the other founders may buy those shares at Fair Value within {{leaving.window|number}} days after they learn of it, as far as the law allows. The founder tells them at once.</p>
+<p>If a founder becomes insolvent, the same right exists only as far as insolvency law allows it. It is not a Bad Leaver reason.</p>
+<aside class="note">Heirs and spouses have not signed this. Only the articles can keep them out, and only on the terms the law sets. In Poland and Estonia such a clause must also say how heirs are paid, or it has no effect (KSH Art. 183 § 1, Commercial Code § 153(2)). Clauses that take something away because of insolvency are often void, for example under Art. 83 of the Polish Bankruptcy Law. In Germany a spouse's consent can be needed when the shares are almost all a person owns (BGB § 1365).</aside>
+</section>
+
+<section class="clause" id="investors">
+<h2>New shareholders and investors</h2>
+<p>Everyone who receives shares joins this agreement by the declaration in Annex <a data-ref="joining"></a>, unless all founders agree otherwise.</p>
+<p>When an outside investor buys shares, we expect a shareholders' agreement between the investor, the founders and the Company. From the day it takes effect, that agreement replaces this one in the points it regulates. If it says that it replaces the whole agreement, it does. Until then this agreement goes on in full.</p>
+<p>These points end only if the new agreement says so by name: time already earned, rights to work under clause <a data-ref="rights"></a>, claims that already exist, and confidentiality.</p>
+<p>We are ready to discuss a new vesting period for part of our shares with an investor. No founder has to accept one that treats that founder worse than the others in the same position.</p>
+<aside class="note">Investors bring their own document. The skill shareholders-agreement covers it. The danger lies in the overlap: two agreements with two leaver clauses and two prices. The new agreement should list what it replaces, and the articles change on the same day.</aside>
+</section>
+
+<section class="clause" id="disputes">
+<h2>Law and disputes</h2>
+<p>The law of {{governing_law|country of the company}} applies. The law of the country of the Company applies to the shares themselves in any case.</p>
+<p>Before a lawsuit we try mediation with {{mediator|named person or centre}} for up to {{mediation_days|number}} days. That does not stop anyone from asking a court for urgent protection or from acting to keep a deadline.</p>
+<p><span data-if="dispute_route=court" data-label="court or arbitration">Then the courts of {{courts|city}} decide.</span><span data-if="dispute_route=arbitration">Then {{arbitration|institution and rules}} decides finally, with {{arbitrators|one or three}} arbitrators, in {{arbitration_place|city}} and in {{arbitration_language|language}}.</span></p>
+<aside class="note">Arbitration is private and quick, and it can cost more than the shares are worth. In some countries it reaches disputes about shareholders' resolutions only if the articles say so. For employment claims an arbitration clause often does not bind. For two founders and a young company a court plus mediation is the plain choice.</aside>
+</section>
+
+<section class="clause" id="closing">
+<h2>Term and closing points</h2>
+<p>This agreement starts when all founders have signed it in the form named below. It ends for a founder when that founder holds no shares and has met all duties after leaving, and for everyone at the latest on {{term_end|date; an agreement without an end can be open to termination in some countries}}. Clauses that by their purpose go on after the end stay in force.</p>
+<p>Nobody may end this agreement early by ordinary notice. The right to end it for a serious reason that the law gives stays.</p>
+<p>We read this agreement once a year on {{review.date|day and month}} and after {{review.events|a new role, a new shareholder, a move to full time}}, and write down what changed.</p>
+<p data-if="law=uk" data-label="country code of the company: pl de fr nl ee uk other">We sign this agreement as a deed, each of us before a witness who also signs.</p>
+<p data-if="law=de">A notary records this agreement together with its annexes. Until then nobody is bound to transfer a share.</p>
+<p data-if="law=nl">A share passes only by a deed before a civil-law notary in the Netherlands. The power of attorney and the articles are given to that notary.</p>
+<p>This agreement is signed {{form|the form the lawyer named, for example before a notary}}. Changes need the same form, this sentence included. Notices are sent by email to the addresses above, unless this agreement or the law asks for a stricter form. A founder who changes an address tells the others.</p>
+<p>If a part of this agreement is invalid, the rest stays. We replace the invalid part with a valid one that comes closest to its purpose.</p>
+<p>This agreement replaces what the founders agreed before about the same matters, including messages and heads of terms. Each founder had the chance to take their own legal and tax advice.</p>
+<aside class="note">Give the agreement an end date. In France, KPMG reports, the Court of Cassation held on 11 March 2026 that a pact without one was presumed to run for the life of the company, so nobody could simply leave it. Other systems let a party end an open-ended contract by notice. A date removes the argument. It must lie after the end date of the option.</aside>
+</section>
+
+<table class="signatures">
+<tr data-each="founders"><td>{{.name|founder}}</td><td><span class="blank"></span><br>place, date, signature</td></tr>
+<tr data-if="company_stage=exists"><td>The Company: {{firm.signatory|name and function}}</td><td><span class="blank"></span><br>place, date, signature</td></tr>
+</table>
+
+<section class="annex" id="schedule">
+<h2>Shares earned over time</h2>
+<p>Calculated from clause <a data-ref="vesting"></a>, with the months credited, if no month is left out.</p>
+<table>
+<thead><tr><th>Founder</th><th>Leaving Date</th><th>Earned Shares</th><th>Unearned Shares</th></tr></thead>
+<tbody>
+<tr data-each="schedule"><td>{{.founder|name}}</td><td>{{.date|date}}</td><td>{{.earned|number}}</td><td>{{.unearned|number}}</td></tr>
+</tbody>
+</table>
+<aside class="note">scripts/agreement_data.py fills this table and checks it. Read it aloud together, each founder for the other one. This is where people notice what they agreed to.</aside>
+</section>
+
+<section class="annex" id="inventory">
+<h2>What exists today</h2>
+<table>
+<thead><tr><th>Item</th><th>Made by</th><th>Held today by</th><th>Contract</th><th>Action and date</th></tr></thead>
+<tbody>
+<tr data-each="assets"><td>{{.item|code, domain, logo, data, name}}</td><td>{{.maker|name}}</td><td>{{.holder|account or person}}</td><td>{{.contract|title and date, or none}}</td><td>{{.action|transfer to the Company by when}}</td></tr>
+</tbody>
+</table>
+</section>
+
+<section class="annex" id="articles">
+<h2>Points for the articles of association</h2>
+<p>We vote for articles that contain, as far as the law of the Company's country allows:</p>
+<ol>
+<li>the limits on transfers in clause <a data-ref="transfer"></a>, so that they bind a buyer;</li>
+<li data-if="in_articles">the duty to transfer shares or the grounds for cancelling them in clause <a data-ref="leaving"></a>, with the closed list, the price and the procedure, agreed to by every founder;</li>
+<li>the rules on heirs and spouses in clause <a data-ref="life"></a>, with the terms of payment;</li>
+<li>the decisions in clause <a data-ref="decisions"></a> that must bind the Company's bodies, and the majority for them;</li>
+<li>who appoints and removes the board, and who represents the Company;</li>
+<li>the duty of the board to record only transfers that keep to these rules.</li>
+</ol>
+<aside class="note">Articles are public in most registers. Prices and names stay in this agreement where the law allows it. A standard online template often has no room for these clauses: ask before you use the fast route to form the company.</aside>
+</section>
+
+<section class="annex" id="joining">
+<h2>Declaration of a new shareholder</h2>
+<p>I, <span class="blank"></span>, receive <span class="blank"></span> shares in the Company from <span class="blank"></span>.</p>
+<p>I have received and read the founders' agreement dated {{date|date}}. I join it as a party with the rights and duties of <span class="blank"></span>. My email for notices: <span class="blank"></span>.</p>
+<p>Date and signature, in the form the agreement needs: <span class="blank"></span></p>
+<p>Accepted for the other parties: <span class="blank"></span></p>
+</section>
+</body>
+</html>

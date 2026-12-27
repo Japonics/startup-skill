@@ -15,6 +15,7 @@
   "skills": [
     {"name": "startup-navigator", "stage": "start", "articles": [], "tools": ["stage-quiz"]},
     {"name": "community-and-support", "stage": "start", "articles": ["asking-for-help", "where-to-get-help"]},
+    {"name": "company-documents", "stage": "start", "consult": "lawyer, accountant", "documents": true, "articles": ["template-library", "first-30-days-of-a-company"]},
 
     {"name": "startup-ideas", "stage": "idea", "articles": ["where-ideas-come-from", "what-if-it-works"]},
     {"name": "customer-interviews", "stage": "idea", "consult": "lawyer", "articles": ["customer-conversations"]},
@@ -24,7 +25,8 @@
     {"name": "cofounder-search", "stage": "founders", "consult": "lawyer", "articles": ["solo-or-co-founder", "technical-co-founder"], "documents": true},
     {"name": "founders-agreement", "stage": "founders", "consult": "lawyer", "articles": ["founders-agreement", "how-to-split-equity", "vesting"], "documents": true},
     {"name": "cofounder-conflict", "stage": "founders", "consult": "lawyer", "articles": ["co-founder-conflict", "when-a-founder-leaves"], "documents": true},
-    {"name": "company-formation", "stage": "founders", "consult": "lawyer, accountant", "articles": ["legal-form", "first-30-days-of-a-company", "delaware-flip", "uk-estonia-taxes", "eu-inc"]},
+    {"name": "company-formation", "stage": "founders", "consult": "lawyer, accountant", "articles": ["legal-form", "first-30-days-of-a-company", "delaware-flip", "uk-estonia-taxes", "eu-inc"], "documents": true},
+    {"name": "corporate-compliance", "stage": "founders", "consult": "lawyer, accountant", "documents": true, "articles": ["first-30-days-of-a-company"]},
     {"name": "startup-taxes-europe", "stage": "founders", "consult": "lawyer, accountant", "articles": ["company-taxes", "vat-and-oss", "founder-social-insurance"]},
     {"name": "runway-and-unit-economics", "stage": "founders", "consult": "accountant", "articles": ["runway", "unit-economics", "technology-costs"]},
 
@@ -69,14 +71,19 @@
     {"name": "onboarding-and-retention", "stage": "customers", "consult": "lawyer", "articles": ["first-metrics", "product-market-fit"]},
     {"name": "customer-support", "stage": "customers", "consult": "lawyer", "articles": ["first-crm", "interface-copy"]},
     {"name": "metrics-and-pmf", "stage": "customers", "articles": ["first-metrics", "product-market-fit"]},
+    {"name": "go-to-market", "stage": "customers", "consult": "lawyer", "articles": ["first-10-customers", "one-marketing-channel"]},
     {"name": "marketing-channel", "stage": "customers", "consult": "lawyer", "articles": ["one-marketing-channel", "pr-without-an-agency", "company-and-founder-brand"]},
     {"name": "partnerships-and-expansion", "stage": "customers", "consult": "lawyer, accountant", "articles": ["first-partner", "second-market"], "documents": true},
 
     {"name": "first-hire", "stage": "team", "consult": "lawyer, accountant", "articles": ["first-hire", "contractor-or-employee", "stock-options", "feedback-and-letting-go"], "documents": true},
+    {"name": "employment-documents", "stage": "team", "consult": "lawyer, accountant", "documents": true, "articles": ["first-hire", "contractor-or-employee", "feedback-and-letting-go"]},
+    {"name": "employee-options", "stage": "team", "consult": "lawyer, accountant", "documents": true, "articles": ["stock-options", "cap-table"]},
     {"name": "company-operating-system", "stage": "team", "consult": "lawyer, accountant", "articles": ["how-you-work", "company-knowledge-base"]},
 
     {"name": "fundraising-strategy", "stage": "funding", "consult": "lawyer, accountant", "programmes": true, "articles": ["do-you-need-funding", "money-map", "european-funds-and-angels", "asking-for-help", "cloud-credits"]},
     {"name": "cap-table-and-terms", "stage": "funding", "consult": "lawyer, accountant", "articles": ["cap-table", "safe-and-convertible-loan", "term-sheet"], "documents": true},
+    {"name": "shareholders-agreement", "stage": "funding", "consult": "lawyer, accountant", "documents": true, "articles": ["term-sheet", "founders-agreement", "vesting"]},
+    {"name": "financial-model", "stage": "funding", "consult": "accountant", "documents": true, "articles": ["runway", "unit-economics", "technology-costs"]},
     {"name": "pitch-deck", "stage": "funding", "consult": "lawyer, accountant", "articles": ["pitch-deck", "founder-video"]},
     {"name": "yc-application", "stage": "funding", "consult": "lawyer, accountant", "articles": ["y-combinator-application", "y-combinator-from-europe", "application-answer-bank", "interview", "rejected-what-next", "us-fellowships"]},
     {"name": "accelerator-selection", "stage": "funding", "consult": "lawyer, accountant", "articles": ["accelerator-or-incubator", "what-you-give-up", "accelerator-red-flags"]},

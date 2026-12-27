@@ -95,6 +95,12 @@ How to read this page: a source under "Opened for this skill" was opened by the 
 - [Site Reliability Engineering: availability table](https://sre.google/sre-book/availability-table/) — percent and minutes (opened 2026-12-25)
 - [Site Reliability Engineering: embracing risk](https://sre.google/sre-book/embracing-risk/) — why each further nine costs more (opened 2026-12-25)
 
+### Confidentiality agreement: provisions read
+- [Directive (EU) 2016/943 on trade secrets](http://publications.europa.eu/resource/celex/32016L0943) — Art. 1(3), 2(1), 3(1), 5: definition, experience and skills, reverse engineering, whistleblowing. (opened 2026-12-27)
+- [Poland: Kodeks cywilny, consolidated text](https://api.sejm.gov.pl/eli/acts/DU/1964/93/text/U/D19640093Lj.pdf) — Arts 72[1], 365[1], 389, 390: confidential negotiations, ending a permanent obligation, preliminary contract. (opened 2026-12-27)
+- [Poland: Act of 14 June 2024 on the protection of whistleblowers](https://api.sejm.gov.pl/eli/acts/DU/2024/928/text/O/D20240928.pdf) — Arts 16 and 17: no liability for a proper report, no waiver. (opened 2026-12-27)
+- [Directive (EU) 2019/1937 on the protection of whistleblowers](http://publications.europa.eu/resource/celex/32019L1937) — Art. 24 and recital 91: rights cannot be waived, confidentiality agreements do not prevent a report. (opened 2026-12-27)
+
 ## From the Startup Cookbook
 
 ### [Your first 10 customers, legally](https://japonics.io/startups/cookbook/first-10-customers)

@@ -1,0 +1,54 @@
+<!doctype html>
+<html lang="pl">
+<head>
+<meta charset="utf-8">
+<meta name="review" content="lawyer">
+<title>Oświadczenie o konflikcie interesów i powiązaniach</title>
+</head>
+<body>
+<h1>Oświadczenie o konflikcie interesów i powiązaniach</h1>
+<p class="meta">{{company.name|firma spółki}} · {{person.name|imię i nazwisko}}, {{person.role|funkcja}} · stan na {{as_of|data}}</p>
+<aside class="note"><strong>Forma.</strong> Zwykła pisemna lub e-mail, raz w roku i po każdej zmianie. Podstawą dla członków zarządu są art. 209 i 209¹ KSH (w PSA: przepisy działu o prostej spółce akcyjnej). Kilkuosobowa spółka może zamiast tego odnotowywać odpowiedź w protokole każdego posiedzenia zarządu.</aside>
+<section class="clause" id="interests">
+<h2>Moje interesy poza spółką</h2>
+<p data-if="has_interests" data-label="są interesy do ujawnienia">Ujawniam następujące interesy:</p>
+<table data-if="has_interests">
+<thead><tr><th>Podmiot lub osoba</th><th>Powiązanie</th><th>Od kiedy</th><th>Czy współpracuje ze spółką?</th></tr></thead>
+<tbody>
+<tr data-each="interests"><td>{{.who|nazwa}}</td><td>{{.link|wspólnik, członek zarządu, pracownik, wierzyciel, małżonek, rodzeństwo}}</td><td>{{.since|data}}</td><td>{{.deals|nie, dostawca, klient, konkurent}}</td></tr>
+</tbody>
+</table>
+</section>
+
+<p data-if="!has_interests">Nie mam interesów poza spółką, które mogłyby wpływać na moje decyzje w spółce.</p>
+<aside class="note">Przepis obejmuje interesy własne, małżonka, krewnych i powinowatych do drugiego stopnia oraz osób powiązanych osobiście, także partnera (art. 209 KSH). Udział co najmniej 10% w konkurencyjnej spółce kapitałowej wymaga zgody spółki (art. 211 KSH).</aside>
+<section class="clause" id="related">
+<h2>Umowy spółki ze mną lub z osobami mi bliskimi</h2>
+<p data-if="has_deals" data-label="są takie umowy">Istnieją lub są planowane następujące umowy:</p>
+<table data-if="has_deals">
+<thead><tr><th>Umowa</th><th>Z kim</th><th>Wartość</th><th>Jak sprawdzono cenę</th><th>Kto i kiedy zatwierdził</th></tr></thead>
+<tbody>
+<tr data-each="deals"><td>{{.contract|przedmiot}}</td><td>{{.party|nazwa}}</td><td>{{.value|kwota}}</td><td>{{.price|dwie inne oferty, cennik}}</td><td>{{.approval|organ i data}}</td></tr>
+</tbody>
+</table>
+</section>
+
+<p data-if="!has_deals">Nie ma umów między spółką a mną lub osobami mi bliskimi i żadna nie jest planowana.</p>
+<aside class="note">Umowę z członkiem zarządu podpisuje rada nadzorcza albo pełnomocnik powołany uchwałą wspólników (art. 210 KSH). Pożyczka i poręczenie wymagają też zgody zgromadzenia (art. 15 KSH). Listę przekaż księgowemu ze względu na ceny transferowe.</aside>
+<section class="clause" id="rules">
+<h2>Zobowiązania</h2>
+<p>Ujawnię nowy konflikt interesów przed rozpoznaniem sprawy, wstrzymam się od udziału w jej rozstrzyganiu i zażądam zaznaczenia tego w protokole.</p>
+<p>Nie wykorzystam na własny rachunek okazji biznesowej poznanej w związku z funkcją bez zgody: {{consent_body|organ}}.</p>
+<p>Zaktualizuję oświadczenie w terminie {{update_days|liczba}} dni od zmiany.</p>
+</section>
+
+<section class="clause" id="measures" data-if="measures" data-label="zarząd ustala ograniczenia">
+<h2>Uzgodnione środki</h2>
+<p>Ustalono: {{measures_text|np. J. nie wybiera drukarni, a faktury z tego tytułu zatwierdza A.}}</p>
+</section>
+
+<table class="signatures">
+<tr><td>{{person.name}}<br><br><span class="blank"></span></td><td>Przyjął(ęła): {{received_by|imię i nazwisko}}<br><br><span class="blank"></span></td></tr>
+</table>
+</body>
+</html>

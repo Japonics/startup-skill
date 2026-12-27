@@ -51,6 +51,14 @@ How to read this page: a source under "Opened for this skill" was opened by the 
 - [Poland: AML act, consolidated text](https://api.sejm.gov.pl/eli/acts/DU/2018/723/text/U/D20180723Lj.pdf) — Art. 60(1a): 14 days to update beneficial-owner data (opened 2026-12-25)
 - [Poland: act on tax on civil law transactions (PCC), consolidated text](https://api.sejm.gov.pl/eli/acts/DU/2000/959/text/U/D20000959Lj.pdf) — Art. 10(1): 14 days to declare and pay (opened 2026-12-25)
 
+### Exit agreement
+- [Polish Civil Code, consolidated text](https://api.sejm.gov.pl/eli/acts/DU/1964/93/text/U/D19640093Lj.pdf) — Art. 58, 101, 353[1], 395, 508, 917: withdrawal, release from debt, settlement, power of attorney (opened 2026-12-27)
+- [Polish Labour Code, consolidated text](https://api.sejm.gov.pl/eli/acts/DU/1974/141/text/U/D19740141Lj.pdf) — Art. 84 wages cannot be given up; Art. 101[2] and 101[3] ban on competition (opened 2026-12-27)
+- [Polish Copyright Act, consolidated text](https://api.sejm.gov.pl/eli/acts/DU/1994/83/text/U/D19940083Lj.pdf) — Art. 41 and 53: form and scope of a transfer of rights (opened 2026-12-27)
+- [BGB § 623](https://www.gesetze-im-internet.de/bgb/__623.html) — writing on paper for ending employment by agreement (opened 2026-12-27)
+- [HGB § 74](https://www.gesetze-im-internet.de/hgb/__74.html) — compensation for a ban on competition (opened 2026-12-27)
+- [Employment Contracts Act (Estonia), English version in force to end 2022](https://www.riigiteataja.ee/public-api/api/v1/en/akt/522122022001/blob-html) — § 24; confirm in the current text (opened 2026-12-27)
+
 ## From the Startup Cookbook
 
 ### [Co-founder conflict](https://japonics.io/startups/cookbook/co-founder-conflict)
