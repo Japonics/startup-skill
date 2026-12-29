@@ -7,48 +7,47 @@ How to read this page: a source under "Opened for this skill" was opened by the 
 ## Opened for this skill
 
 ### Poland: statutes
-- [Kodeks spółek handlowych (consolidated text)](https://api.sejm.gov.pl/eli/acts/DU/2000/1037/text/U/D20001037Lj.pdf) — Forms of transfer and subscription, majorities, privileged shares, redemption, boards, conflict of interest and liquidation split in the sp. z o.o. and the PSA, including the wording of Art. 300[34] § 3 in force from 18 February 2027. (opened 2026-12-27)
-- [Kodeks cywilny (consolidated text)](https://api.sejm.gov.pl/eli/acts/DU/1964/93/text/U/D19640093Lj.pdf) — Offers, preliminary agreements, bad-faith negotiation, powers of attorney, form, contractual penalties, notice of continuing duties. (opened 2026-12-27)
-- [Kodeks postępowania cywilnego (consolidated text)](https://api.sejm.gov.pl/eli/acts/DU/1964/296/text/U/D19640296Lj.pdf) — Art. 46: a choice of court is agreed in writing. (opened 2026-12-27)
-- [Kodeks pracy (consolidated text)](https://api.sejm.gov.pl/eli/acts/DU/1974/141/text/U/D19740141Lj.pdf) — Art. 101[2]: a ban on competition after employment. (opened 2026-12-27)
-- [Ustawa o prawie autorskim i prawach pokrewnych (consolidated text)](https://api.sejm.gov.pl/eli/acts/DU/1994/83/text/U/D19940083Lj.pdf) — Art. 41 and 53: written form, named fields of use, no assignment of all future works. (opened 2026-12-27)
+- [Kodeks spółek handlowych (consolidated text)](https://api.sejm.gov.pl/eli/acts/DU/2000/1037/text/U/D20001037Lj.pdf): Forms of transfer and subscription, majorities, privileged shares, redemption, boards, conflict of interest and liquidation split in the sp. z o.o. and the PSA, including the wording of Art. 300³⁴ § 3 in force from 18 February 2027. (opened 2026-12-27)
+- [Kodeks cywilny (consolidated text)](https://api.sejm.gov.pl/eli/acts/DU/1964/93/text/U/D19640093Lj.pdf): Offers, preliminary agreements, bad-faith negotiation, powers of attorney, form, contractual penalties, notice of continuing duties. (opened 2026-12-27)
+- [Kodeks postępowania cywilnego (consolidated text)](https://api.sejm.gov.pl/eli/acts/DU/1964/296/text/U/D19640296Lj.pdf): Art. 46: a choice of court is agreed in writing. (opened 2026-12-27)
+- [Kodeks pracy (consolidated text)](https://api.sejm.gov.pl/eli/acts/DU/1974/141/text/U/D19740141Lj.pdf): Art. 101²: a ban on competition after employment. (opened 2026-12-27)
+- [Ustawa o prawie autorskim i prawach pokrewnych (consolidated text)](https://api.sejm.gov.pl/eli/acts/DU/1994/83/text/U/D19940083Lj.pdf): Art. 41 and 53: written form, named fields of use, no assignment of all future works. (opened 2026-12-27)
 
 ### Germany
-- [GmbHG, Act on Limited Liability Companies](https://www.gesetze-im-internet.de/englisch_gmbhg/englisch_gmbhg.html) — Transfer and promise to transfer, redemption, information right, change of articles, subscription, liquidation split. (opened 2026-12-27)
-- [BGB § 138](https://www.gesetze-im-internet.de/bgb/__138.html) — Good morals as the test for leaver clauses. (opened 2026-12-27)
-- [Haufe: Beurkundungsfragen im Gesellschaftsrecht](https://www.haufe.de/id/beitrag/22-beurkundungsfragen-im-gesellschaftsrecht-1-beispielsfaelle-HI16422269.html) — Which agreements with a conditional duty to transfer shares need a notary, and the effect of a break-up payment. (opened 2026-12-27)
-- [German Standards Setting Institute: standard contracts](https://www.standardsinstitute.de/standardvertraege) — What the financing set holds and that its shareholders' agreement is built to need no notary. (opened 2026-12-27)
+- [GmbHG, Act on Limited Liability Companies](https://www.gesetze-im-internet.de/englisch_gmbhg/englisch_gmbhg.html): Transfer and promise to transfer, redemption, information right, change of articles, subscription, liquidation split. (opened 2026-12-27)
+- [BGB § 138](https://www.gesetze-im-internet.de/bgb/__138.html): Good morals as the test for leaver clauses. (opened 2026-12-27)
+- [Haufe: Beurkundungsfragen im Gesellschaftsrecht](https://www.haufe.de/id/beitrag/22-beurkundungsfragen-im-gesellschaftsrecht-1-beispielsfaelle-HI16422269.html): Which agreements with a conditional duty to transfer shares need a notary, and the effect of a break-up payment. (opened 2026-12-27)
+- [German Standards Setting Institute: standard contracts](https://www.standardsinstitute.de/standardvertraege): What the financing set holds and that its shareholders' agreement is built to need no notary. (opened 2026-12-27)
 
 ### Netherlands
-- [Civil Code 2:192, obligations of shareholders](https://wetboekplus.nl/burgerlijk-wetboek-boek-2-artikel-192-verplichtingen-aandeelhouders/) — Duty to offer shares, price by experts, suspension of rights, power of the company to transfer. (opened 2026-12-27)
-- [Civil Code 2:195, limits on transfers](https://wetboekplus.nl/burgerlijk-wetboek-boek-2-artikel-195-blokkeringsregelingen/) — Default duty to offer, lock-up, effect of a breach. (opened 2026-12-27)
-- [Civil Code 2:196, issue and transfer](https://wetboekplus.nl/burgerlijk-wetboek-boek-2-artikel-196-uitgifte-en-levering/) — Notarial deed. (opened 2026-12-27)
-- [Civil Code 2:201, equal rights and classes](https://wetboekplus.nl/burgerlijk-wetboek-boek-2-artikel-201-gelijke-rechten-en-verplichtingen/) — Class rights stand in the articles. (opened 2026-12-27)
-- [Civil Code 2:228, votes](https://wetboekplus.nl/burgerlijk-wetboek-boek-2-artikel-228-stemrecht/) — Different votes and shares without votes. (opened 2026-12-27)
-- [Civil Code 2:242, appointment of directors](https://wetboekplus.nl/burgerlijk-wetboek-boek-2-artikel-242-benoeming-van-bestuurders/) — A class may appoint a director under a condition. (opened 2026-12-27)
-- [Civil Code 2:231, change of articles](https://wetboekplus.nl/burgerlijk-wetboek-boek-2-artikel-231-wijzigen-statuten/) — Majority, deed and the class concerned. (opened 2026-12-27)
-- [Capital Waters: investment documents](https://www.capitalwaters.nl/investment-documents) — Dutch sets for ordinary and preferred shares and their conditions of use. (opened 2026-12-27)
+- [Civil Code 2:192, obligations of shareholders](https://wetten.overheid.nl/jci1.3:c:BWBR0003045&boek=2&artikel=192): Duty to offer shares, price by experts, suspension of rights, power of the company to transfer. (opened 2026-12-27)
+- [Civil Code 2:195, limits on transfers](https://wetten.overheid.nl/jci1.3:c:BWBR0003045&boek=2&artikel=195): Default duty to offer, lock-up, effect of a breach. (opened 2026-12-27)
+- [Civil Code 2:196, issue and transfer](https://wetten.overheid.nl/jci1.3:c:BWBR0003045&boek=2&artikel=196): Notarial deed. (opened 2026-12-27)
+- [Civil Code 2:201, equal rights and classes](https://wetten.overheid.nl/jci1.3:c:BWBR0003045&boek=2&artikel=201): Class rights stand in the articles. (opened 2026-12-27)
+- [Civil Code 2:228, votes](https://wetten.overheid.nl/jci1.3:c:BWBR0003045&boek=2&artikel=228): Different votes and shares without votes. (opened 2026-12-27)
+- [Civil Code 2:242, appointment of directors](https://wetten.overheid.nl/jci1.3:c:BWBR0003045&boek=2&artikel=242): A class may appoint a director under a condition. (opened 2026-12-27)
+- [Civil Code 2:231, change of articles](https://wetten.overheid.nl/jci1.3:c:BWBR0003045&boek=2&artikel=231): Majority, deed and the class concerned. (opened 2026-12-27)
+- [Capital Waters: investment documents](https://www.capitalwaters.nl/investment-documents): Dutch sets for ordinary and preferred shares and their conditions of use. (opened 2026-12-27)
 
 ### Estonia
-- [Commercial Code (English text, Riigi Teataja)](https://www.riigiteataja.ee/public-api/api/v1/en/akt/527022024004/blob-html) — Classes, form and limits of transfers, waiver of the notarised form, majorities, pre-emption, liquidation split. (opened 2026-12-27)
-- [Startup Estonia: model documents](https://startupestonia.ee/resources/model-documents/) — Shareholders' agreements with and without a supervisory board, matching articles, equity term sheet. (opened 2026-12-27)
+- [Commercial Code (English text, Riigi Teataja)](https://www.riigiteataja.ee/public-api/api/v1/en/akt/527022024004/blob-html): Classes, form and limits of transfers, waiver of the notarised form, majorities, pre-emption, liquidation split. (opened 2026-12-27)
+- [Startup Estonia: model documents](https://startupestonia.ee/resources/model-documents/): Shareholders' agreements with and without a supervisory board, matching articles, equity term sheet. (opened 2026-12-27)
 
 ### United Kingdom
-- [Companies Act 2006 s.283](https://www.legislation.gov.uk/ukpga/2006/46/section/283) — Special resolution, 75 percent. (opened 2026-12-27)
-- [Companies Act 2006 s.168](https://www.legislation.gov.uk/ukpga/2006/46/section/168) — Removal of a director. (opened 2026-12-27)
-- [Companies Act 2006 s.22](https://www.legislation.gov.uk/ukpga/2006/46/section/22) — Entrenched provisions. (opened 2026-12-27)
-- [Companies Act 2006 s.630](https://www.legislation.gov.uk/ukpga/2006/46/section/630) — Change of class rights. (opened 2026-12-27)
-- [Kingsley Napley: articles, shareholders' agreements and investors' agreements](https://www.kingsleynapley.co.uk/insights/blogs/corporate-and-commercial-law-blog/articles-of-association-shareholders-agreements-and-investors-agreements-whats-the-difference) — What belongs in which document. A law firm's view. (opened 2026-12-27)
-- [UK Private Capital: model documents for early-stage investments](https://www.ukprivatecapital.co.uk/policy/industry-guidance-standardised-documents/model-documents-for-early-stage-investments.html) — Contents of the set and the publisher's statement that it is not for seed rounds. (opened 2026-12-27)
+- [Companies Act 2006 s.283](https://www.legislation.gov.uk/ukpga/2006/46/section/283): Special resolution, 75 percent. (opened 2026-12-27)
+- [Companies Act 2006 s.168](https://www.legislation.gov.uk/ukpga/2006/46/section/168): Removal of a director. (opened 2026-12-27)
+- [Companies Act 2006 s.22](https://www.legislation.gov.uk/ukpga/2006/46/section/22): Entrenched provisions. (opened 2026-12-27)
+- [Companies Act 2006 s.630](https://www.legislation.gov.uk/ukpga/2006/46/section/630): Change of class rights. (opened 2026-12-27)
+- [Kingsley Napley: articles, shareholders' agreements and investors' agreements](https://www.kingsleynapley.co.uk/insights/blogs/corporate-and-commercial-law-blog/articles-of-association-shareholders-agreements-and-investors-agreements-whats-the-difference): What belongs in which document. A law firm's view. (opened 2026-12-27)
+- [UK Private Capital: model documents for early-stage investments](https://www.ukprivatecapital.co.uk/policy/industry-guidance-standardised-documents/model-documents-for-early-stage-investments.html): Contents of the set and the publisher's statement that it is not for seed rounds. (opened 2026-12-27)
 
 ### France
-- [Service Public Entreprendre: SAS shares and clauses in the statuts](https://entreprendre.service-public.gouv.fr/vosdroits/F37366) — Approval, pre-emption, ban on transfers for at most ten years, majority set by the statuts. (opened 2026-12-27)
-- [Legalstart: clause d'agrément in an SAS](https://www.legalstart.fr/fiches-pratiques/cession-de-titres/clause-agrement-sas/) — Effect of a breach of the statuts against a breach of the pact. A commercial site; the Code itself could not be opened. (opened 2026-12-27)
-- [Legal 500: France, Venture Capital](https://www.legal500.com/guides/chapter/france-venture-capital/) — Usual terms and the Galion Project templates as a starting point. Written by practising lawyers. (opened 2026-12-27)
+- [Service Public Entreprendre: SAS shares and clauses in the statuts](https://entreprendre.service-public.gouv.fr/vosdroits/F37366): Approval, pre-emption, ban on transfers for at most ten years, majority set by the statuts. (opened 2026-12-27)
+- [Legal 500: France, Venture Capital](https://www.legal500.com/guides/chapter/france-venture-capital/): Usual terms and the Galion Project templates as a starting point. Written by practising lawyers. (opened 2026-12-27)
 
 ### European practice and EU law
-- [Orrick: Deal Flow 6.0, European deal terms in 2025](https://www.orrick.com/en/insights/2026/03/deal-flow-6-5-things-we-learned-about-european-tech-deal-terms-in-2025) — Preference and anti-dilution in the firm's own European deals. Historical, one firm's clients. (opened 2026-12-27)
-- [European Commission: revised foreign investment screening framework](https://policy.trade.ec.europa.eu/news/eu-strengthens-its-foreign-investment-screening-framework-2026-06-26_en) — Publication and transition period of Regulation (EU) 2026/1386. (opened 2026-12-27)
+- [Orrick: Deal Flow 6.0, European deal terms in 2025](https://www.orrick.com/en/insights/2026/03/deal-flow-6-5-things-we-learned-about-european-tech-deal-terms-in-2025): Preference and anti-dilution in the firm's own European deals. One firm's clients; take the latest edition. (opened 2026-12-27)
+- [European Commission: investment screening](https://policy.trade.ec.europa.eu/enforcement-and-protection/investment-screening_en): The regulation, the national authorities and the day from which each rule applies. (opened 2026-12-27)
 
 ## From the Startup Cookbook
 
@@ -88,6 +87,6 @@ _checked 2026-12-22, awaiting a lawyer's review_
 - [Germany, CMS: Permissibility of vesting provisions](https://cms.law/en/deu/publication/update-gesellschaftsrecht-april-2025/zulaessigkeit-von-vesting-regelungen)
 - [France, impots.gouv.fr: Cession de droits sociaux](https://www.impots.gouv.fr/professionnel/cession-de-droits-sociaux)
 - [France, Entreprendre Service Public: SAS](https://entreprendre.service-public.gouv.fr/vosdroits/F37366)
-- [Netherlands, Wetboek+: Burgerlijk Wetboek, article 2:196](https://wetboekplus.nl/burgerlijk-wetboek-boek-2-artikel-196-uitgifte-en-levering/)
+- [Netherlands, Wetboek+: Burgerlijk Wetboek, article 2:196](https://wetten.overheid.nl/jci1.3:c:BWBR0003045&boek=2&artikel=196)
 - [Estonia: Commercial Code, section 149](https://www.riigiteataja.ee/public-api/api/v1/en/akt/527022024004/blob-html)
 - [United Kingdom, GOV.UK: Tax when you buy shares](https://www.gov.uk/tax-buy-shares)

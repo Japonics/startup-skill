@@ -1,6 +1,6 @@
 # Six countries, and how to find the same elsewhere
 
-Load this for step 2. Opened on 25 December 2026 unless marked "did not open". "Free" means free in principle. Phone numbers are left out because they change: take them from the page.
+Load this for step 2. "Free" means free in principle. Phone numbers are left out because they change: take them from the page. Open each page before you recommend it; when one refuses robots or is down, give the founder the link and say that you have not read it.
 
 ## Contents
 
@@ -19,14 +19,16 @@ Load this for step 2. Opened on 25 December 2026 unless marked "did not open". "
 | Start, permits, forms | [Biznes.gov.pl](https://www.biznes.gov.pl/pl) and its [help centre](https://www.biznes.gov.pl/pl/portal/03175): phone, chat, form | government portal, free |
 | Tax question | [Krajowa Informacja Skarbowa](https://www.gov.pl/web/kis), information line | general explanation |
 | Binding tax answer | [interpretacja indywidualna](https://podatki.gov.pl/interpretacje-podatkowe), on application | the page has the form and the fee |
-| Free legal advice | [Nieodpłatna pomoc prawna](https://www.gov.pl/web/nieodplatna-pomoc), points in every district | mainly for private persons without means. Ask at the point whether a one-person business qualifies |
+| Free legal advice | [Nieodpłatna pomoc prawna](https://www.gov.pl/web/nieodplatna-pomoc), points in every district | for people who declare that they cannot afford paid advice. A sole trader qualifies if they employed nobody in the last year ([ustawa o nieodpłatnej pomocy prawnej](https://api.sejm.gov.pl/eli/acts/DU/2015/1255/text/U/D20151255Lj.pdf), art. 4 ust. 1 and 2). A company does not |
 | Lawyer | registers of the [attorneys-at-law](https://kirp.pl/) and the [advocates](https://www.adwokatura.pl/) | paid |
 | Patent, trade mark | [Urząd Patentowy RP](https://uprp.gov.pl/pl) | |
 | Export | [PAIH](https://www.paih.gov.pl/) | state agency |
 | Training with public co-funding | [Baza Usług Rozwojowych](https://uslugirozwojowe.parp.gov.pl/) | providers are private: compare |
 | Start-up community and voice | [Startup Poland](https://startuppoland.org/) | foundation, reports and meetings |
 | Chambers | [Krajowa Izba Gospodarcza](https://kig.pl/) | membership is voluntary |
-| Did not open | PARP and PFR start-up pages, UODO | the agency for enterprise development, the development fund, the data protection authority |
+| Agency for enterprise development | [PARP](https://www.parp.gov.pl/) | calls, training, guides |
+| Development fund | [PFR](https://pfr.pl/) | programmes and funds it invests in |
+| Data protection | [UODO](https://uodo.gov.pl/) | guides, and the form to report a breach |
 
 ## 2. Germany (de)
 
@@ -56,10 +58,10 @@ Load this for step 2. Opened on 25 December 2026 unless marked "did not open". "
 | Students and graduates | [Pépite France](https://www.pepite-france.fr/) | at universities |
 | Patent, trade mark | [INPI](https://www.inpi.fr/) | also the one-stop shop for company formalities |
 | Data protection | [CNIL, TPE-PME](https://www.cnil.fr/fr/thematiques/tpe-pme) | guides and answers for small companies |
-| Binding tax answer | "rescrit fiscal" at the tax office | the tax portal was in maintenance: open impots.gouv.fr |
+| Binding tax answer | "rescrit fiscal" at the tax office | [impots.gouv.fr, for businesses](https://www.impots.gouv.fr/professionnel) |
 | Acute distress of a business owner | [APESA](https://www.apesa-france.com/) | psychological support, free. In danger: 112, or 3114 for suicidal thoughts |
 | After losing the company | [60 000 rebonds](https://60000rebonds.com/) | free, volunteers |
-| Did not open | the chambers' site cci.fr | your local CCI has advisers |
+| Chambers | [CCI](https://www.cci.fr/) | your local CCI has advisers |
 
 ## 4. The Netherlands (nl)
 
@@ -73,7 +75,7 @@ Load this for step 2. Opened on 25 December 2026 unless marked "did not open". "
 | Loan and coach | [Qredits](https://www.qredits.nl/), [coaching](https://www.qredits.nl/coaching) | non-bank lender, read the terms |
 | Data protection | [Autoriteit Persoonsgegevens](https://www.autoriteitpersoonsgegevens.nl/en) | step plan for entrepreneurs |
 | Legal advice for people with a low income | [Juridisch Loket](https://www.juridischloket.nl/) | for private persons. Ask whether your question as a sole trader fits |
-| Tax | [Belastingdienst, business](https://www.belastingdienst.nl/wps/wcm/connect/bldcontenten/belastingdienst/business/) | certainty in advance is called "vooroverleg". We could not open that page: ask for it |
+| Tax | [Belastingdienst, business](https://www.belastingdienst.nl/wps/wcm/connect/bldcontenten/belastingdienst/business/) | certainty in advance is called "vooroverleg": ask for it |
 | Stuck or in debt | [Stichting 155](https://155.nl/), a hotline for business owners | the first step is free |
 
 ## 5. Estonia (ee)
@@ -85,7 +87,7 @@ Load this for step 2. Opened on 25 December 2026 unless marked "did not open". "
 | Start-up ecosystem | [Startup Estonia](https://startupestonia.ee/) | government initiative, no funding |
 | Company run from abroad | [e-Residency](https://www.e-resident.gov.ee/) | knowledge base and a community. Being an e-resident does not make you a tax resident |
 | Chamber | [Estonian Chamber of Commerce](https://www.koda.ee/en) | members get legal advice, and it works with the Enterprise Europe Network |
-| Tax | [Tax and Customs Board, business](https://www.emta.ee/en/business-client) | ask for a "binding advance ruling" for a planned case. That page did not open |
+| Tax | [Tax and Customs Board, business](https://www.emta.ee/en/business-client) | ask for a "binding advance ruling" for a planned case |
 | Data protection | [AKI](https://www.aki.ee/en) | advice line and written explanations |
 | Patent, trade mark | [Estonian Patent Office](https://www.epa.ee/en) | |
 | Founders' house | [LIFT99](https://lift99.co/) | paid co-working with events |
@@ -101,7 +103,8 @@ Load this for step 2. Opened on 25 December 2026 unless marked "did not open". "
 | Free legal help | [LawWorks](https://www.lawworks.org.uk/) | for individuals without means and small non-profits, not for companies in general |
 | Debt | [Business Debtline](https://businessdebtline.org/) | free, for the self-employed and small businesses |
 | Small business community | [Enterprise Nation](https://www.enterprisenation.com/) | private platform with free and paid parts |
-| Did not open | ICO small organisations pages, British Business Bank | |
+| Data protection | [ICO, advice for small organisations](https://ico.org.uk/for-organisations/advice-for-small-organisations/) | official, free |
+| Finance | [British Business Bank](https://www.british-business-bank.co.uk/) | what kinds of finance exist and who offers them |
 
 EU services such as SOLVIT and the EU's funding advice are not made for UK companies. Ask before you count on them.
 

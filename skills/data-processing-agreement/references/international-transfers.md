@@ -1,6 +1,6 @@
 # International transfers
 
-Checked on 24 December 2026. Not yet reviewed by a lawyer. Lists of adequate countries and framework participants change: confirm each at the source named before you write it into a contract, and tell the founder you did.
+Not yet reviewed by a lawyer. This file names no countries and no participants, because both lists change: open the source named, before you write either into a contract, note page and day, and tell the founder you did.
 
 ## Contents
 
@@ -40,13 +40,12 @@ The transfer rules sit on top of the ordinary ones. A legal basis, a DPA where t
 
 ## 3. Adequacy decisions
 
-The list changes. Open the Commission's page before you rely on a country and write down the date. When this file was written (24 December 2026) the page named:
+1. Open the Commission's page [Adequacy decisions](https://commission.europa.eu/law/law-topic/data-protection/international-dimension-data-protection/adequacy-decisions_en) and look for the country. Not on it: go to section 5. An announcement of talks or a draft is not a decision.
+2. Read the scope. Some decisions cover only part of a country: for Canada commercial organisations, for the United States only organisations in the Data Privacy Framework (section 4).
+3. Open the decision itself from that page and look for an end date, a repeal or a judgment. A decision can expire, be withdrawn or be annulled. The EDPB's guide reminds controllers to check that it is still in force.
+4. Write into the register: country, decision, scope, page, day.
 
-Andorra, Argentina, Brazil, Canada (commercial organisations only), the Faroe Islands, Guernsey, Israel, the Isle of Man, Japan, Jersey, New Zealand, the Republic of Korea, Switzerland, the United Kingdom, the United States (only commercial organisations participating in the EU-US Data Privacy Framework), Uruguay, and the European Patent Organisation.
-
-Among countries startups often use suppliers from, India, the Philippines, Ukraine, Serbia, Turkey, Australia and Singapore were not on it. An announcement of talks is not a decision.
-
-Check: commission.europa.eu, "Adequacy decisions". An adequacy decision can be challenged in court or withdrawn. The EDPB's guide reminds controllers to check that the decision is still in force.
+Do not guess from size or reputation: check countries where startups often buy, such as India, Ukraine, Serbia or Australia, the same way.
 
 ## 4. US vendors and the Data Privacy Framework
 
@@ -59,13 +58,13 @@ How to check one vendor:
 3. Save a dated screenshot or PDF in the vendor's folder.
 4. If the entity is not listed, or lapsed, the transfer needs standard contractual clauses and an assessment instead.
 
-The framework's own site did not return readable text to our tools on the day of checking, so step 2 is described from the framework's known structure: verify the fields on the live list.
+The list needs a browser: if your tools get no text from it, ask the founder to look the vendor up and send you a screenshot. Until then write "not checked".
 
 Many vendors name both tools in their DPA: the DPF where it applies and the clauses as a fallback. That is sensible drafting, because the DPF's predecessors were struck down by the Court of Justice (the Schrems cases). Record both.
 
 ## 5. Standard contractual clauses for transfers (Decision 2021/914)
 
-Adopted by the Commission on 4 June 2021 for transfers from an exporter subject to the GDPR to an importer outside the EEA that is not subject to it. Four modules:
+[Decision 2021/914](https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX:32021D0914) gives clauses for transfers from an exporter subject to the GDPR to an importer outside the EEA that is not subject to it. Four modules:
 
 | Module | Exporter to importer | Typical startup case |
 |---|---|---|
@@ -79,8 +78,8 @@ Points to know:
 - The transfer clauses include the Art. 28 terms for modules 2 and 3, so where they are used between a controller or processor and a non-EEA processor, a separate set of 2021/915 clauses for that same relationship is not needed. Confirm with the lawyer how the vendor's DPA combines them.
 - They cannot be changed, only completed (parties, description of transfer, measures, competent authority) and embedded in a wider contract.
 - They require the parties to assess the destination country's law (see section 6) and set rules for requests from public authorities.
-- The Commission's page (opened 24 December 2026) says it is developing an additional set for transfers to importers outside the EU whose processing is itself directly subject to the GDPR. No date is given. Until then, practice varies for that case: lawyer.
-- The Commission's questions and answers on both sets of clauses (25 May 2022) are the first place to look for practical questions.
+- The importer outside the EU is itself directly subject to the GDPR: the clauses were not written for that case (recital 7 of the Decision). Look on the [Commission's page](https://commission.europa.eu/law/law-topic/data-protection/international-dimension-data-protection/standard-contractual-clauses-scc_en) for a separate set. There is one: use it. There is none: practice varies, lawyer.
+- The Commission's questions and answers on both sets of clauses are the first place to look for practical questions.
 
 In practice the startup does not negotiate these with a large vendor. It checks that the vendor's DPA incorporates them, which module, and which annexes describe the startup's data.
 
@@ -109,7 +108,7 @@ Art. 49 lists exceptions: explicit consent to the transfer after being told of t
 
 - **EEA to UK:** covered by an adequacy decision: confirm on the Commission's page that it is in force.
 - **UK to EEA:** the UK treats EEA states as adequate under its own rules. Confirm on the ICO's site.
-- **UK to elsewhere:** UK GDPR has its own transfer regime. The ICO's tools are the International Data Transfer Agreement and the International Data Transfer Addendum to the Commission's clauses, with a transfer risk assessment. The ICO's pages refused automated reading on the day of checking: read them at ico.org.uk before relying on this line.
+- **UK to elsewhere:** UK GDPR has its own transfer regime. The ICO's tools are the International Data Transfer Agreement and the International Data Transfer Addendum to the Commission's clauses, with a transfer risk assessment. Read them in a browser at ico.org.uk before relying on this line.
 - A startup established in the EU with UK customers is exporting to an adequate country, and may still need a UK representative under UK GDPR Art. 27 if it has no UK establishment and targets people there. Lawyer.
 
 ## 9. What to write in the DPA and the register

@@ -1,6 +1,6 @@
 # The knowledge base: structure, pages, assistants, upkeep
 
-Written in December 2026. Load this in workflow steps 7 to 10.
+Load this in workflow steps 7 to 10.
 
 ## 1. The test that sets the table of contents
 
@@ -56,7 +56,7 @@ Ten to fifteen pages. If the script's check reports more than forty, the base is
 Made-up example:
 
 > **How to refund a customer**
-> Owner: Mateo. Checked: 2027-01-10.
+> Owner: Mateo. Checked: 2027-01-10 (example).
 > 1. Check in the payment panel that the payment arrived.
 > 2. Up to €50 you refund without asking. Above that, write to Mateo.
 > 3. Click "Refund" and enter the reason.
@@ -68,7 +68,7 @@ Pages are quickest to write as you go. When someone asks the same thing twice, a
 
 ## 5. Facts that expire
 
-A price, a limit, a deadline, a legal threshold: write the value, where it comes from and the date it was checked, on the same line. "Refund limit €50 (decided 2027-01-12, decision log)". An undated fact is how an assistant, or a new colleague, repeats last year's price with full confidence.
+A price, a limit, a deadline, a legal threshold: write the value, where it comes from and the date it was checked, on the same line. For example: "Refund limit €50 (decided 2027-01-12, decision log)". An undated fact is how an assistant, or a new colleague, repeats last year's price with full confidence.
 
 ## 6. When an AI assistant reads the knowledge base
 

@@ -13,7 +13,7 @@ Spec for the developer and a checklist for the founder. Method: `references/acce
 | Field | Type | Example | Implemented? |
 |---|---|---|---|
 | document_type | text | business-terms | |
-| document_version | text | 2026-12-08 | |
+| document_version | text | 3.1 | |
 | document_hash | text | sha256 of the published text | |
 | accepted_at | timestamp with time zone | | |
 | account_id or email | reference or text | | |

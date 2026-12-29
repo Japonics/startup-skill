@@ -57,15 +57,16 @@ So the working rule in every country: ask only what you need to judge whether th
 | Current or previous pay | Directive (EU) 2023/970 Art. 5(2) forbids asking about pay history | State your range and ask whether it works |
 | Criminal record | GDPR Art. 10: only where national law allows it. CNIL: without a specific legal text a recruiter in principle cannot obtain an extract | Only for roles where the law of the country provides for it; ask the lawyer |
 
-Country notes, limited to what we opened; everything else is for the lawyer:
+Country notes; for everything else ask the lawyer:
 
 | Country | Note | Source |
 |---|---|---|
 | de | The General Equal Treatment Act covers applicants (AGG section 6(1)) and job ads (section 11). A rejected applicant can claim compensation; where they would not have been hired even in a fair selection it is capped at three months' pay (section 15(2)); the claim must be made in writing within two months of the rejection (section 15(4)) | AGG, official English translation |
 | fr | CNIL's recruitment guide: only data with a direct and necessary link to the job; personality tests and similar tools only with such a link; looking at public profiles is processing subject to the rules; nationality may be collected only where justified | cnil.fr, "Le guide du recrutement" |
 | pl | The Labour Code lists what an employer may ask a candidate for: name, date of birth, contact details, and, where the job needs it, education, qualifications and work history. Anything more needs a legal basis or the candidate's consent | Kodeks pracy, Art. 22(1) to 22(1b) |
-| nl, ee | Not opened for this skill | To check: the national equal treatment body and data protection authority |
-| uk | Outside the EU: the Equality Act and UK GDPR. We could not open the regulator's recruitment guidance on the day of writing | To check: Acas and the ICO |
+| nl | Look up what may be asked and how long data may be kept | [Autoriteit Persoonsgegevens](https://www.autoriteitpersoonsgegevens.nl/en), [College voor de Rechten van de Mens](https://www.mensenrechten.nl/) |
+| ee | The same two questions; no question about pay history (Employment Contracts Act § 11) | [Data Protection Inspectorate](https://www.aki.ee/en), [Labour Inspectorate](https://www.ti.ee/en) |
+| uk | The Equality Act and UK GDPR: read what an employer may ask and keep before you write the questions | [Acas](https://www.acas.org.uk/), [ICO](https://ico.org.uk/) |
 
 ## 5. Candidates' data
 

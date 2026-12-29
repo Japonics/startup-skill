@@ -12,7 +12,14 @@ metadata:
 # IP and open source
 
 <!-- review:start -->
-> **Review required.** The result is a working draft, not legal, tax or accounting advice. Before the founder publishes, signs, files or pays anything based on it, a lawyer qualified in the right country must check it. Say this in your reply every time, and keep the draft status line at the top of each document until the founder names who reviewed it and when.
+> **Review required.** This skill makes a base to work from, not a document ready to use, and it does not replace a lawyer. Never call a result final, safe, compliant or ready to sign. Keep the draft status line at the top of each document until the founder names who reviewed it and when.
+>
+> **End every reply that has a legal, tax or accounting side with this note**, in the founder's language, also when you only answer a question and write no file. Fill in the brackets:
+>
+> - English: "This is a starting point, not legal or tax advice and not a document ready to use. Confirm it with a lawyer in [country] before you publish, sign, file or pay. Ask first about: [the points that matter most here]."
+> - Polish: "To baza do dalszej pracy, a nie porada prawna ani podatkowa i nie dokument gotowy do użycia. Potwierdź to z prawnikiem ([kraj]), zanim coś opublikujesz, podpiszesz, złożysz lub zapłacisz. Zapytaj najpierw o: [najważniejsze punkty]."
+>
+> **Check the law on the day.** This skill gives rules, article numbers and places, not the state of the law today. Before you rely on a rule, open its text through `references/official-sources.md`, see whether it applies and since when, and write the page and the day into the result.
 <!-- review:end -->
 
 The founder walks away knowing, person by person and library by library, whether the company holds the rights to its product, what is missing, and how to repair it, plus a plan for protecting the name. Where a transfer is missing, the skill fills in a draft from `assets/ip-assignment.html` for the lawyer. It never calls that draft ready to sign: form requirements differ by country, and a void transfer looks exactly like a valid one until someone tests it.
@@ -26,8 +33,8 @@ The cookbook articles behind this skill have not yet been reviewed by a lawyer. 
 3. **Known, assumed, unknown.** Mark every important statement as one of the three. An assumption is never written as a fact.
 4. **Say the uncomfortable thing.** If the evidence says stop, wait or start over, say so first and plainly, then show the evidence.
 5. **Nothing invented.** No made-up numbers, quotes, customers, statistics, legal provisions or links. If you cannot support it, say what to check and where.
-6. **No stale figures.** Programme amounts, deadlines, prices, tax rates and fees change, so this skill leaves them out or marks them as historical. Before you state a current figure, open the official page and say where and when you read it. If you cannot open it, give the link and no number.
-7. **A specialist must check it.** This is general information, not legal, tax, financial or medical advice. When the result has legal, tax or accounting effect, tell the founder plainly that a lawyer, tax adviser or accountant in the right country must review it before they publish, sign, file or pay, and say what to bring.
+6. **Nothing stale.** Laws, rates, fees, deadlines, prices, programme terms and platform rules change, so this skill gives the rule and the place to read it, not today's state. Before you say that a rule applies now, or name a current figure, open the official page and say where and when you read it. If you cannot open it, give the link and say the point is unchecked.
+7. **A base, not a finished document.** Everything here is general information and working material, not legal, tax, financial or medical advice, and never ready to use as it is. Whenever an answer has a legal, tax or accounting side, a short answer in chat included, end it with a note in the founder's language: this is a starting point, a lawyer, tax adviser or accountant in the right country must confirm it before they publish, sign, file or pay, and these are the points to ask about.
 8. **Protect people's data.** Do not put customers' or employees' personal data, secrets or credentials into prompts, searches or files you publish.
 9. **Do the work.** Ask at most five questions, then produce the result. Prefer a finished draft with marked gaps over a list of things the founder could do.
 
@@ -104,7 +111,7 @@ Load `references/trademarks.md`.
 
 **C3. Choose classes and territory.** Usually class 9 (downloadable software) and 42 (software as a service), plus the class of the actual business where the product is a service in another field. Territory follows sales in the next three years: one country, the EU, the UK separately.
 
-**C4. Cost it.** Open the fee page of each office (section 6 of the reference), read the fee for the number of classes, and note the page and the day. The cookbook calculator `trademarks` compares one country with the whole EU, but its built-in fees are historical (December 2026): use it for the order of magnitude only. Say that fees exclude attorney fees, oppositions and searches.
+**C4. Cost it.** Open the fee page of each office (section 6 of the reference), read the fee for the number of classes, and note the page and the day. The cookbook calculator `trademarks` compares one country with the whole EU. It has no fees built in: give it the fees you have just read, in one currency. Say that fees exclude attorney fees, oppositions and searches.
 
 **C5. Plan.** Word mark before logo; file in the company's name; check at EUIPO whether an SME Fund call is open before paying; put the opposition period and the renewal date in the calendar. Write `assets/trademark-plan.md`.
 
@@ -126,6 +133,8 @@ Done when: the plan states the name's registrability risk, the search result wit
 
 ### Hand over
 
+Before you write the result, open the articles it depends on: the author's country in `references/ownership-by-country.md`, the register's country in `references/trademark-documents-by-country.md`, or the search page in `references/official-sources.md`. Note page and day.
+
 Lead with the worst gap. Then: what is covered, what is unknown, the three actions for this month, what the lawyer or trade mark attorney must confirm. Say plainly that no transfer is signed before a lawyer of the author's country has checked it, and no mark is filed or paid for before a trade mark attorney has read the search and the class list; the tax adviser looks at any transfer of work made before incorporation. Append decisions to `startup/decisions.md`.
 
 ## Tools
@@ -141,9 +150,9 @@ python3 scripts/cookbook_tool.py run who-owns-the-code answers=y,p,n,n,y,p,n,n,y
 python3 scripts/cookbook_tool.py show open-source-in-your-product
 python3 scripts/cookbook_tool.py run open-source-in-your-product answers=3,1
 
-# Calculator: one country against the whole EU. Built-in fees are historical: read today's at the offices.
+# Calculator: one country against the whole EU. Replace each <fee> with the amount read at the office today.
 python3 scripts/cookbook_tool.py show trademarks
-python3 scripts/cookbook_tool.py run trademarks country=3 classes=2 lawyer=0
+python3 scripts/cookbook_tool.py run trademarks classes=2 nfirst=<fee> nfree=1 nnext=<fee> nlater=<fee or 0> efirst=<fee> esecond=<fee> enext=<fee>
 
 # Licence inventory from lockfiles, manifests, installed packages and SBOM files. Offline, read-only.
 python3 scripts/license_inventory.py --help
@@ -180,7 +189,7 @@ python3 scripts/document.py render assets/trademark-assignment.html startup/lega
 | `assets/trademark-coexistence.html` | `assets/trademark-coexistence.pl.html` | attorney, before anything is sent |
 | `assets/ip-register.html` | `assets/ip-register.pl.html` | lawyer of the round or sale |
 
-**Form.** Sign a transfer or licence by hand on paper or with qualified electronic signatures on both sides. Written form is a condition of validity for a transfer of an EU, Polish or Benelux mark and for a Polish licence, and the UK asks for signed writing for both. The act in Germany names no form. France and Estonia were not confirmed: the reference says what to open.
+**Form.** Sign a transfer or licence by hand on paper or with qualified electronic signatures on both sides. Written form is a condition of validity for a transfer of an EU, Polish or Benelux mark and for a Polish licence, and the UK asks for signed writing for both. The act in Germany names no form. For France and Estonia the reference says what to open first.
 
 The filled example next to each template shows every field; its companies are invented. Take values from the founder, leave unknown ones null, and never fill in `_status.reviewed_by` yourself. `--notes` prints an internal copy with the explanations: it does not go to the other side.
 
@@ -213,6 +222,7 @@ Write to `startup/legal/ip/`:
 - Is the owner of each mark checked in the register, and is a mark in a founder's name shown as a gap?
 - Does each transfer or licence name the form its register needs, and does somebody apply for the entry?
 - Does the IP register show open gaps and leave out secrets?
+- Was each act and article the result depends on opened today, with page and day noted, or marked "unchecked"?
 - Is the UK handled separately in all three parts?
 - Does each file keep its draft status line, and does the reply list what a lawyer and a trade mark attorney must confirm before anyone signs, files or pays?
 

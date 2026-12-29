@@ -1,6 +1,6 @@
 # Model providers and insurance: who pays you back
 
-Read this before you promise a customer more than your suppliers promise you. Checked 2026-12-25.
+Read this before you promise a customer more than your suppliers promise you.
 
 ## 1. What the public terms of model providers have in common
 
@@ -9,7 +9,7 @@ The business terms of several large providers were read for this skill: OpenAI, 
 | Topic | The usual pattern | What it means for you |
 |---|---|---|
 | Output | the customer (you) evaluates and is responsible for the use of output | an error of the model is your problem towards your customer |
-| Agents | newer terms say expressly that the customer is responsible for what an agent does with its tools, and that human confirmations must not be bypassed | your approval gate is also a duty towards the supplier |
+| Agents | many terms say expressly that the customer is responsible for what an agent does with its tools, and that human confirmations must not be bypassed | your approval gate is also a duty towards the supplier |
 | Indemnity | several offer a defence against claims that the service or its output infringes **intellectual property**, on business plans, with conditions | it is not cover for wrong orders, false statements or data loss |
 | Conditions of that indemnity | safety filters on, no intended infringement, no use after notice; often excluded: your own application, combination with other things, fine-tuning data, trade marks | building a product around the model can take you outside it. Ask |
 | Indemnity from you | you hold the provider harmless for claims about your application | a risk on top. Check that your insurance covers contractual liability |
@@ -36,7 +36,7 @@ Tool servers, browser automation, connectors and marketplaces of agent tools hav
 
 ## 2. Insurance: what is known
 
-- Insurers have begun to write exclusions for AI. In January 2026 a large United States standard-setter published optional exclusions for generative AI in general liability policies, and some insurers use wider ones, up to an "absolute" exclusion of anything arising from AI. *Source: trade press, December 2026, on the United States. No comparable public source on policies in the six countries was opened.*
+- Insurers write exclusions for AI. In the United States a large standard-setter offers optional exclusions for generative AI in general liability policies, and some insurers use wider ones, up to an "absolute" exclusion of anything arising from AI (trade press, see `sources.md`). For the founder's own country only the policy and the insurer's written answer count.
 - Consequence: silence in your policy is not cover. Nor is a broker's "should be fine". Ask for an answer in writing that names the agent.
 - A policy covers what the wording covers. "Cyber" often means attacks and data, not a wrong order. Professional indemnity often means your advice or service to clients, with exclusions for penalties and for liability you took on by contract beyond the law. General and product liability often mean injury and property, sometimes not software or pure financial loss.
 

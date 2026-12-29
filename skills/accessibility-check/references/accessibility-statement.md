@@ -28,7 +28,7 @@ W3C offers a free generator for such statements. Its page notes that public bodi
 
 1. **Describe, do not certify.** "We aim to meet WCAG 2.2 level AA. On [date] we tested [pages] with [methods]." Not "this website is fully accessible" and not "compliant".
 2. **Conformance status in three honest grades**: "meets", "partly meets" or "does not yet meet" the standard. After a first review the honest grade is almost always "partly meets".
-3. **List known limitations concretely**, with what the person can do instead and when it will be fixed. "The booking calendar cannot be operated with a keyboard. Until we fix it (planned for March 2027) you can book by email at ..."
+3. **List known limitations concretely**, with what the person can do instead and when it will be fixed. "The booking calendar cannot be operated with a keyboard. Until we fix it (planned for [month and year]) you can book by email at ..."
 4. **A contact route that works**: an email address someone reads, and how fast you answer. If you promise five working days, keep it.
 5. **Date and method**: when it was last reviewed and how (self-assessment, automated script plus manual tests, external audit).
 6. **Plain language, in the language of the site**, reachable from the footer of every page, and itself accessible.
@@ -46,7 +46,7 @@ The Directive places this information in the general terms and conditions or an 
 
 - Netherlands: ACM asks for a statement on the site and app that is easy to find, accessible, and also available in spoken form, for example an audio clip.
 - Estonia: TTJA asks for an accessibility information document in written and oral accessible formats. A general accessibility policy that each service refers to is allowed.
-- Other countries: read the national authority's page. We did not find the form requirements for pl, de and fr on the pages we opened.
+- Other countries: read the national authority's page. For Poland look at Art. 32 and 33 of the act, for Germany at BFSG § 14 with its annex 3, for France at the Code de la consommation articles in the country table of `law-eaa-and-countries.md`: what the information contains, and in which form it is given.
 
 "Oral form" is unusual for a website. A short audio recording of the statement, or a phone number where it is read out, are ways authorities mention. Ask a lawyer which your country accepts.
 

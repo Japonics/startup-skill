@@ -7,7 +7,7 @@
 - Source of the contact: introduction / community / event / cold message
 - Friend or relative: yes / no
 - Privacy notice given: yes / no
-- Consent to notes: yes / no
+- Consent to notes: yes / no (told about notes and did not object)
 - Consent to record: yes / no / not recorded
 - Delete by: YYYY-MM-DD
 - Length: minutes. My talking share: about

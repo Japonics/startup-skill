@@ -36,7 +36,7 @@ e-Residency is a state-issued digital identity for signing and for running an Es
 - **Takes**: targets for turnover and at least one job at the end of the project. Missing them has consequences: read which.
 - **How applying works**: in rounds. A consultation and written assessment at the regional development centre comes first and takes weeks, so start it before the round opens.
 - **Open**: https://eis.ee/en/services/start-up-grant/
-- **Read there now**: the status label (it was closed when this file was written); turnover limits; targets; round dates.
+- **Read there now**: the status label; turnover limits; targets; round dates.
 
 ### Others in Estonia
 
@@ -71,7 +71,7 @@ Most of it is de minimis aid, non-cash help included.
 | Country | What is judged | Note |
 |---|---|---|
 | Estonia, https://startupestonia.ee/startup-visa/ | A technology-based, innovative, scalable business with a first version and first results | A self-test on the page. Also covers hiring from outside the EU |
-| Latvia | An innovative idea and a plan | The official page did not open for this skill: ask LIAA or the migration office |
+| Latvia | An innovative idea and a plan | Ask [LIAA](https://liaa.business.gov.lv/en/support-opportunities/ideas-and-start-ups) or the migration office |
 | Lithuania, https://startupvisalithuania.com/ | Idea, team, an online interview, then a committee | The assessment is free, and the programme warns about people who charge for it in its name |
 
 ## Typical mistakes

@@ -61,6 +61,7 @@ python3 scripts/cookbook_tool.py run honest-validation target=2500 price=50 reac
 | `reach` | people in the group the founder can reach in a year | personal contacts, referrals, events. Not the size of the market |
 | `test` | how many people will see the offer in this test | counted individuals, not page views |
 | `paid` | how many paid | 0 before the test |
+| `done` | is the test finished | 0 while planning or running, 1 afterwards. With 1, zero payments are read as a failed test |
 
 Worked through with the defaults: €2,500 a month at €50 means 50 customers. Reaching 1,000 people in a year, one in twenty has to buy: 5%. In a test with 40 people that is 2 payments. And a sound idea, one whose true rate is exactly 5%, would score zero in a test of 40 about one time in eight (13%).
 

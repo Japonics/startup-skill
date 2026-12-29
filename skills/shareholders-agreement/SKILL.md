@@ -12,7 +12,14 @@ metadata:
 # Shareholders' agreement
 
 <!-- review:start -->
-> **Review required.** The result is a working draft, not legal, tax or accounting advice. Before the founder publishes, signs, files or pays anything based on it, a lawyer and an accountant or tax adviser qualified in the right country must check it. Say this in your reply every time, and keep the draft status line at the top of each document until the founder names who reviewed it and when.
+> **Review required.** This skill makes a base to work from, not a document ready to use, and it does not replace a lawyer and an accountant or tax adviser. Never call a result final, safe, compliant or ready to sign. Keep the draft status line at the top of each document until the founder names who reviewed it and when.
+>
+> **End every reply that has a legal, tax or accounting side with this note**, in the founder's language, also when you only answer a question and write no file. Fill in the brackets:
+>
+> - English: "This is a starting point, not legal or tax advice and not a document ready to use. Confirm it with a lawyer and an accountant or tax adviser in [country] before you publish, sign, file or pay. Ask first about: [the points that matter most here]."
+> - Polish: "To baza do dalszej pracy, a nie porada prawna ani podatkowa i nie dokument gotowy do użycia. Potwierdź to z prawnikiem oraz księgowością lub doradcą podatkowym ([kraj]), zanim coś opublikujesz, podpiszesz, złożysz lub zapłacisz. Zapytaj najpierw o: [najważniejsze punkty]."
+>
+> **Check the law on the day.** This skill gives rules, article numbers and places, not the state of the law today. Before you rely on a rule, open its text through `references/official-sources.md`, see whether it applies and since when, and write the page and the day into the result.
 <!-- review:end -->
 
 ## Ground rules
@@ -22,8 +29,8 @@ metadata:
 3. **Known, assumed, unknown.** Mark every important statement as one of the three. An assumption is never written as a fact.
 4. **Say the uncomfortable thing.** If the evidence says stop, wait or start over, say so first and plainly, then show the evidence.
 5. **Nothing invented.** No made-up numbers, quotes, customers, statistics, legal provisions or links. If you cannot support it, say what to check and where.
-6. **No stale figures.** Programme amounts, deadlines, prices, tax rates and fees change, so this skill leaves them out or marks them as historical. Before you state a current figure, open the official page and say where and when you read it. If you cannot open it, give the link and no number.
-7. **A specialist must check it.** This is general information, not legal, tax, financial or medical advice. When the result has legal, tax or accounting effect, tell the founder plainly that a lawyer, tax adviser or accountant in the right country must review it before they publish, sign, file or pay, and say what to bring.
+6. **Nothing stale.** Laws, rates, fees, deadlines, prices, programme terms and platform rules change, so this skill gives the rule and the place to read it, not today's state. Before you say that a rule applies now, or name a current figure, open the official page and say where and when you read it. If you cannot open it, give the link and say the point is unchecked.
+7. **A base, not a finished document.** Everything here is general information and working material, not legal, tax, financial or medical advice, and never ready to use as it is. Whenever an answer has a legal, tax or accounting side, a short answer in chat included, end it with a note in the founder's language: this is a starting point, a lawyer, tax adviser or accountant in the right country must confirm it before they publish, sign, file or pay, and these are the points to ask about.
 8. **Protect people's data.** Do not put customers' or employees' personal data, secrets or credentials into prompts, searches or files you publish.
 9. **Do the work.** Ask at most five questions, then produce the result. Prefer a finished draft with marked gaps over a list of things the founder could do.
 
@@ -56,7 +63,7 @@ Without a term sheet for a round, stop and agree one first with `cap-table-and-t
 
 ### 2. Settle form and articles first
 
-Load `references/articles-and-form.md`, the section for the company's country. Write down, before any drafting: the form the agreement needs, who signs for the company, which clauses must also be in the articles, what must happen at the notary and register, and in which order. In Germany a single drag along clause sends the whole agreement to a notary. In Poland an sp. z o.o. needs notarially certified signatures if a promised sale is to be enforceable. For a country without a section, use the nine questions and mark every answer as unknown.
+Load `references/articles-and-form.md`, the section for the company's country, and open the articles this deal rests on through its links or `references/official-sources.md`: form of a transfer, change of the articles, who signs for the company. Note page and day beside each. Write down, before any drafting: the form the agreement needs, who signs for the company, which clauses must also be in the articles, what must happen at the notary and register, and in which order. In Germany a single drag along clause sends the whole agreement to a notary. In Poland an sp. z o.o. needs notarially certified signatures if a promised sale is to be enforceable. For a country without a section, use the nine questions and mark every answer as unknown.
 
 Done when the founder knows the form, the people and the date to book.
 
@@ -75,7 +82,7 @@ If the founders disagree with each other on control or leaving, say that one law
 
 ### 4. Fill the document
 
-Copy the example to `startup/funding/sha.json`, replace every value and fill the right template. The Polish one is written for Polish law with `legal_form` `spzoo` or `psa`; it is not a translation. The English one is for a company in any other EU country or the UK and must be adapted by the local lawyer. For Germany, France, the Netherlands and Estonia ask the lawyer whether the signed version must be in the local language for the notary or the register.
+Copy the example to `startup/funding/sha.json`, replace every value and fill the right template: `assets/shareholders-agreement.pl.html` for a Polish company, `assets/shareholders-agreement.html` for the others. The Polish one is written for Polish law with `legal_form` `spzoo` or `psa`; it is not a translation. The English one is for a company in any other EU country or the UK and must be adapted by the local lawyer. For Germany, France, the Netherlands and Estonia ask the lawyer whether the signed version must be in the local language for the notary or the register.
 
 ```bash
 python3 scripts/document.py questions assets/shareholders-agreement.html
@@ -108,7 +115,7 @@ python3 scripts/document.py compare startup/funding/sha.docx returned.docx --out
 
 ### 7. Admit a new shareholder
 
-Fill `assets/deed-of-adherence.html` or the Polish version with `reason` `issue`, `transfer` or `inheritance`. Check first that the transfer was allowed: consent, first refusal, tag along. The deed has the form of the agreement and is signed before the shares pass. Update the cap table and the register afterwards.
+Fill `assets/deed-of-adherence.html`, or `assets/deed-of-adherence.pl.html` for a Polish company, with `reason` `issue`, `transfer` or `inheritance`. Check first that the transfer was allowed: consent, first refusal, tag along. If any party sits on the board, the seller included, check who may sign for the company. The deed has the form of the agreement and is signed before the shares pass. Update the cap table and the register afterwards.
 
 ### 8. Prepare the signing
 
@@ -151,7 +158,7 @@ Under `startup/funding/`:
 - Does vesting stand in one place only, and is the fate of the founders' agreement written down?
 - Did `check_sha.py` run without errors, and has each warning a decision?
 - Is every difference from the term sheet named?
-- Are points from the reference marked "not confirmed" passed on as questions?
+- Did you open the articles the result depends on, and does each rule show the page and the day or the word unchecked?
 - Does the reply say that a lawyer and an accountant must check the draft, and avoid the words valid, enforceable, fair and safe?
 - Were the notes kept away from the investor?
 
@@ -177,7 +184,7 @@ Under `startup/funding/`:
 
 ## Sources
 
-The full list with dates is in `references/sources.md` (generated) and `sources.extra.json` (pages opened while writing). Company acts of Poland, Germany, the Netherlands, Estonia and the United Kingdom were read; the French code could not be opened, and what depends on it is marked. Built on these Japonics Startup Cookbook articles:
+The full list with dates is in `references/sources.md` (generated) and `sources.extra.json` (pages opened while writing). `references/official-sources.md` says where to read the company act of each country. Built on these Japonics Startup Cookbook articles:
 
 - [The term sheet in plain words](https://japonics.io/startups/cookbook/term-sheet)
 - [The founders' agreement](https://japonics.io/startups/cookbook/founders-agreement)

@@ -7,34 +7,35 @@ How to read this page: a source under "Opened for this skill" was opened by the 
 ## Opened for this skill
 
 ### The contract
-- [EUR-Lex: Commission Implementing Decision (EU) 2021/915, standard contractual clauses between controllers and processors](https://eur-lex.europa.eu/eli/dec_impl/2021/915/oj/eng) — Structure of the clauses, the options in Clauses 5 and 7.7, the four annexes, invariability (Clause 2) and recital 6 on embedding them in a wider contract. Basis of the how-to reference and the annex template. (opened 2026-12-24)
-- [EDPB: Guidelines 07/2020 on the concepts of controller and processor in the GDPR (final)](https://www.edpb.europa.eu/system/files/2023-10/EDPB_guidelines_202007_controllerprocessor_final_en.pdf) — Do not merely restate the GDPR (112, 133), documented instructions (118), a number of hours for breach notice (136), audit costs (145), specific and general authorisation of sub-processors and the timeframe (153-159). (opened 2026-12-24)
-- [EDPB: Opinion 22/2024 on certain obligations following from the reliance on processor(s) and sub-processor(s)](https://www.edpb.europa.eu/system/files/2024-10/edpb_opinion_202422_relianceonprocessors-sub-processors_en.pdf) — Controllers should have the identity of all processors and sub-processors available at all times; position on 'unless required by law' wording that reaches third-country law. (opened 2026-12-24)
-- [EDPB SME guide: Data controller or data processor](https://www.edpb.europa.eu/sme-data-protection-guide/data-controller-data-processor_en) — Plain statement of roles, what the contract must contain and who is liable for what; used to cross-check the Art. 28 table. (opened 2026-12-24)
+- [EUR-Lex: Commission Implementing Decision (EU) 2021/915, standard contractual clauses between controllers and processors](https://eur-lex.europa.eu/eli/dec_impl/2021/915/oj/eng): Structure of the clauses, the options in Clauses 5 and 7.7, the four annexes, invariability (Clause 2) and recital 6 on embedding them in a wider contract. Basis of the how-to reference and the annex template. (opened 2026-12-24)
+- [EDPB: Guidelines 07/2020 on the concepts of controller and processor in the GDPR (final)](https://www.edpb.europa.eu/system/files/2023-10/EDPB_guidelines_202007_controllerprocessor_final_en.pdf): Do not merely restate the GDPR (112, 133), documented instructions (118), a number of hours for breach notice (136), audit costs (145), specific and general authorisation of sub-processors and the timeframe (153-159). (opened 2026-12-24)
+- [EDPB: Opinion 22/2024 on certain obligations following from the reliance on processor(s) and sub-processor(s)](https://www.edpb.europa.eu/system/files/2024-10/edpb_opinion_202422_relianceonprocessors-sub-processors_en.pdf): Controllers should have the identity of all processors and sub-processors available at all times; position on 'unless required by law' wording that reaches third-country law. (opened 2026-12-24)
+- [EDPB SME guide: Data controller or data processor](https://www.edpb.europa.eu/sme-data-protection-guide/data-controller-data-processor_en): Plain statement of roles, what the contract must contain and who is liable for what; used to cross-check the Art. 28 table. (opened 2026-12-24)
 
 ### Transfers
-- [European Commission: Adequacy decisions](https://commission.europa.eu/law/law-topic/data-protection/international-dimension-data-protection/adequacy-decisions_en) — The list of adequate countries on 24 December 2026, the UK renewal of 19 December 2025, Brazil (27 January 2026), the Korea review, the Kenya statement. (opened 2026-12-24)
-- [European Commission: Standard contractual clauses for international transfers](https://commission.europa.eu/law/law-topic/data-protection/international-dimension-data-protection/standard-contractual-clauses-scc_en) — Scope of Decision 2021/914, the Q&A of 25 May 2022, and the two further sets of clauses under development. (opened 2026-12-24)
-- [EDPB SME guide: International data transfers](https://www.edpb.europa.eu/sme-data-protection-guide/international-data-transfers_en) — The three conditions of a transfer, the order of tools, the transfer impact assessment and the limits of derogations. (opened 2026-12-24)
+- [European Commission: Adequacy decisions](https://commission.europa.eu/law/law-topic/data-protection/international-dimension-data-protection/adequacy-decisions_en): The list of adequate countries and the scope of each decision: the page to open before naming a country. (opened 2026-12-24)
+- [European Commission: Standard contractual clauses for international transfers](https://commission.europa.eu/law/law-topic/data-protection/international-dimension-data-protection/standard-contractual-clauses-scc_en): Scope of Decision 2021/914, the questions and answers, and any further sets of clauses. (opened 2026-12-24)
+- [EDPB SME guide: International data transfers](https://www.edpb.europa.eu/sme-data-protection-guide/international-data-transfers_en): The three conditions of a transfer, the order of tools, the transfer impact assessment and the limits of derogations. (opened 2026-12-24)
 
 ### Records, breaches
-- [CNIL: Le registre des activités de traitement](https://www.cnil.fr/fr/RGPD-le-registre-des-activites-de-traitement) — Content of the controller's and the processor's record, how narrow the under-250 exemption is, list by purpose and not by software, two separate records. (opened 2026-12-24)
-- [EDPB SME guide: Data breaches](https://www.edpb.europa.eu/sme-data-protection-guide/data-breaches_en) — Kinds of breach, meaning of 'aware', notification in phases, content of notices, when individuals need not be told, the processor's duty. (opened 2026-12-24)
+- [CNIL: Le registre des activités de traitement](https://www.cnil.fr/fr/RGPD-le-registre-des-activites-de-traitement): Content of the controller's and the processor's record, how narrow the headcount exemption is, list by purpose and not by software, two separate records. (opened 2026-12-24)
+- [EDPB SME guide: Data breaches](https://www.edpb.europa.eu/sme-data-protection-guide/data-breaches_en): Kinds of breach, meaning of 'aware', notification in phases, content of notices, when individuals need not be told, the processor's duty. (opened 2026-12-24)
 
 ### AI tools
-- [Anthropic Privacy Center: Is my data used for model training? (commercial)](https://privacy.claude.com/en/articles/7996868-is-my-data-used-for-model-training) — Default of no training on commercial products, the feedback exception with 5-year storage, the admin setting that disables feedback. (opened 2026-12-24)
-- [Anthropic Privacy Center: Data Processing Addendum](https://privacy.claude.com/en/articles/7996862-how-do-i-view-and-sign-your-data-processing-addendum-dpa) — The DPA is incorporated into the Commercial Terms, includes SCCs and covers commercial products only. (opened 2026-12-24)
-- [Anthropic: Commercial Terms of Service](https://www.anthropic.com/legal/commercial-terms) — Clause that the vendor may not train models on customer content. (opened 2026-12-24)
-- [OpenAI: Enterprise privacy](https://openai.com/enterprise-privacy/) — No training by default on business plans and the API, 30-day API retention, zero data retention for eligible endpoints, DPA availability. (opened 2026-12-24)
-- [OpenAI: data controls in the API](https://developers.openai.com/api/docs/guides/your-data) — Example of a vendor page where storage differs by endpoint and setting. (opened 2026-12-25)
+- [Anthropic Privacy Center: Is my data used for model training? (commercial)](https://privacy.claude.com/en/articles/7996868-is-my-data-used-for-model-training): Default of no training on commercial products, the feedback exception and its longer storage, the admin setting that disables feedback. (opened 2026-12-24)
+- [Anthropic Privacy Center: Data Processing Addendum](https://privacy.claude.com/en/articles/7996862-how-do-i-view-and-sign-your-data-processing-addendum-dpa): The DPA is incorporated into the Commercial Terms, includes SCCs and covers commercial products only. (opened 2026-12-24)
+- [Anthropic: Commercial Terms of Service](https://www.anthropic.com/legal/commercial-terms): Clause that the vendor may not train models on customer content. (opened 2026-12-24)
+- [OpenAI: Enterprise privacy](https://openai.com/enterprise-privacy/): No training by default on business plans and the API, API retention, zero data retention for eligible endpoints, DPA availability. (opened 2026-12-24)
+- [OpenAI: data controls in the API](https://developers.openai.com/api/docs/guides/your-data): Example of a vendor page where storage differs by endpoint and setting. (opened 2026-12-25)
 
 ### Our own agreement
-- [Regulation (EU) 2016/679, Art. 28](https://publications.europa.eu/resource/celex/32016R0679) — Points (a) to (h) of Art. 28(3), checked clause by clause against assets/dpa.html. (opened 2026-12-25)
-- [Commission Implementing Decision (EU) 2021/915](https://publications.europa.eu/resource/celex/32021D0915) — Read to say when the Commission's clauses are the better choice. No wording was copied. (opened 2026-12-25)
+- [Regulation (EU) 2016/679, Art. 28](https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX:32016R0679): Points (a) to (h) of Art. 28(3), checked clause by clause against assets/dpa.html. (opened 2026-12-25)
+- [Commission Implementing Decision (EU) 2021/915](https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX:32021D0915): Read to say when the Commission's clauses are the better choice. No wording was copied. (opened 2026-12-25)
 
 ### Polish template: provisions read
-- [GDPR, Polish text (RODO), EUR-Lex](https://eur-lex.europa.eu/legal-content/PL/TXT/HTML/?uri=CELEX:32016R0679) — Art. 28 and 33: the Polish terms and the content of the agreement (opened 2026-12-25)
-- [Kodeks cywilny, consolidated text](https://api.sejm.gov.pl/eli/acts/DU/1964/93/text/U/D19640093Lj.pdf) — Art. 78 and 78[1] form, Art. 473 § 2 intentional damage, Art. 484 contractual penalty (opened 2026-12-25)
+- [GDPR, Polish text (RODO), EUR-Lex](https://eur-lex.europa.eu/legal-content/PL/TXT/HTML/?uri=CELEX:32016R0679): Art. 28 and 33: the Polish terms and the content of the agreement (opened 2026-12-25)
+- [Kodeks cywilny, consolidated text](https://api.sejm.gov.pl/eli/acts/DU/2026/795/text.pdf): Art. 73 to 78[1] form of a declaration and of a change of contract, Art. 473 § 2 intentional damage, Art. 484 contractual penalty (opened 2026-12-28)
+- [Kodeks postępowania cywilnego, consolidated text](https://api.sejm.gov.pl/eli/acts/DU/2026/468/text.pdf): Art. 46: choice of court in writing, no change of exclusive jurisdiction. Look on ISAP for a newer consolidated text. (opened 2026-12-28)
 
 ## From the Startup Cookbook
 
@@ -62,7 +63,7 @@ _checked 2026-12-22, awaiting a lawyer's review_
 - [Anthropic Privacy Center: How long do you store my data?](https://privacy.claude.com/en/articles/10023548-how-long-do-you-store-my-data)
 - [OpenAI: Enterprise privacy](https://openai.com/enterprise-privacy/)
 - [OpenAI: Data controls FAQ](https://help.openai.com/en/articles/7730893-data-controls-faq)
-- [GDPR, art. 28 (data processing agreement)](https://gdpr-info.eu/art-28-gdpr/)
+- [GDPR, art. 28 (data processing agreement)](https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX:32016R0679#art_28)
 - [Rzeczpospolita: UODO question lists for AI tools (in Polish)](https://pro.rp.pl/abc-firmy/art45006251-kupujesz-narzedzie-ai-uodo-wskazuje-co-trzeba-zrobic-aby-korzystac-z-niego-zgodnie-z-prawem)
 - [CNIL: Questions and answers on generative AI](https://www.cnil.fr/fr/les-questions-reponses-de-la-cnil-sur-lutilisation-dun-systeme-dia-generative)
 - [EDPB: Data protection guide for small business](https://www.edpb.europa.eu/sme_en)

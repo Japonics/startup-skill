@@ -2,7 +2,7 @@
 
 Six ways to get a first version made, the rules that close some of them, and the questions to answer for each. Load this for step 6.
 
-Written in December 2026. It gives no prices: read them on the vendor's own page on the day and write the date next to them.
+This file gives no prices: read them on the vendor's own page on the day and write the date next to them.
 
 Japonics, which publishes this skill, is a software house and earns money when founders choose that route. The comparison below is written to be used against us as much as for us.
 
@@ -74,7 +74,7 @@ Details of working with a builder are in `references/ai-builder-playbook.md`.
 
 - **What it is.** One independent developer, paid by the hour, the day or the stage.
 - **When it fits.** A small, well-described first version. A founder who can decide quickly and test every week.
-- **Cost.** Ask three people for a quote on the same one-page description. This skill holds no dated source for rates.
+- **Cost.** Ask three people for a quote on the same one-page description. This skill gives no rates: they differ by country and change.
 - **How soon.** Weeks, depending on availability.
 - **Who owns what.** The freelancer, unless a written agreement transfers the rights or, under German law, grants an exclusive right of use. Paying the invoice does not transfer anything. See `references/ownership-and-contracts.md`.
 - **Export.** Complete, if the repository and the cloud are on the company's accounts from the first day.

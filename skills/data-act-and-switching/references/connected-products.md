@@ -13,11 +13,11 @@ Chapter II of Regulation (EU) 2023/2854. First check the exemption for micro and
 |---|---|
 | raw and pre-processed data on use, performance, environment, with the metadata needed to understand it | conclusions and scores you derived with real additional investment |
 | data you can get without disproportionate effort | content: films, music, pictures made to be looked at |
-| personal and non-personal | data from before 12 September 2025, says the FAQ (question 4) |
+| personal and non-personal | data from before the regulation started to apply (Art. 50), says the FAQ (question 4) |
 
 ## 3. Duties
 
-1. **Design** (Art. 3(1)): devices and their related services placed on the market after 12 September 2026 make data accessible to the user by default: easily, securely, free, in a structured, commonly used, machine-readable format, and directly where relevant and technically feasible. Direct access is a preference with room for judgement (FAQ 22). If you choose indirect access, write down why. It counts per device, not per model: units placed after that day are caught even if the model is old.
+1. **Design** (Art. 3(1)): devices and their related services placed on the market after the day in Art. 50, third paragraph, make data accessible to the user by default: easily, securely, free, in a structured, commonly used, machine-readable format, and directly where relevant and technically feasible. Direct access is a preference with room for judgement (FAQ 22). If you choose indirect access, write down why. It counts per device, not per model: units placed after that day are caught even if the model is old. If the day is ahead, put it into the development plan.
 2. **Tell before the sale** (Art. 3(2), (3)): `assets/connected-product-notice.md`. The seller gives it, so your retailers need it from you. The service provider has its own, longer list. Two notices, or one with two parts.
 3. **Give access on request** (Art. 4(1)): without undue delay, free, same quality as you have, where possible continuously and in real time. A simple electronic request is enough. Ask only what you need to know that this person is a user (Art. 4(5)).
 4. **Pass data to a third party** the user names (Art. 5): free for the user. The third party may have to pay you a reasonable compensation (Art. 9): for small companies and non-profit research no more than your direct costs. Companies designated as gatekeepers under the Digital Markets Act cannot be such a third party.
@@ -34,7 +34,7 @@ Personal data: the GDPR comes first. If the user is not the person the data is a
 | Security of the device | restrict by contract if access could undermine legal safety requirements with serious harm to people (4(2)) | notify the authority if you refuse |
 | A copycat | data may not be used to build a competing **device** (4(10), 6(2)(e)) | competing services are allowed, that is the point of the law |
 
-A general "all data is our trade secret" fails. Prepare the list of secret fields now.
+A general "all data is our trade secret" fails. Prepare the list of secret fields before the first request.
 
 ## 5. Contract with the user
 

@@ -119,6 +119,24 @@
         "url": "https://www.bafa.de/DE/Wirtschaft/Beratung_Finanzierung/Invest/invest_node.html",
         "note": "The acquisition grant for private investors, company conditions, convertible loans, exit grant, and the order of applications before the contract.",
         "opened": "2026-12-25"
+      },
+      {
+        "title": "Poland: personal income tax act, consolidated text",
+        "url": "https://api.sejm.gov.pl/eli/acts/DU/1991/350/text/U/D19910350Lj.pdf",
+        "note": "Art. 26hc: relief for investments in or together with an alternative investment company, its conditions.",
+        "opened": "2026-12-28"
+      },
+      {
+        "title": "HMRC Venture Capital Schemes Manual: VCM33025, advance subscription agreements under SEIS",
+        "url": "https://www.gov.uk/hmrc-internal-manuals/venture-capital-schemes-manual/vcm33025",
+        "note": "Conditions and the longstop date.",
+        "opened": "2026-12-28"
+      },
+      {
+        "title": "HMRC Venture Capital Schemes Manual: VCM12025, advance subscription agreements under EIS",
+        "url": "https://www.gov.uk/hmrc-internal-manuals/venture-capital-schemes-manual/vcm12025",
+        "note": "The same conditions for EIS.",
+        "opened": "2026-12-28"
       }
     ]
   },
@@ -196,10 +214,16 @@
     "topic": "Public offers in Poland",
     "sources": [
       {
-        "title": "Kodeks spółek handlowych, Dz.U. 2024 item 18",
-        "url": "https://api.sejm.gov.pl/eli/acts/DU/2024/18/text.pdf",
-        "note": "Art. 182[1], 257[1], 595[1], 595[2]: no offer or promotion of sp. z o.o. shares to an unspecified audience",
-        "opened": "2026-12-27"
+        "title": "Kodeks spółek handlowych, consolidated text",
+        "url": "https://api.sejm.gov.pl/eli/acts/DU/2000/1037/text/U/D20001037Lj.pdf",
+        "note": "Art. 182¹, 257¹, 595¹, 595²: no offer or promotion of sp. z o.o. shares to an unspecified audience",
+        "opened": "2026-12-28"
+      },
+      {
+        "title": "Poland: act on tax on civil law transactions (PCC), consolidated text",
+        "url": "https://api.sejm.gov.pl/eli/acts/DU/2000/959/text/U/D20000959Lj.pdf",
+        "note": "Art. 1a(2), 2(4), 9(10)(i), 10(1): when a loan before the round is taxed.",
+        "opened": "2026-12-28"
       }
     ]
   }

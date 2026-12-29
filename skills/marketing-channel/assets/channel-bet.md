@@ -45,8 +45,8 @@ How these were set: margin per customer per month € <n>; full cost of the quar
 
 ## Claims we will make in public
 
-| Claim or practice | Mark (fine / needs evidence / needs a label / do not publish) | Evidence or label on file |
-|---|---|---|
+| Claim or practice | Mark (fine / needs evidence / needs a label / do not publish) | Evidence or label on file | Rule: page and day read |
+|---|---|---|---|
 | | | |
 
 ## Verdict

@@ -63,10 +63,10 @@ Use in review mode and on your own draft. Every finding quotes the clause, names
 
 | # | Check | Severity |
 |---|---|---|
-| D1 | link or paragraph about the EU ODR platform (closed 20 July 2025) | Minor, and a sign the whole text is old |
-| D2 | repealed acts cited (German TMG instead of DDG; Polish telecoms act articles replaced in 2024) | Minor |
-| D3 | no mention of the withdrawal function in countries where it is in force | Blocker for consumer sales there |
-| D4 | UK consumer subscriptions: readiness for the rules from 1 January 2027 | Serious if selling subscriptions to UK consumers |
+| D1 | link or paragraph about the EU ODR platform (the platform no longer exists) | Minor, and a sign the whole text is old |
+| D2 | repealed acts cited (German TMG instead of DDG; Polish Prawo telekomunikacyjne instead of Prawo komunikacji elektronicznej) | Minor |
+| D3 | no mention of the withdrawal function in countries whose act requires it, read on the day | Blocker for consumer sales there |
+| D4 | UK consumer subscriptions: the regime of the DMCC Act 2024 Part 4 Chapter 2 that covers contracts made today | Serious if selling subscriptions to UK consumers |
 | D5 | placeholders, another company's name, or names and numbers from a worked example left in | Blocker |
 
 ## E. Evidence

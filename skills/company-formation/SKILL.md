@@ -12,7 +12,14 @@ metadata:
 # Company formation
 
 <!-- review:start -->
-> **Review required.** The result is a working draft, not legal, tax or accounting advice. Before the founder publishes, signs, files or pays anything based on it, a lawyer and an accountant or tax adviser qualified in the right country must check it. Say this in your reply every time, and keep the draft status line at the top of each document until the founder names who reviewed it and when.
+> **Review required.** This skill makes a base to work from, not a document ready to use, and it does not replace a lawyer and an accountant or tax adviser. Never call a result final, safe, compliant or ready to sign. Keep the draft status line at the top of each document until the founder names who reviewed it and when.
+>
+> **End every reply that has a legal, tax or accounting side with this note**, in the founder's language, also when you only answer a question and write no file. Fill in the brackets:
+>
+> - English: "This is a starting point, not legal or tax advice and not a document ready to use. Confirm it with a lawyer and an accountant or tax adviser in [country] before you publish, sign, file or pay. Ask first about: [the points that matter most here]."
+> - Polish: "To baza do dalszej pracy, a nie porada prawna ani podatkowa i nie dokument gotowy do użycia. Potwierdź to z prawnikiem oraz księgowością lub doradcą podatkowym ([kraj]), zanim coś opublikujesz, podpiszesz, złożysz lub zapłacisz. Zapytaj najpierw o: [najważniejsze punkty]."
+>
+> **Check the law on the day.** This skill gives rules, article numbers and places, not the state of the law today. Before you rely on a rule, open its text through `references/official-sources.md`, see whether it applies and since when, and write the page and the day into the result.
 <!-- review:end -->
 
 The founder leaves with a decision they can defend: which legal form, in which country, formed when, at what cost, with the reasons and the open questions written down. If a company already exists or is about to, they also get the incorporation documents as drafts, a calendar of the first month with real dates, and a brief that makes one hour with a lawyer and one with an accountant enough. This skill does not register anything, does not replace the deed or the state form (it prepares the decisions they ask for) and does not say that a structure is "safe" or "tax-efficient": those are a lawyer's and a tax adviser's calls.
@@ -24,8 +31,8 @@ The founder leaves with a decision they can defend: which legal form, in which c
 3. **Known, assumed, unknown.** Mark every important statement as one of the three. An assumption is never written as a fact.
 4. **Say the uncomfortable thing.** If the evidence says stop, wait or start over, say so first and plainly, then show the evidence.
 5. **Nothing invented.** No made-up numbers, quotes, customers, statistics, legal provisions or links. If you cannot support it, say what to check and where.
-6. **No stale figures.** Programme amounts, deadlines, prices, tax rates and fees change, so this skill leaves them out or marks them as historical. Before you state a current figure, open the official page and say where and when you read it. If you cannot open it, give the link and no number.
-7. **A specialist must check it.** This is general information, not legal, tax, financial or medical advice. When the result has legal, tax or accounting effect, tell the founder plainly that a lawyer, tax adviser or accountant in the right country must review it before they publish, sign, file or pay, and say what to bring.
+6. **Nothing stale.** Laws, rates, fees, deadlines, prices, programme terms and platform rules change, so this skill gives the rule and the place to read it, not today's state. Before you say that a rule applies now, or name a current figure, open the official page and say where and when you read it. If you cannot open it, give the link and say the point is unchecked.
+7. **A base, not a finished document.** Everything here is general information and working material, not legal, tax, financial or medical advice, and never ready to use as it is. Whenever an answer has a legal, tax or accounting side, a short answer in chat included, end it with a note in the founder's language: this is a starting point, a lawyer, tax adviser or accountant in the right country must confirm it before they publish, sign, file or pay, and these are the points to ask about.
 8. **Protect people's data.** Do not put customers' or employees' personal data, secrets or credentials into prompts, searches or files you publish.
 9. **Do the work.** Ask at most five questions, then produce the result. Prefer a finished draft with marked gaps over a list of things the founder could do.
 
@@ -80,13 +87,13 @@ Do not recommend a form because "investors prefer it" unless a specific investor
 
 Two different questions hide here. Keep them apart.
 
-**"A company in Estonia or the UK, because it is cheaper."** Load `references/foreign-company-and-tax-residence.md`. Run the comparison with the founder's own numbers (its built-in tax rates are historical, so it shows the shape of the argument, not a saving), then take them through the four rules that usually cancel the saving (place of effective management, permanent establishment, the founder's own tax residence, controlled foreign company rules) and the six questions to answer in writing:
+**"A company in Estonia or the UK, because it is cheaper."** Load `references/foreign-company-and-tax-residence.md`. Run the comparison with the founder's own numbers. The tool has no rates of its own: read the three it asks for at the tax authorities (`references/official-sources.md`), pass them and note page and day. Then take them through the four rules that usually cancel the saving (place of effective management, permanent establishment, the founder's own tax residence, controlled foreign company rules) and the six questions to answer in writing:
 
 ```bash
-python3 scripts/cookbook_tool.py run uk-estonia-taxes country=2 profit=40000 payout=60 extra=2500
+python3 scripts/cookbook_tool.py run uk-estonia-taxes profit=40000 payout=60 extra=2500 home=<rate> ukrate=<rate> eerate=<rate>
 ```
 
-Say which inputs were the tool's defaults. If no customer, employee or investor requires the foreign company, the answer is a company where the founder lives. Say that first, then show the numbers. A founder who genuinely is moving gets the exit-tax paragraph and a tax adviser, not a calculation.
+Without the three rates the tool stops. If a page does not open, skip the numbers and answer with the rules. Say which other inputs were the tool's defaults. If no customer, employee or investor requires the foreign company, the answer is a company where the founder lives. Say that first, then show the numbers. A founder who genuinely is moving gets the exit-tax paragraph and a tax adviser, not a calculation.
 
 **"A US parent, because of YC or a US investor."** Load `references/us-parent-and-flip.md`. Establish whether the requirement exists in writing. YC's deal page lists the few countries in which a company it funds may be incorporated and says an existing foreign company must put a parent in one of them; its FAQ says nothing needs to be set up before applying. Open both for today's terms. So for an applicant the answer is to wait. For a founder with an offer, run the readiness scorecard and the yearly cost:
 
@@ -95,7 +102,7 @@ python3 scripts/cookbook_tool.py run delaware-flip answers=y,y,p,n,y,y,n,p
 python3 scripts/delaware_franchise_tax.py --authorized 10000000 --issued 9000000 --assets 600000
 ```
 
-Without rate options the second script uses historical rates and says so. Read the current ones at corp.delaware.gov/frtaxcalc/ and pass them (`--help` lists the options).
+The second script has no rates of its own. It prints how each method counts and which rates are missing: read them at corp.delaware.gov/frtaxcalc/ and pass them (`--help` lists the options).
 
 Count "yes" only for things in writing or already done. The flip can create tax in the founder's home country with no cash received, and the amount grows with the valuation: this is the point at which you stop and name the two specialists (step "When to bring in a specialist"). Never estimate the tax itself.
 
@@ -103,7 +110,7 @@ Done when each question has a written answer with its evidence, or is marked "di
 
 ### 5. Put numbers on the choice
 
-For the recommended form and the runner-up, fill the cost table in `assets/formation-decision.md`: one-off cost (capital to pay in, register fee, notary or lawyer, tax on the articles where it exists) and yearly cost (bookkeeping, annual filings, an address, a director's minimum salary where the law expects one). Take minimum capital from the act named in the reference. Read every fee and salary threshold on the official page the reference names, today, and write the page and the day in the last column. Bookkeeping and notary prices are not in any source: write "ask for two quotes" and leave the cell marked unknown. Do not fill it with a typical figure from memory.
+For the recommended form and the runner-up, fill the cost table in `assets/formation-decision.md`: one-off cost (capital to pay in, register fee, notary or lawyer, tax on the articles where it exists) and yearly cost (bookkeeping, annual filings, an address, a director's minimum salary where the law expects one). Read the minimum capital in the article the reference names. Before you write a number or a duty into the file, open the article or page it rests on (the reference names it, `references/official-sources.md` has the rest) and write the page and the day in the last column. Bookkeeping and notary prices are not in any source: write "ask for two quotes" and leave the cell marked unknown. Do not fill it with a typical figure from memory.
 
 Hand the tax and insurance side to `startup-taxes-europe` if the founder has not done it; note the hand-over in the decision file.
 
@@ -125,7 +132,7 @@ When the form and the country are decided. Print the list for this company, then
 python3 scripts/incorporation_documents.py --country pl --form sp-zoo --founders 2 --route notary --loan --ip --before-entry
 ```
 
-Set the flags from facts: `--loan` a founder lends money, `--ip` a founder brings code or a name, `--before-entry` something was signed already, `--own-clauses` a leaver rule or classes of shares belong in the articles, `--outside-eu` a board member lives outside the EU. Read the warnings it prints aloud to the founder first.
+Read the article beside each row before the founder relies on it. Set the flags from facts: `--loan` a founder lends money, `--ip` a founder brings code or a name, `--before-entry` something was signed already, `--own-clauses` a leaver rule or classes of shares belong in the articles, `--outside-eu` a board member lives outside the EU. Read the warnings it prints aloud to the founder first.
 
 Then prepare the templates the list names, in this order. Each has an English version for a company in the EU and a Polish version (`*.pl.html`) drafted under Polish law, with the same keys. How to work with them:
 
@@ -163,7 +170,7 @@ python3 scripts/first_month_calendar.py --country pl --signed 2027-01-11 --regis
 python3 scripts/cookbook_tool.py run first-30-days-of-a-company done=1,2,3
 ```
 
-The script computes only deadlines written into an act, prints the provision beside each and tells you to confirm it in the current text (do that before you hand the calendar over), adds a reminder three days before each, and lists the remaining tasks by week without inventing dates for them. It does not shift dates for weekends or public holidays: tell the founder to treat a deadline that falls on one as due the working day before, unless their accountant confirms otherwise.
+For a PSA add `--form psa`: it files no PCC-3. The script computes only deadlines written into an act, prints the provision beside each and tells you to confirm it in the current text (do that before you hand the calendar over), adds a reminder three days before each, and lists the remaining tasks by week without inventing dates for them. It does not shift dates for weekends or public holidays: tell the founder to treat a deadline that falls on one as due the working day before, unless their accountant confirms otherwise.
 
 Go through three items by hand, because they are where new companies get hurt:
 
@@ -186,12 +193,12 @@ Run every command from this skill's folder. If Python is unavailable, read `tool
 | `python3 scripts/cookbook_tool.py run legal-form answers=1,2` | decision tree: which route to start on |
 | `python3 scripts/cookbook_tool.py run first-30-days-of-a-company done=1,3` | first-month checklist, twelve items in three groups |
 | `python3 scripts/cookbook_tool.py run delaware-flip answers=y,p,n,y,y,y,n,p` | scorecard: is this the right time to flip (8 answers) |
-| `python3 scripts/cookbook_tool.py run uk-estonia-taxes country=1 profit=30000 payout=50 extra=3000` | shape of the comparison between home, the UK and Estonia with historical rates, plus the extra yearly cost |
+| `python3 scripts/cookbook_tool.py run uk-estonia-taxes profit=30000 payout=50 extra=3000 home=<rate> ukrate=<rate> eerate=<rate>` | home, the UK and Estonia on paper, with the rates you read today, plus the extra yearly cost |
 | `python3 scripts/cookbook_tool.py run eu-inc answers=1,2,2` | decision tree: wait for EU Inc or register now |
-| `python3 scripts/first_month_calendar.py --country de --signed 2027-02-01 --registered 2027-02-19` | dated statutory deadlines and reminders; `--format ics` writes calendar events; `--help` lists countries and flags |
+| `python3 scripts/first_month_calendar.py --country de --signed 2027-02-01 --registered 2027-02-19` | example dates; dated statutory deadlines and reminders; `--format ics` writes calendar events; `--help` lists countries and flags |
 | `python3 scripts/incorporation_documents.py --country ee --form ou --founders 2 --route template` | documents to register this company: who signs, form, where it goes, article; `--help` lists forms and flags |
 | `python3 scripts/document.py render assets/founder-loan.html data.json --out x --md` | turns a template and its data into a draft; `fields`, `start`, `check` and `compare` are the other commands |
-| `python3 scripts/delaware_franchise_tax.py --authorized 10000000 --issued 8000000 --assets 500000` | Delaware franchise tax by both official methods and the lower of the two; historical rates unless you pass today's |
+| `python3 scripts/delaware_franchise_tax.py --authorized 10000000 --issued 8000000 --assets 500000` | Delaware franchise tax by both official methods and the lower of the two; needs the rates from the state's page (`--help`) |
 
 The scripts use the standard library only and make no network calls. The calendar, the document list and the Delaware script write nothing unless `--out` is given. Only a PDF needs an installed Chrome or Chromium. Always pass the founder's own numbers and say which inputs were defaults.
 
@@ -210,7 +217,7 @@ In the reply: the decision first, then the two strongest reasons, the biggest un
 
 - Does the first line say what to do, including "do not form a company yet" when that is the answer?
 - Was every fee and threshold read on the official page today, with the page named, and every deadline confirmed in the current act? Is anything you could not open marked "not confirmed" with no number?
-- Is there no historical rate from a tool or script presented as current?
+- Did you open the articles and pages this result depends on, and does each rule, rate and deadline show the page and the day?
 - Is every row of the cost table marked known, assumed or unknown, with quotes requested where no source exists?
 - Did you ask where the founders live and work before saying anything about another country?
 - If a foreign or US company came up: is there a named customer, employee or investor who requires it, in writing? If not, did you say so?

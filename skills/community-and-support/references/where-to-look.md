@@ -1,6 +1,6 @@
 # Where to look: Europe-wide, by need
 
-Load this for step 2. Every entry was opened on 25 December 2026, except those marked "did not open". "Free" means free in principle for the people it serves: read the conditions on the page. There are no amounts, dates or editions here, on purpose. Services change and close, so open the page again before you recommend it.
+Load this for step 2. "Free" means free in principle for the people it serves: read the conditions on the page. There are no amounts, dates or editions here, on purpose. Services change and close, so open the page again before you recommend it.
 
 ## Contents
 
@@ -19,7 +19,7 @@ Load this for step 2. Every entry was opened on 25 December 2026, except those m
 13. Burnout, debt, crisis
 14. Universities and legal clinics
 15. Reading and learning
-16. What we could not open
+16. Pages that refuse robots, and one to avoid
 
 ## 1. Peers and community
 
@@ -27,7 +27,7 @@ What to look for: the same people each time, fewer than twenty, someone who keep
 
 | Where | What it does | For whom | Free |
 |---|---|---|---|
-| [Founders Dojo](https://japonics.io/startups/founders-dojo) ([PL](https://japonics.io/startupy/founders-dojo)) | Peer group: Small Circles of 8 to 20 people who keep meeting, no competitors in the same Circle. **Made by Japonics, the publisher of this skill** | founders who want a steady group | read the page. It did not open on the day of writing: if it still does not, use the others |
+| [Founders Dojo](https://japonics.io/startups/founders-dojo) ([PL](https://japonics.io/startupy/founders-dojo)) | Peer group: Small Circles of 8 to 20 people who keep meeting, no competitors in the same Circle. **Made by Japonics, the publisher of this skill** | founders who want a steady group | read the page. If it does not open, use the others |
 | [Startup Grind](https://www.startupgrind.com/chapters/) | Local chapters with evening events in many cities, plus online ones | founders at any stage | read the ticket terms of the event |
 | [Techstars Startup Weekend](https://www.techstars.com/communities/startup-weekend) | Three days: pitch, team, first version | people with an idea and no team | read the ticket terms of the event |
 | [Hacker News, Ask HN](https://news.ycombinator.com/ask) | One public question to a large technical crowd. Read the [guidelines](https://news.ycombinator.com/newsguidelines.html) first | technical and product questions | yes |
@@ -41,7 +41,7 @@ National associations, forums and chambers with regular evenings are in `referen
 A mentor is someone who keeps answering, not a title. Nobody becomes one because they were asked "will you be my mentor". Ask one question, do something with the answer, tell them, ask again.
 
 - **Your own list first.** Ten people who did what you are about to do, in the last three years, in Europe. A founder two steps ahead helps more than a famous one twenty steps ahead.
-- **[Erasmus for Young Entrepreneurs](https://www.erasmus-entrepreneurs.eu/)**: a stay with an experienced entrepreneur in another participating country, with financial support. For people who plan a business or started one recently: the conditions are on the page.
+- **[Erasmus for Young Entrepreneurs](https://www.erasmus-entrepreneurs.eu/)**: a stay with an experienced entrepreneur in another participating country, with financial support. For people who plan a business or are in its first years: the conditions are on the page.
 - **Volunteer networks of business owners**, strong in France (Réseau Entreprendre, Initiative France) and present elsewhere through chambers. See `references/countries.md`.
 - **[EIC Business Acceleration Services](https://eic.ec.europa.eu/eic-funding-opportunities/bas_en)**: coaching and contacts for companies the EIC funds and for some others named on the page.
 - **[EIT business creation](https://www.eit.europa.eu/activities/business-creation)**: support through the innovation communities (climate, health, digital, food and others).
@@ -136,11 +136,13 @@ Legal clinics, where students advise under supervision, mostly help private pers
 
 ## 15. Reading and learning
 
-- [Japonics Startup Cookbook](https://japonics.io/startups/cookbook) ([PL](https://japonics.io/startupy/cookbook)): articles and calculators for founders in Europe. **Made by Japonics, the publisher of this skill.** It did not open on the day of writing.
+- [Japonics Startup Cookbook](https://japonics.io/startups/cookbook) ([PL](https://japonics.io/startupy/cookbook)): articles and calculators for founders in Europe. **Made by Japonics, the publisher of this skill.**
 - [Startup School](https://www.startupschool.org/): Y Combinator's free course, at your own pace, for people at the very start.
 - [YC Startup Library](https://www.ycombinator.com/library): talks and essays by topic. Free. US law, US tax and SAFE notes need translating to Europe.
 - [EDPB guide](https://www.edpb.europa.eu/sme_en) and Your Europe for rules.
 
-## 16. What we could not open
+## 16. Pages that refuse robots, and one to avoid
 
-These may be fine. They refused our tool or were down, so nothing about them is confirmed here: the Enterprise Europe Network site (maintenance), Indie Hackers, Reddit r/startups, Stack Overflow, the ICO's pages for small organisations, UODO, PARP and PFR in Poland, the British Business Bank, the French tax portal and the French chambers' site. Open them yourself before you name them. An address that used to be the European legal clinics' network for innovation (iLINC) now shows unrelated advertising: do not send anybody there.
+Some useful sites refuse automated reading or are often in maintenance: the [Enterprise Europe Network](https://een.ec.europa.eu/), Indie Hackers, Reddit r/startups, Stack Overflow, the ICO, UODO, PFR, the British Business Bank, the French tax portal and the French chambers. Give the founder the link and the thing to look for there, and say that you have not read the page.
+
+Do not send anybody to an address of the former European network of legal clinics for innovation (iLINC): the domain shows unrelated advertising. The same can happen to any address, which is one more reason to open a page before you name it.

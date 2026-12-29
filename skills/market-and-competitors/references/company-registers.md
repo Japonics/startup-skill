@@ -1,6 +1,6 @@
 # Company registers
 
-Load this in step 5. It lists the official register for each country, what we confirmed on its official pages in December 2026, what costs money, and how to read what you find. Fees and access rules change: reread the register's own page before telling a founder something is free.
+Load this in step 5. It lists the official register for each country, what it offers, what to check there, and how to read what you find. Fees and access rules change: read the register's own page before telling a founder something is free.
 
 ## What a register can tell you about a competitor
 
@@ -19,17 +19,17 @@ What a register cannot tell you: customers, churn, pricing, product direction, o
 
 ## Country table
 
-| Code | Register | Official site | Confirmed on the official page | Costs money, or not confirmed |
+| Code | Register | Official site | What it gives | Check on the site |
 |---|---|---|---|---|
-| uk | Companies House | `find-and-update.company-information.service.gov.uk`, described at `gov.uk/get-information-about-a-company` | free: company information such as registered address and date of incorporation, current and resigned officers, document images, charges, previous names, insolvency information | nothing needed for a competitor check. Certified copies are a separate paid service: see the site |
-| pl | National Court Register (KRS) | `wyszukiwarka-krs.ms.gov.pl`, described on `gov.pl` | free, without an account: search by KRS number, name or tax number, and download a current or full extract | filed financial statements are published through the Ministry of Justice's document viewer. We could not read that site on the day, so confirm access there. Sole traders are in a separate register (CEIDG), which we did not open |
-| de | Handelsregister and Unternehmensregister | `handelsregister.de`, `unternehmensregister.de` | the EU e-Justice page for Germany says anyone may consult both without showing an interest, that retrievals from the register portal no longer carry a fee, and that accounting documents are free in the Unternehmensregister | the register portal warns that high retrieval volumes overload it and asks users to refrain: look up companies one at a time. Whether a sign-in is needed for a given document is not stated on the pages we read |
-| fr | Sirene (INSEE) for identity. The national register of companies kept by INPI for legal filings | `annuaire-entreprises.data.gouv.fr`, `data.inpi.fr` | INSEE's page says Sirene identity data is free through the Annuaire des Entreprises, the Sirene API and files on data.gouv.fr, searchable by SIREN, SIRET, name or address | we could not read the INPI and Annuaire sites themselves on the day. That filed accounts and statutes are free there is widely reported and not confirmed by us: check on the site. French law is reported to let some small companies keep their accounts confidential, which we also did not confirm, so absence of accounts is not proof of anything |
-| nl | Business Register (KVK) | `kvk.nl` | the search and basic company check are free. Extracts, certified extracts, filed documents such as financial statements and beneficial-owner extracts are paid products | KVK publishes a tariff sheet for the year: read it before ordering. Who may order a beneficial-owner extract is for KVK's page to say |
-| ee | e-Business Register (RIK) | `ariregister.rik.ee` | the registrar has announced that register data is free for everyone, with the exception of documents in the public files of non-profit associations and foundations | the announcement lists what became free. Read it for the current exceptions |
-| other | the national register, and the EU's "Find a company" | `e-justice.europa.eu`, business registers section | the EU service searches the interconnected registers of EU countries, Iceland, Liechtenstein and Norway for limited liability companies, their branches and European Companies. Basic information is shown, and only documents the national register offers free can be requested through it | paid documents are bought on the national register's site, at prices that the portal shows as indicative. Sole traders and partnerships are mostly outside it |
+| uk | Companies House | [Companies House search](https://find-and-update.company-information.service.gov.uk/), described on [GOV.UK](https://www.gov.uk/get-information-about-a-company) | free: company information such as registered address and date of incorporation, current and resigned officers, document images, charges, previous names, insolvency information | certified copies are a separate paid service. Small and micro companies may file less than full accounts. Whether they may leave out the profit and loss account for the year in question: read [Preparing and filing Companies House accounts](https://www.gov.uk/government/publications/filing-your-companies-house-accounts/life-of-a-company-part-1-accounts) before you read anything into a missing one |
+| pl | National Court Register (KRS) | [KRS search](https://wyszukiwarka-krs.ms.gov.pl/), described on [gov.pl](https://www.gov.pl/web/sprawiedliwosc/krajowy-rejestr-sadowy) | free, without an account: search by KRS number, name or tax number, and download a current or full extract | filed financial statements are in the Ministry of Justice's viewer of financial documents, reached from the [court registers portal](https://ekrs.ms.gov.pl/) by KRS number: `https://ekrs.ms.gov.pl/rdf/pd/search_df`. Sole traders are not in KRS but in CEIDG, `https://aplikacja.ceidg.gov.pl/`, and file no accounts there. Both sites refuse robots, so the founder opens them in a browser |
+| de | Handelsregister and Unternehmensregister | [Handelsregister](https://www.handelsregister.de/), [Unternehmensregister](https://www.unternehmensregister.de/) | the EU e-Justice page for Germany says anyone may consult both without showing an interest, that retrievals from the register portal carry no fee, and that accounting documents are free in the Unternehmensregister | the register portal warns that high retrieval volumes overload it and asks users to refrain: look up companies one at a time. Some documents may ask for a sign-in |
+| fr | Sirene (INSEE) for identity. The national register of companies kept by INPI for legal filings | [Annuaire des Entreprises](https://annuaire-entreprises.data.gouv.fr/), [INPI](https://data.inpi.fr/) | INSEE's page says Sirene identity data is free through the Annuaire des Entreprises, the Sirene API and files on data.gouv.fr, searchable by SIREN, SIRET, name or address | statutes and filed accounts are looked up at INPI: both sites refuse robots, so the founder opens them in a browser. Micro-companies may keep their annual accounts out of public view, and small ones their profit and loss account, with a declaration of confidentiality (Code de commerce, art. L. 232-25; [Service Public](https://entreprendre.service-public.gouv.fr/vosdroits/F31214)). So missing accounts prove nothing |
+| nl | Business Register (KVK) | [KVK](https://www.kvk.nl/en/) | the search and basic company check are free. Extracts, certified extracts, filed documents such as financial statements and beneficial-owner extracts are paid products | KVK publishes a tariff sheet: read it before ordering, and read there who may order a beneficial-owner extract |
+| ee | e-Business Register (RIK) | [e-Business Register](https://ariregister.rik.ee/eng) | register data is free for everyone, with exceptions such as documents in the public files of non-profit associations and foundations | the exceptions |
+| other | the national register, and the EU's "Find a company" | [European e-Justice Portal](https://e-justice.europa.eu/home_en), business registers section | the EU service searches the interconnected registers of EU countries, Iceland, Liechtenstein and Norway for limited liability companies, their branches and European Companies. Basic information is shown, and only documents the national register offers free can be requested through it | paid documents are bought on the national register's site, at prices that the portal shows as indicative. Sole traders and partnerships are mostly outside it |
 
-Reading the table: "confirmed" means we read it on the register's or government's own page when this was written. "Not confirmed" means we could not open the page, and the founder or agent has to read it there. Nothing in the third column is taken from commercial data resellers.
+When you say that something is free or public, name the page and the day you read it. Do not use commercial data resellers for this.
 
 ## How to look a company up
 
@@ -38,7 +38,7 @@ Reading the table: "confirmed" means we read it on the register's or government'
 3. **Record** legal name, number, form, registration date, status, registered office, and the link and date.
 4. **Open the latest two sets of accounts** if they are public. Note the financial year, whether they are full or abbreviated, turnover if shown, average staff, profit or loss, equity, and cash. Two years show direction.
 5. **Check for a parent or sister companies.** A small local company may be the outpost of a large group.
-6. **Write down what was not found** and what was searched. "No accounts filed since 2023" is a finding.
+6. **Write down what was not found** and what was searched. "No accounts filed for the last three years" is a finding.
 
 Do this for direct competitors and for any company the founder will depend on: a supplier, a distribution partner, an agency about to be paid in advance.
 
@@ -60,12 +60,12 @@ When a decision depends on a competitor's finances, an accountant should read th
 - **Use the official site.** Commercial aggregators copy registers with delay and errors, and some charge for what the register gives away.
 - **No bulk retrieval through the search pages.** Where a register offers open data or an API for bulk use, use that and follow its terms.
 - **Directors are people.** Their names, and in some registers their dates of birth or addresses, are personal data. The register's publication has a legal basis. The founder's reuse needs its own purpose (GDPR Art. 5(1)(b) and (c)). For a competitor table, the company's facts are enough in almost every case. Do not build files on individuals, and keep names out of anything published or shared.
-- **Beneficial-owner registers** are, to our knowledge, no longer open to the general public in several countries following a 2022 ruling of the EU Court of Justice (we did not open the ruling for this skill). Do not expect open access, and do not look for workarounds.
+- **Beneficial-owner registers** are not a source for a competitor table. The Court of Justice struck down the rule that opened them to every member of the public (C-37/20 and C-601/20), and [Directive (EU) 2024/1640](https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX:32024L1640), Art. 12, gives access to people who can show a legitimate interest in fighting money laundering. Curiosity about a competitor is not one. Countries differ in what they show: read the register's own page, and do not look for workarounds.
 - **Accuracy.** A register shows what was filed. It can be wrong or out of date. Write "according to the register on (date)".
 
 ## Other public sources about a company
 
-Named as places to look. We did not open them for this skill.
+Places to look, each with its own conditions of use.
 
 - **Trade mark and design registers** (the EU Intellectual Property Office, national offices): who owns the brand, since when.
 - **Insolvency registers**, searchable through the EU e-Justice portal and national sites.

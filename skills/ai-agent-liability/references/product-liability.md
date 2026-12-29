@@ -1,8 +1,8 @@
 # Product liability for software and AI
 
-Read this when the agent could injure someone, damage property or destroy private data, or when a founder has heard that "AI is now a product". Checked 2026-12-25.
+Read this when the agent could injure someone, damage property or destroy private data, or when a founder has heard that "AI is now a product".
 
-Source: Directive (EU) 2024/2853. It applies to products placed on the market or put into service **after 8 December 2026** (Art. 2(1), as corrected on 7 May 2026; the first text said 9 December). Older products stay under the old rules. Security updates and end of support: `cyber-resilience-act`.
+Source: [Directive (EU) 2024/2853](https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX:32024L2853). Art. 2(1) says from which placing on the market or putting into service it counts. Read it with the corrigendum that EUR-Lex shows on the page of the act, because the first text gave another day. Products placed on the market before that stay under the law that carried out Directive 85/374/EEC (Art. 21). Security updates and end of support: `cyber-resilience-act`.
 
 ## 1. What it covers and what it does not
 
@@ -52,21 +52,25 @@ A company without logs, versions and test records loses the chance to rebut. See
 - Claims expire three years after the person knew or should have known (Art. 16). The right ends ten years after the product was placed on the market, 25 for latent injury (Art. 17).
 - Several liable companies are liable together (Art. 12(1)). Between themselves they settle who bears the cost under national law and their contract (Art. 14). A micro or small enterprise that supplies a software component can agree with the manufacturer who builds it in that the latter has no recourse against it (Art. 12(2)). If you sell a component to a larger company, ask for that clause.
 
-## 6. State of national law on 2026-12-25
+## 6. Find the national act
 
-Member States had to transpose by 9 December 2026 (Art. 22).
+The directive binds a company through a national act (Art. 22 sets the deadline for the states). States do not finish at the same time. For each country where the product is sold:
 
-| Country | State | How it was checked |
+1. Open the [national transposition measures](https://eur-lex.europa.eu/legal-content/EN/NIM/?uri=CELEX:32024L2853) on EUR-Lex and the place in the table.
+2. Read in the act itself from which placing on the market it applies, and what covers older products.
+3. **Act found and applying:** cite its sections, not the directive's articles. **Act found, not applying yet:** put its start date into the plan and describe both regimes. **No act:** say so with the day you looked, and give the general national rules in the table.
+
+| Country | Where to look | What to look for |
 |---|---|---|
-| **de** | In force since 9 December 2026: new Produkthaftungsgesetz. Software § 2 no. 3; no exclusion § 18; evidence § 19; presumptions § 20; the old act for products placed on the market until 8 December 2026 § 23 | text opened |
-| **nl** | In force since 9 December 2026: act of 11 November 2026, Stb. 2026, 422, commencement Stb. 2026, 423. BW 6:185 and following; no exclusion 6:192 | both bulletins opened |
-| **pl** | Not transposed. A draft was published in September 2026 | law firm's overview of 9 December 2026 |
-| **fr** | Not transposed. No bill published | same overview |
-| **ee** | Not transposed. No bill in parliament. The existing act already treats computer software as a movable for product liability (VÕS § 1063(1), read in an older English translation) | same overview, and the act |
-| **uk** | Not bound. Consumer Protection Act 1987, s. 1: goods or electricity. Whether software alone is a product is disputed. The Law Commission consults until 14 January 2027 on bringing software and AI in | Commission's project page and the act opened |
-| **other** | Check the national register of acts and the national measures page of the directive on EUR-Lex | |
+| **de** | [Produkthaftungsgesetz](https://www.gesetze-im-internet.de/prodhaftg_2026/), an act of its own for this directive | software § 2 no. 3; no exclusion § 18; evidence § 19; presumptions § 20; which products stay under the older act § 23 |
+| **nl** | [BW Book 6](https://wetten.overheid.nl/jci1.3:c:BWBR0005289&boek=6&artikel=185), Arts 6:185 to 6:193 | software in the definition of product; no exclusion 6:192; the transition rule in the Staatsblad |
+| **pl** | Civil Code in [ISAP](https://isap.sejm.gov.pl/), Arts 449(1) to 449(11) on a dangerous product. Bills: [RCL](https://legislacja.rcl.gov.pl/) and the [Sejm](https://www.sejm.gov.pl/sejm10.nsf/proces.xsp) | does "product" name software; is there a separate act on liability for defective products |
+| **fr** | [Code civil](https://www.legifrance.gouv.fr/codes/id/LEGITEXT000006070721), Arts 1245 to 1245-17. Bills: [Sénat](https://www.senat.fr/) | does Art. 1245-2 (definition of product) name software; a bill adapting French law to EU law |
+| **ee** | VÕS § 1061 and following in [Riigi Teataja](https://www.riigiteataja.ee/en/), in the Estonian text. Bills: [Riigikogu](https://www.riigikogu.ee/tegevus/eelnoud/) | § 1063 names computer software among products; whether evidence and presumptions follow the directive |
+| **uk** | [Consumer Protection Act 1987, s. 1](https://www.legislation.gov.uk/ukpga/1987/43/section/1) | not bound by the directive. A product is goods or electricity, and whether software alone is one is disputed. Read the [Law Commission's project page](https://lawcom.gov.uk/project/product-liability/) for the state of reform |
+| **other** | the EUR-Lex list and the national register of acts | the same points |
 
-Where a state is late, a claim against a company usually still runs under the old national law, which courts read in the light of the directive as far as they can. How far that goes for software is a question for the lawyer. **Do not tell a founder in Poland, France or Estonia that nothing changed.** Sales into Germany and the Netherlands already fall under the new rules, and the national act will come.
+Where a state is late, a claim against a company usually still runs under the older national law, which courts read in the light of the directive as far as they can. How far that goes for software is a question for the lawyer. **Do not tell a founder in a late country that nothing changed.** Sales into a country with an act in force fall under that act, and the other acts have to follow.
 
 Northern Ireland has its own position under the Windsor Framework. Ask a lawyer there.
 

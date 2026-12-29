@@ -7,50 +7,46 @@ How to read this page: a source under "Opened for this skill" was opened by the 
 ## Opened for this skill
 
 ### Cyber Resilience Act: the law
-- [Regulation (EU) 2024/2847, Cyber Resilience Act](http://publications.europa.eu/resource/celex/32024R2847) — Read in full: Arts 1 to 33, 52 to 71 and Annexes I to VIII. For reading use https://eur-lex.europa.eu/eli/reg/2024/2847/oj and look for the consolidated version. (opened 2026-12-25)
-- [Commission Implementing Regulation (EU) 2025/2392: technical descriptions of important and critical products](http://publications.europa.eu/resource/celex/32025R2392) — Compare the core function with these descriptions before deciding the class. (opened 2026-12-25)
-- [Commission Delegated Regulation (EU) 2025/1535: exclusion of products under Regulation (EU) 168/2013](http://publications.europa.eu/resource/celex/32025R1535) — Two- and three-wheelers and quadricycles, except L1e designed to pedal. (opened 2026-12-25)
-- [Commission Delegated Regulation (EU) 2026/881: delaying the spread of notifications](http://publications.europa.eu/resource/celex/32026R0881) — When a CSIRT may hold back a notification from other CSIRTs. (opened 2026-12-25)
-- [Regulation (EU) 2025/327, European Health Data Space](http://publications.europa.eu/resource/celex/32025R0327) — Changes Arts 13, 31 and 32 of the CRA for electronic health record systems. (opened 2026-12-25)
-- [Commission notice C/2026/6013: guidance on the Cyber Resilience Act, 17 November 2026](http://publications.europa.eu/resource/oj/C_202606013) — Not binding. Software scope, open source, remote data processing, substantial modification, support period, reporting. (opened 2026-12-25)
-- [Council note ST 16354/26 on the state of the Digital Omnibus, 11 December 2026](https://data.consilium.europa.eu/doc/document/ST-16354-2026-INIT/en/pdf) — The change to incident reporting is a proposal, not law. (opened 2026-12-25)
+- [Regulation (EU) 2024/2847, Cyber Resilience Act](https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX:32024R2847): Choose the current consolidated version. Art. 71(2): start dates; Art. 69: old products; Arts 13, 14, 24, 32, 64; Annexes I to VIII. (opened 2026-12-28)
+- [Commission Implementing Regulation (EU) 2025/2392: technical descriptions of important and critical products](https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX:32025R2392): Compare the core function with these descriptions before deciding the class. (opened 2026-12-25)
+- [Commission Delegated Regulation (EU) 2025/1535: exclusion of products under Regulation (EU) 168/2013](https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX:32025R1535): Two- and three-wheelers and quadricycles, except L1e designed to pedal. (opened 2026-12-25)
+- [Commission Delegated Regulation (EU) 2026/881: delaying the spread of notifications](https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX:32026R0881): When a CSIRT may hold back a notification from other CSIRTs. (opened 2026-12-25)
+- [Regulation (EU) 2025/327, European Health Data Space](https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX:32025R0327): Changes Arts 13, 31 and 32 of the CRA for electronic health record systems. (opened 2026-12-25)
+- [Commission notice C/2026/6013: guidance on the Cyber Resilience Act](https://eur-lex.europa.eu/eli/C/2026/6013/oj): Not binding. Software scope, open source, remote data processing, substantial modification, support period, reporting. (opened 2026-12-25)
 
 ### Official help and state of implementation
-- [European Commission: Cyber Resilience Act](https://digital-strategy.ec.europa.eu/en/policies/cyber-resilience-act) — Entry page. (opened 2026-12-25)
-- [European Commission: Cyber Resilience Act implementation, factpage](https://digital-strategy.ec.europa.eu/en/factpages/cyber-resilience-act-implementation) — Timeline of acts and standards, updated 14 December 2026. (opened 2026-12-25)
-- [European Commission: CRA reporting obligations](https://digital-strategy.ec.europa.eu/en/policies/cra-reporting) — Who reports, when, stewards. (opened 2026-12-25)
-- [European Commission: CRA conformity assessment](https://digital-strategy.ec.europa.eu/en/policies/cra-conformity-assessment) — Default products, notified bodies, NANDO. (opened 2026-12-25)
-- [European Commission: CRA and micro, small and medium-sized enterprises](https://digital-strategy.ec.europa.eu/en/policies/cra-msmes) — Support measures, EU-funded projects, ENISA's playbook for small companies. (opened 2026-12-25)
-- [European Commission: CRA and member states](https://digital-strategy.ec.europa.eu/en/policies/cra-member-states) — Links to the official lists of notifying and market surveillance authorities. (opened 2026-12-25)
-- [European Commission: CRA standardisation](https://digital-strategy.ec.europa.eu/en/policies/cra-standardisation) — Request M/606 and its amendment of 10 November 2026. (opened 2026-12-25)
-- [ENISA: single reporting platform](https://www.enisa.europa.eu/topics/product-security/vulnerability-services/eu-incident-response-and-cyber-crisis-management/single-reporting-platform-srp) — State of the platform, user manual. (opened 2026-12-25)
-- [ENISA: single reporting platform, questions and answers](https://www.enisa.europa.eu/topics/product-security/vulnerability-services/eu-incident-response-and-cyber-crisis-management/single-reporting-platform-srp/frequently-asked-questions) — Accounts, representatives, language, counters, what to do if it is down. (opened 2026-12-25)
-- [ENISA: CSIRTs designated as coordinators](https://www.enisa.europa.eu/topics/product-security/vulnerability-services/eu-incident-response-and-cyber-crisis-management/single-reporting-platform-srp/list-of-csirts-designated-as-coordinators) — Contacts for each member state. (opened 2026-12-25)
-- [ENISA: CRA single reporting platform, sign-in](https://portal.cra-srp.enisa.europa.eu/) — The platform itself. (opened 2026-12-25)
+- [European Commission: Cyber Resilience Act](https://digital-strategy.ec.europa.eu/en/policies/cyber-resilience-act): Entry page. (opened 2026-12-25)
+- [European Commission: Cyber Resilience Act implementation, factpage](https://digital-strategy.ec.europa.eu/en/factpages/cyber-resilience-act-implementation): The Commission's list of implementing acts and standards. (opened 2026-12-25)
+- [European Commission: CRA reporting obligations](https://digital-strategy.ec.europa.eu/en/policies/cra-reporting): Who reports, when, stewards. (opened 2026-12-28)
+- [European Commission: CRA conformity assessment](https://digital-strategy.ec.europa.eu/en/policies/cra-conformity-assessment): Default products, notified bodies, NANDO. (opened 2026-12-25)
+- [European Commission: CRA and micro, small and medium-sized enterprises](https://digital-strategy.ec.europa.eu/en/policies/cra-msmes): Support measures, EU-funded projects, ENISA's playbook for small companies. (opened 2026-12-25)
+- [European Commission: CRA and member states](https://digital-strategy.ec.europa.eu/en/policies/cra-member-states): Links to the official lists of notifying and market surveillance authorities. (opened 2026-12-28)
+- [European Commission: CRA standardisation](https://digital-strategy.ec.europa.eu/en/policies/cra-standardisation): The standardisation request and its state. (opened 2026-12-28)
+- [ENISA: single reporting platform](https://www.enisa.europa.eu/topics/product-security/vulnerability-services/eu-incident-response-and-cyber-crisis-management/single-reporting-platform-srp): State of the platform, user manual. (opened 2026-12-25)
+- [ENISA: single reporting platform, questions and answers](https://www.enisa.europa.eu/topics/product-security/vulnerability-services/eu-incident-response-and-cyber-crisis-management/single-reporting-platform-srp/frequently-asked-questions): Personal accounts in advance, company registration only when notifying, how the counter works, what to do if the platform is down. (opened 2026-12-28)
+- [ENISA: CSIRTs designated as coordinators](https://www.enisa.europa.eu/topics/product-security/vulnerability-services/eu-incident-response-and-cyber-crisis-management/single-reporting-platform-srp/list-of-csirts-designated-as-coordinators): Contacts for each member state. (opened 2026-12-25)
+- [ENISA: CRA single reporting platform, sign-in](https://portal.cra-srp.enisa.europa.eu/): The platform itself. (opened 2026-12-25)
 
-### National set-up and standards, secondary sources
-- [Hogan Lovells: Germany adopts CRA implementation act, national regimes take shape](https://hlc.com/en/publications/eu-cyber-resilience-act-germany-adopts-cra-implementation-act-as-national-enforcement-regimes) — BSI, RDI in the Dutch bill, ANSSI by decree 2026-944. A law firm's summary: check the national act. (opened 2026-12-25)
-- [Independent guide: standardisation deadlines, November 2026](https://www.cyberresilienceact.eu/news/commission-extends-cra-standardisation-deadlines-10-november-2026.html) — Not an official source. Says no harmonised standard was cited in the Official Journal. (opened 2026-12-25)
+### National set-up
+- [Germany: act carrying out Regulation (EU) 2024/2847, BGBl. 2026 I Nr. 355](https://www.recht.bund.de/bgbl/1/2026/355/VO.html): BSI as market surveillance and notifying authority (BSI-Gesetz sections 65 and 66) and as CSIRT. (opened 2026-12-28)
 
 ### Product liability
-- [Directive (EU) 2024/2853 on liability for defective products](http://publications.europa.eu/resource/celex/32024L2853) — Read in full. For reading: https://eur-lex.europa.eu/eli/dir/2024/2853/oj (opened 2026-12-25)
-- [Germany: act modernising product liability law, BGBl. 2026 I Nr. 321](https://www.recht.bund.de/bgbl/1/2026/321/VO.html) — In force 9 December 2026, transition rule in the last section of the new act. (opened 2026-12-25)
-- [Netherlands: implementing act, Staatsblad 2026, 422](https://zoek.officielebekendmakingen.nl/stb-2026-422.html) — Changes the Civil Code. (opened 2026-12-25)
-- [Netherlands: entry into force, Staatsblad 2026, 423](https://zoek.officielebekendmakingen.nl/stb-2026-423.html) — 9 December 2026. (opened 2026-12-25)
-- [France: National Assembly, question 11448 on late transposition](https://questions.assemblee-nationale.fr/dyn/17/questions/QANR5L17QE11448.pdf) — The ministry's answer on the state of work. (opened 2026-12-25)
-- [Poland: list of prints of the Sejm, 10th term](https://api.sejm.gov.pl/sejm/term10/prints) — Searched for a transposing bill: none found. (opened 2026-12-25)
+- [Directive (EU) 2024/2853 on liability for defective products](https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX:32024L2853): Read in full. For reading: https://eur-lex.europa.eu/eli/dir/2024/2853/oj (opened 2026-12-25)
+- [Germany: Produkthaftungsgesetz](https://www.gesetze-im-internet.de/prodhaftg_2026/): Software in section 2 no. 3, older products in section 23. (opened 2026-12-28)
+- [Netherlands: implementing act, Staatsblad 2026, 422](https://zoek.officielebekendmakingen.nl/stb-2026-422.html): Changes to Book 6 of the Civil Code. (opened 2026-12-25)
+- [Netherlands: entry into force, Staatsblad 2026, 423](https://zoek.officielebekendmakingen.nl/stb-2026-423.html): The royal decree on commencement. (opened 2026-12-25)
 
 ### United Kingdom
-- [GOV.UK: product security regime for consumer connectable products](https://www.gov.uk/government/publications/the-uk-product-security-and-telecommunications-infrastructure-product-security-regime) — Overview, duties, enforcement. (opened 2026-12-25)
-- [SI 2023/1007, Schedule 1: security requirements](https://www.legislation.gov.uk/uksi/2023/1007/schedule/1/made) — Passwords, reports, support period. (opened 2026-12-25)
-- [SI 2023/1007, Schedule 2: deemed compliance](https://www.legislation.gov.uk/uksi/2023/1007/schedule/2/made) — Provisions of ETSI EN 303 645 and ISO/IEC 29147. (opened 2026-12-25)
-- [SI 2023/1007, Schedule 3: excepted products, current version](https://www.legislation.gov.uk/uksi/2023/1007/schedule/3) — Includes the later exception for vehicles. (opened 2026-12-25)
-- [SI 2023/1007, Schedule 4: statement of compliance](https://www.legislation.gov.uk/uksi/2023/1007/schedule/4/made) — Minimum content. (opened 2026-12-25)
+- [GOV.UK: product security regime for consumer connectable products](https://www.gov.uk/government/publications/the-uk-product-security-and-telecommunications-infrastructure-product-security-regime): Overview, duties, enforcement. (opened 2026-12-25)
+- [SI 2023/1007, Schedule 1: security requirements](https://www.legislation.gov.uk/uksi/2023/1007/schedule/1/made): Passwords, reports, support period. (opened 2026-12-25)
+- [SI 2023/1007, Schedule 2: deemed compliance](https://www.legislation.gov.uk/uksi/2023/1007/schedule/2/made): Provisions of ETSI EN 303 645 and ISO/IEC 29147. (opened 2026-12-25)
+- [SI 2023/1007, Schedule 3: excepted products](https://www.legislation.gov.uk/uksi/2023/1007/schedule/3): Includes the later exception for vehicles. (opened 2026-12-25)
+- [SI 2023/1007, Schedule 4: statement of compliance](https://www.legislation.gov.uk/uksi/2023/1007/schedule/4/made): Minimum content. (opened 2026-12-25)
 
 ### Formats used by the scripts
-- [RFC 9116: security.txt](https://www.rfc-editor.org/rfc/rfc9116.txt) — Required fields, place, expiry. (opened 2026-12-25)
-- [CycloneDX 1.6, JSON reference](https://cyclonedx.org/docs/1.6/json/) — Format of the SBOM. (opened 2026-12-25)
-- [Package URL specification](https://github.com/package-url/purl-spec) — How components are named. (opened 2026-12-25)
+- [RFC 9116: security.txt](https://www.rfc-editor.org/rfc/rfc9116.txt): Required fields, place, expiry. (opened 2026-12-25)
+- [CycloneDX 1.6, JSON reference](https://cyclonedx.org/docs/1.6/json/): Format of the SBOM. (opened 2026-12-25)
+- [Package URL specification](https://github.com/package-url/purl-spec): How components are named. (opened 2026-12-25)
 
 ## From the Startup Cookbook
 
@@ -59,7 +55,7 @@ _checked 2026-12-22, awaiting a lawyer's review_
 
 - [CISA: Implementing Phishing-Resistant MFA](https://www.cisa.gov/sites/default/files/publications/fact-sheet-implementing-phishing-resistant-mfa-508c.pdf)
 - [GitHub: Removing sensitive data from a repository](https://docs.github.com/en/authentication/keeping-your-account-and-data-secure/removing-sensitive-data-from-a-repository)
-- [GDPR, art. 33 (reporting a breach)](https://gdpr-info.eu/art-33-gdpr/)
+- [GDPR, art. 33 (reporting a breach)](https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX:32016R0679#art_33)
 - [moje.cert.pl](https://moje.cert.pl/)
 - [NCSC (UK): Updating your approach to passwords](https://www.ncsc.gov.uk/collection/passwords/updating-your-approach)
 - [NCSC (UK): Three random words](https://www.ncsc.gov.uk/blog-post/three-random-words-or-thinkrandom-0)

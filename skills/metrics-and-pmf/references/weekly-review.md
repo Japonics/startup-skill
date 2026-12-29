@@ -37,12 +37,12 @@ Y Combinator speaks in weekly percentages because its companies are small, measu
 | Weekly rate | About, per month | About, per year |
 |---|---|---|
 | 1% | 4% | 1.7 times |
-| 2% | 8% | 2.8 times |
-| 5% | 22% | 12.6 times |
-| 7% | 31% | 33.7 times |
-| 10% | 46% | 142 times |
+| 2% | 9% | 2.8 times |
+| 5% | 24% | 12.6 times |
+| 7% | 34% | 33.7 times |
+| 10% | 51% | 142 times |
 
-Yearly multiples are Paul Graham's. Monthly figures are compounding over 4.3 weeks.
+Yearly multiples are Paul Graham's. Monthly figures are compounding over 4.33 weeks (52 weeks divided by 12).
 
 How to state a goal honestly:
 

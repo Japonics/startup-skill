@@ -1,6 +1,6 @@
 # What to measure
 
-Load this in workflow step 2 and step 7. Knowledge checked 2026-12-24.
+Load this in workflow step 2 and step 7.
 
 ## The rule
 
@@ -34,7 +34,7 @@ What changes in Europe:
 - A shared screen with dashboards assumes a team in one office. A solo founder needs fifteen minutes on Monday and a spreadsheet row.
 - The lecture quotes weekly growth rates of early YC companies. They come from a selected group in a large single-language market. Do not use them as a target for a product sold in one European country: compare with your own previous weeks.
 
-Source: Y Combinator blog, Startup School week 2 recap (opened 2026-12-24).
+Source: Y Combinator blog, Startup School week 2 recap.
 
 ## Event table rules
 

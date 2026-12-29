@@ -1,6 +1,6 @@
 # SPF, DKIM and DMARC: from nothing to enforcement
 
-Written in December 2026 against RFC 7208 (SPF), RFC 9989 (DMARC, May 2026) and Google's Workspace setup pages.
+Based on [RFC 7208](https://www.rfc-editor.org/rfc/rfc7208.html) (SPF), [RFC 9989](https://www.rfc-editor.org/rfc/rfc9989.html) (DMARC) and Google's Workspace setup pages. The top of each RFC page says whether a newer one replaces it.
 
 ## Contents
 
@@ -13,7 +13,7 @@ Written in December 2026 against RFC 7208 (SPF), RFC 9989 (DMARC, May 2026) and 
 7. From watching to enforcement
 8. Reading the reports
 9. Subdomains and domains that send nothing
-10. What changed in the DMARC specification of May 2026
+10. What changed in the DMARC specification
 11. After enforcement: MTA-STS, TLS reports, BIMI
 12. Failures and their usual cause
 
@@ -173,11 +173,11 @@ _dmarc       TXT   v=DMARC1; p=reject
 
 Here `-all` and immediate `p=reject` are right, because nothing legitimate is sent.
 
-## 10. What changed in the DMARC specification of May 2026
+## 10. What changed in the DMARC specification
 
-The IETF published RFC 9989 (the protocol), RFC 9990 (aggregate reports) and RFC 9991 (failure reports) on 20 May 2026. They replace RFC 7489. Existing records still begin `v=DMARC1` and the new tags were added without changing what old records mean. What a founder needs from it:
+The IETF published RFC 9989 (the protocol), RFC 9990 (aggregate reports) and RFC 9991 (failure reports). They replace RFC 7489, which many guides still quote. Existing records still begin `v=DMARC1` and the new tags were added without changing what old records mean. What a founder needs from it:
 
-- **`pct` is gone**, along with `rf` and `ri`. The reason given: receivers applied percentages unevenly, except at 0 and 100. Older guides, and at the time of writing Google's own setup page, still recommend `pct`. A record that carries `pct=100` does no harm; a plan that depends on `pct=25` does not work as intended.
+- **`pct` is gone**, along with `rf` and `ri`. The reason given: receivers applied percentages unevenly, except at 0 and 100. Older guides, and perhaps a provider's own setup page, still recommend `pct`. A record that carries `pct=100` does no harm; a plan that depends on `pct=25` does not work as intended.
 - **`t=y`** marks a policy as being tested (the successor of `pct=0`).
 - **`np`** sets a policy for subdomains that do not exist.
 - **Finding the organisational domain** now works by walking up the DNS tree instead of consulting the Public Suffix List. Nothing to do for an ordinary domain.

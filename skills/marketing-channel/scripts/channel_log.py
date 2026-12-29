@@ -14,23 +14,45 @@ Example:
 """
 import argparse
 import csv
+import re
 import sys
 from datetime import date, timedelta
 
 REQUIRED = ["week", "date", "hours", "money", "attempts", "enquiries", "customers"]
 
 
+def parse_number(raw):
+    """1500, 1500.50, 1500,50, 1.500,50 and 1,500.50 are clear. 1,500 and 1.500 are not, so they are refused."""
+    clean = re.sub(r"[\s\u00a0\u202f_']", "", raw or "")
+    if re.fullmatch(r"[-+]?[1-9]\d{0,2}[.,]\d{3}", clean):
+        raise ValueError(f"'{raw}' can mean two numbers: write {re.sub('[.,]', '', clean)} or {float(clean.replace(',', '.'))}")
+    if re.fullmatch(r"\d*\.?\d+|\d+\.", clean):
+        return float(clean)
+    if re.fullmatch(r"\d+,(\d{1,2}|\d{4,})|0,\d+", clean):
+        return float(clean.replace(",", "."))
+    if re.fullmatch(r"\d{1,3}(\.\d{3})+,\d+", clean):
+        return float(clean.replace(".", "").replace(",", "."))
+    if re.fullmatch(r"\d{1,3}(,\d{3})+\.\d+|\d{1,3}(,\d{3}){2,}", clean):
+        return float(clean.replace(",", ""))
+    if re.fullmatch(r"\d{1,3}(\.\d{3}){2,}", clean):
+        return float(clean.replace(".", ""))
+    raise ValueError(f"'{raw}' is not a number of zero or more")
+
+
+def amount(raw):
+    try:
+        return parse_number(raw)
+    except ValueError as error:
+        raise argparse.ArgumentTypeError(str(error))
+
+
 def num(value, field, line):
-    text = (value or "").strip().replace(",", ".")
-    if text == "":
+    if not (value or "").strip():
         return 0.0
     try:
-        n = float(text)
-    except ValueError:
-        sys.exit(f"Row {line}: '{value}' in column '{field}' is not a number.")
-    if n < 0:
-        sys.exit(f"Row {line}: column '{field}' cannot be negative.")
-    return n
+        return parse_number(value)
+    except ValueError as error:
+        sys.exit(f"Row {line}, column '{field}': {error}.")
 
 
 def load(path):
@@ -76,12 +98,12 @@ def main():
         epilog="Thresholds are cumulative enquiries from the right people. The script reads one local file and sends nothing anywhere.",
     )
     p.add_argument("log", help="path to weekly-log.csv")
-    p.add_argument("--day30", type=float, required=True, help="enquiries the bet requires by day 30")
-    p.add_argument("--day60", type=float, required=True, help="enquiries the bet requires by day 60")
-    p.add_argument("--day90", type=float, required=True, help="enquiries the bet requires by day 90")
-    p.add_argument("--customers90", type=float, default=None, help="paying customers the bet requires by day 90 (optional)")
-    p.add_argument("--rate", type=float, default=None, help="what one hour of this work costs, in euro (optional; without it time is not priced)")
-    p.add_argument("--margin", type=float, default=None, help="what a customer leaves per month after the cost of serving them, in euro (optional)")
+    p.add_argument("--day30", type=amount, required=True, help="enquiries the bet requires by day 30")
+    p.add_argument("--day60", type=amount, required=True, help="enquiries the bet requires by day 60")
+    p.add_argument("--day90", type=amount, required=True, help="enquiries the bet requires by day 90")
+    p.add_argument("--customers90", type=amount, default=None, help="paying customers the bet requires by day 90 (optional)")
+    p.add_argument("--rate", type=amount, default=None, help="what one hour of this work costs, in euro (optional; without it time is not priced)")
+    p.add_argument("--margin", type=amount, default=None, help="what a customer leaves per month after the cost of serving them, in euro (optional)")
     p.add_argument("--start", default=None, help="first day of the bet, YYYY-MM-DD (default: date of the first row)")
     p.add_argument("--today", default=None, help="evaluate as of this date, YYYY-MM-DD (default: today)")
     a = p.parse_args()

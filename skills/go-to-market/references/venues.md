@@ -1,6 +1,6 @@
 # Places to find users, checked
 
-Checked on 2026-12-26. Load in workflow steps 2 and 3. Prices, audience numbers and waiting times are left out where they change: open the rules page.
+Load in workflow steps 2 and 3. Prices, audience numbers and waiting times are left out because they change. Open the rules page of each place before you act, and note page and day in the plan.
 
 ## Contents
 
@@ -8,7 +8,7 @@ Checked on 2026-12-26. Load in workflow steps 2 and 3. Prices, audience numbers 
 2. What each place wants
 3. Not worth it, and why
 4. Places outside this list
-5. What could not be confirmed
+5. What the founder opens by hand
 
 ## 1. The verdicts
 
@@ -35,7 +35,7 @@ The pattern matters more than the list. Launch sites are read mostly by people w
 
 ## 2. What each place wants
 
-**Hacker News.** Show HN is for something you made that people can run or hold. Landing pages, sign-up pages, newsletters and fundraisers are off topic. Make trying it easy, ideally without an account. The project should not be a quickly generated one-off. Asking friends to vote or comment is forbidden. Post once, as yourself, and stay to discuss. In March 2026 there was a large discussion about generated posts from new accounts, and press reports say the moderators would limit Show HN for new accounts. We could not confirm the present state, so an account with an honest history is the safe assumption. "Launch HN" is a different thing, for Y Combinator companies only.
+**Hacker News.** Show HN is for something you made that people can run or hold. Landing pages, sign-up pages, newsletters and fundraisers are off topic. Make trying it easy, ideally without an account. The project should not be a quickly generated one-off. Asking friends to vote or comment is forbidden. Post once, as yourself, and stay to discuss. New accounts may be limited in what they can post: read the guidelines on the day, and take part with an honest account well before you post. "Launch HN" is a different thing, for Y Combinator companies only.
 
 **Reddit.** Site-wide rules ask people to take part authentically in communities they have a personal interest in, and forbid spam, content manipulation and misleading others. The subreddit's own rules come on top and are often stricter. Some allow promotion on one day or in one thread, some never. Find two or three where the customer's problem comes up, read a month of posts, answer for a few weeks, then ask the moderators if you are unsure.
 
@@ -85,9 +85,9 @@ For most European products the best place is not in the table. Find it like this
 | `uk` | English-language places work better, but check that readers are in the UK and not mostly in the US |
 | other | The same six steps in the local language. Ask a local founder which group people really use |
 
-## 5. What could not be confirmed
+## 5. What the founder opens by hand
 
-- Reddit's subreddit rules, Quora's help pages and AlternativeTo's terms refuse automated reading. Facts about them come from search extracts. The founder should open them.
-- Indie Hackers and Peerlist refused too. They may be fine. Look before you recommend them.
-- Fazier, TinyLaunch and MicroLaunch are online and serve the same makers as Uneed. We did not read their rules. One of this kind is enough.
-- Audience figures on these sites are their own claims. None was checked.
+- Reddit's subreddit rules, Quora's help pages and AlternativeTo's terms refuse automated reading. The founder opens them and pastes the rules.
+- Indie Hackers and Peerlist: the same. Look at them before you recommend them.
+- Fazier, TinyLaunch and MicroLaunch are online and serve the same makers as Uneed. One of this kind is enough: read its rules first.
+- Audience figures on these sites are their own claims. Do not repeat them as facts.

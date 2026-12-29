@@ -76,6 +76,7 @@
   "force_majeure_days": 30,
   "talks_days": 30,
   "courts": "Warszawa",
+  "signature": "qualified",
   "exempt_data": "wewnętrzne oceny silnika planowania",
   "export_data": [
     {

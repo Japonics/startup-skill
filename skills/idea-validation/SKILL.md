@@ -12,7 +12,14 @@ metadata:
 # Idea validation
 
 <!-- review:start -->
-> **Review required.** The result is a working draft, not legal, tax or accounting advice. Before the founder publishes, signs, files or pays anything based on it, a lawyer qualified in the right country must check it. Say this in your reply every time, and keep the draft status line at the top of each document until the founder names who reviewed it and when.
+> **Review required.** This skill makes a base to work from, not a document ready to use, and it does not replace a lawyer. Never call a result final, safe, compliant or ready to sign. Keep the draft status line at the top of each document until the founder names who reviewed it and when.
+>
+> **End every reply that has a legal, tax or accounting side with this note**, in the founder's language, also when you only answer a question and write no file. Fill in the brackets:
+>
+> - English: "This is a starting point, not legal or tax advice and not a document ready to use. Confirm it with a lawyer in [country] before you publish, sign, file or pay. Ask first about: [the points that matter most here]."
+> - Polish: "To baza do dalszej pracy, a nie porada prawna ani podatkowa i nie dokument gotowy do użycia. Potwierdź to z prawnikiem ([kraj]), zanim coś opublikujesz, podpiszesz, złożysz lub zapłacisz. Zapytaj najpierw o: [najważniejsze punkty]."
+>
+> **Check the law on the day.** This skill gives rules, article numbers and places, not the state of the law today. Before you rely on a rule, open its text through `references/official-sources.md`, see whether it applies and since when, and write the page and the day into the result.
 <!-- review:end -->
 
 The founder leaves with a threshold written down before the test, a test that costs days and not months, and a verdict they agreed to in advance: go, change one thing, or stop. This skill does not declare an idea validated, does not move a threshold after the result is in, and does not take money or card data for something that is not for sale. Fake-door tests are welcome when they are fair: they measure interest, and the next screen tells the visitor the truth.
@@ -24,8 +31,8 @@ The founder leaves with a threshold written down before the test, a test that co
 3. **Known, assumed, unknown.** Mark every important statement as one of the three. An assumption is never written as a fact.
 4. **Say the uncomfortable thing.** If the evidence says stop, wait or start over, say so first and plainly, then show the evidence.
 5. **Nothing invented.** No made-up numbers, quotes, customers, statistics, legal provisions or links. If you cannot support it, say what to check and where.
-6. **No stale figures.** Programme amounts, deadlines, prices, tax rates and fees change, so this skill leaves them out or marks them as historical. Before you state a current figure, open the official page and say where and when you read it. If you cannot open it, give the link and no number.
-7. **A specialist must check it.** This is general information, not legal, tax, financial or medical advice. When the result has legal, tax or accounting effect, tell the founder plainly that a lawyer, tax adviser or accountant in the right country must review it before they publish, sign, file or pay, and say what to bring.
+6. **Nothing stale.** Laws, rates, fees, deadlines, prices, programme terms and platform rules change, so this skill gives the rule and the place to read it, not today's state. Before you say that a rule applies now, or name a current figure, open the official page and say where and when you read it. If you cannot open it, give the link and say the point is unchecked.
+7. **A base, not a finished document.** Everything here is general information and working material, not legal, tax, financial or medical advice, and never ready to use as it is. Whenever an answer has a legal, tax or accounting side, a short answer in chat included, end it with a note in the founder's language: this is a starting point, a lawyer, tax adviser or accountant in the right country must confirm it before they publish, sign, file or pay, and these are the points to ask about.
 8. **Protect people's data.** Do not put customers' or employees' personal data, secrets or credentials into prompts, searches or files you publish.
 9. **Do the work.** Ask at most five questions, then produce the result. Prefer a finished draft with marked gaps over a list of things the founder could do.
 
@@ -105,7 +112,7 @@ Load `references/legal-tests-europe.md`. This step is not optional for any test 
 - **A fake door is allowed, deceiving people is not.** Say this to the founder openly whenever a fake door is planned. See "A fair fake door" below.
 - **Never charge money or collect card data for something that is not for sale.** This is the one version you do not draft, whatever the disclosure says.
 - **Honest wording.** What exists today, what is planned, the expected date, and that the date may slip. `assets/honest-wording.md` has text to adapt.
-- **Taking money from consumers** brings the full set of distance-selling duties: who the seller is, the total price, the delivery date, a 14-day right to withdraw and a refund within 14 days. If the founder cannot meet them yet, test with a waitlist plus a booked call, or sell to businesses first.
+- **Taking money from consumers** brings the full set of distance-selling duties: who the seller is, the total price, the delivery date, a 14-day right to withdraw, a working withdrawal function on the site (Directive 2011/83/EU, Art. 11a, through the national act) and a refund within 14 days. If the founder cannot meet them yet, test with a waitlist plus a booked call, or sell to businesses first.
 - **Email addresses** need a stated purpose and, for marketing email, consent that is separate and not pre-ticked. Tell people what they will receive.
 - **Claims.** Scarcity, testimonials and "free" must be true.
 - **Regulated products** (health, finance, insurance, legal services, anything for children): no money and no sign-ups until `regulated-product-check` or a lawyer has looked.
@@ -127,7 +134,9 @@ A feature door inside an existing product follows the same five rules, and the r
 
 Reviews, numbers, scarcity and comparisons on the test page go through `honest-marketing`. Forms and consent wording go through `consent-and-forms`.
 
-Done when: the page or offer text passes the checklist in the reference, and open legal questions are listed for a lawyer.
+Before you hand the text over, open the articles it depends on for the customers' country, through the links in the reference or `references/official-sources.md`, and write the page and the day on the test card.
+
+Done when: the page or offer text passes the checklist in the reference, each legal point has its source and day, and open legal questions are listed for a lawyer.
 
 ### 5. Run it and log raw numbers
 
@@ -143,7 +152,7 @@ No changes to price, page or audience during the test. A change starts a new tes
 
 ### 6. Read the result
 
-Load `references/reading-results.md`. Run both tools with the real numbers (see Tools): the calculator with `paid=` filled in, and `read_result.py` for the range of rates that fit and the result without friends.
+Load `references/reading-results.md`. Run both tools with the real numbers (see Tools): the calculator with `paid=` filled in and `done=1`, and `read_result.py` for the range of rates that fit and the result without friends.
 
 State the reading in the first sentence, using the thresholds on the card and nothing else:
 
@@ -159,7 +168,7 @@ Write `startup/validation/result-01.md` (copy `assets/result-and-verdict.md`) an
 
 ### 7. If the verdict is "change" or "stop": the decision tree
 
-Load `references/go-change-stop.md`. Run the pivot-or-stop tree with the founder's answers (see Tools). Its first question is about cash, and it comes first for a reason: a company that cannot pay what it owes has statutory duties and short deadlines in many countries. If the answer is no, stop the validation work, say that an insolvency or restructuring lawyer is needed this week, and point to `exit-or-shutdown`. The cookbook article behind this tree has not been reviewed by a lawyer yet.
+Load `references/go-change-stop.md`. Run the pivot-or-stop tree with the founder's answers (see Tools). Its first question is about cash, and it comes first for a reason: a company that cannot pay what it owes has statutory duties and short deadlines in many countries. If the answer is no, stop the validation work, say that an insolvency or restructuring lawyer is needed this week, and point to `exit-or-shutdown`. The tree sorts the situation; the lawyer decides it.
 
 Otherwise:
 
@@ -180,7 +189,7 @@ Run every command from this skill's folder. If Python is unavailable, read `tool
 
 | Command | Use |
 |---|---|
-| `python3 scripts/cookbook_tool.py run honest-validation target=2500 price=50 reach=1000 test=40 paid=0` | before the test: customers needed, share who must buy, the threshold for this test size, the chance a sound idea scores zero. After the test: the same with `paid=` set to the result |
+| `python3 scripts/cookbook_tool.py run honest-validation target=2500 price=50 reach=1000 test=40 paid=0` | before the test: customers needed, share who must buy, the threshold for this test size, the chance a sound idea scores zero. After the test: the same with `paid=` set to the result and `done=1`, so that zero payments read as a miss and not as a plan |
 | `python3 scripts/read_result.py --plan --needed 5` | test sizes for a needed rate, in percent |
 | `python3 scripts/read_result.py --shown 40 --paid 3 --needed 5 --friends-shown 10 --friends-paid 2` | the range of true rates that fit the result, how surprising it is, and the result without friends. `--signal "email sign-ups"` when the count is not money |
 | `python3 scripts/cookbook_tool.py run pivot-or-stop answers=1,1,2` | decision tree: cash, problem, return, will. Run with fewer answers to see the next question |
@@ -218,6 +227,7 @@ Outline of `result-01.md`:
 - Did you ask the customers' country and whether they are consumers before advising on pre-orders, deposits or sign-ups?
 - If there is a fake door: does the very next screen say the product is not available yet, are there no card fields, and did you tell the founder openly that users must not be deceived and which risk remains?
 - For every other test: does the page say what exists today before the click?
+- Did you open the articles the page depends on for the customers' country, and note the page and the day?
 - Did you say in your reply that a lawyer has to check the page before it goes live?
 - Were both tools run with the real numbers, and are friends counted separately?
 - Is the reading in the first sentence and taken from the card?
@@ -228,7 +238,7 @@ Outline of `result-01.md`:
 
 ## When to bring in a specialist
 
-- **An insolvency or restructuring lawyer, this week**, when the company cannot pay its bills on time or will not be able to within three months. In Germany the managers of a company must file without culpable delay and at the latest three weeks after it becomes unable to pay, six weeks after over-indebtedness (InsO § 15a(1)). Other countries have their own deadlines and personal liability rules: `exit-or-shutdown` lists them. Bring a list of debts with due dates, assets, six months of bank statements and the latest accounts.
+- **An insolvency or restructuring lawyer, this week**, when the company cannot pay its bills on time or will not be able to within three months. In Germany the managers of a company must file without culpable delay and at the latest three weeks after it becomes unable to pay, six weeks after over-indebtedness ([§ 15a(1) InsO](https://www.gesetze-im-internet.de/inso/__15a.html)). Other countries have their own deadlines and personal liability rules: `exit-or-shutdown` lists them. Bring a list of debts with due dates, assets, six months of bank statements and the latest accounts.
 - **A lawyer who knows consumer and e-commerce law**, before taking pre-orders or deposits from private people, before running paid ads to a page with a price, before a fake door that shows consumers a price and a "Buy" button, and before any test in a regulated field. Bring the page text, the countries, the price, the delivery date, the refund terms and how money will be held.
 - **An accountant or tax adviser**, before the first payment arrives: whether the founder may take money without a registered business, how to invoice, and whether VAT applies to a deposit. `company-formation` and `startup-taxes-europe` prepare this.
 - **A data protection lawyer**, when the test collects more than an email address and a first name, or uses tracking on visitors.
@@ -252,6 +262,6 @@ Outline of `result-01.md`:
 
 ## Sources
 
-Built on three articles of the [Japonics Startup Cookbook](https://japonics.io/startups/cookbook), where the same tools run in the browser: [Validation without fooling yourself](https://japonics.io/startups/cookbook/honest-validation), [Is it time to build an MVP](https://japonics.io/startups/cookbook/time-to-build-mvp) and [Pivot or stop](https://japonics.io/startups/cookbook/pivot-or-stop). The last one is awaiting a lawyer's review.
+Built on three articles of the [Japonics Startup Cookbook](https://japonics.io/startups/cookbook), where the same tools run in the browser: [Validation without fooling yourself](https://japonics.io/startups/cookbook/honest-validation), [Is it time to build an MVP](https://japonics.io/startups/cookbook/time-to-build-mvp) and [Pivot or stop](https://japonics.io/startups/cookbook/pivot-or-stop).
 
 The method draws on research into founders trained to test hypotheses (Camuffo and colleagues), on Y Combinator's teaching about launching early, doing things by hand and pivoting (Michael Seibel, Dalton Caldwell, Paul Graham, YC's essential advice), retold in our own words and adjusted for Europe, and on the EU's consumer and e-privacy law as published on EUR-Lex. The full list with what each source gave is in `references/sources.md`. Japonics builds software for startups, so it earns when founders build. This skill tells founders not to build until the evidence is there.

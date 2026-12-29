@@ -38,8 +38,37 @@ LEVELS = [
 TOKEN = re.compile(r"\d+(?:\.\d+)?|[a-z][a-z0-9]*|&&|\|\||[<>=!]=|[-+*/()<>?:,]")
 
 
+PL = {"Source article": "Artykuł źródłowy", "Input": "Dana", "Value": "Wartość", "Result": "Wynik", "Verdict": "Werdykt", "Note": "Uwaga",
+      "given": "podana", "default": "domyślna", "Score": "Wynik", "Weakest points first": "Najpierw najsłabsze punkty", "Done": "Zrobione",
+      "of": "z", "Still missing": "Jeszcze brakuje", "Next question": "Następne pytanie", "Continue with": "Dalej",
+      "to fill in": "do uzupełnienia", "Related cookbook articles (ids)": "Powiązane artykuły (id)"}
+
+
+def say(word, lang):
+    return PL.get(word, word) if lang == "pl" else word
+
+
 class Problem(Exception):
     """A mistake in the request: unknown tool, missing or wrong value."""
+
+
+def parse_number(raw):
+    """1500, 1500.50, 1500,50, 1 500,50, 1.500,50 and 1,500.50 are clear. 1,500 and 1.500 are not, so they are refused."""
+    clean = re.sub(r"[\s\u00a0\u202f_']", "", raw)
+    if re.fullmatch(r"[-+]?[1-9]\d{0,2}[.,]\d{3}", clean):
+        whole, decimal = re.sub(r"[.,]", "", clean), clean.replace(",", ".").rstrip("0")
+        raise Problem(f"'{raw}' can mean two numbers. Write {whole} for the large one or {decimal + '0' if decimal.endswith('.') else decimal} for the small one.")
+    if re.fullmatch(r"[-+]?\d*\.?\d+", clean) or re.fullmatch(r"[-+]?\d+\.", clean):
+        return float(clean)
+    if re.fullmatch(r"[-+]?\d+,(\d{1,2}|\d{4,})", clean) or re.fullmatch(r"[-+]?0,\d+", clean):
+        return float(clean.replace(",", "."))
+    if re.fullmatch(r"[-+]?\d{1,3}(\.\d{3})+,\d+", clean):
+        return float(clean.replace(".", "").replace(",", "."))
+    if re.fullmatch(r"[-+]?\d{1,3}(,\d{3})+\.\d+", clean) or re.fullmatch(r"[-+]?\d{1,3}(,\d{3}){2,}", clean):
+        return float(clean.replace(",", ""))
+    if re.fullmatch(r"[-+]?\d{1,3}(\.\d{3}){2,}", clean):
+        return float(clean.replace(".", ""))
+    raise ValueError(raw)
 
 
 def evaluate(formula, scope):
@@ -67,8 +96,8 @@ def evaluate(formula, scope):
         position += 1
         if token[:1].isdigit():
             return float(token)
-        if token == "true":
-            return 1.0
+        if token in ("true", "false"):
+            return float(token == "true")
         if take("("):
             values = [choice()]
             while take(","):
@@ -126,11 +155,11 @@ def text(node, lang):
     return node or ""
 
 
-def number(value, digits=0):
+def number(value, digits=0, lang="en"):
     if value is None or math.isnan(value) or math.isinf(value):
-        return "n/a"
-    rounded = round(value, digits)
-    return f"{rounded:,.{digits}f}"
+        return "brak" if lang == "pl" else "n/a"
+    shown = f"{round(value, digits):,.{digits}f}"
+    return shown.replace(",", " ").replace(".", ",") if lang == "pl" else shown
 
 
 def show_value(output, value, lang):
@@ -138,28 +167,29 @@ def show_value(output, value, lang):
     digits = output.get("digits", 0)
     if kind == "money":
         currency = output.get("currency", "EUR")
-        amount = number(value, digits)
+        amount = number(value, digits, lang)
         if lang == "pl":
-            return f"{amount.replace(',', ' ')} {currency}"
+            return f"{amount} {currency}"
         return f"{SYMBOLS.get(currency, currency + ' ')}{amount}"
     if kind == "percent":
-        return f"{number(value, digits)}%"
-    return " ".join(part for part in (number(value, digits), text(output.get("unit"), lang)) if part)
+        return f"{number(value, digits, lang)}%"
+    return " ".join(part for part in (number(value, digits, lang), text(output.get("unit"), lang)) if part)
 
 
 def freshness(tool, lang):
     article = tool.get("article") or {}
-    lines = []
+    lines, polish = [], lang == "pl"
     if article.get("url"):
-        lines.append(f"Source article: {text(article['title'], lang)} — {text(article['url'], lang)}")
+        lines.append(f"{say('Source article', lang)}: {text(article['title'], lang)}, {text(article['url'], lang)}")
     if tool.get("historical"):
-        when = f" as of {article['checkedOn'][:7]}" if article.get("checkedOn") else ""
-        lines.append(f"HISTORICAL RATES{when}, built into this tool to show the method. They are not current rates. "
+        lines.append("STAWKI HISTORYCZNE, wbudowane w narzędzie, żeby pokazać metodę. Otwórz oficjalne źródło, porównaj każdą stawkę i próg i popraw wynik przed użyciem."
+                     if polish else "HISTORICAL RATES, built into this tool to show the method. "
                      "Open the official source, compare every rate and threshold, and correct the result before using it.")
     if article.get("review"):
-        who = {"lawyer": "a lawyer", "tax": "a tax adviser", "psychologist": "a psychologist or doctor"}
-        lines.append(f"Must be checked by {who.get(article['review'], article['review'])} before you act on it. "
-                     "General information, not advice for your case.")
+        who = {"lawyer": ("a lawyer", "prawnik"), "tax": ("a tax adviser", "doradca podatkowy"),
+               "psychologist": ("a psychologist or doctor", "psycholog lub lekarz")}.get(article["review"], (article["review"],) * 2)
+        lines.append(f"Zanim z tego skorzystasz, wynik musi sprawdzić {who[1]}. To ogólna informacja, nie porada w Twojej sprawie." if polish
+                     else f"Must be checked by {who[0]} before you act on it. General information, not advice for your case.")
     return lines
 
 
@@ -191,7 +221,8 @@ def show(tool, lang):
             label = text(item["label"], lang)
             if item.get("hint"):
                 label += f" ({text(item['hint'], lang)})"
-            lines.append(f"| `{item['id']}` | {label} | {item['value']:g} | {limits} |")
+            default = "none, must be given" if item.get("required") else f"{item['value']:g}"
+            lines.append(f"| `{item['id']}` | {label} | {default} | {limits} |")
         lines += ["", "Outputs: " + ", ".join(text(output["label"], lang) for output in tool["outputs"])]
         lines.append(f"Run: `run {tool['id']} " + " ".join(f"{i['id']}=…" for i in tool["inputs"][:3]) + "`")
     elif kind == "decision":
@@ -235,8 +266,12 @@ def run_calculator(tool, values, lang):
     unknown = set(values) - known
     if unknown:
         raise Problem(f"Unknown input(s): {', '.join(sorted(unknown))}. Inputs: {', '.join(sorted(known))}")
+    missing = []
     for item in tool["inputs"]:
         raw = values.get(item["id"])
+        if raw is None and item.get("required"):
+            missing.append(item)
+            continue
         if raw is None:
             value, origin = float(item["value"]), "default"
         else:
@@ -244,7 +279,7 @@ def run_calculator(tool, values, lang):
             if item["id"] == "country" and raw.lower() in COUNTRIES:
                 raw = str(COUNTRIES[raw.lower()])
             try:
-                value = float(raw.replace(",", "").replace(" ", "").replace("_", ""))
+                value = parse_number(raw)
             except ValueError:
                 raise Problem(f"Input '{item['id']}' has to be a number, got '{raw}'.")
             if item.get("options"):
@@ -264,6 +299,9 @@ def run_calculator(tool, values, lang):
         elif item.get("unit"):
             shown += f" {text(item['unit'], lang)}"
         used.append({"id": item["id"], "label": label, "value": value, "shown": shown, "origin": origin})
+    if missing:
+        raise Problem("This tool has no built-in rates or fees. Read them on the official page today and pass:\n" + "\n".join(
+            f"  {item['id']}=…  {text(item['label'], lang)}. {text(item.get('hint'), lang)}".rstrip() for item in missing))
     results = []
     for output in tool["outputs"]:
         value = evaluate(output["formula"], scope)
@@ -275,18 +313,19 @@ def run_calculator(tool, values, lang):
         if evaluate(candidate["when"], scope):
             verdict = {"tone": candidate["tone"], "text": text(candidate["text"], lang)}
             break
-    lines = [f"# {text(tool['title'], lang)}", "", "| Input | Value | |", "|---|---|---|"]
-    lines += [f"| {item['label']} (`{item['id']}`) | {item['shown']} | {item['origin']} |" for item in used]
-    lines += ["", "| Result | Value |", "|---|---|"]
+    lines = [f"# {text(tool['title'], lang)}", "", f"| {say('Input', lang)} | {say('Value', lang)} | |", "|---|---|---|"]
+    lines += [f"| {item['label']} (`{item['id']}`) | {item['shown']} | {say(item['origin'], lang)} |" for item in used]
+    lines += ["", f"| {say('Result', lang)} | {say('Value', lang)} |", "|---|---|"]
     lines += [f"| {'**' + r['label'] + '**' if r['primary'] else r['label']} | {'**' + r['shown'] + '**' if r['primary'] else r['shown']} |"
               for r in results]
     if verdict:
-        lines += ["", f"Verdict ({verdict['tone']}): {verdict['text']}"]
+        lines += ["", f"{say('Verdict', lang)} ({verdict['tone']}): {verdict['text']}"]
     if tool.get("note"):
-        lines += ["", f"Note: {text(tool['note'], lang)}"]
+        lines += ["", f"{say('Note', lang)}: {text(tool['note'], lang)}"]
     defaults = [item["id"] for item in used if item["origin"] == "default"]
     if defaults:
-        lines += ["", f"Defaults used for: {', '.join(defaults)}. Replace them with the founder's own numbers."]
+        lines += ["", f"Wartości domyślne: {', '.join(defaults)}. Zastąp je własnymi liczbami foundera." if lang == "pl" else
+                  f"Defaults used for: {', '.join(defaults)}. Replace them with the founder's own numbers."]
     return "\n".join(lines), {"inputs": used, "outputs": results, "verdict": verdict}
 
 
@@ -308,18 +347,18 @@ def run_decision(tool, values, lang):
     lines += [f"- {step['question']} **{step['answer']}**" for step in trail]
     if current in questions:
         question = questions[current]
-        lines += ["", f"Next question (`{current}`): {text(question['text'], lang)}"]
+        lines += ["", f"{say('Next question', lang)} (`{current}`): {text(question['text'], lang)}"]
         if question.get("hint"):
             lines.append(f"_{text(question['hint'], lang)}_")
         lines += [f"{index}. {text(answer['text'], lang)}" for index, answer in enumerate(question["answers"], 1)]
-        lines += ["", f"Continue with: answers={','.join(answers + ['N'])}"]
+        lines += ["", f"{say('Continue with', lang)}: answers={','.join(answers + ['N'])}"]
         return "\n".join(lines), {"trail": trail, "next": current, "result": None}
     if current not in results:
         raise Problem(f"The tool points to '{current}', which does not exist.")
     result = results[current]
     lines += ["", f"## {text(result['title'], lang)}", "", text(result["body"], lang)]
     if result.get("articles"):
-        lines += ["", "Related cookbook articles (ids): " + ", ".join(f"`{a}`" for a in result["articles"])]
+        lines += ["", say("Related cookbook articles (ids)", lang) + ": " + ", ".join(f"`{a}`" for a in result["articles"])]
     return "\n".join(lines), {"trail": trail, "next": None,
                               "result": {"id": result["id"], "title": text(result["title"], lang),
                                          "body": text(result["body"], lang), "articles": result.get("articles", [])}}
@@ -341,9 +380,9 @@ def run_scorecard(tool, values, lang):
     weak = sorted(((p, text(s["text"], lang)) for p, s in zip(points, statements) if p < 2), key=lambda item: item[0])
     lines = [f"# {text(tool['title'], lang)}", ""]
     lines += [f"- [{'x' if p == 2 else '~' if p == 1 else ' '}] {text(s['text'], lang)}" for p, s in zip(points, statements)]
-    lines += ["", f"Score: **{score:.0f}%** — {text(result['title'], lang)}", "", text(result["body"], lang)]
+    lines += ["", f"{say('Score', lang)}: **{score:.0f}%**. {text(result['title'], lang)}", "", text(result["body"], lang)]
     if weak:
-        lines += ["", "Weakest points first:"] + [f"- {item}" for _, item in weak[:3]]
+        lines += ["", say("Weakest points first", lang) + ":"] + [f"- {item}" for _, item in weak[:3]]
     return "\n".join(lines), {"score": round(score), "result": text(result["title"], lang),
                               "body": text(result["body"], lang), "weak": [item for _, item in weak]}
 
@@ -360,7 +399,7 @@ def run_checklist(tool, values, lang):
             items.append({"number": count, "text": text(item["text"], lang), "done": count in done})
         lines.append("")
     finished = sum(item["done"] for item in items)
-    lines.append(f"Done: {finished} of {count}.")
+    lines.append(f"{say('Done', lang)}: {finished} {say('of', lang)} {count}.")
     return "\n".join(lines), {"done": finished, "total": count, "items": items}
 
 
@@ -371,11 +410,11 @@ def run_builder(tool, values, lang):
         raise Problem(f"Unknown field(s): {', '.join(sorted(unknown))}. Fields: {', '.join(known)}")
     missing = [field for field in tool["fields"] if not values.get(field["id"], "").strip()]
     body = re.sub(r"\[\[([a-z0-9]+)\]\]",
-                  lambda match: values.get(match.group(1), "").strip() or f"[{match.group(1).upper()}: to fill in]",
+                  lambda match: values.get(match.group(1), "").strip() or f"[{match.group(1).upper()}: {say('to fill in', lang)}]",
                   text(tool["template"], lang))
     lines = [f"# {text(tool['title'], lang)}", "", body]
     if missing:
-        lines += ["", "Still missing:"] + [f"- `{field['id']}`: {text(field['label'], lang)}" for field in missing]
+        lines += ["", say("Still missing", lang) + ":"] + [f"- `{field['id']}`: {text(field['label'], lang)}" for field in missing]
     return "\n".join(lines), {"text": body, "missing": [field["id"] for field in missing]}
 
 

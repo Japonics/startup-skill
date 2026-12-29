@@ -1,6 +1,6 @@
 # Decision rights and the weekly rhythm
 
-Written in December 2026. Load this in workflow steps 2 and 5.
+Load this in workflow steps 2 and 5.
 
 ## 1. What the sources say, and what a team of five takes from them
 
@@ -39,7 +39,7 @@ The sorting question is "what would it cost to undo this in three months?". If t
 
 Four lines per decision, newest first. It answers the question someone will ask in six months: why is the price €39?
 
-- **Date and decision.** 12 January 2027: we raise the price for new customers to €39.
+- **Date and decision.** For example, 12 January 2027: we raise the price for new customers to €39.
 - **Why.** Serving costs went up, and 6 of the 8 people we spoke to had no objection to the price.
 - **What we rejected.** A free plan, because we have no time to support everyone.
 - **When we return to it.** In April, or when sales drop by a third.

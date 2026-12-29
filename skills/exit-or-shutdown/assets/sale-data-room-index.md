@@ -1,3 +1,5 @@
+Status: draft. Not reviewed by a lawyer or accountant. Do not sign, file or rely on it before review.
+
 # Sale data room index: [company]
 
 Mark each line: have / missing / n.a. Add the owner and the date for anything missing. See `references/data-room-for-sale.md` for what the buyer checks and how to stage disclosure.

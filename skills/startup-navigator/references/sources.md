@@ -7,9 +7,14 @@ How to read this page: a source under "Opened for this skill" was opened by the 
 ## Opened for this skill
 
 ### Order of work at the earliest stages (US venture view, used as one opinion and translated to Europe)
-- [Paul Graham: Do Things that Don't Scale](https://www.paulgraham.com/ds.html) — first users by hand, a narrow first market, no reliance on a big launch (opened 2026-12-24)
-- [Paul Graham: The 18 Mistakes That Kill Startups](https://www.paulgraham.com/startupmistakes.html) — failure as not making something users want; the list behind 'how founders misplace themselves' (opened 2026-12-24)
-- [Sam Altman: Startup Playbook](https://playbook.samaltman.com/) — idea, team, product, execution, money, fundraising in that order; test before code (opened 2026-12-24)
+- [Paul Graham: Do Things that Don't Scale](https://www.paulgraham.com/ds.html): first users by hand, a narrow first market, no reliance on a big launch (opened 2026-12-24)
+- [Paul Graham: The 18 Mistakes That Kill Startups](https://www.paulgraham.com/startupmistakes.html): failure as not making something users want; the list behind 'how founders misplace themselves' (opened 2026-12-24)
+- [Sam Altman: Startup Playbook](https://playbook.samaltman.com/): idea, team, product, execution, money, fundraising in that order; test before code (opened 2026-12-24)
 
 ### Use of Y Combinator material
-- [Y Combinator: Legal (Terms of Use)](https://www.ycombinator.com/legal/) — why this collection links and paraphrases instead of copying (opened 2026-12-24)
+- [Y Combinator: Legal (Terms of Use)](https://www.ycombinator.com/legal/): why this collection links and paraphrases instead of copying (opened 2026-12-24)
+
+### European starting points
+- [Your Europe: start-ups](https://europa.eu/youreurope/business/lifecycle/starting/startups/index_en.htm): EU support for start-ups and where the national contact points are (opened 2026-12-28)
+- [Your Europe: business](https://europa.eu/youreurope/business/index_en.htm): official duties of a company by topic and country, from starting up to closing (opened 2026-12-28)
+- [General Data Protection Regulation, Regulation (EU) 2016/679](https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX:32016R0679): why collecting personal data without a policy, and a leak, jump the queue: Art. 13, 24, 25 and 33 (opened 2026-12-28)

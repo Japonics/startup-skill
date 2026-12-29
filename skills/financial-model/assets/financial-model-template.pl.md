@@ -83,23 +83,23 @@ Tekst w nawiasach okrągłych to podpowiedź: zastąp go. Każda liczba ma statu
 
 | Założenie | Jednostka | Bazowy | Ostrożny | Bez rundy | Status | Źródło | Jak dobrać wartość |
 |---|---|---|---|---|---|---|---|
-| Średnia stawka VAT od sprzedaży | % |  |  |  |  |  | Read it at the authority or ask the accountant. Write the page and the day. |
+| Średnia stawka VAT od sprzedaży | % |  |  |  |  |  | Sprawdź u właściwego organu albo zapytaj księgowego. Zapisz stronę i datę. |
 | Sprzedaż, od której naliczamy VAT | % |  |  |  |  |  | Bez odwrotnego obciążenia, eksportu i sprzedaży zwolnionej |
-| Średnia stawka VAT od zakupów | % |  |  |  |  |  | Read it at the authority or ask the accountant. Write the page and the day. |
+| Średnia stawka VAT od zakupów | % |  |  |  |  |  | Sprawdź u właściwego organu albo zapytaj księgowego. Zapisz stronę i datę. |
 | Zakupy z VAT podlegającym odliczeniu | % |  |  |  |  |  | Bez wynagrodzeń i odwrotnego obciążenia. Firma zwolniona: 0, a koszty wpisz z VAT |
-| Okres rozliczeniowy VAT, miesiące | 1, 3 lub 12 |  |  |  |  |  | Read it at the authority or ask the accountant. Write the page and the day. |
-| VAT płacimy po końcu okresu, po | miesiące |  |  |  |  |  | Read it at the authority or ask the accountant. Write the page and the day. |
-| Zwrot VAT przychodzi po końcu okresu, po | miesiące |  |  |  |  |  | Read it at the authority or ask the accountant. Write the page and the day. |
+| Okres rozliczeniowy VAT, miesiące | 1, 2, 3, 6 lub 12 |  |  |  |  |  | Sprawdź u właściwego organu albo zapytaj księgowego. Zapisz stronę i datę. |
+| VAT płacimy po końcu okresu, po | miesiące |  |  |  |  |  | Sprawdź u właściwego organu albo zapytaj księgowego. Zapisz stronę i datę. |
+| Zwrot VAT przychodzi po końcu okresu, po | miesiące |  |  |  |  |  | Sprawdź u właściwego organu albo zapytaj księgowego. Zapisz stronę i datę. |
 
 ### Podatek dochodowy (CIT), w uproszczeniu
 
 | Założenie | Jednostka | Bazowy | Ostrożny | Bez rundy | Status | Źródło | Jak dobrać wartość |
 |---|---|---|---|---|---|---|---|
-| Stawka podatku dochodowego | % |  |  |  |  |  | Read it at the authority or ask the accountant. Write the page and the day. |
+| Stawka podatku dochodowego | % |  |  |  |  |  | Sprawdź u właściwego organu albo zapytaj księgowego. Zapisz stronę i datę. |
 | Straty z lat ubiegłych do odliczenia | (waluta) |  |  |  |  |  | Zeznanie podatkowe |
-| Część rocznego dochodu, którą mogą pokryć straty | % |  |  |  |  |  | Read it at the authority or ask the accountant. Write the page and the day. |
+| Część rocznego dochodu, którą mogą pokryć straty | % |  |  |  |  |  | Sprawdź u właściwego organu albo zapytaj księgowego. Zapisz stronę i datę. |
 | Ostatni miesiąc kalendarzowy roku podatkowego | nr miesiąca |  |  |  |  |  | Umowa spółki albo rejestr |
-| Podatek płacimy po końcu roku, po | miesiące |  |  |  |  |  | Read it at the authority or ask the accountant. Write the page and the day. |
+| Podatek płacimy po końcu roku, po | miesiące |  |  |  |  |  | Sprawdź u właściwego organu albo zapytaj księgowego. Zapisz stronę i datę. |
 
 ### Zasady rachunkowości
 
@@ -159,10 +159,10 @@ Do wyboru: Umowa podpisana: tak, nie.
 
 ### Rundy, pożyczki i pożyczki konwertowalne
 
-| Nazwa | Rodzaj | Kwota | Miesiąc wpływu | Koszty prawne i inne koszty transakcji | Oprocentowanie roczne | Pożyczka: karencja w spłacie, miesiące | Pożyczka: okres spłaty w miesiącach | Konwertowalna: zamiana na udziały w miesiącu | Podpisane | Status | Źródło |
-|---|---|---|---|---|---|---|---|---|---|---|---|
-|  |  |  |  |  |  |  |  |  |  |  |  |
-|  |  |  |  |  |  |  |  |  |  |  |  |
+| Nazwa | Rodzaj | Kwota | Miesiąc wpływu | Koszty prawne i inne koszty transakcji | Oprocentowanie roczne | Pożyczka: karencja w spłacie, miesiące | Pożyczka: okres spłaty w miesiącach | Konwertowalna: zamiana na udziały w miesiącu | Konwertowalna: termin spłaty w miesiącu | Podpisane | Status | Źródło |
+|---|---|---|---|---|---|---|---|---|---|---|---|---|
+|  |  |  |  |  |  |  |  |  |  |  |  |  |
+|  |  |  |  |  |  |  |  |  |  |  |  |  |
 
 Do wyboru: Rodzaj: udziały, pożyczka, pożyczka konwertowalna. Podpisane: tak, nie.
 
@@ -260,7 +260,7 @@ Do wyboru: Rodzaj: udziały, pożyczka, pożyczka konwertowalna. Podpisane: tak,
 | Marża brutto ze sprzedaży |  |  |  |
 | Liczba osób |  |  |  |
 | Zużycie gotówki netto (bez nowego finansowania) |  |  |  |
-| Na ile miesięcy wystarczy środków (0: brak zużycia) |  |  |  |
+| Na ile miesięcy wystarczy środków bez kwot należnych państwu (0: brak zużycia) |  |  |  |
 
 ### Środki na koniec każdego miesiąca
 

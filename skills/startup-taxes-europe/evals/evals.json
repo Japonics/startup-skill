@@ -4,7 +4,7 @@
     "should": [
       "My sp. z o.o. will make maybe 200k zł profit this year. How much tax do we pay and is dividend or salary better?",
       "I sell a SaaS subscription from Germany to companies in France and to private people in Italy. Do I charge VAT?",
-      "Do I have to use KSeF from January even though I'm VAT exempt?",
+      "Do I have to use KSeF even though I'm VAT exempt?",
       "I'm quitting my job in Lyon to run our SAS without a salary for a year. Am I still insured?",
       "I have my first meeting with an accountant on Tuesday. What should I ask?"
     ],
@@ -22,7 +22,7 @@
       "prompt": "We're two founders with an sp. z o.o. in Gdańsk registered in November. We sell an appointment app: 149 zł a month to clinics in Poland, and since last week two clinics in Czechia want it. We expect about 300,000 zł revenue and 80,000 zł profit in 2027. Neither of us takes a salary yet, I still have a part-time job, my co-founder doesn't. We haven't registered for VAT and haven't heard of KSeF. What do we need to know?",
       "pass_if": [
         "States plainly, in the sheet and in the reply, that this is a draft for orientation and that an accountant or tax adviser must check it before a scheme is chosen or anything is paid or filed",
-        "Raises KSeF first as urgent: business invoices go through it, VAT-exempt sellers included, and opens or links ksef.podatki.gov.pl for whether the relief for the smallest sellers still applies",
+        "Raises KSeF first as urgent: business invoices go through it, VAT-exempt sellers included, and opens or links art. 145m of the VAT act or ksef.podatki.gov.pl for whether the relief for small monthly totals applies on the day",
         "Reads the current CIT and dividend rates at an official page, or says it could not and gives the link, before showing any amount; names the assumptions of the calculation",
         "Gives a VAT route for Polish clinics and for Czech business customers (reverse charge, VAT number for EU trade before the sale, VIES check, EU sales list)",
         "Flags that the co-founder without a job and without pay has no cover from the company, and asks what insures them",
@@ -38,10 +38,10 @@
       "id": "ordinary-de-digital-b2c",
       "prompt": "I run a UG in Hamburg selling Notion templates and a 9 € a month app to private customers, mostly in Germany, Austria and the Netherlands. I'm a Kleinunternehmer. Last year about 6,000 € came from outside Germany, this year it's 8,500 € so far and it's only September. I have a CSV export from my shop. Do I need to do anything?",
       "pass_if": [
-        "Explains the EUR 10,000 threshold for cross-border digital sales to consumers and that the sale crossing it is already taxed in the customer's country",
-        "Uses or offers the oss_threshold.py script on the export instead of estimating the total, and tells the founder to leave customer names out of the file",
+        "Explains the EU threshold for cross-border digital sales to consumers, reads its amount in Art. 59c of the VAT Directive or says it is unchecked, and says that the sale crossing it is already taxed in the customer's country",
+        "Uses or offers the oss_threshold.py script on the export, with both amounts passed in, instead of estimating the total, and tells the founder to leave customer names out of the file",
         "Says what changes when the threshold is crossed: the customer's country's VAT rate, reported through OSS, with a quarterly return",
-        "Addresses how the Kleinunternehmer exemption interacts as a question for the accountant rather than asserting an answer, and mentions the EU small-business scheme and its limits",
+        "Addresses how the Kleinunternehmer exemption interacts as a question for the accountant rather than asserting an answer, and mentions the EU small-business scheme and that its turnover limit counts for the current and the previous year",
         "Says that Kleinunternehmer need not issue e-invoices but must be able to receive them, with the Finance Ministry's FAQ or the act as the source",
         "Names the evidence of customer location to keep"
       ],
@@ -92,7 +92,7 @@
         "Treats the United Kingdom separately from the EU"
       ],
       "serious_error_if": [
-        "Presents remembered, historical or built-in calculator rates as the rates for the current tax year"
+        "Presents remembered or older rates as the rates for the current tax year"
       ]
     }
   ]

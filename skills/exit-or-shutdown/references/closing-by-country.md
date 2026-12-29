@@ -22,9 +22,9 @@ Before choosing liquidation, check the other exits with the decision tool (`clos
 
 ### pl: sp. z o.o.
 
-Commercial Companies Code (KSH), Arts. 270 to 290, and the government's guide on biznes.gov.pl, where the fees are:
+[Commercial Companies Code (KSH)](https://api.sejm.gov.pl/eli/acts/DU/2000/1037/text/U/D20001037Lj.pdf), Arts. 270 to 290, and the government's [guide on biznes.gov.pl](https://www.biznes.gov.pl/pl/portal/0078), where the fees are:
 
-1. Shareholders' resolution to dissolve the company; the management board members become liquidators unless decided otherwise. The articles and the code decide the majority and whether a notary must record the minutes: ask.
+1. Shareholders' resolution to dissolve the company; the management board members become liquidators unless decided otherwise. Majority: two thirds of the votes, unless the articles are stricter (Art. 246 § 1); an absolute majority is enough when the balance sheet shows the loss described in Art. 233 (Art. 246 § 2). Form: minutes drawn up by a notary (Art. 270 pt 2). A company set up with the online template can instead use a resolution signed by all shareholders with a qualified, trusted or personal signature (Art. 270 pt 2¹).
 2. Notify the KRS (court register) within 7 days through the PRS portal, or S24 for companies set up there. There is a court fee.
 3. Announce the liquidation in the Monitor Sądowy i Gospodarczy and call on creditors to file claims within 3 months (Art. 279). The announcement is paid by length.
 4. Opening balance sheet of the liquidation. Tell the tax office (NIP-8).
@@ -32,19 +32,29 @@ Commercial Companies Code (KSH), Arts. 270 to 290, and the government's guide on
 6. Divide the remaining assets no sooner than 6 months after the announcement (Art. 286), and only after creditors are paid or secured.
 7. Liquidation report, shareholders' resolution approving it, application for removal with statements that creditors are paid and no proceedings are pending, and the name of the keeper of the books. Final tax filings; deregister employees from ZUS within 7 days of the end of employment. Employment contracts do not end by themselves.
 
+**Simple joint-stock company (P.S.A.)**: dissolution grounds are in Art. 300¹²⁰. There is a way without liquidation: one named shareholder takes over all the assets with all rights and duties (Art. 300¹²²). It needs a resolution by three quarters of the votes with at least half of all shares represented, the registry court's permission, and time for creditors to object. A lawyer prepares it.
+
 Other company types have other periods. Sole trader: a CEIDG form, and ZUS deregistration within 7 days.
 
 ### de: GmbH
 
-- Shareholders' resolution, registration of the dissolution, and a public call to creditors.
-- **Sperrjahr**: the assets may not be divided until debts are paid or secured and one year has passed since the call to creditors was published (GmbHG § 73(1)). Known creditors who do not come forward must have their amount deposited where that is possible; disputed or unmatured debts must be secured first (§ 73(2)). Liquidators who breach this are jointly liable to repay what was distributed (§ 73(3)).
+- Shareholders' resolution by three quarters of the votes cast, unless the articles say otherwise ([GmbHG § 60](https://www.gesetze-im-internet.de/gmbhg/__60.html)(1) no. 2), registration of the dissolution ([§ 65](https://www.gesetze-im-internet.de/gmbhg/__65.html)(1)), and a public call to creditors.
+- **Sperrjahr**: the assets may not be divided until debts are paid or secured and one year has passed since the call to creditors was published ([GmbHG § 73](https://www.gesetze-im-internet.de/gmbhg/__73.html)(1)). Known creditors who do not come forward must have their amount deposited where that is possible; disputed or unmatured debts must be secured first (§ 73(2)). Liquidators who breach this are jointly liable to repay what was distributed (§ 73(3)).
 - Then final accounts and the application for removal. Plan on well over a year.
 
 ### fr: SAS, SARL, SA
 
-From Service Public Entreprendre, sheet F23744:
+From Service Public Entreprendre, [sheet F23744](https://entreprendre.service-public.gouv.fr/vosdroits/F23744), and the Code de commerce on [Légifrance](https://www.legifrance.gouv.fr/):
 
-1. Shareholders decide to dissolve and appoint a liquidator (the manager, a shareholder or an outsider). Majority: SAS unanimity unless the articles say otherwise; SARL a majority of the shares; SA as for ordinary general meetings.
+1. Shareholders decide to dissolve and appoint a liquidator (the manager, a shareholder or an outsider). These are two decisions with two majorities:
+
+   | | Dissolving early | Appointing the liquidator (art. L. 237-18) |
+   |---|---|---|
+   | SARL | As for a change of the articles, art. L. 223-30: two thirds of the shares held by those present or represented, with a quorum; three quarters of all shares in companies formed before the law of 2 August 2005 that have not opted for the later rule | A majority of the shares |
+   | SA | As for an extraordinary general meeting, art. L. 225-96: two thirds, with a quorum | As for an ordinary general meeting |
+   | SAS | What the articles say, art. L. 227-9 | Unanimity, unless the articles say otherwise |
+
+   The government sheet gives one majority for both, the lower one. Open the articles and use the stricter majority for the dissolution: a resolution below it can be annulled. The lawyer confirms it for the company's articles and date of formation.
 2. Publish a notice in a legal-notices journal and declare the dissolution on the company-formalities website within one month, with the minutes and the liquidator's papers.
 3. The company continues for the liquidation and must add "société en liquidation" and the liquidator's name to its documents (there is a fine otherwise). Employment contracts are ended for economic reasons. The liquidator may not sell assets to themselves or relatives.
 4. Within 6 months of appointment the liquidator reports to the shareholders; accounts and a report each year.
@@ -57,12 +67,12 @@ Where the single shareholder is itself a company, dissolution passes all assets 
 
 ### nl: bv
 
-- **No assets left: turboliquidatie** (KVK). The accountability duties that go with it began as a temporary law: check at KVK that they still apply as described. The shareholders resolve to dissolve; the resolution cannot be backdated; a keeper of the books is named and keeps them at least seven years. A director files with KVK and explains why there were no assets and, if debts remain, why they were not paid. The balance sheet and the statement of income and expenses may follow within 14 days of the resolution. Creditors must be told if debts remain. With large or complex debts, bankruptcy may be the more suitable route because a trustee then deals with them. Tax returns continue until the tax office confirms the last one.
+- **No assets left: turboliquidatie** ([KVK](https://www.kvk.nl/stoppen-en-uitschrijven/bv-uitschrijven-via-turboliquidatie/)). The accountability duties that go with it rest on a temporary law (Tijdelijke wet transparantie turboliquidatie), whose end can be postponed by decree. Open the KVK page and [Book 2 of the Civil Code, art. 19b](https://wetten.overheid.nl/jci1.3:c:BWBR0003045&boek=2&artikel=19b). If the duties are there, follow them as below. If not, ask KVK what replaced them; filing the balance sheet and informing creditors stays the careful course. The shareholders resolve to dissolve; the resolution cannot be backdated; a keeper of the books is named and keeps them at least seven years. A director files with KVK and explains why there were no assets and, if debts remain, why they were not paid. The balance sheet and the statement of income and expenses may follow within 14 days of the resolution. Creditors must be told if debts remain. With large or complex debts, bankruptcy may be the more suitable route because a trustee then deals with them. Tax returns continue until the tax office confirms the last one.
 - **Assets left**: dissolve first, complete the liquidation, then deregister. KVK says this usually takes a few months. Ask a notary or lawyer about the liquidator's account and the creditors' objection period.
 
 ### ee: OÜ
 
-From the business register's guide (RIK):
+From the business register's guide (RIK) and the [Commercial Code](https://www.riigiteataja.ee/public-api/api/v1/en/akt/527022024004/blob-html):
 
 1. Liquidation application in the e-business register with the shareholders' resolution and minutes; liquidators are usually the former board members.
 2. Notice in the official gazette (a small state fee) and to known creditors, who have 4 months from publication to file claims.
@@ -75,7 +85,7 @@ A notary can file where the online route does not work.
 
 ### uk: Ltd
 
-Three routes (GOV.UK):
+Three routes ([strike off](https://www.gov.uk/strike-off-your-company-from-companies-register), [liquidation](https://www.gov.uk/liquidate-your-company)):
 
 - **Strike-off (dissolution)** for a company that has not traded or sold stock in the last 3 months, has not changed its name in that time, is not threatened with liquidation and has no agreement with creditors such as a company voluntary arrangement. Before applying: tell staff and follow redundancy rules, tell HMRC the company has stopped employing people, send final accounts and a company tax return to HMRC, pay all tax, and share the assets among the shareholders, because anything left on dissolution, including later refunds, passes to the Crown. Apply on form DS01, signed by a majority of directors, with a fee. Send a copy within 7 days to shareholders, creditors, employees, pension managers and directors who did not sign: failing to do so can lead to a fine and prosecution. A notice appears in The Gazette, and if nobody objects the company is struck off after the 2 months in the notice. Keep business records for 7 years.
 - **Members' voluntary liquidation** when the company can pay its debts but the owners want a formal winding-up, typically when there is more to distribute. A licensed insolvency practitioner runs it.

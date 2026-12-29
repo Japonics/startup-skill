@@ -32,5 +32,28 @@
         "opened": "2026-12-24"
       }
     ]
+  },
+  {
+    "topic": "European starting points",
+    "sources": [
+      {
+        "title": "Your Europe: start-ups",
+        "url": "https://europa.eu/youreurope/business/lifecycle/starting/startups/index_en.htm",
+        "note": "EU support for start-ups and where the national contact points are",
+        "opened": "2026-12-28"
+      },
+      {
+        "title": "Your Europe: business",
+        "url": "https://europa.eu/youreurope/business/index_en.htm",
+        "note": "official duties of a company by topic and country, from starting up to closing",
+        "opened": "2026-12-28"
+      },
+      {
+        "title": "General Data Protection Regulation, Regulation (EU) 2016/679",
+        "url": "https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX:32016R0679",
+        "note": "why collecting personal data without a policy, and a leak, jump the queue: Art. 13, 24, 25 and 33",
+        "opened": "2026-12-28"
+      }
+    ]
   }
 ]

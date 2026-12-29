@@ -105,14 +105,14 @@ Every skill in the collection, by stage: when to use it and which Startup Cookbo
 
 | Skill | Use it for | Cookbook tools shipped |
 |---|---|---|
-| `fundraising-strategy` | whether to raise, from whom, how much, and how to run the process | `do-you-need-funding`, `money-map`, `european-funds-and-angels`, `asking-for-help`, `cloud-credits` |
+| `fundraising-strategy` | whether to raise, from whom, how much, and how to run the process | `do-you-need-funding`, `money-map`, `european-funds-and-angels`, `asking-for-help`, `cloud-credits`, programme catalogue |
 | `cap-table-and-terms` | cap table, SAFE and European convertibles, a draft term sheet and a review of the investor's | `cap-table`, `safe-and-convertible-loan`, `term-sheet` |
 | `shareholders-agreement` | agreement between founders, investors and the company, deed of adherence, and how to read one you received | `term-sheet`, `founders-agreement`, `vesting` |
 | `financial-model` | 36 months of revenue, people, cash and funding in three scenarios, as a Markdown report | `runway`, `unit-economics`, `technology-costs` |
 | `pitch-deck` | the deck as a Markdown outline and slides when asked, a one-minute video, the hardest questions | `pitch-deck`, `founder-video` |
 | `yc-application` | Y Combinator from Europe: whether, how, interview, rejection | `y-combinator-application`, `y-combinator-from-europe`, `application-answer-bank`, `interview`, `rejected-what-next`, `us-fellowships` |
-| `accelerator-selection` | accelerator, incubator or none; what each takes; red flags in the agreement | `accelerator-or-incubator`, `what-you-give-up`, `accelerator-red-flags` |
-| `grants-and-programmes` | European grants and programmes: eligibility, shortlist, calendar, application review | programme catalogue (114 entries), `grant-glossary`, `grant-adviser`, `eic-pre-accelerator`, `eic-accelerator`, `eit`, `programmes-for-women-founders`, `open-source-grants`, `germany-programmes` and 11 more |
+| `accelerator-selection` | accelerator, incubator or none; what each takes; red flags in the agreement | `what-you-give-up`, `accelerator-red-flags` |
+| `grants-and-programmes` | European grants and programmes: eligibility, shortlist, calendar, application review | programme catalogue, `grant-glossary`, `grant-adviser`, `eic-pre-accelerator`, `eic-accelerator`, `eit`, `programmes-for-women-founders`, `open-source-grants`, `germany-programmes` and 11 more |
 | `exit-or-shutdown` | selling a small company, or closing one properly | `selling-a-company`, `closing-a-company` |
 
 ## AI at work and the founder
@@ -120,7 +120,7 @@ Every skill in the collection, by stage: when to use it and which Startup Cookbo
 | Skill | Use it for | Cookbook tools shipped |
 |---|---|---|
 | `ai-for-founders` | what to delegate to AI, customer data rules, checking answers, team policy | `what-to-delegate-to-ai`, `ai-starter-toolset`, `customer-data-in-ai`, `checking-ai-answers` |
-| `skill-authoring` | write, vet and test your own skill | `agents-and-skills`, `using-cookbook-skills`, `testing-a-skill` |
+| `skill-authoring` | write, vet and test your own skill | `agents-and-skills`, `using-cookbook-skills`, `testing-a-skill`, `what-to-delegate-to-ai` |
 | `founder-wellbeing` | tired or burning out, sleep and hours, the talk with family, where to get help | `where-to-get-help`, `founder-mental-health`, `burnout-or-tiredness`, `sleep-and-working-hours`, `talking-to-family` |
 
 ## The whole route, with gates
@@ -148,20 +148,44 @@ All paths are inside `startup/` in the founder's project. Read a related skill's
 | `build/` | `mvp-scope` |
 | `company/` | `company-formation` |
 | `compliance/` | `corporate-compliance` |
-| `documents/` | `company-documents` |
+| `contracts/<customer>/` | `b2b-contracts`, `contract-review`, `ai-agent-liability` (the annex on the agent) |
+| `contracts/playbook.md` | `contract-review` |
+| `customers/` | `onboarding-and-retention` |
+| `documents/` | `company-documents`; `employment-documents` adds its papers to the register |
 | `domain-and-email/` | `domain-and-email` |
 | `exit/` | `exit-or-shutdown` |
 | `expansion/` | `partnerships-and-expansion` |
 | `founder/` | `founder-wellbeing` |
-| `founders/` | `cofounder-conflict`, `cofounder-search`, `founders-agreement` |
-| `funding/` | `accelerator-selection`, `cap-table-and-terms`, `financial-model`, `fundraising-strategy`, `grants-and-programmes`, `pitch-deck`, `shareholders-agreement`, `yc-application` |
+| `founders/` | `cofounder-search`, `founders-agreement` |
+| `founders/conflict/` | `cofounder-conflict` |
+| `funding/` | `fundraising-strategy`, `cap-table-and-terms`, `shareholders-agreement`, `financial-model`, `yc-application` (answer bank, fellowships) |
+| `funding/accelerators/` | `accelerator-selection` |
+| `funding/pitch/` | `pitch-deck` |
+| `funding/programmes/` | `grants-and-programmes` |
+| `funding/yc/` | `yc-application` |
+| `gtm/` | `go-to-market` |
 | `ideas/` | `startup-ideas` |
 | `interviews/` | `customer-interviews` |
 | `landing-page/` | `landing-page` |
 | `launch/` | `launch-readiness` |
-| `legal/` | `ai-act-check`, `cookie-consent`, `data-processing-agreement`, `ip-and-open-source`, `legal-docs-audit`, `privacy-policy`, `regulated-product-check`, `terms-of-service` |
+| `launch/app-store/` | `app-store-launch` |
+| `legal/` (the documents themselves) | `privacy-policy`, `terms-of-service` |
+| `legal/ai-act/` | `ai-act-check` |
+| `legal/ai-agent/` | `ai-agent-liability` |
+| `legal/audit/` | `legal-docs-audit` |
+| `legal/claims/` | `honest-marketing` |
+| `legal/consent/` | `consent-and-forms` |
+| `legal/cookies/` | `cookie-consent` |
+| `legal/cra/` | `cyber-resilience-act` |
+| `legal/data-act/` | `data-act-and-switching` |
+| `legal/data-map/` | `data-map-and-vendors` |
+| `legal/dpa/` | `data-processing-agreement` |
+| `legal/ip/` | `ip-and-open-source` |
+| `legal/launch-check/` | `launch-compliance-check` |
+| `legal/regulated/` | `regulated-product-check` |
+| `legal/returns/` | `returns-and-refunds` |
+| `legal/reviews/` | `specialist-review` |
 | `market/` | `market-and-competitors` |
-| `gtm/` | `go-to-market` |
 | `marketing/` | `marketing-channel` |
 | `metrics/` | `metrics-and-pmf` |
 | `numbers/` | `runway-and-unit-economics` |
@@ -172,8 +196,12 @@ All paths are inside `startup/` in the founder's project. Read a related skill's
 | `pricing/` | `pricing` |
 | `sales/` | `first-customers` |
 | `search/` | `seo-and-ai-search` |
+| `security/` | `security-questionnaire`, `incident-and-breach-response` |
 | `skills/` | `skill-authoring` |
+| `support/` | `community-and-support` (the help map), `customer-support` (your customers' cases) |
 | `taxes/` | `startup-taxes-europe` |
-| `team/` | `first-hire`, `employment-documents`, `employee-options` |
+| `team/<role>/` | `first-hire`, `employment-documents` |
+| `team/equity/` | `employee-options` |
+| `team/feedback/`, `team/handbook/` | `first-hire`; `employment-documents` |
 | `validation/` | `idea-validation` |
 | `waitlist/` | `waitlist` |

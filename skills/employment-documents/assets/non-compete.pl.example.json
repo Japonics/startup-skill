@@ -16,5 +16,5 @@
   "noncompete_percent": 30,
   "pay_by": 10,
   "withdrawal": false,
-  "withdrawal_until": "ostatni dzień zatrudnienia"
+  "withdrawal_until": "w ostatnim dniu zatrudnienia"
 }

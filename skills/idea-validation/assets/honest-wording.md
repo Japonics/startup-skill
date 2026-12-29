@@ -57,7 +57,7 @@ When the sample is reached, replace the door with "Coming soon" and "Notify me",
 
 Above the field: "Leave your email and we will write to you once, when [product] opens in [country]. We may also ask if you have 15 minutes to tell us how you handle [problem] today."
 
-One question (optional): "How do you deal with [problem] at the moment?"
+One question (optional): "How do you deal with [problem] today?"
 
 Separate box, empty by default, only if other emails are intended: "[ ] I would also like occasional news from [name] about [topic]."
 
@@ -72,6 +72,8 @@ Under the form: "[Name or company, address] keeps your email address to tell you
 "You are ordering [product] before it is finished. Price: [total price including tax]. We will deliver by [date]. You can cancel for a full refund at any time before delivery, and within 14 days after it. If we cannot deliver by [date] we will tell you and refund you in full unless you choose to wait. Seller: [name, address, email, phone]."
 
 Button: "Pre-order and pay [price]".
+
+On the page and in the confirmation email, for as long as the buyer can withdraw: a link "Withdraw from contract here", then a page that asks only for the name, the order and an email address, with the button "Confirm withdrawal", then an automatic receipt with the content, date and time (Directive 2011/83/EU, Art. 11a). `returns-and-refunds` has the full texts and the national labels.
 
 ## Manual service
 

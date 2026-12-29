@@ -55,7 +55,7 @@ Define only terms used more than once: the provider (full legal identity, regist
 
 | Settle | billing period and that it is paid in advance; the payment provider; authorisation to charge renewals; invoices and their delivery; what happens when a renewal fails: grace period in days, restricted access, and that data is not deleted at once; price changes: reasons, notice period, when they take effect, right to terminate before |
 |---|---|
-| Mandatory, consumers | auto-renewal and the conditions for ending it stated before the order (CRD Art. 6(1)(o), (p)); country rules on reminders and cancellation (France L215-1, Germany § 309 Nr. 9, Netherlands 6:236 j, UK from 1 January 2027) |
+| Mandatory, consumers | auto-renewal and the conditions for ending it stated before the order (CRD Art. 6(1)(o), (p)); country rules on reminders and cancellation (France L215-1, Germany § 309 Nr. 9, Netherlands 6:236 j, UK DMCC Act 2024 Part 4 Chapter 2) |
 | Good practice | describe the purchase path step by step, including where the customer can still correct data and that the accepted version of the terms is emailed after payment |
 | Unfair | automatic renewal with an unreasonably early deadline to object (UCTD Annex (h)); renewal for a new fixed term where national law allows only indefinite renewal with monthly cancellation |
 
@@ -104,7 +104,7 @@ The clause founders care about most and the one most often void.
 
 | Settle | open-ended or fixed; how the customer terminates (in the account and by email), when it takes effect, whether any refund is due for the unused part; how the provider terminates: notice period, and immediate termination only for listed serious breaches; account deletion as a form of termination: what is deleted when, until when it can be undone, how long data can be exported after the end; what is kept by law and for how long; backup cycle |
 |---|---|
-| Mandatory, consumers | conditions for terminating stated before the contract (CRD Art. 6(1)(o)); online cancellation functions where national law requires them (de § 312k; fr L215-1-1; nl 6:236 o; UK from 2027); on termination for lack of conformity, refund pro rata and return of the consumer's content in a common format (Directive (EU) 2019/770 Art. 16) |
+| Mandatory, consumers | conditions for terminating stated before the contract (CRD Art. 6(1)(o)); online cancellation functions where national law requires them (de § 312k; fr L215-1-1; nl 6:236 o; uk DMCC Act 2024 s. 260); on termination for lack of conformity, refund pro rata and return of the consumer's content in a common format (Directive (EU) 2019/770 Art. 16) |
 | Mandatory, cloud services | switching or erasure on request with at most two months' notice, a transition of at most 30 calendar days, at least 30 calendar days to retrieve data, full erasure, lists of what can and cannot be exported, charges (Data Act Arts 25, 29). `references/case-b2b-saas.md` section 4 |
 | Consistency | every period here must equal the one in the privacy policy and the processing agreement |
 | Unfair | provider may end an open-ended contract without reasonable notice (UCTD Annex (g)); cancellation only by letter or phone when signup was online; data deleted at once at the end, or export only for a fee; keeping prepaid sums when the provider ends the contract without cause (Annex (d), (f)) |
@@ -121,7 +121,7 @@ The clause founders care about most and the one most often void.
 
 | Settle | the 14 days and when they start; every way to withdraw: the online function, email, the form; acknowledgement; refund in 14 days by the same method; for subscriptions the charge for days used, if the express request was collected; for downloads and one-off services the loss of the right, with the three conditions; that a free contract can be withdrawn from at no cost |
 |---|---|
-| Mandatory | CRD Arts 6(1)(h), (k), 9 to 16; the online withdrawal function (Art. 11a) in countries that apply it; the model form annexed (Annex I(B)), taken from the national act in the document's language |
+| Mandatory | CRD Arts 6(1)(h), (k), 9 to 16; the online withdrawal function (Art. 11a) through the national act; the model form annexed (Annex I(B)), taken from the national act in the document's language |
 | B2B | state that businesses have no right of withdrawal, what they have instead (trial, monthly termination), and the carve-out for protected sole traders |
 | Unfair | "no refunds"; loss of the right "on login" for a subscription; withdrawal only through a form |
 
@@ -141,7 +141,7 @@ Details and the evidence to keep: `references/acceptance-and-changes.md`.
 | Settle | governing law; court for B2B disputes; for consumers the sentence that the choice of law does not take away the mandatory protection of their country, and courts under the general rules; the out-of-court bodies available |
 |---|---|
 | Mandatory | Rome I Art. 6(2); Brussels I bis Arts 18 and 19; information on out-of-court redress (CRD Art. 6(1)(t)); national duties to name a mediator (France) or to state willingness to arbitrate (Germany, above ten employees) |
-| Remove | any link to the EU ODR platform, closed on 20 July 2025 |
+| Remove | any link to the EU ODR platform, which no longer exists |
 | Unfair | exclusive jurisdiction at the provider's seat for consumers (UCTD Annex (q); pl art. 385(3) pkt 23); mandatory arbitration for consumers; a choice-of-law clause that hides the consumer's home protection (CJEU C-191/15) |
 
 ## 15. Annexes

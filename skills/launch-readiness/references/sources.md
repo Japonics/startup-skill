@@ -7,39 +7,42 @@ How to read this page: a source under "Opened for this skill" was opened by the 
 ## Opened for this skill
 
 ### Frame for the code review
-- [OWASP Top 10:2025](https://top10.owasp.org/2025) — the ten categories and their order, used as the review frame (opened 2026-12-24)
-- [OWASP Top 10:2025, Introduction](https://top10.owasp.org/2025/0x00_2025-Introduction/) — what changed since 2021: supply chain category widened, exceptional conditions added, SSRF folded into access control (opened 2026-12-24)
-- [OWASP Application Security Verification Standard](https://asvs.owasp.org/) — current stable version 5.0.0, published 30 May 2025 (opened 2026-12-24)
-- [OWASP ASVS 5.0.0: What is the ASVS](https://github.com/OWASP/ASVS/blob/v5.0.0/5.0/en/0x03-What-is-the-ASVS.md) — meaning of Levels 1 to 3, share of requirements per level, how to cite a requirement with its version (opened 2026-12-24)
-- [OWASP Cheat Sheet Series: Logging](https://cheatsheetseries.owasp.org/cheatsheets/Logging_Cheat_Sheet.html) — which events to log and which data to keep out of logs (opened 2026-12-24)
-- [Veracode: 2026 GenAI Code Security Report](https://www.veracode.com/blog/2026-genai-code-security-report-ai-risk) — which kinds of weakness AI-written code shows most often; the vendor's interest is stated (opened 2026-12-24)
+- [OWASP Top 10:2025](https://top10.owasp.org/2025): the ten categories and their order, used as the review frame (opened 2026-12-24)
+- [OWASP Top 10:2025, Introduction](https://top10.owasp.org/2025/0x00_2025-Introduction/): Changes against the earlier edition: supply chain category widened, exceptional conditions added, SSRF folded into access control. (opened 2026-12-24)
+- [OWASP Application Security Verification Standard](https://asvs.owasp.org/): The standard and its current stable version. (opened 2026-12-24)
+- [OWASP ASVS 5.0.0: What is the ASVS](https://github.com/OWASP/ASVS/blob/v5.0.0/5.0/en/0x03-What-is-the-ASVS.md): meaning of Levels 1 to 3, share of requirements per level, how to cite a requirement with its version (opened 2026-12-24)
+- [OWASP Cheat Sheet Series: Logging](https://cheatsheetseries.owasp.org/cheatsheets/Logging_Cheat_Sheet.html): which events to log and which data to keep out of logs (opened 2026-12-24)
+- [Veracode: GenAI Code Security Report](https://www.veracode.com/blog/2026-genai-code-security-report-ai-risk): which kinds of weakness AI-written code shows most often; the vendor's interest is stated (opened 2026-12-24)
 
 ### Vendors' own security documentation
-- [Supabase: Row Level Security](https://supabase.com/docs/guides/database/postgres/row-level-security) — when to enable it, tables without it, empty auth.uid(), user_metadata, views, key roles (opened 2026-12-24)
-- [Supabase: API keys](https://supabase.com/docs/guides/api/api-keys) — publishable and secret keys, legacy JWT keys and their planned deprecation, what to do after a leak (opened 2026-12-24)
-- [Supabase: Database backups](https://supabase.com/docs/guides/platform/backups) — retention by plan, point-in-time recovery, storage objects not included, deletion of a project deletes backups (opened 2026-12-24)
-- [Supabase: Production checklist](https://supabase.com/docs/guides/deployment/going-into-prod) — custom SMTP and the built-in email limit, auth rate limits, CAPTCHA, free projects paused when idle (opened 2026-12-24)
-- [Firebase: Fix insecure rules](https://firebase.google.com/docs/rules/insecure-rules) — open rules, rules that only check sign-in, inherited rules in the Realtime Database (opened 2026-12-24)
-- [Stripe: API keys](https://docs.stripe.com/keys) — publishable, secret and restricted keys, least privilege, rotation with a grace period, webhook signing secrets (opened 2026-12-24)
-- [GitHub: Removing sensitive data from a repository](https://docs.github.com/en/authentication/keeping-your-account-and-data-secure/removing-sensitive-data-from-a-repository) — revoke or rotate first; why rewriting history is not enough; how to avoid the next accident (opened 2026-12-24)
-- [GitHub: About secret scanning](https://docs.github.com/en/code-security/secret-scanning/introduction/about-secret-scanning) — free on public repositories, paid for private organisation repositories (opened 2026-12-24)
-- [Lovable: Security](https://docs.lovable.dev/features/security) — what the builder's checks cover and the statement that the owner stays responsible (opened 2026-12-24)
-- [Lovable: Cloud](https://docs.lovable.dev/features/cloud) — removing a database deletes backups, accounts and files (opened 2026-12-24)
-- [CISA: Require multifactor authentication](https://www.cisa.gov/secure-our-world/require-multifactor-authentication) — ranking of second factors and which accounts to protect first (opened 2026-12-24)
+- [Supabase: Row Level Security](https://supabase.com/docs/guides/database/postgres/row-level-security): when to enable it, tables without it, empty auth.uid(), user_metadata, views, key roles (opened 2026-12-24)
+- [Supabase: API keys](https://supabase.com/docs/guides/api/api-keys): publishable and secret keys, legacy JWT keys and their planned deprecation, what to do after a leak (opened 2026-12-24)
+- [Supabase: Database backups](https://supabase.com/docs/guides/platform/backups): retention by plan, point-in-time recovery, storage objects not included, deletion of a project deletes backups (opened 2026-12-24)
+- [Supabase: Production checklist](https://supabase.com/docs/guides/deployment/going-into-prod): custom SMTP and the built-in email limit, auth rate limits, CAPTCHA, free projects paused when idle (opened 2026-12-24)
+- [Firebase: Fix insecure rules](https://firebase.google.com/docs/rules/insecure-rules): open rules, rules that only check sign-in, inherited rules in the Realtime Database (opened 2026-12-24)
+- [Stripe: API keys](https://docs.stripe.com/keys): publishable, secret and restricted keys, least privilege, rotation with a grace period, webhook signing secrets (opened 2026-12-24)
+- [GitHub: Removing sensitive data from a repository](https://docs.github.com/en/authentication/keeping-your-account-and-data-secure/removing-sensitive-data-from-a-repository): revoke or rotate first; why rewriting history is not enough; how to avoid the next accident (opened 2026-12-24)
+- [GitHub: About secret scanning](https://docs.github.com/en/code-security/secret-scanning/introduction/about-secret-scanning): free on public repositories, paid for private organisation repositories (opened 2026-12-24)
+- [Lovable: Security](https://docs.lovable.dev/features/security): what the builder's checks cover and the statement that the owner stays responsible (opened 2026-12-24)
+- [Lovable: Cloud](https://docs.lovable.dev/features/cloud): removing a database deletes backups, accounts and files (opened 2026-12-24)
+- [CISA: Require multifactor authentication](https://www.cisa.gov/secure-our-world/require-multifactor-authentication): ranking of second factors and which accounts to protect first (opened 2026-12-24)
 
 ### Law
-- [GDPR, Art. 32 (security of processing)](https://gdpr-info.eu/art-32-gdpr/) — the measures named in 32(1) and the risks in 32(2) (opened 2026-12-24)
-- [GDPR, Art. 33 (notification of a breach)](https://gdpr-info.eu/art-33-gdpr/) — 72 hours, content of the notice, processor's duty, breach register (opened 2026-12-24)
-- [EDPB: Guidelines 9/2022 on personal data breach notification](https://www.edpb.europa.eu/our-work-tools/our-documents/guidelines/guidelines-92022-personal-data-breach-notification-under_en) — existence and version (2.0, 2023) of the guidance to read before an incident; the PDF itself was not read (opened 2026-12-24)
-- [Directive (EU) 2022/2555 (NIS2)](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:32022L2555) — Art. 2 scope and size, Art. 21(2) measures, Art. 23(4) reporting stages, Art. 41 dates, annex sectors relevant to software companies (opened 2026-12-24)
-- [Regulation (EU) 2024/2847 (Cyber Resilience Act)](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:32024R2847) — recitals 11, 12, 15, 18 on hosted services and open source, Art. 13(8) support period, Art. 14 reporting, Art. 64 penalties, Art. 69 and 71 dates (opened 2026-12-24)
-- [European Commission: Cyber Resilience Act](https://digital-strategy.ec.europa.eu/en/policies/cyber-resilience-act) — status, timetable and guidance for manufacturers (opened 2026-12-24)
+- [GDPR, Art. 32 (security of processing)](https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX:32016R0679#art_32): the measures named in 32(1) and the risks in 32(2) (opened 2026-12-24)
+- [GDPR, Art. 33 (notification of a breach)](https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX:32016R0679#art_33): 72 hours, content of the notice, processor's duty, breach register (opened 2026-12-24)
+- [EDPB: Guidelines 9/2022 on personal data breach notification](https://www.edpb.europa.eu/our-work-tools/our-documents/guidelines/guidelines-92022-personal-data-breach-notification-under_en): The guidance to read before an incident. Take the newest version. (opened 2026-12-24)
+- [Directive (EU) 2022/2555 (NIS2)](https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX:32022L2555): Art. 2 scope and size, Art. 21(2) measures, Art. 23(4) reporting stages, annex sectors relevant to software companies. (opened 2026-12-28)
+- [Regulation (EU) 2024/2847 (Cyber Resilience Act)](https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX:32024R2847): recitals 11, 12, 15, 18 on hosted services and open source, Art. 13(8) support period, Art. 14 reporting, Art. 64 penalties, Art. 69 and 71 dates (opened 2026-12-28)
+- [European Commission: Cyber Resilience Act](https://digital-strategy.ec.europa.eu/en/policies/cyber-resilience-act): Stages of application and guidance for manufacturers. (opened 2026-12-24)
+- [Commission Recommendation 2003/361/EC, size of companies](https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX:32003H0361): Annex, Art. 2: limits for small and medium-sized. (opened 2026-12-28)
+- [European Commission: NIS2 transposition by country](https://digital-strategy.ec.europa.eu/en/policies/nis-transposition): National acts. (opened 2026-12-28)
+- [Commission notice C/2026/6013: guidance on the Cyber Resilience Act](https://eur-lex.europa.eu/eli/C/2026/6013/oj): Not binding. Points 55 to 57 on paid support for open source. (opened 2026-12-28)
 
 ### Dependence on suppliers
-- [OpenAI: Deprecations](https://developers.openai.com/api/docs/deprecations) — notice periods for generally available, specialised and preview models (opened 2026-12-24)
-- [Claude Platform: Model deprecations](https://platform.claude.com/docs/en/about-claude/model-deprecations) — minimum notice, how customers are told, what happens after retirement (opened 2026-12-24)
-- [Lemon Squeezy: Saying goodbye](https://www.lemonsqueezy.com/blog/saying-goodbye-to-lemon-squeezy) — a payment platform that closed and gave its stores months to move (opened 2026-12-24)
-- [Stripe: giropay (deprecated)](https://docs.stripe.com/payments/giropay) — an example of a payment method ending (opened 2026-12-24)
+- [OpenAI: Deprecations](https://developers.openai.com/api/docs/deprecations): notice periods for generally available, specialised and preview models (opened 2026-12-24)
+- [Claude Platform: Model deprecations](https://platform.claude.com/docs/en/about-claude/model-deprecations): minimum notice, how customers are told, what happens after retirement (opened 2026-12-24)
+- [Lemon Squeezy: Saying goodbye](https://www.lemonsqueezy.com/blog/saying-goodbye-to-lemon-squeezy): a payment platform that closed and gave its stores months to move (opened 2026-12-24)
+- [Stripe: giropay (deprecated)](https://docs.stripe.com/payments/giropay): an example of a payment method ending (opened 2026-12-24)
 
 ## From the Startup Cookbook
 
@@ -58,7 +61,7 @@ _checked 2026-12-22, awaiting a lawyer's review_
 
 - [CISA: Implementing Phishing-Resistant MFA](https://www.cisa.gov/sites/default/files/publications/fact-sheet-implementing-phishing-resistant-mfa-508c.pdf)
 - [GitHub: Removing sensitive data from a repository](https://docs.github.com/en/authentication/keeping-your-account-and-data-secure/removing-sensitive-data-from-a-repository)
-- [GDPR, art. 33 (reporting a breach)](https://gdpr-info.eu/art-33-gdpr/)
+- [GDPR, art. 33 (reporting a breach)](https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX:32016R0679#art_33)
 - [moje.cert.pl](https://moje.cert.pl/)
 - [NCSC (UK): Updating your approach to passwords](https://www.ncsc.gov.uk/collection/passwords/updating-your-approach)
 - [NCSC (UK): Three random words](https://www.ncsc.gov.uk/blog-post/three-random-words-or-thinkrandom-0)

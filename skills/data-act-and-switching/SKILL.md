@@ -12,7 +12,14 @@ metadata:
 # Data Act and switching
 
 <!-- review:start -->
-> **Review required.** The result is a working draft, not legal, tax or accounting advice. Before the founder publishes, signs, files or pays anything based on it, a lawyer qualified in the right country must check it. Say this in your reply every time, and keep the draft status line at the top of each document until the founder names who reviewed it and when.
+> **Review required.** This skill makes a base to work from, not a document ready to use, and it does not replace a lawyer. Never call a result final, safe, compliant or ready to sign. Keep the draft status line at the top of each document until the founder names who reviewed it and when.
+>
+> **End every reply that has a legal, tax or accounting side with this note**, in the founder's language, also when you only answer a question and write no file. Fill in the brackets:
+>
+> - English: "This is a starting point, not legal or tax advice and not a document ready to use. Confirm it with a lawyer in [country] before you publish, sign, file or pay. Ask first about: [the points that matter most here]."
+> - Polish: "To baza do dalszej pracy, a nie porada prawna ani podatkowa i nie dokument gotowy do użycia. Potwierdź to z prawnikiem ([kraj]), zanim coś opublikujesz, podpiszesz, złożysz lub zapłacisz. Zapytaj najpierw o: [najważniejsze punkty]."
+>
+> **Check the law on the day.** This skill gives rules, article numbers and places, not the state of the law today. Before you rely on a rule, open its text through `references/official-sources.md`, see whether it applies and since when, and write the page and the day into the result.
 <!-- review:end -->
 
 The founder leaves with a clear answer on what applies, a contract annex a customer can sign after the review, an export that was tested, and one public page. Or, as a customer, with a letter, a calendar and an exit plan to leave a vendor without losing data.
@@ -26,8 +33,8 @@ This skill does not promise that an early termination penalty will hold, does no
 3. **Known, assumed, unknown.** Mark every important statement as one of the three. An assumption is never written as a fact.
 4. **Say the uncomfortable thing.** If the evidence says stop, wait or start over, say so first and plainly, then show the evidence.
 5. **Nothing invented.** No made-up numbers, quotes, customers, statistics, legal provisions or links. If you cannot support it, say what to check and where.
-6. **No stale figures.** Programme amounts, deadlines, prices, tax rates and fees change, so this skill leaves them out or marks them as historical. Before you state a current figure, open the official page and say where and when you read it. If you cannot open it, give the link and no number.
-7. **A specialist must check it.** This is general information, not legal, tax, financial or medical advice. When the result has legal, tax or accounting effect, tell the founder plainly that a lawyer, tax adviser or accountant in the right country must review it before they publish, sign, file or pay, and say what to bring.
+6. **Nothing stale.** Laws, rates, fees, deadlines, prices, programme terms and platform rules change, so this skill gives the rule and the place to read it, not today's state. Before you say that a rule applies now, or name a current figure, open the official page and say where and when you read it. If you cannot open it, give the link and say the point is unchecked.
+7. **A base, not a finished document.** Everything here is general information and working material, not legal, tax, financial or medical advice, and never ready to use as it is. Whenever an answer has a legal, tax or accounting side, a short answer in chat included, end it with a note in the founder's language: this is a starting point, a lawyer, tax adviser or accountant in the right country must confirm it before they publish, sign, file or pay, and these are the points to ask about.
 8. **Protect people's data.** Do not put customers' or employees' personal data, secrets or credentials into prompts, searches or files you publish.
 9. **Do the work.** Ask at most five questions, then produce the result. Prefer a finished draft with marked gaps over a list of things the founder could do.
 
@@ -44,7 +51,7 @@ The same rights work for the founder. A startup is a cloud customer long before 
 
 1. Read `startup/brief.md`, `startup/decisions.md`, contracts and terms under `startup/legal/` and `startup/contracts/`, the data map and vendor list, and exit plans under `startup/launch/`. Do not ask for what is there.
 2. Decide the mode: **provider** (own service), **device** (connected product or its app), **customer** (leave or sign with a vendor), or **one question**. If a customer's switching request is waiting, start with step 7 of the provider workflow: two periods are running.
-3. Open the state of the law: EUR-Lex for amendments to 32023R2854 and the file of COM(2025) 837. Say on which day you looked. If you cannot open it, say so and use the state of this skill with its date.
+3. **Read the dates first.** Open [Regulation (EU) 2023/2854](https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX:32023R2854), current consolidated version, and read three things: Art. 50 (what applies from when), Art. 29(1) (from which day no switching charges are allowed) and Art. 31 (exemptions, in case the proposal COM(2025) 837 has changed them). Put each date with the page and the day into the founder's plan. If you cannot open it, say that the dates are unchecked and draft on the strict side: no switching charges, no exemption by size.
 4. Look at what you can reach: price page, terms, export function, help pages, database schema.
 5. Ask only what you cannot find out, at most five questions in one message: (1) countries of company and customers, companies or private persons; (2) is the service the same for all, sign up and use, or built for one customer; (3) contract length, prepayment, cancellation today; (4) what can be exported today and what cannot; (5) any device or app that controls one, and company size with linked companies.
 
@@ -66,7 +73,7 @@ The same rights work for the founder. A startup is a cloud customer long before 
 
 8. **Look at the other clauses.** Load `references/unfair-terms-and-model-clauses.md`. Remove data terms that are always unfair, give reasons and exits for those presumed unfair. Done when none of the listed kinds stays without a note.
 
-9. **Existing customers and money.** The rights cover contracts signed earlier. Plan an additional agreement or a notice. Tell the founder what share of prepaid revenue can now leave with two months' notice.
+9. **Existing customers and money.** The rights cover contracts signed earlier. Plan an additional agreement or a notice. Tell the founder what share of prepaid revenue can leave with two months' notice.
 
 10. **Hand over.** In this order: what is wrong today; what to change this week without a lawyer (stop switching charges, repair the export); what waits for the review; authority and fines for the country from `references/status-and-authorities.md`; gaps; questions for the lawyer. Append decisions to `startup/decisions.md`.
 
@@ -95,7 +102,7 @@ Offline, Python 3.9 or newer, no installation.
 python3 scripts/export_check.py start startup/legal/data-act/export-list.json
 python3 scripts/export_check.py check <export folder> startup/legal/data-act/export-list.json --manifest startup/legal/data-act/manifest.json
 
-python3 scripts/switch_dates.py 2027-02-01 --notice-days 30
+python3 scripts/switch_dates.py 2027-02-01 --notice-days 30 --charges-end <day read in Art. 29(1)>   # the first date is an example: the day the request arrived
 python3 scripts/switch_dates.py 2027-02-01 --notice-months 2 --alternative-days 90 --retrieval 45
 
 python3 scripts/document.py start assets/switching-annex.html startup/legal/data-act/annex-acme.json
@@ -106,7 +113,7 @@ python3 scripts/document.py render assets/switching-annex.html startup/legal/dat
 Markdown is enough to read, correct and discuss. When the founder asks for a file to sign or send, use `--pdf` in place of `--md`; `--docx` makes a Word file if the other side wants one.
 
 - `export_check.py` compares with your list. It cannot find a category nobody listed. An export contains personal data: check it where it is stored, do not paste it into a chat, delete copies afterwards.
-- `switch_dates.py` counts calendar days. Periods that end on a holiday are a question of the contract's law.
+- `switch_dates.py` counts calendar days. Without `--charges-end` it marks the line on switching charges as unchecked. Periods that end on a holiday are a question of the contract's law.
 - `--notes` with `render` prints the drafting notes for the founder and the lawyer only.
 
 ## Output
@@ -134,7 +141,9 @@ Under `startup/legal/data-act/`:
 - Has the export been tested with a real tenant and opened in another program?
 - Does the retrieval period start after the transition and last at least 30 days?
 - Are switching charges zero, and is the early termination charge something separate, disclosed and explained?
-- Is the proposal COM(2025) 837 called a proposal, with the day of the check?
+- Were Arts 29(1), 31 and 50 read today, with page and day in the document?
+- Is it written down whether COM(2025) 837 is still a proposal or has changed Art. 31, with the page and the day of the check?
+- Does every other article the result depends on carry the page and the day it was read (`references/official-sources.md`)?
 - Do statements about server places and foreign authorities match the vendor list?
 - Does the reply name the authority and send amounts of fines back to the national act?
 - Is every document marked as a draft without a lawyer's review?
@@ -168,4 +177,4 @@ Say this in the reply to the founder, together with what to bring. Founders who 
 
 Built on the Startup Cookbook article [Depending on a platform or an AI model](https://japonics.io/startups/cookbook/platform-dependency). It is not yet reviewed by a lawyer.
 
-The law was read at the source: Regulation (EU) 2023/2854, the proposal COM(2025) 837 and the Council's position of October 2026, Recommendation (EU) 2026/2394, the Commission's questions and answers version 1.4, the German DADG, and the Polish bill with the committee report. The final Polish text was not published on the day of reading, and Estonia's authority was not found: the text says so. Every page is in `references/sources.md`.
+The law was read at the source: Regulation (EU) 2023/2854, the proposal COM(2025) 837, Recommendation (EU) 2026/2394, the Commission's questions and answers, the German DADG and the Polish bill. `references/status-and-authorities.md` says where to find the act and the authority of each country. Every page is in `references/sources.md`.

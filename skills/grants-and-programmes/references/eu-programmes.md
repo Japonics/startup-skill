@@ -37,14 +37,14 @@ No fit in this table usually means no EU-level programme fits. That is a normal 
 - **What it is for**: taking early deep tech from laboratory proof to a demonstration close to real conditions, in countries that win less from EU research programmes. It is the step before the EIC Accelerator.
 - **Money**: a non-repayable grant paid as a lump sum, a large part of it in advance. Also free coaching and a possible Fast Track to the EIC Accelerator after a project review.
 - **Takes**: no equity. The company pays the rest of the project cost from its own resources, and financial capacity is checked before signature. Loss of SME status during the project can end the grant.
-- **For**: one company, no consortium, established in a widening country by the time of submission. The company's seat counts, not the founders' citizenship. No age limit was stated. Individuals, research organisations and subsidiaries of larger groups cannot apply. If another company owns half or more, its figures are added in the SME test.
+- **For**: one company, no consortium, established in a widening country by the time of submission. The company's seat counts, not the founders' citizenship. Look for an age limit in the call text. Individuals, research organisations and subsidiaries of larger groups cannot apply. If another company owns half or more, its figures are added in the SME test.
 - **Stage**: starts at TRL 4 and ends around TRL 6. A technology with TRL 5 completed is too mature: it goes to the EIC Accelerator.
-- **Civil use only**: costs for dual-use or defence technology are not eligible.
+- **Civil or dual use**: whether costs for dual-use or defence technology are eligible is set in the work programme and differs between EIC schemes and years. If your technology has a military use, find the sentence in the call text or ask the National Contact Point before writing.
 - **How it selects**: calls are not annual by default. One written proposal through the EU Funding and Tenders portal, remote evaluation by independent experts. Impact is judged on commercial credibility, competitors and the contribution to deep tech in widening countries, so an early business model and a first competitor analysis are needed, not a full business plan. The path from deadline to signed agreement takes many months.
-- **Attempts**: earlier rejections from the EIC Accelerator did not count here. Confirm.
+- **Attempts**: ask whether earlier rejections from the EIC Accelerator count here.
 - **Combination**: EU money managed directly by the Commission is not de minimis aid, but the same cost can never be paid twice, and national co-funding has to respect the call's rules.
 
-**Widening countries** in the EU, at the time of writing: Bulgaria, Croatia, Cyprus, Czechia, Estonia, Greece, Hungary, Latvia, Lithuania, Malta, Poland, Portugal, Romania, Slovakia, Slovenia; also the outermost regions and a list of associated countries. The list belongs to the work programme and can change: read it on the programme page.
+**Widening countries.** Mostly member states in central, eastern and southern Europe, among them Poland and Estonia; also the outermost regions and some associated countries. The list belongs to the work programme: read it in full on the programme page and find the company's country there.
 
 **Unclear on the official pages.** The programme page speaks of "SME or small mid-cap", the FAQ of SMEs only. Treat SME status as required until the call text says otherwise.
 
@@ -66,7 +66,7 @@ No fit in this table usually means no EU-level programme fits. That is a normal 
 
 **How it selects**, in steps that knock out:
 
-1. A short proposal: form, slide deck and a short video by the core team. It can be sent at any time.
+1. A short proposal: form, slide deck and a short video by the core team. It can be sent at any time; the agency may collect proposals and evaluate them in batches, so read when the next batch closes.
 2. A full proposal on fixed cut-off dates: longer form, deck, video, and annexes on finances and cap table, IP strategy, implementation plan and lump-sum budget. A technology expert meets the applicant online; a panel scores.
 3. An interview with a jury. Only company representatives and investors may attend; consultants may not.
 4. Grant agreement, and due diligence for the investment.
@@ -84,7 +84,7 @@ No fit in this table usually means no EU-level programme fits. That is a normal 
 **Typical mistakes**: no evidence that TRL 5 is completed; an improvement that is not quantified; a national market; no explanation of why private money is not enough; numbers that differ between the form, deck, video and annexes; a team that cannot defend what a consultant wrote; grant money requested for work beyond TRL 8.
 
 **Open**: https://eic.ec.europa.eu/eic-funding-opportunities/eic-accelerator_en , https://eic.ec.europa.eu/eic-frequently-asked-questions/faqs-eic-accelerator_en , https://eic.ec.europa.eu/tips-applicants-eic-accelerator_en
-**Read there now**: next cut-offs with hour and time zone; maximum grant and investment range; funding rate; limit on attempts; page and slide limits; threshold for the Seal; interview dates; topics of the current challenges; countries excluded from equity.
+**Read there now**: next cut-offs with hour and time zone; maximum grant and investment range; funding rate; limit on attempts; page and slide limits; threshold for the Seal; interview dates; topics of the current challenges; whether dual-use technology is eligible; countries excluded from equity.
 
 **Tool**: `python3 scripts/cookbook_tool.py run eic-accelerator answers=y,p,n,y,p,y,n,y` (eight answers). Below about two thirds, as a rule of thumb, do not spend an attempt.
 
@@ -184,8 +184,8 @@ Other EIC schemes (Pathfinder for research teams, Transition from research resul
 `python3 scripts/programmes.py --region eu --kind grant,incubator,fellowship,accelerator` also returns:
 
 - **ESA BIC**: a network of business incubation centres for companies that use space technology or data, or build for space. Incubation, technical support and equity-free money for product and IP. The founder applies to one centre, whose local rules apply: talk to it first. https://commercialisation.esa.int/esa-business-incubation-centres/
-- **Erasmus for Young Entrepreneurs**: a stay with an experienced entrepreneur in another country, for people about to start or who started recently. https://www.erasmus-entrepreneurs.eu/
-- **Eurostars** (R&D with a partner from another country; the national agency pays and sets part of the rules), **CASSINI**, **EUDIS** and **NATO DIANA** (space, defence and dual use), **Hello Tomorrow**. Their pages were not opened for this skill: treat the catalogue line as a pointer and read the official page in full.
+- **Erasmus for Young Entrepreneurs**: a stay with an experienced entrepreneur in another country, for people about to start or in their first years of business. https://www.erasmus-entrepreneurs.eu/
+- **Eurostars** (R&D with a partner from another country; the national agency pays and sets part of the rules), **CASSINI**, **EUDIS** and **NATO DIANA** (space, defence and dual use), **Hello Tomorrow**. The catalogue line is only a pointer: read the official page in full.
 
 ## 8. Free help before paying anyone
 

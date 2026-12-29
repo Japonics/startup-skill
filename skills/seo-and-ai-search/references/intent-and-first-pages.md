@@ -1,6 +1,6 @@
 # Search intent and the first ten pages
 
-Load this in workflow step 5. Written in December 2026.
+Load this in workflow step 5.
 
 ## First, is this the right quarter
 

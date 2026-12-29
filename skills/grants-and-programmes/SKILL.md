@@ -12,7 +12,14 @@ metadata:
 # Grants and programmes
 
 <!-- review:start -->
-> **Review required.** The result is a working draft, not legal, tax or accounting advice. Before the founder publishes, signs, files or pays anything based on it, a lawyer and an accountant or tax adviser qualified in the right country must check it. Say this in your reply every time, and keep the draft status line at the top of each document until the founder names who reviewed it and when.
+> **Review required.** This skill makes a base to work from, not a document ready to use, and it does not replace a lawyer and an accountant or tax adviser. Never call a result final, safe, compliant or ready to sign. Keep the draft status line at the top of each document until the founder names who reviewed it and when.
+>
+> **End every reply that has a legal, tax or accounting side with this note**, in the founder's language, also when you only answer a question and write no file. Fill in the brackets:
+>
+> - English: "This is a starting point, not legal or tax advice and not a document ready to use. Confirm it with a lawyer and an accountant or tax adviser in [country] before you publish, sign, file or pay. Ask first about: [the points that matter most here]."
+> - Polish: "To baza do dalszej pracy, a nie porada prawna ani podatkowa i nie dokument gotowy do użycia. Potwierdź to z prawnikiem oraz księgowością lub doradcą podatkowym ([kraj]), zanim coś opublikujesz, podpiszesz, złożysz lub zapłacisz. Zapytaj najpierw o: [najważniejsze punkty]."
+>
+> **Check the law on the day.** This skill gives rules, article numbers and places, not the state of the law today. Before you rely on a rule, open its text through `references/official-sources.md`, see whether it applies and since when, and write the page and the day into the result.
 <!-- review:end -->
 
 The founder leaves with a shortlist of public and non-dilutive money that fits their company, a calendar that says when to start, and, for the programme they choose, an application draft with a review sheet scored against the funder's own criteria. This skill does not invent eligibility, does not promise an award, does not paper over a failed condition, and says "do not apply" when that is the result.
@@ -24,8 +31,8 @@ The founder leaves with a shortlist of public and non-dilutive money that fits t
 3. **Known, assumed, unknown.** Mark every important statement as one of the three. An assumption is never written as a fact.
 4. **Say the uncomfortable thing.** If the evidence says stop, wait or start over, say so first and plainly, then show the evidence.
 5. **Nothing invented.** No made-up numbers, quotes, customers, statistics, legal provisions or links. If you cannot support it, say what to check and where.
-6. **No stale figures.** Programme amounts, deadlines, prices, tax rates and fees change, so this skill leaves them out or marks them as historical. Before you state a current figure, open the official page and say where and when you read it. If you cannot open it, give the link and no number.
-7. **A specialist must check it.** This is general information, not legal, tax, financial or medical advice. When the result has legal, tax or accounting effect, tell the founder plainly that a lawyer, tax adviser or accountant in the right country must review it before they publish, sign, file or pay, and say what to bring.
+6. **Nothing stale.** Laws, rates, fees, deadlines, prices, programme terms and platform rules change, so this skill gives the rule and the place to read it, not today's state. Before you say that a rule applies now, or name a current figure, open the official page and say where and when you read it. If you cannot open it, give the link and say the point is unchecked.
+7. **A base, not a finished document.** Everything here is general information and working material, not legal, tax, financial or medical advice, and never ready to use as it is. Whenever an answer has a legal, tax or accounting side, a short answer in chat included, end it with a note in the founder's language: this is a starting point, a lawyer, tax adviser or accountant in the right country must confirm it before they publish, sign, file or pay, and these are the points to ask about.
 8. **Protect people's data.** Do not put customers' or employees' personal data, secrets or credentials into prompts, searches or files you publish.
 9. **Do the work.** Ask at most five questions, then produce the result. Prefer a finished draft with marked gaps over a list of things the founder could do.
 
@@ -55,10 +62,10 @@ If the founder wants a review of a finished application only, go to step 7 after
 
 Load `references/eligibility-and-state-aid.md`. Fill `assets/eligibility-screen.md` with the founder's answers, each marked known, assumed or unknown.
 
-- Run the SME test with `python3 scripts/sme_status.py` whenever anyone holds 25% or more or a founder has another company. Ownership turns a six-person startup into a large enterprise more often than founders expect.
+- Run the SME test with `python3 scripts/sme_status.py` (ceilings from Art. 2 are inputs) whenever anyone holds 25% or more or a founder has another company. Ownership turns a six-person startup into a large enterprise more often than founders expect.
 - Run the de minimis calculator (`grant-glossary`) with the founder's own totals, linked companies included.
 - Check the undertaking-in-difficulty test. The exemption for young companies depends on which version of the General Block Exemption Regulation the scheme rests on: see section 4 of the reference. Check whether any project work has started.
-- Confirm each legal threshold on EUR-Lex before the founder relies on it.
+- Open the articles the result depends on before you write it: Art. 2, 3 and 6 of the SME definition, Art. 3 of the de minimis regulation, the difficulty test of the GBER the scheme rests on. The links are in the reference, further official pages in `references/official-sources.md`. Write the page and the day next to every ceiling.
 - State the TRL the founder can prove with a dated document, not the one they feel.
 
 Done when: each screening question has an answer with its evidence, you have written which groups of programmes this rules out, and every unknown on SME status, de minimis, difficulty or started work has an owner and a date. Do not move on with those four unknown.
@@ -161,7 +168,10 @@ Regions: `eu us pl de fr nl ee uk other`. Stages: `idea mvp traction`. Kinds: `a
 This skill's own scripts:
 
 ```bash
-python3 scripts/sme_status.py --staff 6 --turnover 300000 --balance 250000 --linked 400,90000000,60000000
+# ceilings as STAFF,TURNOVER,BALANCE, read today in Art. 2 of the SME definition; without them the class stays "unchecked"
+python3 scripts/sme_status.py --staff 6 --turnover 300000 --balance 250000 --linked 400,90000000,60000000 --micro <...> --small <...> --medium <...>
+# a 30% holder and the parent company behind it (partner number 1); add --public-25 when public bodies control 25% or more
+python3 scripts/sme_status.py --staff 6 --turnover 300000 --balance 250000 --partner 30,80,12000000,9000000 --partner-linked 1,500,70000000,40000000
 python3 scripts/grant_calendar.py "<id>=YYYY-MM-DD,read=YYYY-MM-DD,weeks=5,time=17:00 CET,url=https://..."
 python3 scripts/grant_calendar.py --csv deadlines.csv --out calendar.md   # columns: id,deadline,read,url,weeks,time,name
 ```
@@ -218,6 +228,7 @@ Append to `startup/decisions.md`: the decision (apply, wait, drop), the reason, 
 - Does every shortlisted programme have "read on <date>, at <url>" from this session, or the mark "not confirmed" with no figure?
 - Is every amount, rate and deadline in the files taken from an official page, and none from this skill, memory or a news site?
 - Was every reading older than 14 days repeated before the calendar was handed over?
+- Was every legal article the result depends on opened in this session, with the page and the day written next to it?
 - Are SME status, de minimis total, difficulty test and "has work started" each marked known with a document, or flagged as blocking?
 - Does the shortlist say what each programme takes, not only what it gives?
 - Does the recommendation start with the uncomfortable part, and is "do not apply" stated where the list in the reference applies?

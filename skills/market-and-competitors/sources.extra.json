@@ -151,7 +151,7 @@
         "opened": "2026-12-24"
       },
       {
-        "title": "KVK: product tariffs 2026",
+        "title": "KVK: product tariffs",
         "url": "https://www.kvk.nl/en/about-the-business-register/download-kvk-product-tariffs-2026/",
         "note": "that extracts and filed documents are paid products with a yearly tariff",
         "opened": "2026-12-24"
@@ -188,7 +188,7 @@
       {
         "title": "European Commission: European Accessibility Act",
         "url": "https://commission.europa.eu/strategy-and-policy/policies/justice-and-fundamental-rights/disability/european-accessibility-act-eaa_en",
-        "note": "Directive (EU) 2019/882 and its application from 28 June 2025",
+        "note": "Directive (EU) 2019/882 and its article on application",
         "opened": "2026-12-24"
       },
       {
@@ -196,6 +196,41 @@
         "url": "https://taxation-customs.ec.europa.eu/taxation/vat/vat-digital-age-vida_en",
         "note": "a dated change that applies in stages",
         "opened": "2026-12-24"
+      }
+    ]
+  },
+  {
+    "topic": "Law and classifications behind the lookups",
+    "sources": [
+      {
+        "title": "Court of Justice, joined cases C-37/20 and C-601/20",
+        "url": "https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX:62020CJ0037",
+        "note": "why beneficial-owner registers are not open to every member of the public",
+        "opened": "2026-12-28"
+      },
+      {
+        "title": "Directive (EU) 2024/1640, Article 12",
+        "url": "https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX:32024L1640",
+        "note": "access to beneficial-owner data for people with a legitimate interest",
+        "opened": "2026-12-28"
+      },
+      {
+        "title": "Eurostat: NACE",
+        "url": "https://ec.europa.eu/eurostat/web/nace",
+        "note": "versions of the classification and correspondence tables",
+        "opened": "2026-12-28"
+      },
+      {
+        "title": "France, Service Public Entreprendre: filing annual accounts",
+        "url": "https://entreprendre.service-public.gouv.fr/vosdroits/F31214",
+        "note": "who may keep accounts confidential",
+        "opened": "2026-12-28"
+      },
+      {
+        "title": "GOV.UK: Preparing and filing Companies House accounts",
+        "url": "https://www.gov.uk/government/publications/filing-your-companies-house-accounts/life-of-a-company-part-1-accounts",
+        "note": "what small and micro companies file",
+        "opened": "2026-12-28"
       }
     ]
   }

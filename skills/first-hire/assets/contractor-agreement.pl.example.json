@@ -25,6 +25,7 @@
   "start": "7 stycznia 2027 roku",
   "end": "31 marca 2027 roku",
   "notice_days": 14,
+  "licence_notice": "5 lat, na koniec roku kalendarzowego",
   "courts": "sąd powszechny właściwy dla siedziby Zamawiającego",
   "signature_form": "elektroniczna, kwalifikowane podpisy elektroniczne obu stron",
   "results": [

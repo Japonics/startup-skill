@@ -1,3 +1,5 @@
+Status: draft. Not reviewed by a lawyer or accountant. Do not sign, file or rely on it before review.
+
 # Brief for the lawyer: [sale / closure / possible insolvency]
 
 One page. Send it before the meeting. No personal data of employees or customers: roles and counts are enough.

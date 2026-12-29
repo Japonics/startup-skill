@@ -9,7 +9,7 @@ security review: it cannot know who should be allowed to see what in your produc
 
     repo_scan.py PATH                  scan the working tree (tracked and unignored files)
     repo_scan.py PATH --history        also scan lines ever added in git history, for secrets
-    repo_scan.py PATH --licences       also list licences of installed npm dependencies
+    repo_scan.py PATH --licences       also check licences of installed npm packages, with what they pull in
     repo_scan.py PATH --json           machine-readable output
     repo_scan.py PATH --fail-on high   exit code 1 if a finding at that level or above exists
 
@@ -166,14 +166,17 @@ def jwt_role(token):
         return None
 
 
-def scan_line_for_secrets(line):
-    """Yields (kind, level, masked preview, advice) for one line of text."""
+ENV_EXAMPLE = re.compile(r"\.(example|sample|template|dist|defaults)$")
+
+
+def scan_line_for_secrets(line, example_file=False):
+    """Yields (kind, level, masked preview, advice) for one line. In a file like .env.example a placeholder is never a finding."""
     if "repo-scan: ignore" in line:
         return
     for kind, level, pattern, advice in SECRETS:
         for match in re.finditer(pattern, line):
             secret = match.group(1) if match.groups() else match.group(0)
-            if level != "critical" and PLACEHOLDER.search(secret):
+            if (level != "critical" or example_file) and PLACEHOLDER.search(secret):
                 continue
             if kind == "Password or secret assigned in code" and (
                     re.search(r"process\.env|os\.environ|getenv|\$\{|\{\{|import\.meta", line)
@@ -253,11 +256,11 @@ def scan_tree(root, with_licences):
             sql_files.append((name, text))
         if "supabase" in text[:20000].lower():
             supabase = True
-        env_example = bool(re.search(r"\.(example|sample|template|dist|defaults)$", base))
+        env_example = bool(ENV_EXAMPLE.search(base))
         for number, line in enumerate(text.splitlines(), 1):
             if len(line) > 5000:
                 continue
-            for kind, level, preview, advice in scan_line_for_secrets(line):
+            for kind, level, preview, advice in scan_line_for_secrets(line, env_example):
                 if env_example and level != "critical":
                     continue
                 findings.append(finding(level, kind, name, number, preview, advice))
@@ -309,6 +312,35 @@ def scan_tree(root, with_licences):
     return findings, notes
 
 
+def installed_packages(folder, wanted):
+    """(name, metadata, brought in by) for every package the production dependencies need, found the way Node finds them."""
+    queue = [(package, folder, "") for package in sorted(wanted)]
+    seen, absent = set(), set()
+    result = []
+    while queue:
+        package, start, parent = queue.pop(0)
+        place = next((base / "node_modules" / package for base in (start, *start.parents)
+                      if (base / "node_modules" / package / "package.json").is_file()), None)
+        if place is None:
+            absent.add(package)
+            continue
+        place = place.resolve()
+        if place in seen:
+            continue
+        seen.add(place)
+        try:
+            meta = json.loads((place / "package.json").read_text(encoding="utf-8"))
+        except (OSError, ValueError):
+            meta = None
+        if not isinstance(meta, dict):
+            absent.add(package)
+            continue
+        result.append((package, meta, parent))
+        needs = meta.get("dependencies")
+        queue += [(name, place, parent or package) for name in sorted(needs if isinstance(needs, dict) else {})]
+    return result, absent
+
+
 def check_package_json(root, name, with_licences, notes):
     found = []
     try:
@@ -325,11 +357,13 @@ def check_package_json(root, name, with_licences, notes):
         if not modules.is_dir():
             notes.append(f"{name}: node_modules not installed, licences not checked. Install, then run again with --licences.")
             return found
-        for package in sorted(data.get("dependencies", {})):
-            try:
-                meta = json.loads((modules / package / "package.json").read_text(encoding="utf-8"))
-            except (OSError, ValueError):
-                continue
+        packages, absent = installed_packages((root / name).parent, data.get("dependencies", {}))
+        notes.append(f"{name}: licences of {len(packages)} installed packages read, those pulled in by others included, development packages not.")
+        if absent:
+            shown = ", ".join(sorted(absent)[:10]) + (" and more" if len(absent) > 10 else "")
+            notes.append(f"{name}: {len(absent)} packages are not installed or not readable, licence unchecked: {shown}.")
+        for package, meta, parent in packages:
+            label = f"'{package}'" + (f" (pulled in by '{parent}')" if parent else "")
             licence = meta.get("license") or meta.get("licenses") or ""
             if isinstance(licence, dict):
                 licence = licence.get("type", "")
@@ -337,14 +371,14 @@ def check_package_json(root, name, with_licences, notes):
                 licence = " OR ".join(str(item.get("type", item)) if isinstance(item, dict) else str(item) for item in licence)
             licence = str(licence)
             if not licence or licence.upper() in ("UNLICENSED", "SEE LICENSE IN LICENSE"):
-                found.append(finding("medium", f"Dependency '{package}' states no open-source licence", name, 0,
+                found.append(finding("medium", f"Dependency {label} states no open-source licence", name, 0,
                                      licence or "none", "Read its terms before shipping. No licence means no permission."))
             elif re.search(r"AGPL|SSPL|BUSL|BSL-1\.1|Commons-Clause|Elastic", licence, re.I):
-                found.append(finding("high", f"Dependency '{package}' has a licence with strong conditions", name, 0,
+                found.append(finding("high", f"Dependency {label} has a licence with strong conditions", name, 0,
                                      licence, "Network copyleft or source-available terms can reach a hosted product. "
                                      "Ask a lawyer or replace the dependency. See the ip-and-open-source skill."))
             elif re.search(r"\bL?GPL", licence, re.I):
-                found.append(finding("medium", f"Dependency '{package}' is under a copyleft licence", name, 0, licence,
+                found.append(finding("medium", f"Dependency {label} is under a copyleft licence", name, 0, licence,
                                      "Often fine for a hosted service, with conditions when you distribute code. "
                                      "Check how it is used. See the ip-and-open-source skill."))
     return found
@@ -368,7 +402,7 @@ def scan_history(root, limit):
         elif line.startswith("+") and not line.startswith("+++") and len(line) < 5000:
             if set(Path(path).parts) & SKIP_DIRS or not is_text(path):
                 continue
-            for kind, level, preview, advice in scan_line_for_secrets(line[1:]):
+            for kind, level, preview, advice in scan_line_for_secrets(line[1:], bool(ENV_EXAMPLE.search(path))):
                 if level == "low" or kind in ("Password or secret assigned in code",
                                               "Secret given a browser-visible name"):
                     continue
@@ -419,7 +453,7 @@ def main():
     parser.add_argument("path", help="folder of the repository to scan")
     parser.add_argument("--history", action="store_true", help="also scan git history for secrets")
     parser.add_argument("--history-limit", type=int, default=2000, metavar="N", help="commits to read (default 2000)")
-    parser.add_argument("--licences", action="store_true", help="check licences of installed npm dependencies")
+    parser.add_argument("--licences", action="store_true", help="check licences of installed npm packages, with what they pull in")
     parser.add_argument("--json", action="store_true", help="print JSON")
     parser.add_argument("--fail-on", choices=LEVELS, help="exit 1 if a finding at this level or above exists")
     arguments = parser.parse_args()

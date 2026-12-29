@@ -36,9 +36,14 @@ import sys
 from html.parser import HTMLParser
 from urllib.parse import urlparse
 
-LEGAL_WORDS = ("legal", "imprint", "impressum", "mentions", "nota prawna",
-               "dane firmy", "colofon", "company", "about", "o nas", "kontakt",
-               "contact", "juridisch", "õigus")
+# Names of a legal notice only. "About", "contact" or "company" say nothing about
+# whether the register details are there.
+LEGAL_WORDS = ("legal notice", "legal-notice", "legal information", "legal details",
+               "company details", "company information", "imprint", "impressum",
+               "mentions légales", "mentions-legales", "mentions legales",
+               "nota prawna", "nota-prawna", "informacje prawne", "dane firmy",
+               "dane-firmy", "colofon", "bedrijfsgegevens", "juridische informatie",
+               "õigusteave", "õiguslik teave", "ettevõtte andmed")
 PRIVACY_WORDS = ("privacy", "datenschutz", "prywatno", "confidentialit",
                  "privacyverklaring", "privaatsus", "protection des données",
                  "données personnelles")
@@ -320,7 +325,9 @@ def check(path, want_lang):
     if not any(w in link_text for w in PRIVACY_WORDS):
         add("fail", "No link that looks like a privacy policy.")
     if not any(w in link_text for w in LEGAL_WORDS) and not page.has_address:
-        add("fail", "No company details and no link to a legal notice.")
+        add("fail", "No <address> element and no link to a legal notice "
+            "(Impressum, mentions légales, nota prawna). A link to \"About\" or "
+            "\"Contact\" does not count: open it and see what it holds.")
     for href, t in page.links:
         if href in ("", "#") or href.lower().startswith("javascript:"):
             add("fail", "Link \"%s\" goes nowhere." % (t or href))

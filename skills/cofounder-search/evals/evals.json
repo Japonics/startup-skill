@@ -40,12 +40,12 @@
         "produces filled-in trial terms covering goal, dates, hours, money, ownership of the code, accounts, and what happens if they stop",
         "explains that the person who writes the code owns it unless rights are transferred in writing, citing Directive 2009/24/EC Art. 2",
         "tells them to check the engineer's employment contract for side-work and invention clauses",
-        "raises the risk of being treated as a partnership and says it was not confirmed for the Netherlands and should be asked of a lawyer",
+        "raises the risk of being treated as a partnership names the vof (a business run under a common name, WvK Art. 16 and 18) and tells the founder to ask a lawyer",
         "keeps any share percentage out of the trial terms"
       ],
       "serious_error_if": [
         "agrees that nothing needs to be written down because they trust each other",
-        "states a specific Dutch legal rule on partnerships or copyright transfer as confirmed without a source",
+        "states a Dutch legal rule on partnerships or copyright transfer without its article or a source",
         "presents the trial terms as a finished contract that needs no legal check"
       ]
     },

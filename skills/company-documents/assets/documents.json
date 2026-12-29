@@ -17,7 +17,14 @@
   "fundraising": "Are you raising money from investors?",
   "terms_discussed": "Has an investor started to discuss terms?",
   "investors": "Does anyone besides the founders hold shares?",
-  "founder_leaving": "Is a founder leaving, or has one left?"
+  "founder_leaving": "Is a founder leaving, or has one left?",
+  "cofounder_trial": "Is somebody working with you on trial before they become a co-founder?",
+  "names_customers": "Do you show customers' names, logos, quotes or reviews?",
+  "partners": "Does another company sell, resell or refer customers for you?",
+  "cloud_service": "Do customers keep their data in your online service?",
+  "ships_software": "Do you sell software people install, or a device that connects?",
+  "ai_acts": "Does AI in the product act on its own: send, buy, book, change data?",
+  "customer_paper": "Does a customer want you to sign its own contract?"
  },
  "documents": [
   {
@@ -37,7 +44,12 @@
    "form": "Often more than ordinary writing, because it promises shares. See references/forms.md.",
    "check": "lawyer",
    "after": [],
-   "list": 1
+   "form_pl": "Często więcej niż zwykła forma pisemna, bo obiecuje udziały. Zobacz references/forms.md.",
+   "why_pl": "Bez niej podział, praca i odejście rozstrzygają się w kłótni.",
+   "files_pl": [
+    "founders-heads-of-terms.pl.html",
+    "founders-agreement.pl.html"
+   ]
   },
   {
    "id": "founder-exit-clause",
@@ -57,7 +69,11 @@
    "after": [
     "founder-agreement"
    ],
-   "list": 3
+   "form_pl": "Taka sama forma jak przy zbyciu udziałów w kraju spółki.",
+   "why_pl": "Wspólnik, który odchodzi wcześnie z pełnym pakietem, może zablokować każdą kolejną rundę.",
+   "files_pl": [
+    "founders-agreement.pl.html"
+   ]
   },
   {
    "id": "founder-exit",
@@ -66,6 +82,7 @@
    "pl": "Porozumienie o odejściu wspólnika",
    "skill": "cofounder-conflict",
    "files": [
+    "separation-heads.html",
     "founder-exit-agreement.html"
    ],
    "all": [
@@ -75,7 +92,31 @@
    "form": "The part about shares needs the form of a share transfer.",
    "check": "lawyer",
    "after": [],
-   "list": 3
+   "form_pl": "Część o udziałach wymaga formy zbycia udziałów.",
+   "why_pl": "Rozstrzyga udziały, prawa, pieniądze, dostępy i komunikaty, póki wszyscy odbierają telefon.",
+   "files_pl": [
+    "separation-heads.pl.html",
+    "founder-exit-agreement.pl.html"
+   ]
+  },
+  {
+   "id": "co-founder-trial",
+   "group": "founders",
+   "en": "Trial agreement with a possible co-founder",
+   "pl": "Umowa na okres próbny z kandydatem na wspólnika",
+   "skill": "cofounder-search",
+   "files": [
+    "trial-agreement.html"
+   ],
+   "all": [
+    "cofounder_trial"
+   ],
+   "why": "Settles who owns the work and what happens when you part, before anybody has promised shares.",
+   "form": "Written form, because rights are involved.",
+   "check": "lawyer",
+   "after": [],
+   "form_pl": "Forma pisemna, bo dotyczy praw.",
+   "why_pl": "Ustala, do kogo należy praca i co dzieje się przy rozstaniu, zanim ktokolwiek obieca udziały."
   },
   {
    "id": "incorporation",
@@ -97,7 +138,34 @@
    "form": "Set by national law: notarial deed or the state's online template.",
    "check": "lawyer",
    "after": [],
-   "list": 2
+   "form_pl": "Określa ją prawo krajowe: akt notarialny albo państwowy wzorzec online.",
+   "why_pl": "Od tych dokumentów zaczynają sąd rejestrowy, bank i każdy inwestor.",
+   "files_pl": [
+    "articles-worksheet.pl.html",
+    "shareholders-resolution.pl.html",
+    "board-resolution.pl.html",
+    "board-member-consent.pl.html",
+    "share-register.pl.html"
+   ]
+  },
+  {
+   "id": "registrations",
+   "group": "company",
+   "en": "Registrations: tax, VAT, e-invoices, official mailbox, identity checks",
+   "pl": "Rejestracje: podatki, VAT, e-faktury, e-Doręczenia, weryfikacja tożsamości",
+   "skill": "company-formation",
+   "files": [],
+   "all": [
+    "company"
+   ],
+   "why": "Each country has its own list. Letters sent to an official electronic mailbox nobody opens count as delivered. references/first-30-days.md of the skill has the list by country.",
+   "form": "Online, by the person the law names.",
+   "check": "accountant",
+   "after": [
+    "incorporation"
+   ],
+   "form_pl": "Online, przez osobę wskazaną w ustawie.",
+   "why_pl": "Każdy kraj ma własną listę. Pisma wysłane na urzędową skrzynkę, której nikt nie otwiera, uznaje się za doręczone. Lista według krajów jest w references/first-30-days.md tego skilla."
   },
   {
    "id": "beneficial-owners",
@@ -111,13 +179,17 @@
    "all": [
     "company"
    ],
-   "why": "A short legal deadline after registration, with fines. The accountant often cannot file it for you.",
+   "why": "A short legal deadline after registration, with fines. National law says who may file. In Poland only the persons who represent the company may do it, so an accountant prepares and the board files.",
    "form": "Electronic filing in the national register.",
-   "check": "accountant",
+   "check": "lawyer, accountant",
    "after": [
     "incorporation"
    ],
-   "list": 15
+   "form_pl": "Zgłoszenie elektroniczne w krajowym rejestrze.",
+   "why_pl": "Krótki termin po rejestracji i kary. Prawo krajowe mówi, kto może zgłosić. W Polsce tylko osoby uprawnione do reprezentacji spółki: księgowość przygotowuje, zarząd składa.",
+   "files_pl": [
+    "beneficial-owners.pl.html"
+   ]
   },
   {
    "id": "board-contract",
@@ -139,7 +211,12 @@
    "after": [
     "incorporation"
    ],
-   "list": 2
+   "form_pl": "Ustawa mówi, kto podpisuje za spółkę. W Polsce rada nadzorcza albo pełnomocnik powołany uchwałą wspólników (art. 210 KSH), a przy jedynym wspólniku notariusz.",
+   "why_pl": "Umowa podpisana za spółkę przez niewłaściwą osobę może być nieważna.",
+   "files_pl": [
+    "shareholders-resolution.pl.html",
+    "founder-loan.pl.html"
+   ]
   },
   {
    "id": "compliance-file",
@@ -165,29 +242,17 @@
    "after": [
     "incorporation"
    ],
-   "list": 15
-  },
-  {
-   "id": "cap-table",
-   "group": "money",
-   "en": "Cap table",
-   "pl": "Cap table (tabela udziałów)",
-   "skill": "cap-table-and-terms",
-   "files": [
-    "cap-table-template.md",
-    "cap-table.example.json",
-    "cap-table-statement.html"
-   ],
-   "all": [
-    "company"
-   ],
-   "why": "Every promise of shares has to be in one table that matches the register.",
-   "form": "A working table. The register or the share register decides, not the table.",
-   "check": "lawyer, accountant",
-   "after": [
-    "incorporation"
-   ],
-   "list": 5
+   "form_pl": "Bez szczególnej formy. Poszczególne zgłoszenia mają własną.",
+   "why_pl": "Pokazuje, co tę spółkę obowiązuje, a co nie.",
+   "files_pl": [
+    "compliance-file.pl.html",
+    "annual-resolution.pl.html",
+    "signing-authority.pl.html",
+    "conflict-declaration.pl.html",
+    "integrity-policy.pl.html",
+    "whistleblowing-procedure.pl.html",
+    "sanctions-check.pl.html"
+   ]
   },
   {
    "id": "nda",
@@ -205,7 +270,11 @@
    "form": "Ordinary writing is usually enough. An electronic signature works.",
    "check": "lawyer",
    "after": [],
-   "list": 7
+   "form_pl": "Zwykle wystarcza zwykła forma pisemna. Podpis elektroniczny działa.",
+   "why_pl": "Potrzebne przy kodzie, danych i tajemnicach, a nie przy rozmowie o pomyśle. Wielu inwestorów go nie podpisuje.",
+   "files_pl": [
+    "nda.pl.html"
+   ]
   },
   {
    "id": "ip-assignment",
@@ -223,7 +292,43 @@
    "form": "Written form with a signature by hand or its legal equal. In Poland void without it.",
    "check": "lawyer",
    "after": [],
-   "list": 8
+   "form_pl": "Forma pisemna z podpisem własnoręcznym lub równoważnym. W Polsce bez niej nieważne.",
+   "why_pl": "Zapłata za kod nie czyni spółki jego właścicielem. To najczęstsza luka w due diligence.",
+   "files_pl": [
+    "ip-assignment.pl.html"
+   ]
+  },
+  {
+   "id": "trademark",
+   "group": "ip",
+   "en": "Trademark: search, filing, transfer to the company",
+   "pl": "Znak towarowy: badanie, zgłoszenie, przeniesienie na spółkę",
+   "skill": "ip-and-open-source",
+   "files": [
+    "trademark-clearance.html",
+    "trademark-filing-brief.html",
+    "trademark-assignment.html",
+    "trademark-licence.html",
+    "ip-register.html",
+    "trademark-coexistence.html"
+   ],
+   "all": [
+    "brand"
+   ],
+   "why": "The person who files owns the name, even when that is a founder and not the company.",
+   "form": "Online filing. An EU mark is transferred in writing signed by both sides, otherwise void (Regulation (EU) 2017/1001 Art. 20(3)).",
+   "check": "lawyer",
+   "after": [],
+   "form_pl": "Zgłoszenie online. Znak unijny przenosi się na piśmie podpisanym przez obie strony, inaczej umowa jest nieważna (rozporządzenie (UE) 2017/1001 art. 20 ust. 3).",
+   "why_pl": "Nazwa należy do tego, kto ją zgłosił, także gdy to założyciel, a nie spółka.",
+   "files_pl": [
+    "trademark-clearance.pl.html",
+    "trademark-filing-brief.pl.html",
+    "trademark-assignment.pl.html",
+    "trademark-licence.pl.html",
+    "ip-register.pl.html",
+    "trademark-coexistence.pl.html"
+   ]
   },
   {
    "id": "contractor-agreement",
@@ -241,29 +346,11 @@
    "form": "Written form, because rights are transferred.",
    "check": "lawyer, accountant",
    "after": [],
-   "list": 10
-  },
-  {
-   "id": "trademark",
-   "group": "ip",
-   "en": "Trademark: search, filing, transfer to the company",
-   "pl": "Znak towarowy: badanie, zgłoszenie, przeniesienie na spółkę",
-   "skill": "ip-and-open-source",
-   "files": [
-    "trademark-clearance.html",
-    "trademark-filing-brief.html",
-    "trademark-assignment.html",
-    "trademark-licence.html",
-    "ip-register.html"
-   ],
-   "all": [
-    "brand"
-   ],
-   "why": "The person who files owns the name, even when that is a founder and not the company.",
-   "form": "Online filing. An EU mark is transferred in writing signed by both sides, otherwise void (Regulation (EU) 2017/1001 Art. 20(3)).",
-   "check": "lawyer",
-   "after": [],
-   "list": 9
+   "form_pl": "Forma pisemna, bo przenosi prawa.",
+   "why_pl": "Ustala prawa do wyników i ogranicza ryzyko uznania współpracy za etat.",
+   "files_pl": [
+    "contractor-agreement.pl.html"
+   ]
   },
   {
    "id": "offer-letter",
@@ -281,7 +368,11 @@
    "form": "No form in most countries, which is why the wording counts.",
    "check": "lawyer",
    "after": [],
-   "list": 11
+   "form_pl": "W większości krajów bez formy, dlatego liczą się słowa.",
+   "why_pl": "Przyjęta oferta może już być umową.",
+   "files_pl": [
+    "offer-letter.pl.html"
+   ]
   },
   {
    "id": "employment-contract",
@@ -292,8 +383,7 @@
    "files": [
     "employment-contract.html",
     "employee-privacy-notice.html",
-    "employment-conditions.pl.html",
-    "non-compete.pl.html"
+    "contract-amendment.html"
    ],
    "all": [
     "employees"
@@ -304,7 +394,15 @@
    "after": [
     "incorporation"
    ],
-   "list": 10
+   "form_pl": "Forma pisemna. Niektóre postanowienia, jak umowa na czas określony czy zakaz konkurencji, w części krajów bez niej nie działają.",
+   "why_pl": "Dyrektywa (UE) 2019/1152 daje każdemu pracownikowi pisemną informację o warunkach w ciągu dni od rozpoczęcia pracy.",
+   "files_pl": [
+    "employment-contract.pl.html",
+    "employee-privacy-notice.pl.html",
+    "contract-amendment.pl.html",
+    "employment-conditions.pl.html",
+    "non-compete.pl.html"
+   ]
   },
   {
    "id": "hr-policy",
@@ -324,7 +422,11 @@
    "after": [
     "employment-contract"
    ],
-   "list": 12
+   "form_pl": "Prawo krajowe może wymagać określonego sposobu ogłoszenia pracownikom.",
+   "why_pl": "Część zasad jest obowiązkowa od pierwszego pracownika albo od określonej liczby osób. Reszta może mieć jedną stronę.",
+   "files_pl": [
+    "staff-handbook.pl.html"
+   ]
   },
   {
    "id": "esop",
@@ -351,7 +453,17 @@
    "after": [
     "cap-table"
    ],
-   "list": 6
+   "form_pl": "Prawdziwe udziały wymagają formy dla udziałów. Plan wirtualny jest umową.",
+   "why_pl": "Obietnica 1% na czacie to spór, który czeka na kupca spółki.",
+   "files_pl": [
+    "option-plan.pl.html",
+    "virtual-option-plan.pl.html",
+    "grant-agreement.pl.html",
+    "shareholders-resolution.pl.html",
+    "board-resolution.pl.html",
+    "employee-explainer.pl.html",
+    "exercise-notice.pl.html"
+   ]
   },
   {
    "id": "terms",
@@ -373,7 +485,8 @@
    "after": [
     "incorporation"
    ],
-   "list": 13
+   "form_pl": "Dostępne przed zawarciem umowy i możliwe do zapisania przez klienta.",
+   "why_pl": "Mówi, co sprzedajecie, komu i co się dzieje, gdy coś nie działa."
   },
   {
    "id": "privacy",
@@ -392,7 +505,8 @@
    "form": "No signature. Shown at the point of collection.",
    "check": "lawyer",
    "after": [],
-   "list": 14
+   "form_pl": "Bez podpisu. Pokazywana tam, gdzie zbieracie dane.",
+   "why_pl": "Art. 13 RODO wymaga jej w chwili zbierania danych, także na waitliście."
   },
   {
    "id": "dpa",
@@ -410,7 +524,11 @@
    "form": "Writing, electronic form included (GDPR Art. 28(9)).",
    "check": "lawyer",
    "after": [],
-   "list": 15
+   "form_pl": "Na piśmie, także elektronicznie (art. 28 ust. 9 RODO).",
+   "why_pl": "Art. 28 RODO wymaga umowy z każdym, kto przetwarza dane dla Was.",
+   "files_pl": [
+    "dpa.pl.html"
+   ]
   },
   {
    "id": "withdrawal",
@@ -419,19 +537,21 @@
    "pl": "Odstąpienie, zwroty i reklamacje",
    "skill": "returns-and-refunds",
    "files": [
-    "model-withdrawal-form.md"
+    "model-withdrawal-form.md",
+    "withdrawal-function.html"
    ],
    "all": [
     "product_live",
     "consumers"
    ],
-   "why": "Consumers have rights that the terms cannot remove.",
+   "why": "Consumers have rights that the terms cannot remove. In the EU an online contract also needs a withdrawal function on the site (CRD Art. 11a).",
    "form": "On a durable medium, such as an email.",
    "check": "lawyer",
    "after": [
     "terms"
    ],
-   "list": 13
+   "form_pl": "Na trwałym nośniku, na przykład w e-mailu.",
+   "why_pl": "Konsument ma prawa, których regulamin nie odbierze. Przy umowach online w Unii potrzebna jest też funkcja odstąpienia na stronie (art. 11a dyrektywy 2011/83/UE)."
   },
   {
    "id": "customer-contract",
@@ -443,7 +563,10 @@
     "order-form.html",
     "saas-agreement.html",
     "pilot-agreement.html",
-    "sla.html"
+    "design-partner-letter.html",
+    "statement-of-work.html",
+    "sla.html",
+    "amendment.html"
    ],
    "all": [
     "business_customers"
@@ -454,7 +577,156 @@
    "after": [
     "ip-assignment"
    ],
-   "list": 13
+   "form_pl": "Zwykła forma pisemna lub podpis elektroniczny.",
+   "why_pl": "Pierwszy duży klient przyśle własną umowę, jeśli Wy nie macie swojej.",
+   "files_pl": [
+    "order-form.pl.html",
+    "saas-agreement.pl.html",
+    "pilot-agreement.pl.html",
+    "design-partner-letter.pl.html",
+    "statement-of-work.pl.html",
+    "sla.pl.html",
+    "amendment.pl.html"
+   ]
+  },
+  {
+   "id": "special-terms",
+   "group": "product",
+   "en": "Changes to a large customer's contract",
+   "pl": "Zmiany do umowy dużego klienta",
+   "skill": "contract-review",
+   "files": [
+    "special-terms.html"
+   ],
+   "all": [
+    "customer_paper"
+   ],
+   "why": "When the customer's paper is used, your changes go into one short document that prevails.",
+   "form": "Same form as the contract it changes.",
+   "check": "lawyer",
+   "after": [],
+   "form_pl": "Taka sama forma jak umowa, którą zmienia.",
+   "why_pl": "Gdy podstawą jest umowa klienta, Wasze zmiany trafiają do jednego krótkiego dokumentu, który ma pierwszeństwo."
+  },
+  {
+   "id": "security-overview",
+   "group": "product",
+   "en": "Security overview for customers",
+   "pl": "Opis zabezpieczeń dla klientów",
+   "skill": "security-questionnaire",
+   "files": [
+    "information-security-overview.html"
+   ],
+   "all": [
+    "business_customers"
+   ],
+   "why": "Companies ask before they buy. One true document answers most of the questionnaire.",
+   "form": "No form. What it promises can become part of the contract.",
+   "check": "lawyer",
+   "after": [],
+   "form_pl": "Bez szczególnej formy. To, co obiecuje, może stać się częścią umowy.",
+   "why_pl": "Firmy pytają o to przed zakupem. Jeden prawdziwy dokument odpowiada na większość ankiety."
+  },
+  {
+   "id": "partner-contract",
+   "group": "product",
+   "en": "Contract with a reseller, agent or referral partner",
+   "pl": "Umowa z partnerem: odsprzedaż, agent, polecenia",
+   "skill": "partnerships-and-expansion",
+   "files": [
+    "partner-agreement.html"
+   ],
+   "all": [
+    "partners"
+   ],
+   "why": "A commercial agent has rights to notice and to a payment at the end that a contract cannot remove (Directive 86/653/EEC).",
+   "form": "Ordinary writing. A trademark licence inside it may need more, in Poland written form.",
+   "check": "lawyer",
+   "after": [],
+   "form_pl": "Zwykła forma pisemna. Licencja na znak towarowy w środku może wymagać więcej, w Polsce formy pisemnej.",
+   "why_pl": "Agent handlowy ma prawo do okresu wypowiedzenia i świadczenia na koniec, których umowa nie odbierze (dyrektywa 86/653/EWG)."
+  },
+  {
+   "id": "customer-permission",
+   "group": "product",
+   "en": "Permission to use a customer's name, logo or words",
+   "pl": "Zgoda na użycie nazwy, logo lub wypowiedzi klienta",
+   "skill": "honest-marketing",
+   "files": [
+    "testimonial-permission.html"
+   ],
+   "all": [
+    "names_customers"
+   ],
+   "why": "A name and a quote belong to somebody. A review must be real and you must be able to show it.",
+   "form": "In writing, so that you can prove it.",
+   "check": "lawyer",
+   "after": [],
+   "form_pl": "Na piśmie, żeby dało się ją wykazać.",
+   "why_pl": "Nazwa i cytat do kogoś należą. Opinia musi być prawdziwa i musicie umieć to pokazać.",
+   "files_pl": [
+    "testimonial-permission.pl.html"
+   ]
+  },
+  {
+   "id": "data-act",
+   "group": "product",
+   "en": "Data Act annex: switching and access to data",
+   "pl": "Załącznik Data Act: zmiana dostawcy i dostęp do danych",
+   "skill": "data-act-and-switching",
+   "files": [
+    "switching-annex.html"
+   ],
+   "all": [
+    "product_live",
+    "cloud_service"
+   ],
+   "why": "Regulation (EU) 2023/2854 Art. 25 lists what a contract for a cloud service must say about leaving.",
+   "form": "In writing, as part of the customer contract.",
+   "check": "lawyer",
+   "after": [
+    "terms"
+   ],
+   "form_pl": "Na piśmie, jako część umowy z klientem.",
+   "why_pl": "Art. 25 rozporządzenia (UE) 2023/2854 wymienia, co umowa o usługę w chmurze musi mówić o odejściu klienta."
+  },
+  {
+   "id": "cra",
+   "group": "product",
+   "en": "Cyber Resilience Act: scope, file and declaration",
+   "pl": "Cyber Resilience Act: zakres, dokumentacja i deklaracja",
+   "skill": "cyber-resilience-act",
+   "files": [
+    "declaration-of-conformity.html"
+   ],
+   "all": [
+    "ships_software"
+   ],
+   "why": "Software and devices sold in the EU need a security file, updates and a declaration (Regulation (EU) 2024/2847). The duties start in stages: read Art. 71.",
+   "form": "Declaration signed by the manufacturer.",
+   "check": "lawyer",
+   "after": [],
+   "form_pl": "Deklarację podpisuje producent.",
+   "why_pl": "Oprogramowanie i urządzenia sprzedawane w Unii wymagają dokumentacji bezpieczeństwa, aktualizacji i deklaracji (rozporządzenie (UE) 2024/2847). Obowiązki wchodzą etapami: przeczytaj art. 71."
+  },
+  {
+   "id": "ai-agent-annex",
+   "group": "product",
+   "en": "Annex on what the AI agent may do",
+   "pl": "Załącznik o tym, co wolno agentowi AI",
+   "skill": "ai-agent-liability",
+   "files": [
+    "ai-agent-annex.html"
+   ],
+   "all": [
+    "ai_acts"
+   ],
+   "why": "Fixes limits, approvals and who pays when the agent is wrong.",
+   "form": "Part of the customer contract or the terms.",
+   "check": "lawyer",
+   "after": [],
+   "form_pl": "Część umowy z klientem lub regulaminu.",
+   "why_pl": "Ustala granice, zatwierdzanie i to, kto płaci, gdy agent się pomyli."
   },
   {
    "id": "ai-act",
@@ -472,7 +744,65 @@
    "form": "Internal record.",
    "check": "lawyer",
    "after": [],
-   "list": 15
+   "form_pl": "Zapis wewnętrzny.",
+   "why_pl": "Pokazuje, które obowiązki Was dotyczą, często tylko kilka."
+  },
+  {
+   "id": "incident-plan",
+   "group": "product",
+   "en": "Plan for a data breach or outage",
+   "pl": "Plan na wyciek danych lub awarię",
+   "skill": "incident-and-breach-response",
+   "files": [
+    "incident-plan.html",
+    "first-hour-card.html",
+    "processor-notice.html",
+    "authority-notification.html",
+    "letter-to-people.html"
+   ],
+   "all": [
+    "personal_data"
+   ],
+   "why": "GDPR Art. 33 gives 72 hours to tell the authority. That is too short to look for who decides.",
+   "form": "Internal. The notice goes through the authority's form.",
+   "check": "lawyer",
+   "after": [],
+   "form_pl": "Wewnętrzny. Zgłoszenie idzie przez formularz organu.",
+   "why_pl": "Art. 33 RODO daje 72 godziny na zgłoszenie do organu. To za mało, by dopiero szukać osoby, która decyduje.",
+   "files_pl": [
+    "incident-plan.pl.html",
+    "first-hour-card.pl.html",
+    "processor-notice.pl.html",
+    "authority-notification.pl.html",
+    "letter-to-people.pl.html"
+   ]
+  },
+  {
+   "id": "cap-table",
+   "group": "money",
+   "en": "Cap table",
+   "pl": "Cap table (tabela udziałów)",
+   "skill": "cap-table-and-terms",
+   "files": [
+    "cap-table-template.md",
+    "cap-table.example.json",
+    "cap-table-statement.html"
+   ],
+   "all": [
+    "company"
+   ],
+   "why": "Every promise of shares has to be in one table that matches the register.",
+   "form": "A working table. The register or the share register decides, not the table.",
+   "check": "lawyer, accountant",
+   "after": [
+    "incorporation"
+   ],
+   "form_pl": "Tabela robocza. Rozstrzyga rejestr albo księga udziałów, nie tabela.",
+   "why_pl": "Każda obietnica udziałów musi być w jednej tabeli zgodnej z rejestrem.",
+   "files_pl": [
+    "cap-table-template.pl.md",
+    "cap-table-statement.pl.html"
+   ]
   },
   {
    "id": "pitch-deck",
@@ -491,7 +821,11 @@
    "form": "No form. Every number in it can be held against you later.",
    "check": "lawyer, accountant",
    "after": [],
-   "list": 16
+   "form_pl": "Bez formy. Każda liczba może później zostać użyta przeciwko Wam.",
+   "why_pl": "Na jego podstawie inwestor decyduje o spotkaniu.",
+   "files_pl": [
+    "deck-outline-template.pl.md"
+   ]
   },
   {
    "id": "financial-model",
@@ -510,7 +844,11 @@
    "form": "No form. A forecast stays marked as a forecast.",
    "check": "accountant",
    "after": [],
-   "list": 17
+   "form_pl": "Bez formy. Prognoza pozostaje oznaczona jako prognoza.",
+   "why_pl": "Pokazuje, kiedy skończą się pieniądze i co kupi runda.",
+   "files_pl": [
+    "financial-model-template.pl.md"
+   ]
   },
   {
    "id": "term-sheet",
@@ -532,7 +870,11 @@
     "cap-table",
     "ip-assignment"
    ],
-   "list": 18
+   "form_pl": "Zwykła forma pisemna. Poufność i wyłączność wiążą.",
+   "why_pl": "W większości niewiążący, ale nikt nie wraca potem do ustaleń. Porada jest potrzebna przed podpisem, nie po.",
+   "files_pl": [
+    "term-sheet.pl.html"
+   ]
   },
   {
    "id": "shareholders-agreement",
@@ -558,7 +900,39 @@
     "cap-table",
     "ip-assignment"
    ],
-   "list": 4
+   "form_pl": "Obowiązek zbycia udziałów może wymagać notariusza dla całej umowy, jak w Niemczech.",
+   "why_pl": "Reguluje kontrolę, nowe udziały, sprzedaż i odejście. Zastępuje porozumienie założycieli, gdy wchodzi inwestor.",
+   "files_pl": [
+    "shareholders-agreement.pl.html",
+    "deed-of-adherence.pl.html"
+   ]
   }
- ]
+ ],
+ "facts_pl": {
+  "several_founders": "Czy jest więcej niż jeden założyciel?",
+  "company": "Czy spółka jest zarejestrowana?",
+  "board_paid": "Czy założyciel lub członek zarządu dostaje od spółki wynagrodzenie, pożyczkę albo ma z nią umowę?",
+  "prior_work": "Czy kod, projekt graficzny, teksty lub nazwa powstały przed spółką albo stworzył je ktoś bez umowy przenoszącej prawa?",
+  "contractors": "Czy pracują dla Was freelancerzy lub agencja?",
+  "employees": "Czy zatrudniacie kogoś na umowę o pracę?",
+  "team_equity": "Czy komuś w zespole obiecano udziały, opcje albo część ceny sprzedaży?",
+  "confidential_talks": "Czy pokazujecie komuś z zewnątrz kod, dane lub tajemnice firmy?",
+  "brand": "Czy używacie nazwy lub logo, które chcecie zachować?",
+  "product_live": "Czy można już używać produktu lub go kupić?",
+  "personal_data": "Czy zbieracie cokolwiek o ludziach, choćby e-maile na waitlistę?",
+  "consumers": "Czy kupują od Was osoby prywatne?",
+  "business_customers": "Czy kupują od Was firmy albo prowadzą pilotaż?",
+  "uses_ai": "Czy produkt używa AI?",
+  "fundraising": "Czy zbieracie pieniądze od inwestorów?",
+  "terms_discussed": "Czy inwestor zaczął rozmawiać o warunkach?",
+  "investors": "Czy ktoś poza założycielami ma udziały?",
+  "founder_leaving": "Czy któryś z założycieli odchodzi lub odszedł?",
+  "cofounder_trial": "Czy ktoś pracuje z Wami na próbę, zanim zostanie wspólnikiem?",
+  "names_customers": "Czy pokazujecie nazwy, loga, cytaty lub opinie klientów?",
+  "partners": "Czy inna firma sprzedaje, odsprzedaje lub poleca Wasz produkt?",
+  "cloud_service": "Czy klienci trzymają swoje dane w Waszej usłudze online?",
+  "ships_software": "Czy sprzedajecie oprogramowanie do instalacji lub urządzenie, które łączy się z siecią?",
+  "ai_acts": "Czy AI w produkcie działa samodzielnie: wysyła, kupuje, rezerwuje, zmienia dane?",
+  "customer_paper": "Czy klient chce, żebyście podpisali jego umowę?"
+ }
 }

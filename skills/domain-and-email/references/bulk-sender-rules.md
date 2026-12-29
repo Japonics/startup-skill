@@ -1,6 +1,6 @@
 # What Google, Yahoo and Microsoft require from senders
 
-Written in December 2026. These are the mailbox providers' own rules, not law. They change without notice: before a first large send, open the three pages in Sources again and follow what they say, not this file.
+These are the mailbox providers' own rules, not law. They change without notice: before a first large send, open the three pages in Sources again and follow what they say, not this file.
 
 ## Contents
 
@@ -17,7 +17,7 @@ Written in December 2026. These are the mailbox providers' own rules, not law. T
 
 Google and Microsoft each publish a number of messages a day above which stricter rules apply. Yahoo publishes none. All three look at mail sent to their consumer mailboxes: gmail.com and googlemail.com; Yahoo's own; outlook.com, hotmail.com and live.com.
 
-Historical figure, December 2026, not current: more than 5,000 messages a day at Google and Microsoft. Read the current one on their pages.
+Read the number on their pages, linked in Sources, and write it down with the day.
 
 Google's page does not say how the messages are counted or whether the status ends when volume drops. Treat the status as permanent once reached, and count everything sent from the main domain and its subdomains together, because that is the cautious reading.
 
@@ -40,7 +40,7 @@ Details worth knowing:
 
 - **Google** publishes two complaint rates, one to stay under and a higher one never to reach (measured in its Postmaster Tools), sets a minimum DKIM key length and recommends 2048 bits, and wants only one address in "From".
 - **Yahoo** counts the complaint rate against mail delivered to the inbox, strongly recommends a `rua` address, and accepts a `mailto:` unsubscribe while preferring the HTTPS POST method.
-- **Microsoft** sends non-compliant high-volume mail to Junk and has announced rejection, with the error `550 5.7.515 Access denied, sending domain ... does not meet the required authentication level`. It also asks for a "From" or "Reply-To" that can receive replies, list hygiene and honest subject lines. Check on its page whether rejection has started.
+- **Microsoft** sends non-compliant high-volume mail to Junk or rejects it, with the error `550 5.7.515 Access denied, sending domain ... does not meet the required authentication level`. It also asks for a "From" or "Reply-To" that can receive replies, list hygiene and honest subject lines. Read on its page which of the two applies today.
 
 ## 3. What this means for a startup
 
@@ -80,7 +80,7 @@ A link in the body is still required: the header is for the mail program's butto
 
 ## 5. Complaint rates
 
-The tolerated rate is a few complaints in a thousand delivered messages (historical figure, December 2026, not current: 0.3% as the upper line at Google and Yahoo). With a list of 200, one person pressing "spam" is 0.5%. Small lists therefore swing wildly; what protects a small sender is who is on the list:
+The tolerated rate is a small fraction of one per cent: read it on the Google and Yahoo pages. With a list of 200, one person pressing "spam" is 0.5%. Small lists therefore swing wildly; what protects a small sender is who is on the list:
 
 - Only people who asked, with a confirmed address (double opt-in).
 - The first message arrives within days of signing up and says why they are getting it.
@@ -100,7 +100,7 @@ There is no official schedule. The principle from the providers' pages is consis
 
 ## 7. European mailbox providers
 
-Customers in Europe do not all use Gmail and Outlook. GMX and Web.de in Germany, Orange and Free in France, WP, Onet and Interia in Poland, Seznam in Czechia, KPN and Ziggo in the Netherlands each run their own filters and publish their own postmaster pages, some with stricter views on DKIM and on bulk mail. Their requirements were not opened for this skill. When a meaningful share of the list uses one of them, find that provider's postmaster page and test with a mailbox there: it costs nothing and is the only way to see the result.
+Customers in Europe do not all use Gmail and Outlook. GMX and Web.de in Germany, Orange and Free in France, WP, Onet and Interia in Poland, Seznam in Czechia, KPN and Ziggo in the Netherlands each run their own filters and publish their own postmaster pages, some with stricter views on DKIM and on bulk mail. When a meaningful share of the list uses one of them, find that provider's postmaster page and test with a mailbox there: it costs nothing and is the only way to see the result.
 
 ## 8. Law is a separate question
 
@@ -110,5 +110,5 @@ Meeting these rules makes mail deliverable, not lawful. In the EU and the UK, ma
 
 - Google: Email sender guidelines, https://support.google.com/a/answer/81126
 - Yahoo: Sender best practices, https://senders.yahooinc.com/best-practices/
-- Microsoft: Outlook's new requirements for high-volume senders (2025), https://techcommunity.microsoft.com/blog/microsoftdefenderforoffice365blog/strengthening-email-ecosystem-outlook%E2%80%99s-new-requirements-for-high%E2%80%90volume-senders/4399730
+- Microsoft: Outlook's new requirements for high-volume senders, https://techcommunity.microsoft.com/blog/microsoftdefenderforoffice365blog/strengthening-email-ecosystem-outlook%E2%80%99s-new-requirements-for-high%E2%80%90volume-senders/4399730
 - RFC 8058: Signaling One-Click Functionality for List Email Headers, https://www.rfc-editor.org/rfc/rfc8058.html

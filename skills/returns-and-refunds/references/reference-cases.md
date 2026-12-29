@@ -2,7 +2,7 @@
 
 Load this at step 6, to see what a policy for a similar product settles and where it usually fails.
 
-These cases are anonymous composites. They were drawn from the refund and withdrawal clauses in the public terms or refund pages of about a dozen software, AI and marketplace companies, read on 25 December 2026. Details are mixed and changed, no case describes one company, and the wording is ours. Do not guess a company behind a case, and do not copy a live policy: it was written for someone else's product and may be wrong for its own.
+These cases are anonymous composites. They were drawn from the refund and withdrawal clauses in the public terms or refund pages of about a dozen software, AI and marketplace companies. Details are mixed and changed, no case describes one company, and the wording is ours. Do not guess a company behind a case, and do not copy a live policy: it was written for someone else's product and may be wrong for its own.
 
 Each case has four parts: what the product is, what the policy settles well, what is missing or risky under European law, and the lesson for the founder's draft.
 
@@ -52,7 +52,7 @@ Each case has four parts: what the product is, what the policy settles well, wha
 
 **Settles well.** The renewal rule is repeated where the customer cancels. If the trial converts and the customer then never uses the product, the fee is returned on request.
 
-**Missing or risky.** The rule for a customer who did use it after the trial is "no refund", in capital letters. If the price after the trial was not made clear at the start, a consumer has 14 days again from the conversion (C-565/22), used or not. In the United Kingdom new contracts from 2027 give a second period anyway.
+**Missing or risky.** The rule for a customer who did use it after the trial is "no refund", in capital letters. If the price after the trial was not made clear at the start, a consumer has 14 days again from the conversion (C-565/22), used or not. In the United Kingdom the subscription regime gives a second period anyway for the contracts it covers (`country-layer.md`, `uk`).
 
 **Lesson.** Send a message before the first charge. Refund the first charge after a trial when someone asks within two weeks, without a debate. It costs less than the disputes.
 

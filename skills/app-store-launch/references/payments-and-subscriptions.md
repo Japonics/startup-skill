@@ -1,6 +1,6 @@
 # Payments, subscriptions, seller, tax, other ways to distribute
 
-Load this for step 6. Pages read on 2026-12-25. This part changes faster than any other: open the store's page for each region you use, on the day you decide. **No commission or fee is given here.** Read it on the page and put it into the calculation with its date.
+Load this for step 6. This part changes faster than any other: open the store's page for each region you use, on the day you decide. **No commission or fee is given here.** Read it on the page and put it into the calculation with its date.
 
 ## 1. What is sold decides the way to pay
 
@@ -20,12 +20,12 @@ B2B SaaS with invoices: the simplest version is an app with log-in, no prices, n
 
 | Region | Apple | Google |
 |---|---|---|
-| **EU** | Since 1 October 2026 one set of terms. Choice of store billing, another processor in the app, offers outside the app, or a mix, kept for 12 months for all EU storefronts. Needs an entitlement, the system's notice screen, monthly reports. If store billing is offered too, it is shown at least as prominently. The store page may not advertise the other way ([options](https://developer.apple.com/support/payment-options-on-the-app-store-in-the-eu/), [EU overview](https://developer.apple.com/support/apps-in-the-eu)) | Two programmes for the EEA: [alternative billing](https://support.google.com/googleplay/android-developer/answer/12348241) in the app and [external offers](https://support.google.com/googleplay/android-developer/answer/14372887). Enrol first. They have notice screens, reports and own support duties, and joining external offers excludes Play billing |
+| **EU** | Choice of store billing, another processor in the app, offers outside the app, or a mix, kept for 12 months for all EU storefronts. Needs an entitlement, the system's notice screen, monthly reports. If store billing is offered too, it is shown at least as prominently. The store page may not advertise the other way ([options](https://developer.apple.com/support/payment-options-on-the-app-store-in-the-eu/), [EU overview](https://developer.apple.com/support/apps-in-the-eu)) | Two programmes for the EEA: [alternative billing](https://support.google.com/googleplay/android-developer/answer/12348241) in the app and [external offers](https://support.google.com/googleplay/android-developer/answer/14372887). Enrol first. They have notice screens, reports and own support duties, and joining external offers excludes Play billing |
 | **United States** | Links to own payment are allowed without the entitlement on that storefront (3.1.1(a)) | Own [programme for content links](https://support.google.com/googleplay/android-developer/answer/16470497) |
-| **UK** | Default rules. The competition authority consulted on rules against steering limits in 2026. No final decision found on 2026-12-25 ([Apple case](https://www.gov.uk/cma-cases/apples-mobile-platform), [Google case](https://www.gov.uk/cma-cases/googles-mobile-platform)) | same |
+| **UK** | Default rules. The competition authority has open cases on limits to steering: read their state ([Apple case](https://www.gov.uk/cma-cases/apples-mobile-platform), [Google case](https://www.gov.uk/cma-cases/googles-mobile-platform)) | same |
 | **Elsewhere** | No links or hints to other ways to buy, unless the page for that country says otherwise | Default policy |
 
-Legal background: [Digital Markets Act](https://eur-lex.europa.eu/eli/reg/2022/1925/oj), Art. 5(4) (free communication of offers), 5(5) (use of what was bought elsewhere), 5(7) (no forced payment service), 6(4) (other app stores). On 23 July 2026 the Commission fined Google for its limits on steering and ordered an end to them ([notice](https://digital-markets-act.ec.europa.eu/commission-fines-google-eur890-million-breaches-digital-markets-act-2026-07-23_en)). Expect new terms.
+Legal background: [Digital Markets Act](https://eur-lex.europa.eu/eli/reg/2022/1925/oj), Art. 5(4) (free communication of offers), 5(5) (use of what was bought elsewhere), 5(7) (no forced payment service), 6(4) (other app stores). The Commission enforces these duties against both stores, so terms change after its decisions: read the news on [digital-markets-act.ec.europa.eu](https://digital-markets-act.ec.europa.eu/) and then the store's terms.
 
 **Advice for a small team.** Start with store billing only, unless the founder shows with own numbers that another way is better after: the store's remaining commission, the payment provider's fee, VAT work in every country, refunds and support, monthly reports, and people lost on the notice screen. The one real change is often elsewhere: ask Apple and Google for their programmes for small businesses.
 

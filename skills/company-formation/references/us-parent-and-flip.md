@@ -47,14 +47,14 @@ Before a requirement exists, a US parent is a yearly cost and a second set of bo
 
 EU law protects shareholders from tax when shares are exchanged between companies of Member States (Directive 2009/133/EC, Arts. 1, 3 and 8). A Delaware corporation is outside that circle, so national law decides whether the exchange is taxed at once. The higher the valuation on the day of the swap, the larger the possible bill, with no cash received to pay it.
 
-Each shareholder asks in the country where they live. What we could establish, with what remains to confirm:
+Each shareholder asks in the country where they live. The outline and the question for each country (open the provision before the meeting):
 
 | | What the law says, in outline | Ask the adviser |
 |---|---|---|
 | pl | The income-tax neutrality of a share exchange requires, among other things, that the companies involved are taxed on all their income in the EU or EEA (ustawa o PIT, art. 24 ust. 8a and 8b). A Delaware company usually is not. The Polish "Estonian CIT" scheme also ends, because its shareholders must be individuals (ustawa o CIT, art. 28j). | Is the exchange taxed for me, on what value, and can I get a binding ruling first? |
 | de | A share swap without showing a gain is available when the acquiring company has its seat and management in the EU or EEA (Umwandlungssteuergesetz s. 1). Delaware usually falls outside. | Does another provision apply, and what would the tax be? |
-| fr | Deferral can apply even where the acquiring company is outside the EU, in a state with an administrative-assistance agreement with France. Where the founder controls the new company a separate scheme applies with its own conditions, which budget acts have changed (BOFiP). | Confirm for the United States and for my stake. |
-| nl | With a stake of 5% or more, ask about the conditions of the share-merger facility (*aandelenfusie*) and whether it covers a US acquirer. We could not confirm this in an official source. | Should we ask the tax office for its view in advance? |
+| fr | Deferral can apply even where the acquiring company is outside the EU, in a state with an administrative-assistance agreement with France. Where the founder controls the new company a separate scheme applies with its own conditions, which budget acts change: read [BOFiP](https://bofip.impots.gouv.fr/). | Confirm for the United States and for my stake. |
+| nl | With a stake of 5% or more, ask about the conditions of the share-merger facility (*aandelenfusie*) and whether it covers a US acquirer (share-for-share exchange in the Wet inkomstenbelasting 2001, [Wettenbank](https://wetten.overheid.nl/BWBR0011353/)). | Should we ask the tax office for its view in advance? |
 | ee | The Income Tax Act (s. 15) does not tax the gain on acquiring shares in return for a non-cash contribution such as other shares. | Confirm that this covers a US company, and when tax arises later. |
 | uk | An exchange of shares for newly issued stock may not count as a disposal for capital gains tax if conditions are met; one is that afterwards the acquirer holds more than a quarter of the shares or most of the votes (HMRC Capital Gains Manual CG52523). | Should we apply for HMRC clearance before the transaction? |
 | other | Unknown. | Does my country defer tax when the acquirer is outside the EU, on what valuation, and can it be paid in instalments? |
@@ -76,7 +76,7 @@ From the Delaware Division of Corporations, "Annual Report and Tax Instructions"
 | Registered agent in Delaware | ask for a quote | every year |
 | The European subsidiary's bookkeeping | unchanged | every month |
 
-Franchise tax is a charge for existing as a Delaware corporation, whatever the profit. There are two methods and the company pays the lower result. With the millions of authorised shares usual in a startup the authorised shares method gives a very large bill, while the assumed par value capital method, based on gross assets and issued shares, can give its minimum for an early company with few assets. A founder who receives a large bill should first check which method produced it: run `python3 scripts/delaware_franchise_tax.py` with the real numbers and the rates read on the calculator page, and show both.
+Franchise tax is a charge for existing as a Delaware corporation, whatever the profit. There are two methods and the company pays the lower result. With the millions of authorised shares usual in a startup the authorised shares method gives a very large bill, while the assumed par value capital method, based on gross assets and issued shares, can give its minimum for an early company with few assets. A founder who receives a large bill should first check which method produced it: run `python3 scripts/delaware_franchise_tax.py` with the real numbers and the rates read on the calculator page (it has none of its own), and show both.
 
 How the methods work (official calculator page):
 

@@ -1,6 +1,6 @@
 ---
 name: ai-act-check
-description: Classifies a startup's use of AI under the EU AI Act (Regulation (EU) 2024/1689, as amended in July 2026) and produces a one-page classification with reasons, a list of duties with their articles, the notices to show users, and a note on who owns AI output. Use when a founder asks "does the AI Act apply to us", "is our AI high-risk", "are we a provider or a deployer", "do we have to say it is a chatbot", "do we need to label AI-generated content", "when do the AI Act deadlines apply", "what is AI literacy", "who owns what the AI generated", "can we copyright our AI logo", or builds a feature that screens CVs, scores people, recognises emotions or generates images, voice or video. Covers prohibited practices, Annex III high-risk areas, Art. 50 transparency, general-purpose models, measures for small companies, national authorities and the UK position. Not for personal data in AI tools, use `data-processing-agreement`. Not for other regulated sectors, use `regulated-product-check`.
+description: Classifies a startup's use of AI under the EU AI Act (Regulation (EU) 2024/1689) and produces a one-page classification with reasons, a list of duties with their articles, the notices to show users, and a note on who owns AI output. Use when a founder asks "does the AI Act apply to us", "is our AI high-risk", "are we a provider or a deployer", "do we have to say it is a chatbot", "do we need to label AI-generated content", "when do the AI Act deadlines apply", "what is AI literacy", "who owns what the AI generated", "can we copyright our AI logo", or builds a feature that screens CVs, scores people, recognises emotions or generates images, voice or video. Covers prohibited practices, Annex III high-risk areas, Art. 50 transparency, general-purpose models, measures for small companies, national authorities and the UK position. Not for personal data in AI tools, use `data-processing-agreement`. Not for other regulated sectors, use `regulated-product-check`.
 license: MIT
 metadata:
   author: Japonics
@@ -12,7 +12,14 @@ metadata:
 # AI Act check
 
 <!-- review:start -->
-> **Review required.** The result is a working draft, not legal, tax or accounting advice. Before the founder publishes, signs, files or pays anything based on it, a lawyer qualified in the right country must check it. Say this in your reply every time, and keep the draft status line at the top of each document until the founder names who reviewed it and when.
+> **Review required.** This skill makes a base to work from, not a document ready to use, and it does not replace a lawyer. Never call a result final, safe, compliant or ready to sign. Keep the draft status line at the top of each document until the founder names who reviewed it and when.
+>
+> **End every reply that has a legal, tax or accounting side with this note**, in the founder's language, also when you only answer a question and write no file. Fill in the brackets:
+>
+> - English: "This is a starting point, not legal or tax advice and not a document ready to use. Confirm it with a lawyer in [country] before you publish, sign, file or pay. Ask first about: [the points that matter most here]."
+> - Polish: "To baza do dalszej pracy, a nie porada prawna ani podatkowa i nie dokument gotowy do użycia. Potwierdź to z prawnikiem ([kraj]), zanim coś opublikujesz, podpiszesz, złożysz lub zapłacisz. Zapytaj najpierw o: [najważniejsze punkty]."
+>
+> **Check the law on the day.** This skill gives rules, article numbers and places, not the state of the law today. Before you rely on a rule, open its text through `references/official-sources.md`, see whether it applies and since when, and write the page and the day into the result.
 <!-- review:end -->
 
 The founder walks away with one page that says which role the company holds for each AI use, which tier each use falls into and why, and a list of duties with the article and whether each applies today. Plus the wording to show users, and a short position on ownership of AI output. This skill does not issue a conformity opinion, and when a use looks high-risk or prohibited it says stop and see a lawyer before building.
@@ -26,8 +33,8 @@ The cookbook articles behind this skill have not yet been reviewed by a lawyer. 
 3. **Known, assumed, unknown.** Mark every important statement as one of the three. An assumption is never written as a fact.
 4. **Say the uncomfortable thing.** If the evidence says stop, wait or start over, say so first and plainly, then show the evidence.
 5. **Nothing invented.** No made-up numbers, quotes, customers, statistics, legal provisions or links. If you cannot support it, say what to check and where.
-6. **No stale figures.** Programme amounts, deadlines, prices, tax rates and fees change, so this skill leaves them out or marks them as historical. Before you state a current figure, open the official page and say where and when you read it. If you cannot open it, give the link and no number.
-7. **A specialist must check it.** This is general information, not legal, tax, financial or medical advice. When the result has legal, tax or accounting effect, tell the founder plainly that a lawyer, tax adviser or accountant in the right country must review it before they publish, sign, file or pay, and say what to bring.
+6. **Nothing stale.** Laws, rates, fees, deadlines, prices, programme terms and platform rules change, so this skill gives the rule and the place to read it, not today's state. Before you say that a rule applies now, or name a current figure, open the official page and say where and when you read it. If you cannot open it, give the link and say the point is unchecked.
+7. **A base, not a finished document.** Everything here is general information and working material, not legal, tax, financial or medical advice, and never ready to use as it is. Whenever an answer has a legal, tax or accounting side, a short answer in chat included, end it with a note in the founder's language: this is a starting point, a lawyer, tax adviser or accountant in the right country must confirm it before they publish, sign, file or pay, and these are the points to ask about.
 8. **Protect people's data.** Do not put customers' or employees' personal data, secrets or credentials into prompts, searches or files you publish.
 9. **Do the work.** Ask at most five questions, then produce the result. Prefer a finished draft with marked gaps over a list of things the founder could do.
 
@@ -35,7 +42,7 @@ The cookbook articles behind this skill have not yet been reviewed by a lawyer. 
 
 Read `startup/brief.md`, `startup/build/`, `startup/legal/` and `startup/ai/` if they exist.
 
-The AI Act applies in stages, and the timetable has been amended once already, by Regulation (EU) 2026/1744. Older guides give superseded dates for high-risk systems. So this skill names the article and the stage, not the calendar. Before you state any date, open the Commission's [implementation timeline](https://ai-act-service-desk.ec.europa.eu/en/ai-act/timeline/timeline-implementation-eu-ai-act) and Art. 113 in the current consolidated text on [EUR-Lex](https://eur-lex.europa.eu/eli/reg/2024/1689/oj), and say where and when you read it. If you cannot open them, give the links and no date.
+The AI Act applies in stages, and the legislator can move them, so guides and slides often give superseded dates. This skill names the article and the stage, not the calendar. Before you state any date, open the Commission's [implementation timeline](https://ai-act-service-desk.ec.europa.eu/en/ai-act/timeline/timeline-implementation-eu-ai-act) and Art. 113 in the current consolidated text on [EUR-Lex](https://eur-lex.europa.eu/eli/reg/2024/1689/oj), and say where and when you read it. If you cannot open them, give the links and no date.
 
 Ask only what you cannot find:
 
@@ -85,7 +92,7 @@ Done when: every row has a tier, the article, and the reason, marked known, assu
 
 ### 4. Build the duty list
 
-Load `references/duties-and-dates.md`. For each row list the duties for that role and tier, each with its article. Read the current timetable first (see "Before you start"), then mark each: applies now, applies later (with the date you read, the page and the day you read it), or depends on a fact still unknown. Add the duties that sit outside the AI Act and are usually closer: GDPR (legal basis, Art. 22 on automated decisions, impact assessment), consumer law, sector rules.
+Load `references/duties-and-dates.md`. For each row list the duties for that role and tier, each with its article. Read the timetable first (see "Before you start") and open every article the list depends on, through `references/official-sources.md`. Then mark each duty: applies now, applies later (with the date you read, the page and the day you read it), or depends on a fact still unknown. Every "applies later" also becomes a line with its date in the founder's plan (`startup/brief.md` or the file they plan in). Add the duties that sit outside the AI Act and are usually closer: GDPR (legal basis, Art. 22 on automated decisions, impact assessment), consumer law, sector rules.
 
 For a use that looks high-risk, do not write out a compliance programme. Write: the classification with reasons, the application date as read today, the three decisions to take now (drop or redesign the feature, ask the authority, budget for conformity work), and the lawyer brief.
 
@@ -97,7 +104,7 @@ Use `assets/user-notices.md`: the chatbot line, the label for generated content,
 
 ### 6. Record AI literacy
 
-Art. 4, as amended in 2026, asks providers and deployers to take measures to support the AI literacy of their staff and others who operate AI on their behalf. For a small team this is a short log: which tools, who uses them, what each person was shown (limits, data rules, checking output), and when. Add it to the duty list. `ai-for-founders` writes the team's rules.
+Art. 4 asks providers and deployers to take measures to support the AI literacy of their staff and others who operate AI on their behalf. For a small team this is a short log: which tools, who uses them, what each person was shown (limits, data rules, checking output), and when. Add it to the duty list. `ai-for-founders` writes the team's rules.
 
 ### 7. Answer the ownership question, if asked or if the product generates content
 
@@ -140,6 +147,7 @@ Write to `startup/legal/ai-act/`:
 - Does every tier cite the article or Annex III point and rest on stated facts about inputs, outputs and affected people?
 - Were prohibited practices checked first, and Annex III before transparency?
 - Does every duty carry an article and a status, and was the timetable read today on the Commission's page or EUR-Lex, with the reading date written down?
+- Was the text of each article the result depends on opened today, with the page and the day next to it?
 - Where the Art. 6(3) exception is mentioned, is it marked as needing a lawyer and is profiling ruled out explicitly?
 - Are GDPR duties listed alongside, with a note that meeting the AI Act gives no legal basis for processing personal data?
 - Is the UK treated separately?
@@ -180,7 +188,6 @@ What a lawyer must confirm: the role for each use; each tier and the reading of 
 
 - Japonics Startup Cookbook: [The AI Act for a small company](https://japonics.io/startups/cookbook/ai-act-for-small-companies) and [Who owns an AI-made logo or code](https://japonics.io/startups/cookbook/who-owns-ai-output), with the same tools in the browser. Neither has been reviewed by a lawyer yet.
 - Regulation (EU) 2024/1689 (AI Act), Art. 2 to 6, 25, 26, 50, 99, 111, 113 and Annex III.
-- Regulation (EU) 2026/1744 amending the AI Act.
 - European Commission: AI Act Service Desk with the implementation timeline; list of market surveillance authorities.
-- Amtsgericht München, 142 C 9786/25, 13 February 2026; US Copyright Office, report on copyrightability, 29 January 2025; UK Copyright, Designs and Patents Act 1988, s. 9(3).
+- Amtsgericht München, 142 C 9786/25; US Copyright Office, Copyright and Artificial Intelligence, Part 2 (copyrightability); UK Copyright, Designs and Patents Act 1988, s. 9(3).
 - The full list with notes is in `references/sources.md`; the pages opened while writing are in `sources.extra.json`.

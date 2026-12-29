@@ -17,7 +17,7 @@ A contract creates tax facts. This file lists what to ask, so that the founder s
 
 The content is in Art. 226 of the VAT Directive and the national act: among others date, number, both VAT numbers where required, description and quantity, period, net amount, rate or the reason why no tax is charged. For services where the customer pays the tax the invoice must say so. The accountant gives you the exact words. For French customers add the penalty rate and the fixed compensation: `references/late-payment.md`.
 
-**E-invoicing.** Structured electronic invoices between businesses are becoming mandatory in one country after another, with different dates and systems. Ask the accountant which rule applies to your company today and next year, and ask the customer how it receives invoices. The template says that invoices come "in the format the law requires".
+**E-invoicing.** Each country decides whether invoices between businesses must be structured electronic files, from when and in which system. Open the VAT and e-invoicing page of the country in `official-sources.md`, note page and day, then ask the accountant which rule applies to your company today and next year, and ask the customer how it receives invoices. The template says that invoices come "in the format the law requires".
 
 ## 3. Terms in the contract with an effect in the books
 

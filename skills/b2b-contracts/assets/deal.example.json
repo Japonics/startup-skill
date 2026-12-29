@@ -33,6 +33,7 @@
   "law": "ee",
   "governing_law": "Estonian",
   "courts": "Tallinn",
+  "signature": "qualified",
   "reference": "ask",
   "data_act": true,
   "early_exit": "refund",

@@ -14,7 +14,7 @@ Load this in workflow step 10, or whenever the founder asks for a mentor, an adv
 | Adviser | Regular work on one subject | A defined role for a few months | Pay or a small share, in writing |
 | Investor | Money, contacts | An opinion first, then a decision | Shares |
 
-Look for people who passed the founder's current stage recently and remember the details. The cookbook quotes Sam Altman's comparison to a flight instructor who comments on one manoeuvre, and Blake Scholl's habit of calling whoever has done the thing before. Both are one person's view from a Y Combinator event; the test is cheap.
+Look for people who passed the founder's stage not long ago and remember the details. The cookbook quotes Sam Altman's comparison to a flight instructor who comments on one manoeuvre, and Blake Scholl's habit of calling whoever has done the thing before. Both are one person's view from a Y Combinator event; the test is cheap.
 
 ### The request
 
@@ -73,7 +73,7 @@ Amounts, validity and conditions change without notice, so none is given here. O
 |---|---|---|---|
 | AWS Activate | A tier for self-funded startups; larger tiers need a partner code from an investor or accelerator | Company age and funding stage, account on a paid plan, website | [AWS credits](https://aws.amazon.com/startups/credits) |
 | Google for Startups Cloud | A start tier for young companies with a working first version; larger tiers need equity funding | Company age, plan to seek venture funding, no agencies or consultancies | [Google Cloud for startups](https://cloud.google.com/startup) |
-| Microsoft for Startups | A first credit, then more after business verification, each with a short life | New to the cloud account, verification, a card | Search for it on microsoft.com (not opened for this skill) |
+| Microsoft for Startups | A first credit, then more after business verification, each with a short life | New to the cloud account, verification, a card | Search for it on microsoft.com |
 | Cloudflare for Startups | Credits by tier, for a limited period and without extension | Company age, technology product, live website, no agencies or resellers; some services excluded | [Cloudflare startups](https://www.cloudflare.com/startups/) |
 | MongoDB for Startups | Database credits by stage, valid from activation of the code | Company age, one product of its own, no agencies | [MongoDB startups](https://www.mongodb.com/solutions/startups) |
 | NVIDIA Inception | Training, discounts and partner offers, not a cash-like credit | Registered company, a use for its technology | [NVIDIA startups](https://www.nvidia.com/en-us/startups/) |

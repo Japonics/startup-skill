@@ -1,6 +1,6 @@
 # Privacy forms, permissions and libraries
 
-Load this for step 5. The forms are statements to the public under the founder's name. They must match three things: what the app sends, the data map, the privacy policy. Pages read on 2026-12-25.
+Load this for step 5. The forms are statements to the public under the founder's name. They must match three things: what the app sends, the data map, the privacy policy. Open the linked page before you use a point, and note page and day in the report.
 
 ## 1. Order of work
 

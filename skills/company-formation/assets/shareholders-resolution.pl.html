@@ -23,7 +23,7 @@
 </table>
 </section>
 
-<aside class="note">Uchwały o powołaniu zarządu i inne sprawy osobowe wymagają głosowania tajnego (art. 247 § 2 KSH). Dlatego przy powołaniu zarządu bezpieczniejsze jest zgromadzenie niż głosowanie pisemne. Dopuszczalność trybu pisemnego w sprawach objętych tajnością potwierdź z prawnikiem.</aside>
+<aside class="note">Uchwały o powołaniu zarządu i inne sprawy osobowe wymagają głosowania tajnego (art. 247 § 2 KSH). Dlatego przy powołaniu zarządu bezpieczniejsze jest zgromadzenie niż głosowanie pisemne. To samo dotyczy pełnomocnika do umów z członkiem zarządu. Tryb pisemny nie zapewnia tajności, dlatego w tych sprawach z niego nie korzystaj.</aside>
 <section class="clause" id="prior" data-if="prior_acts" data-label="zatwierdzenie czynności spółki w organizacji">
 <h2>Czynności dokonane przed wpisem do rejestru</h2>
 <p>Zgromadzenie Wspólników zatwierdza następujące czynności dokonane w imieniu spółki w organizacji:</p>
@@ -38,7 +38,8 @@
 <aside class="note">Za zobowiązania spółki w organizacji odpowiadają solidarnie spółka i osoby, które działały w jej imieniu (art. 13 KSH). Wobec spółki ich odpowiedzialność ustaje z chwilą zatwierdzenia czynności przez zgromadzenie (art. 161 § 3 KSH). Wobec osób trzecich uchwała tego nie zmienia.</aside>
 <section class="clause" id="appoint" data-if="appoint_board" data-label="powołanie członków zarządu">
 <h2>Powołanie zarządu</h2>
-<p>W głosowaniu tajnym Zgromadzenie Wspólników powołuje do zarządu:</p>
+<p data-if="mode!=sole">Głosowanie jest tajne (art. 247 § 2 KSH).</p>
+<p>Zgromadzenie Wspólników powołuje do zarządu:</p>
 <table>
 <thead><tr><th>Imię i nazwisko</th><th>Funkcja</th><th>Od dnia</th><th>Kadencja</th></tr></thead>
 <tbody>
@@ -47,7 +48,7 @@
 </table>
 </section>
 
-<aside class="note">Pomiń, jeżeli zarząd powołano w umowie spółki. Nowy członek zarządu podpisuje zgodę z szablonu board-member-consent. Zmianę zgłasza się do KRS w terminie 7 dni (art. 22 ustawy o KRS). Jeżeli uchwałę podejmuje jedyny wspólnik, usuń słowa „w głosowaniu tajnym”.</aside>
+<aside class="note">Pomiń, jeżeli zarząd powołano w umowie spółki. Nowy członek zarządu podpisuje zgodę z szablonu board-member-consent. Zmianę zgłasza się do KRS w terminie 7 dni (art. 22 ustawy o KRS).</aside>
 <section class="clause" id="pay" data-if="board_pay" data-label="wynagrodzenie z powołania">
 <h2>Wynagrodzenie zarządu</h2>
 <p data-if="pay_kind=none" data-label="odpłatnie czy nieodpłatnie">Członkowie zarządu pełnią funkcję bez wynagrodzenia. Spółka zwraca im uzasadnione i udokumentowane wydatki.</p>
@@ -58,13 +59,15 @@
 <section class="clause" id="loan" data-if="founder_loan" data-label="założyciel pożycza spółce pieniądze">
 <h2>Zgoda na pożyczkę od wspólnika lub członka zarządu</h2>
 <p>Zgromadzenie Wspólników wyraża zgodę na zawarcie przez spółkę, jako biorącą pożyczkę, umowy pożyczki do kwoty {{loan.amount|kwota}}. Pożyczkodawca: {{loan.lender|imię i nazwisko}}. Główne warunki: {{loan.terms|odsetki, termin zwrotu, zabezpieczenie}}. Zgoda obejmuje także zaciągnięcie zobowiązania o wartości przewyższającej dwukrotność kapitału zakładowego.</p>
-<aside class="note">Art. 15 § 1 KSH wymaga zgody zgromadzenia na umowę pożyczki z członkiem zarządu i nie odróżnia, kto komu pożycza. Brak zgody oznacza nieważność; można ją wyrazić najpóźniej w ciągu 2 miesięcy od oświadczenia spółki (art. 17 § 1 i 2 KSH). Ostatnie zdanie uchwały realizuje art. 230 KSH. Zgoda nie zastępuje pełnomocnika z art. 210 KSH.</aside>
+<aside class="note">Art. 15 § 1 KSH wymaga zgody zgromadzenia na umowę pożyczki z członkiem zarządu i nie odróżnia, kto komu pożycza. Brak zgody oznacza nieważność; można ją wyrazić najpóźniej w ciągu 2 miesięcy od oświadczenia spółki (art. 17 § 1 i 2 KSH). Gdy to członek zarządu pożycza spółce, uchwała z art. 15 jest rozwiązaniem ostrożnym. Ostatnie zdanie realizuje art. 230 KSH; brak uchwały z tego przepisu nie powoduje nieważności umowy. Inaczej jest z art. 210 KSH. Zgoda nie zastępuje pełnomocnika z art. 210 KSH.</aside>
 </section>
 
 <section class="clause" id="proxy" data-if="proxy" data-label="umowa spółki z jej członkiem zarządu">
 <h2>Pełnomocnik do umów z członkiem zarządu</h2>
+<p data-if="mode!=sole">Głosowanie jest tajne (art. 247 § 2 KSH).</p>
 <p>Na podstawie art. 210 § 1 KSH Zgromadzenie Wspólników powołuje pełnomocnika do reprezentowania spółki w umowach z członkami zarządu. Pełnomocnik: {{proxy_name|osoba inna niż druga strona umowy}}. Zakres: zawarcie, zmiana i rozwiązanie następujących umów: {{proxy_contracts|np. przeniesienie praw autorskich, strona: A. Przykład; pożyczka, strona: A. Przykład}}.</p>
 <p>Pełnomocnik nie może ustanawiać dalszych pełnomocników. Po podpisaniu umowy przekazuje jej egzemplarz do dokumentów spółki.</p>
+<aside class="note">Wybór pełnomocnika jest sprawą osobową: podejmij uchwałę na zgromadzeniu i w głosowaniu tajnym (art. 247 § 2 KSH), nie w trybie pisemnym z art. 227 § 2 KSH. W PSA podstawą jest art. 300⁶⁷ § 1 KSH (zarząd) albo art. 300⁷⁹ § 1 i 3 KSH (rada dyrektorów).</aside>
 <aside class="note">To najczęstsza wada umów w młodych spółkach. Umowa z członkiem zarządu podpisana za spółkę przez drugiego członka zarządu, a nie przez pełnomocnika lub radę nadzorczą, jest w orzecznictwie traktowana jako nieważna: potwierdź skutki i sposób naprawy z prawnikiem. Pełnomocnika nie powołuje się, gdy jedyny wspólnik jest jedynym członkiem zarządu: wtedy czynność wymaga aktu notarialnego (art. 210 § 2 KSH), z wyjątkiem z § 3 dla wzorców systemowych.</aside>
 </section>
 

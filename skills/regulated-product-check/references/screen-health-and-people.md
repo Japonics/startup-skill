@@ -1,6 +1,6 @@
 # Screen: health, food, children, work, advice, gambling
 
-Checked on 24 December 2026. Not yet reviewed by a lawyer. "Read" means we read the text on that day; "cookbook" means the cookbook article; "pointer" means the law is named for the specialist and was not reopened.
+Not yet reviewed by a lawyer. "Cookbook" means the cookbook article; "pointer" means the law is named for the specialist: open it before you rely on it.
 
 ## Contents
 
@@ -18,7 +18,7 @@ Checked on 24 December 2026. Not yet reviewed by a lawyer. "Read" means we read 
 
 **Trigger.** Any statement, in the product, the website, the app store listing or a pitch, that the software diagnoses, prevents, monitors, predicts, gives a prognosis for, treats or alleviates a disease, injury or disability in individual people. Intended purpose is what the manufacturer says. "Note your mood" and "detect depression" are two different products with the same code (cookbook).
 
-**Regime.** Regulation (EU) 2017/745 on medical devices (MDR); Regulation (EU) 2017/746 for in vitro diagnostics. Guidance: MDCG 2019-11 rev.1 of June 2025 on qualification and classification of software (read).
+**Regime.** Regulation (EU) 2017/745 on medical devices (MDR); Regulation (EU) 2017/746 for in vitro diagnostics. Guidance: MDCG 2019-11 on qualification and classification of software: take the newest revision from the Commission's page of [MDCG documents](https://health.ec.europa.eu/medical-devices-sector/new-regulations/guidance-mdcg-endorsed-documents-and-other-guidance_en).
 
 **Is it medical device software? The guidance's steps, in our words:**
 
@@ -47,7 +47,7 @@ From class IIa upward a notified body assesses conformity before CE marking. Tha
 
 **AI.** Medical device software that needs a notified body is also high-risk under the AI Act (Art. 6(1)); `ai-act-check` has the way to read the current date.
 
-**Regulators.** pl: the Office for Registration of Medicinal Products, Medical Devices and Biocidal Products (URPL). de: BfArM, which also assesses reimbursed health apps (DiGA). fr: ANSM. nl: the Health and Youth Care Inspectorate (IGJ). ee: the Health Board (Terviseamet). uk: MHRA; a separate system, registration with the MHRA, and a foreign manufacturer needs a UK responsible person (cookbook). The names for pl, fr, nl and ee are from general knowledge, not from a page opened while writing: confirm.
+**Regulators.** pl: the Office for Registration of Medicinal Products, Medical Devices and Biocidal Products (URPL). de: BfArM, which also assesses reimbursed health apps (DiGA). fr: ANSM. nl: the Health and Youth Care Inspectorate (IGJ). ee: the Health Board (Terviseamet). uk: MHRA; a separate system, registration with the MHRA, and a foreign manufacturer needs a UK responsible person (cookbook). Links are in `routes-and-regulators.md`.
 
 **Routes.** Limit the intended purpose to what the product does and remove medical claims; build on a CE-marked component from a manufacturer who carries the conformity work; become a manufacturer; start in a research setting under clinical investigation rules.
 
@@ -63,7 +63,7 @@ From class IIa upward a notified body assesses conformity before CE marking. Tha
 
 **What decides it.** Is the company the provider of care, or does it connect a patient with an existing registered provider who contracts with the patient?
 
-**Regulators.** pl: providing care needs entry in the register of entities carrying out medical activity (cookbook). de, fr, nl, ee: the health ministry or inspectorate and the professional chambers: ask. uk: the Care Quality Commission registers providers in England (general knowledge: confirm).
+**Regulators.** pl: providing care needs entry in the register of entities carrying out medical activity (cookbook). de, fr, nl, ee: the health ministry or inspectorate and the professional chambers: ask. uk: the Care Quality Commission registers providers in England.
 
 **Routes.** Marketplace for registered providers who contract directly with patients; partnership with a registered clinic; own registration.
 
@@ -71,7 +71,7 @@ From class IIa upward a notified body assesses conformity before CE marking. Tha
 
 **Trigger.** Anything about a person's physical or mental health, including that someone booked a psychologist, mood entries, cycle tracking, simple notes (cookbook).
 
-**Regime.** GDPR Art. 9: processing is prohibited unless a condition in Art. 9(2) applies, such as explicit consent or provision of health care under professional secrecy. Art. 35: an impact assessment is likely required. National health-record laws and professional secrecy add rules. The European Health Data Space Regulation (EU) 2025/327 is being phased in (pointer).
+**Regime.** GDPR Art. 9: processing is prohibited unless a condition in Art. 9(2) applies, such as explicit consent or provision of health care under professional secrecy. Art. 35: an impact assessment is likely required. National health-record laws and professional secrecy add rules. The European Health Data Space Regulation (EU) 2025/327 applies in stages: read its last article (pointer).
 
 **Routes.** Collect less; keep it on the device; explicit consent with a clear separate statement; processors in the EEA; no health data in advertising tools or analytics. `privacy-policy` and `data-processing-agreement` do the work.
 
@@ -99,7 +99,7 @@ From class IIa upward a notified body assesses conformity before CE marking. Tha
 
 **Trigger.** Someone eats, drinks or applies the product.
 
-**Food supplements.** Directive 2002/46/EC (Commission page, read): harmonised lists of vitamins and minerals and their permitted forms (Annexes I and II); labelling rules; maximum levels are not yet set at EU level, so national limits differ; a member state may require notification when the product is placed on its market (Art. 10). Notifying one country does not settle another (cookbook). Other substances (botanicals, amino acids) are largely national.
+**Food supplements.** Directive 2002/46/EC (Commission page): harmonised lists of vitamins and minerals and their permitted forms (Annexes I and II); labelling rules; maximum levels are national as long as the EU has set none: the Commission's page says so or gives them; a member state may require notification when the product is placed on its market (Art. 10). Notifying one country does not settle another (cookbook). Other substances (botanicals, amino acids) are largely national.
 
 | Code | Where to notify or ask (cookbook) |
 |---|---|
@@ -153,9 +153,9 @@ From class IIa upward a notified body assesses conformity before CE marking. Tha
 
 **Trigger.** Users pay a stake (money, or something bought with money) for a chance to win something of value, and the outcome depends at least partly on chance. Loot boxes, paid prize draws, fantasy sports and skill games with entry fees sit near the line.
 
-**Regime.** There is no sector-specific EU law on gambling services; member states regulate, some with licences and some with monopolies (Commission, read). A licence in one country gives no right to offer in another. Free prize promotions fall under consumer and promotion law, which also differs by country.
+**Regime.** There is no sector-specific EU law on gambling services; member states regulate, some with licences and some with monopolies (Commission). A licence in one country gives no right to offer in another. Free prize promotions fall under consumer and promotion law, which also differs by country.
 
-**Regulators.** pl: Ministry of Finance. de: Gemeinsame Glücksspielbehörde der Länder. fr: ANJ. nl: Kansspelautoriteit. ee: Tax and Customs Board. uk: Gambling Commission. From general knowledge: confirm.
+**Regulators.** pl: Ministry of Finance. de: Gemeinsame Glücksspielbehörde der Länder. fr: ANJ. nl: Kansspelautoriteit. ee: Tax and Customs Board. uk: Gambling Commission. Links are in `routes-and-regulators.md`.
 
 **Routes.** Remove the stake or the prize of value; make the outcome depend on skill alone, and have that tested by a lawyer; license per country; a licensed operator as partner.
 

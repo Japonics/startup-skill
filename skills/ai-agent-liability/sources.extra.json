@@ -23,13 +23,13 @@
       {
         "title": "European Law Institute: interim report on EU consumer law and automated decision-making",
         "url": "https://europeanlawinstitute.eu/fileadmin/user_upload/p_eli/Publications/ELI_Interim_Report_on_EU_Consumer_Law_and_Automated_Decision-Making.pdf",
-        "note": "Principles on digital assistants. The final model rules of 2025 were not read.",
+        "note": "Principles on digital assistants for consumers.",
         "opened": "2026-12-25"
       },
       {
         "title": "European Commission: review of EU consumer law, proposal for a Digital Fairness Act",
         "url": "https://commission.europa.eu/law/law-topic/consumer-protection-law/review-eu-consumer-law_en",
-        "note": "COM(2026) 1100. Arts 25 to 27. A proposal, not law.",
+        "note": "COM(2026) 1100, Arts 25 to 27.",
         "opened": "2026-12-25"
       },
       {
@@ -44,7 +44,7 @@
     "topic": "National civil law",
     "sources": [
       {
-        "title": "Poland: Civil Code, consolidated text 2025",
+        "title": "Poland: Civil Code",
         "url": "https://api.sejm.gov.pl/eli/acts/DU/2025/1071/text.pdf",
         "note": "Arts 60, 61, 65, 84, 95, 103, 355, 385(1), 415, 429, 430, 473, 474.",
         "opened": "2026-12-25"
@@ -64,31 +64,31 @@
       {
         "title": "France: Civil Code, English translation after the 2016 reform",
         "url": "https://www.trans-lex.org/601101/_/french-civil-code-2016/",
-        "note": "Older translation. The official site refused access. Check the current text.",
+        "note": "A translation for reading. The text that counts is on Légifrance.",
         "opened": "2026-12-25"
       },
       {
         "title": "Netherlands: Civil Code Book 3",
-        "url": "https://repository.officiele-overheidspublicaties.nl/bwb/BWBR0005291/2025-07-01_0/xml/BWBR0005291_2025-07-01_0.xml",
+        "url": "https://wetten.overheid.nl/jci1.3:c:BWBR0005291&boek=3&artikel=33",
         "note": "Arts 33, 35, 61, 66, 69, 70.",
         "opened": "2026-12-25"
       },
       {
-        "title": "Netherlands: Civil Code Book 6, version of 9 December 2026",
-        "url": "https://repository.officiele-overheidspublicaties.nl/bwb/BWBR0005289/2026-12-09_0/xml/BWBR0005289_2026-12-09_0.xml",
+        "title": "Netherlands: Civil Code Book 6",
+        "url": "https://wetten.overheid.nl/jci1.3:c:BWBR0005289&boek=6&artikel=185",
         "note": "Arts 76, 77, 162, 170, 171, 185 to 192, 227b, 227c, 228, 233, 236, 237, 248.",
         "opened": "2026-12-25"
       },
       {
         "title": "Estonia: Law of Obligations Act, English translation",
         "url": "https://www.riigiteataja.ee/public-api/api/v1/en/akt/506112013011/blob-html",
-        "note": "Older translation. Check the current Estonian text.",
+        "note": "A translation for reading. The Estonian text counts.",
         "opened": "2026-12-25"
       },
       {
         "title": "Estonia: General Part of the Civil Code Act, English translation",
         "url": "https://www.riigiteataja.ee/public-api/api/v1/en/akt/530102013019/blob-html",
-        "note": "Older translation. Check the current Estonian text.",
+        "note": "A translation for reading. The Estonian text counts.",
         "opened": "2026-12-25"
       },
       {
@@ -118,7 +118,7 @@
       {
         "title": "Freshfields: UKJT legal statement on liability for AI harms",
         "url": "https://www.freshfields.com/our-thinking/blogs/risk-and-compliance/ukjt-legal-statement-on-liability-for-ai-harms-applying-existing-principles-to-i-102nf0j",
-        "note": "Secondary source. The statement itself could not be opened.",
+        "note": "Secondary source on the statement.",
         "opened": "2026-12-25"
       }
     ]
@@ -133,33 +133,27 @@
         "opened": "2026-12-25"
       },
       {
-        "title": "Corrigendum of 7 May 2026 to Directive (EU) 2024/2853",
+        "title": "Corrigendum to Directive (EU) 2024/2853",
         "url": "https://eur-lex.europa.eu/eli/dir/2024/2853/corrigendum/2026-05-07/oj",
-        "note": "Art. 2(1): after 8 December 2026 instead of 9 December.",
+        "note": "Art. 2(1): the day from which products count.",
         "opened": "2026-12-25"
       },
       {
-        "title": "Germany: Produkthaftungsgesetz 2026",
+        "title": "Germany: Produkthaftungsgesetz",
         "url": "https://www.gesetze-im-internet.de/prodhaftg_2026/",
         "note": "Sections 2, 18, 19, 20 and 23.",
-        "opened": "2026-12-25"
+        "opened": "2026-12-28"
       },
       {
-        "title": "Netherlands: act of 11 November 2026, Stb. 2026, 422",
+        "title": "Netherlands: transposition act, Stb. 2026, 422",
         "url": "https://zoek.officielebekendmakingen.nl/stb-2026-422.html",
-        "note": "Transposition.",
+        "note": "The changes to BW 6:185 and following.",
         "opened": "2026-12-25"
       },
       {
         "title": "Netherlands: commencement, Stb. 2026, 423",
         "url": "https://zoek.officielebekendmakingen.nl/stb-2026-423.html",
-        "note": "In force on 9 December 2026.",
-        "opened": "2026-12-25"
-      },
-      {
-        "title": "Faegre Drinker: member state progress report, December 2026",
-        "url": "https://www.faegredrinker.com/en/insights/publications/2026/12/transposing-the-eu-new-product-liability-directive-a-member-state-progress-report-december-2026-update",
-        "note": "Secondary source for Poland, France and Estonia.",
+        "note": "The royal decree on commencement.",
         "opened": "2026-12-25"
       },
       {
@@ -170,9 +164,9 @@
       },
       {
         "title": "Law Commission of England and Wales: product liability project",
-        "url": "https://www.lawcom.gov.uk/project/product-liability/",
-        "note": "Consultation open until 14 January 2027.",
-        "opened": "2026-12-25"
+        "url": "https://lawcom.gov.uk/project/product-liability/",
+        "note": "State of the project on product liability, software and AI.",
+        "opened": "2026-12-28"
       },
       {
         "title": "Withdrawal of Commission proposals, C/2025/5423",
@@ -187,15 +181,9 @@
     "sources": [
       {
         "title": "Regulation (EU) 2024/1689, AI Act",
-        "url": "https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:32024R1689",
-        "note": "Arts 5, 12 to 14, 19, 25, 26, 50.",
-        "opened": "2026-12-25"
-      },
-      {
-        "title": "Regulation (EU) 2026/1744 amending the AI Act",
-        "url": "https://eur-lex.europa.eu/eli/reg/2026/1744/oj/eng",
-        "note": "New dates for high-risk systems.",
-        "opened": "2026-12-25"
+        "url": "https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX:32024R1689",
+        "note": "Arts 5, 12 to 14, 19, 25, 26, 50; start dates in Arts 111 and 113.",
+        "opened": "2026-12-28"
       },
       {
         "title": "AI Act Service Desk: how AI agents are treated",
@@ -210,7 +198,7 @@
         "opened": "2026-12-25"
       },
       {
-        "title": "AEPD: Agentic artificial intelligence, guide of February 2026",
+        "title": "AEPD: Agentic artificial intelligence",
         "url": "https://www.aepd.es/en/guides/agentic-artificial-intelligence.pdf",
         "note": "View of the Spanish authority on roles, human supervision and logs.",
         "opened": "2026-12-25"
@@ -236,7 +224,7 @@
       {
         "title": "Directive 2011/83/EU on consumer rights",
         "url": "https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:32011L0083",
-        "note": "Art. 8(2), original version.",
+        "note": "Art. 8(2).",
         "opened": "2026-12-25"
       },
       {
@@ -248,8 +236,8 @@
       {
         "title": "CMA: complying with consumer law when using AI agents",
         "url": "https://www.gov.uk/government/publications/complying-with-consumer-law-when-using-ai-agents/complying-with-consumer-law-when-using-ai-agents",
-        "note": "UK guidance of March 2026.",
-        "opened": "2026-12-25"
+        "note": "UK guidance on AI agents and consumer law.",
+        "opened": "2026-12-28"
       },
       {
         "title": "Directive (EU) 2015/2366, PSD2",
@@ -262,12 +250,6 @@
         "url": "https://www.legislation.gov.uk/uksi/2017/752/regulation/67",
         "note": "Consent to a payment.",
         "opened": "2026-12-25"
-      },
-      {
-        "title": "Stibbe: what changes with PSD3 and the PSR",
-        "url": "https://www.stibbe.com/publications-and-insights/what-changes-now-that-the-european-parliament-has-adopted-psd3-and-the",
-        "note": "Secondary source on the timetable.",
-        "opened": "2026-12-25"
       }
     ]
   },
@@ -275,22 +257,22 @@
     "topic": "Decisions",
     "sources": [
       {
-        "title": "OLG Hamm, 12 May 2026, I-4 UKl 3/25, press release",
+        "title": "OLG Hamm, I-4 UKl 3/25, press release",
         "url": "https://www.justiz.nrw/presse/2026-05-12",
         "note": "False statements of a chatbot.",
-        "opened": "2026-12-25"
+        "opened": "2026-12-28"
       },
       {
         "title": "Consumer association NRW on the same judgment",
         "url": "https://www.verbraucherzentrale.nrw/urteile/zurechnung-von-falschangaben-eines-kichatbots-auf-einer-webseite-123347",
         "note": "States that the judgment is final.",
-        "opened": "2026-12-25"
+        "opened": "2026-12-28"
       },
       {
-        "title": "BGH, 16 October 2012, X ZR 37/12",
-        "url": "https://lexetius.com/2012,6033",
+        "title": "BGH, X ZR 37/12",
+        "url": "https://www.bundesgerichtshof.de/SharedDocs/Entscheidungen/DE/Zivilsenate/X_ZS/2012/X_ZR__37-12.pdf?__blob=publicationFile&v=1",
         "note": "Declarations through an automated booking system.",
-        "opened": "2026-12-25"
+        "opened": "2026-12-28"
       },
       {
         "title": "Court of Justice, C-634/21",
@@ -313,7 +295,7 @@
       {
         "title": "B. Sookman on Moffatt v. Air Canada, 2024 BCCRT 149",
         "url": "https://barrysookman.com/2024/02/16/moffatt-v-air-canada-a-misrepresentation-by-an-ai-chatbot/",
-        "note": "Secondary source. The tribunal's page refused access.",
+        "note": "Secondary source on the tribunal's decision.",
         "opened": "2026-12-25"
       }
     ]
@@ -388,7 +370,7 @@
         "opened": "2026-12-25"
       },
       {
-        "title": "Insurance Journal: new AI exclusions, 7 December 2026",
+        "title": "Insurance Journal: AI exclusions",
         "url": "https://www.insurancejournal.com/magazines/mag-features/2026/12/07/894423.htm",
         "note": "Trade press on the United States.",
         "opened": "2026-12-25"

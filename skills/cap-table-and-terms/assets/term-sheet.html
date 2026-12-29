@@ -135,8 +135,8 @@
 <h2>Founders</h2>
 <p data-if="vesting.on" data-label="do the founders earn their shares over time">Credit for earlier work: {{vesting.credit|for example: 25 percent of each founder's Shares are earned at closing, or: none}}. The founders earn their other Shares {{vesting.step|monthly or quarterly}} over {{vesting.months|number}} months from {{vesting.start|date}}, the first part after {{vesting.cliff_months|number}} months.</p>
 <p data-if="vesting.on">A founder who leaves keeps the earned Shares and sells the others for {{vesting.unearned_price|for example: the amount paid for them}}. Only a founder who leaves because of a serious breach named in a closed list may also have to sell earned Shares, below their value.</p>
-<p data-if="vesting.on & vesting.acceleration=single" data-label="what happens to vesting on an exit: none, single or double">At a sale of the Company all Shares count as earned.</p>
-<p data-if="vesting.on & vesting.acceleration=double">If a founder is dismissed without a serious reason within {{vesting.double_months|number}} months after a sale of the Company, all Shares count as earned.</p>
+<p data-if="vesting.on &amp; vesting.acceleration=single" data-label="what happens to vesting on an exit: none, single or double">At a sale of the Company all Shares count as earned.</p>
+<p data-if="vesting.on &amp; vesting.acceleration=double">If a founder is dismissed without a serious reason within {{vesting.double_months|number}} months after a sale of the Company, all Shares count as earned.</p>
 <p>The founders work {{founder_time|full time, or hours}} for the Company and do not compete with it while they do so<span data-if="compete.after" data-label="does a ban continue after the founder leaves">, and for {{compete.after_months|number}} months after they leave</span>. All rights in the product belong to the Company before closing.</p>
 <p data-if="warranties.given" data-label="are there warranties">{{warranties.by|the Company, or: the Company and the founders}} give short warranties about shares, accounts, rights, tax and disputes. A founder answers only for what he or she knew and for no more than {{warranties.founder_cap|amount and currency}}.</p>
 <aside class="note">Investors often start with "vesting from zero". You have worked for a while: ask for credit. How vesting works in your country is in founders-agreement, references/country-implementation.md. Do not sign a term sheet with unlimited personal liability and hope to change it later.</aside>
@@ -149,7 +149,7 @@
 <li data-each="conditions">{{.value|a condition that somebody can check}}</li>
 </ol>
 <p>The check of the Company covers {{diligence.scope|for example: shares, rights to the product, key contracts, tax, data protection}} and ends by {{diligence.until|date}}. The Investor says at once if it finds something that could stop the deal.</p>
-<aside class="note">Ask your lawyer about two approvals that surprise startups: the screening of foreign investors when money or control comes from outside the EU and the product touches sensitive technology, and merger control for large investors. Both belong here with a date. The revised EU regulation on foreign investment, (EU) 2026/1386, makes screening a duty in every member state after a transition period: check the national law in force today.</aside>
+<aside class="note">Ask your lawyer about two approvals that surprise startups: the screening of foreign investors when money or control comes from outside the EU and the product touches sensitive technology, and merger control for large investors. Both belong here with a date. An EU regulation and national law apply side by side: read both on https://policy.trade.ec.europa.eu/enforcement-and-protection/investment-screening_en and ask which one covers this deal on the day of signing.</aside>
 </section>
 
 <section class="clause" id="timetable">

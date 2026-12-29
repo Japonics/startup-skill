@@ -1,6 +1,6 @@
 # Accounts, tests, release and what comes after
 
-Pages read on 2026-12-25. Numbers of testers, days and minimum levels are store rules that change: open the page again before you plan with them.
+Numbers of testers, days and minimum levels are store rules that change and are left out here. Open the linked page before you use a point, and note page and day in the report.
 
 ## 1. Which account
 
@@ -21,7 +21,7 @@ Steps that take calendar time, so start them on day one:
 4. **EU trader status** at both stores: `law-and-countries.md`, section 1.
 5. **Roles.** The founder is the account holder. Agencies get a role with an end date. Nobody shares a password.
 
-**Android outside Play too.** Google now verifies the identity behind Android apps on certified devices, whatever the way they are installed. It began on 30 September 2026 in four countries and is to spread worldwide from 2027 ([page](https://developer.android.com/developer-verification)). Apps on Play are mostly registered automatically: look at the Play Console home page.
+**Android outside Play too.** Google now verifies the identity behind Android apps on certified devices, whatever the way they are installed. It starts country by country: the list is on the [page](https://developer.android.com/developer-verification). Apps on Play are mostly registered automatically: look at the Play Console home page.
 
 ## 2. Build requirements
 
@@ -39,9 +39,9 @@ Steps that take calendar time, so start them on day one:
 |---|---|---|
 | Own team | TestFlight internal, up to 100 people | Internal test, up to 100 people, ready in minutes |
 | Outside people | TestFlight external, up to 10,000. The first build of a version is reviewed. A build lives 90 days | Closed test by list, then open test |
-| Gate | none | **Personal accounts created after 13 November 2023:** a closed test with at least 12 people opted in for 14 days without a break, then an application with questions ([rule](https://support.google.com/googleplay/android-developer/answer/14151465)) |
+| Gate | none | **Newer personal accounts:** a closed test with a minimum number of people who stay opted in for a minimum number of days without a break, then an application with questions. Read both numbers and which accounts are covered ([rule](https://support.google.com/googleplay/android-developer/answer/14151465)) |
 
-For the gate: ask 20 people, because some leave and the count must not fall below the limit. Choose people from the target group, not a paid tester service: the application asks what you learned and changed. Write down each piece of feedback and the change.
+For the gate: ask many more people than the minimum, because some leave and the count must not fall below the limit. Choose people from the target group, not a paid tester service: the application asks what you learned and changed. Write down each piece of feedback and the change.
 
 Testers' emails are personal data. Say what they are for and delete the list afterwards. Apple 2.2 forbids paying testers in TestFlight.
 

@@ -1,6 +1,6 @@
 # Name checks
 
-Load this in workflow step 1. Written in December 2026. Three checks, about an hour. A name that fails any of them costs far more to change later than now.
+Load this in workflow step 1. Three checks, about an hour. A name that fails any of them costs far more to change later than now.
 
 ## What a good enough name does
 

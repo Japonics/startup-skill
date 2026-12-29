@@ -1,6 +1,6 @@
 # Designing the waitlist: what to learn, what to promise
 
-Checked on 24 December 2026. Examples with companies are made up unless a source is named.
+Examples with companies are made up unless a source is named.
 
 ## Contents
 

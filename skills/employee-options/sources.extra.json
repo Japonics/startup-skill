@@ -5,13 +5,7 @@
       {
         "title": "ESMA interactive single rulebook: Prospectus Regulation, Article 1",
         "url": "https://www.esma.europa.eu/publications-and-data/interactive-single-rulebook/prospectus-regulation/article-1-subject-matter",
-        "note": "Art. 1(4)(b) and (i): offers to fewer than 150 persons per Member State, and to existing or former directors or employees. Used because EUR-Lex did not serve the text to an automated reader.",
-        "opened": "2026-12-27"
-      },
-      {
-        "title": "Council of the EU: PE-CONS 38/24, text of the Listing Act regulation",
-        "url": "https://data.consilium.europa.eu/doc/document/PE-38-2024-INIT/en/pdf",
-        "note": "Changes to Art. 1 of Regulation (EU) 2017/1129. Point (i) of paragraph 4 is not changed.",
+        "note": "Art. 1(4)(b) and (i): offers to fewer than 150 persons per Member State, and to existing or former directors or employees.",
         "opened": "2026-12-27"
       }
     ]
@@ -20,21 +14,15 @@
     "topic": "Germany",
     "sources": [
       {
-        "title": "Bundesarbeitsgericht, judgment of 19 March 2025, 10 AZR 67/24 (PDF)",
+        "title": "Bundesarbeitsgericht, 10 AZR 67/24 (PDF)",
         "url": "https://www.bundesarbeitsgericht.de/wp-content/uploads/2025/06/10-AZR-67-24.pdf",
-        "note": "Forfeiture of vested virtual options on resignation, and lapse twice as fast as vesting, are void in standard terms. Read in full.",
+        "note": "Forfeiture of vested virtual options on resignation, and lapse twice as fast as vesting, are void in standard terms.",
         "opened": "2026-12-27"
       },
       {
         "title": "§ 19a EStG",
         "url": "https://www.gesetze-im-internet.de/estg/__19a.html",
         "note": "Deferral for shares given to employees: conditions, events that trigger tax, liability declaration, confirmation by the tax office.",
-        "opened": "2026-12-27"
-      },
-      {
-        "title": "PwC Germany: blog on § 19a EStG and employee participation, 28 October 2026",
-        "url": "https://blogs.pwc.de/de/steuern-und-recht/article/257523/steuer-shorts-mitarbeiterbeteiligung-20-die-dry-income-falle-ist-entschaerft-aber-nicht-beseitigt/",
-        "note": "Adviser commentary: option rights are outside § 19a, contributions at the transfer, virtual options as pay. Secondary source.",
         "opened": "2026-12-27"
       },
       {
@@ -79,21 +67,15 @@
     "topic": "Poland",
     "sources": [
       {
-        "title": "Ustawa o podatku dochodowym od osób fizycznych, consolidated text, Dz.U. 2026 poz. 592",
-        "url": "https://eli.gov.pl/api/acts/DU/2026/592/text/T/D20260592L.pdf",
+        "title": "Ustawa o podatku dochodowym od osób fizycznych, consolidated text",
+        "url": "https://api.sejm.gov.pl/eli/acts/DU/1991/350/text/U/D19910350Lj.pdf",
         "note": "Art. 24(11) to (12b): incentive programmes of an S.A. and a PSA; art. 12 and 13: titles of income.",
-        "opened": "2026-12-27"
-      },
-      {
-        "title": "Amending act of 5 November 2026, Dz.U. 2026 poz. 1585",
-        "url": "https://api.sejm.gov.pl/eli/acts/DU/2026/1585/text.pdf",
-        "note": "Checked for changes to art. 24(11) and following: none found.",
-        "opened": "2026-12-27"
+        "opened": "2026-12-28"
       },
       {
         "title": "Kodeks spółek handlowych, consolidated text",
         "url": "https://api.sejm.gov.pl/eli/acts/DU/2000/1037/text/U/D20001037Lj.pdf",
-        "note": "Art. 180, 210, 227, 230, 257 to 259 (sp. z o.o.); art. 300[67], 300[79], 300[98], 300[100], 300[102] to 300[119] (PSA).",
+        "note": "Arts. 180, 210, 227, 230, 247, 257 to 259 (sp. z o.o.); arts. 300[67], 300[79], 300[98], 300[100], 300[102] to 300[119] (PSA).",
         "opened": "2026-12-27"
       },
       {
@@ -116,13 +98,13 @@
       {
         "title": "BOFiP: BSPCE, BOI-RSA-ES-20-40-10",
         "url": "https://bofip.impots.gouv.fr/doctrine/BOI-RSA-ES-20-40-10",
-        "note": "Conditions for the company and the people, with the changes of the Finance Act for 2026. Official doctrine, used because Légifrance refused automated reading.",
+        "note": "Conditions for the company and the people.",
         "opened": "2026-12-27"
       },
       {
         "title": "BOFiP: BSPCE, BOI-RSA-ES-20-40-20",
         "url": "https://bofip.impots.gouv.fr/doctrine/BOI-RSA-ES-20-40-20",
-        "note": "Issue, price, exercise and tax.",
+        "note": "Issue, price, exercise.",
         "opened": "2026-12-27"
       },
       {
@@ -136,6 +118,12 @@
         "url": "https://bofip.impots.gouv.fr/doctrine/pgp/9664-PGP",
         "note": "Beneficiaries, authorisation by the extraordinary meeting, periods.",
         "opened": "2026-12-27"
+      },
+      {
+        "title": "BOFiP: BSPCE, BOI-RSA-ES-20-40-40",
+        "url": "https://bofip.impots.gouv.fr/doctrine/BOI-RSA-ES-20-40-40",
+        "note": "Two parts of the gain: on exercise and on sale; three years of work.",
+        "opened": "2026-12-28"
       }
     ]
   },
@@ -143,33 +131,21 @@
     "topic": "Netherlands",
     "sources": [
       {
-        "title": "Staatsblad 2026, 486: Wet fiscale stimulering start-ups en scale-ups",
-        "url": "https://zoek.officielebekendmakingen.nl/stb-2026-486.html",
-        "note": "New art. 10b and following of the Wages Tax Act: conditions, mandatory terms, decisions, transitional rule.",
-        "opened": "2026-12-27"
-      },
-      {
-        "title": "Staatsblad 2026, 491: entry into force",
-        "url": "https://zoek.officielebekendmakingen.nl/stb-2026-491.html",
-        "note": "In force from 1 January 2027.",
-        "opened": "2026-12-27"
-      },
-      {
         "title": "RVO: Fiscale regeling medewerkersparticipatie start-ups",
         "url": "https://www.rvo.nl/subsidies-financiering/fiscale-regeling-medewerkersparticipatie-start-ups",
-        "note": "Application for the decision. The page described the scheme as under development.",
+        "note": "Decision on start-up or scale-up status: conditions and application.",
         "opened": "2026-12-27"
       },
       {
-        "title": "Burgerlijk Wetboek 2, art. 206 (wetboekplus.nl)",
-        "url": "https://wetboekplus.nl/burgerlijk-wetboek-boek-2-artikel-206-aandelen-uitgeven-na-oprichting/",
-        "note": "Who may issue shares and grant rights to them. Private copy of the code: wetten.overheid.nl refused automated reading.",
+        "title": "Burgerlijk Wetboek 2, art. 206",
+        "url": "https://wetten.overheid.nl/jci1.3:c:BWBR0003045&boek=2&artikel=206",
+        "note": "Who may issue shares and grant rights to them.",
         "opened": "2026-12-27"
       },
       {
-        "title": "Burgerlijk Wetboek 2, art. 196 (wetboekplus.nl)",
-        "url": "https://wetboekplus.nl/burgerlijk-wetboek-boek-2-artikel-196-uitgifte-en-levering/",
-        "note": "Issue and transfer by notarial deed. Private copy.",
+        "title": "Burgerlijk Wetboek 2, art. 196",
+        "url": "https://wetten.overheid.nl/jci1.3:c:BWBR0003045&boek=2&artikel=196",
+        "note": "Issue and transfer by notarial deed.",
         "opened": "2026-12-27"
       }
     ]
@@ -180,25 +156,19 @@
       {
         "title": "Riigi Teataja: Income Tax Act, English text",
         "url": "https://www.riigiteataja.ee/public-api/api/v1/en/akt/530092025005/blob-html",
-        "note": "§ 48(5³). The version opened was marked as in force until 31 December 2025.",
+        "note": "§ 48(5³). Check in the header until when the version applies.",
         "opened": "2026-12-27"
       },
       {
         "title": "Riigi Teataja: Commercial Code, English text",
         "url": "https://www.riigiteataja.ee/public-api/api/v1/en/akt/527022024004/blob-html",
-        "note": "§§ 149, 193, 195¹. Marked as in force until 29 January 2027.",
+        "note": "§§ 149, 193, 195¹. Check in the header until when the version applies.",
         "opened": "2026-12-27"
       },
       {
         "title": "Estonian Tax and Customs Board handbook on fringe benefits (PDF)",
         "url": "https://www.emta.ee/en/node/168/handbook/11/pdf",
         "note": "Practice on options, the three years and the notice to the Board.",
-        "opened": "2026-12-27"
-      },
-      {
-        "title": "Cobalt: Taxation and key aspects of equity and cash-based compensation plans in Estonia 2026 (PDF)",
-        "url": "https://www.cobalt.legal/wp-content/uploads/2026/02/Taxation-and-key-aspects-of-equity-and-cash-based-compensation-plans-in-estonia-2026-.pdf",
-        "note": "Law firm guide, January 2026. Confirms the rule for 2026 and the salary treatment of cash plans. Secondary source.",
         "opened": "2026-12-27"
       }
     ]
@@ -215,19 +185,13 @@
       {
         "title": "ITEPA 2003, Schedule 5",
         "url": "https://www.legislation.gov.uk/ukpga/2003/1/schedule/5",
-        "note": "Conditions of EMI as amended by the Finance Act 2026: independence, trade, working time, content of the agreement, non-assignability.",
+        "note": "Conditions of EMI: independence, trade, working time, content of the agreement, non-assignability.",
         "opened": "2026-12-27"
       },
       {
         "title": "ITEPA 2003, section 532",
         "url": "https://www.legislation.gov.uk/ukpga/2003/1/section/532",
         "note": "Exercise more than 90 days after a disqualifying event.",
-        "opened": "2026-12-27"
-      },
-      {
-        "title": "HMRC: removal of the requirement to notify EMI grants, policy paper of 13 July 2026",
-        "url": "https://www.gov.uk/government/publications/enterprise-management-incentives-emi-simplification-of-the-process-to-grant-options/enterprise-management-incentives-emi-removal-of-the-requirement-to-submit-a-notification-of-a-grant-of-options",
-        "note": "Planned change for options granted from 6 April 2027. Enactment not confirmed.",
         "opened": "2026-12-27"
       },
       {

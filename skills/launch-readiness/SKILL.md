@@ -12,7 +12,14 @@ metadata:
 # Launch readiness
 
 <!-- review:start -->
-> **Review required.** The result is a working draft, not legal, tax or accounting advice. Before the founder publishes, signs, files or pays anything based on it, a lawyer qualified in the right country must check it. Say this in your reply every time, and keep the draft status line at the top of each document until the founder names who reviewed it and when.
+> **Review required.** This skill makes a base to work from, not a document ready to use, and it does not replace a lawyer. Never call a result final, safe, compliant or ready to sign. Keep the draft status line at the top of each document until the founder names who reviewed it and when.
+>
+> **End every reply that has a legal, tax or accounting side with this note**, in the founder's language, also when you only answer a question and write no file. Fill in the brackets:
+>
+> - English: "This is a starting point, not legal or tax advice and not a document ready to use. Confirm it with a lawyer in [country] before you publish, sign, file or pay. Ask first about: [the points that matter most here]."
+> - Polish: "To baza do dalszej pracy, a nie porada prawna ani podatkowa i nie dokument gotowy do użycia. Potwierdź to z prawnikiem ([kraj]), zanim coś opublikujesz, podpiszesz, złożysz lub zapłacisz. Zapytaj najpierw o: [najważniejsze punkty]."
+>
+> **Check the law on the day.** This skill gives rules, article numbers and places, not the state of the law today. Before you rely on a rule, open its text through `references/official-sources.md`, see whether it applies and since when, and write the page and the day into the result.
 <!-- review:end -->
 
 The founder leaves with a dated report that says whether the product may take real users, what must be fixed first and how, plus the pages a small company needs on a bad day: an accounts register, an incident page, a restore drill log and an exit plan for the service it depends on most. This is the technical side of a launch. The legal side (company data on the site, policies, consents, terms, claims, local rules) is `launch-compliance-check`: run both before real users arrive. This skill does not certify anything, does not replace a review by an experienced person where sign-in, permissions or payments are involved, and never tests a system the founder does not own.
@@ -24,8 +31,8 @@ The founder leaves with a dated report that says whether the product may take re
 3. **Known, assumed, unknown.** Mark every important statement as one of the three. An assumption is never written as a fact.
 4. **Say the uncomfortable thing.** If the evidence says stop, wait or start over, say so first and plainly, then show the evidence.
 5. **Nothing invented.** No made-up numbers, quotes, customers, statistics, legal provisions or links. If you cannot support it, say what to check and where.
-6. **No stale figures.** Programme amounts, deadlines, prices, tax rates and fees change, so this skill leaves them out or marks them as historical. Before you state a current figure, open the official page and say where and when you read it. If you cannot open it, give the link and no number.
-7. **A specialist must check it.** This is general information, not legal, tax, financial or medical advice. When the result has legal, tax or accounting effect, tell the founder plainly that a lawyer, tax adviser or accountant in the right country must review it before they publish, sign, file or pay, and say what to bring.
+6. **Nothing stale.** Laws, rates, fees, deadlines, prices, programme terms and platform rules change, so this skill gives the rule and the place to read it, not today's state. Before you say that a rule applies now, or name a current figure, open the official page and say where and when you read it. If you cannot open it, give the link and say the point is unchecked.
+7. **A base, not a finished document.** Everything here is general information and working material, not legal, tax, financial or medical advice, and never ready to use as it is. Whenever an answer has a legal, tax or accounting side, a short answer in chat included, end it with a note in the founder's language: this is a starting point, a lawyer, tax adviser or accountant in the right country must confirm it before they publish, sign, file or pay, and these are the points to ask about.
 8. **Protect people's data.** Do not put customers' or employees' personal data, secrets or credentials into prompts, searches or files you publish.
 9. **Do the work.** Ask at most five questions, then produce the result. Prefer a finished draft with marked gaps over a list of things the founder could do.
 
@@ -102,7 +109,7 @@ Load `references/platform-dependence.md`. List the services the product stops wi
 
 ### 9. What the law asks of a company this size
 
-Load `references/incident-and-law.md`. State in the report, with article numbers: the duty to secure personal data (GDPR Art. 32), the 72-hour breach notification and the breach register (Art. 33), and whether NIS2 or the Cyber Resilience Act can apply to this product. For most early startups the last two do not apply yet, but downloadable software, connected devices and certain digital infrastructure services are in scope whatever the size. Read the dates of application in the current text on EUR-Lex. Do not guess: give the test and the question for a lawyer.
+Load `references/incident-and-law.md`. State in the report, with article numbers: the duty to secure personal data (GDPR Art. 32), the 72-hour breach notification and the breach register (Art. 33), and whether NIS2 or the Cyber Resilience Act can apply to this product. For most early startups the last two do not apply, but downloadable software, connected devices and certain digital infrastructure services are in scope whatever the size. Open each article and its date of application in the current text (`references/official-sources.md`), and note page and day in the report. Do not guess: give the test and the question for a lawyer.
 
 ### 10. Score, decide, report
 
@@ -118,14 +125,14 @@ Then say what this report does not cover: it is the technical half. If `startup/
 
 ## Tools
 
-Run from this skill's folder. Scripts are standard-library Python, read-only, with no network access except the site check, which contacts only the address given.
+Run from this skill's folder. Scripts are standard-library Python, read-only, with no network access except the site check, which contacts only the address given and the one it redirects to.
 
 ```bash
-# Repository: secrets and risky patterns. Add --history to read git history, --licences for installed npm packages.
+# Repository: secrets and risky patterns. Add --history to read git history, --licences for the licences of installed npm packages, including those they pull in.
 python3 scripts/repo_scan.py /path/to/repo --history
 python3 scripts/repo_scan.py /path/to/repo --json --fail-on high
 
-# Live site you own: https, headers, cookie flags, exposed /.env and /.git. At most eight GET requests.
+# Live site you own: https, headers, cookie flags, exposed /.env and /.git. At most ten GET requests. Follows a redirect to www and tests there too.
 python3 scripts/site_check.py https://app.example.com --own-site
 
 # Cookbook tools

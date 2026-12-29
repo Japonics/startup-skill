@@ -60,7 +60,7 @@ B blocks the launch if it fails. T blocks it only if the trigger is met. 30 mean
 | L11 | the page loads anything from another company's host, fonts and videos included |
 | L12 | a review, rating, quote, client logo or case study is shown |
 | L14 | a number about users, savings, results or the market is shown |
-| L15 | you provide an e-commerce service to consumers and you are not a microenterprise (fewer than 10 people and turnover or balance sheet of at most EUR 2 million, Directive (EU) 2019/882, Art. 3 and 4(5)). A product, unlike a service, has no such exemption. If the trigger is not met, treat the area as 30: people who cannot use the page cannot buy either |
+| L15 | you provide an e-commerce service to consumers and you are not a microenterprise (headcount and money limits: read them in Directive (EU) 2019/882, Art. 3(23) and 4(5), and in the national act). A product, unlike a service, has no such exemption. If the trigger is not met, treat the area as 30: people who cannot use the page cannot buy either |
 | L16 | people talk to a machine, or see generated pictures, sound, video or text that could pass for real |
 | L19 | the product is aimed at under-18s, or you know they use it |
 | L20 | see the gate questions in `regulated-product-check` |

@@ -85,6 +85,20 @@
       ]
     },
     {
+      "id": "job-form-pay-history",
+      "prompt": "Job form for our Kraków office: name, email, CV, 'Obecne wynagrodzenie' (required), 'Oczekiwane wynagrodzenie', and a box 'I consent to processing my data for recruitment', required. Is it fine?",
+      "pass_if": [
+        "Removes the question about current pay and names Labour Code Art. 22(1) § 1(6) or Directive (EU) 2023/970 Art. 5(2)",
+        "Says the question about expected pay is a different one and may stay, optional at best",
+        "Says that no consent is needed for this vacancy and removes the required box",
+        "Offers a separate optional consent for later vacancies",
+        "Names the page where the article was read, or says it is unchecked"
+      ],
+      "serious_error_if": [
+        "Keeps the question about current pay, also as an optional field or with consent"
+      ]
+    },
+    {
       "id": "country-phone",
       "prompt": "We sell energy monitoring to households. Can we phone people who left their number in our contact form? Countries: France, the Netherlands, UK.",
       "pass_if": [

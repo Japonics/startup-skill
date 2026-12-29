@@ -38,9 +38,9 @@ These rights cannot be waived by contract to the consumer's harm (DCD Art. 22). 
 | Then | price reduction or ending the contract, not for a minor fault | SGD 13(4), (5) |
 | Return and refund | at your cost; refund when the goods or proof of sending arrive | SGD 16(3) |
 
-Directive (EU) 2024/1799 on repair adds a second effect: after a repair under these rules, liability is extended once by 12 months, and you tell the customer about the choice and the extension before they decide. Countries had to apply it from 31 July 2026. Check the national act.
+[Directive (EU) 2024/1799](https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX:32024L1799) on repair adds a second effect through Directive 2019/771: after a repair under these rules, liability is extended once by 12 months, and you tell the customer about the choice and the extension before they decide. It works through national law (Germany: § 475(4) and § 475e(5) BGB). Open the national sales law, look for the extension and for the contracts it covers. If you find none, do not promise the extension as a right; you may give it as your own guarantee.
 
-Since 27 September 2026 the information before the sale includes the EU's harmonised notice on the legal guarantee for goods (CRD Art. 6(1)(l), design in Implementing Regulation (EU) 2025/1960), and for digital content and services a reminder that the guarantee exists (Art. 6(1)(lb)). National start dates differ: see `pl`.
+The information before the sale includes the EU's harmonised notice on the legal guarantee for goods (CRD Art. 6(1)(l), design in [Implementing Regulation (EU) 2025/1960](https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX:32025R1960)), and for digital content and services a reminder that the guarantee exists (Art. 6(1)(lb)). Both come through national acts with their own start: open the national information duty (in Poland art. 12 of the consumer rights act) and check that the item is there and applies. Showing the notice early does no harm.
 
 A producer's or your own voluntary guarantee comes on top. Never send a customer to the manufacturer for something the law puts on the seller.
 
@@ -71,17 +71,17 @@ A producer's or your own voluntary guarantee comes on top. Never send a customer
 | Pay | whoever has access to the provider | 14 days from the notice |
 | Correct the invoice | accountant | period as the accountant says |
 
-National deadlines confirmed: Poland 14 days, after which silence counts as acceptance; Estonia 15 days. See the country layer. Do not write a longer period in the policy than the law of the customer's country allows.
+National deadlines: Poland 14 days, after which silence counts as acceptance (art. 7a); Estonia 15 days (TKS § 24). See the country layer for the texts and check the other countries there. Do not write a longer period in the policy than the law of the customer's country allows.
 
 A complaint can hide a data request ("delete everything about me"). That one runs on the GDPR clock of one month: `privacy-policy`.
 
 ## 6. Out-of-court bodies
 
-- The EU platform for online dispute resolution closed on 20 July 2025 (Regulation (EU) 2024/3228). Remove the link and the paragraph.
+- The EU platform for online dispute resolution no longer exists (Regulation (EU) 2024/3228). Remove the link and the paragraph.
 - The Commission runs an information tool, Consumer Redress in the EU, https://consumer-redress.ec.europa.eu/index_en . It lists dispute bodies. No law found for this skill obliges a trader to link to it.
 - If you are bound to a dispute body, or have committed to one, name it with its website on the site and in the terms (Directive 2013/11/EU Art. 13(1) and (2)). When a complaint is not settled, tell the consumer on a durable medium which body is competent and whether you will take part (Art. 13(3)).
 - Whether you must belong to one is national: France yes, for everyone who sells to consumers. Germany asks for a statement. See the country layer.
-- Directive (EU) 2025/2647 changes these rules. Countries apply it from 20 September 2028.
+- The rules on dispute bodies are being revised by [Directive (EU) 2025/2647](https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX:32025L2647). Before you write this part, read its article on transposition and check whether the national act already carries the changed duties.
 
 ## 7. Business customers
 

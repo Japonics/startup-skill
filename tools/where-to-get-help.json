@@ -181,23 +181,23 @@
     {
       "id": "nl",
       "title": {
-        "pl": "113",
-        "en": "113"
+        "en": "113 or 0800-0113",
+        "pl": "113 albo 0800-0113"
       },
       "body": {
-        "pl": "Bezpłatnie, całą dobę i anonimowo. Na 113.nl możesz też pisać na czacie.",
-        "en": "Free, around the clock and anonymous. You can also chat at 113.nl."
+        "en": "Both lead to 113 Zelfmoordpreventie, around the clock and anonymous. 0800-0113 is free; for 113 your provider may charge. The page 113.nl also has a chat.",
+        "pl": "Oba numery łączą z 113 Zelfmoordpreventie, całą dobę i anonimowo. 0800-0113 jest bezpłatny, za 113 operator może naliczyć opłatę. Na 113.nl jest też czat."
       }
     },
     {
       "id": "ee",
       "title": {
-        "pl": "116 123, od 10:00 do 24:00",
-        "en": "116 123, from 10:00 to 24:00"
+        "en": "116 006 or 116 123",
+        "pl": "116 006 albo 116 123"
       },
       "body": {
-        "pl": "Bezpłatnie, codziennie, po estońsku, rosyjsku i angielsku. W nocy sprawdź linie na eluliin.ee, a przy zagrożeniu życia dzwoń pod 112.",
-        "en": "Free, every day, in Estonian, Russian and English. At night look at the lines on eluliin.ee, and if a life is in danger call 112."
+        "en": "116 006 is the crisis line of the state victim support service: free, day and night, in Estonian, Russian and English. 116 123 is the emotional support line, also free, but not open all night: read its hours at palunabi.ee or sotsiaalkindlustusamet.ee. When a life is in danger, call 112.",
+        "pl": "116 006 to kryzysowy telefon państwowej pomocy ofiarom: bezpłatny, całą dobę, po estońsku, rosyjsku i angielsku. 116 123 to telefon wsparcia emocjonalnego, też bezpłatny, ale nie czynny całą noc: godziny są na palunabi.ee i sotsiaalkindlustusamet.ee. Gdy życie jest zagrożone, dzwoń pod 112."
       }
     },
     {
@@ -207,8 +207,8 @@
         "en": "116 123"
       },
       "body": {
-        "pl": "Samaritans odbierają bezpłatnie o każdej porze, każdego dnia w roku. Gdy potrzebujesz pilnej pomocy medycznej, zadzwoń w Anglii pod 111 i wybierz opcję zdrowia psychicznego.",
-        "en": "Samaritans answer free of charge, day and night, every day of the year. For urgent medical help in England call 111 and choose the mental health option."
+        "en": "Samaritans answer free of charge, day and night, every day of the year. For urgent medical help call NHS 111 and choose the mental health option. Northern Ireland has its own line: read nidirect.gov.uk.",
+        "pl": "Samaritans odbierają bezpłatnie o każdej porze, każdego dnia w roku. Gdy potrzebujesz pilnej pomocy medycznej, zadzwoń pod NHS 111 i wybierz opcję zdrowia psychicznego. Irlandia Północna ma własną linię: sprawdź nidirect.gov.uk."
       }
     },
     {
@@ -229,8 +229,8 @@
         "en": "Start with a family doctor"
       },
       "body": {
-        "pl": "W wielu krajach to najkrótsza droga do dalszej pomocy. Zasady dla sześciu krajów są w tym artykule. Jeśli nie wytrzymasz do terminu wizyty, zadzwoń na linię wsparcia już dziś.",
-        "en": "In many countries this is the shortest way to further care. Rules for six countries are in this article. If you cannot hold out until the appointment, call a support line today."
+        "en": "In many countries this is the shortest way to further care. The country notes of this skill say who to call and whether you need a referral. If you cannot hold out until the appointment, call a support line today.",
+        "pl": "W wielu krajach to najkrótsza droga do dalszej pomocy. W uwagach krajowych tego skilla jest napisane, do kogo zadzwonić i czy potrzebne jest skierowanie. Jeśli nie wytrzymasz do terminu wizyty, zadzwoń na linię wsparcia już dziś."
       }
     },
     {
@@ -240,8 +240,8 @@
         "en": "Ask directly and stay close"
       },
       "body": {
-        "pl": "Zadzwoń na linię wsparcia w swoim kraju i opisz sytuację. Numery są na górze tej strony. Jeśli ta osoba mówi o śmierci lub żegna się z ludźmi, potraktuj to poważnie. Przy bezpośrednim zagrożeniu dzwoń pod 112.",
-        "en": "Call a support line in your country and describe the situation. The numbers are at the top of this page. If the person talks about dying or says goodbye to people, take it seriously. In immediate danger call 112."
+        "en": "Call a support line in your country and describe the situation: run this tool again with the country to see the number. If the person talks about dying or says goodbye to people, take it seriously. In immediate danger call 112.",
+        "pl": "Zadzwoń na linię wsparcia w swoim kraju i opisz sytuację: uruchom to narzędzie jeszcze raz z wyborem kraju, żeby zobaczyć numer. Jeśli ta osoba mówi o śmierci lub żegna się z ludźmi, potraktuj to poważnie. Przy bezpośrednim zagrożeniu dzwoń pod 112."
       }
     }
   ],

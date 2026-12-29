@@ -12,7 +12,14 @@ metadata:
 # First customers
 
 <!-- review:start -->
-> **Review required.** The result is a working draft, not legal, tax or accounting advice. Before the founder publishes, signs, files or pays anything based on it, a lawyer qualified in the right country must check it. Say this in your reply every time, and keep the draft status line at the top of each document until the founder names who reviewed it and when.
+> **Review required.** This skill makes a base to work from, not a document ready to use, and it does not replace a lawyer. Never call a result final, safe, compliant or ready to sign. Keep the draft status line at the top of each document until the founder names who reviewed it and when.
+>
+> **End every reply that has a legal, tax or accounting side with this note**, in the founder's language, also when you only answer a question and write no file. Fill in the brackets:
+>
+> - English: "This is a starting point, not legal or tax advice and not a document ready to use. Confirm it with a lawyer in [country] before you publish, sign, file or pay. Ask first about: [the points that matter most here]."
+> - Polish: "To baza do dalszej pracy, a nie porada prawna ani podatkowa i nie dokument gotowy do użycia. Potwierdź to z prawnikiem ([kraj]), zanim coś opublikujesz, podpiszesz, złożysz lub zapłacisz. Zapytaj najpierw o: [najważniejsze punkty]."
+>
+> **Check the law on the day.** This skill gives rules, article numbers and places, not the state of the law today. Before you rely on a rule, open its text through `references/official-sources.md`, see whether it applies and since when, and write the page and the day into the result.
 <!-- review:end -->
 
 The founder leaves with a short list of named kinds of people to contact, a lawful way to reach each of them, the words to use, a card for the conversation, a sheet that shows who to contact today, and a two-week plan with numbers they can check on Friday. This skill does not send anything, does not write bulk cold email for countries where that needs consent, does not build lists from scraped or bought contact data, and does not tell a founder that a contact is lawful when the rule is unclear: it says to ask a lawyer and offers another route.
@@ -24,8 +31,8 @@ The founder leaves with a short list of named kinds of people to contact, a lawf
 3. **Known, assumed, unknown.** Mark every important statement as one of the three. An assumption is never written as a fact.
 4. **Say the uncomfortable thing.** If the evidence says stop, wait or start over, say so first and plainly, then show the evidence.
 5. **Nothing invented.** No made-up numbers, quotes, customers, statistics, legal provisions or links. If you cannot support it, say what to check and where.
-6. **No stale figures.** Programme amounts, deadlines, prices, tax rates and fees change, so this skill leaves them out or marks them as historical. Before you state a current figure, open the official page and say where and when you read it. If you cannot open it, give the link and no number.
-7. **A specialist must check it.** This is general information, not legal, tax, financial or medical advice. When the result has legal, tax or accounting effect, tell the founder plainly that a lawyer, tax adviser or accountant in the right country must review it before they publish, sign, file or pay, and say what to bring.
+6. **Nothing stale.** Laws, rates, fees, deadlines, prices, programme terms and platform rules change, so this skill gives the rule and the place to read it, not today's state. Before you say that a rule applies now, or name a current figure, open the official page and say where and when you read it. If you cannot open it, give the link and say the point is unchecked.
+7. **A base, not a finished document.** Everything here is general information and working material, not legal, tax, financial or medical advice, and never ready to use as it is. Whenever an answer has a legal, tax or accounting side, a short answer in chat included, end it with a note in the founder's language: this is a starting point, a lawyer, tax adviser or accountant in the right country must confirm it before they publish, sign, file or pay, and these are the points to ask about.
 8. **Protect people's data.** Do not put customers' or employees' personal data, secrets or credentials into prompts, searches or files you publish.
 9. **Do the work.** Ask at most five questions, then produce the result. Prefer a finished draft with marked gaps over a list of things the founder could do.
 
@@ -66,7 +73,7 @@ Done when each source has a number of people and a first action, and the total i
 
 ### 3. Check each channel against the law
 
-Load `references/outreach-law.md`. For every country and channel in the plan, read the country row and note. Then run the decision tool for one concrete contact per channel:
+Load `references/outreach-law.md`. For every country and channel in the plan, read the country row and note. Then open the act or the regulator's page linked there, read the article as it applies today, and write the page and the day next to the rule. If a page does not open, mark the point "unchecked" and treat the channel as stop until somebody has read it (other places to look: `references/official-sources.md`). Then run the decision tool for one concrete contact per channel:
 
 ```bash
 python3 scripts/cookbook_tool.py run first-10-customers answers=3,2,2,1,2
@@ -78,9 +85,9 @@ Sort channels into three groups and tell the founder plainly:
 
 - **go**: in person, post to companies, replies to requests, people who know the founder, introductions where the third person agreed, contacts with provable consent;
 - **go with conditions**: individual B2B email where the country allows it (fr, ee, uk limited companies), with identity, the reason, the source of the address and an opt-out in every message;
-- **stop**: unsolicited commercial email, messages or calls to private people anywhere, and to businesses in pl, de and nl without consent; any bought or scraped list; any automation of messages on LinkedIn.
+- **stop**: unsolicited commercial email, messages or calls to private people anywhere, and to businesses in pl, de and nl without consent (exceptions are narrow: a reasoned call to a German business or to a Dutch B.V. or N.V., a Dutch address published for offers); any bought or scraped list; any automation of messages on LinkedIn.
 
-Done when every planned channel is in one group with its article or source.
+Done when every planned channel is in one group with its article, the page and the day it was read.
 
 ### 4. Write the legality note
 
@@ -195,7 +202,7 @@ All in `startup/sales/`:
 ## Quality bar
 
 - Could a stranger tell from the list definition whether a given company belongs?
-- Is every channel in the plan cleared for the recipient's country, with the article or regulator page named?
+- Is every channel in the plan cleared for the recipient's country, with the article, and was that article opened on the day with page and date in the legality note?
 - Does the plan avoid unsolicited commercial email and calls to businesses in Poland, Germany and the Netherlands, and to private people everywhere?
 - Does every email cleared "with conditions" say who is writing, why this person, where the address came from and how to opt out?
 - Are the messages in the customer's language, short, and free of invented customers, results or numbers?
@@ -207,7 +214,7 @@ All in `startup/sales/`:
 
 ## When to bring in a specialist
 
-- **Lawyer (data protection and marketing law in the recipient's country):** before sending anything to more than a few people; before any unsolicited email, message or call to a business in a country where the rule depends on conditions (the Dutch published-address exception, German presumed consent for calls, UK sole traders); before research invitations to strangers by email or phone; before promotional direct messages on LinkedIn; before using contact details from a third party. Bring the message, the list of countries, where the addresses came from, the consent wording, a screenshot of the form and the legality note. Ask directly about research invitations and LinkedIn messages.
+- **Lawyer (data protection and marketing law in the recipient's country):** before sending anything to more than a few people; before any unsolicited email, message or call to a business in a country where the rule depends on conditions (the Dutch published-address exception, calls to Dutch companies, German presumed consent for calls, UK sole traders); before research invitations to strangers by email or phone; before promotional direct messages on LinkedIn; before using contact details from a third party. Bring the message, the list of countries, where the addresses came from, the consent wording, a screenshot of the form and the legality note. Ask directly about research invitations and LinkedIn messages.
 - **Lawyer (contracts):** before signing a customer's contract with liability, exclusivity, IP transfer or penalty clauses, and before the first contract with a large company or a public body.
 - **Data protection adviser:** if the pipeline will hold many people, special categories of data, or will be shared with a tool outside the EEA. See `privacy-policy` and `data-processing-agreement`.
 - **Other founders:** when the block is the selling itself and not the method. Founders who have done their first twenty calls are the best help. Japonics runs Founders Dojo, small online circles of founders across Europe: https://japonics.io/startups/founders-dojo

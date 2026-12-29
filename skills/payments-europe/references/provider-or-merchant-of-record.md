@@ -67,7 +67,7 @@ Open the pages and answer each question for the founder's own case. One "no" in 
 
 ### Stripe Managed Payments as a worked case
 
-What its documentation described when this skill was written, without the parts that change:
+What its documentation describes, without the parts that change. Open the linked pages before relying on a line:
 
 - **Model.** A Stripe company, Link, is the seller. The fee is charged on top of the normal Stripe fees.
 - **Eligible.** Digital products delivered automatically, each with an eligible tax code. Business countries are on a list: https://docs.stripe.com/payments/managed-payments/eligibility .
@@ -93,7 +93,7 @@ A subscription that includes a monthly consultation has human work in it and doe
 
 Apply in order.
 
-1. **Fewer than a handful of business customers a month:** invoice and bank transfer. Stop.
+1. **Fewer than a handful of business customers a month:** invoice and bank transfer, with the account holder's exact name on the invoice (`references/methods-and-fees-by-country.md`, "Bank transfer"). Stop.
 2. **Product has human work in the delivery, is physical, or is a marketplace:** a merchant of record is closed. Provider model.
 3. **Customers mostly in one country:** provider model. A merchant of record only raises the cost.
 4. **Mostly business customers with VAT numbers:** provider model, or invoices. The cross-border VAT burden that a merchant of record removes is mainly a consumer-sales burden.

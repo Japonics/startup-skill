@@ -48,11 +48,12 @@ def rows(a):
         if a.outside_eu:
             add("Agent for service in Poland", "the board member living outside the EU", "power of attorney", "KRS", "KRS Act art. 19a(5a)", None)
         add("Beneficial owner filing", "a person who represents the company, not the accountant", "online, qualified or trusted signature", "CRBR, 14 days from the entry without Saturdays and public holidays", "AML act art. 59 to 61", "skill corporate-compliance")
-        add("NIP-8", "the company", "official form", "tax office", "NIP act art. 5", None)
-        if tpl:
+        add("Address for electronic delivery (e-Doreczenia, ADE); two people read the mailbox", "a person who represents the company", "in the register application or online", "national database of electronic addresses", "Electronic Delivery Act art. 9(1)(8), 11 and 42(2)", None)
+        add("NIP-8", "the company", "official form", "tax office", "NIP act art. 5(2c)", None)
+        if tpl and not pl_psa:  # a PSA is not among the companies the tax covers: PCC act art. 1a(2)
             add("PCC-3", "the company", "official form", "tax office", "PCC act art. 10(1)", None)
         if pl_psa:
-            add("Resolution choosing the operator of the register of shareholders, and the contract", "shareholders, then the board", "writing", "operator; from 18 February 2027 also reported to the register court", "KSH art. 300-31 and 300-32", R)
+            add("Resolution choosing the operator of the register of shareholders, and the contract", "shareholders, then the board", "writing", "operator; read whether the board also reports the operator to the register court", "KSH art. 300-31 and 300-32, text in force on the day", R)
         else:
             add("Share book", "the board", "writing", "company folder", "KSH art. 188", L)
     elif a.country == "de":
@@ -68,7 +69,7 @@ def rows(a):
         add("Beneficial owner filing", "the company", "online", "Transparenzregister, without delay", "GwG s. 20", "skill corporate-compliance")
     elif a.country == "fr":
         g = "guichet unique"
-        add("Articles (statuts)", "all partners", "writing, dated and signed", g, "official list, Entreprendre Service Public", None)
+        add("Articles (statuts)", "all partners", "writing, dated and signed", g, "official list, Service Public (F35934), with the articles of the Code de commerce", None)
         add("Appointment of the manager, if not in the statuts", "partners", "writing", g, "the same", R)
         add("Certificate of deposit of funds", "bank, notary or Caisse des depots", "original", g, "the same", None)
         add("Certificate of publication of the notice of formation", "journal of legal notices", "certificate", g, "the same", None)
@@ -84,7 +85,7 @@ def rows(a):
         add("Deed of incorporation with articles", "all founders", "notarial deed, on paper or electronic", "notary", "BW 2:175 to 2:177", None)
         add("Written power of attorney, if a founder does not appear", "that founder", "writing", "notary", "BW 2:176", None)
         add("Registration and deposit of the deed", "directors, in practice the notary", "the notary's filing", "KVK", "BW 2:180", None)
-        add("Beneficial owner registration", "director, in practice through the notary", "KVK form", "UBO register", "business.gov.nl", "skill corporate-compliance")
+        add("Beneficial owner registration", "director, in practice through the notary", "KVK form", "UBO register", "Handelsregisterwet 2007 art. 15a, 19 and 20", "skill corporate-compliance")
         add("Shareholders' register", "the board", "writing", "company folder", "BW 2:194", L)
     elif a.country == "ee":
         add("Memorandum and articles", "all founders", "digital signature, standard text" if tpl else "notarised", "e-Business Register", "Commercial Code s. 139-1" if tpl else "Commercial Code s. 138 and 139", None)
@@ -107,9 +108,9 @@ def rows(a):
     if a.loan or a.ip:
         what = " and ".join(x for x, on in (("the founder's loan", a.loan), ("the transfer of rights from a founder", a.ip)) if on)
         if a.country == "pl" and a.founders == 1:
-            add(f"Notarial deed for {what}, if the only shareholder is the only board member", "the shareholder in person", "notarial deed; the notary informs the court", "company folder", "KSH art. 300-67 s. 3" if pl_psa else "KSH art. 210 s. 2 (exception for system templates: s. 3)", None)
+            add(f"Notarial deed for {what}, if the only shareholder is the only board member", "the shareholder in person", "notarial deed; the notary informs the court", "company folder", "KSH art. 300-67 s. 3 or 300-79 s. 4" if pl_psa else "KSH art. 210 s. 2 (exception for system templates: s. 3)", None)
         else:
-            basis = {"pl": "KSH art. 300-67" if pl_psa else "KSH art. 210", "ee": "Commercial Code s. 168(1)10) and 181(3)", "de": "BGB s. 181", "nl": "BW 2:239(6)", "uk": "Companies Act 2006 s. 177 and 190"}.get(a.country, "confirm")
+            basis = {"pl": "KSH art. 300-67 (300-79 with a board of directors), secret ballot at a meeting" if pl_psa else "KSH art. 210 and 247 s. 2: secret ballot at a meeting", "ee": "Commercial Code s. 168(1)10) and 181(3)", "de": "BGB s. 181", "nl": "BW 2:239(6)", "uk": "Companies Act 2006 s. 177 and 190"}.get(a.country, "confirm")
             add(f"Resolution: consent and who signs for the company in {what}", "shareholders", "writing, before the contract", "company folder", basis + ("; loan also KSH art. 15" if a.country == "pl" and a.loan else ""), R)
     if a.loan:
         add("Founder loan agreement", "founder and the company's representative", "see the row above for the form", "company folder", "contract", LOAN)
@@ -122,7 +123,7 @@ def rows(a):
 def warnings(a):
     out = []
     if a.route == "template" and a.country not in TEMPLATE:
-        out.append(f"We found no official template of articles in use for this country ({a.country}). EU law asks states to offer one (Directive (EU) 2017/1132, Art. 13h): ask the notary or the register. The list below assumes drafted articles." if a.country != "other" else "Ask whether a state template exists.")
+        out.append(f"This list knows no official template of articles for this country ({a.country}). EU law asks states to offer one (Directive (EU) 2017/1132, Art. 13h): ask the notary or the register. The list below assumes drafted articles." if a.country != "other" else "Ask whether a state template exists.")
     if a.route == "template" and a.own_clauses:
         out.append(f"You want own clauses (leaver, classes of shares, first right to buy). The standard text ({TEMPLATE.get(a.country, 'if one exists')}) has no room for them: use drafted articles.")
     if a.route == "template" and a.in_kind and a.country in ("pl", "ee", "de"):
@@ -134,9 +135,9 @@ def warnings(a):
     if a.country == "pl" and a.founders == 1 and a.form == "sp-zoo":
         out.append("One founder: before the entry you may not represent the company except to file it (KSH art. 162). Do not sign contracts in its name.")
     if a.country == "ee":
-        out.append("The Commercial Code changes on 30 January 2027: read the current text before filing.")
+        out.append("Riigi Teataja shows for each version of the Commercial Code the days between which it is valid: open the one for the day of filing and compare the section numbers below.")
     if a.country == "fr":
-        out.append("The Code de commerce could not be opened when this list was written: the lawyer confirms the provisions.")
+        out.append("Open the articles of the Code de commerce named on the official page (entreprendre.service-public.gouv.fr, F35934) on Legifrance; the lawyer confirms them.")
     return out
 
 
@@ -166,7 +167,7 @@ def main():
                            "documents": [dict(zip(keys, r)) for r in table]}, ensure_ascii=False, indent=2) + "\n"
     else:
         out = [f"# Incorporation documents: {a.form}, {a.country}, {a.founders} founder(s), route: {a.route}", "",
-               "Draft. A lawyer or notary confirms this list before anyone signs or files.", ""]
+               "Draft. Open the provision beside each row before you rely on it. A lawyer or notary confirms this list before anyone signs or files.", ""]
         out += [f"> {n}" for n in notes] + ([""] if notes else [])
         out += ["| No. | Document | Who signs | Form | Goes to | Basis | Prepare with |", "|---|---|---|---|---|---|---|"]
         out += [f"| {i} | " + " | ".join(c or "official form, notary or lawyer" for c in r) + " |" for i, r in enumerate(table, 1)]

@@ -98,7 +98,7 @@ Not allowed:
 
 - writing quotes, or "typical" customers, that are not in the notes,
 - estimating what people would have said,
-- simulating interviews. The Pew Research Center tested model-generated respondents against its own surveys of Americans in 2026 and found an average gap of about 12 percentage points across nearly 300 questions, with some answer options never chosen by the model at all and common views exaggerated into near-unanimity. That last failure is exactly what a founder hoping for agreement does not need,
+- simulating interviews. The Pew Research Center tested model-generated respondents against its own surveys of Americans and found an average gap of about 12 percentage points across nearly 300 questions, with some answer options never chosen by the model at all and common views exaggerated into near-unanimity. That last failure is exactly what a founder hoping for agreement does not need,
 - receiving names, emails, phone numbers or recordings in a prompt.
 
 If the founder pastes raw material with identifying details, remove them in your working copy, say so, and suggest they keep the original only in the private list or delete it.

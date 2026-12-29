@@ -1,11 +1,11 @@
 # United Kingdom: consumer connectable products
 
-The CRA is EU law. It applies to a UK company for what it sells in the EU, not to sales in Great Britain. The UK has its own, narrower regime: Part 1 of the Product Security and Telecommunications Infrastructure Act 2022 ("PSTI") with regulations SI 2023/1007, in force since 29 April 2024.
+The CRA is EU law. It applies to a UK company for what it sells in the EU, not to sales in Great Britain. The UK has its own, narrower regime: Part 1 of the Product Security and Telecommunications Infrastructure Act 2022 ("PSTI") with regulations [SI 2023/1007](https://www.legislation.gov.uk/uksi/2023/1007/contents).
 
 ## Who and what
 
 - **Products:** consumer products that connect to the internet or a network: cameras, speakers, wearables, toys, smart home. Software counts as part of such a product, including an app needed for its purposes. An app or SaaS alone is not the target.
-- **Excepted** (Schedule 3): certain products supplied in Northern Ireland under EU rules, electric vehicle charge points under their own regulations, medical devices, some smart meters, desktop and laptop computers and tablets without mobile network, unless made only for children under 14. Motor vehicles, two- and three-wheelers and tractors under the type-approval rules were added later for Great Britain.
+- **Excepted** (Schedule 3): certain products supplied in Northern Ireland under EU rules, electric vehicle charge points under their own regulations, medical devices, some smart meters, desktop and laptop computers and tablets without mobile network, unless made only for children under 14. Motor vehicles, two- and three-wheelers and tractors under the type-approval rules are excepted for Great Britain. Read [Schedule 3](https://www.legislation.gov.uk/uksi/2023/1007/schedule/3) in its latest version.
 - **People:** manufacturers, importers, distributors. The Office for Product Safety and Standards enforces.
 
 ## Three requirements for the manufacturer (Schedule 1)

@@ -10,7 +10,7 @@ Use in review mode on someone's existing policy, and on your own draft before ha
 | **Serious** | a required item is vague or incomplete, or two documents contradict each other | fix within days; safe to publish meanwhile only if the statement is not false |
 | **Minor** | wording, order, readability, missing nice-to-have | fix in the next edit |
 
-A breach of Arts 12 to 22 falls in the higher fine tier of GDPR Art. 83(5): up to 20 million euro or 4% of worldwide annual turnover. Small companies rarely see fines of that kind. What they do see: a complaint from one annoyed user, a business customer's security questionnaire, and in Germany a warning letter from a competitor. Say this plainly instead of scaring the founder.
+A breach of Arts 12 to 22 falls in the higher fine tier of GDPR Art. 83(5), a fixed ceiling or a share of worldwide yearly turnover: read both there. Small companies rarely see fines of that kind. What they do see: a complaint from one annoyed user, a business customer's security questionnaire, and in Germany a warning letter from a competitor. Say this plainly instead of scaring the founder.
 
 ## A. Truth: does the policy match what happens
 
@@ -76,7 +76,7 @@ Run every item of `references/art-13-14-checklist.md`. Default severities:
 | E2 | reachable from every page and from every form; in apps before download | Serious |
 | E3 | written in the language of the market | Serious |
 | E4 | plain language: no "may" where a fact is known, no undefined jargon | Minor |
-| E5 | no dead law: Directive 95/46/EC, national acts repealed since 2018, Privacy Shield, renamed regulators, old authority addresses | Serious for transfer mechanisms; Minor for names and addresses |
+| E5 | no dead law: Directive 95/46/EC, repealed national acts, Privacy Shield, renamed regulators, old authority addresses | Serious for transfer mechanisms; Minor for names and addresses |
 | E6 | no foreign-law filler (CCPA sections, "Do Not Track") unless the company really sells there | Minor |
 | E7 | no placeholder left in (brackets, "Company Name", lorem ipsum) | Blocker |
 | E8 | changes are announced through a real channel, not "check this page regularly" | Minor |
@@ -125,6 +125,6 @@ Write these limits into the report.
 
 ## Sources
 
-- GDPR Art. 83: https://gdpr-info.eu/art-83-gdpr/
+- GDPR Art. 83: https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX:32016R0679#art_83
 - WP260 rev.01: https://www.edpb.europa.eu/system/files/documents/2023-09/wp260rev01_en.pdf
 - EDPB Guidelines 05/2020 on consent: https://edpb.europa.eu/our-work-tools/our-documents/guidelines/guidelines-052020-consent-under-regulation-2016679_en

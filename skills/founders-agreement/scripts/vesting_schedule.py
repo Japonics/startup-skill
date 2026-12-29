@@ -24,7 +24,7 @@ def parse_founder(text):
     if len(parts) not in (2, 3) or not parts[0].strip():
         raise argparse.ArgumentTypeError(f"'{text}': use NAME:STAKE or NAME:STAKE:CREDIT_MONTHS")
     try:
-        stake = float(parts[1])
+        stake = float(parts[1].strip().rstrip("%").replace(",", "."))
         credit = int(parts[2]) if len(parts) == 3 else 0
     except ValueError:
         raise argparse.ArgumentTypeError(f"'{text}': stake must be a number, credit a whole number of months")
@@ -57,9 +57,8 @@ def whole_months(start, end):
     if end < start:
         return 0
     months = (end.year - start.year) * 12 + (end.month - start.month)
-    if end.day < start.day:
-        months -= 1
-    return max(0, months)
+    # A start on the 29th to the 31st ends a month on its last day, as add_months does.
+    return months if add_months(start, months) <= end else max(0, months - 1)
 
 
 def add_months(start, months):

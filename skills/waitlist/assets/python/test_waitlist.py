@@ -191,6 +191,13 @@ class WaitlistTest(unittest.TestCase):
         self.wl.purge()
         self.assertEqual(self.db.execute("SELECT COUNT(*) FROM consent_log").fetchone()[0], 0)
 
+    def test_purge_treats_the_two_spellings_of_an_address_as_one_person(self):
+        old, recent = self.clock.t - w.PROOF_RETENTION - 10, self.clock.t - 5
+        w._log(self.db, "Ada@Example.test", "confirmed", "waitlist", "v1", old, None)
+        w._log(self.db, "ada@example.test", "withdrawn", "waitlist", "v1", recent, None)
+        self.assertEqual(self.wl.purge()["proof_deleted"], 0)
+        self.assertEqual(self.db.execute("SELECT COUNT(*) FROM consent_log").fetchone()[0], 2)
+
     # ---- reports
 
     def test_export_and_numbers(self):

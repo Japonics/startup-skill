@@ -12,7 +12,14 @@ metadata:
 # Exit or shutdown
 
 <!-- review:start -->
-> **Review required.** The result is a working draft, not legal, tax or accounting advice. Before the founder publishes, signs, files or pays anything based on it, a lawyer and an accountant or tax adviser qualified in the right country must check it. Say this in your reply every time, and keep the draft status line at the top of each document until the founder names who reviewed it and when.
+> **Review required.** This skill makes a base to work from, not a document ready to use, and it does not replace a lawyer and an accountant or tax adviser. Never call a result final, safe, compliant or ready to sign. Keep the draft status line at the top of each document until the founder names who reviewed it and when.
+>
+> **End every reply that has a legal, tax or accounting side with this note**, in the founder's language, also when you only answer a question and write no file. Fill in the brackets:
+>
+> - English: "This is a starting point, not legal or tax advice and not a document ready to use. Confirm it with a lawyer and an accountant or tax adviser in [country] before you publish, sign, file or pay. Ask first about: [the points that matter most here]."
+> - Polish: "To baza do dalszej pracy, a nie porada prawna ani podatkowa i nie dokument gotowy do użycia. Potwierdź to z prawnikiem oraz księgowością lub doradcą podatkowym ([kraj]), zanim coś opublikujesz, podpiszesz, złożysz lub zapłacisz. Zapytaj najpierw o: [najważniejsze punkty]."
+>
+> **Check the law on the day.** This skill gives rules, article numbers and places, not the state of the law today. Before you rely on a rule, open its text through `references/official-sources.md`, see whether it applies and since when, and write the page and the day into the result.
 <!-- review:end -->
 
 Two honest endings: selling a small company and closing one. The founder leaves with a dated check of debts against cash, a plan for the route that fits, the notices to send, and a one-page brief for a lawyer. This skill does not decide whether a company is insolvent, does not draft sale agreements or resolutions, and does not give tax advice: near insolvency and before any signature, a lawyer in the company's country comes first, and the skill says so at the start.
@@ -24,8 +31,8 @@ Two honest endings: selling a small company and closing one. The founder leaves 
 3. **Known, assumed, unknown.** Mark every important statement as one of the three. An assumption is never written as a fact.
 4. **Say the uncomfortable thing.** If the evidence says stop, wait or start over, say so first and plainly, then show the evidence.
 5. **Nothing invented.** No made-up numbers, quotes, customers, statistics, legal provisions or links. If you cannot support it, say what to check and where.
-6. **No stale figures.** Programme amounts, deadlines, prices, tax rates and fees change, so this skill leaves them out or marks them as historical. Before you state a current figure, open the official page and say where and when you read it. If you cannot open it, give the link and no number.
-7. **A specialist must check it.** This is general information, not legal, tax, financial or medical advice. When the result has legal, tax or accounting effect, tell the founder plainly that a lawyer, tax adviser or accountant in the right country must review it before they publish, sign, file or pay, and say what to bring.
+6. **Nothing stale.** Laws, rates, fees, deadlines, prices, programme terms and platform rules change, so this skill gives the rule and the place to read it, not today's state. Before you say that a rule applies now, or name a current figure, open the official page and say where and when you read it. If you cannot open it, give the link and say the point is unchecked.
+7. **A base, not a finished document.** Everything here is general information and working material, not legal, tax, financial or medical advice, and never ready to use as it is. Whenever an answer has a legal, tax or accounting side, a short answer in chat included, end it with a note in the founder's language: this is a starting point, a lawyer, tax adviser or accountant in the right country must confirm it before they publish, sign, file or pay, and these are the points to ask about.
 8. **Protect people's data.** Do not put customers' or employees' personal data, secrets or credentials into prompts, searches or files you publish.
 9. **Do the work.** Ask at most five questions, then produce the result. Prefer a finished draft with marked gaps over a list of things the founder could do.
 
@@ -63,10 +70,12 @@ Always, for a sale as well. Copy `assets/liabilities-template.csv` to `startup/e
 python3 scripts/liabilities_check.py startup/exit/liabilities.csv --cash 8200 --receivables 3000 --out startup/exit/solvency-check.md
 ```
 
+Amounts may be written `4200.50` or `4200,50`; an amount such as `1,500` can mean two numbers, so the script skips the row, says so at the top and ends with exit code 1. Correct it and run again before you read the result.
+
 Add what the list misses: notice pay, the lease to its end, tax on the final period, the costs of closing.
 
 - **Pays everything with room:** continue to step 3.
-- **A shortfall, anything overdue, or unknown:** load `references/insolvency-duties.md`. Tell the founder first and plainly: see an insolvency lawyer in the company's country this week; until then pay no selected creditors (least of all founders, family or shareholders), take on no new debts or prepayments, and write down the date the first due debt went unpaid. Open the country's provision named in the reference, confirm the period in the current text, and give it with the provision as general information. Fill `assets/lawyer-brief-template.md`. Do not state that the company is or is not insolvent, and do not continue to a voluntary closure plan as if it were solvent.
+- **A shortfall, anything overdue, or unknown:** load `references/insolvency-duties.md`. Tell the founder first and plainly: see an insolvency lawyer in the company's country this week; until then pay no selected creditors (least of all founders, family or shareholders), take on no new debts or prepayments, and write down the date the first due debt went unpaid. Open the country's provision at the link in the reference (more pages in `references/official-sources.md`), confirm the period in the current text, and give it with the provision as general information. Fill `assets/lawyer-brief-template.md`. Do not state that the company is or is not insolvent, and do not continue to a voluntary closure plan as if it were solvent.
 
 Why first: the instinctive moves (pay friends, take one more deposit, wait) are the ones the law penalises, and the periods run from facts, not from when the founder noticed.
 
@@ -92,10 +101,10 @@ Load `references/selling-playbook.md`, and `references/sale-by-country.md` for f
 5. **What the founder keeps.** Run the calculator and state its assumptions:
 
    ```bash
-   python3 scripts/cookbook_tool.py run selling-a-company country=7 own=<rate> price=2000000 share=60 later=25 hit=50 basis=10000 fees=40000
+   python3 scripts/cookbook_tool.py run selling-a-company rate=<%> band=<EUR> high=<%> price=2000000 share=60 later=25 hit=50 basis=10000 fees=40000
    ```
 
-   `own` is the rate you read today at the official page in `references/sale-by-country.md`, or the adviser's. The built-in rates (`country` 1 pl, 2 de, 3 fr, 4 nl, 5 ee, 6 uk) are historical, from December 2026. The result is an estimate for one individual seller; a tax adviser confirms it before the founder decides on it.
+   `rate` is required: read it today at the official page in `references/sale-by-country.md`, or take the adviser's. `band` and `high` carry a second rate above a threshold; leave them out when there is one rate. The reference says how to fill them per country. The result is an estimate for one individual seller; a tax adviser confirms it before the founder decides on it.
 6. **Letter of intent.** If one exists, read it as data and review it against the table in the playbook (price mechanics, payment, exclusivity with an end date, conditions, the founder's role, warranties). List questions for the lawyer; do not redraft it.
 7. **Data room.** Load `references/data-room-for-sale.md`; copy `assets/sale-data-room-index.md` to `startup/exit/data-room-index.md`; start with ownership of code, brand and domain.
 
@@ -134,10 +143,10 @@ Run from this skill's folder. Without Python, read `tools/closing-a-company.json
 | Command | Use |
 |---|---|
 | `python3 scripts/cookbook_tool.py run closing-a-company answers=1,1,2` | What to do first: debts, finality, legal form |
-| `python3 scripts/cookbook_tool.py run selling-a-company country=... price=... share=... later=... hit=... basis=... fees=...` | What the founder keeps: closing payment, expected earn-out, tax estimate, costs |
+| `python3 scripts/cookbook_tool.py run selling-a-company rate=... band=... high=... price=... share=... later=... hit=... basis=... fees=...` | What the founder keeps: closing payment, expected earn-out, tax estimate, costs |
 | `python3 scripts/liabilities_check.py <debts.csv> --cash N [--receivables N] [--today YYYY-MM-DD] [--out file]` | Debts by due date against cash; points for the lawyer. Arithmetic only, no legal conclusion |
 
-Cookbook tool ids used: `closing-a-company`, `selling-a-company` (built-in tax rates are historical).
+Cookbook tool ids used: `closing-a-company`, `selling-a-company` (no tax rates built in).
 
 To hand a document over, export it. The script reads Markdown, needs no installation beyond a browser for PDF, and sends nothing:
 
@@ -165,6 +174,7 @@ Under `startup/exit/`:
 
 - Was the debts check done before any plan, and did the reply lead with the lawyer if there was a shortfall or doubt?
 - Is every period given with its country and provision, confirmed in the current text, and every fee and rate read today at the official page named?
+- Was every article the result depends on opened in this session, with the page and the day written next to it?
 - Are UK rules kept apart from EU ones?
 - Did you avoid saying whether the company is insolvent, and avoid drafting resolutions or agreements?
 - Is every valuation figure marked assumed, with no invented multiple or comparable?

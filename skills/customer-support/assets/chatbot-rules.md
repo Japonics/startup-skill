@@ -1,3 +1,5 @@
+Status: draft. Not reviewed by a lawyer. Do not publish, sign or file before review.
+
 # Rules for our support bot
 
 Internal. Owner: [name]. Off switch: [where], known by [name] and [name]. Reviewed by: [lawyer / data protection adviser, date].

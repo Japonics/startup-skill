@@ -1,6 +1,6 @@
 # Handing over to the lawyer and the tax adviser
 
-Load this in workflow step 7. This skill's result is a model and a list of questions. A lawyer who has handled rounds on the founders' side decides what to sign. The cookbook articles on convertibles and term sheets are still waiting for a lawyer's review, and so is everything in this skill that rests on them.
+Load this in workflow step 8. This skill's result is a model and a list of questions. A lawyer who has handled rounds on the founders' side decides what to sign. Nothing in this skill or in the cookbook articles behind it replaces that review.
 
 ## When, exactly
 

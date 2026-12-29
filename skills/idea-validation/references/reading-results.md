@@ -17,7 +17,7 @@ Steps 5 and 6 are in that order on purpose: the reading is fixed by the numbers,
 ## The two tools
 
 ```bash
-python3 scripts/cookbook_tool.py run honest-validation target=2500 price=50 reach=1000 test=40 paid=2
+python3 scripts/cookbook_tool.py run honest-validation target=2500 price=50 reach=1000 test=40 paid=2 done=1
 python3 scripts/read_result.py --shown 40 --paid 2 --needed 5 --friends-shown 8 --friends-paid 1
 ```
 

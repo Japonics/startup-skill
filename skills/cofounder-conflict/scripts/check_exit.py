@@ -16,6 +16,10 @@ import re
 import sys
 
 
+class Ambiguous(ValueError):
+    pass
+
+
 def group(data, key):
     return data.get(key) if isinstance(data.get(key), dict) else {}
 
@@ -24,11 +28,35 @@ def rows(data, key):
     return [r for r in data.get(key) or [] if isinstance(r, dict)] if isinstance(data.get(key), list) else []
 
 
+def parse_number(value):
+    """5000, "5 000", "10,5", "1.500,50" and "1,500.50" are clear. "1,500" and "1.500" can mean two numbers: Ambiguous."""
+    if isinstance(value, (int, float)) and not isinstance(value, bool):
+        return float(value)
+    text = re.sub(r"[\s\u00a0\u202f_']", "", str(value))
+    if re.fullmatch(r"[1-9]\d{0,2}[.,]\d{3}", text):
+        plain, point = re.sub(r"[.,]", "", text), text.replace(",", ".")
+        raise Ambiguous(f"'{value}' can mean two numbers. Write {plain} or {point.rstrip('0').rstrip('.')}, without a thousands separator.")
+    if re.fullmatch(r"\d+([.,]\d+)?", text):
+        return float(text.replace(",", "."))
+    if re.fullmatch(r"\d{1,3}(\.\d{3})+,\d+", text) or re.fullmatch(r"\d{1,3}(\.\d{3}){2,}", text):
+        return float(text.replace(".", "").replace(",", "."))
+    if re.fullmatch(r"\d{1,3}(,\d{3})+\.\d+", text) or re.fullmatch(r"\d{1,3}(,\d{3}){2,}", text):
+        return float(text.replace(",", ""))
+    raise ValueError(f"'{value}' is not a number.")
+
+
 def number(value):
-    if isinstance(value, bool) or value is None:
+    """The number, or None when the text is not one. An ambiguous number still stops the check."""
+    try:
+        return parse_number(value)
+    except Ambiguous:
+        raise
+    except ValueError:
         return None
-    text = re.sub(r"[\s\u00a0]", "", str(value))
-    return float(text) if re.fullmatch(r"\d+(\.\d+)?", text) else None
+
+
+def same(one, two):
+    return abs(one - two) < 1e-6
 
 
 def check(data):
@@ -40,22 +68,22 @@ def check(data):
         wrong.append("Shares: the number of shares the leaver holds is missing or not a number.")
     elif sold is None or kept is None:
         wrong.append("Shares: give the shares sold and the shares kept as numbers.")
-    elif sold + kept != count["held"]:
+    elif not same(sold + kept, count["held"]):
         wrong.append(f"Shares: {sold:g} sold and {kept:g} kept make {sold + kept:g}, but the leaver holds {count['held']:g}.")
     if data.get("vesting_applies") is True:
         if None in (count["earned"], count["unearned"]):
             wrong.append("Shares: give the earned and unearned shares as numbers.")
-        elif count["held"] is not None and count["earned"] + count["unearned"] != count["held"]:
+        elif count["held"] is not None and not same(count["earned"] + count["unearned"], count["held"]):
             wrong.append("Shares: earned and unearned shares do not add up to the shares held.")
-        elif sold is not None and sold > count["unearned"]:
+        elif sold is not None and sold > count["unearned"] + 1e-6:
             look.append("The leaver also sells earned shares. Does the price reflect that?")
-        elif sold is not None and sold < count["unearned"]:
+        elif sold is not None and sold < count["unearned"] - 1e-6:
             look.append("The leaver keeps shares that were not earned. Is that agreed?")
     if data.get("buyback") is True:
         bought = [number(r.get("shares")) for r in rows(data, "sales")]
         if not bought or None in bought:
             wrong.append("Shares: every buyer needs a number of shares.")
-        elif sold is not None and sum(bought) != sold:
+        elif sold is not None and not same(sum(bought), sold):
             wrong.append(f"Shares: the buyers take {sum(bought):g}, but {sold:g} are sold.")
         if data.get("payment") == "instalments" and str(data.get("security") or "").strip().lower() in ("", "none", "brak"):
             look.append("Price in instalments without security: the leaver carries the risk.")
@@ -97,7 +125,11 @@ def main():
     if not isinstance(data, dict):
         print(f"cannot read {args.file}: it must hold a JSON object", file=sys.stderr)
         return 2
-    wrong, look = check(data)
+    try:
+        wrong, look = check(data)
+    except Ambiguous as error:
+        print(f"cannot read a number in {args.file}: {error}", file=sys.stderr)
+        return 2
     print(f"{len(wrong)} contradiction(s) in {args.file}:" if wrong else f"No contradictions found in {args.file}.")
     for line in wrong:
         print(f"  - {line}")

@@ -1,10 +1,10 @@
 # The spending rule and the "not now" list
 
-Written in December 2026. Load this in workflow steps 3 and 4.
+Load this in workflow steps 3 and 4.
 
 ## 1. A limit instead of permission
 
-Max Hodak's point in his Startup School 2026 talk: the right place to control spending is the budget, set in advance, not the single purchase. Approving every purchase makes each small one a fight and costs more in waiting than it saves. He also offers a test: ask a recently joined employee how they would buy something they need for work. The answer shows how the company really runs. In a small team, ask the last person who joined.
+Max Hodak's point in his Startup School 2026 talk: the right place to control spending is the budget, set in advance, not the single purchase. Approving every purchase makes each small one a fight and costs more in waiting than it saves. He also offers a test: ask an employee who has just joined how they would buy something they need for work. The answer shows how the company really runs. In a small team, ask the last person who joined.
 
 His company is funded on a different scale. Take the mechanism, set your own amounts.
 

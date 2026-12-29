@@ -33,7 +33,7 @@
 
 <section class="clause" id="instructions">
 <h2>Instructions</h2>
-<p>The Processor processes the Data only on documented instructions from the Controller. The Main Contract, this agreement, the settings of the Controller's account and what its users do in the service are such instructions. Further instructions are sent in writing, email included, to the Processor's contact for data matters.</p>
+<p>The Processor processes the Data only on documented instructions from the Controller. This also applies to transfers of Data to a third country or an international organisation. The Main Contract, this agreement, the settings of the Controller's account and what its users do in the service are such instructions. Further instructions are sent in writing, email included, to the Processor's contact for data matters.</p>
 <p>The Processor may process the Data without an instruction only if EU law or the law of a member state that applies to it requires this. It tells the Controller about that requirement before it starts, unless the law forbids it on important grounds of public interest.</p>
 <p>The Processor tells the Controller at once if it believes that an instruction breaches data protection law. It may wait with that instruction until the Controller has confirmed or changed it.</p>
 <p>The Controller makes sure that it has a legal basis for the processing, that the people concerned are informed, and that it does not put kinds of data into the service that Annex <a data-ref="processing"></a> excludes.</p>
@@ -56,17 +56,17 @@
 <h2>Sub-processors</h2>
 <p data-if="authorisation=general" data-label="how the Controller approves sub-processors">The Controller allows the Processor to use sub-processors. Those used on the date of this agreement are listed in Annex <a data-ref="sublist"></a>.</p>
 <p data-if="authorisation=general">The Processor tells the Controller about a new or replaced sub-processor at least {{subprocessor_notice_days|number, often 14 to 30}} days before it receives any Data. Within that time the Controller may object for a reason connected with data protection.</p>
-<p data-if="authorisation=general">After an objection the parties look for a solution, for example another supplier or a setting without the new sub-processor. If they find none before the notice period ends, the Controller may end the affected part of the Main Contract from the day of the change, and the Processor refunds fees paid in advance for the time after that day.</p>
-<p data-if="authorisation=specific">The Processor uses only the sub-processors listed in Annex <a data-ref="sublist"></a>. To add or replace one, it asks at least {{subprocessor_notice_days|number, often 14 to 30}} days before the planned change and waits for the Controller's written consent. Silence is not consent.</p>
+<p data-if="authorisation=general">After an objection the parties look for a solution, for example another supplier or a setting without the new sub-processor. Until the matter is settled the Processor does not give the Controller's Data to the new sub-processor. If they find no solution before the notice period ends, either party may end the affected part of the Main Contract from the day of the change, and the Processor refunds fees paid in advance for the time after that day.</p>
+<p data-if="authorisation=specific">The Processor uses only the sub-processors listed in Annex <a data-ref="sublist"></a>. To add or replace one, it asks at least {{subprocessor_notice_days|number, often 14 to 30}} days before the planned change and waits for the Controller's consent in writing, email included. Silence is not consent.</p>
 <p>The Processor signs a contract with each sub-processor that contains the same data protection duties as this agreement. On request it shows the Controller that contract; it may cover prices and trade secrets.</p>
 <p>If a sub-processor fails to meet its duties, the Processor answers to the Controller as if it had failed itself.</p>
 <p data-if="customer_integrations" data-label="the customer can connect its own third-party accounts">A service that the Controller connects to the product through its own account and its own contract is not a sub-processor of the Processor. The Processor sends Data there because the Controller has instructed it to.</p>
-<aside class="note">For one product and many customers choose general authorisation: with specific authorisation a single customer can stop you from changing your email provider. Customers in banking, health and the public sector often insist on specific authorisation. Silence counts as consent only under general authorisation.</aside>
+<aside class="note">For one product and many customers choose general authorisation: with specific authorisation a single customer can stop you from changing your email provider. Customers in banking, health and the public sector often insist on specific authorisation. Silence counts as consent only under general authorisation. After an objection the customer's data may not reach the new supplier, so check that you can do that technically. Either party may end the affected part, because otherwise a single objection would leave both stuck.</aside>
 </section>
 
 <section class="clause" id="transfers">
 <h2>Where the Data is processed</h2>
-<p data-if="transfers=eea_only" data-label="is data processed outside the EEA">The Processor and its sub-processors store the Data in the European Economic Area and do not access it from outside. A change needs the Controller's prior written consent.</p>
+<p data-if="transfers=eea_only" data-label="is data processed outside the EEA">The Processor and its sub-processors store the Data in the European Economic Area and do not access it from outside. A change needs the Controller's prior consent in writing, email included.</p>
 <p data-if="transfers=allowed">The Processor lets the Data leave the European Economic Area, or be accessed from outside it, only on the Controller's instruction and only when the conditions of GDPR Chapter V are met: an adequacy decision covers the recipient, or suitable safeguards such as the Commission's standard contractual clauses for transfers are in place and have been checked for the country concerned.</p>
 <p data-if="transfers=allowed">Annex <a data-ref="sublist"></a> names the country and the transfer tool for each sub-processor. The transfers listed there are instructed. If a tool stops being valid, the Processor stops the transfer or puts another valid tool in its place, and tells the Controller.</p>
 <aside class="note">Remote support access from another continent is a transfer too. Promise "EEA only" only after you have asked every supplier where its support staff sit.</aside>
@@ -82,7 +82,7 @@
 <h2>Help with other duties</h2>
 <p>The Processor gives the Controller the information it has and the Controller needs for the security of the processing, for a data protection impact assessment and for a consultation with the supervisory authority.</p>
 <p>If an authority or a court asks the Processor for Data, the Processor tells the Controller first, unless the law forbids it, and hands over no more than the law requires.</p>
-<p data-if="assistance_fee" data-label="charge for help beyond the usual">Help that goes beyond the functions of the service and more than {{free_hours|number}} hours a year is charged at {{hourly_rate|amount and currency}} an hour, after the Processor has given an estimate. Help after a breach of the Processor's own duties is free.</p>
+<p data-if="assistance_fee" data-label="charge for help beyond the usual">Help that goes beyond the functions of the service and more than {{free_hours|number}} hours a year is charged at {{hourly_rate|amount and currency}} an hour, after the Processor has given an estimate. Help after a breach by the Processor or a sub-processor is free.</p>
 </section>
 
 <section class="clause" id="breach">
@@ -140,9 +140,10 @@
 <h2>Duration, changes and law</h2>
 <p>This agreement starts on its date and lasts as long as the Processor holds Data. It cannot be ended on its own while the processing goes on.</p>
 <p>The Controller may stop the processing or end the Main Contract if the Processor seriously or repeatedly breaches this agreement and does not put it right within a reasonable time.</p>
-<p>Changes are made in writing, electronic form included. The parties keep the annexes up to date.</p>
+<p>A change of this agreement needs the form in which the parties signed it, otherwise it has no effect. Annexes <a data-ref="measures"></a> and <a data-ref="sublist"></a> are updated as clauses <a data-ref="security"></a> and <a data-ref="subprocessors"></a> describe. A change of Annex <a data-ref="processing"></a> needs the agreement of both parties in writing, email included.</p>
 <p>{{governing_law|the law of an EU member state, for example Polish}} law applies. Disputes go to the courts of {{courts|city}}.</p>
-<aside class="note">GDPR Art. 28(9) accepts electronic form, so a click or an ordinary electronic signature is enough for this agreement. Keep proof of who accepted which version and when.</aside>
+<p>The parties signed this agreement in this form: {{signature_form|for example: on paper by hand; or electronically, with the name of the signing service}}.</p>
+<aside class="note">GDPR Art. 28(9) accepts electronic form, so a click or an ordinary electronic signature is usually enough for this agreement. National law can ask for more, for the agreement or for the choice of court: the lawyer confirms the form for the chosen law. Under Polish law use <code>dpa.pl.html</code>. Keep proof of who accepted which version and when.</aside>
 </section>
 
 <table class="signatures">

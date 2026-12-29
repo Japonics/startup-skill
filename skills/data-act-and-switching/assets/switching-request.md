@@ -4,6 +4,8 @@ Status: draft. Not reviewed by a lawyer. Do not publish, sign or file before rev
 
 Send it in the way the contract names, with proof of receipt. Check with the lawyer first if there is a dispute or a large penalty.
 
+Choose the wording on switching charges after reading the day in Art. 29(1). Delete the other one.
+
 ---
 
 Subject: Switching under Regulation (EU) 2023/2854 (Data Act), contract [number]
@@ -30,7 +32,7 @@ Please send us by [date, about ten working days]:
 
 Please allow [helper, company] to act for us in this matter.
 
-We pay the agreed fees until the contract ends. We do not expect switching charges [beyond direct cost, and only if disclosed before the contract | since they are not allowed from 12 January 2027]. If you claim an early termination penalty, send the calculation and show where it was disclosed before we signed.
+We pay the agreed fees until the contract ends. We do not expect switching charges [beyond direct cost, and only if disclosed before the contract | since Art. 29(1) no longer allows them]. If you claim an early termination penalty, send the calculation and show where it was disclosed before we signed.
 
 Please do not delete anything until we have confirmed in writing that the switch succeeded and the retrieval period has ended. Afterwards please confirm the erasure, backups included.
 

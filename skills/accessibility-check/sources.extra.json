@@ -1,24 +1,144 @@
 [
-  { "topic": "Standards and method", "sources": [
-    { "title": "W3C: Web Content Accessibility Guidelines (WCAG) 2.2", "url": "https://www.w3.org/TR/WCAG22/", "note": "Success criteria numbers and levels, the nine criteria new in 2.2, removal of 4.1.1 Parsing.", "opened": "2026-12-24" },
-    { "title": "W3C WAI: What's new in WCAG 2.2", "url": "https://www.w3.org/WAI/standards-guidelines/wcag/new-in-22/", "note": "Plain descriptions of the new A and AA criteria used in wcag-checks.md.", "opened": "2026-12-24" },
-    { "title": "W3C WAI: Easy Checks, a first review of web accessibility (draft update)", "url": "https://www.w3.org/WAI/test-evaluate/easy-checks/", "note": "The model for a quick, non-exhaustive first review; its list of checks shaped the manual test script.", "opened": "2026-12-24" },
-    { "title": "W3C WAI: Understanding 1.4.3 Contrast (Minimum)", "url": "https://www.w3.org/WAI/WCAG22/Understanding/contrast-minimum.html", "note": "Ratios, large text sizes in px, exceptions, no rounding, the luminance and ratio formulas implemented in a11y_check.py.", "opened": "2026-12-24" },
-    { "title": "W3C WAI: Understanding 2.5.8 Target Size (Minimum)", "url": "https://www.w3.org/WAI/WCAG22/Understanding/target-size-minimum.html", "note": "24 by 24 CSS pixels and the exceptions.", "opened": "2026-12-24" },
-    { "title": "W3C WAI: Developing an accessibility statement", "url": "https://www.w3.org/WAI/planning/statements/", "note": "Minimum and advisable content of a statement; note on the public sector format.", "opened": "2026-12-24" },
-    { "title": "W3C WAI: Before and After Demonstration, inaccessible home page", "url": "https://www.w3.org/WAI/demos/bad/before/home.html", "note": "Used as a test page for a11y_check.py.", "opened": "2026-12-24" },
-    { "title": "WebAIM: The WebAIM Million 2026", "url": "https://webaim.org/projects/million/", "note": "Share of home pages with detectable failures, the six most common fault types, the warning about automated detection.", "opened": "2026-12-24" }
-  ] },
-  { "topic": "EU and national law", "sources": [
-    { "title": "Directive (EU) 2019/882, European Accessibility Act (full text)", "url": "https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:32019L0882", "note": "Art. 2 scope and content exclusions, Art. 3 definitions, Art. 4(5) exemption, Art. 13 duties, Art. 14 burden and notification, Annexes I, V and VI.", "opened": "2026-12-24" },
-    { "title": "European Commission: European Accessibility Act", "url": "https://commission.europa.eu/strategy-and-policy/policies/justice-and-fundamental-rights/disability/union-equality-strategy-rights-persons-disabilities-2021-2030/european-accessibility-act_en", "note": "The Commission's list of covered products and services.", "opened": "2026-12-24" },
-    { "title": "gov.pl: Polish Accessibility Act, e-commerce services", "url": "https://www.gov.pl/web/dostepnosc-cyfrowa/polski-akt-o-dostepnosci--uslugi-handlu-elektronicznego", "note": "Scope of e-commerce services, micro-entrepreneur exclusion, Minister of Digital Affairs as supervisor.", "opened": "2026-12-24" },
-    { "title": "BFSG § 3 (Germany)", "url": "https://www.gesetze-im-internet.de/bfsg/__3.html", "note": "Definition of accessible and the exemption of micro-enterprises providing services.", "opened": "2026-12-24" },
-    { "title": "BFSG § 37 (Germany)", "url": "https://www.gesetze-im-internet.de/bfsg/__37.html", "note": "Which breaches carry fines up to 100,000 and up to 10,000 euro.", "opened": "2026-12-24" },
-    { "title": "Service Public Entreprendre: accessibility obligations since 28 June 2025 (France)", "url": "https://entreprendre.service-public.gouv.fr/actualites/A18669", "note": "Transposing law, exemptions, online procedure to request an exemption or declare non-conformity.", "opened": "2026-12-24" },
-    { "title": "ACM: Accessibility of e-commerce and electronic communications services (Netherlands)", "url": "https://www.acm.nl/en/accessibility/accessibility-e-commerce-services-and-electronic-communications-services", "note": "No transition for services, reporting deadlines, statement requirements, WCAG 2.1 AA baseline and the move to 2.2.", "opened": "2026-12-24" },
-    { "title": "TTJA: Digital accessibility of services (Estonia)", "url": "https://ttja.ee/en/business-client/entrepreneurship/digital-accessibility/digital-accessibility-services", "note": "Scope, micro-enterprise exclusion, EN 301 549 V3.2.1, information document, transitional rules, notification form.", "opened": "2026-12-24" },
-    { "title": "Equality Act 2010, section 20 (UK)", "url": "https://www.legislation.gov.uk/ukpga/2010/15/section/20", "note": "The three requirements of the duty to make adjustments, accessible format, no charge to the disabled person.", "opened": "2026-12-24" },
-    { "title": "GOV.UK: Understanding accessibility requirements for public sector bodies", "url": "https://www.gov.uk/guidance/accessibility-requirements-for-public-sector-websites-and-apps", "note": "The 2018 Regulations cover public bodies only, WCAG 2.2 AA, statement content, who monitors and enforces; reminder that the Equality Act covers all service providers.", "opened": "2026-12-24" }
-  ] }
+  {
+    "topic": "Standards and method",
+    "sources": [
+      {
+        "title": "W3C: Web Content Accessibility Guidelines (WCAG) 2.2",
+        "url": "https://www.w3.org/TR/WCAG22/",
+        "note": "Success criteria numbers and levels, the nine criteria new in 2.2, removal of 4.1.1 Parsing.",
+        "opened": "2026-12-24"
+      },
+      {
+        "title": "W3C WAI: What's new in WCAG 2.2",
+        "url": "https://www.w3.org/WAI/standards-guidelines/wcag/new-in-22/",
+        "note": "Plain descriptions of the new A and AA criteria used in wcag-checks.md.",
+        "opened": "2026-12-24"
+      },
+      {
+        "title": "W3C WAI: Easy Checks, a first review of web accessibility (draft update)",
+        "url": "https://www.w3.org/WAI/test-evaluate/easy-checks/",
+        "note": "The model for a quick, non-exhaustive first review; its list of checks shaped the manual test script.",
+        "opened": "2026-12-24"
+      },
+      {
+        "title": "W3C WAI: Understanding 1.4.3 Contrast (Minimum)",
+        "url": "https://www.w3.org/WAI/WCAG22/Understanding/contrast-minimum.html",
+        "note": "Ratios, large text sizes in px, exceptions, no rounding, the luminance and ratio formulas implemented in a11y_check.py.",
+        "opened": "2026-12-24"
+      },
+      {
+        "title": "W3C WAI: Understanding 2.5.8 Target Size (Minimum)",
+        "url": "https://www.w3.org/WAI/WCAG22/Understanding/target-size-minimum.html",
+        "note": "24 by 24 CSS pixels and the exceptions.",
+        "opened": "2026-12-24"
+      },
+      {
+        "title": "W3C WAI: Developing an accessibility statement",
+        "url": "https://www.w3.org/WAI/planning/statements/",
+        "note": "Minimum and advisable content of a statement; note on the public sector format.",
+        "opened": "2026-12-24"
+      },
+      {
+        "title": "W3C WAI: Before and After Demonstration, inaccessible home page",
+        "url": "https://www.w3.org/WAI/demos/bad/before/home.html",
+        "note": "Used as a test page for a11y_check.py.",
+        "opened": "2026-12-24"
+      },
+      {
+        "title": "WebAIM: The WebAIM Million",
+        "url": "https://webaim.org/projects/million/",
+        "note": "Share of home pages with detectable failures, the six most common fault types, the warning about automated detection.",
+        "opened": "2026-12-24"
+      }
+    ]
+  },
+  {
+    "topic": "EU and national law",
+    "sources": [
+      {
+        "title": "Directive (EU) 2019/882, European Accessibility Act (full text)",
+        "url": "https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:32019L0882",
+        "note": "Art. 2 scope and content exclusions, Art. 3 definitions, Art. 4(5) exemption, Art. 13 duties, Art. 14 burden and notification, Annexes I, V and VI.",
+        "opened": "2026-12-24"
+      },
+      {
+        "title": "European Commission: European Accessibility Act",
+        "url": "https://commission.europa.eu/strategy-and-policy/policies/justice-and-fundamental-rights/disability/union-equality-strategy-rights-persons-disabilities-2021-2030/european-accessibility-act_en",
+        "note": "The Commission's list of covered products and services.",
+        "opened": "2026-12-24"
+      },
+      {
+        "title": "gov.pl: Polish Accessibility Act, e-commerce services",
+        "url": "https://www.gov.pl/web/dostepnosc-cyfrowa/polski-akt-o-dostepnosci--uslugi-handlu-elektronicznego",
+        "note": "Scope of e-commerce services, micro-entrepreneur exclusion, Minister of Digital Affairs as supervisor.",
+        "opened": "2026-12-24"
+      },
+      {
+        "title": "BFSG § 3 (Germany)",
+        "url": "https://www.gesetze-im-internet.de/bfsg/__3.html",
+        "note": "Definition of accessible and the exemption of micro-enterprises providing services.",
+        "opened": "2026-12-24"
+      },
+      {
+        "title": "BFSG § 37 (Germany)",
+        "url": "https://www.gesetze-im-internet.de/bfsg/__37.html",
+        "note": "Which breaches carry a fine, in two tiers.",
+        "opened": "2026-12-24"
+      },
+      {
+        "title": "Service Public Entreprendre: accessibility obligations (France)",
+        "url": "https://entreprendre.service-public.gouv.fr/actualites/A18669",
+        "note": "Transposing law, exemptions, online procedure to request an exemption or declare non-conformity.",
+        "opened": "2026-12-24"
+      },
+      {
+        "title": "ACM: Accessibility of e-commerce and electronic communications services (Netherlands)",
+        "url": "https://www.acm.nl/en/accessibility/accessibility-e-commerce-services-and-electronic-communications-services",
+        "note": "Reporting deadlines, statement requirements, the WCAG baseline ACM uses.",
+        "opened": "2026-12-24"
+      },
+      {
+        "title": "TTJA: Digital accessibility of services (Estonia)",
+        "url": "https://ttja.ee/en/business-client/entrepreneurship/digital-accessibility/digital-accessibility-services",
+        "note": "Scope, micro-enterprise exclusion, the standard, information document, transitional rules, notification form.",
+        "opened": "2026-12-24"
+      },
+      {
+        "title": "Equality Act 2010, section 20 (UK)",
+        "url": "https://www.legislation.gov.uk/ukpga/2010/15/section/20",
+        "note": "The three requirements of the duty to make adjustments, accessible format, no charge to the disabled person.",
+        "opened": "2026-12-24"
+      },
+      {
+        "title": "GOV.UK: Understanding accessibility requirements for public sector bodies",
+        "url": "https://www.gov.uk/guidance/accessibility-requirements-for-public-sector-websites-and-apps",
+        "note": "The 2018 Regulations cover public bodies only, WCAG 2.2 AA, statement content, who monitors and enforces; reminder that the Equality Act covers all service providers.",
+        "opened": "2026-12-24"
+      },
+      {
+        "title": "Poland: act on accessibility requirements for products and services, Dz.U. 2024 poz. 731",
+        "url": "https://api.sejm.gov.pl/eli/acts/DU/2024/731/text.pdf",
+        "note": "Art. 4 exclusions, 35 to 37 complaints, 38 and 39 authorities by sector, 73 fine.",
+        "opened": "2026-12-28"
+      },
+      {
+        "title": "Germany: BFSG § 20",
+        "url": "https://www.gesetze-im-internet.de/bfsg/__20.html",
+        "note": "Market surveillance by the Länder.",
+        "opened": "2026-12-28"
+      },
+      {
+        "title": "Germany: MLBF",
+        "url": "https://www.mlbf-barrierefrei.de/",
+        "note": "The common market surveillance body of the Länder.",
+        "opened": "2026-12-28"
+      },
+      {
+        "title": "European Commission: harmonised standards",
+        "url": "https://single-market-economy.ec.europa.eu/single-market/goods/european-standards/harmonised-standards_en",
+        "note": "Where to find which version of a standard is cited in the Official Journal.",
+        "opened": "2026-12-28"
+      }
+    ]
+  }
 ]

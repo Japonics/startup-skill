@@ -5,6 +5,7 @@ Owner: <name> · Target date: <date>
 ## Account
 
 - [ ] Company is registered and has a business bank account
+- [ ] Name of the account holder on invoices and payment page is exactly the bank's; test transfer from another bank gave no name warning
 - [ ] Account opened in the company's name, on a company email address, for the company's country
 - [ ] Two administrators, each with a second factor
 - [ ] Verification documents submitted on <date> (start weeks before launch)
@@ -19,6 +20,7 @@ Owner: <name> · Target date: <date>
 - [ ] Methods switched on per country: <list>
 - [ ] Hosted payment page or payment link used
 - [ ] Texts from `checkout-texts.md` in place, in each market language
+- [ ] No surcharge for consumer cards, SEPA transfer or direct debit (Directive (EU) 2015/2366 Art. 62)
 - [ ] Button wording checked on the hosted page in each language
 - [ ] Confirmation email set up with the required content
 - [ ] Tax: <provider's tax tool | One Stop Shop registration | merchant of record | home rules only>
@@ -39,8 +41,8 @@ Owner: <name> · Target date: <date>
 - [ ] Failed-payment plan: retries, email with a link to confirm or update, access rule, end date
 - [ ] Trial design decided, reminder before it ends
 - [ ] Cancellation route: <n> steps, immediate email confirmation with end date
-- [ ] Germany: cancellation button and confirmation page (§ 312k BGB)
-- [ ] Online withdrawal function (Consumer Rights Directive Art. 11a)
+- [ ] Germany: cancellation button and confirmation page without any offer to stay (§ 312k BGB)
+- [ ] Online withdrawal function, separate from cancellation (Consumer Rights Directive Art. 11a; `returns-and-refunds`)
 
 ## Tests with real money
 

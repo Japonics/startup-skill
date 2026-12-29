@@ -1,6 +1,6 @@
 # Choosing a domain: name, ending, owner, registrar
 
-Written in December 2026. It gives no prices: read them at the registrar on the day. Registry rules were read at the registries' own pages; confirm the one that matters before buying.
+It gives no prices: read them at the registrar on the day. Registry rules come from the registries' own pages and change: open the page of the ending you want before buying, and note page and day in the plan.
 
 ## Contents
 
@@ -71,11 +71,11 @@ Two domains are enough at the start. The second only redirects to the first. Eve
 |---|---|---|
 | .eu | Citizens of an EU member state, Iceland, Liechtenstein or Norway wherever they live; residents of those countries; undertakings and organisations established there (EURid) | A UK company with no establishment in those countries does not qualify. EURid may verify registrant data at any time, and a contact email that does not work is a ground for revocation. |
 | .pl | Check with the registrar; the registry is NASK | The registrar must hand over the authinfo code without undue delay and may not make it depend on a fee. If it refuses, complain to NASK in writing (info@dns.pl). |
-| .de | Anyone, in Germany or abroad (DENIC) | DENIC works only through its members, the registrars. Its pages mention an authorised recipient for service of documents; a holder outside Germany should ask the registrar what DENIC expects. Not confirmed here in detail. |
+| .de | Anyone, in Germany or abroad ([DENIC](https://www.denic.de/en/domain-terms-and-conditions/)) | A holder who does not live or sit in Germany must name, within two weeks of a request by DENIC, a representative in Germany for official and court documents, with a full postal address and no post box (terms, § 3(4)). Know beforehand who that would be. |
 | .fr | Persons resident in, and organisations with a registered office or main place of business in, the EU, Switzerland, Liechtenstein, Norway or Iceland (Afnic) | Address decides, not nationality. Afnic can ask the holder to prove eligibility and reachability; the check lasts up to two months and can end in deletion. The administrative contact must meet the same rule. |
-| .nl | Bought through a registrar; the registry is SIDN | Eligibility for registrants abroad was not confirmed here: ask the registrar. |
+| .nl | Bought through a registrar; the registry is SIDN | A holder outside the Netherlands accepts that court documents about the name can be delivered at SIDN's office. SIDN may set more conditions for holders outside the EU: read its [terms](https://www.sidn.nl/en/nl-domain-name/general-terms-and-conditions-for-nl-registrants). |
 | .ee | Anyone, through a registrar (Estonian Internet Foundation, .ee Domain Regulation 3.1.1) | Identity must be confirmed: a signature in person, an Estonian e-ID signature (an e-resident's digital signature counts), or a bank transfer from the registrant's own account. The administrative contact must be a natural person who legally represents the company or holds a written authorisation. A foreign company proves itself with a register extract and may be asked for an apostille and sworn translation. |
-| .uk, .co.uk | The registry is Nominet | Rules for registrants outside the UK, including an address for service, were not confirmed at the source. Ask the registrar before buying. |
+| .uk, .co.uk | The registry is Nominet | Open the registrant terms at [nominet.uk](https://nominet.uk/) and look for two things: the address for service in the UK, and how registrant data is checked. Ask the registrar if the text is unclear. |
 | .com and other generic endings | Anyone | Contract rules come from ICANN, the same at every registrar. |
 | any other country | Look up the national registry | Find three things: who may register, what happens after expiry, how the registrant is changed. |
 
@@ -93,7 +93,8 @@ An unpaid domain stops resolving, and email on it stops with it. Password resets
 | .nl | 40 days of quarantine after cancellation; only the former registrant can have it reinstated, through any registrar; the registrar sets the fee | SIDN |
 | .ee | The registry may suspend 15 days after the period ends without renewal, and delete 30 days after suspension; deleted names can go to auction | .ee Domain Regulation 6.1.6, 6.3, 6.4 |
 | .com | Set by the registrar within ICANN's rules; ask for its expiry and redemption terms in writing | Check the registrar's terms |
-| .de, .uk | Not confirmed here | Ask the registrar |
+| .de | About a month of Redemption Grace Period after deletion; only the last holder, or somebody they name, can register it again | [DENIC domain guidelines](https://www.denic.de/en/domain-guidelines/), point III |
+| .uk | Look for "expired" or "renewal" at [nominet.uk](https://nominet.uk/) | Confirm with the registrar |
 
 Recovery usually costs more than a renewal. The calendar entry is cheaper: the end date in two people's calendars, automatic renewal on, and a payment card that will still be valid.
 
@@ -168,7 +169,7 @@ Thank you,
 ## 8. Moving to another registrar
 
 - You need the transfer code (authinfo, auth code, EPP code): a one-off password for the move. You ask the current registrar; the new one uses it.
-- For generic endings, ICANN's policy lets a registrar refuse a transfer in the first 60 days after registration and in the 60 days after an earlier transfer, and requires it to supply the code within five calendar days where the holder cannot generate it themselves. It may not hold the code back over a payment dispute. (ICANN Transfer Policy; the page read was the 2016 text and ICANN published an updated version on 21 February 2024, so confirm details there.)
+- For generic endings, ICANN's policy lets a registrar refuse a transfer in the first 60 days after registration and in the 60 days after an earlier transfer, and requires it to supply the code within five calendar days where the holder cannot generate it themselves. It may not hold the code back over a payment dispute. A change of registrant can also block transfers for 60 days, unless the registrar offers an opt-out: ask before you change the holder. ([ICANN Transfer Policy](https://www.icann.org/en/contracted-parties/accredited-registrars/resources/domain-name-transfers/policy))
 - For .pl the code must be handed over without undue delay and without an extra fee (NASK). For .fr the registrar must give it free of charge or say how to get it (Afnic). For .ee the registrar must provide it in reasonable time, and only the new registrar may charge for the switch (.ee Domain Regulation 5.3.7).
 - The transfer does not change the registrant.
 - Do not transfer in the last two weeks before expiry or in the week of a launch. Mail keeps working only if the DNS records are the same on both sides: export the zone first, and if DNS was hosted by the old registrar, set it up at the new host before the move.

@@ -1,36 +1,40 @@
 # What applies when, relief, penalties, help
 
-## 1. On 25 December 2026
+## 1. The stages, and where their dates stand
 
-| Date in the law | What | State on the knowledge date |
+Open [Regulation (EU) 2024/2847](https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX:32024R2847), current consolidated version. Copy each date into the founder's plan with the page and the day you read it, then compare it with today.
+
+| Stage | What | Where the date stands |
 |---|---|---|
-| 10 December 2024 | entry into force (Art. 71(1)) | done |
-| 11 June 2026 | rules on notified bodies, Arts 35 to 51 | in force |
-| **11 September 2026** | **reporting under Art. 14, also for products already on the market** (Arts 69(3), 71(2)) | **in force** |
-| **11 December 2027** | everything else: Annex I, risk assessment, file, declaration, CE, user information, importers, distributors, stewards | **not yet** |
+| Notified bodies | rules on them, Arts 35 to 51 | Art. 71(2), second subparagraph |
+| **Reporting** | **Art. 14, also for products already on the market** (Art. 69(3)) | Art. 71(2), second subparagraph |
+| **Main date** | everything else: Annex I, risk assessment, file, declaration, CE, user information, importers, distributors, stewards | Art. 71(2), first subparagraph |
+| Old products | the day before which a product must have been placed to stay outside the main duties | Art. 69(2), the same day as the main date |
 
-The date for you is the date in the current text. Before you quote it, open the regulation on EUR-Lex, choose the consolidated version and look for amendments.
+- **The date has passed:** the duty applies now and goes to the top of the list.
+- **The date is ahead:** the duty goes into the plan with an owner and a month.
+- **The page shows another date than a guide or a slide:** the regulation decides.
 
-**Proposal, not law:** the "Digital Omnibus", COM(2025) 837, would create a single entry point for incident reports under several acts. The Council agreed its position on 21 October 2026 and Parliament had not voted its own on the knowledge date. Until it is adopted and applies, report as in `reporting-article-14.md`. The part on artificial intelligence was split off and adopted separately: it does not change the CRA dates.
+**One entry point for several reports.** The proposal COM(2025) 837, part of the "Digital Omnibus", would create one entry point for incident reports under several acts. Look it up in the [Legislative Observatory](https://oeil.europarl.europa.eu/oeil/en), and see whether Art. 14 or 16 has changed in the consolidated text. If not adopted, or adopted but not applying yet, report as in `reporting-article-14.md`. If it applies, follow the new wording.
 
-## 2. What to do now, in order
+## 2. What to do, in order
 
 1. Decide scope, role and class per product.
-2. Make reporting work: someone reads the security mailbox, a decision tree, EU Login account prepared.
+2. Make reporting work: someone reads the security mailbox, a decision tree, two personal EU Login accounts with a second factor.
 3. Publish a contact and a disclosure policy. Free, one day, and reports begin to reach you before they reach the press.
 4. SBOM in the release build.
 5. Risk assessment for the next version, with the roadmap in it.
 6. Decide the support period before you sell a device or a lifetime licence.
-7. Class I, II or critical: talk to a notified body now.
-8. A gap list with dates up to autumn 2027, so that the declaration is not written in December.
+7. Class I, II or critical: talk to a notified body before anything else on this list costs money.
+8. A gap list with months that end one quarter before the main date, so that the declaration is not written in the last week.
 
-Contracts already run ahead of the law. Business customers ask for SBOMs, support periods and disclosure policies today: `security-questionnaire`.
+Contracts run ahead of the law. Business customers ask for SBOMs, support periods and disclosure policies before any date: `security-questionnaire`.
 
 ## 3. Relief for small companies
 
 There is no exemption by size. What exists:
 
-- No fine for a micro or small company that misses the **24 hour** early warning (Art. 64(10)(a)). A corrigendum of 2 July 2025 repaired the cross-reference, so read the corrected text. The duty stays, and the 72 hour and final reports are not covered.
+- No fine for a micro or small company that misses the **24 hour** early warning (Art. 64(10)(a)). The first publication has a wrong cross-reference here, so read the consolidated text or the corrigendum on EUR-Lex. The duty stays, and the 72 hour and final reports are not covered.
 - Lower fees at notified bodies (Art. 32(6)).
 - Simplified technical documentation, once the Commission has set the form (Art. 33(5)).
 - Help from member states: training, a channel for questions, support for testing, and sandboxes where a state sets them up (Art. 33(1), (2)).
@@ -41,29 +45,29 @@ There is no exemption by size. What exists:
 
 ## 4. Penalties
 
-Maximum amounts are in Art. 64. States set the rest. The higher of the two values is the cap.
+[Art. 64](https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX:32024R2847) sets the ceilings, each as a sum in euro and a share of worldwide annual turnover. The higher of the two is the cap. States set the rest. Read the figures there, never from memory.
 
-| Breach | Up to |
+| Breach | Read the ceiling in |
 |---|---|
-| Annex I, Arts 13 and 14 | EUR 15 000 000 or 2.5% of worldwide turnover |
-| Other duties listed in Art. 64(3), such as importers, distributors, declaration, CE, file, conformity route | EUR 10 000 000 or 2% |
-| Wrong, incomplete or misleading information to notified bodies or authorities | EUR 5 000 000 or 1% |
+| Annex I, Arts 13 and 14 | Art. 64(2), the highest tier |
+| Other duties, such as importers, distributors, declaration, CE, file, conformity route | Art. 64(3) |
+| Wrong, incomplete or misleading information to notified bodies or authorities | Art. 64(4) |
 
 For a small company the practical risk is different: an order to correct, restrict or withdraw the product (Art. 54), a customer who ends the contract, and an injured person who uses the breach in court (`product-liability-and-updates.md`). Consumer associations can sue (Art. 65).
 
 ## 5. Authorities by country
 
-National set-up was still moving. The Commission's page https://digital-strategy.ec.europa.eu/en/policies/cra-member-states links to the official lists of notifying and market surveillance authorities. The lists load in a browser only and could not be read for this skill: open them on the day you need them.
+Start with the Commission's page on [member states](https://digital-strategy.ec.europa.eu/en/policies/cra-member-states). It links to the official lists of [market surveillance authorities](https://webgate.ec.europa.eu/single-market-compliance-space/market-surveillance/ms-authorities?filter=legislationId:9021) and [notifying authorities](https://webgate.ec.europa.eu/single-market-compliance-space/notified-bodies/notifying-authorities?filter=legislationId:167953). They load in a browser only. If a country has no entry, look for a national act on Regulation (EU) 2024/2847 in the place below. If there is none, write "no authority named, looked on (day)" and ask the CSIRT.
 
-| Country | Found on the knowledge date | CSIRT that receives reports |
+| Country | Market surveillance and notification: where to look | CSIRT that receives reports |
 |---|---|---|
-| pl | no act naming the market surveillance authority was confirmed: check | CERT Polska, https://cert.pl/en/cvd/ |
-| de | BSI for market surveillance, notification and as CSIRT, in the implementing act passed by the Bundestag on 14 October 2026. Publication and entry into force were not confirmed | BSI, CERT-Bund, https://www.bsi.bund.de/EN/CERT-Bund/ |
-| fr | ANSSI as notifying authority, decree 2026-944 of 9 October 2026. Market surveillance: not confirmed | CERT-FR, https://www.cert.ssi.gouv.fr/contact-us/ |
-| nl | bill names the RDI for market surveillance and notification, in Parliament | NCSC, https://www.ncsc.nl/contact |
-| ee | market surveillance: not confirmed | CERT-EE at RIA, https://www.ria.ee/en/cyber-security/handling-cyber-incidents-cert-ee |
+| pl | [ISAP](https://isap.sejm.gov.pl/) and [bills in the Sejm](https://www.sejm.gov.pl/sejm10.nsf/proces.xsp), search "2024/2847" or "cyberodporność" | CERT Polska, https://cert.pl/en/cvd/ |
+| de | BSI for both, under the BSI-Gesetz §§ 65 and 66, inserted by the [act carrying out the CRA](https://www.recht.bund.de/bgbl/1/2026/355/VO.html) | BSI, CERT-Bund, https://www.bsi.bund.de/EN/CERT-Bund/ |
+| fr | ANSSI as notifying authority (décret 2026-944, on [Légifrance](https://www.legifrance.gouv.fr/)). For market surveillance read the Commission's list | CERT-FR, https://www.cert.ssi.gouv.fr/contact-us/ |
+| nl | Rijksinspectie Digitale Infrastructuur ([RDI](https://www.rdi.nl/)): check on the list and in the [legislative calendar](https://wetgevingskalender.overheid.nl/) that its act is in place | NCSC, https://www.ncsc.nl/contact |
+| ee | the list, then [Riigi Teataja](https://www.riigiteataja.ee/en/); ask [RIA](https://www.ria.ee/en) or [TTJA](https://ttja.ee/en) | CERT-EE at RIA, https://www.ria.ee/en/cyber-security/handling-cyber-incidents-cert-ee |
 | uk | outside the CRA. Products sold in the EU are inside whoever makes them. UK rules: `uk-connectable-products.md` | |
-| other | Commission's page and ENISA's list of coordinators | ENISA's list |
+| other | the Commission's two lists | [ENISA's list of coordinators](https://www.enisa.europa.eu/topics/product-security/vulnerability-services/eu-incident-response-and-cyber-crisis-management/single-reporting-platform-srp/list-of-csirts-designated-as-coordinators) |
 
 ## 6. Free help
 

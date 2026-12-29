@@ -53,10 +53,12 @@ The weakness seen most often in public terms: one sentence that makes the user "
 
 ## 4. AI Act: what reaches the terms
 
-- **Art. 50(1):** a system meant to interact with people is designed so that they know it is AI. The duty is on the provider of the system, and applies since 2 August 2026. The information comes at the latest at the first interaction (Art. 50(5)). The Commission's guidelines (C(2026) 7702, paragraph 31) say this covers agents that make bookings, handle correspondence, negotiate or buy, and that an agent should disclose both that it is artificial and **the person for whom it acts**, to third parties and, at key steps such as authorisation, to its own user. Guidelines are the Commission's reading, not law, but expect authorities to follow them.
-- **Art. 50(2):** generated audio, image, video and text is marked in a machine-readable way. Systems placed on the market before 2 August 2026 had until 2 December 2026 (Art. 111(4), added by Regulation (EU) 2026/1744).
+The duties start in stages (Art. 113, transitions in Art. 111). Read both in the consolidated text before you say which applies to this product.
+
+- **Art. 50(1):** a system meant to interact with people is designed so that they know it is AI. The duty is on the provider of the system. The information comes at the latest at the first interaction (Art. 50(5)). The Commission's guidelines (C(2026) 7702, paragraph 31) say this covers agents that make bookings, handle correspondence, negotiate or buy, and that an agent should disclose both that it is artificial and **the person for whom it acts**, to third parties and, at key steps such as authorisation, to its own user. Guidelines are the Commission's reading, not law, but expect authorities to follow them.
+- **Art. 50(2):** generated audio, image, video and text is marked in a machine-readable way. For systems already on the market, compare the launch day with the transition in Art. 111(4).
 - **Art. 50(4):** the user who publishes a deep fake, or AI text on matters of public interest without human review and editorial responsibility, discloses it. Tell users that this duty is theirs.
-- **Art. 5 and Annex III:** forbid prohibited practices outright, and forbid high-risk uses unless the product was built and assessed for them. A customer that puts its name on the system, or changes its purpose into a high-risk one, can become the provider (Art. 25). The high-risk rules for Annex III systems apply from 2 December 2027 after Regulation (EU) 2026/1744.
+- **Art. 5 and Annex III:** forbid prohibited practices outright, and forbid high-risk uses unless the product was built and assessed for them. A customer that puts its name on the system, or changes its purpose into a high-risk one, can become the provider (Art. 25). The high-risk rules start later than the rest: read the day in Art. 113 of the consolidated text and use the `ai-act-check` skill.
 - **GDPR Art. 22:** decisions based solely on automated processing with legal or similarly significant effects on a person are restricted. An agent that rejects applicants or customers can fall here whatever the terms say.
 
 ## 5. Traps
@@ -67,7 +69,7 @@ The weakness seen most often in public terms: one sentence that makes the user "
 - **Payments.** Do not store card data or bank passwords in the agent. Use a payment provider's delegated method. See `payments-europe`.
 - **Messages.** The user needs a legal basis to send marketing. An agent makes an unlawful campaign faster. See `consent-and-forms`.
 - **Other sites' rules.** Permitted automation must not include evading login walls, technical blocks or bot checks.
-- **Product liability.** Directive (EU) 2024/2853 counts software and AI systems as products. It covers products placed on the market after 8 December 2026, through national law (state per country: `ai-agent-liability`). Liability towards an injured person cannot be excluded by contract (Art. 15).
+- **Product liability.** Directive (EU) 2024/2853 counts software and AI systems as products. It works through national law and covers products placed on the market after the day named in Art. 2(1) (per country: `ai-agent-liability`). Liability towards an injured person cannot be excluded by contract (Art. 15).
 - **Claims.** "Fully autonomous" and "never makes mistakes" become part of what a consumer may expect. See `honest-marketing`.
 
 ## 6. Model wording for the clauses specific to this type

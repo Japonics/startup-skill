@@ -1,10 +1,10 @@
 # The first partner or sponsor
 
-Written in December 2026. Load this for Track A. The cookbook article behind it has not yet been reviewed by a tax adviser; the tax notes below say what to ask, not what the answer is.
+Load this for Track A. The cookbook article behind it has not yet been reviewed by a tax adviser; the tax notes below say what to ask, not what the answer is.
 
 ## 1. A reason for caution
 
-Paul Graham writes in "Do Things that Don't Scale" (July 2013) that partnerships usually do not work for a young company: they cost more effort than they return. That is one investor's view from US startups, but the mechanism holds in Europe: a larger company's change of plans costs it nothing and costs the startup a quarter. So the unit of work here is a small trial with an end date, and the partner is never the only source of customers.
+Paul Graham writes in "Do Things that Don't Scale" that partnerships usually do not work for a young company: they cost more effort than they return. That is one investor's view from US startups, but the mechanism holds in Europe: a larger company's change of plans costs it nothing and costs the startup a quarter. So the unit of work here is a small trial with an end date, and the partner is never the only source of customers.
 
 ## 2. Partner or sponsor
 
@@ -101,7 +101,7 @@ One page is enough for a trial. Copy `assets/partnership-terms-outline.md`. Clau
 
 1. **Is the partner a commercial agent?** A self-employed person with continuing authority to negotiate sales for you, or to conclude them in your name, is one (Directive 86/653/EEC, Art. 1(2)). Then notice of one to three months applies (Art. 15), and at the end the agent can claim an indemnity of up to one year's average pay, or compensation (Art. 17). You cannot contract out of this to the agent's harm before the end (Art. 19). Introductions alone do not make an agent; sending offers and agreeing discounts do.
 2. **Does it apply to software?** The directive covers the sale of goods. In C-410/19 the Court held that software supplied for a fee with a perpetual licence can be a sale of goods. It did not decide on a subscription. National law can go further: ask the lawyer in the partner's country. National rules on the claim at the end: Poland, Civil Code Art. 764[3] and 764[5]; Germany, HGB § 89b; United Kingdom, SI 1993/3053, reg. 17.
-3. **A reseller sets its own prices.** A fixed or minimum resale price is a hardcore restriction (Regulation (EU) 2022/720, Art. 4(a)). Recommended and maximum prices are allowed, unless pressure or incentives make them work like a fixed one.
+3. **A reseller sets its own prices.** A fixed or minimum resale price is a hardcore restriction ([Regulation (EU) 2022/720](https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX:32022R0720), Art. 4(a)). Recommended and maximum prices are allowed, unless pressure or incentives make them work like a fixed one.
 
 If there is no written agreement, at least send an email summarising the seven lines and ask for a reply confirming it.
 

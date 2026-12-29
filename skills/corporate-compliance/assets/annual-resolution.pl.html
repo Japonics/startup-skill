@@ -8,7 +8,7 @@
 <body>
 <h1>Uchwały zwyczajnego zgromadzenia wspólników</h1>
 <p class="meta">{{company.name|firma spółki}}, {{company.register|numer KRS}} · rok obrotowy od {{year.from|data}} do {{year.to|data}} · {{date|data}} · {{place|miejsce albo „w trybie pisemnym”}}</p>
-<aside class="note"><strong>Forma.</strong> Zwykła forma pisemna, wpis do księgi protokołów (art. 248 KSH). Zgromadzenie odbywa się w ciągu 6 miesięcy po roku obrotowym (art. 231 § 1 KSH). Sprawozdanie musi być wcześniej podpisane elektronicznie przez osobę prowadzącą księgi i zarząd (art. 52 ustawy o rachunkowości). Tekst dotyczy sp. z o.o.; w PSA stosuje się art. 300⁸² KSH.</aside>
+<aside class="note"><strong>Forma.</strong> Zwykła forma pisemna, wpis do księgi protokołów (art. 248 KSH). Zgromadzenie odbywa się w ciągu 6 miesięcy po roku obrotowym (art. 231 § 1 KSH). Sprawozdanie musi być wcześniej podpisane elektronicznie przez osobę prowadzącą księgi i zarząd (art. 52 ustawy o rachunkowości). Tekst dotyczy sp. z o.o.; w PSA stosuje się art. 300⁸² KSH, a wypłata dla akcjonariuszy podlega testowi z art. 300¹⁵ § 5 KSH.</aside>
 <section class="clause" id="meeting">
 <h2>Tryb podjęcia uchwał</h2>
 <p data-if="mode=meeting&amp;calling=formal" data-label="zgromadzenie, głosowanie pisemne czy jedyny wspólnik">Zwyczajne Zgromadzenie Wspólników zostało zwołane prawidłowo zawiadomieniami z dnia {{notice_date|data}} (art. 238 KSH).</p>
@@ -40,7 +40,7 @@
 <p data-if="use=dividend">Z zysku przeznacza się {{dividend.amount|kwota}} na dywidendę dla wspólników w stosunku do udziałów, z terminem wypłaty {{dividend.date|data}}. Pozostałą część przeznacza się na: {{dividend.rest|kapitał zapasowy albo następny rok}}.</p>
 <p data-if="use=cover">Stratę pokrywa się z: {{cover_from|kapitał zapasowy albo zyski lat przyszłych}}.</p>
 <p data-if="use=dividend&amp;board_test" data-label="zarząd potwierdza zdolność do wypłaty">Zarząd oświadcza, że wypłata nie pozbawi spółki zdolności do wykonywania wymagalnych zobowiązań pieniężnych.</p>
-<aside class="note">Kwota dywidendy podlega limitom z art. 192 KSH, a niepokryte straty z lat ubiegłych ją zmniejszają. Uprawnieni są wspólnicy z dnia powzięcia uchwały o podziale zysku, chyba że umowa pozwala wskazać inny dzień (art. 193 KSH). Spółka pobiera podatek u źródła: kwotę i wyjątki podaje księgowy.</aside>
+<aside class="note">Kwota dywidendy podlega limitom z art. 192 KSH, a niepokryte straty z lat ubiegłych ją zmniejszają. W PSA wypłata nie może pozbawić spółki zdolności do wykonywania wymagalnych zobowiązań w ciągu sześciu miesięcy od dnia wypłaty (art. 300¹⁵ § 5 KSH): przygotuj prognozę gotówki na ten okres. Uprawnieni są wspólnicy z dnia powzięcia uchwały o podziale zysku, chyba że umowa pozwala wskazać inny dzień (art. 193 KSH). Spółka pobiera podatek u źródła: kwotę i wyjątki podaje księgowy.</aside>
 </section>
 
 <section class="clause" id="loss" data-if="serious_loss" data-label="strata z art. 233 KSH">
@@ -60,7 +60,7 @@
 </table>
 </section>
 
-<aside class="note">Osobna uchwała dla każdej osoby, także dla tej, która odeszła w trakcie roku (art. 231 § 3 KSH). Wspólnik nie głosuje nad własnym absolutorium (art. 244 KSH). Gdy jedyny wspólnik jest jedynym członkiem zarządu, prawnik potwierdza, czy uchwałę pominąć.</aside>
+<aside class="note">Osobna uchwała dla każdej osoby, także dla tej, która odeszła w trakcie roku (art. 231 § 3 KSH). Wspólnik nie głosuje nad własnym absolutorium (art. 244 KSH). Absolutorium należy do obowiązkowego porządku obrad (art. 231 § 2 pkt 3 KSH). Gdy jedyny wspólnik jest jedynym członkiem zarządu, wymóg ten zderza się z zakazem głosowania we własnej sprawie: nie pomijaj punktu po cichu, tylko ustal z prawnikiem, co wpisać do protokołu.</aside>
 <section class="clause" id="next" data-if="next_year" data-label="powołania i inne uchwały">
 <h2>Pozostałe sprawy</h2>
 <p>{{next_text|np. ponowne powołanie zarządu, wynagrodzenie, wybór firmy audytorskiej}}.</p>

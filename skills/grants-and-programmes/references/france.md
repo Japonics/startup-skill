@@ -1,6 +1,6 @@
 # France
 
-Load this when the company is or will be registered in France. No amounts, rates or dates here: open the page, read the items under "Read there now", and record "read on <date>, at <url>". Bpifrance's own site blocks automated reading; les-aides.fr, the aid database of the chambers of commerce, carries the same programmes and could be opened. The regional Bpifrance office is the authority. Applications and contracts are in French.
+Load this when the company is or will be registered in France. No amounts, rates or dates here: open the page, read the items under "Read there now", and record "read on <date>, at <url>". Bpifrance's own site blocks automated reading; les-aides.fr, the aid database of the chambers of commerce, carries the same programmes. The regional Bpifrance office is the authority. Applications and contracts are in French.
 
 ## How the money is organised
 
@@ -35,17 +35,17 @@ Almost every conversation about innovation money leads to Bpifrance, the public 
 ### JEI, jeune entreprise innovante
 
 - **Run by**: the tax office and URSSAF. A legal status, not an award: a company that meets the conditions uses it.
-- **Gives**: lower employer social contributions on staff working on R&D, and possibly local tax relief. The former profit-tax exemption is closed to newer companies.
-- **For**: young SMEs with a minimum share of R&D in their costs, a minimum share of capital held by individuals or other permitted holders, and a genuinely new activity. Variants exist for university spin-offs, growth companies and companies with social impact.
+- **Gives**: lower employer social contributions on staff working on R&D, and possibly local tax relief. Whether a profit-tax exemption is open to a company depends on its creation date.
+- **For**: young SMEs with a minimum share of R&D in their costs, a minimum share of capital held by individuals or other permitted holders, and a genuinely new activity. Variants exist for university spin-offs (JEU), growth companies (JEC) and companies with social impact (JEII), each with its own conditions.
 - **Watch**: it depends on the creation date and the R&D share each year; one bad year can end it. Ask the tax office for a formal ruling (rescrit) and the accountant for the calculation before the first employment contract.
 - **Open**: https://entreprendre.service-public.gouv.fr/vosdroits/F31188
 - **Read there now**: which rule set applies to the company's creation date; R&D share; maximum age; the date until which new companies can enter; which contributions are reduced.
 
 ### Acre and Arce, for founders leaving unemployment
 
-- **Acre**: a temporary cut in the founder's own social contributions at the start of activity, for people on unemployment benefit and several other groups. Applied for around registration: miss the window and it is lost. https://entreprendre.service-public.gouv.fr/vosdroits/F11677
+- **Acre**: a temporary cut in the founder's own social contributions at the start of activity, for people on unemployment benefit and several other groups. It is not automatic: the founder applies after registration, within 60 days of the start of activity named on the certificate. Miss the window and it is lost. https://entreprendre.service-public.gouv.fr/vosdroits/F11677
 - **Arce**: part of the remaining unemployment benefit paid as capital in two parts by France Travail. Requires entitlement to ARE and Acre, and a company created in France after the job ended. The second part requires that the business still runs and that the founder has no full-time permanent job. It replaces monthly benefit and builds no pension periods. https://entreprendre.service-public.gouv.fr/vosdroits/F15252
-- **Read there now**: groups entitled; reduction and its length; share of benefit paid as capital; months between the payments.
+- **Read there now**: groups entitled; where the request is filed for the founder's status; reduction and its length; share of benefit paid as capital; months between the payments.
 - **Decide first**: compare monthly ARE with Arce. This decides what the founder lives on, and it cannot be changed afterwards.
 
 ### Prêt d'honneur

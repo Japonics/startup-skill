@@ -1,7 +1,5 @@
 # Building the waitlist
 
-Checked on 24 December 2026.
-
 ## Contents
 
 1. Which route

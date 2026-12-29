@@ -72,6 +72,7 @@ WORDS = {
            "lawyer": "jurist", "accountant": "raamatupidaja", "both": "jurist ja raamatupidaja", "annex": "Lisa",
            "option": "Variant", "notes": "SISEMINE VERSIOON MÄRKUSTEGA. Ära saada teisele poolele.", "page": "Lk"},
 }
+DRAFTS = "|".join(["draft", *(w["draft"].lower() for w in WORDS.values() if w["draft"] != "DRAFT")])  # draft|projekt|entwurf|...
 CSS = """
 :root { --accent: #1d3a5f; --ink: #16181d; --soft: #5b6270; --line: #c9ced6; --tint: #f3f5f8; }
 * { box-sizing: border-box; }
@@ -608,7 +609,7 @@ def prepare(template, data, notes=False, review=None, lang=None):
         body.children = [c for c in body.children if not (isinstance(c, Node) and re.match(r"\W*status\W*\s*draft", c.text(), re.I))]
     return {"body": body, "title": title, "lang": lang, "words": words, "review": review, "reviewed": reviewed or review == "none",
             "gaps": list(dict.fromkeys(filler.gaps)), "open": list(dict.fromkeys(filler.open)), "errors": list(dict.fromkeys(filler.errors)),
-            "own_status": is_markdown and not reviewed and bool(re.search(r"^\W*status\W*\s*draft", body.text(), re.I | re.M))}
+            "own_status": is_markdown and not reviewed and bool(re.search(rf"^\W*status\W*\s*({DRAFTS})\b", body.text(), re.I | re.M))}
 
 
 # ---------------------------------------------------------------- output: HTML and PDF
@@ -822,7 +823,7 @@ def md(doc, notes):
         out.append(f"**{words['notes']}**")
     if not doc["reviewed"] and not doc["own_status"]:
         text = words["status"].format(who=words[doc["review"]])
-        out.append("Status: draft. " + text.removeprefix("Draft. "))  # the form every Markdown document here starts with
+        out.append("Status: " + text[0].lower() + text[1:])  # "Status: draft. ...", "Status: projekt. ...": own_status reads it back
     listed = False
     for block in blocks(doc["body"]):
         kind, num = block["kind"], block.get("num") or ""
@@ -1030,7 +1031,9 @@ def read_any(path):
     else:
         lines, tracked, comments = path.read_text(encoding="utf-8").splitlines(), [], []
     quotes = str.maketrans({"“": '"', "”": '"', "„": '"', "’": "'", "‘": "'", "\u00a0": " ", "‑": "-"})
-    drop = {w["draft"] for w in WORDS.values()} | {w["status"].format(who=w[k]) for w in WORDS.values() for k in ("lawyer", "accountant", "both")}
+    said = {w["status"].format(who=w[k]) for w in WORDS.values() for k in ("lawyer", "accountant", "both")}
+    drop = {w["draft"] for w in WORDS.values()} | said | {"Status: " + text[0].lower() + text[1:] for text in said}
+    drop |= {" ".join(line.translate(quotes).split()) for line in drop}
     lines = [" ".join(line.translate(quotes).split()) for line in lines]
     return [line for line in lines if line and line not in drop], tracked, comments
 

@@ -97,7 +97,7 @@ Use this in the sheet. One row per piece of evidence, shortest faithful wording.
 
 | # | What was said or done | Who (role, company type, country) | Source and date | Rank | Supports |
 |---|---|---|---|---|---|
-| 1 | "We lose about ten hours a month to no-shows" | owner, physiotherapy clinic, 4 staff, be | call notes, 2026-11-12 | 3 | problem, cost |
+| 1 | "We lose about ten hours a month to no-shows" | owner, physiotherapy clinic, 4 staff, be | call notes, [date] | 3 | problem, cost |
 | 2 | Keeps bookings in a paper diary and phones patients the day before | same | observed on site | 1 | alternative |
 
 "Supports" names the field of the sheet. A field with no row is unknown.

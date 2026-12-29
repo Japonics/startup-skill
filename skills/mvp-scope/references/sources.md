@@ -7,27 +7,33 @@ How to read this page: a source under "Opened for this skill" was opened by the 
 ## Opened for this skill
 
 ### Method: scoping and launching a first version (Y Combinator and Paul Graham, used as one view and translated to Europe)
-- [Y Combinator, Michael Seibel: How to plan an MVP (Startup School, 2019)](https://www.ycombinator.com/library/6f-how-to-plan-an-mvp) — definition of an MVP, order of work before launch, lean versus heavy first versions, time box first, write the list down, cut it again, users give problems not features (opened 2026-12-24)
-- [Y Combinator, Michael Seibel: How to build an MVP (2023)](https://www.ycombinator.com/library/Io-how-to-build-an-mvp) — learning starts with a product in front of a user, first users are the ones in most pain, the 'does a desperate customer need it' cutting test, deadlines of weeks (opened 2026-12-24)
-- [Paul Graham: Do Things that Don't Scale (2013)](https://paulgraham.com/ds.html) — recruit users by hand, narrow first market, build for one customer like a consultant, do manually what will be automated later, big launches rarely work (opened 2026-12-24)
-- [Y Combinator: YC's essential startup advice (2020)](https://www.ycombinator.com/library/4D-yc-s-essential-startup-advice) — launch early, the version that gives most of the value for a fraction of the work, a few customers with a burning problem over many with a mild one (opened 2026-12-24)
+- [Y Combinator, Michael Seibel: How to plan an MVP (Startup School, 2019)](https://www.ycombinator.com/library/6f-how-to-plan-an-mvp): definition of an MVP, order of work before launch, lean versus heavy first versions, time box first, write the list down, cut it again, users give problems not features (opened 2026-12-24)
+- [Y Combinator, Michael Seibel: How to build an MVP (2023)](https://www.ycombinator.com/library/Io-how-to-build-an-mvp): learning starts with a product in front of a user, first users are the ones in most pain, the 'does a desperate customer need it' cutting test, deadlines of weeks (opened 2026-12-24)
+- [Paul Graham: Do Things that Don't Scale (2013)](https://paulgraham.com/ds.html): recruit users by hand, narrow first market, build for one customer like a consultant, do manually what will be automated later, big launches rarely work (opened 2026-12-24)
+- [Y Combinator: YC's essential startup advice (2020)](https://www.ycombinator.com/library/4D-yc-s-essential-startup-advice): launch early, the version that gives most of the value for a fraction of the work, a few customers with a burning problem over many with a mild one (opened 2026-12-24)
 
 ### AI builders and no-code: prices, way of working, export
-- [Lovable: Best practices](https://docs.lovable.dev/tips-tricks/best-practice) — smallest first version, plan before building, one change per prompt, sample data first, database and sign-in later, bookmarks, reverting restores code not data, security scan and two-user test (opened 2026-12-24)
-- [Lovable: GitHub integration](https://docs.lovable.dev/integrations/github) — two-way sync on all plans, repository created in the connected account or organisation, what happens on transfer or deletion, codebase download on paid plans (opened 2026-12-24)
-- [Lovable: Pricing](https://lovable.dev/pricing) — the subscription contains credits; credits pay for building, running the backend and AI features (opened 2026-12-24)
-- [Lovable: Security](https://docs.lovable.dev/features/security) — what the automatic and deeper checks cover, where secrets go, and the vendor's statement that the owner remains responsible and the checks do not replace a full review (opened 2026-12-24)
-- [Lovable: Cloud](https://docs.lovable.dev/features/cloud) — built on Supabase's open-source foundation, region cannot be changed once the backend is on, removing a database deletes backups, accounts and files, migration is by hand (opened 2026-12-24)
-- [Bubble: Pricing](https://bubble.io/pricing) — use is metered in workload units with overage; the choice of hosting location depends on the plan (opened 2026-12-24)
+- [Lovable: Best practices](https://docs.lovable.dev/tips-tricks/best-practice): smallest first version, plan before building, one change per prompt, sample data first, database and sign-in later, bookmarks, reverting restores code not data, security scan and two-user test (opened 2026-12-24)
+- [Lovable: GitHub integration](https://docs.lovable.dev/integrations/github): two-way sync on all plans, repository created in the connected account or organisation, what happens on transfer or deletion, codebase download on paid plans (opened 2026-12-24)
+- [Lovable: Pricing](https://lovable.dev/pricing): the subscription contains credits; credits pay for building, running the backend and AI features (opened 2026-12-24)
+- [Lovable: Security](https://docs.lovable.dev/features/security): what the automatic and deeper checks cover, where secrets go, and the vendor's statement that the owner remains responsible and the checks do not replace a full review (opened 2026-12-24)
+- [Lovable: Cloud](https://docs.lovable.dev/features/cloud): built on Supabase's open-source foundation, region cannot be changed once the backend is on, removing a database deletes backups, accounts and files, migration is by hand (opened 2026-12-24)
+- [Bubble: Pricing](https://bubble.io/pricing): use is metered in workload units with overage; the choice of hosting location depends on the plan (opened 2026-12-24)
 
 ### Ownership of code and supplier contracts
-- [Directive 2009/24/EC on the legal protection of computer programs, Art. 2](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:32009L0024) — Art. 2(3): the employer exercises the economic rights in a program an employee creates in the course of their duties, unless agreed otherwise (opened 2026-12-24)
-- [Germany, Urheberrechtsgesetz § 29](https://www.gesetze-im-internet.de/urhg/__29.html) — copyright cannot be transferred; rights of use are granted instead (opened 2026-12-24)
-- [Germany, Urheberrechtsgesetz § 69b](https://www.gesetze-im-internet.de/urhg/__69b.html) — programs written by employees and in service relationships: the employer alone exercises the economic rights unless agreed otherwise (opened 2026-12-24)
-- [UK, Copyright, Designs and Patents Act 1988, s. 90](https://www.legislation.gov.uk/ukpga/1988/48/section/90) — s. 90(3): an assignment must be in writing and signed by or on behalf of the assignor (opened 2026-12-24)
-- [UK, Copyright, Designs and Patents Act 1988, s. 11](https://www.legislation.gov.uk/ukpga/1988/48/section/11) — the author is the first owner; the employer for works made in the course of employment (opened 2026-12-24)
-- [UK Intellectual Property Office: Ownership of copyright works](https://www.gov.uk/guidance/ownership-of-copyright-works) — a commissioner does not own a commissioned work without a written agreement and may hold only an implied licence (opened 2026-12-24)
-- [GDPR, Art. 28 (processor)](https://gdpr-info.eu/art-28-gdpr/) — what a contract with a supplier who can reach personal data must contain; prior written authorisation for sub-processors (opened 2026-12-24)
+- [Directive 2009/24/EC on the legal protection of computer programs, Art. 2](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:32009L0024): Art. 2(3): the employer exercises the economic rights in a program an employee creates in the course of their duties, unless agreed otherwise (opened 2026-12-24)
+- [Germany, Urheberrechtsgesetz § 29](https://www.gesetze-im-internet.de/urhg/__29.html): copyright cannot be transferred; rights of use are granted instead (opened 2026-12-24)
+- [Germany, Urheberrechtsgesetz § 69b](https://www.gesetze-im-internet.de/urhg/__69b.html): § 69b(1): programs written by employees; (2): service relationships under public law. Freelancers are not covered. (opened 2026-12-28)
+- [UK, Copyright, Designs and Patents Act 1988, s. 90](https://www.legislation.gov.uk/ukpga/1988/48/section/90): s. 90(3): an assignment must be in writing and signed by or on behalf of the assignor (opened 2026-12-24)
+- [UK, Copyright, Designs and Patents Act 1988, s. 11](https://www.legislation.gov.uk/ukpga/1988/48/section/11): the author is the first owner; the employer for works made in the course of employment (opened 2026-12-24)
+- [UK Intellectual Property Office: Ownership of copyright works](https://www.gov.uk/guidance/ownership-of-copyright-works): a commissioner does not own a commissioned work without a written agreement and may hold only an implied licence (opened 2026-12-24)
+- [GDPR, Art. 28 (processor)](https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX:32016R0679): what a contract with a supplier who can reach personal data must contain; prior written authorisation for sub-processors (opened 2026-12-24)
+- [Germany, Urheberrechtsgesetz § 31](https://www.gesetze-im-internet.de/urhg/__31.html): grant of rights of use, exclusive or not; the purpose of the contract limits what is not named (opened 2026-12-28)
+- [Poland, Copyright Act](https://api.sejm.gov.pl/eli/acts/DU/1994/83/text/U/D19940083Lj.pdf): Arts 41, 46, 53, 74: fields of use, future works, adaptations, written form, programs of employees (opened 2026-12-28)
+- [Poland, Civil Code](https://api.sejm.gov.pl/eli/acts/DU/1964/93/text/U/D19640093Lj.pdf): Art. 78[1]: a qualified electronic signature equals written form (opened 2026-12-28)
+- [Netherlands, Auteurswet Art. 2](https://wetten.overheid.nl/jci1.3:c:BWBR0001886&artikel=2): Art. 2(3): written contract and deed for a transfer, writing for an exclusive licence (opened 2026-12-28)
+- [Netherlands, Auteurswet Art. 7](https://wetten.overheid.nl/jci1.3:c:BWBR0001886&artikel=7): the employer counts as the maker of works made in employment (opened 2026-12-28)
+- [Estonia, Copyright Act](https://www.riigiteataja.ee/public-api/api/v1/en/akt/520102025003/blob-html): § 32(1), (5), § 49(1): works, programs and databases of employees, written author's contract; the skill sends the reader to the valid version (opened 2026-12-28)
 
 ## From the Startup Cookbook
 
@@ -54,6 +60,6 @@ _checked 2026-12-22_
 _checked 2026-12-22, awaiting a lawyer's review_
 
 - [Copyright Act (Poland, Dz.U. 2025 poz. 24)](https://api.sejm.gov.pl/eli/acts/DU/2025/24/text.pdf)
-- [GDPR, art. 28 (data processing agreement)](https://gdpr-info.eu/art-28-gdpr/)
+- [GDPR, art. 28 (data processing agreement)](https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX:32016R0679#art_28)
 - [UrhG § 29 (Germany)](https://www.gesetze-im-internet.de/urhg/__29.html)
 - [Copyright, Designs and Patents Act 1988, s. 90 (UK)](https://www.legislation.gov.uk/ukpga/1988/48/section/90)

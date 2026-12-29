@@ -1,6 +1,6 @@
 # Who enforces it, country by country
 
-Load this in step 7. Pages and acts read on 25 December 2026. General information, not reviewed by a lawyer. The EU rules are the same in outline; authority, route and detail differ. Confirm each row at the linked page.
+Load this in step 7. General information, not reviewed by a lawyer. The EU rules are the same in outline; authority, route and detail differ. Open the linked page before a decision depends on a line, and write page and day into the register. More places: `official-sources.md`.
 
 ## Contents
 
@@ -31,40 +31,41 @@ Correcting quickly and keeping the evidence helps in all four. [EASA](https://ww
 
 ## 2. Poland (pl)
 
-- **Law.** Act of 23 August 2007 on counteracting unfair market practices. Art. 7 carries the list of practices that are always unfair, reviews included (points 25 and 26). Material information covers whether and how reviews are checked. **The trader bears the burden of proving that a practice is not misleading (Art. 13).** Between companies: Act of 16 April 1993 on combating unfair competition, Art. 14 (false information about your own or another's business) and Art. 16 (misleading and comparative advertising).
-- **Price reductions.** UOKiK states that the lowest price of the last 30 days is shown for reduced goods and services; for a shorter time on sale, the lowest price since the start.
-- **Green claims.** The consolidated text we read marks the entries from Directive 2024/825 as taking effect on 27 September 2027. Confirm.
+- **Law.** [Act on counteracting unfair market practices](https://api.sejm.gov.pl/eli/acts/DU/2007/1206/text/U/D20071206Lj.pdf). Art. 7 carries the list of practices that are always unfair, reviews included (points 25 and 26). Material information covers whether and how reviews are checked. **The trader bears the burden of proving that a practice is not misleading (Art. 13).** Between companies: [Act on combating unfair competition](https://api.sejm.gov.pl/eli/acts/DU/1993/211/text/U/D19930211Lj.pdf), Art. 14 (false information about your own or another's business) and Art. 16 (misleading and comparative advertising).
+- **Price reductions.** [Act on informing about prices](https://api.sejm.gov.pl/eli/acts/DU/2023/168/text.pdf), Art. 4: the lowest price of the 30 days before the reduction is shown for goods **and services**; for a shorter time on sale, the lowest price since the start.
+- **Green claims.** Open the act above and look at Art. 5(2) and the added points of Art. 7 (2a, 4a and following). Text in angle brackets does not apply yet: the note in the margin gives its start. Applies: treat the points as banned practices. Does not apply yet: put the start into the plan, and judge the claim under the general rules of Art. 5 and 6.
 - **Authority.** [UOKiK](https://uokik.gov.pl/en), with [recommendations on labelling posts](https://uokik.gov.pl/influencer-marketing): two levels of marking, the brand named, first gifts and own products treated separately.
 - **Photo, video, voice.** Publishing a person's image needs that person's permission (Copyright Act Art. 81(1)). Image and name are also personal interests under the Civil Code (Art. 23 and 24). The photographer's rights are a separate matter.
 - **Self-regulation.** [Rada Reklamy](https://radareklamy.pl/), Code of Ethics in Advertising.
 
 ## 3. Germany (de)
 
-- **Law.** UWG: § 5 (misleading), § 5a (omission, and hidden commercial purpose in (4)), § 5b(3) (reviews: whether and how they are checked), § 6 (comparisons), annex to § 3(3) nos. 23b and 23c. **§ 5 and § 5a protect consumers and "other market participants", so companies as customers too.** The annex applies to dealings with consumers.
-- **Price reductions.** PAngV § 11: lowest total price of the last 30 days for **goods**, with exceptions for individual reductions and for goods about to spoil.
+- **Law.** [UWG](https://www.gesetze-im-internet.de/uwg_2004/BJNR141400004.html): § 5 (misleading), § 5a (omission, and hidden commercial purpose in (4)), § 5b(3) (reviews: whether and how they are checked), § 6 (comparisons), annex to § 3(3) nos. 23b and 23c. **§ 5 and § 5a protect consumers and "other market participants", so companies as customers too.** The annex applies to dealings with consumers.
+- **Price reductions.** [PAngV § 11](https://www.gesetze-im-internet.de/pangv_2022/__11.html): lowest total price of the last 30 days for **goods**, with exceptions for individual reductions and for goods about to spoil.
 - **Enforcement.** Mostly private: competitors and qualified associations claim that you stop (§ 8), as a rule after a warning letter (§ 13). Deadlines in such letters are short, and a signed declaration binds you for years. Go to a lawyer before answering. The [Wettbewerbszentrale](https://www.wettbewerbszentrale.de/) is one of the bodies that pursue unfair advertising.
 - **Self-regulation.** [Deutscher Werberat](https://werberat.de/) deals with complaints about advertising content.
 
 ## 4. France (fr)
 
-- **Law.** Code de la consommation, Art. L. 121-1 to L. 121-7. Misleading practices are a **criminal offence**, with a ceiling that can be tied to turnover or to the money spent on the campaign (L. 132-2). L. 121-4 holds the list of practices always deemed misleading. **According to the national consumer institute, L. 121-2 to L. 121-4 also apply to practices aimed at professionals (L. 121-5).** So a B2B company in France is inside these rules.
-- **Reviews and influencers.** France has further rules on online reviews and its own act on commercial influence (loi n° 2023-451). We could not open the texts or the DGCCRF pages. Have a lawyer confirm the information duties, the wording of labels and the contract form.
+- **Law.** Code de la consommation, Art. L. 121-1 to L. 121-7. Misleading practices are a **criminal offence**, with a ceiling that can be tied to turnover or to the money spent on the campaign (L. 132-2). L. 121-4 holds the list of practices always deemed misleading. **According to the [national consumer institute](https://www.inc-conso.fr/content/les-pratiques-commerciales-deloyales), L. 121-2 to L. 121-4 also apply to practices aimed at professionals (L. 121-5).** So a B2B company in France is inside these rules.
+- **Reviews and influencers.** France has further rules on online reviews and its own act on commercial influence (loi n° 2023-451). Open both on [Légifrance](https://www.legifrance.gouv.fr/): in the Code de la consommation look for the articles on "avis en ligne" (what a site says about how it checks reviews), in the act on influence for the label wording and the written contract. If the site refuses an automated reader, ask the founder to open it, and mark the point unchecked until then.
+- **Price reductions.** Code de la consommation, Art. L. 112-1-1. Read there which products it covers.
 - **Authority.** DGCCRF, with [SignalConso](https://signal.conso.gouv.fr/) as the public complaint channel. A complaint there may reach you as a chance to correct: answer it.
 - **Self-regulation.** [ARPP](https://www.arpp.org/), with recommendations and a certificate for responsible influence.
 - **Language.** Consumer information in French.
 
 ## 5. The Netherlands (nl)
 
-- **Law.** The unfair practices rules are in the Civil Code (Burgerlijk Wetboek, Book 6). We did not read the text; confirm the articles for consumers and for misleading advertising between companies.
+- **Law.** [Burgerlijk Wetboek, Book 6](https://wetten.overheid.nl/jci1.3:c:BWBR0005289): unfair practices towards consumers in Art. 6:193a to 6:193j, with the list of always misleading practices in 6:193g and the burden of proof on the trader in 6:193j. Misleading and comparative advertising between companies: Art. 6:194 and following.
 - **Reviews.** ACM: only real reviews, explain how you ensure it, mark paid ones clearly, show positive and negative, say which period and how the score is calculated. If another company collects reviews for you, you share the responsibility.
 - **Authority.** [ACM](https://www.acm.nl/en/publications/guidelines-protection-online-consumer), with guidelines on the protection of online consumers that go into persuasion and deception by design. The most practical document of its kind: read it before a redesign.
 - **Self-regulation.** [Stichting Reclame Code](https://www.reclamecode.nl/) and the Dutch Advertising Code. It applies to all advertising in every medium, covers comparisons and generated images that look real ([business.gov.nl](https://business.gov.nl/regulations/advertising/)).
 
 ## 6. Estonia (ee)
 
-The Estonian acts themselves could not be opened when this was written: this section rests on the authority's pages. Confirm the provisions on riigiteataja.ee or with a lawyer.
+This section follows the authority's pages. Open the acts themselves on [Riigi Teataja](https://www.riigiteataja.ee/) before you cite a section.
 
-- **Law.** Consumer Protection Act for practices towards consumers; Advertising Act (reklaamiseadus): § 3 (recognisable as advertising, the advertiser named), § 4 (misleading), § 5 (comparative). The regulator's page describes § 4 and 5 as based on Directive 2006/114/EC.
+- **Law.** [Consumer Protection Act](https://www.riigiteataja.ee/public-api/api/v1/en/akt/526072023003/blob-html) (translation; compare with the Estonian text) for practices towards consumers; Advertising Act (reklaamiseadus): § 3 (recognisable as advertising, the advertiser named), § 4 (misleading), § 5 (comparative). The regulator's page describes § 4 and 5 as based on Directive 2006/114/EC.
 - **Reviews.** TTJA: the trader must be able to show that a review is true and written by a buyer. If you cannot, add a note that the reviewers were not checked.
 - **Price reductions.** TTJA: the 30-day rule concerns goods. For services the general duty of fair and not misleading prices applies.
 - **Personalised prices** must be disclosed.
@@ -74,11 +75,11 @@ The Estonian acts themselves could not be opened when this was written: this sec
 
 Outside the EU: none of the directives applies there as such. Check it separately.
 
-- **Consumers.** Digital Markets, Competition and Consumers Act 2024, Part 4: misleading actions (s. 226), what an invitation to purchase must contain, including the total price (s. 230), and the list of practices that are always unfair (Schedule 20: reviews in paragraph 13, limited time in 7, "free" in 23, approvals in 3 and 4).
+- **Consumers.** [Digital Markets, Competition and Consumers Act 2024, Part 4](https://www.legislation.gov.uk/ukpga/2024/13/part/4): misleading actions (s. 226), what an invitation to purchase must contain, including the total price (s. 230), and the list of practices that are always unfair (Schedule 20: reviews in paragraph 13, limited time in 7, "free" in 23, approvals in 3 and 4).
 - **Reviews.** Everyone who publishes reviews needs reasonable and proportionate steps to prevent and remove fake and secretly rewarded ones: a published policy, a risk assessment, checks, and action. The CMA has a [guidance page](https://www.gov.uk/government/publications/fake-reviews) and a [short guide](https://www.gov.uk/government/publications/fake-reviews/short-guide-for-businesses-publishing-consumer-reviews-and-complying-with-consumer-protection-law).
 - **Prices.** Total price up front. Unavoidable fees added later are drip pricing: [CMA209](https://www.gov.uk/government/publications/price-transparency-cma209). The EU's 30-day rule is not UK law; a reference price must still be genuine.
-- **Enforcement.** The CMA can decide on infringements and fine by itself, with a ceiling tied to turnover. Read the current rules in the guidance.
-- **Companies as customers.** Business Protection from Misleading Marketing Regulations 2008: regulation 3 (misleading) and 4 (comparisons).
+- **Enforcement.** The CMA can decide on infringements and fine by itself, with a ceiling tied to turnover (same Act, Part 3).
+- **Companies as customers.** [Business Protection from Misleading Marketing Regulations 2008](https://www.legislation.gov.uk/uksi/2008/1276): regulation 3 (misleading) and 4 (comparisons).
 - **Self-regulation.** [ASA and the CAP Code](https://www.asa.org.uk/codes-and-rulings/advertising-codes.html): evidence before publication (rule 3.7), testimonials (3.44 to 3.50), environmental claims (section 11).
 
 ## 8. Selling only to companies

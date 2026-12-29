@@ -7,45 +7,50 @@ How to read this page: a source under "Opened for this skill" was opened by the 
 ## Opened for this skill
 
 ### Provider price lists (read the current figures there)
-- [Stripe: Pricing (euro)](https://stripe.com/ie/pricing) — EEA and UK card fees, SEPA Direct Debit, Billing, Invoicing, Tax, Radar, refund fee policy (opened 2026-12-24)
-- [Stripe: Local payment methods pricing](https://stripe.com/ie/pricing/local-payment-methods) — iDEAL | Wero, Bancontact, BLIK, Przelewy24, EPS, Klarna by region, Pay by Bank and others; SEPA dispute and failure fees; conversion surcharge (opened 2026-12-24)
-- [Mollie: Pricing](https://www.mollie.com/pricing) — card tiers, Cartes Bancaires, iDEAL and Wero, Bancontact, SEPA, Pay by Bank, BLIK, Przelewy24, payout fees (opened 2026-12-24)
-- [Adyen: Pricing](https://www.adyen.com/pricing) — fixed processing fee plus the method's cost, interchange++ for cards (opened 2026-12-24)
-- [Przelewy24: Commissions and fees](https://www.przelewy24.pl/en/offer/commissions-and-fees) — structure of a local price list: transfers, BLIK, cards, activation, recurring billing priced individually (opened 2026-12-24)
-- [Paddle: Pricing](https://www.paddle.com/pricing) — one combined fee, what it includes, separate pricing for cheap products (opened 2026-12-24)
-- [Polar: Pricing](https://polar.sh/resources/pricing) — a further merchant of record with its plans and surcharges; eligible countries not stated (opened 2026-12-24)
+- [Stripe: Pricing (euro)](https://stripe.com/ie/pricing): EEA and UK card fees, SEPA Direct Debit, Billing, Invoicing, Tax, Radar, refund fee policy (opened 2026-12-24)
+- [Stripe: Local payment methods pricing](https://stripe.com/ie/pricing/local-payment-methods): iDEAL | Wero, Bancontact, BLIK, Przelewy24, EPS, Klarna by region, Pay by Bank and others; SEPA dispute and failure fees; conversion surcharge (opened 2026-12-24)
+- [Mollie: Pricing](https://www.mollie.com/pricing): card tiers, Cartes Bancaires, iDEAL and Wero, Bancontact, SEPA, Pay by Bank, BLIK, Przelewy24, payout fees (opened 2026-12-24)
+- [Adyen: Pricing](https://www.adyen.com/pricing): fixed processing fee plus the method's cost, interchange++ for cards (opened 2026-12-24)
+- [Przelewy24: Commissions and fees](https://www.przelewy24.pl/en/offer/commissions-and-fees): structure of a local price list: transfers, BLIK, cards, activation, recurring billing priced individually (opened 2026-12-24)
+- [Paddle: Pricing](https://www.paddle.com/pricing): one combined fee, what it includes, separate pricing for cheap products (opened 2026-12-24)
+- [Polar: Pricing](https://polar.sh/resources/pricing): a further merchant of record with its plans and surcharges; eligible countries not stated (opened 2026-12-24)
 
 ### Merchants of record: status and conditions
-- [Stripe Managed Payments](https://stripe.com/ie/managed-payments) — fee on top of standard fees, what Stripe takes over (opened 2026-12-24)
-- [Stripe Managed Payments: How it works](https://docs.stripe.com/payments/managed-payments/how-it-works) — Link as merchant of record, statement line, supported methods and previews, refunds without the seller, disputes, trial emails (read through a fetch agent) (opened 2026-12-24)
-- [Stripe Managed Payments: Eligibility](https://docs.stripe.com/payments/managed-payments/eligibility) — list of business countries, eligible and ineligible products, no human intervention, no marketplaces (read through a fetch agent) (opened 2026-12-24)
-- [Lemon Squeezy: Saying goodbye](https://www.lemonsqueezy.com/blog/saying-goodbye-to-lemon-squeezy) — closure notice with the dates and the migration route (opened 2026-12-24)
+- [Stripe Managed Payments](https://stripe.com/ie/managed-payments): fee on top of standard fees, what Stripe takes over (opened 2026-12-24)
+- [Stripe Managed Payments: How it works](https://docs.stripe.com/payments/managed-payments/how-it-works): Link as merchant of record, statement line, supported methods and previews, refunds without the seller, disputes, trial emails (read through a fetch agent) (opened 2026-12-24)
+- [Stripe Managed Payments: Eligibility](https://docs.stripe.com/payments/managed-payments/eligibility): list of business countries, eligible and ineligible products, no human intervention, no marketplaces (read through a fetch agent) (opened 2026-12-24)
+- [Lemon Squeezy: Saying goodbye](https://www.lemonsqueezy.com/blog/saying-goodbye-to-lemon-squeezy): closure notice with the dates and the migration route (opened 2026-12-24)
 
 ### Authentication, subscriptions, direct debit, disputes, payouts
-- [Commission Delegated Regulation (EU) 2018/389 (strong customer authentication), consolidated](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02018R0389-20230912) — exemptions in Art. 13, 14, 16, 17, 18 and the reference fraud rates in the Annex (opened 2026-12-24)
-- [Stripe: Strong Customer Authentication](https://docs.stripe.com/strong-customer-authentication) — when it applies, off-session and merchant-initiated payments with a mandate, liability shift, older saved cards (read through a fetch agent) (opened 2026-12-24)
-- [Stripe: SEPA Direct Debit](https://docs.stripe.com/payments/sepa-debit) — mandate, confirmation time, 8 weeks and 13 months, pre-notification, limits (read through a fetch agent) (opened 2026-12-24)
-- [Stripe: How disputes work](https://docs.stripe.com/disputes/how-disputes-work) — stages of a dispute, time to respond, fees, early fraud warnings (read through a fetch agent) (opened 2026-12-24)
-- [Stripe: Subscription trials](https://docs.stripe.com/billing/subscriptions/trials) — reminder and trial_will_end event, behaviour with no payment method (read through a fetch agent) (opened 2026-12-24)
-- [Stripe: Activate your account](https://docs.stripe.com/get-started/account/activate) — public business details, country cannot be changed after activation (read through a fetch agent) (opened 2026-12-24)
-- [Stripe: Payouts](https://docs.stripe.com/payouts) — first payout, negative balances; the page was read only in part (through a fetch agent) (opened 2026-12-24)
-- [Stripe: giropay (deprecated)](https://docs.stripe.com/payments/giropay) — no new transactions after 30 June 2024 (opened 2026-12-24)
-- [EPI: Wero launches e-commerce in Belgium](https://epicompany.eu/media-insights/wero-announces-launch-ecommerce-in-belgium) — Wero opening for online shops country by country (opened 2026-12-24)
+- [Commission Delegated Regulation (EU) 2018/389 (strong customer authentication)](https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX:32018R0389): exemptions in Art. 13, 14, 16, 17, 18 and the reference fraud rates in the Annex (opened 2026-12-24)
+- [Stripe: Strong Customer Authentication](https://docs.stripe.com/strong-customer-authentication): when it applies, off-session and merchant-initiated payments with a mandate, liability shift, older saved cards (read through a fetch agent) (opened 2026-12-24)
+- [Stripe: SEPA Direct Debit](https://docs.stripe.com/payments/sepa-debit): mandate, confirmation time, 8 weeks and 13 months, pre-notification, limits (read through a fetch agent) (opened 2026-12-24)
+- [Stripe: How disputes work](https://docs.stripe.com/disputes/how-disputes-work): stages of a dispute, time to respond, fees, early fraud warnings (read through a fetch agent) (opened 2026-12-24)
+- [Stripe: Subscription trials](https://docs.stripe.com/billing/subscriptions/trials): reminder and trial_will_end event, behaviour with no payment method (read through a fetch agent) (opened 2026-12-24)
+- [Stripe: Activate your account](https://docs.stripe.com/get-started/account/activate): public business details, country cannot be changed after activation (read through a fetch agent) (opened 2026-12-24)
+- [Stripe: Payouts](https://docs.stripe.com/payouts): first payout, negative balances; the page was read only in part (through a fetch agent) (opened 2026-12-24)
+- [Stripe: giropay (deprecated)](https://docs.stripe.com/payments/giropay): the method is closed for new transactions (opened 2026-12-24)
+- [EPI: Wero launches e-commerce in Belgium](https://epicompany.eu/media-insights/wero-announces-launch-ecommerce-in-belgium): Wero opening for online shops country by country (opened 2026-12-24)
 
 ### VAT on digital sales
-- [European Commission: One Stop Shop](https://vat-one-stop-shop.ec.europa.eu/one-stop-shop_en) — the three schemes, where VAT is due, the threshold and its conditions (opened 2026-12-24)
-- [European Commission: Declare and pay in OSS](https://vat-one-stop-shop.ec.europa.eu/one-stop-shop/declare-and-pay-oss_en) — quarterly returns, deadlines, nil returns, corrections, exclusion (opened 2026-12-24)
-- [Council Implementing Regulation (EU) No 282/2011, consolidated](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02011R0282-20220701) — Art. 7 electronically supplied services, Art. 9a presumption for intermediaries and the payment-processor exclusion, Art. 24b evidence of location (opened 2026-12-24)
-- [GOV.UK: VAT rules for supplies of digital services to consumers](https://www.gov.uk/guidance/the-vat-rules-if-you-supply-digital-services-to-private-consumers) — UK treatment, examples of what is and is not a digital service, platforms (opened 2026-12-24)
+- [European Commission: One Stop Shop](https://vat-one-stop-shop.ec.europa.eu/one-stop-shop_en): the three schemes, where VAT is due, the threshold and its conditions (opened 2026-12-24)
+- [European Commission: Declare and pay in OSS](https://vat-one-stop-shop.ec.europa.eu/one-stop-shop/declare-and-pay-oss_en): quarterly returns, deadlines, nil returns, corrections, exclusion (opened 2026-12-24)
+- [Council Implementing Regulation (EU) No 282/2011](https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX:32011R0282): Art. 7 electronically supplied services, Art. 9a presumption for intermediaries and the payment-processor exclusion, Art. 24b evidence of location (opened 2026-12-24)
+- [GOV.UK: VAT rules for supplies of digital services to consumers](https://www.gov.uk/guidance/the-vat-rules-if-you-supply-digital-services-to-private-consumers): UK treatment, examples of what is and is not a digital service, platforms (opened 2026-12-24)
 
 ### Consumer law at checkout
-- [Directive 2011/83/EU on consumer rights, consolidated](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02011L0083-20220528) — Art. 6(1), 8(2), 8(7), 9, 13(1), 14(3), 14(4), 16(a) and 16(m) (opened 2026-12-24)
-- [Directive (EU) 2023/2673](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:32023L2673) — the online withdrawal function (Art. 11a) and its application from 19 June 2026 (opened 2026-12-24)
-- [Germany, BGB § 312k](https://www.gesetze-im-internet.de/bgb/__312k.html) — cancellation button and confirmation page for consumer subscriptions, consequence if missing (opened 2026-12-24)
+- [Regulation (EU) No 260/2012 on credit transfers and direct debits in euro](https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX:32012R0260): Art. 5c verification of the payee's name, Art. 9 accounts from any member state (opened 2026-12-28)
+- [Regulation (EU) 2024/886 on instant credit transfers](https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX:32024R0886): the amending act that contains Art. 5c and its application by country group (opened 2026-12-28)
+- [Directive (EU) 2015/2366 on payment services](https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX:32015L2366): Art. 62(4) and (5) surcharges (opened 2026-12-28)
+- [Regulation (EU) 2018/302 on geo-blocking](https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX:32018R0302): Art. 3 to 5 access, terms and payment (opened 2026-12-28)
+- [Germany: Federal Court of Justice, press release on I ZR 200/25](https://www.bundesgerichtshof.de/SharedDocs/Pressemitteilungen/DE/2026/2026128.html): content of the confirmation page in § 312k(2) BGB (opened 2026-12-28)
+- [Directive 2011/83/EU on consumer rights](https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX:32011L0083): Art. 6(1), 8(2), 8(7), 9, 13(1), 14(3), 14(4), 16(1)(a) and 16(1)(m) (opened 2026-12-24)
+- [Directive (EU) 2023/2673](https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX:32023L2673): the amending act behind Art. 11a, the online withdrawal function (opened 2026-12-24)
+- [Germany, BGB § 312k](https://www.gesetze-im-internet.de/bgb/__312k.html): cancellation button and confirmation page for consumer subscriptions, consequence if missing (opened 2026-12-24)
 
 ### Method: charge early, by hand first
-- [Y Combinator: YC's essential startup advice](https://www.ycombinator.com/library/4D-yc-s-essential-startup-advice) — first customers by any means, unit economics from the start (opened 2026-12-24)
-- [Paul Graham: Do Things that Don't Scale](https://paulgraham.com/ds.html) — doing by hand what is automated later, with early Stripe as the example (opened 2026-12-24)
+- [Y Combinator: YC's essential startup advice](https://www.ycombinator.com/library/4D-yc-s-essential-startup-advice): first customers by any means, unit economics from the start (opened 2026-12-24)
+- [Paul Graham: Do Things that Don't Scale](https://paulgraham.com/ds.html): doing by hand what is automated later, with early Stripe as the example (opened 2026-12-24)
 
 ## From the Startup Cookbook
 

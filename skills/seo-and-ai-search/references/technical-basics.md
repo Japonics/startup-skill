@@ -1,6 +1,6 @@
 # Technical basics
 
-Load this in workflow steps 2 to 4. Written in December 2026. Source for every rule: Google Search Central documentation, opened on that date, unless marked otherwise. Other search engines follow the same basics; we did not open their documentation.
+Load this in workflow steps 2 to 4. Source for every rule: [Google Search Central](https://developers.google.com/search/docs), unless marked otherwise. Open the page of a rule before you build on it. Other search engines follow the same basics: for Bing read its Webmaster Guidelines.
 
 ## What must be true before anything else
 
@@ -97,7 +97,7 @@ Region variants are worth it only when the content differs: price, currency, leg
 - It must describe content visible on the page. Do not mark up what the visitor cannot see.
 - It can make a page eligible for richer results. It guarantees nothing, and Google states it is not required for AI features.
 - Test with the Rich Results Test; check with URL Inspection that Google found it.
-- Worth it for a startup: `Organization` on the home page (name, address, logo, links to official profiles), and the type that matches what the page is about where Google documents one. We did not open the per-type guides: read the guide for the type before adding it, including whether its rich result is still shown.
+- Worth it for a startup: `Organization` on the home page (name, address, logo, links to official profiles), and the type that matches what the page is about where Google documents one. Read the guide for the type before adding it, including whether its rich result is still shown.
 
 Minimal example to adapt:
 
@@ -116,7 +116,7 @@ Minimal example to adapt:
 
 ## Speed and Core Web Vitals
 
-Google's targets: Largest Contentful Paint within 2.5 seconds, Interaction to Next Paint under 200 milliseconds, Cumulative Layout Shift under 0.1 (as documented when this was written: confirm at https://developers.google.com/search/docs/appearance/core-web-vitals, metrics and targets have changed before). Google describes them as aligned with what its ranking systems reward, not as a guarantee. A new site usually has too little traffic for field data in Search Console's report: measure with PageSpeed Insights and fix the obvious (huge images, many third-party scripts, layout that jumps when a banner loads). Do not spend the first quarter chasing a score.
+Google's targets: Largest Contentful Paint within 2.5 seconds, Interaction to Next Paint under 200 milliseconds, Cumulative Layout Shift under 0.1 (confirm at https://developers.google.com/search/docs/appearance/core-web-vitals: metrics and targets change). Google describes them as aligned with what its ranking systems reward, not as a guarantee. A new site usually has too little traffic for field data in Search Console's report: measure with PageSpeed Insights and fix the obvious (huge images, many third-party scripts, layout that jumps when a banner loads). Do not spend the first quarter chasing a score.
 
 ## Favicon in results
 

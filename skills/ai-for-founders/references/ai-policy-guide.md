@@ -41,7 +41,7 @@ Keep each point to one or two sentences in the team's own words. A rule people c
 
 A paragraph for the founder, then one line in the policy.
 
-Article 4 of Regulation (EU) 2024/1689 was in force when this was written (December 2026, confirm on EUR-Lex). It was reworded in 2026 by Regulation (EU) 2026/1744, the "Digital Omnibus on AI". As amended, providers and deployers of AI systems "shall take measures to support the development of AI literacy of their staff", and the text adds that this does not require any specific level of AI literacy of any individual. A company that uses an AI assistant at work is a deployer. According to the European Commission's questions and answers, read in December 2026: the duty also reaches other people who operate or use AI systems on the company's behalf, such as contractors; no particular training format and no certificate is required; simply pointing staff to the instructions for use is often not enough; an internal record of what was done may be kept; and supervision is by national market surveillance authorities.
+Open Article 4 in the current consolidated version of [Regulation (EU) 2024/1689](https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX:32024R1689), because its wording has been amended (Regulation (EU) 2026/1744, the "Digital Omnibus on AI"). As amended, providers and deployers of AI systems "shall take measures to support the development of AI literacy of their staff", and the text adds that this does not require any specific level of AI literacy of any individual. A company that uses an AI assistant at work is a deployer. According to the European Commission's [questions and answers](https://digital-strategy.ec.europa.eu/en/faqs/ai-literacy-questions-answers): the duty also reaches other people who operate or use AI systems on the company's behalf, such as contractors; no particular training format and no certificate is required; simply pointing staff to the instructions for use is often not enough; an internal record of what was done may be kept; and supervision is by national market surveillance authorities.
 
 What that means for a company of three, as a reasonable reading and not as legal advice:
 
@@ -57,7 +57,7 @@ Line for the policy: "Everyone who uses AI at work here has been shown these rul
 
 ## Transparency towards customers
 
-When an AI system talks to people directly, the AI Act requires that they are informed they are interacting with one unless that is obvious (Art. 50), a rule in force when this was written. Generated or manipulated content has its own labelling rules. Whether and how this applies to the founder's chatbot, emails or published texts is `ai-act-check`'s job. The policy only needs the company's own rule, for example: "A customer always knows when a reply was written by a bot, and can always reach a person."
+When an AI system talks to people directly, the AI Act requires that they are informed they are interacting with one unless that is obvious (Art. 50). Read the start of each paragraph in Art. 113 and Art. 111. Generated or manipulated content has its own labelling rules. Whether and how this applies to the founder's chatbot, emails or published texts is `ai-act-check`'s job. The policy only needs the company's own rule, for example: "A customer always knows when a reply was written by a bot, and can always reach a person."
 
 Separately, under the GDPR customers are told who receives their data. If an AI supplier processes customer data, it belongs in the privacy policy's list of recipients: use `privacy-policy`.
 
@@ -91,7 +91,7 @@ The AI Act and the GDPR apply directly across the EU. Differences are in labour 
 
 | Country | Check |
 |---|---|
-| pl | Policy in Polish for staff. The national act on AI systems (Dz.U. 2026 poz. 1003, as cited in the cookbook's research notes) sets up the supervisory commission. Labour code rules on monitoring employees |
+| pl | Policy in Polish for staff. The national act on AI systems ([Dz.U. 2026 poz. 1003](https://api.sejm.gov.pl/eli/acts/DU/2026/1003/text.pdf)) sets up the supervisory commission. Labour code rules on monitoring employees |
 | de | Policy in German. Works council involvement where one exists. Recording of calls is tightly restricted |
 | fr | Policy in French. The CNIL's questions and answers recommend a charter and training. Staff representative consultation where a committee exists |
 | nl | Works council rules for companies that have one. Policy in Dutch or English as the team reads |
@@ -99,4 +99,4 @@ The AI Act and the GDPR apply directly across the EU. Differences are in labour 
 | uk | The EU AI Act's Article 4 does not apply to a UK company's purely domestic use. UK data protection law does. A UK company serving EU customers with an AI system can fall under the AI Act: `ai-act-check` |
 | other | Language of the workplace; whether staff representatives must be involved; national rules on recording and monitoring; which authority supervises the AI Act in that country |
 
-The labour law points in this table are prompts for what to ask, written from general knowledge and not checked against each country's statute for this skill. Do not present them to the founder as findings.
+The labour law points in this table are prompts for what to ask, not findings. Open the labour code or ask the authority before you state one (`official-sources.md`). Do not present them to the founder as answers.

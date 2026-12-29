@@ -15,6 +15,7 @@
   "probation_absence": true,
   "fixed_end": "31 stycznia 2028 r.",
   "fixed_exception": false,
+  "fixed_ground": "replacement",
   "fixed_reason": "zastępstwo pracownika w czasie jego usprawiedliwionej nieobecności w pracy",
   "job": { "title": "specjalista / specjalistka do spraw wdrożeń", "manager": "prezes zarządu", "duties": "prowadzenie wdrożeń u nowych klientów, szkolenia z obsługi programu, opracowanie artykułów pomocy, filmów instruktażowych i materiałów szkoleniowych" },
   "place_type": "fixed",

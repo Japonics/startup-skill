@@ -1,6 +1,6 @@
 # Before the first day: registration, the pack, the file, hiring abroad
 
-Load this in workflow step 6. Read on 27 December 2026. **The payroll accountant confirms registrations and deadlines, the lawyer the rest.**
+Load this in workflow step 6. Open the act or the authority's page named in a row before you give a deadline: `references/official-sources.md`. **The payroll accountant confirms registrations and deadlines, the lawyer the rest.**
 
 ## 1. The order of things
 
@@ -18,15 +18,15 @@ Load this in workflow step 6. Read on 27 December 2026. **The payroll accountant
 
 | | Step | By when |
 |---|---|---|
-| pl | register with ZUS as a payer and register the person for insurance | 7 days from the start of employment (ustawa o systemie ubezpieczeń społecznych Art. 36) |
-| de | company number from the Federal Employment Agency, notice to the health fund (SGB IV § 28a), accident insurance | with the first payroll run at the latest; some sectors at once: ask payroll |
-| fr | DPAE, the notice before hiring, to Urssaf | before the start, at the earliest 8 days ahead (Arts. L1221-10, R1221-4) |
-| nl | register as an employer with the Tax Administration, report staff to KVK, check the original identity document and keep a copy | before the person starts |
-| ee | entry in the employment register of EMTA | at the latest when work starts |
-| uk | register as an employer with HMRC; right-to-work check; employers' liability insurance | before the first payday; the check before the first day |
+| pl | register with ZUS as a payer and register the person for insurance | 7 days from the start of employment ([social insurance act](https://api.sejm.gov.pl/eli/acts/DU/1998/887/text/U/D19980887Lj.pdf) Art. 36; [ZUS](https://www.zus.pl/firmy)) |
+| de | company number from the Federal Employment Agency, notice to the health fund ([SGB IV § 28a](https://www.gesetze-im-internet.de/sgb_4/__28a.html)), accident insurance | with the first payroll run at the latest; some sectors at once: ask payroll |
+| fr | DPAE, the notice before hiring, to Urssaf | before the start, at the earliest 8 days ahead ([Art. L1221-10](https://code.travail.gouv.fr/code-du-travail/l1221-10), R1221-4; [Urssaf](https://www.urssaf.fr/accueil.html)) |
+| nl | register as an employer with the Tax Administration, report staff to KVK, check the original identity document and keep a copy ([business.gov.nl](https://business.gov.nl/staff/employing-staff/employing-your-first-staff/)) | before the person starts |
+| ee | entry in the employment register of [EMTA](https://www.emta.ee/en) | at the latest when work starts |
+| uk | register as an employer with HMRC; right-to-work check; employers' liability insurance ([gov.uk](https://www.gov.uk/employ-someone)) | before the first payday; the check before the first day |
 | other | look for "employer registration" and "notice of hiring" at the social security body | assume before the first hour of work |
 
-Poland, before the person starts: referral to the occupational doctor and the certificate, at the company's cost (KP Art. 229, with exceptions for a recent certificate for the same conditions), initial health and safety training (Art. 237[3]), information on occupational risk (Art. 226). For remote office work the training can be fully online, and the person signs declarations on the risk assessment and on a safe workplace first (Art. 67[31]).
+Poland, before the person starts ([Labour Code](https://api.sejm.gov.pl/eli/acts/DU/1974/141/text/U/D19740141Lj.pdf)): referral to the occupational doctor and the certificate, at the company's cost (KP Art. 229, with exceptions for a recent certificate for the same conditions), initial health and safety training (Art. 237[3]), information on occupational risk (Art. 226). For remote office work the training can be fully online, and the person signs declarations on the risk assessment and on a safe workplace first (Art. 67[31]).
 
 ## 3. New hire pack
 
@@ -46,7 +46,7 @@ Poland, before the person starts: referral to the occupational doctor and the ce
 ## 4. The personnel file
 
 - One file per person, separate from chat and shared drives. Two people have access.
-- **Poland**: parts A (recruitment), B (employment), C (end), D (penalties), E (sobriety checks) under the regulation on employee documentation; working time records are kept with it. Paper or electronic. Kept for the employment and 10 years from the end of the calendar year in which it ended, longer if another act says so (KP Art. 94 point 9b). Current text: Dz.U. 2026 item 474.
+- **Poland**: parts A (recruitment), B (employment), C (end), D (penalties), E (sobriety checks) under the regulation on employee documentation; working time records are kept with it. Paper or electronic. Kept for the employment and 10 years from the end of the calendar year in which it ended, longer if another act says so (KP Art. 94 point 9b). The regulation gets a new consolidated text from time to time: search ISAP for "dokumentacja pracownicza" and take the newest.
 - **Elsewhere**: retention periods come from tax, social security and limitation rules. Ask payroll for a list and put it into the privacy notice.
 - What does not belong in it: a diagnosis, notes on private life, copies of social media, unsuccessful applications, gossip. The person can ask to see the file (GDPR Art. 15).
 
@@ -54,9 +54,9 @@ Poland, before the person starts: referral to the occupational doctor and the ce
 
 Do not simply send them the contract you use at home.
 
-1. **Law.** The mandatory protection of the country where the person habitually works applies even if the contract names another law (Rome I, Regulation (EC) 593/2008 Art. 8).
-2. **Social security.** Within the EU the country where the work is done (Regulation (EC) 883/2004 Art. 11(3)(a)). With work in two or more states the country of residence decides if a substantial part is done there (Art. 13). The company may have to register and pay there.
-3. **Tax.** Payroll tax can be due there, and an office or a person who habitually concludes contracts can create a permanent establishment for corporate tax. This skill did not verify the rules: a tax adviser decides from the facts.
+1. **Law.** The mandatory protection of the country where the person habitually works applies even if the contract names another law (Rome I, [Regulation (EC) 593/2008](https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX:32008R0593) Art. 8).
+2. **Social security.** Within the EU the country where the work is done ([Regulation (EC) 883/2004](https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX:02004R0883-20190731) Art. 11(3)(a)). With work in two or more states the country of residence decides if a substantial part is done there (Art. 13). The company may have to register and pay there.
+3. **Tax.** Payroll tax can be due there, and an office or a person who habitually concludes contracts can create a permanent establishment for corporate tax. The tax treaty between the two countries and the national rules decide: a tax adviser applies them to the facts.
 4. **Right to work.** EU citizens may work in every EU country. Others need a permit for the country of work. The United Kingdom checks everyone.
 
 Three ways:
@@ -67,4 +67,4 @@ Three ways:
 | Employer of record, a company that employs the person locally for you | one or two people, or a test | read who owns the code: rights must pass from the person to the provider to you. Some countries treat it as agency work with a licence and a time limit. Ask what happens at the end |
 | Contractor | the person really runs their own business | check with `first-hire`. A false contractor abroad is the same risk under a foreign law |
 
-Platforms that organise work through an app have their own rules: Directive (EU) 2024/2831 had to be national law by 2 December 2026. An ordinary startup with its own staff is not affected.
+Platforms that organise work through an app have their own rules: [Directive (EU) 2024/2831](https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX:32024L2831) and the national act that carries it out. An ordinary startup with its own staff is not affected.

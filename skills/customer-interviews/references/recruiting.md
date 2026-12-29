@@ -111,6 +111,6 @@ If ten personal, well-aimed requests in one narrow group bring no conversation, 
 ## What not to do
 
 - Do not interview through a survey form "to save time".
-- Do not ask an AI model to play the customer. The cookbook cites a 2026 Pew Research Center study in which model-generated answers differed from real survey results by about 12 percentage points on average, with larger errors for some groups and on recent events. A model can help draft questions and group notes. It cannot stand in for the person.
+- Do not ask an AI model to play the customer. The cookbook cites a Pew Research Center study in which model-generated answers differed from real survey results by about 12 percentage points on average, with larger errors for some groups and on recent events. A model can help draft questions and group notes. It cannot stand in for the person.
 - Do not recruit only people who already like the founder.
 - Do not offer a discount or early access as the reason to talk. That selects for people who want a deal, and it turns the message into an offer.

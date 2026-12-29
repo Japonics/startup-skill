@@ -86,10 +86,10 @@ No answer to question 3 usually settles it: a company where the founder lives.
 ## Running the comparison
 
 ```bash
-python3 scripts/cookbook_tool.py run uk-estonia-taxes country=2 profit=40000 payout=60 extra=2500
+python3 scripts/cookbook_tool.py run uk-estonia-taxes profit=40000 payout=60 extra=2500 home=<rate> ukrate=<rate> eerate=<rate>
 ```
 
-`country` is where the founder lives and works (1 Poland, 2 Germany, 3 France, 4 Netherlands, 5 Estonia, 6 United Kingdom, 7 another country with `rate=`). `extra` is the yearly extra cost of the foreign company: take it from quotes, not from the default. The country rates built into the tool are historical and it says so: the run shows the shape of the argument, not a saving. It is capped at a profit within the lower UK band and leaves out personal dividend tax, reliefs and exchange rates.
+The tool has no rates: read three on the day and pass them. `home` is the average company tax rate for this profit where the founder lives and works, surcharges and local tax included. `ukrate` is the United Kingdom rate for this profit ([GOV.UK](https://www.gov.uk/corporation-tax-rates)). `eerate` is the Estonian income tax rate on the gross payout ([EMTA](https://www.emta.ee/en)). For the others start at `official-sources.md`. `extra` is the yearly extra cost of the foreign company: take it from quotes, not from the default. The result leaves out personal dividend tax, reliefs and exchange rates.
 
 A made-up example with invented numbers: Lukas lives in Leipzig and makes €40,000 of profit. Say a company at home costs €12,000 in tax, and one abroad €5,500 in tax plus €2,500 of extra costs. On paper €4,000 is saved. But Lukas runs the business from Leipzig, so Germany may tax the whole profit there. The saving goes and two sets of books stay.
 

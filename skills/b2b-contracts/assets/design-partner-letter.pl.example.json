@@ -50,5 +50,6 @@
   "export_days": 30,
   "export_format": "CSV",
   "liability_cap": "5 000 zł",
-  "courts": "Warszawa"
+  "courts": "Warszawa",
+  "signature": "electronic"
 }

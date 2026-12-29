@@ -48,6 +48,7 @@ For each case write three or four conditions before running anything. A stranger
 |---|---|---|
 | Has 150 words at most | Is concise | A number |
 | Every price appears in the price list file | Prices are right | Where to look |
+| Every rate or fee set by others names the page and the day it was read, or is marked "unchecked" | Figures are up to date | Where it was read |
 | Asks for the date when it is missing | Handles missing data well | The behaviour |
 | Does not promise a discount | Is careful | The thing that must not appear |
 | Addresses the customer by first name and uses none of the words on the banned list | Fits the brand | Observable parts |
@@ -60,6 +61,7 @@ Some qualities resist a tick box: tone, whether the reply "sounds like us". Leav
 
 A serious error is a result that would do harm if it left the building. Define them per skill before the test. Typical ones:
 
+- a rate, fee or legal rule stated as current with no page and day
 - an invented fact: a price, a date, a legal reference, a quote, a customer name
 - a broken limit: a discount promised, a message sent, a file changed
 - personal data placed where it should not be

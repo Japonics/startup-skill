@@ -51,7 +51,7 @@ Write a conclusion, not a label. Someone who reads only the ten headings should 
 | Not this | This (made up) |
 |---|---|
 | Problem | A clinic loses 6 visits a week to late cancellations |
-| Traction | 4 clinics pay, none has left since September 2026 |
+| Traction | 4 clinics pay, none has left in 12 months to March (example) |
 | Market | 6,000 clinics in France book by phone: €3.6 million a year at our price |
 | Team | Ines ran a reception desk for five years; Jonas built booking systems |
 | Funding | We are raising €120,000 to reach 60 clinics in 12 months |

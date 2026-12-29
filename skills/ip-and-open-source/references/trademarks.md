@@ -112,18 +112,18 @@ Official fees exclude attorney fees, searches and opposition costs. They cover t
 
 | Code | Office | How the fee is built | Opposition | Where the current fee is |
 |---|---|---|---|---|
-| EU | EUIPO | a basic fee that includes the first class, a small fee for the second, a larger one for each further class | 3 months from publication of the application (Regulation (EU) 2017/1001, Art. 46(1)) | euipo.europa.eu, trade marks, "Before applying", fees |
-| pl | UPRP | an application fee per class, and a second fee for protection after a positive decision: add both | 3 months from publication of the application (Industrial Property Law, Art. 152[17]) | uprp.gov.pl, fee table |
-| de | DPMA | one fee that covers up to three classes, then one per further class | after registration: 3 months from its publication (MarkenG section 42) | dpma.de, "Fees" |
-| fr | INPI | a fee with the first class, then one per further class | after publication of the application | inpi.fr, "Tarifs" |
-| nl | BOIP (Benelux) | a fee with the first class, then per further class; covers Belgium and Luxembourg too | 2 months from publication (BOIP) | boip.int |
-| ee | Patendiamet | a state fee with the first class, then per further class | after publication | epa.ee |
-| uk | UKIPO | an online application fee with the first class, then per further class | 2 months from publication in the journal (GOV.UK) | gov.uk/how-to-register-a-trade-mark |
+| EU | EUIPO | a basic fee that includes the first class, a small fee for the second, a larger one for each further class | 3 months from publication of the application (Regulation (EU) 2017/1001, Art. 46(1)) | [EUIPO](https://www.euipo.europa.eu/en/trade-marks/before-applying/fees-payments) |
+| pl | UPRP | an application fee per class, and a second fee for protection after a positive decision: add both | 3 months from publication of the application (Industrial Property Law, Art. 152[17]) | [UPRP](https://uprp.gov.pl/pl), fee table |
+| de | DPMA | one fee that covers up to three classes, then one per further class | after registration: 3 months from its publication (MarkenG section 42) | [DPMA](https://www.dpma.de/en/service/fees) |
+| fr | INPI | a fee with the first class, then one per further class | after publication of the application | [INPI](https://www.inpi.fr/tarifs) |
+| nl | BOIP (Benelux) | a fee with the first class, then per further class; covers Belgium and Luxembourg too | 2 months from publication (BOIP) | [BOIP](https://www.boip.int/en) |
+| ee | Patendiamet | a state fee with the first class, then per further class | after publication | [Patendiamet](https://www.epa.ee/en) |
+| uk | UKIPO | an online application fee with the first class, then per further class | 2 months from publication in the journal (GOV.UK) | [GOV.UK](https://www.gov.uk/how-to-register-a-trade-mark) |
 | other | the national office, found in TMview or at WIPO | ask: fee per class, a separate registration fee | ask when it runs | the office |
 
 **How to compare.** One national mark costs a fraction of an EU mark; the EU mark covers 27 countries for the price of a few national ones. So the EU mark pays off as soon as a second or third EU market is real. Read the two fees for your number of classes and divide one by the other.
 
-The `trademarks` calculator does this sum with fees built in. They are **historical figures, December 2026, not current**: use the calculator for the order of magnitude, then replace both amounts with today's.
+The `trademarks` calculator does this sum. It has no fees built in: read them on the two offices' pages first, convert them into one currency, and give them as `nfirst`, `nnext`, `nlater` (national) and `efirst`, `esecond`, `enext` (EUIPO). Note page and day next to the result.
 
 ## 7. Word mark or logo, and in whose name
 
@@ -152,8 +152,8 @@ The Ideas Powered for Business SME Fund, run by EUIPO with the Commission, reimb
 
 - **Yearly calls with a budget.** Whether a call is open, what share of a fee is refunded and up to what amount is decided each year, and a budget can run out months before the call ends. Read the current terms at euipo.europa.eu, SME corner, "SME Fund".
 - **Order matters:** the support comes as a voucher. Read in the call whether only fees paid after the grant decision count; if so, apply first and file second.
-- **How it ran in 2026**, as the German office (DPMA) described it: register, apply, wait for the voucher, activate it, then file, then claim the money back. In November 2026 it reported that all vouchers were available again.
-- **After that:** the author found no published call for 2027 on 27 December 2026, and EUIPO's own page could not be read automatically. Open it yourself before you plan with the money.
+- **Usual order of steps:** register, apply, wait for the voucher, activate it, then file, then claim the money back. The call can change this.
+- **Open or closed.** Read EUIPO's page on the day. Open: note the closing date and the remaining budget, and apply before filing. Closed or no call published: plan with the full fee and set a reminder. Page does not load: ask the national office, which often reports on the call.
 - UK companies are not eligible.
 
 If the name is already public, do not hold the filing for a refund.

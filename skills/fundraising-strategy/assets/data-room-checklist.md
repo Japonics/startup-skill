@@ -1,3 +1,5 @@
+Status: draft. Not reviewed. A lawyer looks at the folder before an investor gets access.
+
 # Data room checklist
 
 Date: YYYY-MM-DD. Mark each line: ready / missing (date expected) / not applicable. Share stage: 1 = before a written commitment, 2 = after a commitment and a confidentiality agreement.

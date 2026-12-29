@@ -1,3 +1,5 @@
+Status: draft. Not reviewed by a lawyer or accountant. Do not publish, sign or file before review.
+
 # Review sheet: [programme, call id]
 
 Application version: [file, date] · Reviewed on: [date] · Criteria read on [date], at [URL of the call text, version]

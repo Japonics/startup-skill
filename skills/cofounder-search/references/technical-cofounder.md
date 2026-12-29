@@ -1,6 +1,6 @@
 # The technical co-founder question for a non-technical founder
 
-Load at step 2 when the missing skill is building the product, and at step 6 for the scorecard. Written in December 2026.
+Load at step 2 when the missing skill is building the product, and at step 6 for the scorecard.
 
 ## Contents
 
@@ -31,7 +31,7 @@ Two questions settle most cases:
 
 ## 2. What Y Combinator says, and what it rests on
 
-- Dalton Caldwell, a YC partner, wrote on 30 November 2023 that across the thousands of companies YC has funded, those without a technical co-founder do worse, and that no-code tools, part-time consultants and development shops are the usual counter-arguments he does not accept. The post gives no figures and no definition of "worse"; the reasoning is in a video. It is the view of an investor in venture-funded technology companies, drawn from companies that investor selected.
+- Dalton Caldwell, a YC partner, wrote in a post (2023) that across the thousands of companies YC has funded, those without a technical co-founder do worse, and that no-code tools, part-time consultants and development shops are the usual counter-arguments he does not accept. The post gives no figures and no definition of "worse"; the reasoning is in a video. It is the view of an investor in venture-funded technology companies, drawn from companies that investor selected.
 - YC's FAQ says the founding team should be able to build the product themselves, which for most businesses means a technical co-founder, and that a non-technical idea alone is not enough to be funded.
 - Paul Graham (2005): at least one founder should be technical, because business people who hire programmers later cannot tell good from bad.
 

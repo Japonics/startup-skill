@@ -7,56 +7,50 @@ How to read this page: a source under "Opened for this skill" was opened by the 
 ## Opened for this skill
 
 ### European Union: securities law
-- [ESMA interactive single rulebook: Prospectus Regulation, Article 1](https://www.esma.europa.eu/publications-and-data/interactive-single-rulebook/prospectus-regulation/article-1-subject-matter) — Art. 1(4)(b) and (i): offers to fewer than 150 persons per Member State, and to existing or former directors or employees. Used because EUR-Lex did not serve the text to an automated reader. (opened 2026-12-27)
-- [Council of the EU: PE-CONS 38/24, text of the Listing Act regulation](https://data.consilium.europa.eu/doc/document/PE-38-2024-INIT/en/pdf) — Changes to Art. 1 of Regulation (EU) 2017/1129. Point (i) of paragraph 4 is not changed. (opened 2026-12-27)
+- [ESMA interactive single rulebook: Prospectus Regulation, Article 1](https://www.esma.europa.eu/publications-and-data/interactive-single-rulebook/prospectus-regulation/article-1-subject-matter): Art. 1(4)(b) and (i): offers to fewer than 150 persons per Member State, and to existing or former directors or employees. (opened 2026-12-27)
 
 ### Germany
-- [Bundesarbeitsgericht, judgment of 19 March 2025, 10 AZR 67/24 (PDF)](https://www.bundesarbeitsgericht.de/wp-content/uploads/2025/06/10-AZR-67-24.pdf) — Forfeiture of vested virtual options on resignation, and lapse twice as fast as vesting, are void in standard terms. Read in full. (opened 2026-12-27)
-- [§ 19a EStG](https://www.gesetze-im-internet.de/estg/__19a.html) — Deferral for shares given to employees: conditions, events that trigger tax, liability declaration, confirmation by the tax office. (opened 2026-12-27)
-- [PwC Germany: blog on § 19a EStG and employee participation, 28 October 2026](https://blogs.pwc.de/de/steuern-und-recht/article/257523/steuer-shorts-mitarbeiterbeteiligung-20-die-dry-income-falle-ist-entschaerft-aber-nicht-beseitigt/) — Adviser commentary: option rights are outside § 19a, contributions at the transfer, virtual options as pay. Secondary source. (opened 2026-12-27)
-- [§ 15 GmbHG](https://www.gesetze-im-internet.de/gmbhg/__15.html) — Notarial deed for the transfer of shares and for the promise to transfer. (opened 2026-12-27)
-- [§ 55 GmbHG](https://www.gesetze-im-internet.de/gmbhg/__55.html) — Capital increase and takeover declaration. (opened 2026-12-27)
-- [§ 55a GmbHG](https://www.gesetze-im-internet.de/gmbhg/__55a.html) — Authorised capital. (opened 2026-12-27)
-- [§ 193 AktG](https://www.gesetze-im-internet.de/aktg/__193.html) — Conditional capital in an AG: majority, content, waiting period. (opened 2026-12-27)
-- [§ 87 BetrVG](https://www.gesetze-im-internet.de/betrvg/__87.html) — Works council and principles of pay. (opened 2026-12-27)
-- [§ 53 GmbHG](https://www.gesetze-im-internet.de/gmbhg/__53.html) — Amendment of the articles. (opened 2026-12-27)
+- [Bundesarbeitsgericht, 10 AZR 67/24 (PDF)](https://www.bundesarbeitsgericht.de/wp-content/uploads/2025/06/10-AZR-67-24.pdf): Forfeiture of vested virtual options on resignation, and lapse twice as fast as vesting, are void in standard terms. (opened 2026-12-27)
+- [§ 19a EStG](https://www.gesetze-im-internet.de/estg/__19a.html): Deferral for shares given to employees: conditions, events that trigger tax, liability declaration, confirmation by the tax office. (opened 2026-12-27)
+- [§ 15 GmbHG](https://www.gesetze-im-internet.de/gmbhg/__15.html): Notarial deed for the transfer of shares and for the promise to transfer. (opened 2026-12-27)
+- [§ 55 GmbHG](https://www.gesetze-im-internet.de/gmbhg/__55.html): Capital increase and takeover declaration. (opened 2026-12-27)
+- [§ 55a GmbHG](https://www.gesetze-im-internet.de/gmbhg/__55a.html): Authorised capital. (opened 2026-12-27)
+- [§ 193 AktG](https://www.gesetze-im-internet.de/aktg/__193.html): Conditional capital in an AG: majority, content, waiting period. (opened 2026-12-27)
+- [§ 87 BetrVG](https://www.gesetze-im-internet.de/betrvg/__87.html): Works council and principles of pay. (opened 2026-12-27)
+- [§ 53 GmbHG](https://www.gesetze-im-internet.de/gmbhg/__53.html): Amendment of the articles. (opened 2026-12-27)
 
 ### Poland
-- [Ustawa o podatku dochodowym od osób fizycznych, consolidated text, Dz.U. 2026 poz. 592](https://eli.gov.pl/api/acts/DU/2026/592/text/T/D20260592L.pdf) — Art. 24(11) to (12b): incentive programmes of an S.A. and a PSA; art. 12 and 13: titles of income. (opened 2026-12-27)
-- [Amending act of 5 November 2026, Dz.U. 2026 poz. 1585](https://api.sejm.gov.pl/eli/acts/DU/2026/1585/text.pdf) — Checked for changes to art. 24(11) and following: none found. (opened 2026-12-27)
-- [Kodeks spółek handlowych, consolidated text](https://api.sejm.gov.pl/eli/acts/DU/2000/1037/text/U/D20001037Lj.pdf) — Art. 180, 210, 227, 230, 257 to 259 (sp. z o.o.); art. 300[67], 300[79], 300[98], 300[100], 300[102] to 300[119] (PSA). (opened 2026-12-27)
-- [Kodeks pracy, consolidated text](https://api.sejm.gov.pl/eli/acts/DU/1974/141/text/U/D19740141Lj.pdf) — Art. 18 and 84. (opened 2026-12-27)
-- [Ustawa o języku polskim, consolidated text](https://api.sejm.gov.pl/eli/acts/DU/1999/999/text/U/D19990999Lj.pdf) — Art. 7 and 8: language of employment documents. (opened 2026-12-27)
+- [Ustawa o podatku dochodowym od osób fizycznych, consolidated text](https://api.sejm.gov.pl/eli/acts/DU/1991/350/text/U/D19910350Lj.pdf): Art. 24(11) to (12b): incentive programmes of an S.A. and a PSA; art. 12 and 13: titles of income. (opened 2026-12-28)
+- [Kodeks spółek handlowych, consolidated text](https://api.sejm.gov.pl/eli/acts/DU/2000/1037/text/U/D20001037Lj.pdf): Arts. 180, 210, 227, 230, 247, 257 to 259 (sp. z o.o.); arts. 300[67], 300[79], 300[98], 300[100], 300[102] to 300[119] (PSA). (opened 2026-12-27)
+- [Kodeks pracy, consolidated text](https://api.sejm.gov.pl/eli/acts/DU/1974/141/text/U/D19740141Lj.pdf): Art. 18 and 84. (opened 2026-12-27)
+- [Ustawa o języku polskim, consolidated text](https://api.sejm.gov.pl/eli/acts/DU/1999/999/text/U/D19990999Lj.pdf): Art. 7 and 8: language of employment documents. (opened 2026-12-27)
 
 ### France
-- [BOFiP: BSPCE, BOI-RSA-ES-20-40-10](https://bofip.impots.gouv.fr/doctrine/BOI-RSA-ES-20-40-10) — Conditions for the company and the people, with the changes of the Finance Act for 2026. Official doctrine, used because Légifrance refused automated reading. (opened 2026-12-27)
-- [BOFiP: BSPCE, BOI-RSA-ES-20-40-20](https://bofip.impots.gouv.fr/doctrine/BOI-RSA-ES-20-40-20) — Issue, price, exercise and tax. (opened 2026-12-27)
-- [BOFiP: free shares, BOI-RSA-ES-20-20-20](https://bofip.impots.gouv.fr/doctrine/BOI-RSA-ES-20-20-20) — Tax treatment of free shares. (opened 2026-12-27)
-- [BOFiP: free shares, conditions](https://bofip.impots.gouv.fr/doctrine/pgp/9664-PGP) — Beneficiaries, authorisation by the extraordinary meeting, periods. (opened 2026-12-27)
+- [BOFiP: BSPCE, BOI-RSA-ES-20-40-10](https://bofip.impots.gouv.fr/doctrine/BOI-RSA-ES-20-40-10): Conditions for the company and the people. (opened 2026-12-27)
+- [BOFiP: BSPCE, BOI-RSA-ES-20-40-20](https://bofip.impots.gouv.fr/doctrine/BOI-RSA-ES-20-40-20): Issue, price, exercise. (opened 2026-12-27)
+- [BOFiP: free shares, BOI-RSA-ES-20-20-20](https://bofip.impots.gouv.fr/doctrine/BOI-RSA-ES-20-20-20): Tax treatment of free shares. (opened 2026-12-27)
+- [BOFiP: free shares, conditions](https://bofip.impots.gouv.fr/doctrine/pgp/9664-PGP): Beneficiaries, authorisation by the extraordinary meeting, periods. (opened 2026-12-27)
+- [BOFiP: BSPCE, BOI-RSA-ES-20-40-40](https://bofip.impots.gouv.fr/doctrine/BOI-RSA-ES-20-40-40): Two parts of the gain: on exercise and on sale; three years of work. (opened 2026-12-28)
 
 ### Netherlands
-- [Staatsblad 2026, 486: Wet fiscale stimulering start-ups en scale-ups](https://zoek.officielebekendmakingen.nl/stb-2026-486.html) — New art. 10b and following of the Wages Tax Act: conditions, mandatory terms, decisions, transitional rule. (opened 2026-12-27)
-- [Staatsblad 2026, 491: entry into force](https://zoek.officielebekendmakingen.nl/stb-2026-491.html) — In force from 1 January 2027. (opened 2026-12-27)
-- [RVO: Fiscale regeling medewerkersparticipatie start-ups](https://www.rvo.nl/subsidies-financiering/fiscale-regeling-medewerkersparticipatie-start-ups) — Application for the decision. The page described the scheme as under development. (opened 2026-12-27)
-- [Burgerlijk Wetboek 2, art. 206 (wetboekplus.nl)](https://wetboekplus.nl/burgerlijk-wetboek-boek-2-artikel-206-aandelen-uitgeven-na-oprichting/) — Who may issue shares and grant rights to them. Private copy of the code: wetten.overheid.nl refused automated reading. (opened 2026-12-27)
-- [Burgerlijk Wetboek 2, art. 196 (wetboekplus.nl)](https://wetboekplus.nl/burgerlijk-wetboek-boek-2-artikel-196-uitgifte-en-levering/) — Issue and transfer by notarial deed. Private copy. (opened 2026-12-27)
+- [RVO: Fiscale regeling medewerkersparticipatie start-ups](https://www.rvo.nl/subsidies-financiering/fiscale-regeling-medewerkersparticipatie-start-ups): Decision on start-up or scale-up status: conditions and application. (opened 2026-12-27)
+- [Burgerlijk Wetboek 2, art. 206](https://wetten.overheid.nl/jci1.3:c:BWBR0003045&boek=2&artikel=206): Who may issue shares and grant rights to them. (opened 2026-12-27)
+- [Burgerlijk Wetboek 2, art. 196](https://wetten.overheid.nl/jci1.3:c:BWBR0003045&boek=2&artikel=196): Issue and transfer by notarial deed. (opened 2026-12-27)
 
 ### Estonia
-- [Riigi Teataja: Income Tax Act, English text](https://www.riigiteataja.ee/public-api/api/v1/en/akt/530092025005/blob-html) — § 48(5³). The version opened was marked as in force until 31 December 2025. (opened 2026-12-27)
-- [Riigi Teataja: Commercial Code, English text](https://www.riigiteataja.ee/public-api/api/v1/en/akt/527022024004/blob-html) — §§ 149, 193, 195¹. Marked as in force until 29 January 2027. (opened 2026-12-27)
-- [Estonian Tax and Customs Board handbook on fringe benefits (PDF)](https://www.emta.ee/en/node/168/handbook/11/pdf) — Practice on options, the three years and the notice to the Board. (opened 2026-12-27)
-- [Cobalt: Taxation and key aspects of equity and cash-based compensation plans in Estonia 2026 (PDF)](https://www.cobalt.legal/wp-content/uploads/2026/02/Taxation-and-key-aspects-of-equity-and-cash-based-compensation-plans-in-estonia-2026-.pdf) — Law firm guide, January 2026. Confirms the rule for 2026 and the salary treatment of cash plans. Secondary source. (opened 2026-12-27)
+- [Riigi Teataja: Income Tax Act, English text](https://www.riigiteataja.ee/public-api/api/v1/en/akt/530092025005/blob-html): § 48(5³). Check in the header until when the version applies. (opened 2026-12-27)
+- [Riigi Teataja: Commercial Code, English text](https://www.riigiteataja.ee/public-api/api/v1/en/akt/527022024004/blob-html): §§ 149, 193, 195¹. Check in the header until when the version applies. (opened 2026-12-27)
+- [Estonian Tax and Customs Board handbook on fringe benefits (PDF)](https://www.emta.ee/en/node/168/handbook/11/pdf): Practice on options, the three years and the notice to the Board. (opened 2026-12-27)
 
 ### United Kingdom
-- [GOV.UK: Enterprise Management Incentives](https://www.gov.uk/tax-employee-share-schemes/enterprise-management-incentives-emis) — Overview for companies and employees. (opened 2026-12-27)
-- [ITEPA 2003, Schedule 5](https://www.legislation.gov.uk/ukpga/2003/1/schedule/5) — Conditions of EMI as amended by the Finance Act 2026: independence, trade, working time, content of the agreement, non-assignability. (opened 2026-12-27)
-- [ITEPA 2003, section 532](https://www.legislation.gov.uk/ukpga/2003/1/section/532) — Exercise more than 90 days after a disqualifying event. (opened 2026-12-27)
-- [HMRC: removal of the requirement to notify EMI grants, policy paper of 13 July 2026](https://www.gov.uk/government/publications/enterprise-management-incentives-emi-simplification-of-the-process-to-grant-options/enterprise-management-incentives-emi-removal-of-the-requirement-to-submit-a-notification-of-a-grant-of-options) — Planned change for options granted from 6 April 2027. Enactment not confirmed. (opened 2026-12-27)
-- [HMRC manual ERSM30450](https://www.gov.uk/hmrc-internal-manuals/employment-related-securities/ersm30450) — Election under section 431 for restricted securities. (opened 2026-12-27)
-- [Companies Act 2006, section 549](https://www.legislation.gov.uk/ukpga/2006/46/section/549) — Authority of directors to allot shares and the exception for employees' share schemes. (opened 2026-12-27)
-- [Companies Act 2006, section 1166](https://www.legislation.gov.uk/ukpga/2006/46/section/1166) — Definition of an employees' share scheme. (opened 2026-12-27)
-- [SI 2024/105, Schedule 1](https://www.legislation.gov.uk/uksi/2024/105/schedule/1/made) — Paragraph 11: public offers to directors and employees. (opened 2026-12-27)
-- [Companies Act 2006, section 566](https://www.legislation.gov.uk/ukpga/2006/46/section/566) — Pre-emption does not apply to an employees' share scheme. (opened 2026-12-27)
+- [GOV.UK: Enterprise Management Incentives](https://www.gov.uk/tax-employee-share-schemes/enterprise-management-incentives-emis): Overview for companies and employees. (opened 2026-12-27)
+- [ITEPA 2003, Schedule 5](https://www.legislation.gov.uk/ukpga/2003/1/schedule/5): Conditions of EMI: independence, trade, working time, content of the agreement, non-assignability. (opened 2026-12-27)
+- [ITEPA 2003, section 532](https://www.legislation.gov.uk/ukpga/2003/1/section/532): Exercise more than 90 days after a disqualifying event. (opened 2026-12-27)
+- [HMRC manual ERSM30450](https://www.gov.uk/hmrc-internal-manuals/employment-related-securities/ersm30450): Election under section 431 for restricted securities. (opened 2026-12-27)
+- [Companies Act 2006, section 549](https://www.legislation.gov.uk/ukpga/2006/46/section/549): Authority of directors to allot shares and the exception for employees' share schemes. (opened 2026-12-27)
+- [Companies Act 2006, section 1166](https://www.legislation.gov.uk/ukpga/2006/46/section/1166): Definition of an employees' share scheme. (opened 2026-12-27)
+- [SI 2024/105, Schedule 1](https://www.legislation.gov.uk/uksi/2024/105/schedule/1/made): Paragraph 11: public offers to directors and employees. (opened 2026-12-27)
+- [Companies Act 2006, section 566](https://www.legislation.gov.uk/ukpga/2006/46/section/566): Pre-emption does not apply to an employees' share scheme. (opened 2026-12-27)
 
 ## From the Startup Cookbook
 

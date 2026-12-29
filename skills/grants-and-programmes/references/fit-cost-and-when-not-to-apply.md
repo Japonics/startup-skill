@@ -1,6 +1,6 @@
 # Fit, effort, the cost of the money, and when not to apply
 
-Load this at steps 2 to 4 of the workflow (shortlist, calendar, the decision to apply) and again before the founder signs a grant agreement.
+Load this at steps 3 to 5 of the workflow (shortlist, calendar, the decision to apply) and again before the founder signs a grant agreement.
 
 ## Contents
 

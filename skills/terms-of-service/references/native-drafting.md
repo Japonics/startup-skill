@@ -1,6 +1,6 @@
 # Writing terms natively in Polish, German and French
 
-Write each language version from the product facts and the blueprint, in the legal vocabulary of that country. A translated set of English terms carries concepts that do not exist locally (warranty disclaimers, consequential damages, indemnify and hold harmless) and misses the ones that do. The terms below are the established ones; phrases fixed by statute were confirmed on 2026-12-24 where a provision is given. Check any other fixed phrase in the national act before publishing. Not reviewed by a lawyer.
+Write each language version from the product facts and the blueprint, in the legal vocabulary of that country. A translated set of English terms carries concepts that do not exist locally (warranty disclaimers, consequential damages, indemnify and hold harmless) and misses the ones that do. The terms below are the established ones; where a phrase is fixed by statute, the provision is given. Compare every fixed phrase with the national act before publishing. Not reviewed by a lawyer.
 
 ## Plain language rules for all three
 
@@ -31,7 +31,7 @@ Write each language version from the product facts and the blueprint, in the leg
 | trial | okres próbny |
 | unfair terms | klauzule niedozwolone (postanowienia abuzywne) |
 | liability | odpowiedzialność |
-| withdrawal function | "odstąp od umowy tutaj", then "potwierdź odstąpienie od umowy" (words of the directive and of the draft act; no Polish act in force on 25 December 2026) |
+| withdrawal function | "odstąp od umowy tutaj", then "potwierdź odstąpienie od umowy" (words of the directive; if a Polish act prescribes others, use those) |
 | processing agreement | umowa powierzenia przetwarzania danych |
 | illegal content | treści nielegalne (treści o charakterze bezprawnym in UŚUDE) |
 | governing law, competent court | prawo właściwe, sąd właściwy |

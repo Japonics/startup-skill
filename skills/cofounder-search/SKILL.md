@@ -12,7 +12,14 @@ metadata:
 # Co-founder search
 
 <!-- review:start -->
-> **Review required.** The result is a working draft, not legal, tax or accounting advice. Before the founder publishes, signs, files or pays anything based on it, a lawyer qualified in the right country must check it. Say this in your reply every time, and keep the draft status line at the top of each document until the founder names who reviewed it and when.
+> **Review required.** This skill makes a base to work from, not a document ready to use, and it does not replace a lawyer. Never call a result final, safe, compliant or ready to sign. Keep the draft status line at the top of each document until the founder names who reviewed it and when.
+>
+> **End every reply that has a legal, tax or accounting side with this note**, in the founder's language, also when you only answer a question and write no file. Fill in the brackets:
+>
+> - English: "This is a starting point, not legal or tax advice and not a document ready to use. Confirm it with a lawyer in [country] before you publish, sign, file or pay. Ask first about: [the points that matter most here]."
+> - Polish: "To baza do dalszej pracy, a nie porada prawna ani podatkowa i nie dokument gotowy do użycia. Potwierdź to z prawnikiem ([kraj]), zanim coś opublikujesz, podpiszesz, złożysz lub zapłacisz. Zapytaj najpierw o: [najważniejsze punkty]."
+>
+> **Check the law on the day.** This skill gives rules, article numbers and places, not the state of the law today. Before you rely on a rule, open its text through `references/official-sources.md`, see whether it applies and since when, and write the page and the day into the result.
 <!-- review:end -->
 
 The founder leaves with a written decision (solo, buy the skill, or search), a one-page profile of the person they need, a search plan with a time limit, terms for a 30-day trial that a lawyer can check quickly, and a scored review of that trial. This skill does not promise or split equity, does not write the founders' agreement and does not tell anyone that a person they have met once is the right partner.
@@ -24,8 +31,8 @@ The founder leaves with a written decision (solo, buy the skill, or search), a o
 3. **Known, assumed, unknown.** Mark every important statement as one of the three. An assumption is never written as a fact.
 4. **Say the uncomfortable thing.** If the evidence says stop, wait or start over, say so first and plainly, then show the evidence.
 5. **Nothing invented.** No made-up numbers, quotes, customers, statistics, legal provisions or links. If you cannot support it, say what to check and where.
-6. **No stale figures.** Programme amounts, deadlines, prices, tax rates and fees change, so this skill leaves them out or marks them as historical. Before you state a current figure, open the official page and say where and when you read it. If you cannot open it, give the link and no number.
-7. **A specialist must check it.** This is general information, not legal, tax, financial or medical advice. When the result has legal, tax or accounting effect, tell the founder plainly that a lawyer, tax adviser or accountant in the right country must review it before they publish, sign, file or pay, and say what to bring.
+6. **Nothing stale.** Laws, rates, fees, deadlines, prices, programme terms and platform rules change, so this skill gives the rule and the place to read it, not today's state. Before you say that a rule applies now, or name a current figure, open the official page and say where and when you read it. If you cannot open it, give the link and say the point is unchecked.
+7. **A base, not a finished document.** Everything here is general information and working material, not legal, tax, financial or medical advice, and never ready to use as it is. Whenever an answer has a legal, tax or accounting side, a short answer in chat included, end it with a note in the founder's language: this is a starting point, a lawyer, tax adviser or accountant in the right country must confirm it before they publish, sign, file or pay, and these are the points to ask about.
 8. **Protect people's data.** Do not put customers' or employees' personal data, secrets or credentials into prompts, searches or files you publish.
 9. **Do the work.** Ask at most five questions, then produce the result. Prefer a finished draft with marked gaps over a list of things the founder could do.
 
@@ -94,7 +101,9 @@ Done when: the plan names people and dates, and the first three messages are rea
 Never skip this step, even between friends. Load `references/trial-project.md`. It explains two risks most founders have not heard of:
 
 - **Who owns what gets made.** Under EU law the author of a program is the person who wrote it (Directive 2009/24/EC, Art. 2(1)); the rule that rights go to an employer covers employees only (Art. 2(3)). A co-founder on a trial is not an employee, so without a written transfer the code is theirs, or jointly owned if written together (Art. 2(2)).
-- **An accidental partnership.** In many countries two people working together for profit can be treated as partners with personal liability for each other's business debts, with no contract signed. The reference has the confirmed rules for Germany and the United Kingdom and what to ask elsewhere.
+- **An accidental partnership.** In many countries two people working together for profit can be treated as partners with personal liability for each other's business debts, with no contract signed. The reference has the rule and the link for each country, and what to ask elsewhere.
+
+Before you fill in the terms, open the articles on form, transfer of rights and partnership for the country (links in the reference, more in `references/official-sources.md`). Note the page and the day under the terms for the lawyer. If a text differs from the reference, follow the text.
 
 Fill in `assets/trial-agreement.html` with the commands under Tools: one goal, dates, hours, who pays what, who owns the result, accounts with two administrators, the decision date, and what happens to the work if either walks away. Mark it clearly as a document for both people to read and for a lawyer to check where money changes hands or code that matters gets written. State which signature form the founder's country needs for a transfer of rights: the reference explains why a typed name under an email may not be enough and when a qualified electronic signature is (eIDAS, Art. 25(2)).
 
@@ -149,7 +158,7 @@ python3 scripts/document.py render assets/trial-agreement.html startup/founders/
 
 Markdown is enough to read, correct and discuss. When the founder asks for a file to sign or send, use `--pdf` in place of `--md`; `--docx` makes a Word file if the other side wants one.
 
-Set `law` to the country of the person who writes the code: the ownership clause changes with it. The filled example next to the template shows every field; its companies are invented. Take values from the founder, leave unknown ones null, and never fill in `_status.reviewed_by` yourself. `--notes` prints an internal copy with the explanations: it does not go to the other side.
+Set `law` to the country of the person who writes the code: the ownership clause changes with it. In Poland and France the rights are confirmed by a list of works that both sign on the decision date: put that signature into the plan. The filled example next to the template shows every field; its companies are invented. Take values from the founder, leave unknown ones null, and never fill in `_status.reviewed_by` yourself. `--notes` prints an internal copy with the explanations: it does not go to the other side.
 
 Tool ids used: `solo-or-co-founder`, `technical-co-founder`. Pass the founder's own answers. Never fill in an answer the founder did not give.
 
@@ -174,7 +183,8 @@ Append every decision to `startup/decisions.md` with the date, the reason and wh
 - Is every figure from a study or from Y Combinator given with its year and its limits (who was studied, where)?
 - Does the profile separate skills from principles, and is "what I bring" free of claims without evidence?
 - Do the trial terms say in writing who owns the code and designs, in the form the country requires, and who administers each account?
-- Is the partnership risk named, with the country marked as confirmed or to be checked?
+- Is the partnership risk named, with the rule for the country and its article?
+- Does each legal point carry the official page and the day it was read, or the word "unchecked" with a link?
 - Was equity kept out of every draft message and out of the trial terms?
 - Does the review name at least one hard moment and how each person behaved in it?
 - If the evidence says "not this person" or "not yet", is that the first sentence?
@@ -205,4 +215,4 @@ Method and sources are in `references/sources.md` (cookbook sources) and `source
 - [Solo or with a co-founder](https://japonics.io/startups/cookbook/solo-or-co-founder)
 - [The technical co-founder](https://japonics.io/startups/cookbook/technical-co-founder)
 
-Y Combinator's material is used as method and as one opinion, in our own words: the Co-Founder Matching pages and their published data, Dalton Caldwell on technical co-founders, Michael Seibel on dividing responsibilities, Paul Graham's essays, and Harj Taggar's Startup School talk "How to find the right co-founder" (a video we could not open as text, so nothing here rests on its details). It describes companies that raise venture money in the United States. The references say what changes for a founder in Europe. Peer support for founders across Europe: [Founders Dojo](https://japonics.io/startups/founders-dojo).
+Y Combinator's material is used as method and as one opinion, in our own words: the Co-Founder Matching pages and their published data, Dalton Caldwell on technical co-founders, Michael Seibel on dividing responsibilities, Paul Graham's essays, and Harj Taggar's Startup School talk "How to find the right co-founder" (a video; nothing here rests on its details). It describes companies that raise venture money in the United States. The references say what changes for a founder in Europe. Peer support for founders across Europe: [Founders Dojo](https://japonics.io/startups/founders-dojo).

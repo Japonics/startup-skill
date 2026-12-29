@@ -1,6 +1,6 @@
 # Page structure: sections, order, proof, one action
 
-Checked on 24 December 2026.
+Sites and advice change: open a page before you quote it.
 
 ## Contents
 
@@ -89,7 +89,7 @@ Rules for each:
 - **Certificates, awards, "as seen in".** Only those held or published, with a link. A certificate in progress is marked "in progress".
 - **Sample data.** Label it. A screen full of made-up customers is fine when it says so.
 
-Why this is more than taste. Towards consumers, EU law lists as always unfair: saying that reviews come from people who used the product without taking reasonable steps to check it, and submitting or commissioning false reviews or endorsements (Directive 2005/29/EC, Annex I, points 23b and 23c, added in 2022); and claiming an approval or endorsement that was not given (point 4). A trader who shows consumer reviews must also say whether and how it checks that they are genuine (Art. 7(6)). The directive protects consumers; misleading business customers is covered by other rules, and the damage to trust is the same. `honest-marketing` checks the whole page and keeps the proof for each claim in one register.
+Why this is more than taste. Towards consumers, EU law lists as always unfair: saying that reviews come from people who used the product without taking reasonable steps to check it, and submitting or commissioning false reviews or endorsements (Directive 2005/29/EC, Annex I, points 23b and 23c); and claiming an approval or endorsement that was not given (point 4). A trader who shows consumer reviews must also say whether and how it checks that they are genuine (Art. 7(6)). The directive protects consumers; misleading business customers is covered by other rules, and the damage to trust is the same. `honest-marketing` checks the whole page and keeps the proof for each claim in one register.
 
 With nothing yet, write the stage. These work because they are true and give a reason to act:
 
@@ -110,7 +110,7 @@ The `pricing` skill sets the price. This page only shows it.
 
 ## 7. What to learn from other sites, and what not to take
 
-The cookbook looked at eleven European sites on 22 December 2026 and describes what was there that day. The patterns, not the sites, are what transfers:
+The cookbook looked at eleven European sites. Sites change, so open one before you show it as an example. The patterns, not the sites, are what transfers:
 
 | Decision seen | Where | When to borrow it |
 |---|---|---|

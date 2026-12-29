@@ -1,3 +1,5 @@
+Status: draft. Not reviewed by a lawyer. Do not publish, sign or file before review.
+
 # Plan for sudden attention
 
 Filled in on: <date>. Review after every launch and once a quarter.

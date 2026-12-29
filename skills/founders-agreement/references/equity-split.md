@@ -37,8 +37,8 @@ Paul Graham's older rule of thumb (2005): the split is about right when each per
 
 Give this with the same weight.
 
-- **Carta** (a share-register provider with mostly US customers): 56% of two-person founding teams split unequally, usually by a small margin. A historical figure from the cookbook article (December 2026), not current; we could not open Carta's page.
-- **Hellmann and Wasserman**, "The Division of Founder Equity in New Ventures" (NBER working paper 16922): about a third of the teams studied split equally, and equal splits went with lower valuations in the first funding round. From the cookbook and its research file; the paper's page refused to load for this skill. It is a correlation. One reading: some teams split equally to avoid a hard conversation, and that avoidance, not the split, is the problem.
+- **Carta** (a share-register provider with mostly US customers): 56% of two-person founding teams split unequally, usually by a small margin. A historical figure from the cookbook article, not current: read Carta's own page before you quote it.
+- **Hellmann and Wasserman**, "The Division of Founder Equity in New Ventures" (NBER working paper 16922): about a third of the teams studied split equally, and equal splits went with lower valuations in the first funding round. From the cookbook article; the paper is at [nber.org](https://www.nber.org/papers/w16922). It is a correlation. One reading: some teams split equally to avoid a hard conversation, and that avoidance, not the split, is the problem.
 - Both sources describe mostly US, venture-funded companies.
 
 **Our conclusion, from the cookbook:** an equal split is good when it comes out of a conversation. It is weak when it replaces one.
@@ -66,7 +66,7 @@ Reasons that do hold up, in our judgement and the cookbook's:
 - There are already customers and revenue built by one person over years, not months.
 - One person is plainly an early employee or adviser: the calculator shows more than about 70 to 30, and the cookbook tool then asks whether this is a co-founder at all.
 
-Performance-based or "dynamic" splits that keep recalculating who contributed what: Seibel's Startup School talk on equity mistakes argues against them for early companies, because targets cannot be set well when everything changes (we could open only a third-party summary of that talk, so check the video before quoting it). Under European company law they add a second problem: every recalculation is a transfer of shares that needs the country's form, possibly a notary and possibly tax. If the founders want shares to follow time worked, do it through vesting.
+Performance-based or "dynamic" splits that keep recalculating who contributed what: Seibel's Startup School talk on equity mistakes argues against them for early companies, because targets cannot be set well when everything changes (known here from a third-party summary, so watch the talk before you quote it). Under European company law they add a second problem: every recalculation is a transfer of shares that needs the country's form, possibly a notary and possibly tax. If the founders want shares to follow time worked, do it through vesting.
 
 ## 5. How to use the calculator
 

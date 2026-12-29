@@ -1,6 +1,6 @@
 # Retention periods and the reason behind each
 
-Checked on 2026-12-24 at the sources listed at the end. Laws change: open the provision before you print a period, and record when you read it. Not reviewed by a lawyer or a tax adviser. Where a row says "not confirmed", the official text could not be opened on the check date: confirm it before you rely on it.
+Laws change: open the provision before you print a period (links in each row and at the end), and record page and day. The numbers below tell you what to look for. Not reviewed by a lawyer or a tax adviser.
 
 GDPR Art. 13(2)(a) asks for the storage period or the criteria that determine it. The Article 29 Working Party's transparency guidelines, endorsed by the EDPB, say that "as long as necessary" is not enough: a person must be able to work out the period for their own data, and different data or purposes get different periods (WP260 rev.01, annex).
 
@@ -47,37 +47,37 @@ Limitation periods justify keeping evidence after a contract ends. Record-keepin
 
 ### pl
 
-- **Limitation of claims:** 6 years in general; 3 years for periodic payments and for claims connected with running a business. The period ends on the last day of the calendar year unless it is shorter than two years (Kodeks cywilny art. 118, consolidated text Dz.U. 2026 poz. 795).
-- **Tax books, records and invoices:** until the tax liability is time-barred (Ordynacja podatkowa art. 86 § 1; ustawa o VAT art. 112 and 112a). The liability is time-barred 5 years after the end of the calendar year in which the tax payment deadline passed (Ordynacja podatkowa art. 70 § 1). Events such as enforcement can extend it.
-- **Accounting books:** at least 5 years (ustawa o rachunkowości art. 74 ust. 2 pkt 1), counted under art. 74 ust. 3 from the start of the year after the financial year concerned: ask the accountant for the exact end date.
+- **Limitation of claims:** 6 years in general; 3 years for periodic payments and for claims connected with running a business. The period ends on the last day of the calendar year unless it is shorter than two years ([Kodeks cywilny](https://api.sejm.gov.pl/eli/acts/DU/2026/795/text.pdf) art. 118).
+- **Tax books, records and invoices:** until the tax liability is time-barred ([Ordynacja podatkowa](https://api.sejm.gov.pl/eli/acts/DU/2026/622/text.pdf) art. 86 § 1; [ustawa o VAT](https://api.sejm.gov.pl/eli/acts/DU/2026/1263/text.pdf) art. 112 and 112a). The liability is time-barred 5 years after the end of the calendar year in which the tax payment deadline passed (Ordynacja podatkowa art. 70 § 1). Events such as enforcement can extend it.
+- **Accounting books:** at least 5 years ([ustawa o rachunkowości](https://api.sejm.gov.pl/eli/acts/DU/2026/522/text.pdf) art. 74 ust. 2 pkt 1), counted under art. 74 ust. 3 from the start of the year after the financial year concerned: ask the accountant for the exact end date.
 - Plain wording that is accurate: "invoices: 5 years from the end of the calendar year in which the tax payment deadline passed".
 
 ### de
 
-- **Limitation of claims:** 3 years (§ 195 BGB), starting at the end of the year in which the claim arose and the creditor knew of it or should have (§ 199(1) BGB).
-- **Records:** 10 years for books, records and annual accounts; 8 years for accounting vouchers (Buchungsbelege), which includes invoices; 6 years for other documents such as business letters. The period starts at the end of the calendar year (§ 147(3) and (4) AO; § 257(4) and (5) HGB, texts as published on the check date). The 8-year period replaced 10 years for vouchers.
+- **Limitation of claims:** 3 years ([§ 195 BGB](https://www.gesetze-im-internet.de/bgb/__195.html)), starting at the end of the year in which the claim arose and the creditor knew of it or should have ([§ 199(1) BGB](https://www.gesetze-im-internet.de/bgb/__199.html)).
+- **Records:** 10 years for books, records and annual accounts; 8 years for accounting vouchers (Buchungsbelege), which includes invoices; 6 years for other documents such as business letters. The period starts at the end of the calendar year ([§ 147](https://www.gesetze-im-internet.de/ao_1977/__147.html)(3) and (4) AO; [§ 257](https://www.gesetze-im-internet.de/hgb/__257.html)(4) and (5) HGB). Many templates give 10 years for invoices: compare with the paragraph.
 
 ### fr
 
-- **Limitation of claims:** 5 years in general (Code civil art. 2224) and 2 years for a professional's claim against a consumer (Code de la consommation art. L218-2). Not confirmed at Legifrance on the check date (the site refused the request): these figures come from a search summary of the consumer authority's guidance. Confirm before use.
-- **Records:** accounting books and supporting documents, invoices included: 10 years from the close of the financial year (Code de commerce art. L123-22). Tax documents: 6 years (Livre des procédures fiscales art. L102 B). Contracts concluded electronically with a consumer above an amount set by decree: 10 years (Code de la consommation art. L213-1). Source: Service-Public Entreprendre, page verified by its publisher on 1 July 2024.
+- **Limitation of claims:** 5 years in general (Code civil art. 2224) and 2 years for a professional's claim against a consumer (Code de la consommation art. L218-2). Open both articles on [Légifrance](https://www.legifrance.gouv.fr/) in a browser before you print either number.
+- **Records:** accounting books and supporting documents, invoices included: 10 years from the close of the financial year (Code de commerce art. L123-22). Tax documents: 6 years (Livre des procédures fiscales art. L102 B). Contracts concluded electronically with a consumer above an amount set by decree: 10 years (Code de la consommation art. L213-1). Overview: [Service-Public Entreprendre](https://entreprendre.service-public.gouv.fr/vosdroits/F10029).
 - The CNIL publishes reference tables of recommended periods per sector. Following them creates a presumption of compliance, and departing is allowed if documented.
 
 ### nl
 
-- **Limitation of claims:** in general 5 years from the day after the claim became due (Burgerlijk Wetboek, Book 3, arts 306 to 325, as summarised on the EU e-Justice portal, updated 27 August 2024). The exact article for the founder's kind of claim was not opened: confirm it.
-- **Records:** 7 years for business administration; 10 years for records on immovable property and for the VAT One-Stop-Shop schemes (Belastingdienst).
-- The telecoms regulator ACM says a sender must be able to prove consent for marketing messages for up to 5 years after sending. That is a reason for the consent-proof period.
+- **Limitation of claims:** in general 5 years from the day after the claim became due ([Burgerlijk Wetboek, Book 3](https://wetten.overheid.nl/jci1.3:c:BWBR0005291&boek=3), arts 306 to 325, summary on the [e-Justice portal](https://e-justice.europa.eu/topics/court-procedures/civil-cases/time-limits-procedures/nl_en)). Find the article for the founder's kind of claim.
+- **Records:** 7 years for business administration; 10 years for records on immovable property and for the VAT One-Stop-Shop schemes ([Belastingdienst](https://www.belastingdienst.nl/wps/wcm/connect/bldcontentnl/belastingdienst/zakelijk/btw/administratie_bijhouden/administratie_bewaren/administratie_bewaren)).
+- The regulator [ACM](https://www.acm.nl/nl/onderwerpen/telecommunicatie/internet/spam) says a sender must be able to prove consent for marketing messages for up to 5 years after sending. That is a reason for the consent-proof period.
 
 ### ee
 
-- **Limitation of claims:** 3 years for a claim arising from a transaction, 10 years where the duty was breached intentionally (General Part of the Civil Code Act § 146(1) and (4)); it runs from when the claim falls due (§ 147). Read in a 2023 consolidation: check for later changes.
-- **Records:** accounting source documents: 7 years from the end of the financial year in which the transaction was recorded (Accounting Act § 12(1), version in force in the first half of 2025: check the current one).
+- **Limitation of claims:** 3 years for a claim arising from a transaction, 10 years where the duty was breached intentionally (General Part of the Civil Code Act § 146(1) and (4)); it runs from when the claim falls due (§ 147). Read the Estonian text at [Riigi Teataja](https://www.riigiteataja.ee/akt/TsÜS) in a browser: the English translation can lag behind.
+- **Records:** accounting source documents: 7 years from the end of the financial year in which the transaction was recorded ([Accounting Act](https://www.riigiteataja.ee/akt/RPS) § 12(1)).
 
 ### uk
 
-- **Limitation of claims:** 6 years from the date the cause of action accrued for simple contracts in England and Wales (Limitation Act 1980 s.5); 5 years in Scotland (Prescription and Limitation (Scotland) Act 1973 s.6). Northern Ireland was not checked.
-- **Records:** a limited company keeps its records for 6 years from the end of the financial year they relate to, longer in some listed cases (GOV.UK).
+- **Limitation of claims:** 6 years from the date the cause of action accrued for simple contracts in England and Wales ([Limitation Act 1980 s.5](https://www.legislation.gov.uk/ukpga/1980/58/section/5)); 5 years in Scotland ([Prescription and Limitation (Scotland) Act 1973 s.6](https://www.legislation.gov.uk/ukpga/1973/52/section/6)). Northern Ireland has its own act: look for the Limitation (Northern Ireland) Order on legislation.gov.uk.
+- **Records:** a limited company keeps its records for 6 years from the end of the financial year they relate to, longer in some listed cases ([GOV.UK](https://www.gov.uk/running-a-limited-company/company-and-accounting-records)).
 
 ### other
 
@@ -103,7 +103,7 @@ Every period in the policy must match the terms, the data processing agreement, 
 
 - WP260 rev.01, transparency guidelines: https://www.edpb.europa.eu/system/files/documents/2023-09/wp260rev01_en.pdf
 - CNIL on retention periods: https://www.cnil.fr/fr/passer-laction/les-durees-de-conservation-des-donnees
-- Poland: consolidated acts at https://api.sejm.gov.pl/eli/acts/DU/2026/795/text.pdf (Civil Code), DU/2026/622 (Ordynacja podatkowa), DU/2026/1263 (VAT), DU/2026/522 (accounting)
+- Poland: linked in the section above; look on https://isap.sejm.gov.pl for a newer consolidated text of each act
 - Germany: https://www.gesetze-im-internet.de/bgb/__195.html , https://www.gesetze-im-internet.de/bgb/__199.html , https://www.gesetze-im-internet.de/ao_1977/__147.html , https://www.gesetze-im-internet.de/hgb/__257.html
 - France: https://entreprendre.service-public.gouv.fr/vosdroits/F10029
 - Netherlands: https://e-justice.europa.eu/topics/court-procedures/civil-cases/time-limits-procedures/nl_en and the Belastingdienst page on keeping records; ACM on spam: https://www.acm.nl/nl/onderwerpen/telecommunicatie/internet/spam

@@ -1,3 +1,5 @@
+Status: draft. Not reviewed by an accountant or tax adviser. Questions for a meeting, not a filing.
+
 # For the accountant or tax adviser
 
 Date: YYYY-MM-DD. Send this two days before the meeting.
@@ -38,7 +40,7 @@ Date: YYYY-MM-DD. Send this two days before the meeting.
 10. We buy [tools and services] from suppliers abroad. How do we account for VAT on them, and what does it cost us if we are exempt?
 11. Is what we sell a digital service or a service performed by a person, for VAT? Does any part fall under a special rule?
 12. Our cross-border sales to private customers are [amount] this year and [amount] last year. Do we register for OSS now? Who files the quarterly return?
-13. Which evidence of the customer's country do we need to keep, and is what our checkout stores enough?
+13. Which evidence of the customer's country do we need to keep (one item or two, Regulation 282/2011, Art. 24b), and is what our checkout stores enough?
 14. Our payment provider is [name]. Are we the seller for VAT, or are they?
 15. Do we need a cash register or certified invoicing software for sales to private customers?
 

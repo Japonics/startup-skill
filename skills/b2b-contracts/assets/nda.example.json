@@ -32,5 +32,6 @@
   "return_days": 14,
   "penalty_amount": "EUR 5,000",
   "governing_law": "Estonian",
-  "courts": "Tallinn"
+  "courts": "Tallinn",
+  "signature": "electronic"
 }

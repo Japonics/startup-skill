@@ -20,8 +20,8 @@ The founder leaves with one page that says what the product is judged against, f
 3. **Known, assumed, unknown.** Mark every important statement as one of the three. An assumption is never written as a fact.
 4. **Say the uncomfortable thing.** If the evidence says stop, wait or start over, say so first and plainly, then show the evidence.
 5. **Nothing invented.** No made-up numbers, quotes, customers, statistics, legal provisions or links. If you cannot support it, say what to check and where.
-6. **No stale figures.** Programme amounts, deadlines, prices, tax rates and fees change, so this skill leaves them out or marks them as historical. Before you state a current figure, open the official page and say where and when you read it. If you cannot open it, give the link and no number.
-7. **A specialist must check it.** This is general information, not legal, tax, financial or medical advice. When the result has legal, tax or accounting effect, tell the founder plainly that a lawyer, tax adviser or accountant in the right country must review it before they publish, sign, file or pay, and say what to bring.
+6. **Nothing stale.** Laws, rates, fees, deadlines, prices, programme terms and platform rules change, so this skill gives the rule and the place to read it, not today's state. Before you say that a rule applies now, or name a current figure, open the official page and say where and when you read it. If you cannot open it, give the link and say the point is unchecked.
+7. **A base, not a finished document.** Everything here is general information and working material, not legal, tax, financial or medical advice, and never ready to use as it is. Whenever an answer has a legal, tax or accounting side, a short answer in chat included, end it with a note in the founder's language: this is a starting point, a lawyer, tax adviser or accountant in the right country must confirm it before they publish, sign, file or pay, and these are the points to ask about.
 8. **Protect people's data.** Do not put customers' or employees' personal data, secrets or credentials into prompts, searches or files you publish.
 9. **Do the work.** Ask at most five questions, then produce the result. Prefer a finished draft with marked gaps over a list of things the founder could do.
 
@@ -130,6 +130,8 @@ Positioning turns into public claims. Before anything goes on a page, check each
 - "number one", "the only", "best" and "certified" are claims of fact;
 - the countries differ in how strictly courts read comparisons and superlatives, and the United Kingdom has its own rules. Send named-competitor comparisons to a lawyer before publishing.
 
+Open the act or authority linked for each country where the claim will be seen, read the article as it applies today, and note page and day beside the claim. If the page does not open, say that the point is unchecked.
+
 For a site or ads that are already live, or more than a handful of claims, hand over to `honest-marketing`, which builds the full claims register.
 
 Rewrite risky claims into checkable ones ("the only" becomes what it does, with the proof) and list what was changed.
@@ -173,7 +175,7 @@ Also update `startup/brief.md` (the one sentence, the segment) and append to `st
 - Does the sheet say who the product is not for?
 - Are all three tests runnable this week by this founder, with pass and fail lines written before the result?
 - Is every statement marked known, assumed or unknown, and is the evidence level stated at the top?
-- Have comparisons, superlatives and "only" claims been checked or removed?
+- Have comparisons, superlatives and "only" claims been checked against the national page, with page and day noted, or removed?
 - Is the text free of invented quotes, customers and figures?
 
 ## When to bring in a specialist

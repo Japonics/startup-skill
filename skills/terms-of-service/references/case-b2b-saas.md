@@ -40,7 +40,7 @@ It stops being this case when a private person can sign up (add `case-consumer-a
 
 ## 4. Data Act switching rules: the part most terms still miss
 
-Regulation (EU) 2023/2854, Chapter VI, applies since 12 September 2025 to providers of **data processing services**. The definition (Art. 2(8)) turns on on-demand network access to a shared pool of scalable, elastic computing resources; recital 81 counts software as a service among the delivery models. There is no exemption for small companies in this chapter. Whether your product meets the definition is a question for the lawyer. Assume that it does for ordinary multi-tenant SaaS.
+Regulation (EU) 2023/2854, Chapter VI, applies to providers of **data processing services**. The definition (Art. 2(8)) turns on on-demand network access to a shared pool of scalable, elastic computing resources; recital 81 counts software as a service among the delivery models. There is no exemption for small companies in this chapter. Whether your product meets the definition is a question for the lawyer. Assume that it does for ordinary multi-tenant SaaS.
 
 The written contract must be available before signing in a form that can be stored, and contain at least (Art. 25):
 
@@ -53,13 +53,13 @@ The written contract must be available before signing in a form that can be stor
 - an exhaustive list of the data and digital assets that can be exported, and an exhaustive list of internal data that cannot because of trade secrets
 - at least **30 calendar days** to retrieve data after the transition
 - full erasure of the exportable data afterwards
-- the switching charges, which may not exceed your cost and are **banned from 12 January 2027** (Art. 29)
+- the switching charges, which may not exceed your cost and are **banned altogether** from the day named in Art. 29(1): read it there
 
 Outside the contract you also publish a register of export structures and formats (Art. 26), and on your website the jurisdiction of your infrastructure and your safeguards against unlawful access by third-country governments, with the page named in the contract (Art. 28). Exports come in a structured, commonly used, machine-readable format (Art. 30(5)).
 
 Limits: a service mostly custom-built for one customer and a non-production version for testing are partly or wholly outside (Art. 31), and the customer must be told so before signing.
 
-The Commission has published optional model clauses for cloud contracts (Recommendation (EU) 2026/2394). A pending proposal, COM(2025) 837, would lighten the regime for some providers and contracts. Check EUR-Lex for its state before you rely on either version.
+The Commission has published optional model clauses for cloud contracts (Recommendation (EU) 2026/2394). A proposal, COM(2025) 837, would lighten the regime for some providers and contracts. So open the current consolidated regulation on EUR-Lex and draft from that text.
 
 ## 5. Traps
 
@@ -87,4 +87,4 @@ The Commission has published optional model clauses for cloud contracts (Recomme
 
 ## 7. Provisions to open
 
-Data Act: https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:32023R2854 . Model clauses: https://eur-lex.europa.eu/eli/reco/2026/2394/oj/eng . Pending changes: https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:52025PC0837 . The rest is in `references/platform-duties.md` and `references/country-layer.md`.
+Data Act: https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:32023R2854 . Model clauses: https://eur-lex.europa.eu/eli/reco/2026/2394/oj/eng . Proposal for changes: https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:52025PC0837 . The rest is in `references/platform-duties.md` and `references/country-layer.md`.

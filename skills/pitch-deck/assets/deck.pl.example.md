@@ -261,7 +261,7 @@ Tylko w wersji do wysłania:
 
 Notatki:
 
-Dwóch aniołów biznesu mówi, że są zainteresowani. To nie jest zobowiązanie i nie mów, że jest. Mniejszy plan: 1 mln zł, tylko Polska. Udziałów w sp. z o.o. nie wolno oferować ani promować publicznie (KSH art. 182[1] i 257[1]), więc nie publikuj tego decku.
+Dwóch aniołów biznesu mówi, że są zainteresowani. To nie jest zobowiązanie i nie mów, że jest. Mniejszy plan: 1 mln zł, tylko Polska. Udziałów w sp. z o.o. nie wolno oferować ani promować publicznie (KSH art. 182¹ i 257¹), więc nie publikuj tego decku.
 
 Źródła: Model finansowy, wariant bazowy, startup/funding/model (grudzień 2026)
 

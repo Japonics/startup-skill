@@ -26,25 +26,25 @@
     "topic": "VAT",
     "sources": [
       {
-        "title": "Directive 2006/112/EC, Article 252 (copy on legislation.gov.uk, not updated after 2020)",
-        "url": "https://www.legislation.gov.uk/eudr/2006/112/article/252",
+        "title": "Directive 2006/112/EC, Article 252",
+        "url": "https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX:32006L0112#art_252",
         "note": "Tax periods of one, two or three months or up to a year; return at most two months after the period.",
         "opened": "2026-12-27"
       },
       {
-        "title": "Directive 2006/112/EC, Article 183 (same copy)",
-        "url": "https://www.legislation.gov.uk/eudr/2006/112/article/183",
+        "title": "Directive 2006/112/EC, Article 183",
+        "url": "https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX:32006L0112#art_183",
         "note": "Excess VAT is refunded or carried forward under national conditions.",
         "opened": "2026-12-27"
       },
       {
-        "title": "Directive 2006/112/EC, Article 196 (same copy)",
-        "url": "https://www.legislation.gov.uk/eudr/2006/112/article/196",
+        "title": "Directive 2006/112/EC, Article 196",
+        "url": "https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX:32006L0112#art_196",
         "note": "Reverse charge for services from another country to a business.",
         "opened": "2026-12-27"
       },
       {
-        "title": "Ustawa o podatku od towarów i usług (consolidated text, December 2026)",
+        "title": "Ustawa o podatku od towarów i usług (consolidated text)",
         "url": "https://api.sejm.gov.pl/eli/acts/DU/2004/535/text/U/D20040535Lj.pdf",
         "note": "Art. 87 (refund or carry forward) and art. 99 (monthly and quarterly periods).",
         "opened": "2026-12-27"
@@ -52,13 +52,13 @@
       {
         "title": "Umsatzsteuergesetz § 18",
         "url": "https://www.gesetze-im-internet.de/ustg_1980/__18.html",
-        "note": "Quarterly or monthly period, due day, special treatment of new businesses for periods up to 2026.",
+        "note": "Quarterly or monthly period, due day, special treatment of new businesses.",
         "opened": "2026-12-27"
       },
       {
         "title": "Service Public Entreprendre: TVA",
         "url": "https://entreprendre.service-public.gouv.fr/vosdroits/F23566",
-        "note": "The simplified VAT regime ends on 1 January 2027.",
+        "note": "The VAT regimes, their periods and announced changes.",
         "opened": "2026-12-27"
       },
       {
@@ -70,7 +70,7 @@
       {
         "title": "Estonian Tax and Customs Board: Filing VAT returns and reports",
         "url": "https://www.emta.ee/en/business-client/taxes-and-payment/value-added-tax/filing-vat-returns-and-reports",
-        "note": "Calendar month as the period, due in the following month, data-based return from 2027.",
+        "note": "Calendar month as the period, due in the following month, form of the return.",
         "opened": "2026-12-27"
       },
       {
@@ -85,7 +85,7 @@
     "topic": "Payroll and corporate tax",
     "sources": [
       {
-        "title": "Ustawa o podatku dochodowym od osób prawnych (consolidated text, November 2026)",
+        "title": "Ustawa o podatku dochodowym od osób prawnych (consolidated text)",
         "url": "https://api.sejm.gov.pl/eli/acts/DU/1992/86/text/U/D19920086Lj.pdf",
         "note": "Art. 7(5) on losses, art. 25 on advance payments.",
         "opened": "2026-12-27"
@@ -144,8 +144,8 @@
     "topic": "Accounting",
     "sources": [
       {
-        "title": "Directive 2013/34/EU, Article 12 (copy on legislation.gov.uk, not updated after 2020)",
-        "url": "https://www.legislation.gov.uk/eudr/2013/34/article/12",
+        "title": "Directive 2013/34/EU, Article 12",
+        "url": "https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX:32013L0034#art_12",
         "note": "Writing off intangible assets; no distribution while development costs are not covered by reserves.",
         "opened": "2026-12-27"
       },

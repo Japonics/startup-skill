@@ -12,7 +12,14 @@ metadata:
 # Company documents
 
 <!-- review:start -->
-> **Review required.** The result is a working draft, not legal, tax or accounting advice. Before the founder publishes, signs, files or pays anything based on it, a lawyer and an accountant or tax adviser qualified in the right country must check it. Say this in your reply every time, and keep the draft status line at the top of each document until the founder names who reviewed it and when.
+> **Review required.** This skill makes a base to work from, not a document ready to use, and it does not replace a lawyer and an accountant or tax adviser. Never call a result final, safe, compliant or ready to sign. Keep the draft status line at the top of each document until the founder names who reviewed it and when.
+>
+> **End every reply that has a legal, tax or accounting side with this note**, in the founder's language, also when you only answer a question and write no file. Fill in the brackets:
+>
+> - English: "This is a starting point, not legal or tax advice and not a document ready to use. Confirm it with a lawyer and an accountant or tax adviser in [country] before you publish, sign, file or pay. Ask first about: [the points that matter most here]."
+> - Polish: "To baza do dalszej pracy, a nie porada prawna ani podatkowa i nie dokument gotowy do użycia. Potwierdź to z prawnikiem oraz księgowością lub doradcą podatkowym ([kraj]), zanim coś opublikujesz, podpiszesz, złożysz lub zapłacisz. Zapytaj najpierw o: [najważniejsze punkty]."
+>
+> **Check the law on the day.** This skill gives rules, article numbers and places, not the state of the law today. Before you rely on a rule, open its text through `references/official-sources.md`, see whether it applies and since when, and write the page and the day into the result.
 <!-- review:end -->
 
 The founder leaves with a register: what is needed now, what before the next step, what can wait, and what is wrong with the papers they already have. This skill does not draft contracts and does not say that a document is valid. It finds the gaps and starts the skill that fills them, in the right order.
@@ -24,14 +31,14 @@ The founder leaves with a register: what is needed now, what before the next ste
 3. **Known, assumed, unknown.** Mark every important statement as one of the three. An assumption is never written as a fact.
 4. **Say the uncomfortable thing.** If the evidence says stop, wait or start over, say so first and plainly, then show the evidence.
 5. **Nothing invented.** No made-up numbers, quotes, customers, statistics, legal provisions or links. If you cannot support it, say what to check and where.
-6. **No stale figures.** Programme amounts, deadlines, prices, tax rates and fees change, so this skill leaves them out or marks them as historical. Before you state a current figure, open the official page and say where and when you read it. If you cannot open it, give the link and no number.
-7. **A specialist must check it.** This is general information, not legal, tax, financial or medical advice. When the result has legal, tax or accounting effect, tell the founder plainly that a lawyer, tax adviser or accountant in the right country must review it before they publish, sign, file or pay, and say what to bring.
+6. **Nothing stale.** Laws, rates, fees, deadlines, prices, programme terms and platform rules change, so this skill gives the rule and the place to read it, not today's state. Before you say that a rule applies now, or name a current figure, open the official page and say where and when you read it. If you cannot open it, give the link and say the point is unchecked.
+7. **A base, not a finished document.** Everything here is general information and working material, not legal, tax, financial or medical advice, and never ready to use as it is. Whenever an answer has a legal, tax or accounting side, a short answer in chat included, end it with a note in the founder's language: this is a starting point, a lawyer, tax adviser or accountant in the right country must confirm it before they publish, sign, file or pay, and these are the points to ask about.
 8. **Protect people's data.** Do not put customers' or employees' personal data, secrets or credentials into prompts, searches or files you publish.
 9. **Do the work.** Ask at most five questions, then produce the result. Prefer a finished draft with marked gaps over a list of things the founder could do.
 
 For this skill in addition:
 
-- A long list frightens founders into doing nothing or into downloading eighteen templates. Show what is needed now first. Say plainly which documents they can leave out.
+- A long list frightens founders into doing nothing or into downloading thirty templates. Show what is needed now first. Say plainly which documents they can leave out.
 - "We have that" is not evidence. Ask for the file, see who signed it and for whom, and read the date.
 - Never mark a document as reviewed or signed because it looks finished.
 
@@ -63,7 +70,7 @@ Done when each fact has an answer, or the founder knows who can give it.
 
 For each paper found, add an entry with `id`, `state` (missing, draft, reviewed, signed, filed, published, in use), `file`, `date`, `reviewed_by`, `reviewed_on` and `next_check`. `assets/document-register.example.json` shows the format. Paths start from the folder given as `--root`.
 
-Open every signed document and check four things: are the parties right (the company, not a founder in person), did everyone sign, did the person who signed for the company have the power to do it, and does the form fit. For the form load `references/forms.md`. A contract with the wrong form can be void although both sides signed it.
+Open every signed document and check four things: are the parties right (the company, not a founder in person), did everyone sign, did the person who signed for the company have the power to do it, and does the form fit. For the form load `references/forms.md`, then open the article it names (`references/official-sources.md` has the links) and note the page and the day. A contract with the wrong form can be void although both sides signed it.
 
 Done when no entry rests on memory alone.
 
@@ -73,7 +80,7 @@ Done when no entry rests on memory alone.
 python3 scripts/documents.py report startup/documents/register.json --root startup --out startup/documents/register.md
 ```
 
-Start with "Problems in the set". They matter more than missing papers, because somebody already relies on them. The columns Form and Why are in English: translate them when you write for the founder in another language.
+Start with "Problems in the set". They matter more than missing papers, because somebody already relies on them. The report comes in English and, with `--lang pl`, in Polish. Translate it for other languages.
 
 Compare facts that appear in several documents: company name and number, holders and percentages, vesting dates, notice periods, governing law. `references/order-and-consistency.md` lists the pairs that contradict each other most often. The script cannot see this.
 
@@ -105,7 +112,8 @@ Run the report again when something changes: a new person, a first customer, a r
 
 | Command | Use |
 |---|---|
-| `python3 scripts/documents.py questions` | the facts and their questions |
+| `python3 scripts/documents.py questions --lang pl` | the facts and their questions, in English without `--lang` |
+| `python3 scripts/documents.py map` | every document with its skill and templates |
 | `python3 scripts/documents.py start <register.json> --country pl --name "..."` | an empty register |
 | `python3 scripts/documents.py report <register.json> --root startup --lang pl --out <register.md>` | needed now, before, not needed, and problems |
 | `python3 scripts/document.py render startup/documents/register.md --review none --out startup/documents/register --pdf` | the register as PDF for the founders' meeting |
@@ -130,7 +138,7 @@ In the reply: the worst problem first, then at most three documents for this wee
 - Are there at most three documents for this week, in an order you can justify?
 - Did you say which documents are not needed now, with the reason?
 - Has someone opened every document that is marked signed?
-- Is the form of signature given for the company's country, or marked as open for the lawyer?
+- Is the form of signature given for the company's country, read in the article itself on a day you name, or marked as open for the lawyer?
 - Does nothing count as reviewed without a name and a date from the founder?
 - Do company name, holders and percentages agree across the documents?
 - Are there no US defaults (Delaware charter, 83(b), at-will employment, W-2) for a European company?
@@ -152,7 +160,9 @@ In the reply: the worst problem first, then at most three documents for this wee
 - `cap-table-and-terms`, `shareholders-agreement`, `employee-options`: shares, term sheet, investors, team
 - `ip-and-open-source`, `b2b-contracts`: rights, trademark, NDA, customer contracts
 - `first-hire`, `employment-documents`: contractors, offers, employment contracts, HR policy
-- `terms-of-service`, `privacy-policy`, `data-processing-agreement`, `returns-and-refunds`, `ai-act-check`: documents of the product
+- `terms-of-service`, `privacy-policy`, `data-processing-agreement`, `returns-and-refunds`, `ai-act-check`, `ai-agent-liability`, `data-act-and-switching`, `cyber-resilience-act`: documents of the product
+- `incident-and-breach-response`, `security-questionnaire`: the plan for a bad day, the overview customers ask for
+- `cofounder-search`, `contract-review`, `partnerships-and-expansion`, `honest-marketing`: trial with a co-founder, changes to the customer's paper, partner contract, permission to quote
 - `pitch-deck`, `financial-model`, `fundraising-strategy`: documents for investors and the data room
 - `legal-docs-audit`, `launch-compliance-check`: checks of what is already public
 - `specialist-review`: the lawyer's or accountant's check of all of them

@@ -1,0 +1,137 @@
+<!doctype html>
+<html lang="pl">
+<head>
+<meta charset="utf-8">
+<meta name="review" content="both">
+<title>Lista ustaleń przy odejściu założyciela</title>
+</head>
+<body>
+<h1>Lista ustaleń przy odejściu założyciela</h1>
+<p class="meta">Dokument prywatny. {{company|firma i forma prawna spółki, kraj}}. Sporządzono dnia {{date|data}}, {{written_with|w obecności obu stron albo tylko jednej: czyje to stanowisko}}.</p>
+
+<p><strong>To nie jest umowa i nie przenosi żadnych udziałów.</strong> Lista pokazuje, co założyciele ustalili, a co jest otwarte, aby prawnik mógł przygotować dokumenty. Nikogo nie wiąże i nikt jej nie podpisuje. Na jej podstawie nikt nie zbywa udziałów, nie rezygnuje z funkcji, nie płaci i nie zrzeka się roszczeń. Do tego służą dopiero dokumenty prawnika, zawarte w formie, której wymaga prawo.</p>
+
+<aside class="note">Dlaczego nie ma miejsca na podpisy: zbycie udziałów w sp. z o.o. wymaga podpisów poświadczonych przez notariusza (art. 180 § 1 KSH), więc podpisana kartka i tak niczego nie przeniesie. Może za to zostać odczytana jako umowa przedwstępna, ugoda albo uznanie długu, czyli wiązać mocniej, niż ktokolwiek chciał. Jeżeli ktoś prosi o podpis na tej stronie, przekażcie ją prawnikowi.</aside>
+<aside class="note">W tym dokumencie udziały oznaczają udziały w sp. z o.o. albo akcje prostej spółki akcyjnej. Dla spółki z innego kraju użyjcie separation-heads.html.</aside>
+
+<p>Oznaczenia: <strong>uzgodnione</strong>, <strong>otwarte</strong> (kto rozstrzyga i do kiedy), <strong>dla prawnika</strong>.</p>
+
+<section class="clause" id="roles">
+<h2>Kto odchodzi, z jakich ról i kiedy</h2>
+<p>Odchodzi: {{leaver|imię}}. Zostają: {{stayers|imiona}}.</p>
+<table>
+<thead><tr><th>Rola</th><th>Koniec</th><th>W jaki sposób</th></tr></thead>
+<tbody>
+<tr data-each="roles"><td>{{.role|codzienna praca, zarząd, wspólnik, pracownik}}</td><td>{{.ends|data albo: zostaje}}</td><td>{{.how|pisemna rezygnacja, uchwała, sprzedaż, koniec umowy}}</td></tr>
+</tbody>
+</table>
+<p class="plain"><strong>Status:</strong> {{status.roles|uzgodnione, otwarte albo dla prawnika}}.</p>
+<aside class="note">Każda rola kończy się osobno. Po tej zapomnianej zostaje podpis, głos albo hasło. Jeżeli po rezygnacji w zarządzie sp. z o.o. nie byłoby nikogo, rezygnację składa się wspólnikom i jednocześnie zwołuje zgromadzenie. Jest wtedy skuteczna z dniem następującym po dniu, na który je zwołano, chyba że umowa spółki stanowi inaczej (art. 202 § 6 KSH).</aside>
+</section>
+
+<section class="clause" id="shares">
+<h2>Udziały</h2>
+<p>Udział dzisiaj: {{shares.stake|procent}}. Zasady utrwalania udziałów w czasie (vesting): {{shares.vesting|okres, próg, data początkowa albo: brak na piśmie}}.</p>
+<p data-if="vesting_applies" data-label="istnieje pisemna zasada utrwalania udziałów (vesting)">Utrwalone w dniu odejścia: {{shares.earned|procent wszystkich udziałów w spółce}}. Nieutrwalone: {{shares.unearned|procent wszystkich udziałów w spółce}}. Według umowy jest to: {{shares.leaver_kind|dobre, neutralne albo złe odejście i punkt umowy}}.</p>
+<p data-if="!vesting_applies">Żaden dokument nie pozwala odebrać udziałów. Należą one do osoby odchodzącej ({{leaver|imię}}), a dalszy ciąg tego punktu jest propozycją.</p>
+<p data-if="buyback" data-label="odchodzący sprzedaje udziały">Do odkupienia: {{shares.bought|procent}}. Kupujący: {{shares.buyer|kto, albo spółka w celu umorzenia, jeżeli pozwala na to prawo}}. Cena: {{shares.price|kwota albo sposób obliczenia}}. Zapłata: {{shares.payment|jednorazowo albo w ratach, daty, zabezpieczenie}}.</p>
+<p data-if="buyback">Ostatni dzień na skorzystanie z prawa odkupu z umowy: {{shares.deadline|data albo: nie zapisano}}. Potrzebna forma: {{shares.form|podpisy poświadczone przez notariusza, forma dokumentowa i wpis do rejestru akcjonariuszy}}.</p>
+<p data-if="keeps_shares" data-label="odchodzący zatrzymuje część udziałów">{{leaver|imię}} zatrzymuje {{shares.kept|procent}}. Głosowanie przy sprzedaży spółki: {{shares.voting|zasada}}. Gdyby te udziały miały zostać sprzedane: {{shares.first_refusal|pozostali mogą kupić pierwsi, na jakich warunkach}}. Przyłączenie się do sprzedaży i obowiązek sprzedaży razem z innymi: {{shares.tag_drag|warunki}}.</p>
+<p class="plain"><strong>Status:</strong> {{status.shares|uzgodnione, otwarte albo dla prawnika}}.</p>
+<aside class="note">Zbycie udziału w sp. z o.o. wymaga podpisów poświadczonych przez notariusza (art. 180 § 1 KSH), a umowa spółki może wymagać zgody spółki (art. 182 KSH). Akcje prostej spółki akcyjnej przechodzą z chwilą wpisu do rejestru akcjonariuszy (art. 300[37] § 1 KSH). Spółka z o.o. co do zasady nie może nabywać własnych udziałów, z wyjątkiem między innymi nabycia w celu umorzenia (art. 200 § 1 KSH).</aside>
+<aside class="note">Cena udziałów utrwalonych znacznie niższa od ich wartości prowadzi do sporu. Zanim padnie kwota, doradca podatkowy sprawdza cenę i formę dla obu stron. Kupujący płaci podatek od czynności cywilnoprawnych, liczony od wartości rynkowej.</aside>
+</section>
+
+<section class="clause" id="money">
+<h2>Rozliczenia między nami</h2>
+<table data-if="has_money" data-label="zaległe wynagrodzenie, wydatki albo pożyczki między stronami">
+<thead><tr><th>Z jakiego tytułu</th><th>Kto płaci</th><th>Komu</th><th>Kwota</th><th>Kiedy</th></tr></thead>
+<tbody>
+<tr data-each="money_items"><td>{{.item|zaległe wynagrodzenie, wydatki, pożyczka}}</td><td>{{.from|kto płaci}}</td><td>{{.to|kto otrzymuje}}</td><td>{{.amount|kwota i waluta}}</td><td>{{.when|data}}</td></tr>
+</tbody>
+</table>
+<p data-if="!has_money">Nie ma zaległych wynagrodzeń, wydatków ani pożyczek.</p>
+<p class="plain"><strong>Status:</strong> {{status.money|uzgodnione, otwarte albo dla prawnika}}.</p>
+<aside class="note">Pracownik nie może zrzec się prawa do wynagrodzenia (art. 84 Kodeksu pracy). Zaległej pensji nie da się więc "darować" na tej liście.</aside>
+</section>
+
+<section class="clause" id="guarantees">
+<h2>Poręczenia, najem i pożyczki na nazwisko osoby odchodzącej</h2>
+<table data-if="has_guarantees" data-label="odchodzący poręczył albo podpisał coś osobiście">
+<thead><tr><th>Co</th><th>Wobec kogo</th><th>Co się z tym stanie</th><th>Do kiedy</th></tr></thead>
+<tbody>
+<tr data-each="guarantees"><td>{{.item|poręczenie, weksel, najem, pożyczka, karta}}</td><td>{{.party|bank, wynajmujący}}</td><td>{{.action|zwolnienie albo zastąpienie, czyja zgoda jest potrzebna}}</td><td>{{.by|data}}</td></tr>
+</tbody>
+</table>
+<p data-if="!has_guarantees">Nic nam o nich nie wiadomo. {{leaver|imię}} sprawdzi to jeszcze raz przed podpisaniem dokumentów prawnika.</p>
+<p class="plain"><strong>Status:</strong> {{status.guarantees|uzgodnione, otwarte albo dla prawnika}}.</p>
+<aside class="note">Zgodzić się musi bank albo wynajmujący. Sama obietnica między założycielami nie zwalnia osoby, która podpisała. Przejęcie długu wymaga zgody wierzyciela (art. 519 KC). Zapytajcie też o weksle wystawione na zabezpieczenie.</aside>
+</section>
+
+<section class="clause" id="rights">
+<h2>Prawa, dostępy i sprzęt</h2>
+<p>Prawa do kodu, projektów graficznych i marki: {{rights.state|przeniesione którego dnia albo do przeniesienia na piśmie do kiedy}}.</p>
+<p>Rejestr przekazania spraw będzie gotowy dnia {{rights.handover|data}}. Zanim odbierzemy dostępy dnia {{rights.access|data}}, na każdym koncie działa drugi administrator.</p>
+<p>Zwrot sprzętu i usunięcie danych spółki z prywatnych urządzeń: do dnia {{rights.property|data}}, z pisemnym potwierdzeniem.</p>
+<p class="plain"><strong>Status:</strong> {{status.rights|uzgodnione, otwarte albo dla prawnika}}.</p>
+<aside class="note">Przeniesienie autorskich praw majątkowych bez zachowania formy pisemnej jest nieważne (art. 53 prawa autorskiego) i obejmuje tylko wymienione pola eksploatacji (art. 41 ust. 2). Potrzebny jest osobny dokument: ip-assignment.pl.html ze skilla ip-and-open-source.</aside>
+</section>
+
+<section class="clause" id="after">
+<h2>Po odejściu</h2>
+<p>Poufne pozostaje: {{after.secret|co i jak długo}}.</p>
+<p>Konkurencja, klienci i pracownicy: {{after.competition|czego nie wolno, jak długo, gdzie, odpłatnie czy nie; albo: brak ograniczeń}}.</p>
+<p class="plain"><strong>Status:</strong> {{status.after|uzgodnione, otwarte albo dla prawnika}}.</p>
+<aside class="note">Jeżeli osoba odchodząca jest pracownikiem, zakaz konkurencji po ustaniu zatrudnienia wymaga formy pisemnej i odszkodowania nie niższego niż 25% wcześniejszego wynagrodzenia za okres odpowiadający okresowi zakazu (art. 101[2] § 3 i art. 101[3] Kodeksu pracy). Wspólnika, który nie jest pracownikiem, te przepisy nie obejmują, ale zbyt szeroki zakaz można podważyć (art. 58 § 2 i art. 353[1] KC).</aside>
+</section>
+
+<section class="clause" id="messages">
+<h2>Co mówimy innym</h2>
+<p>Zespołowi, dnia {{say.team_date|data}}: "{{say.team|jedno zdanie, które może powiedzieć każda ze stron}}"</p>
+<p>Klientom, dnia {{say.customers_date|data}}: "{{say.customers|jedno zdanie i osoba, która teraz się nimi zajmuje}}"</p>
+<p>Publicznie i w referencjach: "{{say.public|jedno zdanie}}"</p>
+<p class="plain"><strong>Status:</strong> {{status.messages|uzgodnione, otwarte albo dla prawnika}}.</p>
+</section>
+
+<section class="clause" id="disagree">
+<h2>Jeżeli później się nie zgodzimy</h2>
+<p>Najpierw: {{later.first|mediacja, u kogo albo jak wybierzemy mediatora}}. Potem: {{later.then|sąd powszechny albo arbitraż, gdzie}}.</p>
+<p class="plain"><strong>Status:</strong> {{status.later|uzgodnione, otwarte albo dla prawnika}}.</p>
+</section>
+
+<section class="clause" id="filings">
+<h2>Zgłoszenia</h2>
+<table>
+<thead><tr><th>Co</th><th>Gdzie</th><th>Termin</th><th>Kto zgłasza</th></tr></thead>
+<tbody>
+<tr data-each="filings"><td>{{.what|zmiana w zarządzie, lista wspólników, beneficjent rzeczywisty, podatek od sprzedaży udziałów}}</td><td>{{.where|KRS, CRBR, urząd skarbowy, rejestr akcjonariuszy}}</td><td>{{.due|data sprawdzona w aktualnym przepisie}}</td><td>{{.who|imię albo notariusz}}</td></tr>
+</tbody>
+</table>
+<aside class="note">Daty wylicza scripts/exit_deadlines.py. Przed wpisaniem otwórzcie przepis podany obok każdej z nich.</aside>
+</section>
+
+<section class="clause" id="open">
+<h2>Sprawy otwarte</h2>
+<table data-if="has_open" data-label="zostały jeszcze sprawy otwarte">
+<thead><tr><th>Punkt</th><th>Co jest otwarte</th><th>Kto rozstrzyga</th><th>Do kiedy</th></tr></thead>
+<tbody>
+<tr data-each="open_points"><td>{{.point|punkt listy}}</td><td>{{.question|pytanie w jednym zdaniu}}</td><td>{{.who|imię}}</td><td>{{.by|data}}</td></tr>
+</tbody>
+</table>
+<p data-if="!has_open">Brak.</p>
+</section>
+
+<section class="clause" id="questions">
+<h2>Pytania do prawnika i doradcy podatkowego</h2>
+<ol>
+<li>Jakiej formy wymagają tutaj zbycie udziałów i ugoda?</li>
+<li>Jakie terminy już biegną, według umowy i według ustawy?</li>
+<li>Kto podpisuje w imieniu spółki, jeżeli drugą stroną jest członek zarządu (art. 210 § 1 KSH, w prostej spółce akcyjnej art. 300[67] albo art. 300[79] KSH)?</li>
+<li>Z których roszczeń możemy wzajemnie zrezygnować, a z których nie?</li>
+<li>Za co osoba odchodząca nadal odpowiada z czasu pracy w zarządzie, w tym za zobowiązania spółki i podatki?</li>
+<li>Jaki podatek zapłacą przy tej cenie kupujący i sprzedający? (doradca podatkowy)</li>
+<li>{{extra_question|dodatkowe pytanie albo: czy prawnik spółki działa dla jednej z nas osób i kto potrzebuje własnego?}}</li>
+</ol>
+</section>
+</body>
+</html>

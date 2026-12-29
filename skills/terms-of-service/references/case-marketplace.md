@@ -56,7 +56,7 @@ A tool that a business puts on its own site under its own name is normally not t
 - **Private sellers.** If you do not make clear that the owner is a private person, an intermediary that is itself a business can be treated as the seller (CJEU C-149/15).
 - **Tax reporting.** Many platforms must collect sellers' data and report income. Say so in the seller terms and the privacy policy, and ask a tax adviser whether you are covered.
 - **Employment.** If the platform sets prices, hours and sanctions for people who work through it, labour law may apply. Lawyer.
-- **P2B may go.** The Commission proposed its repeal in COM(2025) 837. Until EUR-Lex shows an adopted act that ends it, comply. The habits (reasons, notice, ranking) are worth keeping in any case.
+- **Check that P2B still applies.** The Commission proposed its repeal in COM(2025) 837. Look at the status of Regulation (EU) 2019/1150 on EUR-Lex; as long as it is in force, comply. The habits (reasons, notice, ranking) are worth keeping in any case.
 
 ## 5. Model wording for the clauses specific to this type
 

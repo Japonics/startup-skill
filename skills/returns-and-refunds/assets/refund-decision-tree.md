@@ -20,13 +20,13 @@ Go from the top. Stop at the first "Result".
 
 4. Is there a withdrawal right for this product?
    Digital file, with consent, acknowledgement AND confirmation on record -> Result D: right lost.
-   Service fully performed, with request AND acknowledgement on record -> Result D.
+   Service fully performed, with information on the right, request AND acknowledgement on record -> Result D.
    Made to order, perishable, seal broken (hygiene, software), leisure on a fixed date -> Result D.
    One record is missing, or none of these -> 5
 
 5. Is the notice in time?
    Run: refund_calc.py deadline. Were they informed? If not, 12 months more.
-   UK subscription made from 2027: is this a new cooling-off period after a trial or a yearly renewal?
+   UK subscription under the 2024 Act: is this a new cooling-off period after a trial or a yearly renewal?
    In time -> 6
    Late -> Result E: no withdrawal. Stop the renewal, check goodwill, ask about faults.
 

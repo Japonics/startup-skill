@@ -38,8 +38,12 @@
 <p>{{product|name of the product}} (the <strong>Product</strong>), its later versions, its documentation and the Supplier's general know-how belong to the Supplier. They are not deliverables or work results under the Main Agreement, whatever definition is used there.</p>
 <p>During the term the Customer may use the Product for its own business within the agreed quantities. This right is not exclusive.</p>
 <p>The Customer keeps all rights in the data it puts into the Product and in the reports it creates from that data.</p>
-<p data-if="custom_work" data-label="work made only for this customer changes hands">The Supplier transfers to the Customer the economic rights in the items listed here once they are paid in full: {{custom_items|exact list of the items made only for this customer}}. The Supplier may continue to use the general methods in them.</p>
-<aside class="note">The most important clause for the value of your company. A transfer of copyright needs a certain form and content in many countries, for example the named fields of use in Poland. If custom work changes hands, the lawyer writes that sentence for the governing law. Never list the Product or a part of it here.</aside>
+<p data-if="custom_work" data-label="work made only for this customer changes hands">The following items were made only for the Customer (the <strong>Custom Items</strong>): {{custom_items|exact list of the items made only for this customer}}. The Supplier may continue to use the general methods in them.</p>
+<p data-if="custom_work&amp;law=pl" data-label="governing law of the Main Agreement: pl, de, fr, nl, ee, uk or other">On full payment the Supplier transfers to the Customer the economic copyrights in the Custom Items, without limits of time or territory, for these fields of use: permanent or temporary copying by any means and in any form; translating, adapting, rearranging and any other change; distributing, including lending and renting; making available to the public so that anyone can access them at a place and time they choose. The Supplier also transfers the right to permit adaptations. The price covers every field of use. This document is signed by hand or with a qualified electronic signature.</p>
+<p data-if="custom_work&amp;law=de">On full payment the Supplier grants the Customer the exclusive right, transferable, open to sublicensing and unlimited in time and territory, to use the Custom Items in all known ways, in particular to copy, change, distribute, make them publicly available and run them as a service.</p>
+<p data-if="custom_work&amp;law=fr">On full payment the Supplier assigns to the Customer, for the whole world and for the full term of protection, for the internal and commercial needs of its business: the right to reproduce the Custom Items on any medium, the right to represent them and make them available by any network, the right to adapt, translate and change them, and the right to distribute them. The price includes the price of the assignment.</p>
+<p data-if="custom_work&amp;law=nl|ee|uk|other">The Supplier assigns to the Customer, with effect from full payment, all copyright and other economic rights in the Custom Items worldwide, for the full term of protection and for every use, including copying, changing, distributing, making available and running them as a service. This signed document is the assignment.</p>
+<aside class="note">The most important clause for the value of your company. If custom work changes hands, set "law" to the governing law of the Main Agreement, because the sentence depends on it. Germany: copyright cannot be transferred, only rights of use are granted (UrhG §§ 29, 31). Poland: written form or void, and only the fields of use named (Copyright Act Arts 41(2), 53). France: each right named, with extent, purpose, place and duration (Intellectual Property Code Art. L131-3). Netherlands: a signed deed (Auteurswet Art. 2(3)). Estonia: a written contract (Copyright Act § 49(1)). UK: signed writing (CDPA 1988, s. 90(3)). The lawyer checks the sentence and the form of signature. Never list the Product or a part of it here.</aside>
 </section>
 
 <section class="clause" id="liability" data-if="liability" data-label="limit of liability">
@@ -47,14 +51,15 @@
 <p>The total liability of each party under the Main Agreement, its annexes and the data processing agreement, for all claims that arise in one contract year, is limited to {{cap|for example: the fees payable for that contract year}}.</p>
 <p data-if="data_cap" data-label="separate higher limit for data protection and confidentiality">For a breach of data protection duties or confidentiality the limit is {{data_cap_amount|a fixed sum or a multiple of the yearly fees, not above your insurance}} instead.</p>
 <p>Neither party is liable for lost profit or for loss that was not foreseeable when the Main Agreement was concluded.</p>
-<p>The limits also apply to every duty to indemnify or to pay a penalty. They do not apply:</p>
+<p>The limits and the exclusion in this clause also cover every duty to indemnify or to pay a penalty. They do not apply:</p>
 <ol>
-<li>to damage caused intentionally;</li>
+<li>to damage caused intentionally or by fraud;</li>
+<li data-if="gross_unlimited" data-label="gross negligence is outside the limit (always true under German, French and Estonian law)">to damage caused by gross negligence;</li>
 <li>to injury to life, body or health;</li>
 <li>to the Customer's duty to pay the fees;</li>
 <li>where the law does not allow a limit.</li>
 </ol>
-<aside class="note">A cap below gross negligence, a cap in standard terms and the exclusion of lost profit are treated differently from country to country, most strictly in Germany. Ask the lawyer to adapt the list. Usual opening: the fees of one year. Usual fallback: a multiple for data only. Both are rules of thumb. Before you offer a number, read what your insurance pays.</aside>
+<aside class="note">Keep "gross_unlimited" true under German law (in standard terms a limit for gross negligence fails, BGB §§ 307, 309 No 7), French law (Civil Code Art. 1231-3) and Estonian law (Law of Obligations Act § 106(2)). Under other laws it is a point to negotiate: ask the lawyer. In Germany a clause you use for many customers must also leave out breach of the main duties, and the exclusion of lost profit needs the lawyer's own wording: a negotiated page like this one is safer than a standard text only if the point was really open to change. Usual opening: the fees of one year. Usual fallback: a multiple for data only. Both are rules of thumb. Before you offer a number, read what your insurance pays.</aside>
 </section>
 
 <section class="clause" id="indemnity" data-if="indemnity" data-label="limit the indemnity in their contract">
@@ -71,7 +76,7 @@
 <p>The Customer raises objections to an invoice within {{objection_days|number}} days, gives reasons and pays the undisputed part on time.</p>
 <p>The Customer deducts only claims that are undisputed or confirmed by a court.</p>
 <p>If an undisputed invoice is overdue, the Supplier may suspend the service after a written notice of {{suspension_days|number}} days.</p>
-<aside class="note">Check the legal maximum between a company of their size and yours. In some countries it is 30 or 60 days whatever the contract says (see references/national-law.md).</aside>
+<aside class="note">Check the legal maximum between a company of their size and yours. In some countries a fixed maximum applies whatever the contract says (see references/national-law.md).</aside>
 </section>
 
 <section class="clause" id="acceptance" data-if="acceptance" data-label="acceptance with a deadline">

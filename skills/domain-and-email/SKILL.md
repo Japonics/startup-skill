@@ -12,7 +12,14 @@ metadata:
 # Domain and email
 
 <!-- review:start -->
-> **Review required.** The result is a working draft, not legal, tax or accounting advice. Before the founder publishes, signs, files or pays anything based on it, a lawyer qualified in the right country must check it. Say this in your reply every time, and keep the draft status line at the top of each document until the founder names who reviewed it and when.
+> **Review required.** This skill makes a base to work from, not a document ready to use, and it does not replace a lawyer. Never call a result final, safe, compliant or ready to sign. Keep the draft status line at the top of each document until the founder names who reviewed it and when.
+>
+> **End every reply that has a legal, tax or accounting side with this note**, in the founder's language, also when you only answer a question and write no file. Fill in the brackets:
+>
+> - English: "This is a starting point, not legal or tax advice and not a document ready to use. Confirm it with a lawyer in [country] before you publish, sign, file or pay. Ask first about: [the points that matter most here]."
+> - Polish: "To baza do dalszej pracy, a nie porada prawna ani podatkowa i nie dokument gotowy do użycia. Potwierdź to z prawnikiem ([kraj]), zanim coś opublikujesz, podpiszesz, złożysz lub zapłacisz. Zapytaj najpierw o: [najważniejsze punkty]."
+>
+> **Check the law on the day.** This skill gives rules, article numbers and places, not the state of the law today. Before you rely on a rule, open its text through `references/official-sources.md`, see whether it applies and since when, and write the page and the day into the result.
 <!-- review:end -->
 
 The founder ends with a domain the company owns, mailboxes that work, and three DNS records that get their email delivered and stop others sending in their name, plus a dated plan for tightening DMARC. This skill does not buy anything, log in anywhere or change DNS by itself unless the founder gives it access and says so, and it does not promise the inbox: records prove who sent a message, they do not make people want it.
@@ -24,8 +31,8 @@ The founder ends with a domain the company owns, mailboxes that work, and three 
 3. **Known, assumed, unknown.** Mark every important statement as one of the three. An assumption is never written as a fact.
 4. **Say the uncomfortable thing.** If the evidence says stop, wait or start over, say so first and plainly, then show the evidence.
 5. **Nothing invented.** No made-up numbers, quotes, customers, statistics, legal provisions or links. If you cannot support it, say what to check and where.
-6. **No stale figures.** Programme amounts, deadlines, prices, tax rates and fees change, so this skill leaves them out or marks them as historical. Before you state a current figure, open the official page and say where and when you read it. If you cannot open it, give the link and no number.
-7. **A specialist must check it.** This is general information, not legal, tax, financial or medical advice. When the result has legal, tax or accounting effect, tell the founder plainly that a lawyer, tax adviser or accountant in the right country must review it before they publish, sign, file or pay, and say what to bring.
+6. **Nothing stale.** Laws, rates, fees, deadlines, prices, programme terms and platform rules change, so this skill gives the rule and the place to read it, not today's state. Before you say that a rule applies now, or name a current figure, open the official page and say where and when you read it. If you cannot open it, give the link and say the point is unchecked.
+7. **A base, not a finished document.** Everything here is general information and working material, not legal, tax, financial or medical advice, and never ready to use as it is. Whenever an answer has a legal, tax or accounting side, a short answer in chat included, end it with a note in the founder's language: this is a starting point, a lawyer, tax adviser or accountant in the right country must confirm it before they publish, sign, file or pay, and these are the points to ask about.
 8. **Protect people's data.** Do not put customers' or employees' personal data, secrets or credentials into prompts, searches or files you publish.
 9. **Do the work.** Ask at most five questions, then produce the result. Prefer a finished draft with marked gaps over a list of things the founder could do.
 
@@ -61,7 +68,7 @@ Done when: the plan lists the searches with dates and one of three verdicts: cle
 
 ### 2. Decide the ending and who owns it
 
-Use the decision table in `references/choosing-a-domain.md`. Check that this company may register the ending at all (country table in the same file): a UK company with no EU link cannot hold .eu, a company outside the EEA and Switzerland cannot hold .fr.
+Use the decision table in `references/choosing-a-domain.md`. Check that this company may register the ending at all (country table in the same file): a UK company with no EU link cannot hold .eu, a company outside the EEA and Switzerland cannot hold .fr. Then open the registry's page linked in that table, read the rule as it applies today, and note page and day in the plan.
 
 Two rules decide most later trouble, so state them as decisions, not tips:
 
@@ -124,7 +131,7 @@ Done when: the script reports no `[FAIL]`, the test messages pass, and both are 
 
 ### 7. Plan the way to enforcement
 
-`p=none` only watches. Write the dates into the plan and the founder's calendar: reports reviewed weekly, `p=quarantine` when a month shows only known senders, `p=reject` after a further clean month. Wait longer when the company sends rarely, because a month with forty messages proves little. Do not use the `pct` tag to go gradually: the DMARC specification of May 2026 (RFC 9989) removed it. Load "From watching to enforcement" in `references/spf-dkim-dmarc.md`.
+`p=none` only watches. Write the dates into the plan and the founder's calendar: reports reviewed weekly, `p=quarantine` when a month shows only known senders, `p=reject` after a further clean month. Wait longer when the company sends rarely, because a month with forty messages proves little. Do not use the `pct` tag to go gradually: the DMARC specification (RFC 9989) removed it. Load "From watching to enforcement" in `references/spf-dkim-dmarc.md`.
 
 If the company will send a newsletter or product email in volume, load `references/bulk-sender-rules.md` now and put the newsletter on a subdomain from the start.
 
@@ -165,6 +172,7 @@ Append to `startup/decisions.md`: the domain and why, the registrant, the mail s
 
 ## Quality bar
 
+- For the chosen ending, was the registry's own page opened for who may register and what happens after expiry, with page and day in the plan, or is it marked "unchecked"?
 - Is the registrant named, and is it the company or a dated promise to transfer to it?
 - Do two named people have access to the registrar and to the mail administration?
 - Does every price carry the page and the day it was read, was none taken from a tool's default, and are renewal prices shown, not first-year prices?

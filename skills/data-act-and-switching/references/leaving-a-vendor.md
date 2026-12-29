@@ -47,7 +47,7 @@ Do not let the vendor erase before step 7. If the 30 days are too short for you,
 |---|---|
 | "The contract runs to the end of next year" | Switching is possible during the term. Name notice of at most two months, Art. 25(2)(d). Ask for the early termination penalty and where it was disclosed |
 | "Then the whole rest is due" | Ask for the calculation and the page where it stood before signing (Art. 29(4)). A sum that makes leaving pointless is an obstacle under Art. 23. How far that carries is for a lawyer: do not simply stop paying |
-| "Export costs EUR 2 000" | Until 11 January 2027 only direct cost, shown. From 12 January 2027 nothing |
+| "Export costs EUR 2 000" (example) | Read the day in Art. 29(1). From that day: nothing. Before it: only direct cost, shown, and disclosed before the contract |
 | "We only deliver PDF" | Structured, commonly used, machine-readable: Art. 30(5) |
 | "Derived data belongs to us" | Which category in the list under Art. 25(2)(f), and which trade secret |
 | "30 days are impossible" | Reasons within 14 working days, date within seven months, service goes on: Art. 25(4) |

@@ -4,6 +4,7 @@
   "date": "20 grudnia 2026 roku",
   "version": "1.0",
   "our_role": "processor",
+  "uk_data": false,
   "authorisation": "general",
   "customer_integrations": true,
   "transfers": "allowed",
@@ -36,6 +37,7 @@
   "deletion_days": 30,
   "backup_days": 35,
   "data_cap": "200 000 zł",
+  "governing_law": "polskie",
   "courts": "sąd powszechny właściwy dla siedziby Administratora",
   "signature_form": "elektroniczna, kwalifikowane podpisy elektroniczne obu stron",
   "processing": {

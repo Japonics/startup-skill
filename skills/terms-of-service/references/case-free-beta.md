@@ -50,7 +50,7 @@ A paid "early access" is not a free beta. Whoever pays gets a contract with all 
 
 ## 5. Model wording for the clauses specific to this type
 
-> **What the beta is.** [Product] is a test version. Some functions are missing, can change or can fail. At the moment we know of these limits: [list]. Do not use it for [work where an error or loss of data would do serious harm]. Keep your own copy of anything important.
+> **What the beta is.** [Product] is a test version. Some functions are missing, can change or can fail. We know of these limits: [list]. Do not use it for [work where an error or loss of data would do serious harm]. Keep your own copy of anything important.
 
 > **Separate checkbox for consumers.** "I have read the list of known limits and accept that the test version differs from a finished product in these points."
 
@@ -68,4 +68,4 @@ A paid "early access" is not a free beta. Whoever pays gets a contract with all 
 
 ## 6. Provisions to open
 
-Digital Content Directive: https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:32019L0770 . Consumer Rights Directive: https://eur-lex.europa.eu/eli/dir/2011/83/2026-09-27 . Data Act: https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:32023R2854 .
+Digital Content Directive: https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:32019L0770 . Consumer Rights Directive: https://eur-lex.europa.eu/eli/dir/2011/83/oj . Data Act: https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:32023R2854 .

@@ -1,6 +1,6 @@
 # Routes and regulators
 
-Checked on 24 December 2026. Not yet reviewed by a lawyer. Regulator facts are from the cookbook article unless marked otherwise. Confirm each on the regulator's own page.
+Not yet reviewed by a lawyer. Names and tasks of regulators change. Confirm each on the regulator's own page: links are below the table.
 
 ## Contents
 
@@ -31,15 +31,27 @@ Write at least two routes for each triggered area, with what each does to the ti
 | Area | pl | de | fr | nl | ee | uk |
 |---|---|---|---|---|---|---|
 | Payments, e-money | KNF | BaFin | ACPR | DNB | Finantsinspektsioon | FCA |
-| Investment, crypto | KNF (national crypto act: check its status) | BaFin | AMF | AFM | Finantsinspektsioon | FCA (new crypto regime under way: check the timetable) |
+| Investment, crypto | KNF, if the national act names it: see `screen-finance.md`, section 4 | BaFin | AMF | AFM | Finantsinspektsioon | FCA (read its page on the crypto regime) |
 | Innovation contact | KNF: an interpretation is available to a company planning an innovative supervised activity | BaFin's form for fintechs: a contact person, not legal advice | ACPR Fintech-Innovation team, which directs to the right authority | AFM and DNB InnovationHub, also for firms without a licence | Finantsinspektsioon Innovation Hub | FCA regulatory sandbox |
-| Medical devices | confirm (URPL) | BfArM; reimbursed health apps (DiGA) assessed by BfArM | confirm (ANSM) | confirm (IGJ) | confirm (Terviseamet) | MHRA; UK responsible person for foreign manufacturers |
-| Healthcare provision | Register of entities carrying out medical activity | ask | ask | ask | ask | confirm (CQC in England) |
+| Medical devices | URPL | BfArM; reimbursed health apps (DiGA) assessed by BfArM | ANSM | IGJ | Terviseamet | MHRA; UK responsible person for foreign manufacturers |
+| Healthcare provision | Register of entities carrying out medical activity | ask | ask | ask | ask | CQC in England |
 | Food supplements | GIS | BVL | Compl'Alim | NVWA | PTA | local authority registration |
 | Data protection | UODO | federal and state authorities | CNIL | AP | AKI | ICO |
-| AI Act | KRiBSI | Bundesnetzagentur | pending on the Commission's list | pending | pending | no AI Act |
+| AI Act | KRiBSI | Bundesnetzagentur | Commission's list | Commission's list | Commission's list | no AI Act |
 
-"confirm" marks names from general knowledge that we did not verify on a page opened while writing. "ask" means the answer is national and we have no checked source.
+"ask" means that the answer is national and often regional: start with the health ministry and the professional chamber.
+
+**Links.**
+
+| Country | Pages |
+|---|---|
+| pl | [KNF](https://www.knf.gov.pl/), [URPL](https://www.urpl.gov.pl/pl), [register of medical entities](https://rpwdl.ezdrowie.gov.pl/), [GIS](https://www.gov.pl/web/gis), [UKE](https://uke.gov.pl/), [URE](https://www.ure.gov.pl/en) |
+| de | [BaFin](https://www.bafin.de/EN/), [BfArM](https://www.bfarm.de/EN/Medical-devices/_node.html), [BVL](https://www.bvl.bund.de/), [Bundesnetzagentur](https://www.bundesnetzagentur.de/EN), [GGL](https://www.gluecksspiel-behoerde.de/) |
+| fr | [ACPR](https://acpr.banque-france.fr/), [AMF](https://www.amf-france.org/en), [ANSM](https://ansm.sante.fr/), [Arcep](https://www.arcep.fr/), [CRE](https://www.cre.fr/en), [ANJ](https://anj.fr/) |
+| nl | [DNB](https://www.dnb.nl/en/), [AFM](https://www.afm.nl/en), [IGJ](https://english.igj.nl/), [NVWA](https://english.nvwa.nl/), [ACM](https://www.acm.nl/en), [RDI](https://www.rdi.nl/), [Kansspelautoriteit](https://kansspelautoriteit.nl/) |
+| ee | [Finantsinspektsioon](https://www.fi.ee/en), [Terviseamet](https://www.terviseamet.ee/en), [PTA](https://pta.agri.ee/en), [TTJA](https://ttja.ee/en), [Konkurentsiamet](https://www.konkurentsiamet.ee/en), [Tax and Customs Board](https://www.emta.ee/en) |
+| uk | [FCA](https://www.fca.org.uk/firms/innovation), [MHRA](https://www.gov.uk/government/organisations/medicines-and-healthcare-products-regulatory-agency), [CQC](https://www.cqc.org.uk/), [Ofcom](https://www.ofcom.org.uk/), [Ofgem](https://www.ofgem.gov.uk/), [CAA](https://www.caa.co.uk/drones/), [Gambling Commission](https://www.gamblingcommission.gov.uk/) |
+| AI Act, all EU countries | [Commission's list of authorities](https://digital-strategy.ec.europa.eu/en/policies/market-surveillance-authorities-under-ai-act) |
 
 For any other country: search the financial supervisor's site for "innovation hub" or "fintech"; the Commission keeps the list of authorities for supplements; ask three things (cookbook): do we need a licence, is there a lighter form for small firms, does it work in other countries.
 

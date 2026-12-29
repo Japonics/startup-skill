@@ -1,6 +1,6 @@
 # Who owns the work, country by country
 
-Statutes are cited by article so that a lawyer can verify quickly; confirm the article in the current text. For France and the Netherlands we could not open the statute itself (sections 5 and 6). **Nothing here replaces a lawyer of the author's country drafting the transfer: nobody signs before that lawyer has checked it.**
+Statutes are cited by article. For each country in the ownership table open the linked act, read the article in the version that applies on the day, and write page and day next to the row. A page that does not open leaves the row "unchecked". **Nothing here replaces a lawyer of the author's country drafting the transfer: nobody signs before that lawyer has checked it.**
 
 ## Contents
 
@@ -21,7 +21,7 @@ Statutes are cited by article so that a lawyer can verify quickly; confirm the a
 
 ## 1. The principle
 
-Copyright arises with the author, a natural person. A company gets rights in one of two ways: by a statutory rule (employees) or by contract (everyone else). EU law harmonises only the first for software: where a computer program is created by an employee in the execution of their duties or following the employer's instructions, the employer alone is entitled to exercise all economic rights in it, unless the contract provides otherwise (Directive 2009/24/EC, Art. 2(3)). Graphics, text, logos and documentation are not covered by that rule and follow each country's general copyright law.
+Copyright arises with the author, a natural person. A company gets rights in one of two ways: by a statutory rule (employees) or by contract (everyone else). EU law harmonises only the first for software: where a computer program is created by an employee in the execution of their duties or following the employer's instructions, the employer alone is entitled to exercise all economic rights in it, unless the contract provides otherwise ([Directive 2009/24/EC](https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX:32009L0024), Art. 2(3)). Graphics, text, logos and documentation are not covered by that rule and follow each country's general copyright law.
 
 Paying for work transfers nothing. Holding shares transfers nothing. Having the repository transfers nothing.
 
@@ -29,32 +29,32 @@ Paying for work transfers nothing. Holding shares transfers nothing. Having the 
 
 | Code | Employee's code | Employee's other works | Contractor, founder without employment contract, agency | Form needed for the transfer | Trap |
 |---|---|---|---|---|---|
-| pl | Employer, unless agreed otherwise (Copyright Act Art. 74(3)) | Employer acquires on acceptance, within the purpose of the employment contract (Art. 12) | Author keeps the rights | Written form or the transfer is void (Art. 53): handwritten or qualified electronic signature | Fields of use must be named (Art. 41(2)); "all future works" is void (Art. 41(3)); right to permit adaptations needs its own clause (Art. 46) |
-| de | Employer alone exercises all economic rights (§ 69b UrhG) | Rules on rights of use apply subject to the employment relationship (§ 43) | Author keeps the rights | Copyright cannot be transferred (§ 29). Grant exclusive rights of use (§ 31). Written form for unknown types of use (§ 31a) and for future works not specified (§ 40) | A "copyright assignment" template does not fit. Unnamed uses are limited by the contract's purpose (§ 31(5)) |
-| fr | Employer (Code de la propriété intellectuelle Art. L113-9) | Stay with the employee unless assigned | Author keeps the rights | Written assignment listing each right separately with its extent, purpose, place and duration (Art. L131-3) | "All rights pass to the client" does not work. Global assignment of future works is void (Art. L131-1) |
-| nl | Employer is deemed the maker of works made in employment (Auteurswet Art. 7) | Same rule | Author keeps the rights | A deed: a signed document that transfers the rights (Art. 2). No notary | A promise to transfer in a co-operation agreement is not the transfer. Describe the work precisely |
-| ee | Economic rights pass to the employer for the purpose and to the extent of the duties, unless agreed otherwise (Copyright Act § 32(1)) | Same rule | Author keeps the rights | Author's contract in writing; a non-exclusive licence may be in a form reproducible in writing (§ 49(1)) | Scope is tied to "direct duties": describe them in the employment contract |
-| uk | Employer is first owner of works made in the course of employment, subject to agreement to the contrary (CDPA 1988 s. 11(2)) | Same rule | Author keeps the rights; the client may have only an implied licence | Assignment in writing signed by or on behalf of the assignor (s. 90(3)) | "In the course of employment" is narrower than "while employed" |
+| pl | Employer, unless agreed otherwise ([Copyright Act](https://api.sejm.gov.pl/eli/acts/DU/1994/83/text/U/D19940083Lj.pdf) Art. 74(3)) | Employer acquires on acceptance, within the purpose of the employment contract (Art. 12) | Author keeps the rights | Written form or the transfer is void (Art. 53): handwritten or qualified electronic signature | Fields of use must be named (Art. 41(2)); "all future works" is void (Art. 41(3)); right to permit adaptations needs its own clause (Art. 46) |
+| de | Employer alone exercises all economic rights ([§ 69b(1) UrhG](https://www.gesetze-im-internet.de/urhg/__69b.html)) | Rules on rights of use apply subject to the employment relationship (§ 43) | Author keeps the rights | Copyright cannot be transferred (§ 29). Grant exclusive rights of use (§ 31). Written form for unknown types of use (§ 31a) and for future works not specified (§ 40) | A "copyright assignment" template does not fit. Unnamed uses are limited by the contract's purpose (§ 31(5)) |
+| fr | Employer ([Code de la propriété intellectuelle](https://www.legifrance.gouv.fr/codes/id/LEGITEXT000006069414) Art. L113-9) | Stay with the employee unless assigned | Author keeps the rights | Written assignment listing each right separately with its extent, purpose, place and duration (Art. L131-3) | "All rights pass to the client" does not work. Global assignment of future works is void (Art. L131-1) |
+| nl | Employer is deemed the maker of works made in employment ([Auteurswet Art. 7](https://wetten.overheid.nl/jci1.3:c:BWBR0001886&artikel=7)) | Same rule | Author keeps the rights | A written contract and a deed: a signed document that transfers the rights ([Art. 2(3)](https://wetten.overheid.nl/jci1.3:c:BWBR0001886&artikel=2)). No notary | A promise to transfer in a co-operation agreement is not the transfer. Describe the work precisely |
+| ee | The employee keeps the copyright and the employer has an exclusive licence by law to exercise all economic rights, unless agreed otherwise (Copyright Act § 32(5), at [Riigi Teataja](https://www.riigiteataja.ee/en/)). The same for databases | Economic rights pass to the employer for the purpose and to the extent of the direct duties, unless agreed otherwise (§ 32(1)) | Author keeps the rights | Author's contract in writing; a non-exclusive licence may be in a form reproducible in writing (§ 49(1)) | A licence by law is not ownership: an investor who asks for a transfer of code needs a written contract. For other works the scope is tied to "direct duties": describe them |
+| uk | Employer is first owner of works made in the course of employment, subject to agreement to the contrary ([CDPA 1988 s. 11(2)](https://www.legislation.gov.uk/ukpga/1988/48/section/11)) | Same rule | Author keeps the rights; the client may have only an implied licence | Assignment in writing signed by or on behalf of the assignor (s. 90(3)) | "In the course of employment" is narrower than "while employed" |
 | other | Probably the employer for code (EU and EEA: Directive 2009/24) | Varies | Author keeps the rights | Ask (section 9) | |
 
 ## 3. Poland (pl)
 
-Act on Copyright and Related Rights and Civil Code, consolidated texts on isap.sejm.gov.pl.
+[Act on Copyright and Related Rights](https://api.sejm.gov.pl/eli/acts/DU/1994/83/text/U/D19940083Lj.pdf) and [Civil Code](https://api.sejm.gov.pl/eli/acts/DU/1964/93/text/U/D19640093Lj.pdf), current unified texts of the Sejm.
 
 - **Employees.** A program created by an employee in the performance of duties belongs to the employer unless the contract says otherwise (Art. 74(3)). For other works the employer acquires the economic rights when it accepts the work, within the limits of the purpose of the employment contract and the parties' common intention (Art. 12).
 - **Everyone else** (B2B contractors, mandate and specific-work contracts, founders without an employment contract): a transfer agreement is needed.
 - **Form.** Written form on pain of nullity (Art. 53). The electronic equivalent is a qualified electronic signature (Civil Code Art. 78(1)). An email saying "I agree", a click on a platform, a scanned signature or the gov.pl trusted profile are not enough.
 - **Content.** The contract covers only the fields of use expressly named (Art. 41(2)). A transfer of all future works, or of all works of a kind, is void (Art. 41(3)): describe the project and the works. Without a separate clause the author keeps the right to permit adaptations (Art. 46), and may claim separate pay for each field of use unless the fee is stated to cover them all (Art. 45).
-- **Author on the board.** In a contract with a board member an sp. z o.o. is represented by the supervisory board or by a proxy appointed by a shareholders' resolution, not by another board member (commercial companies code Art. 210 § 1).
+- **Author on the board.** In a contract with a board member an sp. z o.o. is represented by the supervisory board or by a proxy appointed by a shareholders' resolution, not by another board member ([commercial companies code](https://api.sejm.gov.pl/eli/acts/DU/2000/1037/text/U/D20001037Lj.pdf) Art. 210 § 1).
 - **Programs differ from other works.** Art. 77 switches off for programs, among others, the rules on fair pay (Art. 43, 44), yearly information on income (Art. 47[1]) and the author's consent to changes (Art. 49(2)). They apply to designs and texts.
 - **Items for the contract:** definition of the works, moment of transfer, fields of use for code, derivative rights, remuneration, pre-existing code, open source, AI tools, repository, onward transfer, subcontractors.
 
 ## 4. Germany (de)
 
-Urheberrechtsgesetz (UrhG), official English translation on gesetze-im-internet.de.
+Urheberrechtsgesetz (UrhG), [German text](https://www.gesetze-im-internet.de/urhg/) and [English translation](https://www.gesetze-im-internet.de/englisch_urhg/englisch_urhg.html), which may be older.
 
 - **No transfer of copyright.** § 29: copyright is not transferable except by inheritance. What is granted are rights of use (§ 31): exclusive or non-exclusive, and limitable by place, time and content.
-- **Employees, code.** § 69b(1): where an employee creates a program in the execution of duties or following the employer's instructions, the employer alone is entitled to exercise all economic rights, unless otherwise agreed. § 69b(2) applies the same to service relationships under public law.
+- **Employees, code.** § 69b(1): where an employee creates a program in the execution of duties or following the employer's instructions, the employer alone is entitled to exercise all economic rights, unless otherwise agreed. § 69b(2) applies the same to service relationships under public law (Dienstverhältnisse, such as civil servants). A freelancer is not covered.
 - **Employees, other works.** § 43: the general rules apply unless the terms or nature of the employment provide otherwise. Put an express grant in the employment contract.
 - **Freelancers and agencies.** Grant exclusive rights of use (ausschließliche Nutzungsrechte), unlimited in time, place and content, including the rights to modify (§ 69c no. 2 for programs), to sub-license and to transfer.
 - **Purpose rule.** § 31(5): where the types of use are not named one by one, the scope is determined by the purpose of the contract. Name the uses: reproduce, modify, distribute, make available online, run as a service.
@@ -63,7 +63,7 @@ Urheberrechtsgesetz (UrhG), official English translation on gesetze-im-internet.
 
 ## 5. France (fr)
 
-Code de la propriété intellectuelle (CPI). We could not open Legifrance, so the articles below are given for the lawyer to verify.
+[Code de la propriété intellectuelle](https://www.legifrance.gouv.fr/codes/id/LEGITEXT000006069414) (CPI) at Légifrance. Read each article there in the version in force before you rely on it: the site blocks some automated readers, so the founder may have to open it.
 
 - **Employees, code.** Economic rights in software created by employees in the exercise of their functions or on the employer's instructions pass to the employer (Art. L113-9).
 - **Not covered.** Freelancers, founders without an employment contract (many founders are corporate officers, not employees), interns in some situations. And works other than software.
@@ -73,19 +73,20 @@ Code de la propriété intellectuelle (CPI). We could not open Legifrance, so th
 
 ## 6. The Netherlands (nl)
 
-Auteurswet. We could not open the text on wetten.overheid.nl, so the articles below are given for the lawyer to verify.
+[Auteurswet](https://wetten.overheid.nl/jci1.3:c:BWBR0001886&artikel=2), Wettenbank.
 
 - **Employees.** Where the work consists in making certain works, the employer is deemed the maker unless agreed otherwise (Art. 7). Applies to code and to other works.
-- **Everyone else.** Transfer requires a deed (akte): a signed document intended to transfer the rights (Art. 2). No notary. A contract that only promises a future transfer is not enough.
-- **Exclusive licence.** Since the author's contract act of 2015 an exclusive licence needs a deed as well (Stb. 2015, 257, change to Art. 2 Auteurswet). An exclusive licence by email is not enough.
+- **Everyone else.** Transfer requires a deed (akte): a signed document intended to transfer the rights (Art. 2(3), which refers to Art. 3:95 of the Civil Code). A transfer by the maker covers only the powers the contract names or that follow necessarily from its nature and purpose, so name the uses. No notary. A contract that only promises a future transfer is not enough.
+- **Exclusive licence.** An exclusive licence must be in writing too, and is best signed as a deed (Art. 2(3)). An exclusive licence by email is not enough.
 - **Precision.** Describe the program so that it can be identified: repository, version, date. Too general a deed can be challenged.
 - **Founders.** A director working under a management agreement through a personal holding company is usually not an employee: assignment needed, from the person and through the holding company.
 
 ## 7. Estonia (ee)
 
-Copyright Act, English text on Riigi Teataja.
+Copyright Act (Autoriõiguse seadus), at [Riigi Teataja](https://www.riigiteataja.ee/en/): search "Copyright Act" and take the version valid on the day.
 
-- **Employees.** § 32(1): the author of a work created under an employment contract in the execution of direct duties holds the copyright, but the economic rights to use the work for the purpose and to the extent prescribed by the duties pass to the employer unless the contract says otherwise. § 32(3): the author may use the work for other purposes unless the contract forbids it. So the scope of the duties in the employment contract decides what the company gets.
+- **Employees, programs and databases.** § 32(5): the author who creates a program or a database in the execution of duties or on the employer's instructions keeps the copyright, and the employer has the exclusive licence to exercise all economic rights unless the contract says otherwise. The company can use, change and sell the product. It does not own the copyright. If a buyer or an investor wants ownership, add a written transfer (§ 49(1)).
+- **Employees, other works.** § 32(1): the author of a work created under an employment contract in the execution of direct duties holds the copyright, but the economic rights to use the work for the purpose and to the extent prescribed by the duties pass to the employer unless the contract says otherwise. § 32(3): the author may use the work for other purposes unless the contract forbids it. So the scope of the duties in the employment contract decides what the company gets.
 - **Everyone else.** An author's contract transferring economic rights or granting a licence (§ 48). § 46(3): it may be limited by right, purpose, term, territory and manner of use, so say that it is not.
 - **Form.** § 49(1): in writing. A non-exclusive licence may be in a form that can be reproduced in writing.
 - **Electronic signatures.** Estonia uses qualified digital signatures widely. Confirm with a lawyer which signature the other party must use, especially when the author is abroad.
@@ -93,13 +94,13 @@ Copyright Act, English text on Riigi Teataja.
 
 ## 8. United Kingdom (uk)
 
-Copyright, Designs and Patents Act 1988.
+[Copyright, Designs and Patents Act 1988](https://www.legislation.gov.uk/ukpga/1988/48).
 
 - **Employees.** s. 11(2): the employer is the first owner of a literary, dramatic, musical or artistic work made by an employee in the course of employment, subject to any agreement to the contrary. Software is a literary work.
 - **Everyone else.** s. 11(1): the author is first owner. A freelancer usually keeps the copyright even when paid; the client may be left with an implied licence of uncertain scope (GOV.UK guidance).
 - **Form.** s. 90(3): an assignment is not effective unless in writing signed by or on behalf of the assignor.
 - **Directors and founders** are not automatically employees. Assign.
-- The UK is outside the EU. Directive 2009/24 is retained in substance but check UK law separately.
+- The UK is outside the EU. Check UK law separately.
 
 ## 9. Any other country, and cross-border contracts
 
@@ -139,7 +140,7 @@ If the product is open source and outsiders send changes, they keep copyright in
 
 ## 14. What Y Combinator says, and what changes in Europe
 
-Y Combinator's legal guidance for founders, as widely summarised, puts IP assignment among the first things to get right: every founder, employee and contractor assigns to the company, including work done before incorporation, because otherwise there is nothing for an investor to fund. We could not open YC's own page on this while writing, so no YC text is quoted or listed as a source.
+Y Combinator's legal guidance for founders, as widely summarised, puts IP assignment among the first things to get right: every founder, employee and contractor assigns to the company, including work done before incorporation, because otherwise there is nothing for an investor to fund. This is a common summary, not a quotation from YC.
 
 What changes in Europe:
 

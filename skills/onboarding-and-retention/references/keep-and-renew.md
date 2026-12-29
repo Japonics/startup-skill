@@ -67,7 +67,7 @@ How to part:
 
 1. **Read the contract:** term, notice, reasons for ending it. A fixed-term contract normally runs to its end unless both agree or there is a serious reason.
 2. **Consumers:** a term that lets you end an open-ended contract without reasonable notice, except for serious grounds, can be unfair (Directive 93/13/EEC, Annex point 1(g)). Give notice, return what is prepaid for the time after, and on request hand over the content they created (Directive (EU) 2019/770, Art. 16(3) and (4), applies when the customer ends the contract for a fault; do the same when you end it).
-3. **Platforms with business sellers:** reasons on a durable medium at least 30 days before you end the whole service (Regulation (EU) 2019/1150, Art. 4(2), with exceptions in 4(4)). Check on EUR-Lex that the regulation is still in force.
+3. **Platforms with business sellers:** reasons on a durable medium at least 30 days before you end the whole service ([Regulation (EU) 2019/1150](https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX:32019R1150), Art. 4(2), with exceptions in 4(4)). Look on that page whether it is marked "in force": if not, ask the lawyer what replaced it.
 4. **You host content and act because of that content:** a clear statement of reasons is owed (Digital Services Act, Regulation (EU) 2022/2065, Art. 17). See `customer-support`.
 5. **Not because of who they are.** Refusing or ending a service because of sex, ethnic origin, disability, religion or a similar ground is discrimination under national law. Write down the real reason at the time.
 6. Tell them in one message: that it ends, when, why in one sentence, how to take their data, what they get back, who else might suit them. Then do exactly that.

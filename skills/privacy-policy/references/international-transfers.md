@@ -1,6 +1,6 @@
 # International transfers: what to check and what to write
 
-Checked on 2026-12-24. The list of adequate countries and the status of single vendors change: check both on the day. Not reviewed by a lawyer.
+The list of adequate countries and the status of single vendors change: check both on the day and note page and day. Not reviewed by a lawyer.
 
 A transfer happens when personal data goes to, or can be accessed from, a country outside the European Economic Area (EU plus Norway, Iceland, Liechtenstein). A European subsidiary of a US vendor with servers in Frankfurt still leads to a transfer if staff or systems in the US can reach the data. That is why careful policies name the European contracting entity and then say that the US parent may access data, and on what basis.
 
@@ -10,31 +10,33 @@ GDPR Art. 13(1)(f) requires the policy to say that a transfer is intended, wheth
 
 ### 1. Adequacy decision (Art. 45)
 
-The European Commission has decided that the country protects data adequately. No further safeguard is needed. The list changes. When this file was written (2026-12-24) the Commission's page named:
+The European Commission has decided that the country protects data adequately. No further safeguard is needed. The list changes, so it is not repeated here:
 
-Andorra, Argentina, Brazil, Canada (commercial organisations), Faroe Islands, Guernsey, Israel, Isle of Man, Japan, Jersey, New Zealand, Republic of Korea, Switzerland, United Kingdom, Uruguay, the United States (only commercial organisations taking part in the EU-US Data Privacy Framework), and the European Patent Organisation.
+1. Open the [Commission's page](https://commission.europa.eu/law/law-topic/data-protection/international-dimension-data-protection/adequacy-decisions_en) and look for the country. Not on it: route 2.
+2. Read the scope: some decisions cover part of a country only, for Canada commercial organisations, for the United States companies in the Data Privacy Framework.
+3. Note page and day in the vendor list.
 
 Notes:
 
-- **United Kingdom:** a third country with its own adequacy decisions. They have been renewed before: confirm that they are in force and do not print an end date.
+- **United Kingdom:** a third country with its own adequacy decisions. They carry an end date: read it in the decision, confirm that they are in force, and do not print it in the policy.
 - **United States:** not the whole country. See the next section.
-- The list changes. Open the page before publishing: https://commission.europa.eu/law/law-topic/data-protection/international-dimension-data-protection/adequacy-decisions_en
+- Open the page again before publishing.
 
 ### EU-US Data Privacy Framework (DPF)
 
-Commission Implementing Decision (EU) 2023/1795 of 10 July 2023 covers transfers to US companies that have certified under the framework, and only those. For each US vendor:
+[Commission Implementing Decision (EU) 2023/1795](https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX:32023D1795) covers transfers to US companies that have certified under the framework, and only those. For each US vendor:
 
-1. Search the official participant list at https://www.dataprivacyframework.gov/list (the page needs a browser; it could not be read by a script on the check date).
+1. Search the official participant list at https://www.dataprivacyframework.gov/list (the page needs a browser: ask the founder to look the vendor up if you cannot open it).
 2. Check that the status is active, that the certifying entity is the one the founder contracts with or that receives the data, and that the certification covers the kind of data involved. Certifications distinguish human-resources data from other data.
 3. Record the date of the check in the vendor list.
 
 If the vendor is not on the list or the status is not active, the DPF does not apply and route 2 is needed.
 
-Legal status to be honest about: the General Court dismissed a challenge to the DPF decision on 3 September 2025 (case T-553/23, Latombe v Commission). An appeal was lodged on 31 October 2025 (case C-703/25 P, Official Journal notice C/2025/6610) and no judgment was found on the check date. The decision is valid unless and until the Court of Justice annuls it. This is why careful policies name the DPF and standard contractual clauses together for US vendors: if one falls, the other is already in the contract. Check that the vendor's data processing agreement really includes the clauses before writing that.
+Legal status to be honest about: the decision has been challenged (case T-553/23, Latombe v Commission; appeal C-703/25 P). It is valid unless and until the Court of Justice annuls it. Look the appeal up on curia.europa.eu before you rely on the DPF. Pending or dismissed: the DPF stands. Decision annulled: route 2 for every US vendor, and the policy changes the same week. This is why careful policies name the DPF and standard contractual clauses together for US vendors: if one falls, the other is already in the contract. Check that the vendor's data processing agreement really includes the clauses before writing that.
 
 ### 2. Appropriate safeguards (Art. 46)
 
-The usual one is the Commission's **standard contractual clauses**: Implementing Decision (EU) 2021/914 of 4 June 2021, four modules:
+The usual one is the Commission's **standard contractual clauses**: [Implementing Decision (EU) 2021/914](https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX:32021D0914), four modules:
 
 | Module | Exporter to importer | Typical case for a startup |
 |---|---|---|
@@ -43,9 +45,9 @@ The usual one is the Commission's **standard contractual clauses**: Implementing
 | Three | processor to processor | the startup is a processor for its customers and uses a US sub-processor |
 | Four | processor to controller | an EU processor sending data back to a non-EU customer |
 
-The clauses are normally built into the vendor's data processing agreement. The founder's job is to find the agreement, confirm that the clauses and the right module are in it, and save the file with the date. Older clauses from before 2021 stopped being usable on 27 December 2022: a vendor agreement that still relies on clauses adopted before June 2021 is out of date.
+The clauses are normally built into the vendor's data processing agreement. The founder's job is to find the agreement, confirm that the clauses and the right module are in it, and save the file with the date. A vendor agreement that relies on the older clauses (Decisions 2001/497/EC or 2010/87/EU) is out of date: ask for the new one.
 
-With clauses the exporter must also assess whether the law of the destination country undermines them and add supplementary measures if needed (EDPB Recommendations 01/2020, version 2.0 of 18 June 2021). For a small company using mainstream vendors this assessment usually rests on the vendor's own published analysis. Say in the lawyer's list that it was not done independently.
+With clauses the exporter must also assess whether the law of the destination country undermines them and add supplementary measures if needed (EDPB Recommendations 01/2020, version 2.0). For a small company using mainstream vendors this assessment usually rests on the vendor's own published analysis. Say in the lawyer's list that it was not done independently.
 
 Other safeguards exist (binding corporate rules, approved codes, certification) and are rare for startups.
 
@@ -55,7 +57,7 @@ Explicit consent after being told about the risks, necessity for a contract with
 
 ## United Kingdom as the exporter
 
-Transfers from the UK follow the UK GDPR and the UK's own list of adequate countries and its own transfer documents. They were not checked for this reference. If the founder's company is in the UK, or the product has a UK entity, the lawyer writes this part.
+Transfers from the UK follow the UK GDPR and the UK's own list of adequate countries and its own transfer documents. Start at ico.org.uk, "international transfers", in a browser. If the founder's company is in the UK, or the product has a UK entity, the lawyer writes this part.
 
 ## The vendor table
 
@@ -93,7 +95,7 @@ What makes it good: the default is stated first, each vendor is named with its j
 | Mistake | Fix |
 |---|---|
 | "Your data may be transferred to third countries" with nothing else | name the countries, the vendors and the mechanism |
-| "Privacy Shield" or "Safe Harbour" | both are dead: Privacy Shield since 16 July 2020. Replace after checking the DPF list and the vendor's DPA |
+| "Privacy Shield" or "Safe Harbour" | both were annulled by the Court of Justice (C-362/14, C-311/18). Replace after checking the DPF list and the vendor's DPA |
 | "All data stays in the EU" while analytics, email or AI vendors are American | list them, or change the vendors |
 | DPF claimed for a vendor that is not certified, or whose certification lapsed | check the list, record the date, fall back to SCCs |
 | EU subsidiary named, US access ignored | add the access and its basis |
@@ -106,5 +108,5 @@ What makes it good: the default is stated first, each vendor is named with its j
 - Appeal against the DPF judgment, OJ C/2025/6610: https://eur-lex.europa.eu/eli/C/2025/6610/oj/eng
 - Standard contractual clauses, Decision (EU) 2021/914: https://eur-lex.europa.eu/eli/dec_impl/2021/914/oj
 - EDPB Recommendations 01/2020 on supplementary measures: https://www.edpb.europa.eu/our-work-tools/our-documents/recommendations/recommendations-012020-measures-supplement-transfer_en
-- GDPR Arts 44 to 49: https://gdpr-info.eu/art-44-gdpr/
+- GDPR Arts 44 to 49: https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX:32016R0679#art_44
 - WP260 rev.01: https://www.edpb.europa.eu/system/files/documents/2023-09/wp260rev01_en.pdf

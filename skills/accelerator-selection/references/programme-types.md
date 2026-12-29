@@ -27,7 +27,7 @@ Types and the made-up example follow the Startup Cookbook article "Accelerator, 
 
 A grant pays part of a project's costs against a work plan and reports and takes no equity. It is a different instrument with its own skill: `grants-and-programmes`.
 
-**On studios.** Terms are rarely published and vary widely. We did not find a primary source that fixes a typical share, so none is given here. The questions that matter: what percentage the studio holds on day one, what it charges the company for shared services, who owns the idea and code if the founder leaves, and whether later investors have accepted the structure in earlier studio companies. Ask for two such companies and call their founders.
+**On studios.** Terms are rarely published and vary widely. No primary source fixes a typical share, so none is given here. The questions that matter: what percentage the studio holds on day one, what it charges the company for shared services, who owns the idea and code if the founder leaves, and whether later investors have accepted the structure in earlier studio companies. Ask for two such companies and call their founders.
 
 ## 2. Start from the gap
 

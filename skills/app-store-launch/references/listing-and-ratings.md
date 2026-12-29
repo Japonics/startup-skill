@@ -1,6 +1,6 @@
 # The store page, search and ratings
 
-Load this for step 8. Pages read on 2026-12-25. Lengths are in `scripts/listing_limits.json` with source and date. Do not recite them from memory.
+Load this for step 8. Open the linked page before you use a point, and note page and day in the report. Lengths are in `scripts/listing_limits.json` with source and date. Do not recite them from memory.
 
 ## 1. What each field does
 

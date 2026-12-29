@@ -12,7 +12,14 @@ metadata:
 # Incident and breach response
 
 <!-- review:start -->
-> **Review required.** The result is a working draft, not legal, tax or accounting advice. Before the founder publishes, signs, files or pays anything based on it, a lawyer qualified in the right country must check it. Say this in your reply every time, and keep the draft status line at the top of each document until the founder names who reviewed it and when.
+> **Review required.** This skill makes a base to work from, not a document ready to use, and it does not replace a lawyer. Never call a result final, safe, compliant or ready to sign. Keep the draft status line at the top of each document until the founder names who reviewed it and when.
+>
+> **End every reply that has a legal, tax or accounting side with this note**, in the founder's language, also when you only answer a question and write no file. Fill in the brackets:
+>
+> - English: "This is a starting point, not legal or tax advice and not a document ready to use. Confirm it with a lawyer in [country] before you publish, sign, file or pay. Ask first about: [the points that matter most here]."
+> - Polish: "To baza do dalszej pracy, a nie porada prawna ani podatkowa i nie dokument gotowy do użycia. Potwierdź to z prawnikiem ([kraj]), zanim coś opublikujesz, podpiszesz, złożysz lub zapłacisz. Zapytaj najpierw o: [najważniejsze punkty]."
+>
+> **Check the law on the day.** This skill gives rules, article numbers and places, not the state of the law today. Before you rely on a rule, open its text through `references/official-sources.md`, see whether it applies and since when, and write the page and the day into the result.
 <!-- review:end -->
 
 In an incident the founder gets the next action, not a lecture: stop it, keep the evidence, start the clock, find out whose data it is, tell the right people in time. Before an incident the same skill gives a team of two a plan that fits on two pages and has been tried once.
@@ -26,8 +33,8 @@ This skill does not decide whether a breach is reported, does not send anything,
 3. **Known, assumed, unknown.** Mark every important statement as one of the three. An assumption is never written as a fact.
 4. **Say the uncomfortable thing.** If the evidence says stop, wait or start over, say so first and plainly, then show the evidence.
 5. **Nothing invented.** No made-up numbers, quotes, customers, statistics, legal provisions or links. If you cannot support it, say what to check and where.
-6. **No stale figures.** Programme amounts, deadlines, prices, tax rates and fees change, so this skill leaves them out or marks them as historical. Before you state a current figure, open the official page and say where and when you read it. If you cannot open it, give the link and no number.
-7. **A specialist must check it.** This is general information, not legal, tax, financial or medical advice. When the result has legal, tax or accounting effect, tell the founder plainly that a lawyer, tax adviser or accountant in the right country must review it before they publish, sign, file or pay, and say what to bring.
+6. **Nothing stale.** Laws, rates, fees, deadlines, prices, programme terms and platform rules change, so this skill gives the rule and the place to read it, not today's state. Before you say that a rule applies now, or name a current figure, open the official page and say where and when you read it. If you cannot open it, give the link and say the point is unchecked.
+7. **A base, not a finished document.** Everything here is general information and working material, not legal, tax, financial or medical advice, and never ready to use as it is. Whenever an answer has a legal, tax or accounting side, a short answer in chat included, end it with a note in the founder's language: this is a starting point, a lawyer, tax adviser or accountant in the right country must confirm it before they publish, sign, file or pay, and these are the points to ask about.
 8. **Protect people's data.** Do not put customers' or employees' personal data, secrets or credentials into prompts, searches or files you publish.
 9. **Do the work.** Ask at most five questions, then produce the result. Prefer a finished draft with marked gaps over a list of things the founder could do.
 
@@ -78,7 +85,7 @@ If the founder is unsure when they became aware, load `references/gdpr-breach.md
 **4. Facts.** Fill the fact sheet in the log: which data, whose, how many, from when to when, who had access, encrypted or not, backup, over or not. Each with known, assumed or open, and where the answer would come from. Do not wait for complete facts: go to step 5 with what is there.
 
 **5. Role first.**
-- Data you hold **for customers**: tell those customers without undue delay, before any risk assessment. Fill `assets/processor-notice.html`, one for each customer.
+- Data you hold **for customers**: tell those customers without undue delay, before any risk assessment. Fill `assets/processor-notice.html` (Polish: `assets/processor-notice.pl.html`), one for each customer.
 - Data you control **yourself**: step 6.
 - Most B2B products have both. Handle them separately.
 
@@ -94,7 +101,7 @@ The named person decides. Write the decision, the reasons and the time into the 
 
 **The lawyer and the clock.** A lawyer checks every notice before it goes out. The clock does not stop for that. If nobody can be reached before the deadline, say so plainly: the law allows a first notice with only the known facts and the rest later (GDPR Art. 33(4)), and that is usually the safer course than silence. The founder decides, and the lawyer sees it as soon as possible. The draft line stays until a person is named.
 
-**7. Other clocks.** Load `references/other-regimes.md` and go through its two-minute test: NIS2, Cyber Resilience Act, regulated customers, telecom, UK. Add insurer, police and CSIRT from `references/where-to-report.md`. Fill the table "one incident, one table".
+**7. Other clocks and today's law.** Open Art. 33 GDPR and the reporting article of every other regime that applies (`references/official-sources.md`), and note page and day in the log. In a live case do it after the first containment, never before. Load `references/other-regimes.md` and go through its two-minute test: NIS2, Cyber Resilience Act, regulated customers, telecom, UK. Add insurer, police and CSIRT from `references/where-to-report.md`. Fill the table "one incident, one table".
 
 **8. Tell people.** Load `references/communication.md`. All texts come from the fact sheet. Order: team, business customers, authority, affected people (first if they can prevent harm now), then status page, support, press from `assets/status-texts.md`. Check that numbers and dates match in all of them.
 
@@ -108,7 +115,7 @@ It happens: "nobody noticed", "it will cost us the contract", "let us backdate i
 
 ### Mode B: preparing
 
-**1. Plan.** Load `references/prepare-for-two.md`. Fill `assets/incident-plan.html` and `assets/first-hour-card.html`. Gaps stay visible, with a name and a date. Run the two-minute test of `references/other-regimes.md` for the table of rules.
+**1. Plan.** Load `references/prepare-for-two.md`. Fill `assets/incident-plan.html` and `assets/first-hour-card.html`; for a Polish team `assets/incident-plan.pl.html` and `assets/first-hour-card.pl.html`, which take the same data file. Gaps stay visible, with a name and a date. Run the two-minute test of `references/other-regimes.md` for the table of rules.
 
 **2. Contacts and access.** Go through the list in `references/prepare-for-two.md`. For each: number tried, sign-in tested, date. Open the authority form of the founder's country once.
 
@@ -128,10 +135,12 @@ Run from this skill's directory. Both scripts work offline. Never type names of 
 # Deadlines. The time zone is required, because a wrong hour is a wrong deadline
 python3 scripts/breach_clock.py --aware 2027-03-05T16:20 --tz Europe/Tallinn --role both \
     --contract "Example Hospital=24h" --contract "Example Shop=2bd" --regime gdpr,cra-incident
+# A bank is your customer: when it must report, so when it needs your facts
+python3 scripts/breach_clock.py --aware 2027-03-05T16:20 --tz Europe/Tallinn --role processor --regime gdpr,dora --classified 2027-03-05T18:00
 
 # Record only, notify, or also tell the people: a recommendation with its reasons
 python3 scripts/risk_triage.py questions
-python3 scripts/risk_triage.py run personal_data=yes role=controller kind=confidentiality data=contact,passwords-hashed \
+python3 scripts/risk_triage.py run personal_data=yes role=controller kind=confidentiality data=contact,passwords-strong-hash \
     people=1240 vulnerable=no recipient=attacker accessed=yes protected=no backup=not-affected harm=identity ongoing=no
 
 # The cookbook's tools: security checklist, and what your backups really cover
@@ -146,7 +155,7 @@ python3 scripts/document.py render assets/authority-notification.html startup/se
 
 Markdown is enough to read, correct and discuss. When the founder asks for a file to sign or send, use `--pdf` in place of `--md`; `--docx` makes a Word file if the other side wants one.
 
-`breach_clock.py` counts contract days as working days when written `2bd` (add `--holidays`), and hours straight through weekends. `risk_triage.py` treats every missing answer as bad news and prints what to find out. Its thresholds are its own and marked as such. The numbers above are examples.
+`breach_clock.py` counts contract days as working days when written `2bd` (add `--holidays`), and hours straight through weekends. `risk_triage.py` treats every missing answer as bad news and prints what to find out. Its thresholds are its own and marked as such. It asks which kind of password hash: a strong one alone can end in "record only", a weak one counts like a readable password. The numbers above are examples.
 
 Without Python: 72 hours is the same clock time three days later (check a change to or from summer time), and the table of examples in `references/gdpr-breach.md` replaces the triage.
 
@@ -180,7 +189,7 @@ Each reply in mode A ends with: done, next, next deadline.
 - Do notice, letter, customer message and status page state the same numbers and dates?
 - Do people learn which data, what it means and what to do, without soothing phrases?
 - Does no text claim something the logs cannot show?
-- Was the status of the Digital Omnibus and of national NIS2 law checked today, not taken from this page?
+- Were Art. 33 GDPR and the national NIS2 act opened today, with page and day in the log, or marked as unchecked?
 - Are there no names, keys or customer names in files where they do not belong?
 - Does each notice still carry the draft line until a lawyer is named?
 
@@ -213,6 +222,6 @@ Founders who have been through one will tell you what the law does not: a [Found
 
 ## Sources
 
-Built on the Startup Cookbook articles [Security](https://japonics.io/startups/cookbook/security) and [Backups](https://japonics.io/startups/cookbook/backups).
+Built on the Startup Cookbook articles [Security](https://japonics.io/startups/cookbook/security-in-one-afternoon) and [Backups](https://japonics.io/startups/cookbook/backups).
 
-The law was read at the source on 25 December 2026: GDPR, EDPB Guidelines 9/2022 and 01/2021, NIS2 with its implementing regulation and national acts, the Cyber Resilience Act, DORA, Regulations 1182/71, 611/2013 and 2019/796, and pages of the authorities. Every page is in `references/sources.md`. The page of the Polish authority, the pages of the UK authority and some official journals refused access from here: the text says where that matters. Examples are invented.
+The rules come from: GDPR, EDPB Guidelines 9/2022 and 01/2021, NIS2 with its implementing regulation and national acts, the Cyber Resilience Act, DORA, Regulations 1182/71, 611/2013 and 2019/796, and pages of the authorities. Every page is in `references/sources.md`. Examples are invented.

@@ -2,7 +2,7 @@ Status: draft. Not reviewed by a lawyer. Do not publish, sign or file before rev
 
 # Withdrawal form
 
-> Notes for the founder, delete before use. The law gives a model form in Annex I part B of Directive 2011/83/EU, and each country has it in its own act and language. Official text in all EU languages: https://eur-lex.europa.eu/eli/dir/2011/83/2026-09-27 (Annex I, part B). Give customers the official national text. The layout below is ours and explains which field does what. You must offer the form, the customer need not use it. Do not add fields: a reason, a phone number or an account password does not belong here.
+> Notes for the founder, delete before use. The law gives a model form in Annex I part B of Directive 2011/83/EU, and each country has it in its own act and language. Official text in all EU languages: https://eur-lex.europa.eu/eli/dir/2011/83/oj (Annex I, part B). Give customers the official national text. The layout below is ours and explains which field does what. You must offer the form, the customer need not use it. Do not add fields: a reason, a phone number or an account password does not belong here.
 
 | Field | Who fills it | Why it is there |
 |---|---|---|

@@ -1,6 +1,6 @@
 # Links and measurement
 
-Load this in workflow steps 6 and 8. Written in December 2026.
+Load this in workflow steps 6 and 8.
 
 ## Honest links
 

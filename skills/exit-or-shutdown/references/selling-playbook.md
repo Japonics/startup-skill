@@ -50,10 +50,10 @@ How to get a real range: ask two advisers or brokers who close deals of this siz
 Then translate price into what the founder keeps:
 
 ```bash
-python3 scripts/cookbook_tool.py run selling-a-company country=7 own=25 price=2000000 share=60 later=25 hit=50 basis=10000 fees=40000
+python3 scripts/cookbook_tool.py run selling-a-company rate=25 price=2000000 share=60 later=25 hit=50 basis=10000 fees=40000
 ```
 
-Cookbook example (made up): price €2 million, 60% share, a quarter of the price as earn-out of which half is really paid. At closing €900,000, later €150,000, total €1.05 million against €1.2 million on paper; after tax at an assumed 25% and €40,000 of costs about €750,000. The tool is a simplification for an individual seller and has not been reviewed by a tax adviser.
+Cookbook example (made up): price €2 million, 60% share, a quarter of the price as earn-out of which half is really paid. At closing €900,000, later €150,000, total €1.05 million against €1.2 million on paper; after tax at an invented rate of 25% and €40,000 of costs about €750,000. The tool is a simplification for an individual seller and has not been reviewed by a tax adviser.
 
 If investors hold a liquidation preference, they are paid first: model the split with `cap-table-and-terms` before quoting anyone a number.
 

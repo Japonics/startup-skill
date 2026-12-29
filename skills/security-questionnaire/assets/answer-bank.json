@@ -1,5 +1,5 @@
 {
- "_note": "Internal. Every entry starts as unknown: nothing here is true about your company until you fill in status, answer, evidence, owner and reviewed_on. wording_if_yes and wording_if_no are patterns to copy into answer and make true. Never send a [gap]. status: yes, partial, no, planned, not_applicable, unknown. share: public, nda, internal. The status answers the questions listed in the entry. favourable is \"no\" where \"no\" is the good answer; the good answer always needs evidence.",
+ "_note": "Internal. Every entry starts as unknown: nothing here is true about your company until you fill in status, answer, evidence, owner and reviewed_on. wording_if_yes and wording_if_no are patterns to copy into answer and make true. Never send a [gap]. status: yes, partial, no, planned, not_applicable, unknown. share: public, nda, internal. The status answers the questions listed in the entry. favourable is \"no\" where \"no\" is the good answer: there wording_if_no is the good text and wording_if_yes the admission. The good answer always needs evidence.",
  "entries": [
   {
    "id": "gov-policy",
@@ -566,8 +566,8 @@
    "reviewed_on": "",
    "due": "",
    "share": "nda",
-   "wording_if_yes": "No. Test systems use invented data.",
-   "wording_if_no": "Yes, in one case: [explain, with protection]. It ends by [date].",
+   "wording_if_yes": "Yes, in one case: [explain, with protection]. It ends by [date].",
+   "wording_if_no": "No. Test systems use invented data.",
    "evidence_ideas": [
     "seed script",
     "description of the test environment"
@@ -1102,8 +1102,8 @@
    "reviewed_on": "",
    "due": "",
    "share": "nda",
-   "wording_if_yes": "We do not train models on customer data. Our providers' contracts exclude it: [provider: clause and date checked].",
-   "wording_if_no": "Provider [name] may use inputs unless switched off. We switched it off on [date]. / This is not settled yet for [provider]; no customer data goes there until it is.",
+   "wording_if_yes": "Yes, by one provider: [name] uses inputs for training. We switch this off by [date]; until then no customer data goes there. / For [provider] it is not settled yet; no customer data goes there until it is.",
+   "wording_if_no": "No. We do not train models on customer data. Our providers' contracts or settings exclude it: [provider: clause or setting, and date checked].",
    "evidence_ideas": [
     "contract clause",
     "screenshot of the setting, with date"

@@ -89,7 +89,7 @@ US advice on departures assumes US vesting, where unearned stock returns to the 
 
 ## 6. Separation terms: what to agree
 
-Template: `assets/separation-heads.html`, filled and exported with `scripts/document.py`. It is a list, and nobody signs it. When the points are agreed, `assets/founder-exit-agreement.html` (Polish law: `.pl.html`) turns them into a draft contract for the lawyer. Points:
+Template: `assets/separation-heads.html` (company in Poland: `separation-heads.pl.html`), filled and exported with `scripts/document.py`. It is a list, and nobody signs it. When the points are agreed, `assets/founder-exit-agreement.html` (Polish law: `.pl.html`) turns them into a draft contract for the lawyer. Points:
 
 | Point | Question |
 |---|---|

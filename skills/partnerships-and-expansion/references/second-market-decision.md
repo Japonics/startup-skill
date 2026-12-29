@@ -1,12 +1,12 @@
 # The second market: whether, where, and how to test
 
-Written in December 2026. Load this for Track B, steps 1, 2 and 4. The cookbook article behind it has not yet been reviewed by a lawyer.
+Load this for Track B, steps 1, 2 and 4. The cookbook article behind it has not yet been reviewed by a lawyer.
 
 ## 1. Europe is not one market
 
 The single market removes customs and harmonises much law. It does not give a startup one customer. Each country has its own language, its own established local competitor that nobody abroad has heard of, its own way of paying, its own VAT rate, its own consumer authority and its own habits of buying. A German founder entering Austria changes little; the same founder entering France changes almost everything a customer sees. So "expanding to Europe" is not a plan. One named country is.
 
-This is where US advice needs translating. A US startup grows from one state to fifty without changing language, currency, payment method or contract law. The Y Combinator blog post "Going Global with Your Startup" (Kwindla Hultman Kramer, 19 January 2018) describes a US company finding half its users abroad, and its lessons are about what turns expensive: local lawyers and accountants once there are full-time staff, local revenue or a lease; a trusted insider to run any new office; more travel than expected. For a European company those costs arrive at the first border.
+This is where US advice needs translating. A US startup grows from one state to fifty without changing language, currency, payment method or contract law. The Y Combinator blog post "Going Global with Your Startup" (Kwindla Hultman Kramer) describes a US company finding half its users abroad, and its lessons are about what turns expensive: local lawyers and accountants once there are full-time staff, local revenue or a lease; a trusted insider to run any new office; more travel than expected. For a European company those costs arrive at the first border.
 
 Max Junestrand of Legora (Startup School 2026) gives the opposite pressure, as one founder's experience: Sweden was too small to hold the company he wanted to build, so he had to leave early, and he kept all onboarding in Stockholm to keep one culture. A small home market is a real reason to go abroad sooner. It is not a reason to skip the test.
 

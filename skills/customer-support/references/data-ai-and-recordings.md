@@ -1,6 +1,6 @@
 # Customer data, AI in support, recordings
 
-Load this at step 5 and before any bot, AI helper or recording is switched on. Read on 25 December 2026, not reviewed by a lawyer.
+Load this at step 5 and before any bot, AI helper or recording is switched on. Open the linked act or decision before you rely on a row, and note page and day in `legal-check.md`. Not reviewed by a lawyer.
 
 ## 1. Data in the inbox
 
@@ -25,17 +25,17 @@ Hand it over the same day to whoever runs the procedure in `data-processing-agre
 
 ## 2. A bot that answers customers
 
-**Say that it is one.** AI systems that talk to people must be built so that people know they are dealing with AI, unless it is obvious (Regulation (EU) 2024/1689, Art. 50(1)). The information comes at the latest at the first interaction, clear and accessible (Art. 50(5)). The duty is addressed to the provider of the system. If you build the bot or put it out under your name, that may be you. Status when this was written: Art. 50 had been applying since 2 August 2026, and the amendments of 2026 left paragraph 1 in place. Check the current text and `ai-act-check`. In the UK, the Competition and Markets Authority says that businesses should tell customers if the fact could affect their decisions.
+**Say that it is one.** AI systems that talk to people must be built so that people know they are dealing with AI, unless it is obvious ([Regulation (EU) 2024/1689](https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX:32024R1689), Art. 50(1)). The information comes at the latest at the first interaction, clear and accessible (Art. 50(5)). The duty is addressed to the provider of the system. If you build the bot or put it out under your name, that may be you. The duties of the regulation start in stages: read Art. 113 and Art. 50 in the consolidated text for the day, or use `ai-act-check`. Say it in the first message in any case, since it costs one line. In the UK, the Competition and Markets Authority says that businesses should tell customers if the fact could affect their decisions.
 
 **What it says is what you said.**
 
-- Germany, Higher Regional Court of Hamm, 12 May 2026 (4 UKl 3/25): a chatbot on a clinic's site invented specialist titles for its doctors. The court treated the answers as the company's own commercial statements. That the bot had been given only correct data did not help, and the bot was not a "third party". An appeal to the Federal Court of Justice was allowed: check whether it has decided.
-- Canada, Civil Resolution Tribunal of British Columbia, 2024 (Moffatt): an airline had to pay for its chatbot's wrong statement about a refund. The argument that the bot was responsible for itself failed. Not binding in Europe, but it is the case people cite.
-- UK, CMA guidance on AI agents, March 2026: you are responsible for an AI agent as you are for an employee, even if somebody else supplied it.
+- Germany, Higher Regional Court of Hamm (4 UKl 3/25): a chatbot on a clinic's site invented specialist titles for its doctors. The court treated the answers as the company's own commercial statements. That the bot had been given only correct data did not help, and the bot was not a "third party". The court allowed an appeal to the Federal Court of Justice: search the file number before you cite it.
+- Canada, Civil Resolution Tribunal of British Columbia (Moffatt v. Air Canada, 2024 BCCRT 149): an airline had to pay for its chatbot's wrong statement about a refund. The argument that the bot was responsible for itself failed. Not binding in Europe, but it is the case people cite.
+- UK, CMA guidance on AI agents and consumer law: you are responsible for an AI agent as you are for an employee, even if somebody else supplied it.
 
 A line saying that answers may be wrong is honest and does not change this.
 
-**Always a way to a person.** Reasons: the DSA contact point may not be automated only (Art. 12, for hosting and other intermediary services); Spain requires a person on request in its rules; and decisions with legal or similar effect made by a machine alone are restricted (GDPR Art. 22). The Commission's proposal for a Digital Fairness Act of 11 November 2026 would, according to published summaries, let consumers ask for a human when other means do not work. It is a proposal. A person on request is in any case what customers ask for first.
+**Always a way to a person.** Reasons: the DSA contact point may not be automated only (Art. 12, for hosting and other intermediary services); Spain requires a person in customer service (consumer act art. 21); and decisions with legal or similar effect made by a machine alone are restricted (GDPR Art. 22). A person on request is in any case what customers ask for first.
 
 **Rules before it goes live** (fill `assets/chatbot-rules.md`):
 
@@ -60,10 +60,10 @@ Default: do not record. Write a short summary and send it to the customer, which
 | | What was found |
 |---|---|
 | EU base | Confidentiality of communications (Directive 2002/58/EC Art. 5(1)), with room for legally authorised recording as evidence of business dealings (Art. 5(2)). The voice and the content are personal data: purpose, basis, information, deletion |
-| de | Recording the non-public spoken word without authority is a criminal offence (§ 201 StGB). Get consent from everybody on the call before it starts |
+| de | Recording the non-public spoken word without authority is a criminal offence ([§ 201 StGB](https://www.gesetze-im-internet.de/stgb/__201.html)). Get consent from everybody on the call before it starts |
 | fr | CNIL: no permanent or systematic recording without a law that requires it; for training or quality only as far as needed; tell callers at the start about it, the purpose and their right to object; recordings up to six months at most unless there is a rule or special reason. Employees are informed too |
 | uk | Interception rules allow recording for listed business purposes if all reasonable efforts are made to inform the people using the system (SI 2018/356). UK GDPR applies on top |
-| pl, nl, ee | no official page could be confirmed here. Ask a lawyer before recording |
+| pl, nl, ee | Two questions for the lawyer before recording: does criminal law allow one party to record, and what does the data protection authority ask for (purpose, basis, notice, period)? Look for "recording of calls" at [UODO](https://uodo.gov.pl/), [AP](https://www.autoriteitpersoonsgegevens.nl/en), [AKI](https://www.aki.ee/en). Until answered: do not record |
 | other | criminal law first, then the data protection authority's page |
 
 If you do record: ask at the start, wait for a yes, stop at a no and go on with the call. Offer the same help without it. Stop during card details and on hold. Delete on a fixed day. Before evaluating colleagues with recordings, ask an employment lawyer.

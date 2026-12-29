@@ -15,7 +15,7 @@ PL = {
     "Company": "Spółka",
     "Assumptions": "Założenia", "Use of funds": "Wykorzystanie środków",
     "Base": "Bazowy", "Low": "Ostrożny", "No raise": "Bez rundy",
-    "{cur}": "{cur}", "number": "liczba", "%": "%", "months": "miesiące", "month number": "nr miesiąca", "1 or 0": "1 lub 0", "1, 3 or 12": "1, 3 lub 12",
+    "{cur}": "{cur}", "number": "liczba", "%": "%", "months": "miesiące", "month number": "nr miesiąca", "1 or 0": "1 lub 0", "1, 2, 3, 6 or 12": "1, 2, 3, 6 lub 12",
     # choices of the drop-down lists
     "known": "znane", "assumed": "założone", "unknown": "nieznane", "yes": "tak", "no": "nie", "none": "brak",
     "product": "produkt", "sales": "sprzedaż", "service": "obsługa", "admin": "zarząd i biuro",
@@ -182,7 +182,7 @@ PL = {
     "Paid in advance": "Zaliczka", "Held back until the end": "Zatrzymane do końcowego rozliczenia", "We report every (months)": "Rozliczenie co ile miesięcy", "Money comes after a report by": "Wypłata po rozliczeniu, po ilu miesiącach",
     "Last part comes after the end by": "Ostatnia część po końcu projektu, po ilu miesiącach", "Agreement signed": "Umowa podpisana",
     "Kind": "Rodzaj", "Amount": "Kwota", "Month it arrives (0: already here)": "Miesiąc wpływu (0: już wpłynęło)", "Legal and other costs of the deal": "Koszty prawne i inne koszty transakcji", "Interest a year": "Oprocentowanie roczne",
-    "Loan: months before repayment": "Pożyczka: karencja w spłacie, miesiące", "Loan: repaid over (months)": "Pożyczka: okres spłaty w miesiącach", "Convertible: turns into shares in month": "Konwertowalna: zamiana na udziały w miesiącu", "Signed": "Podpisane",
+    "Loan: months before repayment": "Pożyczka: karencja w spłacie, miesiące", "Loan: repaid over (months)": "Pożyczka: okres spłaty w miesiącach", "Convertible: turns into shares in month": "Konwertowalna: zamiana na udziały w miesiącu", "Convertible: falls due in month": "Konwertowalna: termin spłaty w miesiącu", "Signed": "Podpisane",
     # lines of the scenarios
 
     "Months": "Miesiące", "Month": "Miesiąc", "Calendar month": "Miesiąc kalendarzowy",
@@ -208,7 +208,7 @@ PL = {
     "Numbers investors ask for": "Wskaźniki, o które pytają inwestorzy",
     "Paying customers": "Płacący klienci", "Monthly recurring revenue (MRR)": "Miesięczny przychód powtarzalny (MRR)", "Yearly recurring revenue (MRR x 12)": "Roczny przychód powtarzalny (ARR = MRR x 12)", "Recurring revenue per customer": "Przychód powtarzalny na klienta",
     "Gross margin": "Marża brutto ze sprzedaży", "Sales and marketing cost per new customer": "Koszt sprzedaży i marketingu na nowego klienta", "Months until a customer has paid that back": "Zwrot tego kosztu, w miesiącach",
-    "Net burn (cash used without new funding)": "Zużycie gotówki netto (bez nowego finansowania)", "Net burn, average of three months": "Zużycie gotówki netto, średnia z trzech miesięcy", "Runway at that burn, months (0: not burning)": "Na ile miesięcy wystarczy środków (0: brak zużycia)",
+    "Net burn (cash used without new funding)": "Zużycie gotówki netto (bez nowego finansowania)", "Net burn, average of three months": "Zużycie gotówki netto, średnia z trzech miesięcy", "Runway at that burn, without money owed to the state, months (0: not burning)": "Na ile miesięcy wystarczy środków bez kwot należnych państwu (0: brak zużycia)",
     "Working: customers and billing": "Obliczenia: klienci i fakturowanie",
     "New customers": "Nowi klienci", "Price a month": "Cena miesięczna", "Monthly customers who left": "Klienci, którzy odeszli z planów miesięcznych", "Customers on monthly plans": "Klienci w planach miesięcznych",
     "Yearly contracts started or renewed": "Umowy roczne zawarte lub odnowione", "Customers on yearly plans": "Klienci w planach rocznych", "Customers, average in the month": "Klienci, średnio w miesiącu",

@@ -12,11 +12,14 @@ list and write the notes under a code (P01, P02). This script reads the notes an
   - email addresses, phone numbers and links to personal profiles left in a note,
   - notes without the header lines of the note template (code, date, privacy notice given,
     consent to notes, consent to record, delete by),
-  - a recording mentioned where consent to record is not "yes",
+  - a recording mentioned where consent to record is not a clear yes,
   - a "Delete by" date that has passed,
   - words that hint at special categories of data (health, religion, trade union, politics,
-    sexual orientation). These are hints for a human to check, in English, Polish, German,
-    French and Dutch only. No list of words can find everything.
+    sexual orientation). These are hints for a human to check. No list of words can find
+    everything.
+
+It reads notes in English, Polish, German, French, Dutch and Estonian. In another language,
+or with other labels, it reports the header lines as missing: use the labels from LABELS below.
 
 It only reads. It changes and deletes nothing, sends nothing anywhere, and prints the place
 of each finding without repeating the personal data itself.
@@ -34,23 +37,39 @@ EMAIL = re.compile(r"[A-Za-z0-9._%+-]+@[A-Za-z0-9.-]+\.[A-Za-z]{2,}")
 PHONE = re.compile(r"(?<![\w/.-])(?:\+|00)?\d[\d\s().-]{7,16}\d(?![\w/-])")
 PROFILE = re.compile(r"https?://(?:[a-z]+\.)?(?:linkedin\.com/in/|facebook\.com/|instagram\.com/|x\.com/|twitter\.com/)\S+", re.I)
 DATE = re.compile(r"\d{4}-\d{2}-\d{2}")
-HEADER = {
-    "code": re.compile(r"^\W*code\s*:\s*(\S.*)$", re.I | re.M),
-    "date": re.compile(r"^\W*date\s*:\s*(\S.*)$", re.I | re.M),
-    "privacy notice given": re.compile(r"^\W*privacy notice given\s*:\s*(\S.*)$", re.I | re.M),
-    "consent to notes": re.compile(r"^\W*consent to notes\s*:\s*(\S.*)$", re.I | re.M),
-    "consent to record": re.compile(r"^\W*consent to record\s*:\s*(\S.*)$", re.I | re.M),
-    "delete by": re.compile(r"^\W*delete by\s*:\s*(\S.*)$", re.I | re.M),
+# Header labels: English, Polish, German, French, Dutch, Estonian. The first of each is the template's.
+LABELS = {
+    "code": ["code", "kod", "kürzel", "kood"],
+    "date": ["date", "data", "datum", "kuupäev"],
+    "privacy notice given": [
+        "privacy notice given", "informacja o prywatności przekazana", "klauzula informacyjna przekazana",
+        "datenschutzhinweis gegeben", "datenschutzhinweise gegeben", "information sur les données remise",
+        "notice de confidentialité remise", "privacyverklaring gegeven", "privaatsusteade antud"],
+    "consent to notes": [
+        "consent to notes", "zgoda na notatki", "zgoda na notowanie", "einwilligung in notizen",
+        "zustimmung zu notizen", "accord pour les notes", "consentement aux notes",
+        "toestemming voor notities", "toestemming voor aantekeningen", "nõusolek märkmeteks"],
+    "consent to record": [
+        "consent to record", "zgoda na nagranie", "zgoda na nagrywanie", "einwilligung in aufnahme",
+        "einwilligung in die aufnahme", "zustimmung zur aufnahme", "accord pour l'enregistrement",
+        "consentement à l'enregistrement", "toestemming voor opname", "nõusolek salvestamiseks"],
+    "delete by": [
+        "delete by", "usunąć do", "usuń do", "löschen bis", "supprimer avant le", "à supprimer avant le",
+        "verwijderen vóór", "verwijderen voor", "kustutada hiljemalt"],
 }
+HEADER = {name: re.compile(r"^\W*(?:" + "|".join(re.escape(label) for label in labels) + r")\W*?:\W*(\w.*)$", re.I | re.M)
+          for name, labels in LABELS.items()}
+YES = re.compile(r"(?:yes|tak|ja|jah|oui)\b(?!\s*/)", re.I)  # "yes / no" is the unfilled template, not an answer
 RECORDING = re.compile(r"\b(recording|recorded|transcript|nagranie|nagrałe[mś]|transkrypcj\w*|aufnahme|aufgezeichnet|"
-                       r"enregistrement|enregistré|opname|opgenomen)\b", re.I)
+                       r"enregistrement|enregistré|opname|opgenomen|nagrani[aeu]\w*|nagrywa\w*|salvestis\w*|salvestat\w*|lindistus\w*)\b", re.I)
 SPECIAL = re.compile(
     r"\b(diagnos\w+|illness|disease|disabilit\w+|pregnan\w+|therapy|medication|depress\w+|religio\w+|trade union|"
     r"political party|sexual orientation|"
     r"chorob\w+|diagnoz\w+|niepełnosprawn\w+|ciąż\w+|wyznani\w+|związ\w+ zawodow\w+|"
     r"krankheit\w*|diagnose\w*|behinderung\w*|schwanger\w*|gewerkschaft\w*|"
     r"maladie\w*|handicap\w*|enceinte|syndicat\w*|"
-    r"ziekte\w*|zwanger\w*|vakbond\w*)\b", re.I)
+    r"ziekte\w*|zwanger\w*|vakbond\w*|"
+    r"haigus\w*|diagnoos\w*|puue|puude\w*|rase|raseda\w*|rasedus\w*|ravim\w*|usuli\w*|ametiühing\w*)\b", re.I)
 
 
 def looks_like_date(text):
@@ -58,7 +77,7 @@ def looks_like_date(text):
 
 
 def check(path, today):
-    text = path.read_text(encoding="utf-8", errors="replace")
+    text = path.read_text(encoding="utf-8", errors="replace").replace("\u2019", "'")
     findings = []
     for number, line in enumerate(text.splitlines(), 1):
         if EMAIL.search(line):
@@ -80,16 +99,16 @@ def check(path, today):
             values[name] = match.group(1).strip()
         else:
             findings.append((0, f"header line missing: '{name.capitalize()}:'"))
-    consent_notes = values.get("consent to notes", "").lower()
-    if "consent to notes" in values and not consent_notes.startswith("yes"):
+    consent_notes = values.get("consent to notes", "")
+    if "consent to notes" in values and not YES.match(consent_notes):
         findings.append((0, "consent to notes is not 'yes': do not keep this note in a form that identifies the person"))
-    notice = values.get("privacy notice given", "").lower()
-    if "privacy notice given" in values and not notice.startswith("yes"):
+    notice = values.get("privacy notice given", "")
+    if "privacy notice given" in values and not YES.match(notice):
         findings.append((0, "privacy notice not given: send it now (GDPR Art. 13) or delete the note"))
-    record = values.get("consent to record", "").lower()
+    record = values.get("consent to record", "")
     body = "\n".join(line for line in text.splitlines()
                      if not any(pattern.search(line) for pattern in HEADER.values()))
-    if RECORDING.search(body) and "consent to record" in values and not record.startswith("yes"):
+    if RECORDING.search(body) and "consent to record" in values and not YES.match(record):
         findings.append((0, "a recording or transcript is mentioned but consent to record is not 'yes': "
                             "delete the recording, keep only your own notes"))
     if "delete by" in values:

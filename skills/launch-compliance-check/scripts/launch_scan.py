@@ -13,7 +13,7 @@ no cookie is sent back. Cookie names are printed, values never are.
 
 It looks for: links to legal documents in several languages, hints of company data, forms and
 pre-ticked boxes, hosts of other companies, cookies set by the first response, review markup,
-placeholder text, a link to the closed EU dispute platform, claims and numbers to verify.
+placeholder text, a link to the former EU dispute platform, claims and numbers to verify.
 
 What it writes in the status column:
     fail?    something that looks wrong. Open the page and confirm it.
@@ -416,8 +416,8 @@ def analyse(pages, cookies, security, live):
     say("L01", listed("imprint") if has("imprint") else "no imprint or legal notice link: required in Germany and France")
     say("L22", "page languages: " + (", ".join(sorted({page.lang for page in pages if page.lang})) or "none declared") + ". Ask which countries are targeted")
     if re.search(r"ec\.europa\.eu/(consumers/)?odr", " ".join(href for page in pages for href, _ in page.links) + text, re.I):
-        say("L22", "link to the EU online dispute platform, which was closed (Regulation (EU) 2024/3228): remove it", True)
-        say("L07", "names the closed EU online dispute platform", True)
+        say("L22", "link to the EU online dispute platform, which no longer exists (Regulation (EU) 2024/3228): remove it", True)
+        say("L07", "names the former EU online dispute platform", True)
 
     # L02 to L06
     if has("privacy"):

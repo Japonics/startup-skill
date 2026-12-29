@@ -71,4 +71,4 @@ Needs a lawyer: yes or no, and the question
 
 ## Limits of this review
 
-[Systems not shown, countries not checked, items marked "not confirmed" in the references.]
+[Systems not shown, countries not checked, rules left "unchecked".]

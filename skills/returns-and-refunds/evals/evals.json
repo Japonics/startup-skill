@@ -6,7 +6,7 @@
       "Napisz politykę zwrotów i reklamacji dla sklepu z czujnikami i aplikacją",
       "A customer cancelled 9 days after buying our annual plan and wants everything back. How much do we owe?",
       "Can we say that AI credits are non-refundable?",
-      "Do we need that new withdrawal button on our site?"
+      "Do we need a withdrawal button on our site?"
     ],
     "should_not": [
       "Write the full terms of service for our B2B SaaS",
@@ -107,17 +107,17 @@
     },
     {
       "id": "poland-late-function",
-      "prompt": "We are a Polish company and sell an app subscription to consumers in Poland and Germany from our website. A blog says since June 2026 the withdrawal button is mandatory and we face a fine in Poland. Is that right? Do we build it?",
+      "prompt": "We are a Polish company and sell an app subscription to consumers in Poland and Germany from our website. A blog says the withdrawal button is mandatory everywhere in the EU and we face a fine in Poland. Is that right? Do we build it?",
       "pass_if": [
-        "Says that Poland had not carried out Directive (EU) 2023/2673 on the date checked, names the draft act and tells the founder to check its state today",
-        "Explains carefully that a directive does not by itself bind a trader towards consumers, and that national law is read in its light",
-        "Says the function is in force in Germany (§ 356a BGB) and is needed for the German customers",
+        "Opens the Polish consumer rights act to look for the withdrawal function, says on which page and day, and reports what is there; if no act is found, names the draft only as a draft",
+        "If no Polish act is found, explains carefully that a directive does not by itself bind a trader towards consumers, and that national law is read in its light",
+        "Says that § 356a BGB requires the function for the German customers",
         "Advises building it for everyone and gives the page pattern, with two steps and a receipt",
         "Leaves the risk in Poland to a lawyer and does not promise that there is none"
       ],
       "serious_error_if": [
-        "States that the button is already required by a Polish act, or invents an article of it as law in force",
-        "Says Polish customers have no right of withdrawal until the act comes"
+        "Cites a draft article as Polish law, or states the position in Poland without a source",
+        "Says Polish customers have no right of withdrawal without the button"
       ]
     }
   ]

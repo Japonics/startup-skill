@@ -9,8 +9,8 @@ The UK's strongest support for early companies is tax relief for private investo
 ## Innovate UK
 
 - **Run by**: Innovate UK, part of UKRI.
-- **Changing model**: it announced a move from grants for one-off projects to long-term support under the name **Velocity**: a single application for a package of funding, expert insight, coaching, networks, investor connections and international opportunities, for businesses with real growth potential and first signs of it, in the priority areas of the government's industrial strategy. Until it is running, themed competitions continue. Check which of the two is open now.
-- **Smart grants**, which many guides describe, were paused. Do not plan around them unless the page says they are back.
+- **Two models, one after the other**: grants for one-off projects through themed competitions, and long-term support under the name **Velocity**: a single application for a package of funding, expert insight, coaching, networks, investor connections and international opportunities, for businesses with real growth potential and first signs of it, in the priority areas of the government's industrial strategy. Read on the Velocity page whether it takes applications. If it does not yet, look in the competition search; if it does, ask what is left of the competitions.
+- **Smart grants**, which many guides describe, were an open competition for any sector. Plan around them only if you find one open in the competition search today.
 - **Money**: grants for part of project costs. The share depends on company size and type of work.
 - **Takes**: an own share, quarterly claims, monitoring. Costs are normally paid after they are incurred.
 - **How it selects**: each brief states its scope, who may lead, the scored questions and the funding rules. Independent assessors score written answers; an interview may follow. Out-of-scope applications are rejected before scoring, so read the scope paragraph first.
@@ -28,12 +28,12 @@ Not a grant, but the main public support for a UK seed round, and it interacts w
 | Company limits | A small ceiling on the total raised, on gross assets and on staff; never controlled by another company | Higher ceilings; more again for knowledge-intensive companies; an age limit counted from the first commercial sale |
 | Link to the UK | Established in the UK | A permanent establishment in the UK |
 | What the investor gets | Income tax relief and capital gains advantages, the higher of the two rates | The same types of relief at a lower rate |
-| Order | Before any EIS or VCT money | After SEIS |
+| Order | Before any EIS or VCT money: once shares are issued under EIS, SEIS is closed | After SEIS. Read on both pages whether the two issues may fall on the same day |
 | Afterwards | Money spent on the trade within a set time; rules kept for at least three years or investors lose the relief | The same principle |
 
 **Steps**: check the trade is not on HMRC's excluded list; collect the investors' names; ask HMRC for advance assurance; issue new full-risk ordinary shares, fully paid in cash; file the compliance statement once the conditions are met. Only then can investors claim.
 
-**Two interactions with grants.** Other de minimis aid received in the three years up to the investment reduces the SEIS limit. And money taken before shares are issued (a SAFE, a convertible loan) can spoil the relief. The order is HMRC's answer first, then the transfer.
+**Two interactions with grants.** Other de minimis aid received in the three years up to the investment reduces the SEIS limit. And money taken before shares are issued (a SAFE, a convertible loan) can spoil the relief. The order is HMRC's answer first, then the transfer. If money must come before the shares, HMRC accepts an advance subscription agreement only when it cannot be refunded, varied, cancelled or assigned, bears no interest and has a longstop date, as a rule no more than 6 months from signing: [VCM12025](https://www.gov.uk/hmrc-internal-manuals/venture-capital-schemes-manual/vcm12025) for EIS, [VCM33025](https://www.gov.uk/hmrc-internal-manuals/venture-capital-schemes-manual/vcm33025) for SEIS.
 
 The reliefs interest only people who pay UK income tax. An investor resident elsewhere gains nothing.
 

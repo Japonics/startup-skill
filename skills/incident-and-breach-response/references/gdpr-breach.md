@@ -1,6 +1,6 @@
 # GDPR: what counts, when the clock starts, who is told
 
-Load this in steps 4 to 6 of the live mode. General information, not legal advice. Texts read on 25 December 2026: GDPR at the EU Publications Office, EDPB Guidelines 9/2022 (version 2.0) and 01/2021 (version 2.0).
+Load this in steps 4 to 6 of the live mode. General information, not legal advice. Sources: [GDPR](https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX:32016R0679), EDPB Guidelines 9/2022 (version 2.0) and 01/2021 (version 2.0).
 
 ## Is it a personal data breach
 
@@ -79,7 +79,7 @@ From Guidelines 01/2021, in our words. Compare facts, not titles: each result de
 | 3 | Ransomware in a hospital, backup exists, treatments cancelled | yes | yes |
 | 4 | Ransomware, backups hit too, identity and card data possibly copied | yes | yes |
 | 5 | Job applications stolen through injected code | yes | yes |
-| 6 | Well-hashed passwords and user names stolen, no contact data | no | no, but advisable |
+| 6 | Passwords stolen with user names, no contact data. Strong hash, salts not leaked | no | no, but advisable |
 | 7 | Credential stuffing at a bank | yes | yes, all users |
 | 8 | A leaver took customer contacts | yes | no |
 | 9 | Two dozen customers' data to one trusted agent who deleted it | no | no |
@@ -115,9 +115,13 @@ Art. 33(5): every breach, notified or not: facts, effects, remedial action. The 
 
 ## Did the Digital Omnibus change this
 
-**No, not on 25 December 2026.** The Commission's proposal COM(2025) 837 (procedure 2025/0360(COD)) would among other things raise the threshold for notifying the authority, lengthen the deadline and create a single entry point. The European Parliament's Legislative Observatory showed "Awaiting committee decision" that day, and no final act. The Council has adopted a negotiating position, by secondary reports in October 2026, that differs from the proposal. Until an act is adopted, published and applicable, the law is: 72 hours, notification unless a risk is unlikely, to your data protection authority.
+The Commission's proposal COM(2025) 837 would among other things raise the threshold for notifying the authority, lengthen the deadline and create a single entry point. People quote it as if it were law. Check before you answer:
 
-Before you rely on this section, open the procedure file: https://oeil.europarl.europa.eu/oeil/en/procedure-file?reference=2025/0360(COD). Do not mix it up with the omnibus on artificial intelligence, which is a separate act.
+1. Open [Art. 33 GDPR](https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX:32016R0679) in the current consolidated version. The number of hours in paragraph 1 is the answer.
+2. **It says 72 hours:** the proposal is not law. The rule is 72 hours, notification unless a risk is unlikely, to your data protection authority. The stage of the proposal is in the [procedure file 2025/0360(COD)](https://oeil.europarl.europa.eu/oeil/en/procedure-file?reference=2025/0360(COD)).
+3. **It says something else:** read from when the change applies and use the text that applied when you became aware. Tell the founder that the times and tables of this skill, and `breach_clock.py`, are then out of date.
+
+Do not mix it up with the omnibus on artificial intelligence, which is a separate act.
 
 ## Fines and claims
 

@@ -58,7 +58,7 @@
       {
         "title": "Schoenherr: SAFE agreements in Poland, neither simple nor particularly safe",
         "url": "https://schoenherr.eu/content/safe-agreements-in-poland-neither-simple-nor-particularly-safe",
-        "note": "The four risks of a SAFE under Polish law, as the firm saw them in February 2025.",
+        "note": "The four risks of a SAFE under Polish law.",
         "opened": "2026-12-24"
       },
       {
@@ -70,7 +70,7 @@
       {
         "title": "Rödl & Partner: Wandeldarlehen rechtssicher gestalten",
         "url": "https://www.roedl.com/insights/wandeldarlehen-rechtssicher-gestalten-formfragen-praxisempfehlungen/",
-        "note": "Notarial form for convertible loans in a GmbH: the Zweibrücken decision, the question left open by the Federal Court, consequences of a form defect, three practical routes. Written in May 2025.",
+        "note": "Notarial form for convertible loans in a GmbH: the Zweibrücken decision, the question left open by the Federal Court of Justice, consequences of a form defect, three practical routes. Written in May 2025.",
         "opened": "2026-12-24"
       },
       {
@@ -108,6 +108,18 @@
         "url": "https://www.bafa.de/DE/Wirtschaft/Beratung_Finanzierung/Invest/invest_node.html",
         "note": "That a convertible loan qualifies for the German angel grant and is paid after conversion.",
         "opened": "2026-12-25"
+      },
+      {
+        "title": "HMRC Venture Capital Schemes Manual: VCM12025, advance subscription agreements",
+        "url": "https://www.gov.uk/hmrc-internal-manuals/venture-capital-schemes-manual/vcm12025",
+        "note": "The same conditions for EIS.",
+        "opened": "2026-12-28"
+      },
+      {
+        "title": "Poland: act on tax on civil law transactions (PCC), consolidated text",
+        "url": "https://api.sejm.gov.pl/eli/acts/DU/2000/959/text/U/D20000959Lj.pdf",
+        "note": "Art. 1a(2), 2(4), 7, 9(10)(i), 10(1): who is taxed on a loan and on a capital increase.",
+        "opened": "2026-12-28"
       }
     ]
   },
@@ -117,7 +129,7 @@
       {
         "title": "Kodeks cywilny (consolidated text)",
         "url": "https://api.sejm.gov.pl/eli/acts/DU/1964/93/text/U/D19640093Lj.pdf",
-        "note": "Art. 66, 72, 72[1], 389: offer, bad-faith negotiation, confidentiality in negotiations, preliminary agreement.",
+        "note": "Art. 66, 72, 72¹, 389: offer, bad-faith negotiation, confidentiality in negotiations, preliminary agreement.",
         "opened": "2026-12-27"
       },
       {
@@ -133,10 +145,10 @@
         "opened": "2026-12-27"
       },
       {
-        "title": "European Commission: revised foreign investment screening framework",
-        "url": "https://policy.trade.ec.europa.eu/news/eu-strengthens-its-foreign-investment-screening-framework-2026-06-26_en",
-        "note": "Regulation (EU) 2026/1386, publication and transition period.",
-        "opened": "2026-12-27"
+        "title": "European Commission: investment screening",
+        "url": "https://policy.trade.ec.europa.eu/enforcement-and-protection/investment-screening_en",
+        "note": "The regulation, the national authorities and the day from which each rule applies.",
+        "opened": "2026-12-28"
       }
     ]
   },
@@ -144,9 +156,9 @@
     "topic": "Statement of the current state: which record counts",
     "sources": [
       {
-        "title": "Kodeks spółek handlowych (consolidated text, December 2026)",
+        "title": "Kodeks spółek handlowych (consolidated text)",
         "url": "https://api.sejm.gov.pl/eli/acts/DU/2024/18/text/U/D20240018Lj.pdf",
-        "note": "Art. 180, 188 and 205 for the sp. z o.o., art. 300(30) and 300(31) for the PSA.",
+        "note": "Art. 180, 188 and 205 for the sp. z o.o., art. 300³⁰ and 300³¹ for the PSA.",
         "opened": "2026-12-27"
       },
       {
@@ -162,9 +174,9 @@
         "opened": "2026-12-27"
       },
       {
-        "title": "Wetboekplus: Burgerlijk Wetboek Boek 2, artikel 194",
-        "url": "https://wetboekplus.nl/burgerlijk-wetboek-boek-2-artikel-194-aandelenregister/",
-        "note": "The board keeps the register of shareholders. A private copy of the text: the official site could not be read automatically.",
+        "title": "Burgerlijk Wetboek Boek 2, artikel 194",
+        "url": "https://wetten.overheid.nl/jci1.3:c:BWBR0003045&boek=2&artikel=194",
+        "note": "The board keeps the register of shareholders.",
         "opened": "2026-12-27"
       },
       {

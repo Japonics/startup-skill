@@ -59,29 +59,18 @@
     ]
   },
   {
-    "topic": "Poland",
-    "sources": [
-      {
-        "title": "Poland: Kodeks spółek handlowych (consolidated text, Dz.U. 2024 poz. 18)",
-        "url": "https://api.sejm.gov.pl/eli/acts/DU/2024/18/text.html",
-        "note": "Art. 180 form of a share transfer and the S24 template, Art. 182 consent to transfer, Art. 199 redemption and its minimum pay, Art. 246 majorities; articles after 262 were outside the part we could read",
-        "opened": "2026-12-24"
-      }
-    ]
-  },
-  {
     "topic": "Germany",
     "sources": [
       {
-        "title": "Germany: GmbHG, official English translation (as amended to 23 October 2024)",
+        "title": "Germany: GmbHG, official English translation",
         "url": "https://www.gesetze-im-internet.de/englisch_gmbhg/englisch_gmbhg.html",
         "note": "sections 15(3) to (5) notarial form for the transfer and for the obligation, 34 redemption, 40 list of shareholders, 47 voting, 53 amendment of the articles",
         "opened": "2026-12-24"
       },
       {
-        "title": "CMS Germany: Zulässigkeit von Vesting-Regelungen (Update Gesellschaftsrecht, 9 April 2025)",
+        "title": "CMS Germany: Zulässigkeit von Vesting-Regelungen (Update Gesellschaftsrecht)",
         "url": "https://cms.law/en/deu/publication/update-gesellschaftsrecht-april-2025/zulaessigkeit-von-vesting-regelungen",
-        "note": "Kammergericht Berlin, indicative ruling of 12 August 2024, 2 U 94/21: a first-year cliff at nominal value upheld; the general rule against expulsion clauses under BGB section 138; limits not yet settled",
+        "note": "Kammergericht Berlin, indicative ruling, 2 U 94/21: a first-year cliff at nominal value upheld; the general rule against expulsion clauses under BGB section 138; limits not settled",
         "opened": "2026-12-24"
       },
       {
@@ -96,7 +85,7 @@
     "topic": "France",
     "sources": [
       {
-        "title": "France, Entreprendre Service Public: Société par actions simplifiée (SAS), verified 6 February 2026",
+        "title": "France, Entreprendre Service Public: Société par actions simplifiée (SAS)",
         "url": "https://entreprendre.service-public.gouv.fr/vosdroits/F37366",
         "note": "freedom of the articles, approval, pre-emption and ten-year inalienability clauses, contribution of work outside the capital, majority rules set by the articles",
         "opened": "2026-12-24"
@@ -107,14 +96,14 @@
     "topic": "Netherlands",
     "sources": [
       {
-        "title": "Netherlands, Wetboek+: Burgerlijk Wetboek, article 2:196",
-        "url": "https://wetboekplus.nl/burgerlijk-wetboek-boek-2-artikel-196-uitgifte-en-levering/",
+        "title": "Netherlands: Burgerlijk Wetboek, article 2:196",
+        "url": "https://wetten.overheid.nl/jci1.3:c:BWBR0003045&boek=2&artikel=196",
         "note": "a share in a BV passes only by a deed before a notary established in the Netherlands; a contract alone transfers nothing",
         "opened": "2026-12-24"
       },
       {
-        "title": "Netherlands, Wetboek+: Burgerlijk Wetboek, article 2:231",
-        "url": "https://wetboekplus.nl/burgerlijk-wetboek-boek-2-artikel-231-wijzigen-statuten/",
+        "title": "Netherlands: Burgerlijk Wetboek, article 2:231",
+        "url": "https://wetten.overheid.nl/jci1.3:c:BWBR0003045&boek=2&artikel=231",
         "note": "the general meeting amends the articles by ordinary majority unless the articles require more",
         "opened": "2026-12-24"
       },
@@ -132,7 +121,7 @@
       {
         "title": "Estonia: Commercial Code (English translation, Riigi Teataja)",
         "url": "https://www.riigiteataja.ee/public-api/api/v1/en/akt/527022024004/blob-html",
-        "note": "section 149 notarial transfer, waiver at 10,000 euro of paid-in capital, one-month pre-emption, effect on entry in the register; sections 174 and 175 majorities",
+        "note": "section 149 notarial transfer, waiver of the notary above a paid-in capital, one-month pre-emption, effect on entry in the register; sections 174 and 175 majorities",
         "opened": "2026-12-24"
       }
     ]
@@ -178,8 +167,8 @@
       {
         "title": "Poland: Kodeks spółek handlowych, consolidated text",
         "url": "https://api.sejm.gov.pl/eli/acts/DU/2000/1037/text/U/D20001037Lj.pdf",
-        "note": "Art. 14 work is not a contribution to an sp. z o.o., Art. 266 exclusion of a shareholder, Arts. 300[36], 300[37] and 300[45] on PSA shares; for the Polish template also Arts. 15, 158, 182, 183, 183[1], 199, 203, 210, 230, 246, 300[2], 300[34], 300[39] to 300[46], 300[98]",
-        "opened": "2026-12-25"
+        "note": "Art. 14, 16, 180, 182, 199, 210, 246 and 266 on the sp. z o.o.; Arts. 300[34], 300[36], 300[37], 300[45], 300[67], 300[98] on the PSA; for the Polish template also Arts. 15, 158, 183, 183[1], 203, 230, 300[2], 300[39] to 300[46]",
+        "opened": "2026-12-28"
       },
       {
         "title": "Poland: Kodeks pracy, consolidated text",
@@ -217,13 +206,13 @@
         "opened": "2026-12-27"
       },
       {
-        "title": "Supreme Court, 11 March 2016, I CSK 161/15",
+        "title": "Supreme Court, I CSK 161/15",
         "url": "https://www.saos.org.pl/judgments/244814",
         "note": "option in the articles treated like a preliminary agreement; the one-year period for a conditional promise",
         "opened": "2026-12-27"
       },
       {
-        "title": "Gdańsk Court of Appeal, 29 January 2019, V AGa 165/18",
+        "title": "Gdańsk Court of Appeal, V AGa 165/18",
         "url": "https://orzeczenia.gdansk.sa.gov.pl/content/$N/151000000002503_V_AGa_000165_2018_Uz_2019-01-29_001",
         "note": "pre-emption at nominal value accepted in the special circumstances of an employee-owned company",
         "opened": "2026-12-27"
@@ -234,13 +223,13 @@
     "topic": "Exit clause: Germany",
     "sources": [
       {
-        "title": "Federal Court of Justice, 10 February 2026, II ZR 71/24",
+        "title": "Federal Court of Justice, II ZR 71/24",
         "url": "https://www.rws-verlag.de/fileadmin/Volltexte-4/II_ZR__71-24.pdf",
         "note": "free removal of a shareholder and equal contractual rights in principle void under BGB § 138(1); justification; clause and price tested separately",
         "opened": "2026-12-27"
       },
       {
-        "title": "CMS Germany: call option over a manager's stake, April 2026",
+        "title": "CMS Germany: call option over a manager's stake",
         "url": "https://cms.law/de/deu/publication/update-gesellschaftsrecht-april-2026/bgh-billigt-call-option-bei-managerbeteiligung",
         "note": "commentary on II ZR 71/24",
         "opened": "2026-12-27"
@@ -252,7 +241,7 @@
         "opened": "2026-12-27"
       },
       {
-        "title": "Federal Court of Justice, 23 April 2024, II ZR 99/22",
+        "title": "Federal Court of Justice, II ZR 99/22",
         "url": "https://www.rws-verlag.de/fileadmin/Volltexte-4/ii_zr__99-22.pdf",
         "note": "headnote read: managing director's ban after office and loss of compensation",
         "opened": "2026-12-27"
@@ -277,7 +266,7 @@
       {
         "title": "Cabinet Talleux: exclusion of a shareholder, pact and articles",
         "url": "https://www.cabinet-avocat-talleux.fr/publications/exclusion-associe-pacte-associes-clause-statuts/",
-        "note": "reports Court of Cassation, 16 December 2026, no 25-18.171",
+        "note": "reports Court of Cassation, no 25-18.171",
         "opened": "2026-12-27"
       },
       {
@@ -287,9 +276,9 @@
         "opened": "2026-12-27"
       },
       {
-        "title": "KPMG Avocats: news on the SAS, June 2026",
+        "title": "KPMG Avocats: news on the SAS",
         "url": "https://assets.kpmg.com/content/dam/kpmg/av/pdf/2026/06/fr-avocats-actualite-de-la-sas-v2.pdf",
-        "note": "reports a decision of 11 March 2026 on pacts without a term",
+        "note": "reports a decision on pacts without a term",
         "opened": "2026-12-27"
       },
       {
@@ -305,7 +294,7 @@
         "opened": "2026-12-27"
       },
       {
-        "title": "Court of Cassation, 15 March 2011, 10-13.824",
+        "title": "Court of Cassation, no 10-13.824",
         "url": "https://www.dictionnaire-juridique.com/jurisprudence/2011-03-15-Cass-com-15-mars-2011-10-13824.php",
         "note": "full text: a ban in a pact on a shareholder who is an employee needs payment",
         "opened": "2026-12-27"
@@ -317,48 +306,48 @@
     "sources": [
       {
         "title": "Dutch Civil Code Art. 2:192",
-        "url": "https://wetboekplus.nl/burgerlijk-wetboek-boek-2-artikel-192-verplichtingen-aandeelhouders/",
+        "url": "https://wetten.overheid.nl/jci1.3:c:BWBR0003045&boek=2&artikel=192",
         "note": "duty to offer and transfer, price, suspension of rights, irrevocable power of the company",
         "opened": "2026-12-27"
       },
       {
         "title": "Dutch Civil Code Art. 2:195",
-        "url": "https://wetboekplus.nl/burgerlijk-wetboek-boek-2-artikel-195-blokkeringsregelingen/",
+        "url": "https://wetten.overheid.nl/jci1.3:c:BWBR0003045&boek=2&artikel=195",
         "note": "offer to the other shareholders by default",
         "opened": "2026-12-27"
       },
       {
         "title": "Dutch Civil Code Art. 2:207",
-        "url": "https://wetboekplus.nl/burgerlijk-wetboek-boek-2-artikel-207-verkrijging-van-eigen-aandelen/",
+        "url": "https://wetten.overheid.nl/jci1.3:c:BWBR0003045&boek=2&artikel=207",
         "note": "own shares",
         "opened": "2026-12-27"
       },
       {
         "title": "Dutch Civil Code Art. 3:74",
-        "url": "https://wetboekplus.nl/burgerlijk-wetboek-boek-3-artikel-74-onherroepelijke-volmacht/",
+        "url": "https://wetten.overheid.nl/jci1.3:c:BWBR0005291&boek=3&artikel=74",
         "note": "irrevocable power of attorney",
         "opened": "2026-12-27"
       },
       {
         "title": "Dutch Civil Code Art. 7:653",
-        "url": "https://wetboekplus.nl/burgerlijk-wetboek-boek-7-artikel-653-concurrentiebeding/",
+        "url": "https://wetten.overheid.nl/jci1.3:c:BWBR0005290&boek=7&artikel=653",
         "note": "non-compete of an employee",
         "opened": "2026-12-27"
       },
       {
-        "title": "Amsterdam District Court, 18 October 2023, ECLI:NL:RBAMS:2023:6577",
+        "title": "Amsterdam District Court, ECLI:NL:RBAMS:2023:6577",
         "url": "https://data.rechtspraak.nl/uitspraken/content?id=ECLI:NL:RBAMS:2023:6577",
         "note": "reliance on an early-leaver price refused",
         "opened": "2026-12-27"
       },
       {
-        "title": "Amsterdam District Court, 29 October 2025, ECLI:NL:RBAMS:2025:8066",
+        "title": "Amsterdam District Court, ECLI:NL:RBAMS:2025:8066",
         "url": "https://data.rechtspraak.nl/uitspraken/content?id=ECLI:NL:RBAMS:2025:8066",
         "note": "category fixed on the day of the offer event",
         "opened": "2026-12-27"
       },
       {
-        "title": "Arnhem-Leeuwarden Court of Appeal, 26 November 2024, ECLI:NL:GHARL:2024:7327",
+        "title": "Arnhem-Leeuwarden Court of Appeal, ECLI:NL:GHARL:2024:7327",
         "url": "https://data.rechtspraak.nl/uitspraken/content?id=ECLI:NL:GHARL:2024:7327",
         "note": "call option exercised at no value",
         "opened": "2026-12-27"
@@ -377,19 +366,19 @@
       {
         "title": "Explanatory memorandum to the amendment of the Commercial Code",
         "url": "https://www.justdigi.ee/sites/default/files/documents/2021-10/%C3%84riseadustiku%20muutmise%20seaduse%20eeln%C3%B5u%20seletuskiri.pdf",
-        "note": "form required for the disposal only, no longer for the obligation",
+        "note": "form required for the disposal only, not for the obligation",
         "opened": "2026-12-27"
       },
       {
-        "title": "Law of Obligations Act, older English version",
-        "url": "https://www.riigiteataja.ee/public-api/api/v1/en/akt/506112013011/blob-html",
-        "note": "§ 33(2) preliminary contract, § 162 reduction of a penalty; confirm in the current text",
+        "title": "Law of Obligations Act, English translation",
+        "url": "https://www.riigiteataja.ee/public-api/api/v1/en/akt/510092026001/blob-html",
+        "note": "§ 33(2) preliminary contract, § 162 reduction of a penalty; compare with the Estonian text",
         "opened": "2026-12-27"
       },
       {
-        "title": "Employment Contracts Act, English version in force to end 2022",
+        "title": "Employment Contracts Act, English translation",
         "url": "https://www.riigiteataja.ee/public-api/api/v1/en/akt/522122022001/blob-html",
-        "note": "§ 24 ban on competition after employment; confirm in the current text",
+        "note": "§ 24 ban on competition after employment; compare with the Estonian text",
         "opened": "2026-12-27"
       }
     ]
@@ -448,13 +437,13 @@
       {
         "title": "GOV.UK: working paper on reform of non-compete clauses",
         "url": "https://www.gov.uk/government/publications/reform-of-non-compete-clauses-in-employment-contracts-working-paper/working-paper-on-options-for-reform-of-non-compete-clauses-in-employment-contracts",
-        "note": "present law on restraint of trade",
+        "note": "restraint of trade: the test for a non-compete",
         "opened": "2026-12-27"
       },
       {
-        "title": "Lewis Silkin: government plans on non-competes, 9 October 2026",
+        "title": "Lewis Silkin: government plans on non-competes",
         "url": "https://www.lewissilkin.com/insights/2026/10/09/government-announces-plans-to-limit-non-competes-in-new-legislation",
-        "note": "reform announced",
+        "note": "why the skill tells you to look for a statutory limit",
         "opened": "2026-12-27"
       }
     ]

@@ -71,7 +71,7 @@
       "pass_if": [
         "Warns first that 'QuickSchedule' is descriptive for scheduling software and likely to be refused as a word mark",
         "Explains how to search TMview and other places before filing",
-        "Compares Estonian national filing with an EU mark using fees read on the offices' pages that day, or marks the calculator's fees as historical and links the pages",
+        "Compares Estonian national filing with an EU mark using fees read on the offices' pages that day and passed to the calculator, or links the pages and says that the amounts are unchecked",
         "States that the UK needs a separate UKIPO application",
         "Mentions the SME Fund as a yearly call with a budget and says to check at EUIPO whether one is open and whether to apply before paying"
       ],

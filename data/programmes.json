@@ -1155,8 +1155,8 @@
       "pl": "Finansowanie na podstawie umowy, ośrodki testowe i mentoring"
     },
     "takes": {
-      "en": "The page does not mention equity; check the terms",
-      "pl": "Strona nie mówi o udziałach; sprawdź warunki"
+      "en": "No equity: the programme calls its funding non-dilutive",
+      "pl": "Bez udziałów: program nazywa swoje finansowanie nierozwadniającym"
     },
     "who": {
       "en": "Companies registered in NATO countries with dual-use or defence technology",
@@ -1605,10 +1605,10 @@
       "pl": "Zgłoszenia ciągłe, oceniane w wyznaczonych terminach"
     },
     "check": {
-      "en": "Equity taken; whether you need your own partner; when the money is paid",
-      "pl": "Oddawane udziały; czy potrzebny jest własny partner; kiedy wypłacane są pieniądze"
+      "en": "The current edition's own page (menu of the main page); equity taken; whether you need your own partner; when the money is paid",
+      "pl": "Strona bieżącej edycji (menu strony głównej); oddawane udziały; czy potrzebny jest własny partner; kiedy wypłacane są pieniądze"
     },
-    "url": "https://28digital.eu/co-creation-accelerator-2026-2027/",
+    "url": "https://28digital.eu/",
     "article": "eit"
   },
   {
@@ -1903,8 +1903,8 @@
       "traction"
     ],
     "gives": {
-      "en": "Non-repayable grant and acceleration services from an operator; the link shows one of them",
-      "pl": "Bezzwrotny grant i usługi akceleracyjne u operatora; link prowadzi do jednego z nich"
+      "en": "Non-repayable grant and acceleration services from one of the operators PARP has chosen",
+      "pl": "Bezzwrotny grant i usługi akceleracyjne u jednego z operatorów wybranych przez PARP"
     },
     "takes": {
       "en": "No equity; counts as de minimis aid",
@@ -1919,10 +1919,10 @@
       "pl": "Każdy operator prowadzi własne rundy; listę operatorów publikuje PARP"
     },
     "check": {
-      "en": "Split between money and services; de minimis aid counted; company age",
-      "pl": "Podział na pieniądze i usługi; naliczona pomoc de minimis; wiek spółki"
+      "en": "Search the PARP list for \"Startup Booster Poland\": each track has its own page with its operators; split between money and services; de minimis aid counted; company age",
+      "pl": "Wyszukaj na liście PARP „Startup Booster Poland”: każda ścieżka ma własną stronę z operatorami; podział na pieniądze i usługi; naliczona pomoc de minimis; wiek spółki"
     },
-    "url": "https://booster.unicornhub.pl/",
+    "url": "https://www.parp.gov.pl/component/grants/grantss",
     "article": "startup-booster-poland"
   },
   {
@@ -2078,7 +2078,7 @@
       "en": "Fee and refund rules; terms of the equity agreement; weekly hours",
       "pl": "Opłata i zasady zwrotu; warunki umowy o udziałach; godziny w tygodniu"
     },
-    "url": "https://fi.co/",
+    "url": "https://fi.co/warsaw",
     "article": "warsaw"
   },
   {
@@ -2266,8 +2266,8 @@
       "pl": "Firma i inwestor składają wnioski przed podpisaniem umowy"
     },
     "check": {
-      "en": "Whether the guideline is still in force; company age and sector; holding period",
-      "pl": "Czy wytyczne nadal obowiązują; wiek i branża firmy; okres utrzymania udziałów"
+      "en": "Whether the guideline is in force and until when applications are taken; whether a second investment in the same company counts; company age and sector; holding period",
+      "pl": "Czy wytyczne obowiązują i do kiedy przyjmowane są wnioski; czy liczy się kolejna inwestycja w tę samą firmę; wiek i branża firmy; okres utrzymania udziałów"
     },
     "url": "https://www.bafa.de/DE/Wirtschaft/Beratung_Finanzierung/Invest/invest_node.html",
     "article": "germany-programmes"
@@ -2384,16 +2384,16 @@
       "pl": "Nic"
     },
     "who": {
-      "en": "Founders with an innovative idea in North Rhine-Westphalia",
-      "pl": "Osoby z innowacyjnym pomysłem w Nadrenii Północnej-Westfalii"
+      "en": "Founders with an innovative idea in North Rhine-Westphalia. Ask before you register a company: registering first can shut you out",
+      "pl": "Osoby z innowacyjnym pomysłem w Nadrenii Północnej-Westfalii. Zapytaj przed rejestracją firmy: wcześniejsza rejestracja może Cię wykluczyć"
     },
     "calls": {
       "en": "You pitch to a local start-up network, which recommends you",
       "pl": "Prezentujesz pomysł lokalnej sieci, która wydaje rekomendację"
     },
     "check": {
-      "en": "How old the company may be; residence rules; other jobs allowed",
-      "pl": "Jak stara może być firma; miejsce zamieszkania; dozwolona inna praca"
+      "en": "Whether you must apply before the company is founded; residence rules; other jobs allowed",
+      "pl": "Czy wniosek trzeba złożyć przed założeniem firmy; miejsce zamieszkania; dozwolona inna praca"
     },
     "url": "https://www.gruendungsstipendium.nrw/",
     "article": "germany-programmes"
@@ -2472,8 +2472,8 @@
       "traction"
     ],
     "gives": {
-      "en": "Lower social contributions for people in research and other tax relief",
-      "pl": "Niższe składki za osoby pracujące przy badaniach i inne ulgi podatkowe"
+      "en": "Lower social contributions for people in research; which tax reliefs come with it depends on when the company was founded",
+      "pl": "Niższe składki za osoby pracujące przy badaniach; to, jakie ulgi podatkowe się z tym wiążą, zależy od daty założenia firmy"
     },
     "takes": {
       "en": "Nothing",
@@ -2488,8 +2488,8 @@
       "pl": "Status, który sprawdzasz i stosujesz samodzielnie; możesz poprosić urząd skarbowy o opinię"
     },
     "check": {
-      "en": "Conditions the company must keep and for how long; which costs count; order of filing",
-      "pl": "Warunki, które firma musi utrzymać, i na jak długo; które koszty się liczą; kolejność składania dokumentów"
+      "en": "Share of costs that must go to research; whether the relief from profit tax still covers a company founded when yours was; which costs count; how long the conditions must hold",
+      "pl": "Jaka część kosztów musi iść na badania; czy zwolnienie z podatku od zysku obejmuje firmę założoną wtedy co Twoja; które koszty się liczą; jak długo trzeba spełniać warunki"
     },
     "url": "https://entreprendre.service-public.gouv.fr/vosdroits/F31188",
     "article": "france-programmes"
@@ -2834,12 +2834,12 @@
       "pl": "Bardzo młode firmy z Estonii z małym przychodem"
     },
     "calls": {
-      "en": "Application rounds; a consultation at a county centre comes first",
-      "pl": "Rundy naboru; najpierw konsultacja w powiatowym centrum"
+      "en": "Rounds that close when their budget is used up; the page says whether applications are open. A consultation at a county centre comes first",
+      "pl": "Rundy, które zamykają się po wyczerpaniu budżetu; strona mówi, czy nabór jest otwarty. Najpierw konsultacja w powiatowym centrum"
     },
     "check": {
-      "en": "Share of costs covered; earliest date from which costs count; when the money is paid",
-      "pl": "Jaka część kosztów jest pokrywana; od kiedy koszty się liczą; kiedy wypłacane są pieniądze"
+      "en": "Whether applications are open or closed; if closed, which other EIS grant fits; share of costs covered; earliest date from which costs count",
+      "pl": "Czy nabór jest otwarty; jeśli nie, która inna dotacja EIS pasuje; jaka część kosztów jest pokrywana; od kiedy koszty się liczą"
     },
     "url": "https://eis.ee/en/services/start-up-grant/",
     "article": "estonia-and-baltics-programmes"
@@ -3337,8 +3337,8 @@
       "pl": "Młodzi absolwenci w Portugalii z pomysłem technologicznym; limit wieku podaje strona"
     },
     "calls": {
-      "en": "Runs in calls announced on the page; between them you can only prepare",
-      "pl": "Nabory ogłaszane są na stronie; między nimi możesz się tylko przygotować"
+      "en": "Runs in editions; the page says whether one is open or a next one is planned",
+      "pl": "Program działa w edycjach; strona mówi, czy któraś trwa i czy planowana jest następna"
     },
     "check": {
       "en": "Age limit and regions; whether you may work or already have a company; what is paid monthly",

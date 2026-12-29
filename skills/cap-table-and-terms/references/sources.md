@@ -7,39 +7,41 @@ How to read this page: a source under "Opened for this skill" was opened by the 
 ## Opened for this skill
 
 ### Method: Y Combinator, Paul Graham and Venture Hacks
-- [Y Combinator: SAFE Financing Documents](https://www.ycombinator.com/documents) — The three post-money SAFE forms and the pro rata side letter, what 'post-money' counts, the jurisdictions covered and the instruction to use a local lawyer elsewhere. Linked, not reproduced. (opened 2026-12-25)
-- [Y Combinator: The YC Deal](https://www.ycombinator.com/deal) — The standard deal as a worked case of a fixed-percentage SAFE plus an uncapped SAFE with a most-favoured-nation right. (opened 2026-12-25)
-- [Y Combinator (Jason Kwon): A standard and clean Series A term sheet](https://www.ycombinator.com/blog/a-standard-and-clean-series-a-term-sheet) — A US reference for what is clean for founders: 1x non-participating preference, no cumulative dividends or warrants, which vetoes are usual, board balance. (opened 2026-12-24)
-- [Y Combinator (Geoff Ralston): A Guide to Seed Fundraising](https://www.ycombinator.com/library/4A-a-guide-to-seed-fundraising) — Convertible note and SAFE terms, the priced-round share arithmetic, seed dilution ranges. (opened 2026-12-24)
-- [Paul Graham: How to Raise Money](https://paulgraham.com/fr.html) — Dilution reference points per phase, the uncapped note with an MFN right, exclusivity only after commitment. (opened 2026-12-24)
-- [Paul Graham: The Equity Equation](https://paulgraham.com/equity.html) — The 1/(1-n) test for whether giving up a share is worth it. (opened 2026-12-24)
-- [Venture Hacks (Nivi): The Option Pool Shuffle](https://venturehacks.com/option-pool-shuffle) — How a pool inside the pre-money lowers the effective valuation, and sizing the pool from a hiring plan. (opened 2026-12-24)
+- [Y Combinator: SAFE Financing Documents](https://www.ycombinator.com/documents): The three post-money SAFE forms and the pro rata side letter, what 'post-money' counts, the jurisdictions covered and the instruction to use a local lawyer elsewhere. Linked, not reproduced. (opened 2026-12-25)
+- [Y Combinator: The YC Deal](https://www.ycombinator.com/deal): The standard deal as a worked case of a fixed-percentage SAFE plus an uncapped SAFE with a most-favoured-nation right. (opened 2026-12-25)
+- [Y Combinator (Jason Kwon): A standard and clean Series A term sheet](https://www.ycombinator.com/blog/a-standard-and-clean-series-a-term-sheet): A US reference for what is clean for founders: 1x non-participating preference, no cumulative dividends or warrants, which vetoes are usual, board balance. (opened 2026-12-24)
+- [Y Combinator (Geoff Ralston): A Guide to Seed Fundraising](https://www.ycombinator.com/library/4A-a-guide-to-seed-fundraising): Convertible note and SAFE terms, the priced-round share arithmetic, seed dilution ranges. (opened 2026-12-24)
+- [Paul Graham: How to Raise Money](https://paulgraham.com/fr.html): Dilution reference points per phase, the uncapped note with an MFN right, exclusivity only after commitment. (opened 2026-12-24)
+- [Paul Graham: The Equity Equation](https://paulgraham.com/equity.html): The 1/(1-n) test for whether giving up a share is worth it. (opened 2026-12-24)
+- [Venture Hacks (Nivi): The Option Pool Shuffle](https://venturehacks.com/option-pool-shuffle): How a pool inside the pre-money lowers the effective valuation, and sizing the pool from a hiring plan. (opened 2026-12-24)
 
 ### National standard documents and practice
-- [Startup Poland: Term Sheet Template](https://startuppoland.org/wp-content/uploads/2021/06/Term-Sheet-Template-by-Startup-Poland.pdf) — Read in full (8 pages): structure, defaults and the Polish footnotes; used as a reference point clause by clause. (opened 2026-12-24)
-- [Schoenherr: SAFE agreements in Poland, neither simple nor particularly safe](https://schoenherr.eu/content/safe-agreements-in-poland-neither-simple-nor-particularly-safe) — The four risks of a SAFE under Polish law, as the firm saw them in February 2025. (opened 2026-12-24)
-- [German Standards Setting Institute: Standardverträge](https://www.standardsinstitute.de/standardvertraege) — Contents of the convertible loan, term sheet and financing round sets and what must be notarised. (opened 2026-12-24)
-- [Rödl & Partner: Wandeldarlehen rechtssicher gestalten](https://www.roedl.com/insights/wandeldarlehen-rechtssicher-gestalten-formfragen-praxisempfehlungen/) — Notarial form for convertible loans in a GmbH: the Zweibrücken decision, the question left open by the Federal Court, consequences of a form defect, three practical routes. Written in May 2025. (opened 2026-12-24)
-- [Village de la Justice (Pauline Koch): BSA Air](https://www.village-justice.com/articles/bsa-air-outil-rapide-souple-pour-financer-start,54464.html) — How a BSA AIR is set up and its terms; what the article leaves open is listed for the lawyer. (opened 2026-12-24)
-- [Capital Waters: Investment documents](https://www.capitalwaters.nl/investment-documents) — Dutch-law SAFE variants, convertible loan, share documents and their conditions of use. (opened 2026-12-25)
-- [Startup Estonia: Model documents](https://startupestonia.ee/resources/model-documents/) — Estonian SAFE, convertible loans, term sheets, shareholders' agreements, cap table. (opened 2026-12-24)
-- [UK Private Capital: Model documents for early-stage investments](https://www.ukprivatecapital.co.uk/policy/industry-guidance-standardised-documents/model-documents-for-early-stage-investments.html) — What the set contains, and the publisher's statement that it is for Series A and not seed. (opened 2026-12-24)
-- [HMRC Venture Capital Schemes Manual: VCM33025, advance subscription agreements](https://www.gov.uk/hmrc-internal-manuals/venture-capital-schemes-manual/vcm33025) — Conditions for an advance subscription agreement under SEIS and the longstop date. (opened 2026-12-24)
-- [BAFA: INVEST, Zuschuss für Wagniskapital](https://www.bafa.de/DE/Wirtschaft/Beratung_Finanzierung/Invest/invest_node.html) — That a convertible loan qualifies for the German angel grant and is paid after conversion. (opened 2026-12-25)
+- [Startup Poland: Term Sheet Template](https://startuppoland.org/wp-content/uploads/2021/06/Term-Sheet-Template-by-Startup-Poland.pdf): Read in full (8 pages): structure, defaults and the Polish footnotes; used as a reference point clause by clause. (opened 2026-12-24)
+- [Schoenherr: SAFE agreements in Poland, neither simple nor particularly safe](https://schoenherr.eu/content/safe-agreements-in-poland-neither-simple-nor-particularly-safe): The four risks of a SAFE under Polish law. (opened 2026-12-24)
+- [German Standards Setting Institute: Standardverträge](https://www.standardsinstitute.de/standardvertraege): Contents of the convertible loan, term sheet and financing round sets and what must be notarised. (opened 2026-12-24)
+- [Rödl & Partner: Wandeldarlehen rechtssicher gestalten](https://www.roedl.com/insights/wandeldarlehen-rechtssicher-gestalten-formfragen-praxisempfehlungen/): Notarial form for convertible loans in a GmbH: the Zweibrücken decision, the question left open by the Federal Court of Justice, consequences of a form defect, three practical routes. Written in May 2025. (opened 2026-12-24)
+- [Village de la Justice (Pauline Koch): BSA Air](https://www.village-justice.com/articles/bsa-air-outil-rapide-souple-pour-financer-start,54464.html): How a BSA AIR is set up and its terms; what the article leaves open is listed for the lawyer. (opened 2026-12-24)
+- [Capital Waters: Investment documents](https://www.capitalwaters.nl/investment-documents): Dutch-law SAFE variants, convertible loan, share documents and their conditions of use. (opened 2026-12-25)
+- [Startup Estonia: Model documents](https://startupestonia.ee/resources/model-documents/): Estonian SAFE, convertible loans, term sheets, shareholders' agreements, cap table. (opened 2026-12-24)
+- [UK Private Capital: Model documents for early-stage investments](https://www.ukprivatecapital.co.uk/policy/industry-guidance-standardised-documents/model-documents-for-early-stage-investments.html): What the set contains, and the publisher's statement that it is for Series A and not seed. (opened 2026-12-24)
+- [HMRC Venture Capital Schemes Manual: VCM33025, advance subscription agreements](https://www.gov.uk/hmrc-internal-manuals/venture-capital-schemes-manual/vcm33025): Conditions for an advance subscription agreement under SEIS and the longstop date. (opened 2026-12-24)
+- [BAFA: INVEST, Zuschuss für Wagniskapital](https://www.bafa.de/DE/Wirtschaft/Beratung_Finanzierung/Invest/invest_node.html): That a convertible loan qualifies for the German angel grant and is paid after conversion. (opened 2026-12-25)
+- [HMRC Venture Capital Schemes Manual: VCM12025, advance subscription agreements](https://www.gov.uk/hmrc-internal-manuals/venture-capital-schemes-manual/vcm12025): The same conditions for EIS. (opened 2026-12-28)
+- [Poland: act on tax on civil law transactions (PCC), consolidated text](https://api.sejm.gov.pl/eli/acts/DU/2000/959/text/U/D20000959Lj.pdf): Art. 1a(2), 2(4), 7, 9(10)(i), 10(1): who is taxed on a loan and on a capital increase. (opened 2026-12-28)
 
 ### Own term sheet: form and duties while negotiating
-- [Kodeks cywilny (consolidated text)](https://api.sejm.gov.pl/eli/acts/DU/1964/93/text/U/D19640093Lj.pdf) — Art. 66, 72, 72[1], 389: offer, bad-faith negotiation, confidentiality in negotiations, preliminary agreement. (opened 2026-12-27)
-- [Kodeks spółek handlowych (consolidated text)](https://api.sejm.gov.pl/eli/acts/DU/2000/1037/text/U/D20001037Lj.pdf) — Forms for issuing shares in an sp. z o.o. and a PSA. (opened 2026-12-27)
-- [Haufe: Beurkundungsfragen im Gesellschaftsrecht](https://www.haufe.de/id/beitrag/22-beurkundungsfragen-im-gesellschaftsrecht-1-beispielsfaelle-HI16422269.html) — A break-up payment in a letter of intent can create an indirect duty to transfer and need a notary. (opened 2026-12-27)
-- [European Commission: revised foreign investment screening framework](https://policy.trade.ec.europa.eu/news/eu-strengthens-its-foreign-investment-screening-framework-2026-06-26_en) — Regulation (EU) 2026/1386, publication and transition period. (opened 2026-12-27)
+- [Kodeks cywilny (consolidated text)](https://api.sejm.gov.pl/eli/acts/DU/1964/93/text/U/D19640093Lj.pdf): Art. 66, 72, 72¹, 389: offer, bad-faith negotiation, confidentiality in negotiations, preliminary agreement. (opened 2026-12-27)
+- [Kodeks spółek handlowych (consolidated text)](https://api.sejm.gov.pl/eli/acts/DU/2000/1037/text/U/D20001037Lj.pdf): Forms for issuing shares in an sp. z o.o. and a PSA. (opened 2026-12-27)
+- [Haufe: Beurkundungsfragen im Gesellschaftsrecht](https://www.haufe.de/id/beitrag/22-beurkundungsfragen-im-gesellschaftsrecht-1-beispielsfaelle-HI16422269.html): A break-up payment in a letter of intent can create an indirect duty to transfer and need a notary. (opened 2026-12-27)
+- [European Commission: investment screening](https://policy.trade.ec.europa.eu/enforcement-and-protection/investment-screening_en): The regulation, the national authorities and the day from which each rule applies. (opened 2026-12-28)
 
 ### Statement of the current state: which record counts
-- [Kodeks spółek handlowych (consolidated text, December 2026)](https://api.sejm.gov.pl/eli/acts/DU/2024/18/text/U/D20240018Lj.pdf) — Art. 180, 188 and 205 for the sp. z o.o., art. 300(30) and 300(31) for the PSA. (opened 2026-12-27)
-- [GmbHG § 16](https://www.gesetze-im-internet.de/gmbhg/__16.html) — Towards the company only a person on the filed list counts as a shareholder. (opened 2026-12-27)
-- [GmbHG § 40](https://www.gesetze-im-internet.de/gmbhg/__40.html) — Who files the list of shareholders and what it contains. (opened 2026-12-27)
-- [Wetboekplus: Burgerlijk Wetboek Boek 2, artikel 194](https://wetboekplus.nl/burgerlijk-wetboek-boek-2-artikel-194-aandelenregister/) — The board keeps the register of shareholders. A private copy of the text: the official site could not be read automatically. (opened 2026-12-27)
-- [Estonian Commercial Code (English translation)](https://www.riigiteataja.ee/public-api/api/v1/en/akt/527022024004/blob-html) — § 182: the list of shareholders is kept in the commercial register. (opened 2026-12-27)
-- [Companies Act 2006, section 113](https://www.legislation.gov.uk/ukpga/2006/46/section/113) — Every company keeps a register of its members. (opened 2026-12-27)
+- [Kodeks spółek handlowych (consolidated text)](https://api.sejm.gov.pl/eli/acts/DU/2024/18/text/U/D20240018Lj.pdf): Art. 180, 188 and 205 for the sp. z o.o., art. 300³⁰ and 300³¹ for the PSA. (opened 2026-12-27)
+- [GmbHG § 16](https://www.gesetze-im-internet.de/gmbhg/__16.html): Towards the company only a person on the filed list counts as a shareholder. (opened 2026-12-27)
+- [GmbHG § 40](https://www.gesetze-im-internet.de/gmbhg/__40.html): Who files the list of shareholders and what it contains. (opened 2026-12-27)
+- [Burgerlijk Wetboek Boek 2, artikel 194](https://wetten.overheid.nl/jci1.3:c:BWBR0003045&boek=2&artikel=194): The board keeps the register of shareholders. (opened 2026-12-27)
+- [Estonian Commercial Code (English translation)](https://www.riigiteataja.ee/public-api/api/v1/en/akt/527022024004/blob-html): § 182: the list of shareholders is kept in the commercial register. (opened 2026-12-27)
+- [Companies Act 2006, section 113](https://www.legislation.gov.uk/ukpga/2006/46/section/113): Every company keeps a register of its members. (opened 2026-12-27)
 
 ## From the Startup Cookbook
 

@@ -35,7 +35,7 @@
       {
         "title": "Delaware Division of Corporations: Annual Report and Tax Instructions",
         "url": "https://corp.delaware.gov/paytaxes/",
-        "note": "Annual report and franchise tax due by 1 March, penalty and interest; current amounts.",
+        "note": "Annual report and franchise tax due by 1 March, penalty and interest; amounts.",
         "opened": "2026-12-25"
       },
       {
@@ -226,6 +226,30 @@
         "url": "https://api.sejm.gov.pl/eli/acts/DU/2005/1398/text/U/D20051398Lj.pdf",
         "note": "Art. 52: registration fee, lower for the online template.",
         "opened": "2026-12-25"
+      },
+      {
+        "title": "Poland: Electronic Delivery Act (ustawa o doręczeniach elektronicznych)",
+        "url": "https://api.sejm.gov.pl/eli/acts/DU/2020/2320/text/U/D20202320Lj.pdf",
+        "note": "art. 9(1)(8), 11, 42(2): address of a company in the KRS, how it is made, delivery after 14 days",
+        "opened": "2026-12-28"
+      },
+      {
+        "title": "Netherlands: Handelsregisterwet 2007, open data",
+        "url": "https://repository.officiele-overheidspublicaties.nl/bwb/BWBR0021777/",
+        "note": "art. 20: one week for changes",
+        "opened": "2026-12-28"
+      },
+      {
+        "title": "Estonia: Money Laundering and Terrorist Financing Prevention Act",
+        "url": "https://www.riigiteataja.ee/akt/121062024051",
+        "note": "§ 77(5): 30 days for a change of beneficial owners",
+        "opened": "2026-12-28"
+      },
+      {
+        "title": "France: Déclaration des bénéficiaires effectifs",
+        "url": "https://entreprendre.service-public.gouv.fr/vosdroits/F36703",
+        "note": "30 days for a change",
+        "opened": "2026-12-28"
       }
     ]
   },
@@ -235,7 +259,7 @@
       {
         "title": "Kodeks spółek handlowych, consolidated text",
         "url": "https://api.sejm.gov.pl/eli/acts/DU/2000/1037/text/U/D20001037Lj.pdf",
-        "note": "re-read for formation, representation, contracts with board members, share book, PSA register and the changes of 18 February 2027",
+        "note": "re-read for formation, representation, contracts with board members, share book, PSA register",
         "opened": "2026-12-27"
       },
       {
@@ -271,7 +295,7 @@
       {
         "title": "S24 portal",
         "url": "https://ekrs.ms.gov.pl/s24/strona-glowna",
-        "note": "notices of the portal, among them the move to PKD 2025",
+        "note": "notices of the portal, among them the version of PKD codes",
         "opened": "2026-12-27"
       },
       {
@@ -307,13 +331,13 @@
       {
         "title": "Burgerlijk Wetboek Book 2, open data of the official publications",
         "url": "https://repository.officiele-overheidspublicaties.nl/bwb/BWBR0003045/",
-        "note": "text valid from 1 July 2026; articles 175 to 180, 194, 196, 203, 238, 239, 242, 247",
+        "note": "articles 175 to 180, 194, 196, 203, 238, 239, 242, 247",
         "opened": "2026-12-27"
       },
       {
         "title": "Estonian Commercial Code, English translation",
         "url": "https://www.riigiteataja.ee/public-api/api/v1/en/akt/527022024004/blob-html",
-        "note": "in force until 29 January 2027; sections 138 to 144, 168, 173, 177, 181, 182",
+        "note": "sections 138 to 144, 168, 173, 177, 181, 182",
         "opened": "2026-12-27"
       },
       {
@@ -325,7 +349,7 @@
       {
         "title": "Companies Act 2006",
         "url": "https://www.legislation.gov.uk/ukpga/2006/46/section/9",
-        "note": "sections 9 to 13, 113, 177, 190, 197, 231, 248 and 288 were opened one by one; sections 162 and 790M are omitted since 18 November 2025",
+        "note": "sections 9 to 13, 113, 177, 190, 197, 231, 248 and 288 were opened one by one",
         "opened": "2026-12-27"
       },
       {
@@ -343,19 +367,19 @@
       {
         "title": "Directive (EU) 2017/1132",
         "url": "https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX:32017L1132",
-        "note": "Art. 9 on representation; read through the Publications Office repository because EUR-Lex refuses automated reading",
+        "note": "Art. 9 on representation",
         "opened": "2026-12-27"
       },
       {
         "title": "Directive (EU) 2025/25",
         "url": "https://eur-lex.europa.eu/eli/dir/2025/25/oj/eng",
-        "note": "digital tools in company law: Art. 10, 13g, 16b to 16d and the dates; read through the Publications Office repository",
+        "note": "digital tools in company law: Art. 10, 13g, 16b to 16d",
         "opened": "2026-12-27"
       },
       {
         "title": "Regulation (EU) 2024/1624",
         "url": "https://eur-lex.europa.eu/eli/reg/2024/1624/oj/eng",
-        "note": "Art. 52 and 90: 25 percent or more, from 10 July 2027; read through the Publications Office repository",
+        "note": "Art. 52 and 90: 25 percent or more, and the start",
         "opened": "2026-12-27"
       }
     ]

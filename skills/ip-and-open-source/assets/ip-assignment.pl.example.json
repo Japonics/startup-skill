@@ -15,7 +15,7 @@
   "ours": { "name": "Przykładowa Wrzosownia sp. z o.o.", "register": "KRS 0000000000, NIP 0000000000", "address": "ul. Przykładowa 1, 30-000 Kraków", "signatory": "Anna Przykładowa, pełnomocnik powołany uchwałą zgromadzenia wspólników" },
   "theirs": { "name": "Jan Zmyślony", "register": "PESEL 00000000000", "address": "ul. Zmyślona 2, 30-000 Kraków", "signatory": "Jan Zmyślony" },
   "proxy": "Anna Przykładowa",
-  "proxy_date": "18 grudnia 2026 roku",
+  "proxy_basis": "uchwała wspólników o powołaniu pełnomocnika z dnia 18 grudnia 2026 roku",
   "project": "Wrzosownia Grafik, internetowe narzędzie do planowania zmian pracowników",
   "company_registered": "1 września 2026 roku",
   "service_contract": "brak odrębnej umowy",

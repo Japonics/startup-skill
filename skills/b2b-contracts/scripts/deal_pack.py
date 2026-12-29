@@ -111,6 +111,16 @@ def days(text):
     return count * {"week": 7, "tydz": 7, "tyg": 7, "month": 31, "miesi": 31, "year": 366, "rok": 366, "lat": 366}.get(match[2], 1)
 
 
+def hours(text):
+    """'48', '48 hours', '4 days', '2 doby' -> number of hours. A bare number counts as hours"""
+    match = re.search(r"\d+\s*(?:h\b|hour|godz|stund|heure|uur|tund)", str(text or "").lower())
+    if match:
+        return days(re.match(r"\d+", match[0])[0])
+    count = days(re.sub(r"\bd(?:ni|zie\u0144|oby|\u00f3b|oba)\b", "day", str(text or "").lower()))
+    bare = re.fullmatch(r"\s*\d+\s*", str(text or ""))
+    return count if count is None or bare else count * 24
+
+
 def key_of(name):
     """'saas-agreement.pl' and '../assets/dpa.pl.html' -> 'saas-agreement', 'dpa': the checks know a document by this name in every language"""
     stem = Path(name).name[:-5] if name.endswith(".html") else name
@@ -283,8 +293,7 @@ class Deal:
             law, words = self.data.get("law"), str(self.data.get("governing_law") or "").lower()
             if (law and law != "pl") or (words and not any(n in words for n in LAWS["pl"])):
                 error(f"the Polish templates are written for Polish law, but the file says '{law or self.data['governing_law']}': use the English templates or leave law and governing_law out")
-            if set(self.polish) & {"nda", "design-partner-letter", "pilot-agreement", "saas-agreement"}:
-                warn("Polish law: between two Polish companies the choice of court needs written form (KPC Art. 46 § 1). Sign by hand or with a qualified electronic signature: references/form-and-signature.md, section 3")
+            self.check_signature(error, warn)
         for name in self.each:
             law, words = self.get(name, "law"), str(self.get(name, "governing_law") or "").lower()
             if law and law not in (*LAWS, "other"):
@@ -297,11 +306,18 @@ class Deal:
                 warn(f"{name}: payment after {pay} days is above the usual ceiling of 60 (Directive 2011/7/EU, Art. 3(5)): references/late-payment.md")
             elif pay and pay > 30:
                 warn(f"{name}: payment after {pay} days. Check the national limit when a large company buys from a small one: references/late-payment.md")
-        test = days(self.get("statement-of-work", "acceptance_days"))
-        if test and test > 30 and "statement-of-work" in self.polish:
-            error("statement-of-work: more than 30 days for acceptance is not allowed in Poland (Act on excessive delays, Art. 9(1))")
-        elif test and test > 30:
-            warn("statement-of-work: more than 30 days for acceptance (Directive 2011/7/EU, Art. 3(4); in Poland not allowed)")
+        # the reminder period is part of the time until silence counts as acceptance
+        first, more = (days(self.get("statement-of-work", name)) for name in ("acceptance_days", "reminder_acceptance_days"))
+        test = (first or 0) + (more or 0)
+        if test > 30:
+            total = f"{first or 0} days and {more or 0} more after the reminder make {test} days until acceptance"
+            polish = "statement-of-work" in self.polish or self.get("statement-of-work", "law") == "pl"
+            if (first or 0) > 30 and polish:
+                error("statement-of-work: more than 30 days for acceptance is not allowed in Poland (Act on excessive delays, Art. 9(1))")
+            elif polish:
+                error(f"statement-of-work: {total}. Poland allows 30 at most (Act on excessive delays, Art. 9(1)). Shorten one of the two")
+            else:
+                warn(f"statement-of-work: {total}. Above 30 only if expressly agreed and not grossly unfair to the supplier (Directive 2011/7/EU, Art. 3(4)); in Poland not allowed")
         if self.get("statement-of-work", "ownership") == "customer":
             warn("statement-of-work: rights are transferred. A click or a simple electronic signature may not be enough: references/form-and-signature.md, section 3")
         if self.get("saas-agreement", "data_act"):
@@ -319,8 +335,8 @@ class Deal:
         notice, leave = days(self.get("saas-agreement", "price_notice_days")), days(self.get("saas-agreement", "price_exit_days"))
         if notice and leave and leave > notice:
             error("saas-agreement: the customer could still leave after the renewal at the new price (price_exit_days is above price_notice_days)")
-        hours = days(self.get("saas-agreement", "incident_hours"))
-        if hours and hours > 72:
+        limit = hours(self.get("saas-agreement", "incident_hours"))
+        if limit and limit > 72:
             warn("saas-agreement: more than 72 hours to report an incident. The customer may itself have 72 hours (GDPR Art. 33(1))")
         cap, worth = money(self.get("saas-agreement", "liability_cap")), money(self.get("order-form", "contract_total"))
         if cap and worth and cap[0] == worth[0] and cap[1] < worth[1]:
@@ -335,6 +351,22 @@ class Deal:
         for name in ("pilot-agreement", "statement-of-work"):
             if self.get(name, "criteria") and len(self.get(name, "criteria")) > 4:
                 warn(f"{name}: more than four success measures. Two or three are enough")
+
+    def check_signature(self, error, warn):
+        """Polish law: the choice of court and the advance consent to a new contract partner need written form."""
+        names = [n for n in ("nda", "design-partner-letter", "pilot-agreement", "saas-agreement") if n in self.polish]
+        simple = [n for n in names if self.get(n, "signature") == "electronic"]
+        registers = [str((self.data.get(side) or {}).get("register") or "") for side in ("ours", "theirs")]
+        both = all(re.search(r"\bKRS\b|\bCEIDG\b", text, re.I) for text in registers)
+        how = "Sign by hand or with a qualified electronic signature and set signature to \"qualified\": references/form-and-signature.md, section 3"
+        if simple and both:
+            error(f"{', '.join(simple)}: both companies are in a Polish register, and between them the choice of court needs written form (KPC Art. 46 § 1). {how}")
+        elif simple:
+            warn(f"{', '.join(simple)}: an ordinary electronic signature is not written form. If both companies are Polish, the choice of court may fail (KPC Art. 46 § 1). {how}")
+        if "saas-agreement" in simple:
+            warn("saas-agreement: with an ordinary electronic signature the consent to a buyer of your business is only promised, not given (Civil Code Arts 519, 522)")
+        if set(names) - set(simple):
+            warn("Polish law: ink or a qualified electronic signature is planned. Check before the day of signing that both signatories have one")
 
     @staticmethod
     def number(text):

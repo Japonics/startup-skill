@@ -32,7 +32,7 @@ Always on the list:
 Specific to this draft:
 
 - [ ] [each gap that touches law]
-- [ ] [each item marked "not confirmed" in the references that this draft relies on]
+- [ ] [each rule this draft relies on that is marked "unchecked" in the inventory]
 - [ ] [anything the founder decided against the agent's suggestion]
 
 ## What worries us

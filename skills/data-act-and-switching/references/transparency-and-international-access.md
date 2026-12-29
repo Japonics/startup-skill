@@ -8,7 +8,7 @@
 | general description of technical, organisational and contractual measures against access or transfer by third-country authorities that conflicts with EU or national law, for **non-personal** data in the Union | 28(1)(b) |
 | how to switch: methods, formats, known limits | 26(a) |
 | register of data structures, formats, standards | 26(b) |
-| standard fees, early termination penalties, reduced switching charges while they are still allowed | 29(4), (6) |
+| standard fees, early termination penalties, reduced switching charges, if the day in Art. 29(1) is still ahead | 29(4), (6) |
 | services that are hard, expensive or impossible to switch | 29(5), (6) |
 
 The addresses of the Art. 28 pages are listed in the contract (Art. 28(2)). One page can do it all: `assets/switching-page.md`.

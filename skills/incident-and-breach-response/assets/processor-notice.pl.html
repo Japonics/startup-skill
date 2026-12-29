@@ -1,0 +1,55 @@
+<!doctype html>
+<html lang="pl">
+<head>
+<meta charset="utf-8">
+<meta name="review" content="lawyer">
+<title>Zawiadomienie administratora o naruszeniu ochrony danych osobowych</title>
+</head>
+<body>
+<h1>Zawiadomienie o naruszeniu ochrony danych osobowych</h1>
+<p class="meta">Od: {{processor.name|nasza pełna firma}} (podmiot przetwarzający). Do: {{customer.name|pełna firma klienta}} (administrator), {{customer.contact|adres do zgłaszania incydentów wskazany w umowie}}. Wysłano: {{sent|data, godzina, strefa czasowa}}. Zawiadomienie nr {{number|1, 2, 3}}.</p>
+<aside class="note">Art. 33 ust. 2 RODO: bez zbędnej zwłoki i bez uprzedniej oceny ryzyka. Pierwsze zawiadomienie wyślij z tym, co już wiadomo. Każdy klient dostaje osobne zawiadomienie, w którym nie ma nazwy żadnego innego klienta. Sprawdź w umowie powierzenia termin w godzinach, adres i formę. Prawnik sprawdza wzór zawczasu, w spokojnym czasie, żeby podczas incydentu nowe były tylko fakty.</aside>
+<p>Przetwarzamy dane osobowe w Państwa imieniu na podstawie: {{contract|nazwa i data umowy powierzenia przetwarzania}}. Zawiadamiamy Państwa o naruszeniu na podstawie art. 33 ust. 2 rozporządzenia (UE) 2016/679 (RODO).</p>
+<p data-if="contract_deadline" data-label="umowa określa własny termin zawiadomienia">Termin tego zawiadomienia według umowy: {{contract_clause|w ciągu ilu godzin i który punkt umowy}}.</p>
+
+<h2>W skrócie</h2>
+<p><strong>{{summary|jedno lub dwa zdania: co się stało i czy naruszenie objęło dane klienta, mogło je objąć albo jeszcze tego nie wiadomo}}</strong></p>
+<table>
+<tbody>
+<tr><th>Stwierdzenie naruszenia</th><td>{{aware|data, godzina, strefa czasowa}}</td></tr>
+<tr><th>Czas trwania naruszenia</th><td>{{period|od kiedy do kiedy albo: nadal trwa}}</td></tr>
+<tr><th>Stan</th><td>{{state|zatrzymane, w trakcie opanowywania, nieznany}}</td></tr>
+<tr><th>Następna wiadomość</th><td>{{next_update|data i godzina}}</td></tr>
+</tbody>
+</table>
+
+<h2>Co wiemy</h2>
+<table>
+<thead><tr><th>Zagadnienie</th><th>Ustalenia</th><th>Pewne, szacowane czy do wyjaśnienia</th></tr></thead>
+<tbody>
+<tr><td>Co się stało</td><td>{{facts.what|krótki opis}}</td><td>{{status.what|pewne}}</td></tr>
+<tr><td>Charakter naruszenia</td><td>{{facts.kind|naruszenie poufności, integralności, dostępności}}</td><td>{{status.kind|pewne}}</td></tr>
+<tr><td>Których Państwa danych dotyczy</td><td>{{facts.data|kategorie danych}}</td><td>{{status.data|szacowane}}</td></tr>
+<tr><td>Których osób dotyczy</td><td>{{facts.people|kategorie i przybliżona liczba osób}}</td><td>{{status.people|szacowane}}</td></tr>
+<tr><td>Kto miał dostęp</td><td>{{facts.recipient|osoba nieznana, inny użytkownik, według logów nikt}}</td><td>{{status.recipient|do wyjaśnienia}}</td></tr>
+<tr><td>Zabezpieczenie danych</td><td>{{facts.protection|zaszyfrowane czy nie, stan kluczy}}</td><td>{{status.protection|pewne}}</td></tr>
+<tr><td>Możliwe konsekwencje</td><td>{{facts.consequences|na ile możemy je ocenić, nie znając sposobu wykorzystania danych przez klienta}}</td><td>{{status.consequences|szacowane}}</td></tr>
+</tbody>
+</table>
+
+<h2>Co zrobiliśmy</h2>
+<ul><li data-each="measures">{{.item|działanie i godzina}}</li></ul>
+
+<h2>O co Państwa prosimy</h2>
+<ul><li data-each="requests">{{.item|na przykład: wymiana klucza API, sprawdzenie kont}}</li></ul>
+
+<h2>Kto decyduje o dalszych zawiadomieniach</h2>
+<p>To Państwo, jako administrator, oceniają ryzyko naruszenia praw lub wolności osób, których dane dotyczą, i decydują o zgłoszeniu naruszenia organowi nadzorczemu oraz o zawiadomieniu tych osób. Przekażemy informacje, które są do tego potrzebne. Nie kontaktujemy się z Państwa użytkownikami, chyba że poproszą nas Państwo o to na piśmie lub e-mailem.</p>
+<p data-if="subprocessor" data-label="do naruszenia doszło u dalszego podmiotu przetwarzającego">Do naruszenia doszło u dalszego podmiotu przetwarzającego: {{subprocessor_name|firma}}. Podmiot ten zawiadomił nas: {{subprocessor_informed|data i godzina}}.</p>
+
+<h2>Kontakt</h2>
+<p>{{contact.name|imię i nazwisko}}, {{contact.email|e-mail}}, {{contact.phone|telefon i godziny, w których ktoś odbiera}}. Wykaz rekordów, których dotyczy naruszenie: {{evidence|bezpieczny kanał przekazania albo: do kiedy go przekażemy}}.</p>
+<p>Zawiadomienie przedstawia fakty znane w chwili wysłania. Nie rozstrzyga o odpowiedzialności stron.</p>
+<aside class="note">Ostatnie zdanie jest zwyczajowe i uczciwe. Nie dodawaj kolejnych zastrzeżeń: strona wyłączeń odpowiedzialności w trakcie incydentu niszczy zaufanie, które dało szybkie zawiadomienie.</aside>
+</body>
+</html>

@@ -51,7 +51,7 @@ Copyleft duties in the GPL family start when you **distribute** (the GPL says "c
 | Run on your server, modified or combined | no duty | offer source of the modified work to users | no duty | no duty |
 | Ship a copy to users or customers | source of the combined work under the GPL | same, plus the network clause | library source, relinkability | source of MPL files |
 
-The FSF's own FAQ is the reference for these readings. Its site did not answer on the day of checking: read gnu.org/licenses/gpl-faq.html for the questions on aggregation, linking and network use before taking a decision on a GPL component.
+The FSF's own FAQ is the reference for these readings. Read https://www.gnu.org/licenses/gpl-faq.html for the questions on aggregation, linking and network use before taking a decision on a GPL component.
 
 ## 4. How the product ships, and what that means
 
@@ -147,7 +147,7 @@ Practical steps: add a LICENSE file with the full text and an SPDX identifier in
 
 ## 12. The Cyber Resilience Act
 
-Regulation (EU) 2024/2847 covers products with digital elements made available on the EU market. The duty to report actively exploited vulnerabilities began first, on 11 September 2026; the main obligations follow from 11 December 2027 (Art. 71). Check for later changes in the current text. It contains specific rules for free and open-source software and for the organisations that steward it. Whether a given SaaS, app or library is covered, and in which role, is a question for a lawyer: `regulated-product-check` has the screen. For this skill the practical link is the SBOM and a vulnerability-handling process for dependencies.
+Regulation (EU) 2024/2847 covers products with digital elements made available on the EU market. Its duties start in stages: Art. 71 names a day for the reporting duties (Art. 14) and a later one for the main obligations. Open the [current text](https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX:32024R2847), compare both with the day of your release, and look for amendments. A stage that has started is a duty now. One that has not goes into the release plan with its date. It contains specific rules for free and open-source software and for the organisations that steward it. Whether a given SaaS, app or library is covered, and in which role, is a question for a lawyer: `regulated-product-check` has the screen. For this skill the practical link is the SBOM and a vulnerability-handling process for dependencies.
 
 ## 13. Worked example (made up)
 

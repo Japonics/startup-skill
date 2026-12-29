@@ -10,7 +10,24 @@ Example (made-up figures):
         --one-off 1800 --contractor-day-rate 280 --contractor-days 18 --cash 60000 --burn 6500
 """
 import argparse
+import re
 import sys
+
+
+def number(raw):
+    """1500, 1500.50, 1500,50, 1 500,50 and 1.500,50 are clear. 1,500 and 1.500 are not, so they are refused."""
+    clean = re.sub(r"[\s\u00a0\u202f_']", "", raw)
+    if not isinstance(raw, (int, float)) and re.fullmatch(r"[-+]?[1-9]\d{0,2}[.,]\d{3}", clean):
+        raise argparse.ArgumentTypeError(f"'{raw}' can mean two numbers. Write 1500 or 1500.50, without a thousands separator.")
+    if re.fullmatch(r"[-+]?\d*\.?\d+", clean):
+        return float(clean)
+    if re.fullmatch(r"[-+]?\d+,(\d{1,2}|\d{4,})", clean) or re.fullmatch(r"[-+]?0,\d+", clean):
+        return float(clean.replace(",", "."))
+    if re.fullmatch(r"[-+]?\d{1,3}(\.\d{3})+,\d+", clean):
+        return float(clean.replace(".", "").replace(",", "."))
+    if re.fullmatch(r"[-+]?\d{1,3}(,\d{3})+\.\d+", clean):
+        return float(clean.replace(",", ""))
+    raise argparse.ArgumentTypeError(f"'{raw}' is not a clear number. Write 1500 or 1500.50, without a thousands separator.")
 
 
 def money(n, cur):
@@ -28,25 +45,27 @@ def main():
         epilog="No rates are built in. A lower contractor cost is not a reason to choose a contractor: "
                "if the work is a job in practice, the risk of back payments stays with the company.",
     )
-    p.add_argument("--gross", type=float, help="employee's gross pay per month")
-    p.add_argument("--employer-rate", type=float, default=None,
+    p.add_argument("--gross", type=number, help="employee's gross pay per month")
+    p.add_argument("--employer-rate", type=number, default=None,
                    help="what the employer pays on top of gross, in percent (country and year specific; required with --gross)")
-    p.add_argument("--extra-pay-rate", type=float, default=0.0,
+    p.add_argument("--extra-pay-rate", type=number, default=0.0,
                    help="pay on top of gross that itself carries employer contributions, in percent (for example a holiday allowance); default 0")
-    p.add_argument("--monthly-extras", type=float, default=0.0, help="other monthly costs: tools, payroll accounting, insurance; default 0")
-    p.add_argument("--one-off", type=float, default=0.0, help="one-off costs: laptop, recruiting, paid work samples; default 0")
-    p.add_argument("--contractor-day-rate", type=float, help="contractor's day rate, net of VAT")
-    p.add_argument("--contractor-days", type=float, help="contractor days per month")
-    p.add_argument("--contractor-monthly", type=float, help="or: contractor's monthly invoice, net of VAT")
+    p.add_argument("--monthly-extras", type=number, default=0.0, help="other monthly costs: tools, payroll accounting, insurance; default 0")
+    p.add_argument("--one-off", type=number, default=0.0, help="one-off costs: laptop, recruiting, paid work samples; default 0")
+    p.add_argument("--contractor-day-rate", type=number, help="contractor's day rate, net of VAT")
+    p.add_argument("--contractor-days", type=number, help="contractor days per month")
+    p.add_argument("--contractor-monthly", type=number, help="or: contractor's monthly invoice, net of VAT")
     p.add_argument("--months", type=int, default=12, help="period in months; default 12")
-    p.add_argument("--cash", type=float, help="cash in the bank today (optional, for runway)")
-    p.add_argument("--burn", type=float, help="net monthly burn today, costs minus income (optional, for runway)")
+    p.add_argument("--cash", type=number, help="cash in the bank today (optional, for runway)")
+    p.add_argument("--burn", type=number, help="net monthly burn today, costs minus income (optional, for runway)")
     p.add_argument("--currency", default="€", help="currency symbol; default €")
     a = p.parse_args()
 
     for name in ("gross", "employer_rate", "extra_pay_rate", "monthly_extras", "one_off",
                  "contractor_day_rate", "contractor_days", "contractor_monthly", "cash"):
         nonneg(name.replace("_", "-"), getattr(a, name))
+    if a.gross == 0:
+        sys.exit("--gross must be more than 0. Leave it out to look at the contractor alone.")
     if a.months < 1:
         sys.exit("--months must be at least 1.")
     cur = a.currency

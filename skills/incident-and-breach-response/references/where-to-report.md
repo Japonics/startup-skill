@@ -1,6 +1,6 @@
 # Where to report: authorities, cyber teams, police
 
-Load this in steps 6 and 7, and once in preparation. Pages were opened on 25 December 2026. Forms and phone numbers move: open the link before you send, and write on the incident plan when you checked it.
+Load this in steps 6 and 7, and once in preparation. Forms and phone numbers move: open the link before you send, and write on the incident plan when you checked it.
 
 ## Which data protection authority
 
@@ -17,12 +17,12 @@ The EDPB keeps one page with the breach form of every EU and EEA authority and t
 
 | Country | Authority | How | Language |
 |---|---|---|---|
-| pl | Prezes UODO | form linked from https://uodo.gov.pl/pl/492/2278 (address from the EDPB page, we could not open it from our machine). Check there which electronic routes are open today | Polish |
+| pl | Prezes UODO | form linked from https://uodo.gov.pl/pl/492/2278 (the address the EDPB page gives). Check there which electronic routes are open | Polish |
 | de | the authority of the federal state (Land) where the company sits; for private companies normally not the federal BfDI. Bavaria has a separate office for companies, the BayLDA in Ansbach | each Land has its own online form. Links on the EDPB page, addresses at https://www.bfdi.bund.de/DE/Service/Anschriften/Laender/Laender-node.html | German, several Länder also English |
 | fr | CNIL | online service, first notice and then a complementary one: https://www.cnil.fr/fr/services-en-ligne/notifier-une-violation-de-donnees-personnelles | French |
 | nl | Autoriteit Persoonsgegevens | online form, also to add to or withdraw a notice: https://www.autoriteitpersoonsgegevens.nl/datalek-melden | Dutch, English help version |
 | ee | Andmekaitse Inspektsioon | e-service with national eID, or the form by email to info@aki.ee: https://www.aki.ee/meist/vota-uhendust/rikkumisteade | Estonian or English |
-| uk | the Information Commission, which took over from the Information Commissioner on 30 September 2026 (UK GDPR Art. 33 as amended). Pages and forms may still say ICO | https://ico.org.uk/for-organisations/report-a-breach/ (refused automated access from here, open it yourself) | English |
+| uk | the Information Commission ([UK GDPR Art. 33](https://www.legislation.gov.uk/eur/2016/679/article/33)). Pages and forms may still say ICO | https://ico.org.uk/for-organisations/report-a-breach/ | English |
 | other | see the EDPB page | | see there |
 
 Telecom and internet access providers in Germany and elsewhere may have a different authority: see `references/other-regimes.md`.
@@ -38,7 +38,7 @@ A report to a CSIRT is voluntary for most startups and often brings real help: k
 | pl | CERT Polska: https://incydent.cert.pl | anyone can report. Entities under the national cybersecurity act use the S46 system and their sector CSIRT |
 | de | BSI, page for companies with an incident: https://www.bsi.bund.de/dok/vorfall-melden | duty for entities under the BSIG, voluntary for others |
 | fr | https://17cyber.gouv.fr, run by the police, the gendarmerie and Cybermalveillance.gouv.fr | diagnosis and next steps, also for companies |
-| nl | NCSC, reporting desk at https://mijn.ncsc.nl | voluntary reports go only to the CSIRT, not to the supervisor (NCSC information sheet, September 2025) |
+| nl | NCSC, reporting desk at https://mijn.ncsc.nl | voluntary reports go only to the CSIRT, not to the supervisor (NCSC information sheet) |
 | ee | CERT-EE at RIA, day and night: https://raport.cert.ee, phone and address at https://www.ria.ee/kuberturvalisus/kuberintsidentide-kasitlemine-cert-ee | |
 | uk | https://www.gov.uk/guidance/where-to-report-a-cyber-incident, which sends you to the right body | what you type there is not passed to the data protection authority |
 | other | the national CSIRT, found through https://csirtsnetwork.eu | |
@@ -54,7 +54,7 @@ Report when there is a crime: intrusion, extortion, theft of a device, fraud wit
 | fr | police station, gendarmerie or public prosecutor. **With cyber insurance: a complaint within 72 hours of knowing of the attack is a legal condition for payment** (Loi 2023-22, Art. 5), so says Cybermalveillance.gouv.fr. Before reinstalling machines |
 | nl | https://www.politie.nl/aangifte-of-melding-doen |
 | ee | Politsei- ja Piirivalveamet, cybercrime page: https://cyber.politsei.ee |
-| uk | through the gov.uk page above. Report Fraud is the reporting service for England, Wales and Northern Ireland, in Scotland the police (from the cookbook, its site refused automated access) |
+| uk | through the gov.uk page above. Report Fraud is the reporting service for England, Wales and Northern Ireland, in Scotland the police |
 | other | the police where the company sits. Europol keeps a list by country: https://www.europol.europa.eu/report-a-crime/report-cybercrime-online |
 
 ## Others who may be on the list

@@ -15,10 +15,10 @@
         "opened": "2026-12-24"
       },
       {
-        "title": "Wikipedia: Crossing the Chasm (Geoffrey A. Moore, 1991, revised 1999 and 2014)",
-        "url": "https://en.wikipedia.org/wiki/Crossing_the_Chasm",
-        "note": "Publication facts and the core argument used here: focus on one customer group at a time and use each as the base for the next. The book itself was not opened; only this summary.",
-        "opened": "2026-12-24"
+        "title": "Geoffrey A. Moore: Crossing the Chasm (author's page on the book)",
+        "url": "https://geoffreyamoore.com/book/crossing-the-chasm/",
+        "note": "The idea used here: focus on one customer group at a time and use each as the base for the next.",
+        "opened": "2026-12-28"
       }
     ]
   },
@@ -73,8 +73,8 @@
         "opened": "2026-12-24"
       },
       {
-        "title": "Directive 2005/29/EC on unfair commercial practices, consolidated version of 28 May 2022",
-        "url": "https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02005L0029-20220528",
+        "title": "Directive 2005/29/EC on unfair commercial practices",
+        "url": "https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX:32005L0029",
         "note": "Art. 6 misleading actions, Art. 7(6) reviews, Art. 12 substantiation, Annex I points 1, 2, 4, 7, 20, 23b and 23c.",
         "opened": "2026-12-24"
       },
@@ -87,11 +87,11 @@
     ]
   },
   {
-    "topic": "Law: later amendment",
+    "topic": "Law: environmental claims",
     "sources": [
       {
         "title": "Directive (EU) 2024/825 on empowering consumers for the green transition (EUR-Lex)",
-        "url": "https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:32024L0825",
+        "url": "https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX:32024L0825",
         "note": "what was added on environmental claims, labels and software updates, and Art. 4 on application",
         "opened": "2026-12-25"
       }

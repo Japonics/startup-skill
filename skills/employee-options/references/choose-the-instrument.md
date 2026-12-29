@@ -1,6 +1,6 @@
 # Choose the instrument
 
-State of the law: 27 December 2026. Read `tax-by-country.md` for the conditions and `form-by-country.md` for the paperwork. A tax adviser confirms the choice before anybody hears a number.
+Read `tax-by-country.md` for the conditions, with the link to each act, and `form-by-country.md` for the paperwork. A tax adviser confirms the choice before anybody hears a number.
 
 ## First question: is equity the right tool
 
@@ -36,7 +36,7 @@ The words mean different things to different people. Write down in one sentence 
 | Germany | AG | Conditional capital under AktG § 192 and § 193 with a specialist | |
 | France | SAS, SA | BSPCE, if every condition is met on the day of the grant | Free shares, when the price should be zero. BSPCE are not for freelancers |
 | France | SARL | Neither works: convert first or pay a bonus | |
-| Netherlands | BV | SARs (virtual) for the first people. Real options with the start-up rule from 1 January 2027, only after both decisions of the authorities | A STAK, when several people should hold economic rights without votes |
+| Netherlands | BV | SARs (virtual) for the first people. Real options with the start-up rule, once it applies on the day of the grant and both decisions of the authorities exist | A STAK, when several people should hold economic rights without votes |
 | Estonia | OÜ | Real options with at least three years between grant and acquisition | Virtual units only for people for whom the rule does not work: they are taxed as salary |
 | UK | Ltd | EMI options | Growth shares or unapproved options when the company, the person or the trade does not qualify |
 | Other | any | Virtual options | Ask the adviser: is there a rule that taxes only the sale, who qualifies, does the grant need a filing? |

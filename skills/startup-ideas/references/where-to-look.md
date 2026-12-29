@@ -41,7 +41,7 @@ A problem only the founder has is a start. The next step is finding others with 
 
 Friedman warns that this recipe leads founders astray when the passion has no path to a business. Use it to choose between candidates, not to generate them.
 
-### 4. What changed recently
+### 4. What has changed
 
 A new law, a new duty, a technology that became cheap, a new platform, a new habit. Ask: who has to work differently because of it, and what do they do today?
 
@@ -72,21 +72,21 @@ Last on the list because it leads to ideas the founder has no experience in. Use
 
 Y Combinator publishes a list of areas it would like to fund, and renews it regularly. Y Combinator says the list is a sample and that founders do not need to work on these ideas to apply.
 
-How to use it: as a view of what one large US investor thinks has recently become possible, read after the founder's own log, never as a menu. An idea taken from a list comes without the founder's knowledge of the problem, which is the thing the first recipe exists to supply. Open the page for the current list: https://www.ycombinator.com/rfs
+How to use it: as a view of what one large US investor thinks has become possible, read after the founder's own log, never as a menu. An idea taken from a list comes without the founder's knowledge of the problem, which is the thing the first recipe exists to supply. Open the page for the current list: https://www.ycombinator.com/rfs
 
 ## Regulation as a source of change in Europe
 
-Kevin Hale of Y Combinator counts a change in the law among the properties of a good problem, because it makes many organisations act at once. EU law does this on a published timetable. Two examples of the form. Read the current dates at the source before building on either:
+Kevin Hale of Y Combinator counts a change in the law among the properties of a good problem, because it makes many organisations act at once. EU law does this on a published timetable. Two examples of the form. Read the dates, and who is exempt, at the source before building on either:
 
-| Change | Status and where the date stands | Who has to act | Source |
+| Change | Where the dates stand | Who has to act | Who is exempt |
 |---|---|---|---|
-| European Accessibility Act: accessibility requirements for listed products and services, among them e-commerce, banking services, e-books and ticketing | In force when this was written. Directive (EU) 2019/882, Art. 31(2), and the national act | Businesses selling those products and services to consumers in the EU | EUR-Lex, European Commission |
-| VAT in the Digital Age: digital reporting based on e-invoicing for cross-border business-to-business supplies | Adopted, applies in stages, main duties still ahead when this was written. Timetable: https://taxation-customs.ec.europa.eu/taxation/vat/vat-digital-age-vida_en | Businesses trading across EU borders, their accountants and software suppliers | European Commission, Taxation and Customs Union |
+| European Accessibility Act: accessibility requirements for listed products and services, among them e-commerce, banking services, e-books and ticketing | [Directive (EU) 2019/882](https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX:32019L0882), Art. 31 and 32, and the national act | Businesses selling those products and services to consumers in the EU | Microenterprises that provide services (Art. 4(5)); the definition is in Art. 3(23). An idea sold to one-person shops or small studios has no legal push behind it. `accessibility-check` has the detail |
+| VAT in the Digital Age: digital reporting based on e-invoicing for cross-border business-to-business supplies | Stages in [Directive (EU) 2025/516](https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX:32025L0516) and on the Commission's [timetable](https://taxation-customs.ec.europa.eu/taxation/vat/vat-digital-age-vida_en) | Businesses trading across EU borders, their accountants and software suppliers | Read per stage in the directive |
 
 How to work with this source:
 
 1. Ask the founder which rules their industry is preparing for. They usually know before any list does.
-2. Confirm the rule and its date at the primary source: EUR-Lex for the act, the Commission's page for the timetable, the national regulator for the local version.
+2. Confirm the rule, its date and its exemptions at the primary source: EUR-Lex for the act, the Commission's page for the timetable, the national regulator for the local version. Take the exempt buyers out before you count the market.
 3. Ask the ordinary questions: who exactly has to do something new, what do they do today, what does it cost, who pays.
 
 Three warnings. Dates move: the EU has postponed and amended obligations before, so an idea that depends on one deadline carries that risk, and the brief must say so. A duty creates demand for the cheapest way to comply, which is often an accountant or a module from an existing supplier, not a new product. And a founder who has never worked in the regulated industry is in recipe 7, not recipe 4.

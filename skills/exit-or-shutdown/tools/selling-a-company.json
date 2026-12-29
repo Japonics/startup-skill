@@ -5,84 +5,68 @@
     "pl": "Ile zostanie Ci ze sprzedaży",
     "en": "What you keep from the sale"
   },
+  "intro": {
+    "en": "Take the tax rates for a sale of shares from the tax authority of the country where you pay tax. The tool does not know them.",
+    "pl": "Stawki podatku od sprzedaży udziałów weź ze strony administracji skarbowej kraju, w którym płacisz podatek. Narzędzie ich nie zna."
+  },
   "inputs": [
     {
-      "id": "country",
+      "id": "rate",
       "label": {
-        "pl": "Kraj, w którym rozliczasz podatek",
-        "en": "Country where you pay tax"
-      },
-      "value": 7,
-      "options": [
-        {
-          "label": {
-            "pl": "Polska",
-            "en": "Poland"
-          },
-          "value": 1
-        },
-        {
-          "label": {
-            "pl": "Niemcy",
-            "en": "Germany"
-          },
-          "value": 2
-        },
-        {
-          "label": {
-            "pl": "Francja",
-            "en": "France"
-          },
-          "value": 3
-        },
-        {
-          "label": {
-            "pl": "Holandia",
-            "en": "Netherlands"
-          },
-          "value": 4
-        },
-        {
-          "label": {
-            "pl": "Estonia",
-            "en": "Estonia"
-          },
-          "value": 5
-        },
-        {
-          "label": {
-            "pl": "Wielka Brytania",
-            "en": "United Kingdom"
-          },
-          "value": 6
-        },
-        {
-          "label": {
-            "pl": "Inny kraj",
-            "en": "Another country"
-          },
-          "value": 7
-        }
-      ]
-    },
-    {
-      "id": "own",
-      "label": {
-        "pl": "Stawka podatku w innym kraju",
-        "en": "Tax rate in another country"
+        "en": "Tax rate on the gain",
+        "pl": "Stawka podatku od zysku"
       },
       "hint": {
-        "pl": "Liczy się tylko po wyborze „Inny kraj”. 25% to założenie, sprawdź swoją stawkę",
-        "en": "Used only with \"Another country\". 25% is an assumption, check your own rate"
+        "en": "Read it on the tax authority's page today. There is no default.",
+        "pl": "Odczytaj dziś na stronie administracji skarbowej. Nie ma wartości domyślnej."
       },
       "unit": {
-        "pl": "%",
-        "en": "%"
+        "en": "%",
+        "pl": "%"
       },
+      "required": true,
       "value": 25,
       "min": 0,
-      "max": 60,
-      "step": 0.5
+      "max": 100,
+      "step": 0.001
+    },
+    {
+      "id": "band",
+      "label": {
+        "en": "That rate applies up to this gain",
+        "pl": "Ta stawka działa do tego zysku"
+      },
+      "hint": {
+        "en": "0 when there is one rate only.",
+        "pl": "0, gdy jest tylko jedna stawka."
+      },
+      "unit": {
+        "en": "€",
+        "pl": "€"
+      },
+      "value": 0,
+      "min": 0,
+      "max": 1000000000.0,
+      "step": 1
+    },
+    {
+      "id": "high",
+      "label": {
+        "en": "Rate on the gain above that",
+        "pl": "Stawka od zysku powyżej tej kwoty"
+      },
+      "hint": {
+        "en": "Include a surtax, a solidarity levy or a minimum tax on high incomes.",
+        "pl": "Uwzględnij podatek dodatkowy, daninę solidarnościową lub podatek minimalny od wysokich dochodów."
+      },
+      "unit": {
+        "en": "%",
+        "pl": "%"
+      },
+      "value": 0,
+      "min": 0,
+      "max": 100,
+      "step": 0.001
     },
     {
       "id": "price",
@@ -216,7 +200,7 @@
         "pl": "Szacowany podatek",
         "en": "Estimated tax"
       },
-      "formula": "country == 1 ? gain * 0.19 + max(0, gain - 225000) * 0.04 : country == 2 ? gain * 0.285 : country == 3 ? gain * 0.314 + max(0, min(gain, 500000) - 250000) * 0.03 + max(0, gain - 500000) * 0.04 : country == 4 ? min(gain, 68843) * 0.235 + max(0, gain - 68843) * 0.29 : country == 5 ? gain * 0.22 : country == 6 ? gain * 0.24 : gain * own / 100",
+      "formula": "band > 0 ? min(gain, band) * rate / 100 + max(0, gain - band) * high / 100 : gain * rate / 100",
       "format": "money",
       "currency": "EUR"
     },
@@ -238,6 +222,14 @@
     "net"
   ],
   "verdicts": [
+    {
+      "when": "band > 0 && high == 0",
+      "tone": "bad",
+      "text": {
+        "en": "You gave a limit for the first rate but no rate above it. Enter the higher rate.",
+        "pl": "Podany jest limit pierwszej stawki, ale brakuje stawki powyżej. Wpisz wyższą stawkę."
+      }
+    },
     {
       "when": "net <= 0",
       "tone": "bad",
@@ -264,10 +256,9 @@
     }
   ],
   "note": {
-    "en": "Historical rates, December 2026, not current. A simplification for an individual who sells shares in one year, with no other income, holding company or investor preferences. Poland: 19% plus a 4% levy above PLN 1 million, here €225,000. Germany: the top rate on 60% of the gain, no church tax. France: the flat rate plus the high-income contribution for a single person. Netherlands: rates published for 2027. United Kingdom: 24%, without Business Asset Disposal Relief. Adviser costs do not reduce the tax here. Check the current rates and the result with a tax adviser.",
-    "pl": "Stawki historyczne z grudnia 2026, nieaktualne. Uproszczenie dla osoby fizycznej, która sprzedaje udziały w jednym roku, bez innych dochodów, holdingu i preferencji inwestorów. Polska: 19% i 4% daniny powyżej 1 mln zł, tu 225 tys. euro. Niemcy: najwyższa stawka od 60% zysku, bez podatku kościelnego. Francja: ryczałt i danina od wysokich dochodów dla jednej osoby. Holandia: stawki ogłoszone na 2027 rok. Wielka Brytania: 24%, bez ulgi BADR. Koszty doradców nie pomniejszają tu podatku. Aktualne stawki i wynik sprawdź z doradcą podatkowym."
+    "en": "A simplification for an individual who sells shares in one year, with no other income, holding company or investor preferences. Adviser costs do not reduce the tax here. Ask a tax adviser before signing whether the earn-out is taxed at once, and which reliefs need a step taken before the sale.",
+    "pl": "Uproszczenie dla osoby fizycznej, która sprzedaje udziały w jednym roku, bez innych dochodów, holdingu i preferencji inwestorów. Koszty doradców nie obniżają tu podatku. Przed podpisaniem zapytaj doradcę podatkowego, czy earn-out jest opodatkowany od razu i które ulgi wymagają kroku przed sprzedażą."
   },
-  "historical": true,
   "article": {
     "title": {
       "pl": "Jak sprzedać firmę",

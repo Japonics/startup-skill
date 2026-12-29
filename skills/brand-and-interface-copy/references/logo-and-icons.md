@@ -1,6 +1,6 @@
 # Logo, icons and who owns them
 
-Load this in workflow steps 2 to 5. Written in December 2026.
+Load this in workflow steps 2 to 5.
 
 ## What is enough to launch
 
@@ -58,7 +58,7 @@ Susan Kare designed the icons and fonts of the first Macintosh. In a talk for Y 
 | `icon-maskable-512.png` | 512 by 512, mark inside a central safe zone | Android adaptive icons |
 | `og-image.png` | wide image for link previews | chats and social posts |
 
-The pixel sizes for the touch icon and manifest icons are the common convention on the check date, not taken from one standard we opened: confirm against the platform you target. The manifest's `icons` entries take `src`, `sizes`, `type` and an optional `purpose` (`any`, `maskable`, `monochrome`), as MDN documents. App store icons have their own specifications from Apple and Google, which we did not open.
+The pixel sizes for the touch icon and manifest icons are a common convention, not one standard: confirm them in the guidelines of the platform you target. The manifest's `icons` entries take `src`, `sizes`, `type` and an optional `purpose` (`any`, `maskable`, `monochrome`), as MDN documents. App store icons have their own specifications from Apple and Google, which we did not open.
 
 For search results Google asks for a square favicon, at least 8 by 8 pixels and preferably larger than 48 by 48, at a stable address that its crawlers can fetch, one per hostname. It can take days to weeks to appear and is not guaranteed.
 
@@ -78,7 +78,7 @@ General information. Copyright and contract rules differ by country and none of 
 | An employee, as part of the job | national law often gives the employer rights, with differences | check the employment contract |
 | A freelancer or agency | the maker keeps the copyright by default; paying the invoice does not move it | a written contract that transfers the economic rights or grants an exclusive licence without time or territory limits, lists the uses, and allows changes. In some countries the wording has to follow statutory forms |
 | A logo maker or template site | you get a licence, not ownership, and others may get the same mark | read the licence before filing it as a trade mark. The cookbook warns that the same mark may be sold to a hundred companies |
-| An AI generator | whether copyright exists at all is uncertain. The cookbook reports a first-instance judgment in Munich in February 2026 that refused protection to three AI-made logos, and the supplier terms pass on only whatever rights exist | use AI for sketches; redraw the chosen mark by hand as vectors; keep sketches and decisions as a record; protect the sign as a trade mark, which does not depend on who drew it |
+| An AI generator | whether copyright exists at all is uncertain. Courts look for a person's own creative choices in the result; a prompt and a selection may not be enough, and a first-instance court in Munich refused protection to three AI-made logos. `ip-and-open-source` says where to read the case law. The supplier's terms pass on only whatever rights exist | use AI for sketches; redraw the chosen mark by hand as vectors; keep sketches and decisions as a record; protect the sign as a trade mark, which does not depend on who drew it |
 
 Whatever the route: fonts have licences too. System fonts and fonts from office packages are not automatically cleared for a logo. Ask the designer for a list of fonts and licences and whether AI was used.
 

@@ -1,6 +1,6 @@
 # Application craft and blind review
 
-Load this at steps 5 and 6 of the workflow: writing the application and reviewing it against the programme's own criteria.
+Load this at steps 6 and 7 of the workflow: writing the application and reviewing it against the programme's own criteria.
 
 ## Contents
 

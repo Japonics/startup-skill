@@ -12,7 +12,14 @@ metadata:
 # Brand basics and interface copy
 
 <!-- review:start -->
-> **Review required.** The result is a working draft, not legal, tax or accounting advice. Before the founder publishes, signs, files or pays anything based on it, a lawyer qualified in the right country must check it. Say this in your reply every time, and keep the draft status line at the top of each document until the founder names who reviewed it and when.
+> **Review required.** This skill makes a base to work from, not a document ready to use, and it does not replace a lawyer. Never call a result final, safe, compliant or ready to sign. Keep the draft status line at the top of each document until the founder names who reviewed it and when.
+>
+> **End every reply that has a legal, tax or accounting side with this note**, in the founder's language, also when you only answer a question and write no file. Fill in the brackets:
+>
+> - English: "This is a starting point, not legal or tax advice and not a document ready to use. Confirm it with a lawyer in [country] before you publish, sign, file or pay. Ask first about: [the points that matter most here]."
+> - Polish: "To baza do dalszej pracy, a nie porada prawna ani podatkowa i nie dokument gotowy do użycia. Potwierdź to z prawnikiem ([kraj]), zanim coś opublikujesz, podpiszesz, złożysz lub zapłacisz. Zapytaj najpierw o: [najważniejsze punkty]."
+>
+> **Check the law on the day.** This skill gives rules, article numbers and places, not the state of the law today. Before you rely on a rule, open its text through `references/official-sources.md`, see whether it applies and since when, and write the page and the day into the result.
 <!-- review:end -->
 
 The founder leaves with a name that has passed three checks, a mark and icon files they can ship today, one page of rules for how the company looks and sounds, and their real screens rewritten so that a stranger understands every button and every error. This skill does not design a finished identity, does not clear a name legally, and does not polish words on a product nobody has used yet beyond what launch needs.
@@ -24,8 +31,8 @@ The founder leaves with a name that has passed three checks, a mark and icon fil
 3. **Known, assumed, unknown.** Mark every important statement as one of the three. An assumption is never written as a fact.
 4. **Say the uncomfortable thing.** If the evidence says stop, wait or start over, say so first and plainly, then show the evidence.
 5. **Nothing invented.** No made-up numbers, quotes, customers, statistics, legal provisions or links. If you cannot support it, say what to check and where.
-6. **No stale figures.** Programme amounts, deadlines, prices, tax rates and fees change, so this skill leaves them out or marks them as historical. Before you state a current figure, open the official page and say where and when you read it. If you cannot open it, give the link and no number.
-7. **A specialist must check it.** This is general information, not legal, tax, financial or medical advice. When the result has legal, tax or accounting effect, tell the founder plainly that a lawyer, tax adviser or accountant in the right country must review it before they publish, sign, file or pay, and say what to bring.
+6. **Nothing stale.** Laws, rates, fees, deadlines, prices, programme terms and platform rules change, so this skill gives the rule and the place to read it, not today's state. Before you say that a rule applies now, or name a current figure, open the official page and say where and when you read it. If you cannot open it, give the link and say the point is unchecked.
+7. **A base, not a finished document.** Everything here is general information and working material, not legal, tax, financial or medical advice, and never ready to use as it is. Whenever an answer has a legal, tax or accounting side, a short answer in chat included, end it with a note in the founder's language: this is a starting point, a lawyer, tax adviser or accountant in the right country must confirm it before they publish, sign, file or pay, and these are the points to ask about.
 8. **Protect people's data.** Do not put customers' or employees' personal data, secrets or credentials into prompts, searches or files you publish.
 9. **Do the work.** Ask at most five questions, then produce the result. Prefer a finished draft with marked gaps over a list of things the founder could do.
 
@@ -65,7 +72,7 @@ If the name is not final, do step 1 and stop the brand half there. Money spent o
 
 8. **Rewrite, screen by screen.** For each string: before, after, the rule. Use the patterns in the reference for buttons, empty states, errors, confirmations of destructive actions, waiting, onboarding and transactional emails. For each real error run the cookbook builder so the message has all four parts: what failed, why, what happened to data and money, what now. Keep what the user typed. Never joke in a bad moment: the reference tells why, with Susan Kare's two stories. Where a text reveals something about a person (whether an account exists), prefer the safe wording.
 
-9. **Check the texts the law decides.** The button that places a paid consumer order must say so in words: Directive 2011/83/EU Art. 8(2), with national wording in the country table of the reference. If the founder sells to consumers online, find that button and fix it, and note the withdrawal function required for online contracts. Then hand over to `terms-of-service`. The cookbook article is marked as not yet reviewed by a lawyer.
+9. **Check the texts the law decides.** The button that places a paid consumer order must say so in words: Directive 2011/83/EU Art. 8(2), with national wording in the country table of the reference. Open the article of each country sold to, there or through `references/official-sources.md`, and note page and day in the deck. If the founder sells to consumers online, find that button and fix it, and note the withdrawal function required for online contracts. Then hand over to `terms-of-service`. The cookbook article is marked as not yet reviewed by a lawyer.
 
 10. **Prepare for translation.** Load `references/writing-for-translation.md`. Mark every string with a count (plural forms), every string built from pieces (word order), every short label (length growth), and the form of address per language. Add a context note for each string a translator could misread. Done when the copy deck has a "notes for translators" column filled for those strings.
 
@@ -124,7 +131,7 @@ Write to `startup/brand/`:
 - Do buttons name the action and its object, with no bare "OK" or "Submit" on anything that deletes, sends or charges?
 - Is the form of address decided per language and used consistently?
 - Are strings with counts and concatenation flagged for the translator?
-- If consumers pay online: does the order button meet the wording rule for each country sold to?
+- If consumers pay online: does the order button meet the wording rule for each country sold to, with the page and the day the article was read?
 - Are all examples you added marked as made up, and nothing claimed about user research that was not done?
 
 ## When to bring in a specialist

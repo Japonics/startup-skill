@@ -7,7 +7,7 @@ submits a form, never runs JavaScript and sends nothing it found anywhere.
 
 What it reports (rule names in brackets):
   high    boxes ticked in advance [preticked], several purposes in one box [bundled], a marketing box that
-          is required [required-marketing], unnamed partners [unnamed-partners], marketing consent hidden in
+          is required [required-marketing], pay history in a job application [field], unnamed partners [unnamed-partners], marketing consent hidden in
           a sentence [implied-marketing], forms sent over http [insecure]
   medium  "I accept the privacy policy" [accept-policy], consent without a purpose [vague-consent], no link to
           the privacy policy next to the form [no-privacy-link], personal data in the address [data-in-url],
@@ -108,7 +108,8 @@ FIELDS = [  # order matters: the first match wins
     ("nationality", rx(r"nationalit", r"citizenship", r"obywatelstw", r"staatsangeh", r"kodakondsus")),
     ("gender or title", rx(r"\bgender\b", r"\bsex\b", r"\bp[łl]e[ćc]\b", r"geschlecht", r"\banrede\b", r"\bcivilit[ée]\b", r"\bgeslacht\b", r"\bsugu\b", r"salutation")),
     ("date of birth", rx(r"birth", r"\bdob\b", r"\bbday\b", r"urodzeni", r"urodzin", r"geburt", r"naissance", r"geboorte", r"s[üu]nni")),
-    ("salary", rx(r"salary", r"wynagrodzeni", r"\bgehalt", r"salaire", r"\bsalaris", r"\bpalk")),
+    ("salary", rx(r"salary", r"\bpay.?history", r"(?:current|present|previous|last|past|expected|desired).?(?:pay|wage|compensation|remuneration)\b", r"wynagrodzeni", r"zarobk",
+                  r"gehalt", r"salaire", r"r[ée]mun[ée]ration", r"\bsalaris", r"\bpalk", r"\bpalga", r"t[öo][öo]tasu")),
     ("password", rx(r"password", r"has[łl]o\b", r"passwort", r"mot.de.passe", r"wachtwoord", r"parool")),
     ("email", rx(r"e-?mail", r"courriel", r"e-?post")),
     ("phone", rx(r"phone", r"\btel\b", r"mobile", r"telefon", r"t[ée]l[ée]phone", r"kom[óo]rk", r"handy", r"whatsapp")),
@@ -122,6 +123,10 @@ FIELDS = [  # order matters: the first match wins
     ("name", rx(r"\bname\b", r"first.?name", r"last.?name", r"full.?name", r"surname", r"\bimi[ęe]", r"nazwisk", r"vorname", r"nachname", r"pr[ée]nom", r"\bnom\b", r"\bnaam\b", r"achternaam", r"\bnimi\b")),
     ("message", rx(r"message", r"comment", r"question", r"wiadomo[śs][ćc]", r"nachricht", r"bericht", r"s[õo]num")),
 ]
+PAY_PAST = rx(r"\b(?:current|present|previous|last|past|earlier|former|existing)", r"history", r"\bobecn", r"poprzedn", r"dotychczas", r"ostatni", r"\baktuell", r"derzeitig", r"\bjetzig",
+              r"bisherig", r"vorherig", r"fr[üu]her", r"\bletzt", r"actuel", r"pr[ée]c[ée]dent", r"derni[èe]r", r"ant[ée]rieur", r"huidig", r"\bvorig", r"laatst", r"eerder",
+              r"praegu", r"eelmi", r"\bsenise", r"\bsenine", r"viima")
+PAY_WANTED = rx(r"expect", r"desired", r"oczekiwa", r"vorstellung", r"wunsch", r"erwart", r"pr[ée]tention", r"souhait", r"attend", r"gewenst", r"verwacht", r"soovi", r"ootus", r"oodatav")
 PERSONAL = {name for name, _ in FIELDS} - {"company size", "budget", "company", "message", "tax number", "password"} | {"message", "file"}
 SENSITIVE = {"national identity number", "religion or belief", "health", "marital status or children", "nationality", "gender or title"}
 NOT_NEEDED = {
@@ -616,6 +621,16 @@ def check_form(page, report, first, last, real, options, name_hint):
         if kind in SENSITIVE:
             level = "medium" if control.required else "review"
             add(level, "field", line, f"asks for {kind}{' (required)' if control.required else ''}", "Usually not needed and often protected. Delete it, or write down why and check references/special-cases.md.")
+        elif kind == "salary" and purpose == "job application":
+            words = " ".join([re.sub(r"[_\-.]+", " ", re.sub(r"([a-z])([A-Z])", r"\1 \2", str(control.node.get("name") or "") + " " + str(control.node.get("id") or ""))),
+                              control.label, page.attribute(control.node, "placeholder")])
+            past, wanted = bool(PAY_PAST.search(words)), bool(PAY_WANTED.search(words))
+            if past and not wanted:
+                add("high", "field", line, "asks an applicant for current or earlier pay",
+                    "Delete it. An employer may not ask applicants about their pay history (Directive (EU) 2023/970 Art. 5(2), through national law; Poland: Labour Code Art. 22(1) § 1(6)). Ask what pay they expect, if you need it.")
+            elif past == wanted:
+                add("review", "field", line, "asks an applicant about pay, and the script cannot tell whether it means the past or the expected pay",
+                    "Say \"expected pay\" and nothing else. A question about current or earlier pay has to go (Directive (EU) 2023/970 Art. 5(2)).")
         elif kind in NOT_NEEDED.get(purpose, ()):
             add("medium" if control.required else "review", "field", line, f"asks for {kind} in a {purpose} form{' (required)' if control.required else ''}",
                 "Test: without this field, can we still do what the person asked? If yes, delete it or make it optional with a reason.")

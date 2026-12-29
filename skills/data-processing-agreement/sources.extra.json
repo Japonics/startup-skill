@@ -34,13 +34,13 @@
       {
         "title": "European Commission: Adequacy decisions",
         "url": "https://commission.europa.eu/law/law-topic/data-protection/international-dimension-data-protection/adequacy-decisions_en",
-        "note": "The list of adequate countries on 24 December 2026, the UK renewal of 19 December 2025, Brazil (27 January 2026), the Korea review, the Kenya statement.",
+        "note": "The list of adequate countries and the scope of each decision: the page to open before naming a country.",
         "opened": "2026-12-24"
       },
       {
         "title": "European Commission: Standard contractual clauses for international transfers",
         "url": "https://commission.europa.eu/law/law-topic/data-protection/international-dimension-data-protection/standard-contractual-clauses-scc_en",
-        "note": "Scope of Decision 2021/914, the Q&A of 25 May 2022, and the two further sets of clauses under development.",
+        "note": "Scope of Decision 2021/914, the questions and answers, and any further sets of clauses.",
         "opened": "2026-12-24"
       },
       {
@@ -57,7 +57,7 @@
       {
         "title": "CNIL: Le registre des activités de traitement",
         "url": "https://www.cnil.fr/fr/RGPD-le-registre-des-activites-de-traitement",
-        "note": "Content of the controller's and the processor's record, how narrow the under-250 exemption is, list by purpose and not by software, two separate records.",
+        "note": "Content of the controller's and the processor's record, how narrow the headcount exemption is, list by purpose and not by software, two separate records.",
         "opened": "2026-12-24"
       },
       {
@@ -74,7 +74,7 @@
       {
         "title": "Anthropic Privacy Center: Is my data used for model training? (commercial)",
         "url": "https://privacy.claude.com/en/articles/7996868-is-my-data-used-for-model-training",
-        "note": "Default of no training on commercial products, the feedback exception with 5-year storage, the admin setting that disables feedback.",
+        "note": "Default of no training on commercial products, the feedback exception and its longer storage, the admin setting that disables feedback.",
         "opened": "2026-12-24"
       },
       {
@@ -92,7 +92,7 @@
       {
         "title": "OpenAI: Enterprise privacy",
         "url": "https://openai.com/enterprise-privacy/",
-        "note": "No training by default on business plans and the API, 30-day API retention, zero data retention for eligible endpoints, DPA availability.",
+        "note": "No training by default on business plans and the API, API retention, zero data retention for eligible endpoints, DPA availability.",
         "opened": "2026-12-24"
       },
       {
@@ -108,13 +108,13 @@
     "sources": [
       {
         "title": "Regulation (EU) 2016/679, Art. 28",
-        "url": "https://publications.europa.eu/resource/celex/32016R0679",
+        "url": "https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX:32016R0679",
         "note": "Points (a) to (h) of Art. 28(3), checked clause by clause against assets/dpa.html.",
         "opened": "2026-12-25"
       },
       {
         "title": "Commission Implementing Decision (EU) 2021/915",
-        "url": "https://publications.europa.eu/resource/celex/32021D0915",
+        "url": "https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX:32021D0915",
         "note": "Read to say when the Commission's clauses are the better choice. No wording was copied.",
         "opened": "2026-12-25"
       }
@@ -131,9 +131,15 @@
       },
       {
         "title": "Kodeks cywilny, consolidated text",
-        "url": "https://api.sejm.gov.pl/eli/acts/DU/1964/93/text/U/D19640093Lj.pdf",
-        "note": "Art. 78 and 78[1] form, Art. 473 § 2 intentional damage, Art. 484 contractual penalty",
-        "opened": "2026-12-25"
+        "url": "https://api.sejm.gov.pl/eli/acts/DU/2026/795/text.pdf",
+        "note": "Art. 73 to 78[1] form of a declaration and of a change of contract, Art. 473 § 2 intentional damage, Art. 484 contractual penalty",
+        "opened": "2026-12-28"
+      },
+      {
+        "title": "Kodeks postępowania cywilnego, consolidated text",
+        "url": "https://api.sejm.gov.pl/eli/acts/DU/2026/468/text.pdf",
+        "note": "Art. 46: choice of court in writing, no change of exclusive jurisdiction. Look on ISAP for a newer consolidated text.",
+        "opened": "2026-12-28"
       }
     ]
   }

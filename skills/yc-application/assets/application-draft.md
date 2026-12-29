@@ -1,3 +1,5 @@
+Status: draft. Not reviewed by a lawyer or tax adviser. Do not send before the founders have checked every statement. Delete this line from what you paste into the form.
+
 # Y Combinator application draft: [company]
 
 <!--

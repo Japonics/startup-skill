@@ -47,7 +47,7 @@ Tool: `python3 scripts/cookbook_tool.py run poland-idea-stage answers=2,1`. Its 
 - **Money**: a low-interest personal business loan, with the first capital payments postponed; sometimes free advice. The ceiling is a multiple of the average wage, so it moves every quarter.
 - **Takes**: repayment even if the idea fails, plus security such as a guarantor. Part may be written off under conditions: ask.
 - **For**: unemployed people, job seekers, graduates and final-year students, carers of people with disabilities. The exact groups are in the rules of the current edition.
-- **Changed**: BGK's page for the older programme "Pierwszy biznes, Wsparcie w starcie" says that applications there have ended and points to loans for self-employment (pożyczki na samozatrudnienie). Many guides still describe the old name.
+- **Name**: many guides describe the programme "Pierwszy biznes, Wsparcie w starcie". BGK's pages also speak of loans for self-employment (pożyczki na samozatrudnienie). Ask the intermediary which of them takes applications.
 - **Open**: https://zielonalinia.gov.pl/pozyczka-na-podjecie-dzialalnosci-gospodarczej-46371/ for the rules, then BGK's list of intermediaries for the region.
 - **Read there now**: who qualifies; the ceiling; interest; security; write-off; whether the intermediary still has money.
 
@@ -55,7 +55,7 @@ City contests give small prizes and useful contacts: ask the city's business uni
 
 ## 3. The employment office grant (dotacja z urzędu pracy)
 
-- **Run by**: the county employment office (PUP). Legal basis: the Act on the labour market and employment services (Dz.U. 2025 poz. 620, checked on the page below; look for later amendments).
+- **Run by**: the county employment office (PUP). Legal basis: the Act on the labour market and employment services (ustawa o rynku pracy i służbach zatrudnienia): take the consolidated text from [ISAP](https://isap.sejm.gov.pl/).
 - **Money**: a one-off non-repayable grant for the purchases that start a business. The legal ceiling is a multiple of the average wage and changes every quarter; each office sets its own lower limit, list of allowed costs and forms of security.
 - **Takes**: running the business for a minimum period without taking a job, spending exactly as in the application, settlement with receipts, security. Breach means repayment with interest from the day of receipt.
 - **For**: people registered as unemployed and a few other groups. Not for someone who had a business, even a suspended one, shortly before applying, or who already received public start-up money.
@@ -99,7 +99,7 @@ Applying is free and needs no intermediary. PARP charges nothing for an applicat
 
 - **Run by**: PARP for SMEs, under the EU programme for a modern economy (FENG).
 - **Money**: a large grant covering part of eligible costs, at a rate that depends on company size and region (the regional aid map).
-- **Watch the edition.** The content changes completely between calls. Earlier editions funded research from scratch. The announcement read for this skill made one module mandatory: putting the results of completed R&D into production or services, with a high minimum project cost. Promotion abroad, IP protection and training were optional additions. Read which modules are mandatory now before anything else.
+- **Watch the edition.** The content changes completely between calls. Earlier editions funded research from scratch. Others make one module mandatory, such as putting the results of completed R&D into production or services, with a high minimum project cost, and leave promotion abroad, IP protection and training as optional additions. Read which modules are mandatory in the open call before anything else.
 - **Takes**: own money for the rest plus non-eligible costs, additional security, reporting, audit, and a durability period in which the investment stays in use and in place.
 - **For**: established SMEs registered in Poland with research results, rights to them and money to co-finance. Not for a company still building an MVP, for a project whose main cost is developers' pay and advertising, or for a founder who needs money this quarter.
 - **Evidence of research results** means new knowledge: what was unknown, how it was tested, what came out, with test records and a rights agreement. A working product alone is not that.
@@ -117,7 +117,7 @@ Before this application: a grant adviser and the accountant, with several years 
 
 Not grants, but places and programmes. Prices and entry rules change: call before visiting.
 
-- **City centres for entrepreneurs and creative industries** (Smolna, Targowa) and district "integrators": free training and advice, desks and offices on good terms. The city's pages did not open for this skill: start from um.warszawa.pl.
+- **City centres for entrepreneurs and creative industries** (Smolna, Targowa) and district "integrators": free training and advice, desks and offices on good terms. Start from https://um.warszawa.pl/ .
 - **City acceleration contests**: months of work with city units and prizes. Ask whether the next edition is announced.
 - **University of Warsaw Incubator**: free consultations, workshops, programmes, prototyping space and mentoring, for people studying or working at the University of Warsaw or the Medical University. https://inkubator.uw.edu.pl/
 - Paid programmes that also take equity or a warrant are an accelerator question: `accelerator-selection`.

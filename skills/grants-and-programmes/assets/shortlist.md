@@ -1,3 +1,5 @@
+Status: draft. Not reviewed by a lawyer or accountant. Do not publish, sign or file before review.
+
 # Programme shortlist
 
 Founder / company: [name] · Country: [code] · Stage: [idea / mvp / traction / growth] · Date: [YYYY-MM-DD]

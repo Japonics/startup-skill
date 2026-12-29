@@ -2,7 +2,7 @@
 
 Load this in workflow steps 2 and 5, for the company's country only.
 
-**Status.** Provisions were read at the source named in `sources.md`. "Not confirmed" means that the official text could not be opened: do not repeat it as a fact, give it to the lawyer. Fees and rates are left out. A lawyer of the company's country, and the notary where there is one, must check every line before anyone signs.
+**How to use it.** Each section starts with the official text. Open the articles that this deal needs, compare them with the table and note page and day. An article you could not open goes to the lawyer as a question, not into the agreement as a fact. Fees, rates and capital amounts are left out. A lawyer of the company's country, and the notary where there is one, must check every line before anyone signs.
 
 ## Contents
 
@@ -43,22 +43,28 @@ A working order, in our words. The country section says what is mandatory.
 
 ### pl: Poland
 
+Text: [KSH](https://api.sejm.gov.pl/eli/acts/DU/2000/1037/text/U/D20001037Lj.pdf), [civil code](https://api.sejm.gov.pl/eli/acts/DU/1964/93/text/U/D19640093Lj.pdf). The consolidated text prints amendments that have not started between marks, with the start date in the margin: take the wording for the day of signing.
+
 | Point | Sp. z o.o. | PSA |
 |---|---|---|
-| Form of the agreement | written, all signatures notarially certified. That is the form of a share transfer (KSH Art. 180 § 1), and a court can order a promised transfer only if the promise has the form of the final contract (civil code Art. 390 § 2). In plain writing expect damages only | documentary form is enough for a transfer (KSH Art. 300[36] § 4). Use at least the form the registrar will ask for, because rights pass on entry in the shareholder register (Art. 300[37] § 1). From 18 February 2027 consent to an entry against somebody needs a stronger signature (Art. 300[34] § 3) |
+| Form of the agreement | written, all signatures notarially certified. That is the form of a share transfer (KSH Art. 180 § 1), and a court can order a promised transfer only if the promise has the form of the final contract (civil code Art. 390 § 2). In plain writing expect damages only | documentary form is enough for a transfer (KSH Art. 300³⁶ § 4). Use at least the form the registrar will ask for, because rights pass on entry in the shareholder register (Art. 300³⁷ § 1). Consent to an entry that strikes out or changes somebody's right can need a stronger signature than the agreement itself: read Art. 300³⁴ § 3 and ask the registrar |
 | Term sheet | any form for the binding part. A choice of court needs writing (code of civil procedure Art. 46 § 1) | same |
-| New shares | declaration of taking up shares by notarial deed (Art. 258 § 2, 259), entry in KRS (Art. 262 § 4) | resolution, and a subscription agreement in documentary form (Art. 300[102] and following) |
-| Change of the articles | two thirds of votes, notarial minutes (Art. 246 § 1, 255 § 3); consent of everyone whose rights shrink or duties grow (Art. 246 § 3) | three quarters, class vote where a class is affected (Art. 300[98] § 2 to § 4) |
-| Must be in the articles | privileged shares (Art. 174 § 2; at most three votes per share, § 4); special benefits and duties of a shareholder towards the company (Art. 159); consent to transfers (Art. 182 § 1); exclusion of heirs (Art. 183 § 1) and of a spouse (Art. 183[1]); redemption (Art. 199); another way to appoint boards (Art. 201 § 4, 215); a different split on liquidation (Art. 286 § 3) | privileged and founder shares (Art. 300[25], 300[26]); personal rights such as naming a board member (Art. 300[28]); consent to transfers (Art. 300[39]); right to buy first (Art. 300[42]); redemption (Art. 300[44] to 300[46]); liquidation preference (Art. 300[121]) |
+| New shares | declaration of taking up shares by notarial deed (Art. 258 § 2, 259), entry in KRS (Art. 262 § 4) | resolution, notarial minutes because the articles change (Art. 300¹⁰⁰ § 2), entry in KRS (Art. 300¹⁰² § 1), and a subscription agreement in documentary form (Art. 300¹⁰⁵ § 3). An issue that the articles already allow needs no change of them (Art. 300¹⁰³) |
+| Change of the articles | two thirds of votes, notarial minutes (Art. 246 § 1, 255 § 3); consent of everyone whose rights shrink or duties grow (Art. 246 § 3) | three quarters, class vote where a class is affected (Art. 300⁹⁸ § 2 to § 4), notarial minutes (Art. 300¹⁰⁰ § 2), entry in KRS (Art. 300¹⁰² § 1) |
+| Must be in the articles | privileged shares (Art. 174 § 2; at most three votes per share, § 4); special benefits and duties of a shareholder towards the company (Art. 159); consent to transfers (Art. 182 § 1); exclusion of heirs (Art. 183 § 1) and of a spouse (Art. 183¹); redemption (Art. 199); another way to appoint boards (Art. 201 § 4, 215); a different split on liquidation (Art. 286 § 3) | privileged and founder shares (Art. 300²⁵, 300²⁶); personal rights such as naming a board member (Art. 300²⁸); consent to transfers (Art. 300³⁹); right to buy first (Art. 300⁴²); redemption (Art. 300⁴⁴ to 300⁴⁶); liquidation preference (Art. 300¹²¹) |
 | Default to switch off | resolution for any obligation above twice the share capital (Art. 230) | ask the lawyer |
-| Who signs for the company | supervisory board or an attorney appointed by the shareholders, if a counterparty sits on the management board (Art. 210 § 1) | same idea (Art. 300[67] § 1) |
+| Who signs for the company | supervisory board or an attorney appointed by the shareholders, if a counterparty sits on the management board (Art. 210 § 1) | the same with a management board (Art. 300⁶⁷ § 1); with a board of directors an attorney appointed by the shareholders or, if the articles allow it, a non-executive director authorised by the non-executive directors: Art. 300⁷⁹ § 1, 3 and 4 |
+| Appointing that attorney | at a meeting, by secret ballot, because the matter concerns a person (Art. 247 § 2). A written vote is not secret (Art. 227 § 2) | the lawyer names the mode |
+| Preference after a sale of assets | the money reaches the holders as a dividend, and a preferred dividend may be at most half higher than an ordinary one (Art. 196). So a full preference is paid in a winding-up (Art. 286 § 3) or by redemption (Art. 199) | the articles set it (Art. 300²⁵, 300¹²¹) |
 | Deed of adherence | same form as the agreement | same form as the agreement |
 
 An act that breaks a consent stated only in the articles is still valid; the board answers for it (Art. 17 § 3). A missing consent required by statute makes the act void (Art. 17 § 1). A company set up from the S24 template usually needs a notarised change before an investor's terms fit.
 
-**For the lawyer.** Is an irrevocable power of attorney (civil code Art. 101) enough for the drag, or do we add offers? How long may the agreement last before a party can give notice (Art. 365[1])? Does the preference between sellers create a tax point?
+**For the lawyer.** Is an irrevocable power of attorney (civil code Art. 101) enough for the drag, or do we add offers? How long may the agreement last before a party can give notice (Art. 365¹)? Does the preference between sellers create a tax point?
 
 ### de: Germany
+
+Text: [GmbHG](https://www.gesetze-im-internet.de/gmbhg/).
 
 | Point | GmbH and UG |
 |---|---|
@@ -76,25 +82,29 @@ An act that breaks a consent stated only in the articles is still valid; the boa
 
 ### fr: France
 
+Text: [Code de commerce](https://www.legifrance.gouv.fr/codes/texte_lc/LEGITEXT000005634379), articles L227-1 and following for the SAS. Légifrance opens in a browser and refuses many automated readers: if it refuses you, give the founder the article numbers to open.
+
 | Point | SAS |
 |---|---|
-| Form of the agreement | a private written pact (pacte d'associés); we did not find a duty to use a notary. Not confirmed at Légifrance, which refused automated reading |
-| What the statuts can hold | approval of transfers, pre-emption, a ban on transfers for at most ten years (Service Public F37366, which points to Code de commerce Art. L227-1 to L227-20) |
-| Effect of a breach | against the statuts the transfer is void; against the pact only, damages (legalstart, a commercial site; the Code articles were not read) |
+| Form of the agreement | a private written pact (pacte d'associés). Ask the avocat whether anything in this deal needs a notary |
+| What the statuts can hold | approval of transfers (Art. L227-14), a ban on transfers for at most ten years (L227-13), exclusion of a shareholder (L227-16), pre-emption ([Service Public F37366](https://entreprendre.service-public.gouv.fr/vosdroits/F37366)) |
+| Effect of a breach | a transfer against the statuts is void (Art. L227-15). A breach of the pact alone normally gives damages: the avocat says what else |
 | Majority | set by the statuts (Service Public) |
 | Usual split | rights of investors mostly in the pact, share classes in the statuts and the issue documents (Legal 500, France: Venture Capital) |
-| Not confirmed | which clauses need every shareholder's agreement to enter the statuts; when an exclusion or forced-sale clause holds; the rules on preference shares (actions de préférence, Art. L228-11 and following); how long a pact may run |
+| Read before drafting | Art. L227-19: which of these clauses need every shareholder's agreement to enter or change the statuts, and which follow the majority in them; Art. L227-16: when an exclusion holds; Art. L228-11 and following: preference shares (actions de préférence); how long a pact may run |
 | Deed of adherence | written, signed as the pact is |
 
-**For the lawyer.** All five points marked "not confirmed", with the current text of the Code. Also whether the drag works as a promise to sell, and what a leaver's price may be.
+**For the lawyer.** The articles in the row "Read before drafting". Also whether the drag works as a promise to sell, and what a leaver's price may be.
 
 ### nl: Netherlands
 
+Text: [Civil Code, Book 2](https://wetten.overheid.nl/BWBR0003045/).
+
 | Point | BV |
 |---|---|
-| Form of the agreement | private writing for the promises. The transfer itself needs a deed of a civil-law notary with all parties (Civil Code 2:196) |
-| Forced transfer | the articles can order a holder to offer shares in named cases, and the company can hold an irrevocable power to transfer them (2:192(1), (5)). Such a duty cannot be placed on a holder against their will. The price must be able to equal the value set by independent experts, unless the articles and the holder accept another rule (2:192(3): let the notary read this one) |
-| Default | without another rule, a seller must first offer shares to the co-shareholders (2:195(1)). Switch this off or shape it in the articles |
+| Form of the agreement | private writing for the promises. The transfer itself needs a deed of a civil-law notary with all parties ([2:196](https://wetten.overheid.nl/jci1.3:c:BWBR0003045&boek=2&artikel=196)) |
+| Forced transfer | the articles can order a holder to offer shares in named cases, and the company can hold an irrevocable power to transfer them ([2:192](https://wetten.overheid.nl/jci1.3:c:BWBR0003045&boek=2&artikel=192)(1), (5)). Such a duty cannot be placed on a holder against their will. The price must be able to equal the value set by independent experts, unless the articles and the holder accept another rule (2:192(3): let the notary read this one) |
+| Default | without another rule, a seller must first offer shares to the co-shareholders ([2:195](https://wetten.overheid.nl/jci1.3:c:BWBR0003045&boek=2&artikel=195)(1)). Switch this off or shape it in the articles |
 | Lock-up | possible in the articles for a period; a transfer against it is invalid (2:195(3), (4)) |
 | Must be in the articles | classes and their rights (2:201); different votes, or shares without votes (2:228(4), (5), with unanimity for a change); a class's right to appoint a director (2:242(1)) |
 | Change of the articles | by notarial deed; the class concerned also decides where its rights shrink (2:231) |
@@ -104,9 +114,11 @@ An act that breaks a consent stated only in the articles is still valid; the boa
 
 ### ee: Estonia
 
+Text: Commercial Code (äriseadustik) on [Riigi Teataja](https://www.riigiteataja.ee/en/). Each version shows the days between which it is valid: take the one for the day of signing and compare the section numbers.
+
 | Point | OÜ |
 |---|---|
-| Form of the agreement | ask first whether the company has waived the notarised form. By default a transfer is notarised (Commercial Code § 149(4)), and the lawyer must say what form a promise or option then needs. The articles may waive it when the capital is at least 10,000 euro and paid in; all shareholders must agree (§ 149(6)) |
+| Form of the agreement | ask first whether the company has waived the notarised form. By default a transfer is notarised (Commercial Code § 149(4)), and the lawyer must say what form a promise or option then needs. The articles may waive it when the capital is paid in and reaches the amount set in that section; all shareholders must agree (§ 149(6)) |
 | When a share passes | on entry in the list kept by the commercial register (§ 149(4[1])) |
 | Must be in the articles | classes with different rights (§ 148(3)); consent and other conditions for a transfer, which make a breach void and need every shareholder's agreement to introduce (§ 149(3)); a different split on liquidation (§ 216(1)) |
 | Default | one month of pre-emption for the co-shareholders on a sale to an outsider (§ 149(2)) |
@@ -116,15 +128,15 @@ An act that breaks a consent stated only in the articles is still valid; the boa
 
 ### uk: United Kingdom
 
-Outside the EU. The law below is that of the Companies Act 2006.
+Outside the EU. Text: [Companies Act 2006](https://www.legislation.gov.uk/ukpga/2006/46/contents); read the note on outstanding changes above each section.
 
 | Point | Private company limited by shares |
 |---|---|
 | Form of the agreement | writing. Often signed as a deed, which helps a power of attorney and a promise without payment: ask the solicitor. No notary |
 | What binds everyone | the articles bind the company and its members (s.33). Investors usually want transfer rules, drag, tag, pre-emption and class rights there, and private matters in the agreement (Kingsley Napley) |
-| Change of the articles | special resolution, 75 percent (s.21, s.283). A provision can be entrenched on formation or with the agreement of all members (s.22). Class rights need three quarters of the class or what the articles say (s.630) |
-| New shares | statutory pre-emption (s.561), which a private company can disapply (s.569, s.570) |
-| Directors | removal by ordinary resolution whatever an agreement says (s.168), so a founder's seat needs weighted votes in the articles |
+| Change of the articles | special resolution, 75 percent ([s.21](https://www.legislation.gov.uk/ukpga/2006/46/section/21), s.283). A provision can be entrenched on formation or with the agreement of all members ([s.22](https://www.legislation.gov.uk/ukpga/2006/46/section/22)). Class rights need three quarters of the class or what the articles say ([s.630](https://www.legislation.gov.uk/ukpga/2006/46/section/630)) |
+| New shares | statutory pre-emption ([s.561](https://www.legislation.gov.uk/ukpga/2006/46/section/561)), which a private company can disapply (s.569, s.570) |
+| Directors | removal by ordinary resolution whatever an agreement says ([s.168](https://www.legislation.gov.uk/ukpga/2006/46/section/168)), so a founder's seat needs weighted votes in the articles |
 | Do not | offer shares to the public (s.755) |
 | Deed of adherence | here the name is literal: sign it as a deed, with a witness |
 

@@ -31,7 +31,7 @@ from html.parser import HTMLParser
 from pathlib import Path
 from urllib.parse import urlparse
 
-LANGS = ("en", "pl", "de", "fr", "nl")
+LANGS = ("en", "pl", "de", "fr", "nl", "et")
 MARKUP = {".html", ".htm", ".xhtml", ".php", ".jsx", ".tsx", ".vue", ".svelte", ".astro", ".njk", ".liquid", ".twig"}
 PLAIN = {".md", ".mdx", ".txt", ".csv"}
 SKIP = {"node_modules", ".git", "dist-types", "vendor", "__pycache__", ".next", ".nuxt", "coverage"}
@@ -72,6 +72,7 @@ WORDS = {
         "de": r"\b(?:der|die|das|den|dem) (?:beste|schnellste|günstigste|einfachste|sicherste|führende|modernste|beliebteste)[nrs]?\b|\bmarktführer\w*|\bweltklasse\b|\bunschlagbar\w*|\b(?:nr\.?|nummer) ?(?:1|eins)\b",
         "fr": r"\b(?:le|la|les) (?:meilleure?s?|plus (?:rapide|simple|sûre?|fiable|puissante?|complète?|avancée?|précise?)s?)\b|\bleader (?:du|sur le) marché\b|\binégalée?s?\b|\bn[°o]\.? ?1\b|\bnuméro (?:1|un)\b",
         "nl": r"\b(?:de|het) (?:beste|snelste|goedkoopste|makkelijkste|veiligste|toonaangevende|meest (?:geavanceerde|betrouwbare|gebruikte))\b|\bmarktleider\b|\bongeëvenaard\w*|\b(?:nr\.?|nummer) ?(?:1|één|een)\b",
+        "et": r"\b(?:kõige|maailma|turu) (?:parem|parim|kiirem|odavam|lihtsam|turvalisem|populaarsem)\w*|\bpari(?:m|ma|mad|mat)\b|\bturuliider\w*|\bjuhtiv\w*|\b(?:number|nr\.?) ?(?:1|üks)\b",
     },
     "absolute": {
         "en": r"\bguarantee[ds]?\b|\b100 ?% (?!renewable|cotton)\w+|\b(?:completely|totally|fully|absolutely) (?:secure|safe|anonymous|private|automated|error[- ]free)\b|\b(?:zero|no) (?:risk|errors|downtime|hallucinations)\b|\brisk[- ]free\b|\bunbreakable\b|\bunhackable\b|\bnever (?:fails|loses|goes down|miss(?:es)?)\b|\bbank[- ](?:level|grade)\b|\bmilitary[- ]grade\b",
@@ -79,6 +80,7 @@ WORDS = {
         "de": r"\bgarantier\w+|\b100 ?% ?\w+|\b(?:absolut|völlig|vollständig|komplett) (?:sicher|anonym|automatisch|fehlerfrei)\w*|\bohne (?:jedes )?risiko\b|\brisikofrei\w*|\bfehlerfrei\w*|\bhundertprozentig\w*",
         "fr": r"\bgaranti(?:e?s?|ssons)\b|\b100 ?% \w+|\b(?:totalement|entièrement|complètement|parfaitement) (?:sûre?s?|sécurisée?s?|anonymes?|automatiques?)\b|\bsans (?:aucun )?risque\b|\bzéro (?:risque|erreur)\b|\binfaillible\b",
         "nl": r"\bgegarandeerd\w*|\bgaranderen\b|\b100 ?% \w+|\b(?:volledig|helemaal|absoluut) (?:veilig|anoniem|automatisch|foutloos)\w*|\bzonder (?:enig )?risico\b|\brisicoloos\b|\bfoutloos\b",
+        "et": r"\bgaranteeri\w*|\bgarantii\w* tulemus\w*|\b100 ?% \w+|\b(?:täiesti|täielikult|absoluutselt) (?:turvali\w+|anonüüm\w+|automaat\w+)|\bilma (?:igasuguse )?riskita\b|\briskivaba\w*|\bveatu\w*",
     },
     "first-or-only": {
         "en": r"\b(?:the|europe's|world's) (?:first|only) (?!steps?|name|time|thing|month|week|day|year|two|three|four|five|six|ten|few|line|page|person|people|contact|call|meeting|invoice|version|button|label|customers?|one )\w+|\bfirst[- ]ever\b|\bfirst of its kind\b",
@@ -86,6 +88,7 @@ WORDS = {
         "de": r"\b(?:der|die|das) (?:einzige|erste)[nrs]? (?!schritt|monat|woche|tag|mal)\w+|\bweltweit erste\w*|\beinzigartig\w*",
         "fr": r"\b(?:le|la) (?:premi(?:er|ère)|seule?|unique) (?!fois|étape|mois|jour|semaine)\w+|\bunique au monde\b",
         "nl": r"\b(?:de|het) (?:enige|eerste) (?!stap|maand|week|dag|keer)\w+|\bals enige\b",
+        "et": r"\b(?:esimene|ainus|ainuke) (?:eestis|euroopas|maailmas|turul|omataoli\w+|lahendus|rakendus|platvorm|tööriist)\w*|\bainulaad\w+",
     },
     "certification": {
         "en": r"\b(?:gdpr|rgpd|iso ?\d*|soc ?2|hipaa|ce|ai act)[- ]?(?:certified|certification|approved)\b|\bcertified\b|\bfully compliant\b|\b(?:gdpr|ai act)[- ](?:compliant|ready)\b|\b(?:recommended|approved|endorsed) by\b|\baward[- ]winning\b|\biso ?27001\b|\bsoc ?2\b",
@@ -93,6 +96,7 @@ WORDS = {
         "de": r"\bzertifiziert\w*|\bdsgvo[- ]?(?:konform|zertifiziert|geprüft)\w*|\bempfohlen von\b|\bgeprüft von\b|\bpreisgekrönt\w*|\biso ?27001\b",
         "fr": r"\bcertifiée?s?\b|\bconformes? (?:au|à la) (?:rgpd|réglementation|loi)\b|\brecommandée?s? par\b|\bapprouvée?s? par\b|\bprimée?s?\b|\biso ?27001\b",
         "nl": r"\bgecertificeerd\w*|\bavg[- ]?(?:proof|compliant|gecertificeerd)\b|\baanbevolen door\b|\bgoedgekeurd door\b|\bbekroond\w*|\biso ?27001\b",
+        "et": r"\bsertifitseeri\w+|\bsertifikaa\w+|\b(?:gdpr|iküm)[- ]?(?:i )?(?:nõuetele )?vasta\w+|\b(?:soovitab|heaks kiitnud)\b|\bauhinna\w+|\biso ?27001\b",
     },
     "trusted-by": {
         "en": r"\b(?:trusted|loved|used|chosen) by\b|\bjoin (?:over |more than )?[\d.,]+\w*\b|\bas (?:seen|featured) (?:in|on)\b|\bour (?:happy )?customers include\b",
@@ -100,6 +104,7 @@ WORDS = {
         "de": r"\bvertrau(?:en|t) (?:uns|auf)\b|\bbekannt aus\b|\büber [\d.,]+ (?:zufriedene )?(?:kunden|nutzer|unternehmen)|\bunsere kunden\b",
         "fr": r"\bils nous font confiance\b|\brejoignez (?:plus de |les )?[\d., ]+|\bils parlent de nous\b|\bvu (?:dans|sur|à la)\b",
         "nl": r"\bvertrouwd door\b|\bsluit je aan bij\b|\bbekend van\b|\bonze klanten\b|\bgebruikt door\b",
+        "et": r"\bmeid usalda\w+|\bliitu (?:üle )?[\d., ]+|\bmeie klien(?:did|tide)\b|\bmeist (?:räägi|kirjuta)\w+",
     },
     "promise": {
         "en": r"\b(?:save|earn|make|increase|boost|double|triple|cut|reduce|grow)s?\b[^.!?]{0,50}(?:\d|half|double)|\bpays for itself\b|\bdouble your\b|\bmore (?:revenue|sales|profit)\b",
@@ -107,6 +112,7 @@ WORDS = {
         "de": r"\b(?:spar(?:en|e|t)|verdien\w+|steiger\w+|verdoppel\w+|senk\w+|reduzier\w+)\b[^.!?]{0,50}\d|\d[^.!?]{0,30}\b(?:sparen|steigern|senken)\b|\bverdoppel\w+",
         "fr": r"\b(?:économis\w+|gagn\w+|augment\w+|doubl\w+|rédui\w+)\b[^.!?]{0,50}\d|\bdoublez\b",
         "nl": r"\b(?:bespaar|bespaart|verdien|verhoog|verdubbel|verlaag)\b[^.!?]{0,50}\d|\bverdubbel\b",
+        "et": r"\b(?:sääst\w+|teeni\w*|suurenda\w*|kahekordista\w*|vähenda\w*)\b[^.!?]{0,50}\d|\bkahekordista\w*|\btasub end ära\b",
     },
     "ai-claim": {
         "en": r"\b(?:ai|gpt|llm)[- ](?:powered|driven|native|based|agent|assistant)\w*|\bartificial intelligence\b|\bour ai\b|\b(?:replaces?|better than) (?:a |an |your )?(?:lawyer|accountant|doctor|human|employee|team)s?\b",
@@ -114,6 +120,7 @@ WORDS = {
         "de": r"\bki[- ](?:gestützt|basiert|agent|assistent|gesteuert)\w*|\bkünstliche\w* intelligenz\b|\bunsere ki\b|\bersetzt (?:den |die |ihren )?(?:anwalt|steuerberater|arzt|mitarbeiter)",
         "fr": r"\bintelligence artificielle\b|\b(?:propulsée?|basée?|assistée?)s? (?:par|sur) l['’]ia\b|\bnotre ia\b|\bagents? ia\b|\bremplace (?:votre |un )?(?:avocat|comptable|médecin|salarié)",
         "nl": r"\bai[- ](?:gedreven|gestuurd|agent|assistent)\w*|\bkunstmatige intelligentie\b|\bonze ai\b|\bvervangt (?:je |uw |een )?(?:advocaat|accountant|boekhouder|arts)",
+        "et": r"\btehisintelle\w+|\btehisaru\w*|\bmeie (?:ai|ti)\b|\bai[- ](?:põhi|agent|assistent)\w*|\basendab (?:juristi|advokaati|raamatupidajat|arsti|töötajat)",
     },
     "environment": {
         "en": r"\b(?:eco[- ]?friendly|environmentally friendly|climate[- ]neutral|carbon[- ]neutral|net[- ]zero|sustainable|green (?:hosting|software|ai|energy)|planet[- ]friendly|co2[- ]neutral)\b",
@@ -121,6 +128,7 @@ WORDS = {
         "de": r"\bumweltfreundlich\w*|\bklimaneutral\w*|\bco2[- ]neutral\w*|\bnachhaltig\w*|\bklimafreundlich\w*",
         "fr": r"\bécologiques?\b|\bneutres? en carbone\b|\bdurables?\b|\bresponsables? de l['’]environnement\b|\brespectueu\w+ de l['’]environnement\b",
         "nl": r"\bmilieuvriendelijk\w*|\bklimaatneutra\w+|\bco2[- ]neutra\w+|\bduurzam?\w*",
+        "et": r"\bkeskkonnasõbralik\w*|\bkliimaneutraal\w*|\bsüsinikuneutraal\w*|\bjätkusuutlik\w*|\bökoloogili\w+|\bkestlik\w*",
     },
     "health": {
         "en": r"\b(?:cures?|heals?|treats?|diagnos\w+|clinically proven|relieves?|reduces? (?:anxiety|stress|pain|symptoms))\b",
@@ -128,6 +136,7 @@ WORDS = {
         "de": r"\bheilt\b|\bdiagnos\w+|\bklinisch (?:getestet|bewiesen)|\blindert\b|\breduziert (?:stress|schmerz\w*|angst)",
         "fr": r"\bguéri\w+|\bsoigne\w*|\bdiagnosti\w+|\bcliniquement (?:prouvé|testé)\w*|\bréduit (?:le stress|la douleur|l['’]anxiété)",
         "nl": r"\bgeneest\b|\bdiagnos\w+|\bklinisch bewezen\b|\bverlicht\b|\bvermindert (?:stress|pijn|angst)",
+        "et": r"\bravib\b|\bdiagnoos\w+|\bkliiniliselt (?:tõestatud|testitud)|\bleevendab\b|\bvähendab (?:stressi|valu|ärevust)",
     },
     "comparison": {
         "en": r"\b(?:better|faster|cheaper|safer|easier|simpler) than\b|\bunlike (?!you)\w+|\balternative to\b|\bcompared (?:to|with)\b|\b\d+(?:[.,]\d+)?x (?:faster|cheaper|better|more)\b| vs\.? ",
@@ -135,6 +144,7 @@ WORDS = {
         "de": r"\b(?:besser|schneller|günstiger|sicherer|einfacher) als\b|\bim gegensatz zu\b|\balternative zu\b|\bim vergleich (?:zu|mit)\b",
         "fr": r"\b(?:meilleure?|plus (?:rapide|simple|sûre?)|moins chère?)s? que\b|\bcontrairement à\b|\balternative à\b|\bpar rapport à\b",
         "nl": r"\b(?:beter|sneller|goedkoper|veiliger|makkelijker) dan\b|\bin tegenstelling tot\b|\balternatief voor\b|\bvergeleken met\b",
+        "et": r"\b(?:parem|kiirem|odavam|turvalisem|lihtsam) kui\b|\berinevalt\b|\balternatiiv\w*|\bvõrreldes\b",
     },
     "scarcity": {
         "en": r"\bonly \d+ (?:\w+ ){0,3}(?:left|remaining|available|spots?|places?|seats?)\b|\blast chance\b|\b(?:today|this week) only\b|\blimited[- ]time\b|\boffer (?:ends|expires)\b|\bhurry\b|\bselling fast\b|\bbefore it'?s (?:too late|gone)\b",
@@ -142,6 +152,7 @@ WORDS = {
         "de": r"\bnur (?:noch )?\d+ (?:\w+ )?(?:plätze|stück|verfügbar|übrig)|\bnur heute\b|\bletzte chance\b|\bangebot endet\b|\bbegrenzte zeit\b|\bjetzt zugreifen\b",
         "fr": r"\bplus que \d+|\bil (?:ne )?reste (?:que )?\d+|\bdernière chance\b|\baujourd['’]hui seulement\b|\boffre limitée\b|\bdépêchez-vous\b",
         "nl": r"\b(?:nog maar|slechts|nog) \d+ (?:\w+ )?(?:plekken|plaatsen|stuks|beschikbaar|over)|\balleen vandaag\b|\blaatste kans\b|\btijdelijk aanbod\b|\bop=op\b",
+        "et": r"\b(?:ainult|vaid) \d+ (?:\w+ )?(?:kohta|tk|tükki)|\b(?:ainult|vaid) täna\b|\bviimane võimalus\b|\bpakkumi\w+ (?:kehtib|lõpeb)|\bkiirusta\w*",
     },
     "free": {
         "en": r"(?<!feel )(?<!risk-)(?<!risk )(?<!error-)\bfree\b(?! (?:text|field|to (?:ask|contact|write)|of (?:errors|bugs)|up|time))|\bno credit card\b",
@@ -149,6 +160,7 @@ WORDS = {
         "de": r"\bkostenlos\w*|\bkostenfrei\w*|\bgratis\b|\bumsonst\b|\bunverbindlich\b",
         "fr": r"\bgratuit(?:e|s|es|ement)?\b|\bsans carte (?:bancaire|de crédit)\b",
         "nl": r"\bgratis\b|\bkosteloos\b|\bgeen creditcard\b",
+        "et": r"\btasuta\b|\bilma krediitkaardita\b",
     },
     "price-reduction": {
         "en": r"\b\d{1,2} ?% (?:off|discount)\b|\bdiscount(?:ed)?\b|\bwas (?:€|£|\$)|\bblack friday\b|\bsave (?:(?:€|£|\$)\d|\d+ ?%)",
@@ -156,6 +168,7 @@ WORDS = {
         "de": r"\brabatt\w*|\breduziert(?:er|e|en)? preis\w*|\bstatt (?:€ ?)?\d|\bblack friday\b|-\d{1,2} ?%",
         "fr": r"\bremise\w*|\bréduction\w*|\bau lieu de \d|\bpromo(?:tion)?s?\b|-\d{1,2} ?%|\bblack friday\b",
         "nl": r"\bkorting\w*|\bafgeprijsd\w*|\bvan (?:€ ?)?\d[\d.,]* (?:€ )?voor\b|\bblack friday\b|-\d{1,2} ?%",
+        "et": r"\ballahindlus\w*|\bsoodus\w+|\bsooduspakkumi\w+|\bblack friday\b|\bmust reede\b|-\d{1,2} ?%",
     },
     "roadmap": {
         "en": r"\bcoming soon\b|\blaunching (?:in|soon)\b|\bsoon you(?:'ll| will)\b|\bon our roadmap\b",
@@ -163,6 +176,7 @@ WORDS = {
         "de": r"\bdemnächst\b|\bin kürze\b|\bbald verfügbar\b",
         "fr": r"\bbientôt\b|\bprochainement\b",
         "nl": r"\bbinnenkort\b|\bkomt eraan\b",
+        "et": r"\bpeagi\b|\bvarsti\b|\btulekul\b",
     },
 }
 UNIT = {
@@ -171,10 +185,11 @@ UNIT = {
     "de": r"kund\w+|nutzer\w*|unternehmen|teams|downloads|länder\w*|bewertungen|stunden|minuten|menschen",
     "fr": r"clients?|utilisateurs?|entreprises?|équipes?|téléchargements?|pays|avis|heures?|minutes?|personnes",
     "nl": r"klanten|gebruikers|bedrijven|teams|downloads|landen|beoordelingen|uur|uren|minuten|mensen",
+    "et": r"klien\w+|kasuta\w+|ettevõt\w+|meeskon\w+|allalaadimis\w+|rii[gk]\w*|arvustus\w*|tun(?:d|di)|minuti\w*|inime\w+",
 }
 SOURCE = re.compile(
     r"\bsource\b|\baccording to\b|\bas of\b|\bmeasured\b|\bsurvey\b|\bbased on\b|\bźródło\b|\bwedług\b|\bstan na\b|\bna podstawie\b"
-    r"|\bquelle\b|\blaut\b|\bstand:?\b|\bgemessen\b|\bselon\b|\bmesuré\w*|\bbron\b|\bvolgens\b|\bgemeten\b|\bper \d{1,2} \w+ 20\d\d"
+    r"|\bquelle\b|\blaut\b|\bstand:?\b|\bgemessen\b|\bselon\b|\bmesuré\w*|\bbron\b|\bvolgens\b|\bgemeten\b|\bper \d{1,2} \w+ 20\d\d|\ballikas\b|\bandmetel\b|\bseisuga\b|\bmõõdetud\b"
     r"|\b(?:19|20)\d\d\b", re.I)
 RATING = re.compile(r"[★⭐]{2,}|\b[3-5][.,]\d ?(?:/|out of|von|na|sur|van(?: de)?) ?5\b|\b(?:5|five)[- ]stars?\b|\bfünf sterne\b|\b5 gwiazdek\b|\b5 étoiles\b", re.I)
 RATING_SOURCE = re.compile(r"trustpilot|capterra|\bg2\b|google (?:reviews|maps)|opineo|trusted shops|avis[- ]vérifiés|kiyoh|app store|google play"

@@ -1,3 +1,5 @@
+Status: draft. Not reviewed. Keywords for the speakers, not a text to publish.
+
 # Founder video: talking points
 
 Programme: . Limit checked at the source on YYYY-MM-DD: (length, who must appear, what is not wanted). Language: .

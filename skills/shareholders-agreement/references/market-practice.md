@@ -18,8 +18,8 @@ Load this in workflow step 3, or when a founder quotes a US blog.
 
 | Term | Starting point seen in Europe | Source |
 |---|---|---|
-| Liquidation preference | once the investment, no participation in the rest. More than that is a request to question | Orrick Deal Flow 6.0 (2025 deals of its clients); Legal 500 France |
-| Money before the preference | in France a small part for ordinary holders first is known | Legal 500 France; the Galion Project term sheet (reported there, not opened) |
+| Liquidation preference | once the investment, no participation in the rest. More than that is a request to question | Orrick, Deal Flow report (deals of its clients; take the latest edition); Legal 500 France |
+| Money before the preference | in France a small part for ordinary holders first is known | Legal 500 France; the Galion Project term sheet (named there; read its current text) |
 | Anti-dilution | broad-based weighted average. A full ratchet is the hard version | Orrick; Startup Poland template |
 | Drag along | a majority of holders, usually with the investors; founders ask for a floor price and a period with their consent | Legal 500 France says it is not at the founders' sole discretion |
 | Vesting | founders vest again from the round, with credit to be negotiated | Startup Poland template; Legal 500 France |
@@ -44,5 +44,5 @@ Do not tell a founder "this is market". Say: "The public template for your count
 
 ## Two approvals from outside the contract
 
-- **Foreign investment screening.** The revised EU regulation (EU) 2026/1386 was published on 26 June 2026 and gives member states a transition period of 18 months. It matters when money or control comes from outside the EU, also through an EU company, and the product is sensitive. National rules already apply: check them today.
+- **Foreign investment screening.** Matters when money or control comes from outside the EU, also through an EU company, and the product is sensitive. National rules and an EU regulation apply side by side: open the [Commission's page on investment screening](https://policy.trade.ec.europa.eu/enforcement-and-protection/investment-screening_en) for the regulation, the day from which it applies and the national authority, and check before signing whether the deal must be notified.
 - **Merger control.** Rare at seed. Ask when a large group takes joint control or buys a competitor.

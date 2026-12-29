@@ -1,6 +1,6 @@
 # Why customers ask: the laws behind the questionnaire
 
-Read on 25 December 2026. Not reviewed by a lawyer. The status of national laws changes: open the official page before you state it to a customer.
+Not reviewed by a lawyer. The status of national laws changes: open the official page before you state it to a customer, and write the day next to it.
 
 Knowing the reason helps twice. It tells you which questions the customer cannot drop, and which came along with a template.
 
@@ -32,25 +32,27 @@ For some digital companies (cloud, data centres, managed services, online market
 Two things to know:
 
 - **"Appropriate and proportionate"** (Art. 21(1)) works in your favour. A supplier of a lunch-planning tool does not need the measures of a grid operator. Say what your product touches and what happens if it stops.
-- **The burden on small suppliers is a known problem.** On 20 January 2026 the Commission proposed changes to NIS2. The Parliament's summary says it plans guidelines on the security requirements that entities pass to their suppliers, to prevent obligations from being passed on without need. On the knowledge date this was a proposal. Do not cite it as law. Check its state in the Legislative Observatory.
+- **The burden on small suppliers is a known problem.** A Commission proposal, [2026/0012(COD)](https://oeil.europarl.europa.eu/oeil/en/procedure-file?reference=2026/0012(COD)), would change NIS2 and plans guidelines on the security requirements that entities pass to their suppliers, to prevent obligations from being passed on without need. Open the procedure. No final act: it is a proposal, do not cite it as law. Final act: read Art. 21 in the consolidated [directive](https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX:32022L2555) and look for the guidelines.
 
 ## 3. NIS2 in the countries of this collection
 
-| Country | What was found | Check |
+The directive binds companies through the national act. Read there who is covered, from when, and the transitional provisions at the end.
+
+| Country | Open | What to look for |
 |---|---|---|
-| Poland | The amended act on the national cybersecurity system is in force since 3 April 2026. Entities covered on that day have until 3 April 2027 to put the duties in place (Ministry of Digital Affairs) | gov.pl, Ministry of Digital Affairs |
-| Germany | The act implementing NIS2 is in force since 6 December 2025. Supply chain security: BSI Act § 30(2) no. 4 | bsi.bund.de |
-| Netherlands | The Cyberbeveiligingswet applies since 15 August 2026 (NCTV) | nctv.nl |
-| France | Law no. 2026-1234 of 23 December 2026 on critical infrastructure and cybersecurity, published on 24 December 2026 (Senate file). When each duty starts and the decrees were not read | Légifrance and the national agency's NIS2 page |
-| Estonia | The Cybersecurity Act was amended with effect from 1 January 2026; a later version was to follow in autumn 2026 | riigiteataja.ee, Küberturvalisuse seadus |
-| United Kingdom | NIS2 does not apply. The Cyber Security and Resilience Bill amends the UK's own NIS rules. On the Parliament record updated 18 December 2026 it was waiting for Royal Assent, and much needs further regulations. Managed service providers that are small or micro are outside the planned group | bills.parliament.uk |
-| Other EU country | Look for the national act and its registration duty | The Commission's page on the state of transposition |
+| Poland | Act on the national cybersecurity system in [ISAP](https://isap.sejm.gov.pl/), and the [ministry's page on the duties](https://www.gov.pl/web/cyfryzacja/nowelizacja-ustawy-o-krajowym-systemie-cyberbezpieczenstwa-ksc---obowiazki-podmiotow-kluczowych-i-waznych) | Transitional periods in Art. 33 of the amending act Dz.U. 2026 poz. 252: an entity may still be preparing. The supply chain is part of the security management system (Art. 8) |
+| Germany | [BSI Act § 30](https://www.gesetze-im-internet.de/bsig_2025/__30.html), [BSI page for companies](https://www.bsi.bund.de/DE/Themen/Regulierte-Wirtschaft/NIS-2-regulierte-Unternehmen/nis-2-regulierte-unternehmen_node.html) | Supply chain security: § 30(2) no. 4. Who is covered: § 28 |
+| Netherlands | Cyberbeveiligingswet, title search in [Wettenbank](https://wetten.overheid.nl/), and [NCTV](https://www.nctv.nl/onderwerpen/c/cyberbeveiligingswet) | Duty of care and the rules of the sector |
+| France | The [Senate's file on the law](https://www.senat.fr/dossier-legislatif/pjl24-033.html), then the law on [Légifrance](https://www.legifrance.gouv.fr/) | When each duty starts, and whether the decrees are out |
+| Estonia | Küberturvalisuse seadus, title search in [Riigi Teataja](https://www.riigiteataja.ee/en/) | § 7, security measures. Take the newest version, not the first one found |
+| United Kingdom | NIS2 does not apply. [NIS Regulations 2018](https://www.legislation.gov.uk/uksi/2018/506/contents), and the page of the [Cyber Security and Resilience Bill](https://bills.parliament.uk/bills/4035) | No Royal Assent: the bill is not law. Royal Assent: read the commencement section and the regulations, and which managed service providers are covered |
+| Other EU country | [The Commission's page on transposition](https://digital-strategy.ec.europa.eu/en/policies/nis-transposition) | The national act and its registration duty |
 
 A customer that says "NIS2 requires you to have ISO 27001" is mistaken as a rule: Art. 21 names no certificate. It may still want one. Ask politely for the provision.
 
 ## 4. DORA: banks, insurers, payment firms and others
 
-Regulation (EU) 2022/2554 applies since 17 January 2025 to financial entities. A company that provides them digital and data services on an ongoing basis is an *ICT third-party service provider*. Software as a service usually falls under it. The duties reach you through the contract.
+[Regulation (EU) 2022/2554](https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX:32022R2554) applies to financial entities (Art. 2). A company that provides them digital and data services on an ongoing basis is an *ICT third-party service provider*. Software as a service usually falls under it. The duties reach you through the contract.
 
 **The question that decides everything: do we support a critical or important function?** The customer decides this. A function is critical or important if its failure would materially harm the entity's finances, the continuity of its services or its compliance (Art. 3(22)).
 

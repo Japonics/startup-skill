@@ -14,7 +14,7 @@
   "calling": "formal",
   "management_report": false,
   "audited": false,
-  "use": "carry",
+  "use": "cover",
   "board_test": false,
   "serious_loss": false,
   "discharge": true,
@@ -75,7 +75,7 @@
       "abstained": "0"
     },
     {
-      "resolution": "Przeniesienie straty na następny rok",
+      "resolution": "Pokrycie straty z zysków lat przyszłych",
       "for": "200",
       "against": "0",
       "abstained": "0"

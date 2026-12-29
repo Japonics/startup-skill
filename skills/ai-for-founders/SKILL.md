@@ -12,7 +12,14 @@ metadata:
 # AI for founders
 
 <!-- review:start -->
-> **Review required.** The result is a working draft, not legal, tax or accounting advice. Before the founder publishes, signs, files or pays anything based on it, a lawyer qualified in the right country must check it. Say this in your reply every time, and keep the draft status line at the top of each document until the founder names who reviewed it and when.
+> **Review required.** This skill makes a base to work from, not a document ready to use, and it does not replace a lawyer. Never call a result final, safe, compliant or ready to sign. Keep the draft status line at the top of each document until the founder names who reviewed it and when.
+>
+> **End every reply that has a legal, tax or accounting side with this note**, in the founder's language, also when you only answer a question and write no file. Fill in the brackets:
+>
+> - English: "This is a starting point, not legal or tax advice and not a document ready to use. Confirm it with a lawyer in [country] before you publish, sign, file or pay. Ask first about: [the points that matter most here]."
+> - Polish: "To baza do dalszej pracy, a nie porada prawna ani podatkowa i nie dokument gotowy do użycia. Potwierdź to z prawnikiem ([kraj]), zanim coś opublikujesz, podpiszesz, złożysz lub zapłacisz. Zapytaj najpierw o: [najważniejsze punkty]."
+>
+> **Check the law on the day.** This skill gives rules, article numbers and places, not the state of the law today. Before you rely on a rule, open its text through `references/official-sources.md`, see whether it applies and since when, and write the page and the day into the result.
 <!-- review:end -->
 
 The founder walks away with four short documents: what the company hands to AI and what it keeps, which tools it pays for and how they are set, the rules the team follows, and a method for checking an answer. This skill does not recommend a supplier for a fee or a favour, does not let AI make decisions the founder signs for, and does not tell anyone that pasting customer data into a personal account is fine because the plan is paid.
@@ -24,8 +31,8 @@ The founder walks away with four short documents: what the company hands to AI a
 3. **Known, assumed, unknown.** Mark every important statement as one of the three. An assumption is never written as a fact.
 4. **Say the uncomfortable thing.** If the evidence says stop, wait or start over, say so first and plainly, then show the evidence.
 5. **Nothing invented.** No made-up numbers, quotes, customers, statistics, legal provisions or links. If you cannot support it, say what to check and where.
-6. **No stale figures.** Programme amounts, deadlines, prices, tax rates and fees change, so this skill leaves them out or marks them as historical. Before you state a current figure, open the official page and say where and when you read it. If you cannot open it, give the link and no number.
-7. **A specialist must check it.** This is general information, not legal, tax, financial or medical advice. When the result has legal, tax or accounting effect, tell the founder plainly that a lawyer, tax adviser or accountant in the right country must review it before they publish, sign, file or pay, and say what to bring.
+6. **Nothing stale.** Laws, rates, fees, deadlines, prices, programme terms and platform rules change, so this skill gives the rule and the place to read it, not today's state. Before you say that a rule applies now, or name a current figure, open the official page and say where and when you read it. If you cannot open it, give the link and say the point is unchecked.
+7. **A base, not a finished document.** Everything here is general information and working material, not legal, tax, financial or medical advice, and never ready to use as it is. Whenever an answer has a legal, tax or accounting side, a short answer in chat included, end it with a note in the founder's language: this is a starting point, a lawyer, tax adviser or accountant in the right country must confirm it before they publish, sign, file or pay, and these are the points to ask about.
 8. **Protect people's data.** Do not put customers' or employees' personal data, secrets or credentials into prompts, searches or files you publish.
 9. **Do the work.** Ask at most five questions, then produce the result. Prefer a finished draft with marked gaps over a list of things the founder could do.
 
@@ -52,7 +59,7 @@ Two things to settle at once, because everything after depends on them:
 
 2. **Map the tasks.** Load `references/delegation.md`. For each task the founder named, run the decision tool `what-to-delegate-to-ai` with the founder's answers and record the result in `startup/ai/delegation-map.md` (from `assets/delegation-map.md`): hand over and write down the method, ask for a draft and finish it yourself, learn to judge the result first, or a person decides. Add the keep list: customer conversations, prices, hiring and firing, the final wording of contracts and statements, replies to upset people, promises to customers, anything with legal effect. For each handed-over task write who checks the result and how long checking takes, because time saved is counted after checking. Done when every task has one of the four results, a named checker, and the first task to try this week is chosen.
 
-3. **Set the data rules.** Load `references/data-rules.md`. For each kind of data the founder named and each tool on the list, run the decision tool `customer-data-in-ai`. Then open the supplier's own privacy and data-use pages for every tool that will see personal or confidential data, and record in the tool list, with today's date: whether inputs train models on that plan, the name and place of the setting, how long data is kept, whether a data processing agreement applies and how it is accepted, where data is processed, and the list of subprocessors. The reference lists what to look for and where. Done when each tool is marked: no personal data, personal data allowed with these settings, or stop using for work.
+3. **Set the data rules.** Load `references/data-rules.md`. Open the articles you will rely on (GDPR Art. 28 and 33, AI Act Art. 4 and 50, the national rules in the country notes) through `references/official-sources.md`, and note page and day. For each kind of data the founder named and each tool on the list, run the decision tool `customer-data-in-ai`. Then open the supplier's own privacy and data-use pages for every tool that will see personal or confidential data, and record in the tool list, with today's date: whether inputs train models on that plan, the name and place of the setting, how long data is kept, whether a data processing agreement applies and how it is accepted, where data is processed, and the list of subprocessors. The reference lists what to look for and where. Done when each tool is marked: no personal data, personal data allowed with these settings, or stop using for work.
 
 4. **Choose the set and count the cost.** Load `references/toolset-and-costs.md`. Pick the smallest set that covers the handed-over tasks: usually one assistant. If customer data is involved, a business plan with a data processing agreement, one account per person, on company email. Run the calculator `ai-starter-toolset` with the founder's own hours and say which inputs were defaults. If the product itself will call a model, estimate the API bill with the formula in the reference and set a spending limit. Done when the tool list shows a monthly total in the plan's currency, with tax noted as excluded or included, and a cancel list for tools nobody can name a task for.
 
@@ -97,6 +104,7 @@ No customer names, messages or staff details in any of them. Examples use change
 - Is the difference between a paid personal plan and a business plan stated where it matters?
 - Does the tool list say in which currency and whether tax is included?
 - Is the policy one page, and does it name tools, a contact person and a no-blame way to report a mistake?
+- Was every article the policy relies on opened today, with page and day noted, or marked as unchecked?
 - Is the AI literacy paragraph there, with the article, and no claim that a certificate is required?
 - Was one real answer checked by opening its sources, with a name and date recorded?
 - Did you say plainly so if the subscription does not pay for itself or a tool should be cancelled?
@@ -134,6 +142,6 @@ Built on four articles of the Japonics Startup Cookbook, where the same tools ru
 - [Customer data in AI tools](https://japonics.io/startups/cookbook/customer-data-in-ai)
 - [How to check an AI answer](https://japonics.io/startups/cookbook/checking-ai-answers)
 
-The points to compare in data terms and prices come from reading suppliers' own documentation; the figures were left out because they change. Law: GDPR (Art. 28, 33), Regulation (EU) 2024/1689 as amended by Regulation (EU) 2026/1744, the EDPB guide for small business and the CNIL's questions and answers on generative AI. Method: Y Combinator Startup School 2026 talks, credited as opinions, and one essay by Paul Graham. The full list is in `references/sources.md`.
+The points to compare in data terms and prices come from reading suppliers' own documentation; the figures were left out because they change. Law: GDPR (Art. 28, 33), Regulation (EU) 2024/1689 as amended by Regulation (EU) 2026/1744, the EDPB guide for small business and the CNIL's questions and answers on generative AI. Method: Y Combinator Startup School talks, credited as opinions, and one essay by Paul Graham. The full list is in `references/sources.md`.
 
 Japonics builds software for startups and uses AI tools itself, so it has an interest in founders adopting them. No supplier paid to be mentioned, and the first recommendation is usually one tool, used daily.

@@ -6,150 +6,222 @@
     "en": "One country or the whole EU: official fees"
   },
   "intro": {
-    "pl": "Klasa to grupa towarów lub usług. Aplikacja często potrzebuje jednej lub dwóch.",
-    "en": "A class is a group of goods or services. An app often needs one or two."
+    "en": "Compare one country with the whole EU. Take the fees for electronic filing from the national office and from EUIPO, in one currency.",
+    "pl": "Porównaj jeden kraj z całą Unią. Opłaty za zgłoszenie elektroniczne weź z urzędu krajowego i z EUIPO, w jednej walucie."
   },
   "inputs": [
     {
-      "id": "country",
-      "label": {
-        "pl": "Kraj",
-        "en": "Country"
-      },
-      "value": 2,
-      "options": [
-        {
-          "label": {
-            "pl": "Polska",
-            "en": "Poland"
-          },
-          "value": 1
-        },
-        {
-          "label": {
-            "pl": "Niemcy",
-            "en": "Germany"
-          },
-          "value": 2
-        },
-        {
-          "label": {
-            "pl": "Francja",
-            "en": "France"
-          },
-          "value": 3
-        },
-        {
-          "label": {
-            "pl": "Holandia (Beneluks)",
-            "en": "Netherlands (Benelux)"
-          },
-          "value": 4
-        },
-        {
-          "label": {
-            "pl": "Estonia",
-            "en": "Estonia"
-          },
-          "value": 5
-        },
-        {
-          "label": {
-            "pl": "Wielka Brytania",
-            "en": "United Kingdom"
-          },
-          "value": 6
-        },
-        {
-          "label": {
-            "pl": "Inny kraj",
-            "en": "Another country"
-          },
-          "value": 7
-        }
-      ]
-    },
-    {
       "id": "classes",
       "label": {
-        "pl": "Liczba klas",
-        "en": "Number of classes"
+        "en": "Number of classes",
+        "pl": "Liczba klas"
       },
       "value": 2,
       "min": 1,
-      "max": 10,
+      "max": 45,
       "step": 1
     },
     {
-      "id": "own",
+      "id": "nfirst",
       "label": {
-        "pl": "Opłata w urzędzie krajowym",
-        "en": "National office fee"
+        "en": "National office: fee with the first class",
+        "pl": "Urząd krajowy: opłata z pierwszą klasą"
       },
       "hint": {
-        "pl": "Tylko dla opcji \"Inny kraj\". Wpisz sumę dla wszystkich klas.",
-        "en": "Only for \"Another country\". Enter the total for all classes."
+        "en": "Read it in the current fee table of the office. There is no default.",
+        "pl": "Odczytaj w aktualnej tabeli opłat urzędu. Nie ma wartości domyślnej."
       },
       "unit": {
-        "pl": "euro",
-        "en": "EUR"
+        "en": "€",
+        "pl": "€"
       },
-      "value": 300,
+      "required": true,
+      "value": 0,
       "min": 0,
-      "max": 5000,
-      "step": 10
+      "max": 100000.0,
+      "step": 1
+    },
+    {
+      "id": "nfree",
+      "label": {
+        "en": "National office: classes included in that fee",
+        "pl": "Urząd krajowy: ile klas obejmuje ta opłata"
+      },
+      "value": 1,
+      "min": 1,
+      "max": 45,
+      "step": 1
+    },
+    {
+      "id": "nnext",
+      "label": {
+        "en": "National office: each further class",
+        "pl": "Urząd krajowy: każda kolejna klasa"
+      },
+      "hint": {
+        "en": "Read it in the current fee table of the office. There is no default.",
+        "pl": "Odczytaj w aktualnej tabeli opłat urzędu. Nie ma wartości domyślnej."
+      },
+      "unit": {
+        "en": "€",
+        "pl": "€"
+      },
+      "required": true,
+      "value": 0,
+      "min": 0,
+      "max": 100000.0,
+      "step": 1
+    },
+    {
+      "id": "nlater",
+      "label": {
+        "en": "National office: grant or registration fee, all classes",
+        "pl": "Urząd krajowy: opłata za ochronę lub rejestrację, wszystkie klasy"
+      },
+      "hint": {
+        "en": "0 when filing covers it. Poland charges for protection separately.",
+        "pl": "0, gdy obejmuje ją zgłoszenie. W Polsce opłata za ochronę jest osobna."
+      },
+      "unit": {
+        "en": "€",
+        "pl": "€"
+      },
+      "value": 0,
+      "min": 0,
+      "max": 100000.0,
+      "step": 1
+    },
+    {
+      "id": "efirst",
+      "label": {
+        "en": "EUIPO: fee with the first class",
+        "pl": "EUIPO: opłata z pierwszą klasą"
+      },
+      "hint": {
+        "en": "Read it in the current fee table of the office. There is no default.",
+        "pl": "Odczytaj w aktualnej tabeli opłat urzędu. Nie ma wartości domyślnej."
+      },
+      "unit": {
+        "en": "€",
+        "pl": "€"
+      },
+      "required": true,
+      "value": 0,
+      "min": 0,
+      "max": 100000.0,
+      "step": 1
+    },
+    {
+      "id": "esecond",
+      "label": {
+        "en": "EUIPO: second class",
+        "pl": "EUIPO: druga klasa"
+      },
+      "hint": {
+        "en": "Read it in the current fee table of the office. There is no default.",
+        "pl": "Odczytaj w aktualnej tabeli opłat urzędu. Nie ma wartości domyślnej."
+      },
+      "unit": {
+        "en": "€",
+        "pl": "€"
+      },
+      "required": true,
+      "value": 0,
+      "min": 0,
+      "max": 100000.0,
+      "step": 1
+    },
+    {
+      "id": "enext",
+      "label": {
+        "en": "EUIPO: third and each further class",
+        "pl": "EUIPO: trzecia i każda kolejna klasa"
+      },
+      "hint": {
+        "en": "Read it in the current fee table of the office. There is no default.",
+        "pl": "Odczytaj w aktualnej tabeli opłat urzędu. Nie ma wartości domyślnej."
+      },
+      "unit": {
+        "en": "€",
+        "pl": "€"
+      },
+      "required": true,
+      "value": 0,
+      "min": 0,
+      "max": 100000.0,
+      "step": 1
     },
     {
       "id": "lawyer",
       "label": {
-        "pl": "Wycena rzecznika patentowego",
-        "en": "Trade mark attorney's quote"
-      },
-      "hint": {
-        "pl": "Kwota z oferty za jedno zgłoszenie. Zero oznacza, że zgłaszasz samodzielnie.",
-        "en": "The amount from an offer for one application. Zero means you file by yourself."
+        "en": "Trade mark attorney's quote",
+        "pl": "Wycena rzecznika patentowego"
       },
       "unit": {
-        "pl": "euro",
-        "en": "EUR"
+        "en": "€",
+        "pl": "€"
       },
       "value": 0,
       "min": 0,
-      "max": 5000,
-      "step": 50
+      "max": 1000000.0,
+      "step": 1
+    },
+    {
+      "id": "uk",
+      "label": {
+        "en": "Is the one country the United Kingdom?",
+        "pl": "Czy tym jednym krajem jest Wielka Brytania?"
+      },
+      "value": 0,
+      "options": [
+        {
+          "value": 0,
+          "label": {
+            "en": "No",
+            "pl": "Nie"
+          }
+        },
+        {
+          "value": 1,
+          "label": {
+            "en": "Yes",
+            "pl": "Tak"
+          }
+        }
+      ]
     }
   ],
   "outputs": [
     {
       "id": "national",
       "label": {
-        "pl": "Ten jeden kraj, 10 lat",
-        "en": "This one country, 10 years"
+        "en": "This one country",
+        "pl": "Ten jeden kraj"
       },
-      "formula": "(country == 1 ? (890 + 520 * (classes - 1)) / 4.43 : country == 2 ? 290 + 100 * max(classes - 3, 0) : country == 3 ? 190 + 40 * (classes - 1) : country == 4 ? 244 + (classes >= 2 ? 27 : 0) + 81 * max(classes - 2, 0) : country == 5 ? 145 + 45 * (classes - 1) : country == 6 ? (205 + 60 * (classes - 1)) / 0.836 : own) + lawyer",
+      "formula": "nfirst + nnext * max(classes - nfree, 0) + nlater + lawyer",
       "format": "money",
-      "currency": "EUR"
+      "digits": 0
     },
     {
       "id": "eu",
       "label": {
-        "pl": "Cała Unia, 10 lat",
-        "en": "The whole EU, 10 years"
+        "en": "The whole EU",
+        "pl": "Cała Unia"
       },
-      "formula": "850 + (classes >= 2 ? 50 : 0) + 150 * max(classes - 2, 0) + lawyer",
+      "formula": "efirst + (classes >= 2 ? esecond : 0) + enext * max(classes - 2, 0) + lawyer",
       "format": "money",
-      "currency": "EUR",
-      "primary": true
+      "digits": 0
     },
     {
       "id": "times",
       "label": {
-        "pl": "Unia kosztuje więcej razy",
-        "en": "The EU costs this many times more"
+        "en": "The EU costs this many times more",
+        "pl": "Unia kosztuje tyle razy więcej"
       },
       "formula": "national > 0 ? eu / national : 0",
       "format": "number",
-      "digits": 1
+      "digits": 1,
+      "primary": true
     }
   ],
   "bars": [
@@ -158,43 +230,34 @@
   ],
   "verdicts": [
     {
-      "when": "country == 6",
+      "when": "uk == 1",
       "tone": "warn",
       "text": {
-        "pl": "Unijny znak nie działa w Wielkiej Brytanii. Jeśli sprzedajesz i tam, i w Unii, dodaj do siebie obie kwoty.",
-        "en": "An EU mark has no effect in the United Kingdom. If you sell both there and in the EU, add the two amounts together."
+        "en": "An EU mark has no effect in the United Kingdom. If you sell both there and in the EU, add the two amounts together.",
+        "pl": "Znak unijny nie działa w Wielkiej Brytanii. Jeśli sprzedajesz i tam, i w Unii, dodaj obie kwoty."
       }
     },
     {
       "when": "classes >= 4",
       "tone": "warn",
       "text": {
-        "pl": "To dużo klas. Zostaw te, w których naprawdę sprzedajesz lub zaczniesz w ciągu kilku lat.",
-        "en": "That is a lot of classes. Keep those where you really sell or will start within a few years."
-      }
-    },
-    {
-      "when": "times < 3",
-      "tone": "neutral",
-      "text": {
-        "en": "The gap was moderate at these historical fees. If you plan for even one more EU country, consider the EU mark straight away.",
-        "pl": "Przy tych historycznych opłatach różnica była umiarkowana. Jeśli planujesz choć jeden kolejny kraj Unii, od razu rozważ znak unijny."
+        "en": "That is a lot of classes. Keep those where you really sell or will start within a few years.",
+        "pl": "To dużo klas. Zostaw te, w których naprawdę sprzedajesz albo zaczniesz w ciągu kilku lat."
       }
     },
     {
       "when": "true",
       "tone": "neutral",
       "text": {
-        "pl": "Policz kraje na swojej liście. Jeśli w ciągu trzech lat wejdziesz na mniej więcej tyle rynków, ile pokazuje ostatnia liczba, jeden znak unijny wyjdzie podobnie i będzie prostszy w obsłudze.",
-        "en": "Count the countries on your list: if within three years you enter about as many markets as the last number shows, one EU mark costs about the same and is simpler to manage."
+        "en": "Count the countries on your list: if within three years you enter about as many markets as the last number shows, one EU mark costs about the same and is simpler to manage.",
+        "pl": "Policz kraje na liście: jeśli w trzy lata wejdziesz na mniej więcej tyle rynków, ile pokazuje ostatnia liczba, jeden znak unijny kosztuje podobnie i jest prostszy w obsłudze."
       }
     }
   ],
   "note": {
-    "en": "Historical rates, December 2026, not current. Electronic filing. Złoty and pounds converted at the ECB rate of 22 December 2026. Excludes oppositions, appeals and searches. Read the current fee table of the office before you file.",
-    "pl": "Stawki historyczne z grudnia 2026, nieaktualne. Zgłoszenie elektroniczne. Złoty i funt przeliczone po kursie EBC z 22 grudnia 2026. Bez sprzeciwów, odwołań i badania znaku. Przed zgłoszeniem przeczytaj aktualną tabelę opłat urzędu."
+    "en": "Leaves out oppositions, appeals, searches and renewals. Write the page and the day next to each fee.",
+    "pl": "Bez sprzeciwów, odwołań, badania znaku i przedłużeń. Obok każdej opłaty zapisz stronę i dzień."
   },
-  "historical": true,
   "article": {
     "title": {
       "pl": "Znak towarowy",

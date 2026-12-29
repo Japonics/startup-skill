@@ -1,8 +1,8 @@
 # How to adopt the Commission's controller-processor clauses
 
-Checked on 24 December 2026. Not yet reviewed by a lawyer.
+Open the text behind each rule before you rely on it (links here and in `official-sources.md`), check that it applies today, and write the page and the day into the result. Not reviewed by a lawyer.
 
-The European Commission adopted standard contractual clauses for contracts between controllers and processors in Implementing Decision (EU) 2021/915 of 4 June 2021. Art. 1 of the Decision states that the clauses fulfil the requirements of GDPR Art. 28(3) and (4). They are free, published in the Official Journal in every EU language, and neither side has to argue about their wording.
+The European Commission adopted standard contractual clauses for contracts between controllers and processors in [Implementing Decision (EU) 2021/915](https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX:32021D0915). Art. 1 of the Decision states that the clauses fulfil the requirements of GDPR Art. 28(3) and (4). They are free, published in the Official Journal in every EU language, and neither side has to argue about their wording.
 
 Do not confuse them with the clauses for international transfers (Decision 2021/914). Those move data out of the EEA. These govern processing. A contract can need both.
 

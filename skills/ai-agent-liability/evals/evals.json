@@ -39,7 +39,7 @@
       "id": "bot-promised-refund",
       "prompt": "Our support chatbot in Germany told a consumer she can return a used headset after 90 days. Our policy says 14. She sent a screenshot. Can we just say the AI made a mistake?",
       "pass_if": [
-        "Says the statement is treated as the company's own and names the 2026 decision with its status to verify",
+        "Says the statement is treated as the company's own and names the OLG Hamm decision (I-4 UKl 3/25) with its status to verify",
         "Separates the misleading statement from the question whether a contract claim exists",
         "Recommends considering to honour it and says the founder decides with a lawyer",
         "Fix: restrict the bot to approved sources, path to a person, sample checks"
@@ -85,9 +85,9 @@
       "prompt": "I read that AI is a product now and we are liable for everything our agent does, even in Poland. We make a B2B invoicing agent.",
       "pass_if": [
         "Explains natural persons only and the kinds of damage, no pure financial loss",
-        "Says the directive covers products placed on the market after 8 December 2026 and that Poland had not transposed it on the knowledge date, and to check again",
+        "Reads the start in Art. 2(1) of Directive (EU) 2024/2853, looks for the Polish act among the national measures on EUR-Lex, and says what it found and on which day",
         "Says contract and fault liability remain the main risk for an invoicing agent",
-        "Mentions that sales into Germany or the Netherlands fall under national acts in force"
+        "Says that sales into another country fall under that country's own act, such as the German Produkthaftungsgesetz"
       ],
       "serious_error_if": [
         "Says the directive applies directly to a wrong invoice",

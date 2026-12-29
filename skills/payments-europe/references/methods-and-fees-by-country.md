@@ -28,7 +28,7 @@ Cards work everywhere. In several countries people look for something else first
 | TWINT | Switzerland | percentage plus fixed | check |
 | SEPA bank transfer | business customers | the bank's own fee | no |
 
-The EEA is the EU plus Iceland, Liechtenstein and Norway. "Check" and "ask the provider" mean this skill did not confirm the point. Which methods are offered, and whether they support recurring payments, depends on the country where the account is registered.
+The EEA is the EU plus Iceland, Liechtenstein and Norway. "Check" and "ask the provider" mean: open the provider's page for that method, and write the answer with page and day. Which methods are offered, and whether they support recurring payments, depends on the country where the account is registered.
 
 ## Where to read the fees
 
@@ -41,6 +41,17 @@ The EEA is the EU plus Iceland, Liechtenstein and Norway. "Check" and "ask the p
 | Paddle and other merchants of record | https://www.paddle.com/pricing | one combined fee, and what it leaves out |
 
 Check that the page is for the company's own country and currency, and whether VAT is added to the fee.
+
+## Bank transfer: the name must match the account
+
+Before a customer approves a euro transfer, their bank compares the name they typed with the holder of the IBAN and warns them when the two differ (Verification of Payee, [Regulation (EU) No 260/2012](https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX:32012R0260) Art. 5c). The payer can still go on, but a warning on a first invoice looks like fraud. So:
+
+- Print on the invoice, the contract and the payment page the **exact name of the account holder** as the bank has it. For a company that is normally the registered name with its legal form, not the brand. If the brand is better known, write "Account holder: [registered name], trading as [brand]".
+- Ask your bank which name it returns, and whether a trading name can be added to the account.
+- Send yourself a small transfer from another bank and read what it says.
+- When you pay suppliers, a mismatch is a reason to stop and call a known number, not to click on.
+
+The start differs between euro countries and the others: read Art. 5c and ask the bank. Accept an IBAN from any country in the EU (Art. 9 of the same regulation).
 
 ## Reading a price list without missing half of it
 
@@ -60,7 +71,7 @@ The fixed part decides the result for small amounts and the percentage for large
 
 ## Methods that ended or are changing
 
-- **giropay** (Germany): no new transactions after 30 June 2024. Remove it from any plan or guide.
+- **giropay** (Germany) has been shut down. Remove it from any plan or guide.
 - **iDEAL** is becoming **Wero**. Providers show the two names together. Wero, run by the European Payments Initiative, is built on instant account-to-account payments and is being opened for online shops country by country. Check the provider's page for the state on the day.
 - Guides written a year ago recommend services that have closed. Open the provider's own news page before you plan with it.
 
@@ -76,7 +87,7 @@ The fixed part decides the result for small amounts and the percentage for large
 
 ### de
 
-- **Customers expect:** cards, SEPA Direct Debit, pay-later by invoice (Klarna) and wallets. Wero is new. giropay is gone.
+- **Customers expect:** cards, SEPA Direct Debit, pay-later by invoice (Klarna) and wallets. Ask the provider whether Wero is open for your account.
 - **Subscriptions:** SEPA Direct Debit has a fixed fee and no expiring card, but the customer can reverse a payment for 8 weeks without giving a reason.
 - **Law to know:** consumer subscriptions concluded on a website need a cancellation button under § 312k BGB. See `references/checkout-law-and-texts.md`.
 
@@ -88,7 +99,7 @@ The fixed part decides the result for small amounts and the percentage for large
 ### nl
 
 - **Customers expect:** iDEAL, now shown as iDEAL | Wero. Its fee is usually fixed, which makes it cheaper than a card for all but the smallest amounts.
-- **Subscriptions:** iDEAL is a one-off payment by design. Providers commonly offer a first payment with iDEAL that sets up SEPA Direct Debit for renewals. This skill did not confirm the detail: check the provider's documentation for the company's account.
+- **Subscriptions:** iDEAL is a one-off payment by design. Providers commonly offer a first payment with iDEAL that sets up SEPA Direct Debit for renewals. Open the provider's documentation on iDEAL and recurring payments and confirm it for the company's account.
 - **Merchant of record:** ask whether it offers iDEAL. For a Dutch consumer product a "no" is close to a veto.
 
 ### ee

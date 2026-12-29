@@ -1,6 +1,6 @@
 # Claims and the proof behind them
 
-Load this in step 2. Law read on 25 December 2026. General information, not reviewed by a lawyer.
+Load this in step 2. Before you rely on an article, open it (link here or `official-sources.md`) and note page and day. General information, not reviewed by a lawyer.
 
 ## Contents
 

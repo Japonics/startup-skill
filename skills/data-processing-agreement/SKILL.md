@@ -12,7 +12,14 @@ metadata:
 # Data processing agreement
 
 <!-- review:start -->
-> **Review required.** The result is a working draft, not legal, tax or accounting advice. Before the founder publishes, signs, files or pays anything based on it, a lawyer qualified in the right country must check it. Say this in your reply every time, and keep the draft status line at the top of each document until the founder names who reviewed it and when.
+> **Review required.** This skill makes a base to work from, not a document ready to use, and it does not replace a lawyer. Never call a result final, safe, compliant or ready to sign. Keep the draft status line at the top of each document until the founder names who reviewed it and when.
+>
+> **End every reply that has a legal, tax or accounting side with this note**, in the founder's language, also when you only answer a question and write no file. Fill in the brackets:
+>
+> - English: "This is a starting point, not legal or tax advice and not a document ready to use. Confirm it with a lawyer in [country] before you publish, sign, file or pay. Ask first about: [the points that matter most here]."
+> - Polish: "To baza do dalszej pracy, a nie porada prawna ani podatkowa i nie dokument gotowy do użycia. Potwierdź to z prawnikiem ([kraj]), zanim coś opublikujesz, podpiszesz, złożysz lub zapłacisz. Zapytaj najpierw o: [najważniejsze punkty]."
+>
+> **Check the law on the day.** This skill gives rules, article numbers and places, not the state of the law today. Before you rely on a rule, open its text through `references/official-sources.md`, see whether it applies and since when, and write the page and the day into the result.
 <!-- review:end -->
 
 The founder walks away with a role map (where the company is a controller and where a processor), a DPA draft for their customers, a reviewed position on any DPA they were sent, and the four working documents that make the DPA true in practice: records of processing, a vendor register, a breach sheet and a request procedure. This skill does not rewrite the Commission's clauses, does not invent security measures the company does not have, and does not sign off a contract.
@@ -26,8 +33,8 @@ The cookbook articles behind this skill have not yet been reviewed by a lawyer. 
 3. **Known, assumed, unknown.** Mark every important statement as one of the three. An assumption is never written as a fact.
 4. **Say the uncomfortable thing.** If the evidence says stop, wait or start over, say so first and plainly, then show the evidence.
 5. **Nothing invented.** No made-up numbers, quotes, customers, statistics, legal provisions or links. If you cannot support it, say what to check and where.
-6. **No stale figures.** Programme amounts, deadlines, prices, tax rates and fees change, so this skill leaves them out or marks them as historical. Before you state a current figure, open the official page and say where and when you read it. If you cannot open it, give the link and no number.
-7. **A specialist must check it.** This is general information, not legal, tax, financial or medical advice. When the result has legal, tax or accounting effect, tell the founder plainly that a lawyer, tax adviser or accountant in the right country must review it before they publish, sign, file or pay, and say what to bring.
+6. **Nothing stale.** Laws, rates, fees, deadlines, prices, programme terms and platform rules change, so this skill gives the rule and the place to read it, not today's state. Before you say that a rule applies now, or name a current figure, open the official page and say where and when you read it. If you cannot open it, give the link and say the point is unchecked.
+7. **A base, not a finished document.** Everything here is general information and working material, not legal, tax, financial or medical advice, and never ready to use as it is. Whenever an answer has a legal, tax or accounting side, a short answer in chat included, end it with a note in the founder's language: this is a starting point, a lawyer, tax adviser or accountant in the right country must confirm it before they publish, sign, file or pay, and these are the points to ask about.
 8. **Protect people's data.** Do not put customers' or employees' personal data, secrets or credentials into prompts, searches or files you publish.
 9. **Do the work.** Ask at most five questions, then produce the result. Prefer a finished draft with marked gaps over a list of things the founder could do.
 
@@ -56,7 +63,7 @@ Ask only what you cannot find:
 
 ### 1. Draw the role map
 
-For every flow of personal data, decide who decides why and how it is processed. That party is the controller (GDPR Art. 4(7)); whoever processes on its behalf is the processor (Art. 4(8)). Load `references/roles-and-art-28.md`, section 1, for the tests and the cases that fool people.
+For every flow of personal data, decide who decides why and how it is processed. That party is the controller (GDPR Art. 4(7)); whoever processes on its behalf is the processor (Art. 4(8)). Load `references/roles-and-art-28.md`, section 1, for the tests and the cases that fool people. Before you write a role, a period or a transfer tool into a document, open the article behind it (`references/official-sources.md`) and note page and day.
 
 A typical B2B startup has three rows:
 
@@ -83,7 +90,7 @@ With the Commission's clauses:
 2. **Choose the options.** Clause 7.7: general authorisation for sub-processors with a notice period (the usual choice for a product with many customers) or specific authorisation per sub-processor. Clause 5 (others may join): keep it if resellers or group companies will accede.
 3. **Fill the four annexes** from `assets/dpa-annexes-template.md`: parties; description of processing; technical and organisational measures; sub-processors. Annex III lists what is true today. A measure the company does not run is a breach of contract waiting to be found.
 4. **Write the cover terms**: how the DPA is concluded (accepted with the terms, electronically, Art. 28(9)), the notice period for new sub-processors and what the customer can do if it objects, the hours for breach notice, audit mechanics, deletion and return periods, which document prevails. Each is a commercial choice inside what the clauses allow; the reference gives the usual range and the reason.
-5. **Check transfers.** For every sub-processor outside the EEA, name the transfer tool. Load `references/international-transfers.md`.
+5. **Check transfers.** For every sub-processor outside the EEA, name the transfer tool. Load `references/international-transfers.md` and open the adequacy page and the participant list it names; note page and day.
 6. **Check it against Art. 28 item by item** with the table in `references/roles-and-art-28.md`, section 2.
 
 If a customer is in the UK, or the founder's company is, say what changes (same reference, section 7).
@@ -185,6 +192,7 @@ Update `startup/brief.md` with the roles and the supplier list.
 - Is every measure in Annex III one the company runs today?
 - Does each sub-processor have a legal name, country, service, data received and transfer basis?
 - Does every period (notice of new sub-processors, breach notice, deletion) carry a number, and can the company keep it?
+- Did you open the provisions and decisions the result rests on (GDPR Art. 28, the transfer decision, the form rules of the chosen law), with page and day noted, or "unchecked"?
 - In a review: does every finding cite the clause and separate legal minimum from commercial ask?
 - Is every adequacy or framework statement dated, and was a US vendor's participation in the Data Privacy Framework checked on the official list or marked unknown?
 - Did you say that the source articles are not yet lawyer-reviewed and list what a lawyer must confirm?

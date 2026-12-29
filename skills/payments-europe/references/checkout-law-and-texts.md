@@ -2,7 +2,7 @@
 
 Load this for step 7. It covers sales to consumers in the EU, with notes for businesses and for the United Kingdom. General information, not legal advice: the texts are drafts for a lawyer or the `terms-of-service` skill to settle.
 
-Provisions of the Consumer Rights Directive 2011/83/EU (consolidated text) and of Directive (EU) 2023/2673 were read at EUR-Lex. A directive is applied through each country's own law, which can add to it. Cite the national act in the final documents.
+The rules come from the Consumer Rights Directive, [Directive 2011/83/EU](https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX:32011L0083). A directive is applied through each country's own law, which can add to it. Before you write the texts, open the directive's consolidated text and the national act for each country sold to (places in `references/official-sources.md`), read the article as it applies today, and note page and day in `checkout-texts.md`. Cite the national act in the final documents.
 
 ## Consumers or businesses
 
@@ -30,9 +30,9 @@ Everything in the consumer sections applies when the buyer is a private person. 
 - After a withdrawal, refund all payments without undue delay and within 14 days of being informed, by the same means of payment unless the consumer agreed otherwise, at no cost to them (Art. 13(1)).
 - If the withdrawal information was not given, the period is extended by up to 12 months (Art. 10). The policy, the amounts, faulty products and the countries are in the `returns-and-refunds` skill. This file covers what the checkout has to show.
 
-**Services, including most software subscriptions.** If the consumer wants the service to start during the 14 days, they must ask for that expressly. If they then withdraw, they pay a proportionate amount for what was provided up to that point (Art. 14(3)). They pay nothing if the trader did not give the withdrawal information or the consumer did not expressly request an early start (Art. 14(4)(a)). The right ends once the service is fully performed, if performance began with the consumer's prior express consent and their acknowledgement that the right is lost on full performance (Art. 16(a)).
+**Services, including most software subscriptions.** If the consumer wants the service to start during the 14 days, they must ask for that expressly. If they then withdraw, they pay a proportionate amount for what was provided up to that point (Art. 14(3)). They pay nothing if the trader did not give the withdrawal information or the consumer did not expressly request an early start (Art. 14(4)(a)). The right ends once the service is fully performed, if performance began with the consumer's prior express consent and their acknowledgement that the right is lost on full performance (Art. 16(1)(a)).
 
-**Digital content not on a physical medium** (a download, an e-book, a recorded course). There is no withdrawal right once performance has begun, if, where the consumer pays, all three conditions are met: the consumer gave prior express consent to begin during the withdrawal period, acknowledged that they thereby lose the right, and the trader gave the confirmation required by Art. 8(7) (Art. 16(m)). Miss one and the consumer can withdraw and owes nothing (Art. 14(4)(b)).
+**Digital content not on a physical medium** (a download, an e-book, a recorded course). There is no withdrawal right once performance has begun, if, where the consumer pays, all three conditions are met: the consumer gave prior express consent to begin during the withdrawal period, acknowledged that they thereby lose the right, and the trader gave the confirmation required by Art. 8(7) (Art. 16(1)(m)). Miss one and the consumer can withdraw and owes nothing (Art. 14(4)(b)).
 
 Whether a product is a "digital service" or "digital content" decides which rule applies. Ask the lawyer which one a hosted application, a download and a mixed product are under the national law.
 
@@ -48,14 +48,14 @@ A pre-ticked box is not express consent. A simpler option at the start is a plai
 
 ## The online withdrawal function
 
-Directive (EU) 2023/2673 added Art. 11a to the Consumer Rights Directive. For distance contracts concluded through an online interface, the trader must provide a withdrawal function. A directive works through national law, and not every country was on time: Poland had only a government draft on 25 December 2026. The skill `returns-and-refunds` has the state per country and a ready page for developers. What the directive asks for:
+Art. 11a of the Consumer Rights Directive: for distance contracts concluded through an online interface, the trader must provide a withdrawal function. A directive works through national law, and countries can be late. The skill `returns-and-refunds` says how to check each country and has a ready page for developers. What the directive asks for:
 
 - labelled "withdraw from contract here" or an equally unambiguous formulation, available throughout the withdrawal period, prominent and easy to find;
 - letting the consumer send an online withdrawal statement with their name, the contract concerned and the electronic means for the confirmation;
 - with a confirmation step labelled "confirm withdrawal" or equivalent;
 - followed by an acknowledgement of receipt on a durable medium, with the content, date and time of the statement.
 
-Member states had to apply it from 19 June 2026. Some were late. Check the state of national law in each country sold to, and build the function regardless: selling to a country where it applies triggers it.
+Check the national act in each country sold to, and build the function regardless: selling to a country where it applies triggers it. It is not the same as the cancel button below.
 
 A merchant of record or a provider's customer portal may or may not supply this. Ask, and test it.
 
@@ -63,9 +63,9 @@ A merchant of record or a provider's customer portal may or may not supply this.
 
 Withdrawal (the first 14 days) and cancellation (ending a running subscription) are different things. Both need a clear route.
 
-- **Germany, § 312k BGB.** Where a website lets consumers conclude a contract for a continuing paid service, it must carry a clearly labelled cancellation button ("Verträge hier kündigen" or equivalent) leading directly to a confirmation page where the consumer identifies the contract and submits with a button labelled "jetzt kündigen" or equivalent. Both must be permanently available and easy to reach. The trader confirms at once in text form with the date the contract ends. Without the button and page, the consumer may terminate at any time without notice (§ 312k(6)). Financial services are excluded.
+- **Germany, [§ 312k BGB](https://www.gesetze-im-internet.de/bgb/__312k.html).** Where a website lets consumers conclude a contract for a continuing paid service, it must carry a clearly labelled cancellation button ("Verträge hier kündigen" or equivalent) leading directly to a confirmation page where the consumer identifies the contract and submits with a button labelled "jetzt kündigen" or equivalent. Both must be permanently available and easy to reach. The trader confirms at once in text form with the date the contract ends. Without the button and page, the consumer may terminate at any time without notice (§ 312k(6)). Financial services are excluded. The content of the confirmation page is exhaustive, so no offer to pause or stay belongs there ([BGH, I ZR 200/25](https://www.bundesgerichtshof.de/SharedDocs/Pressemitteilungen/DE/2026/2026128.html)). Contracts for a fixed time paid once can be covered too (BGH, I ZR 161/24).
 - **Other countries** have their own rules: France has a three-step online cancellation and a reminder before renewal, the Netherlands limits silent renewal. The country layer of `returns-and-refunds` has the articles.
-- **United Kingdom.** UK consumer law applies, not the directive. New subscription rules are made to apply to contracts from 1 January 2027 (SI 2026/1275): check legislation.gov.uk before selling there.
+- **United Kingdom.** UK consumer law applies, not the directive. Subscriptions have a chapter of their own: open the [Digital Markets, Competition and Consumers Act 2024, Part 4 Chapter 2](https://www.legislation.gov.uk/ukpga/2024/13/part/4/chapter/2), look whether it has started and for which contracts, before selling there.
 
 Build one cancellation route that meets the strictest country sold to: reachable without signing in to five screens, two steps, an immediate confirmation by email.
 
@@ -82,9 +82,10 @@ The customer buys from the intermediary, sees its name on the statement and gets
 
 ## Other points to check
 
-- **Price display.** Prices to consumers include VAT. If the VAT rate depends on the customer's country, show the final price before the button.
-- **Surcharges.** Do not add a fee for paying by card to consumers without checking: EU rules restrict it. Ask the lawyer.
-- **Customers in other EU countries.** EU rules restrict refusing a customer or a means of payment because of nationality or residence. If you plan to sell to some countries only, ask the lawyer how to do it lawfully.
+- **Price display.** Prices to consumers include VAT ([Directive 2011/83/EU](https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX:32011L0083) Art. 6(1)(e)). If the VAT rate depends on the customer's country, show the final price before the button.
+- **Surcharges.** Do not add a fee for paying with a consumer card, a SEPA transfer or SEPA Direct Debit. A payee may not charge for instruments whose interchange fee is capped by EU law, nor for payments covered by Regulation 260/2012, and countries may forbid all surcharges ([Directive (EU) 2015/2366](https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX:32015L2366) Art. 62(4) and (5)). Look on that page whether the directive has been replaced, and read the national act before charging for any other method.
+- **Customers in other EU countries.** [Regulation (EU) 2018/302](https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX:32018R0302): no blocking or forced redirect to another country's site (Art. 3), no different terms for electronically supplied services because of nationality or residence (Art. 4(1)(b), with limits for copyright content in 4(4) and (5)), and no refusal of a payment because of where the card or account comes from, within a method you accept (Art. 5). You may offer different prices on different country sites if everyone can buy there (Art. 4(2)). To sell to some countries only, ask the lawyer.
+- **Bank accounts from other countries.** Whoever takes euro transfers or direct debits may not insist on an IBAN from one country ([Regulation (EU) No 260/2012](https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX:32012R0260) Art. 9(2)).
 - **Personal data.** The provider or the merchant of record receives customers' data. Name it in the privacy policy (`privacy-policy`).
 - **Regulated products** and anything sold to minors: stop and check with `regulated-product-check`.
 

@@ -151,7 +151,11 @@ def parse_frontmatter(text):
     def unquote(value):
         value = value.strip()
         if len(value) >= 2 and value[0] == value[-1] and value[0] in "\"'":
-            return value[1:-1]
+            inner = value[1:-1]
+            if value[0] == "'":
+                return inner.replace("''", "'")
+            escapes = {"n": "\n", "t": "\t"}
+            return re.sub(r"\\(.)", lambda m: escapes.get(m.group(1), m.group(1)), inner)
         return re.sub(r"\s+#.*$", "", value)
 
     def close():

@@ -1,6 +1,6 @@
 # Who owns AI output
 
-Written in December 2026. Not yet reviewed by a lawyer. This is an unsettled area: one first-instance judgment and one agency report are cited below as what they are. Present them as such.
+Not reviewed by a lawyer. This is an unsettled area: one first-instance judgment and one agency report are cited below as what they are. Present them as such.
 
 ## Contents
 
@@ -25,10 +25,10 @@ Founders ask the first and mean the second. Answer both.
 
 ## 2. What vendors' terms give
 
-Read in December 2026; terms change, read them again on the day.
+Vendors change their terms. Open the terms of the plan the work was made on, and note the page and the day. What to look for:
 
-- **Anthropic, Commercial Terms** (page header: effective 17 June 2025): the vendor assigns to the customer its right, title and interest "(if any)" in outputs. It will defend a customer against third-party claims that paid use of the services or the outputs infringe intellectual property, with exclusions, among them: modifications made by the customer, combination with things the vendor did not provide, the customer's inputs, use the customer knows or should know infringes, patents practised in an output, and trademark claims based on use of an output in trade.
-- **OpenAI**: the cookbook records that its EU terms pass to the user whatever rights the vendor has in output, and note that output may not be unique. We did not reopen those terms.
+- **Anthropic, [Commercial Terms](https://www.anthropic.com/legal/commercial-terms)**, as an example of business terms: the vendor assigns to the customer its right, title and interest "(if any)" in outputs. It will defend a customer against third-party claims that paid use of the services or the outputs infringe intellectual property, with exclusions, among them: modifications made by the customer, combination with things the vendor did not provide, the customer's inputs, use the customer knows or should know infringes, patents practised in an output, and trademark claims based on use of an output in trade.
+- **Any other vendor**: find the clause on output (does it assign or only license), a sentence that output may not be unique, the indemnity with its exclusions, and whether the consumer plan says the same as the business plan. For OpenAI start at [openai.com/policies](https://openai.com/policies/).
 
 What this means: the vendor gives up its own claim. It does not, and cannot, promise that copyright exists in the output. And the indemnity does not cover the risk that matters most for a logo, a trademark conflict. Consumer plans have different terms: check which plan the work was made on.
 
@@ -37,9 +37,9 @@ What this means: the vendor gives up its own claim. It does not, and cannot, pro
 | Where | Position in brief | Source |
 |---|---|---|
 | EU | A work is protected if it is its author's own intellectual creation, the result of free and creative choices. The prevailing view is that the author is a human. Using AI as a tool does not exclude protection where a person's creative decisions shape the result | Case law of the Court of Justice on originality; no EU statute on AI authorship |
-| Germany, one case | Amtsgericht München, 13 February 2026, 142 C 9786/25: three AI-generated logos were not protected works under § 2 UrhG. The prompts were general or technical and left the design decisions to the AI, like a commission to a designer. The number of prompts, their length (one ran to about 1,700 characters), the effort and the cost did not matter. Choosing one of several suggestions was not enough. The claimant bears the burden of showing a creative work. The court said protection is conceivable where human input shapes the output so that it reflects the person's personality | The published judgment. First instance, one country |
-| UK | Copyright, Designs and Patents Act 1988, s. 9(3): for a computer-generated literary, dramatic, musical or artistic work, the author is taken to be the person who made the arrangements necessary for its creation. How this applies to today's generators is not settled, and the provision has been under government review | legislation.gov.uk. Check for reform |
-| US | Copyright Office, report Part 2 on copyrightability, 29 January 2025: existing law is sufficient; output is protected only where a human contributed enough expressive elements; prompts alone do not make the user the author; protection can cover human-authored material perceptible in the output and creative selection, arrangement or modification; using AI as an assisting tool does not bar copyright | Office announcement. An agency position, not a statute |
+| Germany, one case | Amtsgericht München, [142 C 9786/25](https://www.gesetze-bayern.de/Content/Document/Y-300-Z-GRURRS-B-2026-N-1513): three AI-generated logos were not protected works under § 2 UrhG. The prompts were general or technical and left the design decisions to the AI, like a commission to a designer. The number of prompts, their length (one ran to about 1,700 characters), the effort and the cost did not matter. Choosing one of several suggestions was not enough. The claimant bears the burden of showing a creative work. The court said protection is conceivable where human input shapes the output so that it reflects the person's personality | The published judgment. First instance, one country. Look for later decisions on [Rechtsprechung im Internet](https://www.rechtsprechung-im-internet.de/) |
+| UK | Copyright, Designs and Patents Act 1988, s. 9(3): for a computer-generated literary, dramatic, musical or artistic work, the author is taken to be the person who made the arrangements necessary for its creation. How this applies to generative models is not settled. Before you rely on it, open the section and see whether it still stands | [Section 9](https://www.legislation.gov.uk/ukpga/1988/48/section/9) |
+| US | [Copyright Office](https://www.copyright.gov/ai/), report Part 2 on copyrightability: existing law is sufficient; output is protected only where a human contributed enough expressive elements; prompts alone do not make the user the author; protection can cover human-authored material perceptible in the output and creative selection, arrangement or modification; using AI as an assisting tool does not bar copyright | Office announcement. An agency position, not a statute |
 
 For other countries: ask a local lawyer whether there is any decision yet. Assume the EU principle.
 

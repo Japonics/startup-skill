@@ -161,7 +161,7 @@ Segment Poland, 20,000 practices (made-up count, written as known for the exampl
 | reachable in three years | assumed | 10% / 20% / 30% | 200 / 770 / 1,890 |
 | buys once reached | unknown | 3% / 6% / 10% | 6 / 46 / 189 |
 
-Result: 6 to 189 customers, base 46. Revenue €2,880 to €181,440, base €33,264. The goal needs 167 customers.
+Result: 6 to 189 customers, base 46. Revenue €2,880 to €181,440, base €33,264. The goal needs 167 customers, which is 21.6% of the 770 practices reached in the base case: more than one in five would have to buy, and the script warns.
 
 Reading: "On these numbers the goal is reached only if every guess lands high. The widest line is the buying share, which nobody has tested. The second is reach: 770 practices in three years is five a week. Before building, test the offer on 40 practices, and consider whether two-chair practices are the right segment or whether larger ones pay more."
 

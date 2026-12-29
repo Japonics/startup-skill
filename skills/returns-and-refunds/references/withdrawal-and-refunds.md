@@ -31,28 +31,47 @@ Any clear statement works: an email, a chat message, the model form, the online 
 
 ## 3. The online withdrawal function
 
-Article 11a CRD, added by Directive (EU) 2023/2673. Countries had to apply it from 19 June 2026. Germany, France, the Netherlands and Estonia have it in force; Poland was late on 25 December 2026 (see `country-layer.md`, which also says what a delay means). The UK is outside the EU and has no such duty. It covers every distance contract concluded through an online interface where a withdrawal right exists, not only financial services (recital 37 of the 2023 directive). It does not apply where there is no right, or to B2B.
+Article 11a CRD (inserted by [Directive (EU) 2023/2673](https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX:32023L2673)): whoever lets consumers conclude a distance contract through an online interface must also let them withdraw through it.
+
+**Is it yours?** Ask in this order:
+
+1. Was the contract concluded through a website or an app, with a consumer? If not (B2B, phone, a paper form), no duty.
+2. Does a right of withdrawal exist for this product? If an exception of Art. 16 applies from the start, no function for it. If the right is only lost later (a download, a service fully performed), keep the function and decide on each statement.
+3. Which country's law protects the customer? The directive works through national acts. Open the article in `country-layer.md` and check that it applies to contracts made on that day. For a country not listed, look for the national act among the [transposition measures on EUR-Lex](https://eur-lex.europa.eu/legal-content/EN/NIM/?uri=CELEX:32023L2673).
+4. No national act found? The section on Poland in `country-layer.md` says what a late country means. Build the function in any case.
+
+It covers all such contracts, subscriptions, downloads and goods alike, not only financial services, although the directive that added it is about them (recital 37). Free contracts paid for with personal data count too where the withdrawal right does (Art. 3(1a)). The seller is responsible, not the platform it sells through: ask a marketplace or a shop system how it provides the function. The United Kingdom is outside the EU and has no such duty.
 
 What to build (a finished pattern without scripts, with the texts in English, Polish and German, is in `assets/withdrawal-function.html`):
 
 | Step | Requirement | Practical choice |
 |---|---|---|
-| 1. The entry | labelled "withdraw from contract here" or words just as clear, easy to read, prominent, there for the whole withdrawal period | a link in the footer and in account, billing; a link in the order confirmation |
-| 2. The statement | the customer gives or confirms name, the contract, and where to send the confirmation | logged-in users: prefill all three. Guests: name, order number, email. Nothing more |
-| 3. The confirmation | a second button labelled only "confirm withdrawal" or words just as clear | no survey, no offer to stay before it |
-| 4. The receipt | sent without undue delay on a durable medium, with the content, date and time of the statement | an automatic email |
+| 1. The entry (Art. 11a(1)) | labelled "withdraw from contract here" or words just as clear, easily legible, prominently displayed, easily accessible, continuously available during the whole withdrawal period | a link in the footer and in account, billing; a link in the order confirmation |
+| 2. The statement (11a(2)) | the customer gives or confirms name, the contract, and where to send the confirmation | logged-in users: prefill all three. Guests: name, order number, email. Nothing more |
+| 3. The confirmation (11a(3)) | a second button labelled only "confirm withdrawal" or words just as clear | no survey, no offer to stay before it |
+| 4. The receipt (11a(4)) | sent without undue delay on a durable medium, with the content, date and time of the statement | an automatic email |
 
 Details that decide whether it passes:
 
 - The page is reachable without the app if the contract was made on the web, and without logging in if the buyer may have no account.
-- It works on the last day at 23:50, and after the customer has cancelled the renewal.
+- It works on the last day at 23:50: a statement submitted before the period ends is in time (Art. 11a(5)). It also works after the customer has cancelled the renewal.
 - It may offer withdrawal from part of an order, if you allow that.
-- It exists next to the other routes. An email withdrawal stays valid.
+- It exists next to the other routes, it does not replace them. An email, a letter or the model form stays valid (Art. 11(1)).
 - The information before the contract says that the function exists and where (Art. 6(1)(h)).
 - It is a different thing from the national cancellation button for subscriptions. A German consumer SaaS needs both.
 - If you cannot tell whether an order is still in time, accept the statement, send the receipt, then check. A page that says "too late" by mistake is worse than one refused later with a reason.
 
-National state and labels: `references/country-layer.md`.
+**Three functions that founders mix up:**
+
+| Function | What it does | Where the rule is |
+|---|---|---|
+| withdrawal function | undoes the contract within the withdrawal period, money comes back | CRD Art. 11a, national act |
+| online form for withdrawal | an offer of the trader, the model form on the site, with a receipt | CRD Art. 11(3), voluntary |
+| cancellation button | ends a running subscription for the future | national law only, for example § 312k BGB in Germany and L. 215-1-1 in France |
+
+If the function is missing, the right itself remains: the customer withdraws by any clear statement. What the seller risks (a fine, a warning letter, a longer period because the information of Art. 6(1)(h) was incomplete) is national law: read the penalty rules and ask the lawyer.
+
+National articles and labels: `references/country-layer.md`.
 
 ## 4. The refund: how much
 
@@ -63,7 +82,8 @@ National state and labels: `references/country-layer.md`.
 | Part delivered in full at the start, for its own price expressly in the contract | that price is kept, the rest pro rata | C-641/19 |
 | Digital content, one of the three conditions missing | everything | 14(4)(b) |
 | Digital content, all three met | nothing under the withdrawal right | 16(m) |
-| Service fully performed with consent and acknowledgement | nothing | 16(a) |
+| Service fully performed, customer informed of the right, express request and acknowledgement recorded | nothing | 16(a) |
+| Service fully performed, but no record that the customer was informed of the right | everything | 14(4)(a)(i), 14(5); [C-97/22](https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX:62022CJ0097) |
 | Goods | price plus outbound delivery at the cheapest standard rate, minus lost value if you can show it and had informed the customer | 13(1), 13(2), 14(2) |
 
 The request and the information are only worth something if you can show them later: text version, time, order. Without the record, calculate as if they were missing.
@@ -78,7 +98,7 @@ No handling fee, no processing fee, no deduction for the payment provider's cost
 - By the same payment method. Another method only with the customer's express agreement and at no cost to them.
 - Card replaced or account closed: ask the customer for another method in writing, and record the request.
 - Never as credit or a voucher by default. Only if the customer paid with one or expressly accepts it.
-- Goods: you may hold the refund until the goods are back or the customer shows proof of sending, whichever is first, unless you offered to collect them (Art. 13(3)).
+- Goods: you may hold the refund until the goods are back or the customer shows proof of sending, whichever is first, unless you offered to collect them (Art. 13(3)). Once they are back and the 14 days are over, pay the same day, or on the next working day if banks are closed.
 - Related contracts end too, for example a paid add-on or insurance tied to the order (Art. 15).
 
 ## 6. Goods coming back
@@ -137,5 +157,5 @@ Ask the accountant three things: which document for a full and for a partial ref
 - "Refund in credits only".
 - "Open boxes are not accepted".
 - "Withdrawal right waived" by a line in the terms. The loss of the right needs its own act at checkout.
-- A link to the EU's ODR platform. It closed on 20 July 2025 (Regulation (EU) 2024/3228).
+- A link to the EU's ODR platform. It no longer exists (Regulation (EU) 2024/3228).
 - "14-day money-back guarantee" as a selling point when it only repeats the law. Offer 30 days and it is a real promise, then keep it.

@@ -8,6 +8,8 @@
 The file lists, for each segment (usually a country), the number of units that exist and
 the steps that narrow them down to paying customers. Every number carries a status:
 "known" (counted, with a source), "assumed" (a guess with a reason) or "unknown".
+The last step of each segment is the share that buys once reached: the script warns when more
+than one in five of the units before it would have to buy to meet the goal.
 The script multiplies low, base and high values separately, so a range goes in and a range
 comes out. It refuses numbers without a status, and it lists every assumption that has no
 source, because a market size is only as good as its weakest line.
@@ -19,7 +21,7 @@ import json
 import sys
 
 TEMPLATE = {
-    "_how_to": "Replace every value. Fractions are between 0 and 1. All figures here are made up.",
+    "_how_to": "Replace every value. Fractions are between 0 and 1. The last step is always the share that buys once reached. All figures here are made up.",
     "unit": "dental practices with two or more chairs",
     "currency": "EUR",
     "years": 3,
@@ -93,7 +95,8 @@ def compute(data):
         if segment["units"]["status"] != "known" or not segment["units"].get("source"):
             weak.append((f"{name}: number of units", segment["units"]["status"], segment["units"].get("source", "")))
         rows, current = [("all units that exist", segment["units"]["status"], units, None)], units
-        widest = None
+        spread = price[2] / price[0] if price[0] > 0 else float("inf")
+        widest = ("price per unit per year", spread)
         for step in segment.get("steps", []):
             label = step.get("name") or fail(f"a step in {name} has no name.")
             share = triple(step, f"step '{label}' of {name}")
@@ -104,7 +107,7 @@ def compute(data):
             if step["status"] != "known" or not step.get("source"):
                 weak.append((f"{name}: {label}", step["status"], step.get("source", "")))
             spread = share[2] / share[0] if share[0] > 0 else float("inf")
-            if widest is None or spread > widest[1]:
+            if spread > widest[1]:
                 widest = (label, spread)
         revenue = tuple(current[i] * price[i] for i in range(3))
         segments.append({"name": name, "rows": rows, "customers": current, "revenue": revenue,
@@ -159,8 +162,13 @@ def report(result):
         all_units = sum(s["rows"][0][2][1] for s in result["segments"])
         if base_price > 0 and all_units > 0:
             needed = goal / base_price / all_units
-            flag = " That is more than one in five of all units that exist, which is not a plan." if needed > 0.2 else ""
-            out.append(f"- The goal needs {count(goal / base_price)} customers at the base price: {needed:.1%} of all units that exist.{flag}")
+            out.append(f"- The goal needs {count(goal / base_price)} customers at the base price: {needed:.1%} of all units that exist.")
+            # The last step is "buys once reached", so the line before it is the people who will see the offer.
+            asked = sum((s["rows"][-2] if len(s["rows"]) > 1 else s["rows"][0])[2][1] for s in result["segments"])
+            if asked > 0:
+                share = goal / base_price / asked
+                flag = " **More than one in five would have to buy, which is not a plan.** Raise the price, reach more units or lower the goal." if share > 0.2 else ""
+                out.append(f"- Of the {count(asked)} units left before the last step (base case), {share:.1%} would have to buy.{flag}")
     else:
         out.append("- No goal_revenue_per_year in the file, so the size cannot be judged against what the founder needs.")
     if result["weak"]:

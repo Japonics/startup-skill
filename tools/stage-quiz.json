@@ -32,12 +32,12 @@
     {
       "id": "company",
       "text": {
-        "pl": "Czy ustalenia ze wspólnikami są spisane, a firma ma formę prawną?",
-        "en": "Are the founders' agreements written down, and does the company legally exist?"
+        "en": "Is the base in order: agreements between founders written down and, once anybody pays or signs, a legal form?",
+        "pl": "Czy podstawy są w porządku: ustalenia między founderami spisane, a gdy ktoś już płaci lub podpisuje umowę, także forma prawna?"
       },
       "hint": {
-        "pl": "Działasz bez wspólników? Liczy się tylko forma prawna.",
-        "en": "No co-founders? Then only the legal form counts."
+        "en": "Working alone and nobody has paid yet? Answer yes: you can build and test before you set up a company.",
+        "pl": "Działasz bez wspólników i nikt jeszcze nie zapłacił? Odpowiedz „tak”: możesz budować i testować przed założeniem firmy."
       },
       "answers": [
         {

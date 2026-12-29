@@ -1,10 +1,11 @@
 #!/usr/bin/env python3
 """Checks a live site you own for the launch basics a browser cannot show you.
 
-Makes at most eight ordinary GET requests to the address you give and nowhere else:
+Makes at most ten ordinary GET requests, to the address you give and to the one it
+redirects to (example.com to www.example.com). It checks
 whether http redirects to https, the security headers on the home page, the flags on
 cookies, and whether files that must never be public (/.env, /.git/HEAD, /.git/config)
-are being served. It reads only enough of a response to recognise the file and never
+are being served. If the address leads to a different site, that site is not tested. It reads only enough of a response to recognise the file and never
 prints its content.
 
     site_check.py https://app.example.com --own-site
@@ -66,6 +67,26 @@ def finding(level, kind, detail, fix):
     return {"level": level, "kind": kind, "detail": detail, "fix": fix}
 
 
+def values(headers, name):
+    """All values of a header. A site may send the same header more than once."""
+    return [value for key, value in headers if key == name]
+
+
+def same_site(first, second):
+    """True for one host, with or without www, and for a host below the other. Never for a stranger's site."""
+    first, second = ((host or "").lower().removeprefix("www.") for host in (first, second))
+    return first == second or first.endswith("." + second) or second.endswith("." + first)
+
+
+def cookie_flags(value):
+    """Attributes after the first semicolon, so that a cookie's own name or value cannot look like a flag."""
+    flags = {}
+    for part in value.split(";")[1:]:
+        key, _, content = part.partition("=")
+        flags[key.strip().lower()] = content.strip().lower()
+    return flags
+
+
 def check(url):
     findings, notes = [], []
     parts = urllib.parse.urlsplit(url)
@@ -85,15 +106,15 @@ def check(url):
         if isinstance(plain, str):
             notes.append("http is closed or unreachable: nothing to redirect.")
         else:
-            location = dict(plain[1]).get("location", "")
+            location = (values(plain[1], "location") or [""])[0]
             if not (300 <= plain[0] < 400 and location.startswith("https://")):
                 findings.append(finding("medium", "http does not redirect to https", f"status {plain[0]}",
                                         "Redirect every http request to https."))
         for name, level, kind, fix in HEADERS:
             if name not in names:
                 findings.append(finding(level, kind, "", fix))
-        policy = dict(headers).get("content-security-policy", "")
-        if "x-frame-options" not in names and "frame-ancestors" not in policy:
+        policies = " ; ".join(values(headers, "content-security-policy")).lower()
+        if "x-frame-options" not in names and "frame-ancestors" not in policies:
             findings.append(finding("low", "The page can be framed by any site", "",
                                     "Send X-Frame-Options: DENY or a frame-ancestors rule, unless embedding is intended."))
 
@@ -101,25 +122,36 @@ def check(url):
         if name != "set-cookie":
             continue
         cookie = value.split("=", 1)[0].strip()
-        flags = value.lower()
+        flags = cookie_flags(value)
         looks_like_session = bool(re.search(r"sess|auth|token|sid|jwt|login", cookie, re.I))
         missing = [flag for flag, present in (("Secure", "secure" in flags), ("HttpOnly", "httponly" in flags),
                                               ("SameSite", "samesite" in flags)) if not present]
+        if flags.get("samesite") == "none" and "secure" not in flags:
+            findings.append(finding("medium", f"Cookie '{cookie}' says SameSite=None without Secure", "",
+                                    "Browsers reject such a cookie. Add Secure, or use SameSite=Lax if other sites need not send it."))
         if missing:
             findings.append(finding("medium" if looks_like_session else "low",
                                     f"Cookie '{cookie}' is set without {', '.join(missing)}", "",
                                     "Session cookies need Secure, HttpOnly and SameSite. Others need at least Secure."))
-    server = dict(headers).get("server", "") + " " + dict(headers).get("x-powered-by", "")
+    server = " ".join(values(headers, "server") + values(headers, "x-powered-by"))
     if re.search(r"\d+\.\d+", server):
         findings.append(finding("low", "The server announces its software version", server.strip(),
                                 "Hide version numbers. They tell an attacker which known holes to try."))
 
-    for path, level, signature, kind, fix in EXPOSED:
-        result = fetch(origin + path, follow=False, limit=2048)
-        if not isinstance(result, str) and result[0] == 200 and re.search(signature, result[2]) \
-                and b"<html" not in result[2][:500].lower():
-            findings.append(finding(level, kind, f"{path} answers 200 with matching content", fix))
-    contact = fetch(origin + "/.well-known/security.txt", limit=512)
+    target = urllib.parse.urlsplit(final)
+    origins = [origin]
+    if (target.scheme, target.netloc) != (parts.scheme, parts.netloc):
+        if same_site(parts.hostname, target.hostname):
+            origins.append(f"{target.scheme}://{target.netloc}")
+        else:
+            notes.append(f"The address leads to another site, {target.netloc}. Its files were not tested. If it is yours, run the check on it too.")
+    for base in origins:
+        for path, level, signature, kind, fix in EXPOSED:
+            result = fetch(base + path, follow=False, limit=2048)
+            if not isinstance(result, str) and result[0] == 200 and re.search(signature, result[2]) \
+                    and b"<html" not in result[2][:500].lower():
+                findings.append(finding(level, kind, f"{base}{path} answers 200 with matching content", fix))
+    contact = fetch(origins[-1] + "/.well-known/security.txt", limit=512)
     if isinstance(contact, str) or contact[0] != 200 or b"contact:" not in contact[2].lower():
         notes.append("No /.well-known/security.txt. Optional: it tells researchers where to report a problem.")
     return findings, notes

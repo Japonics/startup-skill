@@ -45,13 +45,13 @@ Do not tell the founder how many hours to sleep or to work. Show the sum and let
 
 ## What is known about long hours, and what is not
 
-**Health.** The World Health Organization and the International Labour Organization estimated, in a joint analysis published on 17 May 2021, that working 55 hours or more a week is associated with an estimated 35% higher risk of a stroke and a 17% higher risk of dying from ischaemic heart disease, compared with working 35 to 40 hours.
+**Health.** The World Health Organization and the International Labour Organization estimated, in a [joint analysis](https://www.who.int/news/item/17-05-2021-long-working-hours-increasing-deaths-from-heart-disease-and-stroke-who-ilo) (2021) that working 55 hours or more a week is associated with an estimated 35% higher risk of a stroke and a 17% higher risk of dying from ischaemic heart disease, compared with working 35 to 40 hours.
 
 What this is: a difference between large groups of people over years. What it is not: a forecast for one person, or a study of founders. Say both. It does mean that a permanent 55-hour week has a price that is paid later.
 
 **Output.** John Pencavel analysed records of munition workers in the First World War: up to about 49 hours a week output rose in step with hours, then more and more slowly, peaking at about 63. Desk work is different, and the cookbook's authors found no similar measurement for founders. It is a hint that the last hours give the least. The popular version, "nothing gets done after 50 hours", is not what the study found.
 
-**Work as a risk.** WHO's fact sheet on mental health at work (15 September 2026) lists excessive workloads, long or inflexible hours, low control and job insecurity among the risks to mental health at work. A founder has plenty of control and very little security, which is one reason research on employees does not transfer neatly.
+**Work as a risk.** WHO's [fact sheet on mental health at work](https://www.who.int/news-room/fact-sheets/detail/mental-health-at-work) lists excessive workloads, long or inflexible hours, low control and job insecurity among the risks to mental health at work. A founder has plenty of control and very little security, which is one reason research on employees does not transfer neatly.
 
 ## Sleep and decisions
 

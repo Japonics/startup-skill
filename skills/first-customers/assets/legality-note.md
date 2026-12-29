@@ -17,13 +17,13 @@ What the messages are for: [offer / request for a conversation / reply to a requ
 
 One row per country and channel in the plan.
 
-| Country | Channel | Recipient type | Group | Rule relied on (act, article) | Conditions we must meet |
-|---|---|---|---|---|---|
-| | in person | | go | not covered by electronic marketing rules | ask permission to follow up; note it |
-| | introduction | | go | the third person agrees first | one at a time |
-| | email | company | go with conditions / stop | | |
-| | phone | company | | | |
-| | LinkedIn message | | | | |
+| Country | Channel | Recipient type | Group | Rule relied on (act, article) | Page and day it was read | Conditions we must meet |
+|---|---|---|---|---|---|---|
+| | in person | | go | not covered by electronic marketing rules | | ask permission to follow up; note it |
+| | introduction | | go | the third person agrees first | | one at a time |
+| | email | company | go with conditions / stop | | | |
+| | phone | company / one-person business | | | | |
+| | LinkedIn message | | | | | |
 
 Decision tool result for one concrete contact per channel:
 

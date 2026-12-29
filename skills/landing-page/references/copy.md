@@ -1,6 +1,6 @@
 # Copy: headline, sections, test
 
-Checked on 24 December 2026. Every company in the examples is made up.
+Every company in the examples is made up.
 
 ## Contents
 

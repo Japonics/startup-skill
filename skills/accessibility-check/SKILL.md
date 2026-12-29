@@ -12,7 +12,14 @@ metadata:
 # Accessibility check
 
 <!-- review:start -->
-> **Review required.** The result is a working draft, not legal, tax or accounting advice. Before the founder publishes, signs, files or pays anything based on it, a lawyer qualified in the right country must check it. Say this in your reply every time, and keep the draft status line at the top of each document until the founder names who reviewed it and when.
+> **Review required.** This skill makes a base to work from, not a document ready to use, and it does not replace a lawyer. Never call a result final, safe, compliant or ready to sign. Keep the draft status line at the top of each document until the founder names who reviewed it and when.
+>
+> **End every reply that has a legal, tax or accounting side with this note**, in the founder's language, also when you only answer a question and write no file. Fill in the brackets:
+>
+> - English: "This is a starting point, not legal or tax advice and not a document ready to use. Confirm it with a lawyer in [country] before you publish, sign, file or pay. Ask first about: [the points that matter most here]."
+> - Polish: "To baza do dalszej pracy, a nie porada prawna ani podatkowa i nie dokument gotowy do użycia. Potwierdź to z prawnikiem ([kraj]), zanim coś opublikujesz, podpiszesz, złożysz lub zapłacisz. Zapytaj najpierw o: [najważniejsze punkty]."
+>
+> **Check the law on the day.** This skill gives rules, article numbers and places, not the state of the law today. Before you rely on a rule, open its text through `references/official-sources.md`, see whether it applies and since when, and write the page and the day into the result.
 <!-- review:end -->
 
 The founder leaves with a list of what stops people from using the site, ranked so the first day's work is obvious, a plain answer on whether accessibility law covers the company today and when that would change, and an accessibility statement that says only what was actually tested. This skill does not certify conformance, does not treat a clean automated scan as a pass, and does not recommend overlay widgets as a fix.
@@ -24,8 +31,8 @@ The founder leaves with a list of what stops people from using the site, ranked 
 3. **Known, assumed, unknown.** Mark every important statement as one of the three. An assumption is never written as a fact.
 4. **Say the uncomfortable thing.** If the evidence says stop, wait or start over, say so first and plainly, then show the evidence.
 5. **Nothing invented.** No made-up numbers, quotes, customers, statistics, legal provisions or links. If you cannot support it, say what to check and where.
-6. **No stale figures.** Programme amounts, deadlines, prices, tax rates and fees change, so this skill leaves them out or marks them as historical. Before you state a current figure, open the official page and say where and when you read it. If you cannot open it, give the link and no number.
-7. **A specialist must check it.** This is general information, not legal, tax, financial or medical advice. When the result has legal, tax or accounting effect, tell the founder plainly that a lawyer, tax adviser or accountant in the right country must review it before they publish, sign, file or pay, and say what to bring.
+6. **Nothing stale.** Laws, rates, fees, deadlines, prices, programme terms and platform rules change, so this skill gives the rule and the place to read it, not today's state. Before you say that a rule applies now, or name a current figure, open the official page and say where and when you read it. If you cannot open it, give the link and say the point is unchecked.
+7. **A base, not a finished document.** Everything here is general information and working material, not legal, tax, financial or medical advice, and never ready to use as it is. Whenever an answer has a legal, tax or accounting side, a short answer in chat included, end it with a note in the founder's language: this is a starting point, a lawyer, tax adviser or accountant in the right country must confirm it before they publish, sign, file or pay, and these are the points to ask about.
 8. **Protect people's data.** Do not put customers' or employees' personal data, secrets or credentials into prompts, searches or files you publish.
 9. **Do the work.** Ask at most five questions, then produce the result. Prefer a finished draft with marked gaps over a list of things the founder could do.
 
@@ -45,7 +52,7 @@ If you cannot open the site and cannot run a browser, say so at once. You can st
 
 ## Workflow
 
-1. **Answer the legal question first, briefly.** Load `references/law-eaa-and-countries.md`. Walk the decision: is it a service to consumers concluded through a site or app (e-commerce services, Directive 2019/882 Art. 3(30)); is the company a micro-enterprise (Art. 3(23): fewer than 10 persons and turnover or balance sheet total of at most 2 million euro); which countries' implementing acts matter; the United Kingdom separately. State the result as one of: outside the Act today, probably inside, inside, or cannot tell without a lawyer. Give the date or event that would change it. Done when the founder has a paragraph with the article numbers and the uncertainty marked.
+1. **Answer the legal question first, briefly.** Load `references/law-eaa-and-countries.md`. Walk the decision: is it a service to consumers concluded through a site or app (e-commerce services, Directive 2019/882 Art. 3(30)); is the company a micro-enterprise (Art. 3(23): read the limits on persons employed and on turnover or balance sheet total there, and how the national act counts them); which countries' implementing acts matter; the United Kingdom separately. Open each article the answer depends on, through the links in that file or `references/official-sources.md`, and note page and day. State the result as one of: outside the Act today, probably inside, inside, or cannot tell without a lawyer. Give the date or event that would change it. Done when the founder has a paragraph with the article numbers and the uncertainty marked.
 
 2. **Say why to do the basics anyway.** One short paragraph, not a sermon: the faults in the next steps stop real customers from sending the form, a business customer or public buyer may ask for WCAG 2.2 AA in a contract, and the exemption ends with growth. Then move on.
 
@@ -109,6 +116,7 @@ Write to `startup/accessibility/`:
 - Are script findings and manual findings told apart, and is "not tested" written where it applies?
 - Is the keyboard path through the main form tested, not assumed?
 - Does the legal note give the Directive article for scope, for the micro-enterprise definition and for the exemption, and treat the United Kingdom separately?
+- Does `legal-position.md` name the page and the day each article and limit was read, or the word "unchecked"?
 - Does it say the exemption covers services only and ends with growth?
 - Does the statement avoid any claim of full conformance?
 - Is there no recommendation of an overlay or widget as the fix?
@@ -116,7 +124,7 @@ Write to `startup/accessibility/`:
 
 ## When to bring in a specialist
 
-- **Lawyer** when the company sells to consumers and is near 10 people or 2 million euro, sells to consumers in several countries, works in banking, transport, telecoms or e-books, makes or imports a device, wants to rely on "disproportionate burden", or has received a complaint or a letter from an authority. Bring: headcount, two years of turnover and balance sheet total, a description of what the consumer buys and how, the findings list and the draft statement.
+- **Lawyer** when the company sells to consumers and is near the micro-enterprise limits, sells to consumers in several countries, works in banking, transport, telecoms or e-books, makes or imports a device, wants to rely on "disproportionate burden", or has received a complaint or a letter from an authority. Bring: headcount, two years of turnover and balance sheet total, a description of what the consumer buys and how, the findings list and the draft statement.
 - **Accessibility auditor** when a customer or tender asks for a conformance report, when the product is a complex web app, or after the first round of fixes for a company inside the Act. This skill is a first review, in the spirit of W3C's Easy Checks, not an audit.
 - **People who use assistive technology every day**, once the basics pass. Ask one or two to complete the main path and pay them for their time.
 

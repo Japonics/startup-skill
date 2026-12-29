@@ -37,16 +37,16 @@ Index Ventures is an investor and founded the Not Optional campaign, which lobbi
 
 ## 4. Schemes by country
 
-What usually counts is the country where the person works and pays tax. A team in three countries means three checks. This is the short list as of December 2026. Conditions, form, approvals and the documents themselves are in the skill `employee-options`, which is the place that is kept current. Do not promise a treatment from this table.
+What usually counts is the country where the person works and pays tax. A team in three countries means three checks. This is only where to look first. Conditions, form, approvals and the documents themselves are in the skill `employee-options`. Open the article in the row before you name the scheme, and do not promise a treatment from this table.
 
 | | What to look at first | The point founders miss |
 |---|---|---|
-| pl | Incentive programme of an S.A. or a PSA, taxed only on the sale of the shares (PIT Act Art. 24(11) to (12b)) | A sp. z o.o. is not covered, nor is a sole trader on a B2B contract. There the usual route is virtual units, with an individual tax ruling first |
-| de | Virtual options (VSOP), or real shares with deferred tax under EStG § 19a | § 19a is about shares, not options. The Federal Labour Court (19 March 2025, 10 AZR 67/24) held that standard terms cannot simply take vested virtual options from someone who resigns |
-| fr | BSPCE (CGI art. 163 bis G) or free shares | A company limited by shares is needed, and freelancers are outside. The conditions changed again for grants from 2026 |
-| nl | The start-up and scale-up rule for options, from 1 January 2027 | It needs two official decisions first and two written terms in the option agreement. Without them the ordinary rule applies |
-| ee | Options acquired three years or more after the grant (Income Tax Act § 48(5[3])) | Acquired earlier, they are usually a fringe benefit taxed at the employer |
-| uk | EMI options | Outside the EU. The person works at least 25 hours a week or 75 percent of their working time for the company, and HMRC must be told in time. Limits changed in April 2026, so older guides are wrong |
+| pl | Incentive programme of an S.A. or a PSA, taxed only on the sale of the shares ([PIT Act](https://api.sejm.gov.pl/eli/acts/DU/1991/350/text/U/D19910350Lj.pdf) Art. 24(11) to (12b)) | A sp. z o.o. is not covered, nor is a sole trader on a B2B contract. There the usual route is virtual units, with an individual tax ruling first |
+| de | Virtual options (VSOP), or real shares with deferred tax under [EStG § 19a](https://www.gesetze-im-internet.de/estg/__19a.html) | § 19a is about shares, not options. The [Federal Labour Court](https://www.bundesarbeitsgericht.de/) (10 AZR 67/24) held that standard terms cannot simply take vested virtual options from someone who resigns |
+| fr | BSPCE (CGI art. 163 bis G; [BOFiP](https://bofip.impots.gouv.fr/doctrine/BOI-RSA-ES-20-40-40)) or free shares | A company limited by shares is needed, and freelancers are outside. The rate and some conditions depend on the day of the grant and on three years of work in the company: read both for that day |
+| nl | The ordinary rule for employee options, and whether a special rule for start-ups and scale-ups applies on the day of the grant ([Belastingdienst](https://www.belastingdienst.nl/), [RVO](https://www.rvo.nl/)) | The special rule needs official decisions first and written terms in the option agreement. Without them, or before it applies, the ordinary rule counts |
+| ee | Options acquired three years or more after the grant ([Income Tax Act](https://www.riigiteataja.ee/en/) § 48(5[3])) | Acquired earlier, they are usually a fringe benefit taxed at the employer. An earlier sale helps only if the entire holding in the company is sold, and then in proportion. The rule speaks of employees, not of a contractor's company |
+| uk | [EMI options](https://www.gov.uk/tax-employee-share-schemes/enterprise-management-incentives-emis) | The person works at least 25 hours a week or 75 percent of their working time for the company, and HMRC must be told in time. The size limits change: use the page, not an older guide |
 | other | The tax authority's page on employee share options | Find out when tax is due, whether contributions are due, which companies and contracts qualify, and what must be reported. No relief: start with virtual units |
 
 ## 5. Deciding how much and on what terms

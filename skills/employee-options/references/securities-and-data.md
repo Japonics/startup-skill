@@ -1,6 +1,6 @@
 # Securities law and personal data
 
-State of the law: 27 December 2026.
+Open the linked text on the day of the grant, check that the rule applies to this grant, and write the page and the day into `instrument.md`. Other official pages: `official-sources.md`.
 
 ## Is it a security
 
@@ -8,21 +8,19 @@ A real option or share usually is one, or leads to one. A purely contractual rig
 
 ## EU: the exception for staff
 
-Regulation (EU) 2017/1129, Art. 1(4)(i), read in ESMA's interactive rulebook with the changes of the Listing Act (Regulation (EU) 2024/2809). No prospectus is needed for securities offered or allotted to **existing or former directors or employees** by their employer or an affiliated undertaking, if a document is available with:
+[Regulation (EU) 2017/1129](https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX:32017R1129), Art. 1(4)(i); easy to read in [ESMA's rulebook](https://www.esma.europa.eu/publications-and-data/interactive-single-rulebook/prospectus-regulation/article-1-subject-matter). Take the consolidated version. No prospectus is needed for securities offered or allotted to **existing or former directors or employees** by their employer or an affiliated undertaking, if a document is available with:
 
 - the number and nature of the securities,
 - the reasons for the offer,
 - the details of the offer.
 
-The Listing Act changed other points of Art. 1 and left this one as it was. The grant agreement has a clause with this information. Keep one signed copy per person.
+The grant agreement has a clause with this information. Keep one signed copy per person.
 
 **Contractors and advisers are not in the exception.** Look at Art. 1(4)(b), offers to fewer than 150 persons per Member State other than qualified investors, or at the national threshold for small offers. Some countries want a notice or an information sheet even then.
 
-EUR-Lex did not serve its text to an automated reader. The lawyer checks the consolidated regulation.
-
 ## United Kingdom
 
-The Public Offers and Admissions to Trading Regulations 2024 (SI 2024/105) replaced the old rules. The author saw the start date, January 2026, only in search results, so the lawyer confirms it. Schedule 1, paragraph 11 has an exception for offers to present or former directors or employees by the employer, a group company or the trustee of the scheme. It also needs a statement with the number and nature of the securities and the reasons for and details of the offer. EU and UK need separate checks.
+Public Offers and Admissions to Trading Regulations 2024, [SI 2024/105](https://www.legislation.gov.uk/uksi/2024/105/schedule/1/made). Check in the regulations and with the lawyer that they apply on the day of the offer. Schedule 1, paragraph 11 has an exception for offers to present or former directors or employees by the employer, a group company or the trustee of the scheme. It also needs a statement with the number and nature of the securities and the reasons for and details of the offer. EU and UK need separate checks.
 
 ## Other points
 

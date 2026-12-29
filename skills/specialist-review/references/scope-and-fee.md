@@ -1,6 +1,6 @@
 # Scope, fee and time
 
-No prices here: they differ by country, city and field, and they change. Ask three people for a quote on the same scope. Checked 2026-12-25.
+No prices here: they differ by country, city and field, and they change. Ask three people for a quote on the same scope.
 
 ## 1. Why reviews become expensive
 
@@ -27,10 +27,11 @@ No prices here: they differ by country, city and field, and they change. Ask thr
 
 ## 3. What the law says about the agreement
 
-- **Germany.** For advice and written opinions the lawyer should work towards a fee agreement. Without one, civil law decides, and for consumers there is a statutory limit (RVG § 34). A fee agreement needs text form and must be recognisable as such (RVG § 3a). An email is text form.
+- **Germany.** For advice and written opinions the lawyer should work towards a fee agreement. Without one, civil law decides, and for consumers there is a statutory limit ([RVG § 34](https://www.gesetze-im-internet.de/rvg/__34.html)). A fee agreement needs text form and must be recognisable as such ([RVG § 3a](https://www.gesetze-im-internet.de/rvg/__3a.html)). An email is text form.
 - **France.** Except in urgent cases or force majeure, client and lawyer conclude a written fee agreement (*convention d'honoraires*). The official guide explains what it must contain and how to dispute a bill before the head of the bar: https://www.service-public.fr/particuliers/vosdroits/F15018
 - **England and Wales.** The regulator says that a solicitor gives the best possible information about costs at the start and when they change. For some common services firms must publish prices on their website. Complaints: first the firm, then the Legal Ombudsman, which has conditions on who may complain. https://www.sra.org.uk/consumers/instructing/costs-legal-aid/
-- **Poland, Netherlands, Estonia, other.** No act on fees was opened for this skill. Ask for the agreement in writing with the points in section 4. If you disagree about a bill, ask the chamber which procedure exists.
+- **Poland.** The fee is set by the agreement with the client: [act on the bar](https://api.sejm.gov.pl/eli/acts/DU/1982/124/text/U/D19820124Lj.pdf) Art. 16(1) for an *adwokat*, [act on legal advisers](https://api.sejm.gov.pl/eli/acts/DU/1982/145/text/U/D19820145Lj.pdf) Art. 22⁵ paragraph 1 for a *radca prawny* in private practice. The rates in the minister's regulations serve courts when they award costs, they are not a price list.
+- **Netherlands, Estonia, other.** Ask for the agreement in writing with the points in section 4. If you disagree about a bill, ask the chamber which procedure exists.
 
 ## 4. What the engagement must say
 

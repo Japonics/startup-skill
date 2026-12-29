@@ -1,6 +1,6 @@
 # Is consent needed here
 
-Load this in workflow step 2. Sources opened on 25 December 2026. Not reviewed by a lawyer. The country layer is in `law-by-country.md`.
+Load this in workflow step 2. Not reviewed by a lawyer. The country layer is in `law-by-country.md`; official texts are in `official-sources.md`.
 
 ## Contents
 
@@ -52,7 +52,7 @@ Do not ask for consent "to be safe" where 2, 3 or 4 applies. The EDPB says conse
 | "I accept the privacy policy" | No, never | Art. 13 is a duty to inform | Remove it | N1 to N7 instead |
 | Newsletter form with one purpose | Yes | ePrivacy Art. 13(1) | No box needed if the form does nothing else and says so: typing an address and pressing "Subscribe" is the clear action | C2 |
 | Waitlist: one message when it opens | Yes, treat it as such | Same | Same as the newsletter. Other news needs its own optional box | C3 |
-| Email about your own similar products to a buyer | No, where the country has the exception and all conditions hold | ePrivacy Art. 13(2) | An unticked **objection** box or link at collection, and an opt-out in every message | O1 |
+| Email about your own similar products to a buyer | No, where the country has the exception (Poland has not) and all conditions hold | The national version of ePrivacy Art. 13(2) alone, no Art. 6 basis on top (CJEU C-654/23) | An unticked **objection** box or link at collection, and an opt-out in every message | O1 |
 | Marketing by SMS | Yes | Same as email | Own box or own choice of channel | C4 |
 | Marketing by phone | By country | ePrivacy Art. 13(3) and national law | Own box | C5 |
 | Data passed to a partner for its marketing | Yes | Art. 6(1)(a) and the partner's own permission to contact | Own box, partners named | C6 |

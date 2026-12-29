@@ -91,7 +91,7 @@ The words "for health reasons" are optional. Nobody is owed the detail.
 
 Check this before it is needed, and include the answer in the family conversation.
 
-People who work for themselves often have different rules from employees. Cover may be voluntary, payment may begin only after a waiting period, and directors of their own company may be treated differently again. The cookbook's research notes give one concrete example: in Poland, with voluntary sickness insurance, the right to the benefit arises as a rule after 90 days of uninterrupted insurance (source: ZUS, not reopened for this skill).
+People who work for themselves often have different rules from employees. Cover may be voluntary, payment may begin only after a waiting period, and directors of their own company may be treated differently again. One example: in Poland, with voluntary sickness insurance, the right to the benefit arises as a rule after 90 days of uninterrupted insurance ([sickness benefits act](https://api.sejm.gov.pl/eli/acts/DU/1999/636/text/U/D19990636Lj.pdf), Art. 4(1)(2)). For another country, open the page of the social insurer before you say what is covered.
 
 Questions for the insurer or social insurance office in any country:
 

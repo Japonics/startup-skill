@@ -11,13 +11,13 @@
       {
         "title": "Regulation (EU) 2024/1624, anti-money laundering",
         "url": "https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX:32024R1624",
-        "note": "Art. 51, 52, 62, 63, 66, 68, 90: beneficial owners from 10 July 2027; read through the Publications Office repository",
+        "note": "Art. 51, 52, 62, 63, 66, 68, 90: who is a beneficial owner, time limits, yearly check, start",
         "opened": "2026-12-27"
       },
       {
         "title": "Directive (EU) 2024/1640, beneficial ownership registers",
         "url": "https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX:32024L1640",
-        "note": "Art. 10 to 15 and transposition dates; read through the Publications Office repository",
+        "note": "Art. 10 to 15: national registers",
         "opened": "2026-12-27"
       },
       {
@@ -27,21 +27,15 @@
         "opened": "2026-12-27"
       },
       {
-        "title": "Directive (EU) 2026/470, sustainability reporting after the Omnibus",
-        "url": "https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX:32026L0470",
-        "note": "new thresholds and protection of smaller companies in the value chain; read through the Publications Office repository",
-        "opened": "2026-12-27"
-      },
-      {
         "title": "Directive 2013/34/EU, accounting",
         "url": "https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX:32013L0034",
-        "note": "Art. 3, 19a, 30, 34; read through the Publications Office repository",
+        "note": "Art. 3, 19a, 30, 34: size classes, reporting, publication, audit",
         "opened": "2026-12-27"
       },
       {
         "title": "Directive (EU) 2026/1021, combating corruption",
         "url": "https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX:32026L1021",
-        "note": "Art. 13, 14, 16 and transposition; read through the Publications Office repository",
+        "note": "Art. 13, 14, 16: liability of companies, compliance programme as a mitigating circumstance",
         "opened": "2026-12-27"
       },
       {
@@ -51,15 +45,9 @@
         "opened": "2026-12-27"
       },
       {
-        "title": "Regulation (EU) No 833/2014, consolidated 24 July 2026",
-        "url": "https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX:02014R0833-20260724",
-        "note": "Art. 5n, 12, 12g; read through the Publications Office repository",
-        "opened": "2026-12-27"
-      },
-      {
-        "title": "Regulation (EU) 2026/2846",
-        "url": "https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX:32026R2846",
-        "note": "amendment of 17 December 2026; read through the Publications Office repository",
+        "title": "Regulation (EU) No 833/2014",
+        "url": "https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX:32014R0833",
+        "note": "Art. 5n, 12, 12g",
         "opened": "2026-12-27"
       },
       {
@@ -77,13 +65,7 @@
       {
         "title": "Regulation (EU) 2016/679, GDPR",
         "url": "https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX:32016R0679",
-        "note": "Art. 30(5) before the change; read through the Publications Office repository",
-        "opened": "2026-12-27"
-      },
-      {
-        "title": "Procedure 2025/0130(COD), Omnibus IV",
-        "url": "https://oeil.europarl.europa.eu/oeil/en/procedure-file?reference=2025/0130(COD)",
-        "note": "signed on 16 December 2026, awaiting publication",
+        "note": "Art. 30, record of processing",
         "opened": "2026-12-27"
       }
     ]
@@ -110,9 +92,9 @@
         "opened": "2026-12-27"
       },
       {
-        "title": "Whistleblower act of 14 June 2024",
+        "title": "Whistleblower Act (ustawa o ochronie sygnalistów)",
         "url": "https://api.sejm.gov.pl/eli/acts/DU/2024/928/text/T/D20240928L.pdf",
-        "note": "art. 3, 8, 23 to 30, 56, 58",
+        "note": "art. 3, 8, 23 to 30: threshold, areas without a threshold, channels",
         "opened": "2026-12-27"
       },
       {
@@ -122,7 +104,7 @@
         "opened": "2026-12-27"
       },
       {
-        "title": "Ministry of Digital Affairs: who is covered by the changed cybersecurity act",
+        "title": "Ministry of Digital Affairs: who is covered by the cybersecurity act",
         "url": "https://www.gov.pl/web/cyfryzacja/nowelizacja-ustawy-o-krajowym-systemie-cyberbezpieczenstwa-ksc---kogo-obejmuje",
         "note": "scope",
         "opened": "2026-12-27"
@@ -130,8 +112,14 @@
       {
         "title": "Ministry of Digital Affairs: duties and dates",
         "url": "https://www.gov.pl/web/cyfryzacja/nowelizacja-ustawy-o-krajowym-systemie-cyberbezpieczenstwa-ksc---obowiazki-podmiotow-kluczowych-i-waznych",
-        "note": "registration by 3 October 2026, duties by 3 April 2027",
+        "note": "registration and duties; the page to read for the dates",
         "opened": "2026-12-27"
+      },
+      {
+        "title": "Electronic Delivery Act (ustawa o doręczeniach elektronicznych)",
+        "url": "https://api.sejm.gov.pl/eli/acts/DU/2020/2320/text/U/D20202320Lj.pdf",
+        "note": "art. 9(1)(8), 11, 42(2): who must have an address, how it is made, when a letter counts as delivered",
+        "opened": "2026-12-28"
       }
     ]
   },
@@ -207,7 +195,7 @@
       {
         "title": "Estonian Commercial Code",
         "url": "https://www.riigiteataja.ee/public-api/api/v1/en/akt/527022024004/blob-html",
-        "note": "§ 168 to 182; a changed text applies from 30 January 2027",
+        "note": "§ 168 to 182",
         "opened": "2026-12-27"
       },
       {
@@ -221,6 +209,36 @@
         "url": "https://www.rik.ee/en/e-business-register/annual-report",
         "note": "filing",
         "opened": "2026-12-27"
+      },
+      {
+        "title": "Handelsregisterwet 2007, open data",
+        "url": "https://repository.officiele-overheidspublicaties.nl/bwb/BWBR0021777/",
+        "note": "art. 15a, 19, 20: beneficial owners, one week for changes",
+        "opened": "2026-12-28"
+      },
+      {
+        "title": "Auditors Activities Act, Estonia",
+        "url": "https://www.riigiteataja.ee/en/akt/504022025002",
+        "note": "§ 91 and 92: audit and review of accounts",
+        "opened": "2026-12-28"
+      },
+      {
+        "title": "Money Laundering and Terrorist Financing Prevention Act, Estonia",
+        "url": "https://www.riigiteataja.ee/akt/121062024051",
+        "note": "§ 77: 30 days for a change, confirmation with the annual report",
+        "opened": "2026-12-28"
+      },
+      {
+        "title": "Désignation d'un commissaire aux comptes",
+        "url": "https://entreprendre.service-public.gouv.fr/vosdroits/F31440",
+        "note": "when an auditor is needed in France",
+        "opened": "2026-12-28"
+      },
+      {
+        "title": "Durée de conservation des documents",
+        "url": "https://entreprendre.service-public.gouv.fr/vosdroits/F10029",
+        "note": "ten years for books, vouchers and accounts",
+        "opened": "2026-12-28"
       }
     ]
   },
@@ -256,6 +274,24 @@
         "url": "https://www.gov.uk/running-a-limited-company/company-and-accounting-records",
         "note": "six years",
         "opened": "2026-12-27"
+      },
+      {
+        "title": "Verifying your identity for Companies House",
+        "url": "https://www.gov.uk/guidance/verifying-your-identity-for-companies-house",
+        "note": "directors and people with significant control",
+        "opened": "2026-12-28"
+      },
+      {
+        "title": "Audit exemption for private limited companies",
+        "url": "https://www.gov.uk/audit-exemptions-for-private-limited-companies",
+        "note": "the test of two out of three",
+        "opened": "2026-12-28"
+      },
+      {
+        "title": "Whistleblowing for employees",
+        "url": "https://www.gov.uk/whistleblowing",
+        "note": "protection of the person who reports",
+        "opened": "2026-12-28"
       }
     ]
   }

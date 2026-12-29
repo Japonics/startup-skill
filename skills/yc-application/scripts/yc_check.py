@@ -11,9 +11,11 @@ Three commands:
         unfilled gaps, long sentences and long answers. It does not judge the idea
         and it does not rewrite anything.
 
-    yc_check.py deadline "YYYY-MM-DD HH:MM" --zone America/Los_Angeles [--now "YYYY-MM-DD HH:MM"]
+    yc_check.py deadline "YYYY-MM-DD HH:MM" --zone America/Los_Angeles [--home-zone Europe/Warsaw]
+                     [--now "YYYY-MM-DD HH:MM"]
         Converts a programme deadline to local time in European cities, so that an
-        evening in California is not mistaken for the evening in Europe.
+        evening in California is not mistaken for the evening in Europe. --home-zone is
+        the founder's own time zone: it adds the sending time there, and --now is read in it.
         YC states deadlines in Pacific time, which is the zone America/Los_Angeles.
 
     yc_check.py deal --fixed-cash SUM --fixed-pct PERCENT --mfn-cash SUM --cap LOW,MID,HIGH [--sold PERCENT]
@@ -31,7 +33,7 @@ import argparse
 import json
 import re
 import sys
-from datetime import datetime, timedelta
+from datetime import datetime, timedelta, timezone
 
 BUZZWORDS = [
     "platform", "solution", "solutions", "ecosystem", "revolutionary", "revolutionise", "revolutionize",
@@ -195,6 +197,36 @@ def cmd_lint(args) -> int:
     return 1 if (findings and args.strict) else 0
 
 
+def parse_number(raw):
+    """1500, 1500.50, 1500,50, 1 500,50, 1.500,50 and 1,500.50 are clear. 1,500 and 1.500 are not, so they are refused."""
+    clean = re.sub(r"[\s\u00a0\u202f_']", "", raw)
+    if re.fullmatch(r"[-+]?[1-9]\d{0,2}[.,]\d{3}", clean):
+        raise ValueError(f"'{raw}' can mean two numbers: write {re.sub('[.,]', '', clean)} or {float(clean.replace(',', '.'))}")
+    if re.fullmatch(r"[-+]?\d*\.?\d+", clean) or re.fullmatch(r"[-+]?\d+\.", clean):
+        return float(clean)
+    if re.fullmatch(r"[-+]?\d+,(\d{1,2}|\d{4,})", clean) or re.fullmatch(r"[-+]?0,\d+", clean):
+        return float(clean.replace(",", "."))
+    if re.fullmatch(r"[-+]?\d{1,3}(\.\d{3})+,\d+", clean):
+        return float(clean.replace(".", "").replace(",", "."))
+    if re.fullmatch(r"[-+]?\d{1,3}(,\d{3})+\.\d+", clean) or re.fullmatch(r"[-+]?\d{1,3}(,\d{3}){2,}", clean):
+        return float(clean.replace(",", ""))
+    if re.fullmatch(r"[-+]?\d{1,3}(\.\d{3}){2,}", clean):
+        return float(clean.replace(".", ""))
+    raise ValueError(f"'{raw}' is not a number")
+
+
+def number_arg(raw: str) -> float:
+    try:
+        return parse_number(raw)
+    except ValueError as error:
+        raise argparse.ArgumentTypeError(str(error))
+
+
+def number_list(raw: str) -> list:
+    """Several numbers: commas between them, or semicolons when the numbers have decimal commas."""
+    return [parse_number(part) for part in raw.split(";" if ";" in raw else ",") if part.strip()]
+
+
 def parse_local(value: str) -> datetime:
     for fmt in ("%Y-%m-%d %H:%M", "%Y-%m-%dT%H:%M", "%Y-%m-%d"):
         try:
@@ -221,32 +253,50 @@ def cmd_deadline(args) -> int:
               "On this system convert by hand at an official time service.", file=sys.stderr)
         return 2
 
+    home, cities = None, list(EUROPE)
+    if args.home_zone:
+        try:
+            home = ZoneInfo(args.home_zone)
+        except Exception as error:
+            print(f"error: --home-zone {args.home_zone}: {error}", file=sys.stderr)
+            return 2
+        if args.home_zone not in (zone for _city, zone in EUROPE):
+            cities.insert(0, (args.home_zone, args.home_zone))
+    elif args.now:
+        print("error: --now needs --home-zone, the time zone your clock shows, for example Europe/Warsaw.", file=sys.stderr)
+        return 2
+
     print(f"Deadline: {moment.strftime('%A %d %B %Y, %H:%M')} in {args.zone} (UTC{moment.strftime('%z')[:3]}:{moment.strftime('%z')[3:]})")
     print()
     print("| City | Local time | Day |")
     print("|---|---|---|")
-    for city, zone in EUROPE:
+    for city, zone in cities:
         try:
             local = moment.astimezone(ZoneInfo(zone))
         except Exception:
             continue
         shifted = " (next day)" if local.date() > moment.date() else ""
         print(f"| {city} | {local.strftime('%H:%M')} | {local.strftime('%A %d %B %Y')}{shifted} |")
-    safe = (moment - timedelta(hours=24)).astimezone(ZoneInfo("Europe/Paris"))
     print()
-    print(f"Send by {safe.strftime('%A %d %B %Y, %H:%M')} Paris time at the latest: one full day early, while someone is awake to fix a failed upload.")
+    if home:
+        safe = (moment.astimezone(timezone.utc) - timedelta(hours=24)).astimezone(home)
+        print(f"Send by {safe.strftime('%A %d %B %Y, %H:%M')} ({args.home_zone}) at the latest: one full day early, while someone is awake to fix a failed upload.")
+    else:
+        print("Send one full day before the hour in your row at the latest, while someone is awake to fix a failed upload. Add --home-zone for the exact time.")
     if args.now:
         try:
-            now = parse_local(args.now).replace(tzinfo=ZoneInfo(args.now_zone))
+            now = parse_local(args.now).replace(tzinfo=home)
         except ValueError as error:
             print(f"error: {error}", file=sys.stderr)
             return 2
-        left = moment - now
-        if left.total_seconds() < 0:
-            print(f"The deadline passed {-left.days} day(s) ago by this clock. Check whether the programme reads late applications.")
+        # through UTC: subtracting two times with the same zone would ignore a clock change
+        seconds = (moment.astimezone(timezone.utc) - now.astimezone(timezone.utc)).total_seconds()
+        hours = int(abs(seconds) // 3600)
+        span = f"{hours // 24} day(s) and {hours % 24} hour(s)"
+        if seconds < 0:
+            print(f"The deadline passed {span} ago by this clock. Check whether the programme reads late applications.")
         else:
-            hours = int(left.total_seconds() // 3600)
-            print(f"Time left from {args.now} ({args.now_zone}): {hours // 24} day(s) and {hours % 24} hour(s).")
+            print(f"Time left from {args.now} ({args.home_zone}): {span}.")
     print()
     print("Confirm the date and hour on the programme's own page before relying on this.")
     return 0
@@ -254,9 +304,9 @@ def cmd_deadline(args) -> int:
 
 def cmd_deal(args) -> int:
     try:
-        caps = [float(part) for part in args.cap.split(",") if part.strip()]
-    except ValueError:
-        print("error: --cap takes one or more numbers separated by commas.", file=sys.stderr)
+        caps = number_list(args.cap)
+    except ValueError as error:
+        print(f"error: --cap takes one or more numbers separated by commas, or by semicolons with decimal commas: {error}", file=sys.stderr)
         return 2
     problems = []
     if not caps or any(not 0 < cap < float("inf") for cap in caps):
@@ -313,16 +363,16 @@ def main() -> int:
     p_dead = sub.add_parser("deadline", help="convert a deadline to European local times")
     p_dead.add_argument("when", help='"YYYY-MM-DD HH:MM" in the programme\'s time zone')
     p_dead.add_argument("--zone", required=True, help="time zone stated by the programme, for example America/Los_Angeles for Pacific time")
-    p_dead.add_argument("--now", help='optional current time "YYYY-MM-DD HH:MM" to show the time left')
-    p_dead.add_argument("--now-zone", default="Europe/Paris", help="time zone of --now (default Europe/Paris)")
+    p_dead.add_argument("--home-zone", help="the founder's time zone, for example Europe/Warsaw: shows when to send")
+    p_dead.add_argument("--now", help='optional current time in --home-zone, "YYYY-MM-DD HH:MM", to show the time left')
     p_dead.set_defaults(func=cmd_deadline)
 
     p_deal = sub.add_parser("deal", help="equity cost of a fixed part plus an uncapped MFN SAFE, with terms you enter")
-    p_deal.add_argument("--fixed-cash", type=float, required=True, help="sum paid for the fixed percentage")
-    p_deal.add_argument("--fixed-pct", type=float, required=True, help="the fixed percentage")
-    p_deal.add_argument("--mfn-cash", type=float, required=True, help="sum on the uncapped SAFE with MFN (0 if none)")
+    p_deal.add_argument("--fixed-cash", type=number_arg, required=True, help="sum paid for the fixed percentage")
+    p_deal.add_argument("--fixed-pct", type=number_arg, required=True, help="the fixed percentage")
+    p_deal.add_argument("--mfn-cash", type=number_arg, required=True, help="sum on the uncapped SAFE with MFN (0 if none)")
     p_deal.add_argument("--cap", required=True, help="lowest later valuation cap(s), comma-separated, same unit as the sums")
-    p_deal.add_argument("--sold", type=float, help="percent new investors buy in the priced round (optional)")
+    p_deal.add_argument("--sold", type=number_arg, help="percent new investors buy in the priced round (optional)")
     p_deal.set_defaults(func=cmd_deal)
 
     args = parser.parse_args()

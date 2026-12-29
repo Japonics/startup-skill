@@ -1,6 +1,6 @@
 # Reviewing a DPA someone sent
 
-Checked on 24 December 2026. Not yet reviewed by a lawyer. The checklist separates what the law requires (GDPR Art. 28) from what is merely usual or merely asked for. A review that calls every unusual term "non-compliant" is wrong, and so is one that accepts everything because the counterparty is large.
+Open the text behind each rule before you rely on it (links here and in `official-sources.md`), check that it applies today, and write the page and the day into the result. Not reviewed by a lawyer. The checklist separates what the law requires (GDPR Art. 28) from what is merely usual or merely asked for. A review that calls every unusual term "non-compliant" is wrong, and so is one that accepts everything because the counterparty is large.
 
 ## Contents
 

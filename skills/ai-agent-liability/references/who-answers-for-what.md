@@ -1,6 +1,6 @@
 # Who answers for what
 
-Read this to fill the responsibility table. Checked 2026-12-25. Articles of the national codes were read in the versions named in `contracts-made-by-agents.md`, section 4.
+Read this to fill the responsibility table. The texts of the national codes are linked in `contracts-made-by-agents.md`, section 4.
 
 ## Contents
 
@@ -9,7 +9,7 @@ Read this to fill the responsibility table. Checked 2026-12-25. Articles of the 
 3. Fault: when there is no contract
 4. Liability for helpers
 5. Limits that a contract cannot remove
-6. The AI Liability Directive will not arrive
+6. There is no AI Liability Directive
 7. The split used in our documents
 
 ## 1. Four roles
@@ -40,7 +40,7 @@ A person whom the agent insults, scams or sends to the wrong hospital has no con
 - **Settled.** The general rules on fault apply: Polish Civil Code Art. 415, BGB § 823, French Civil Code Arts 1240 and 1241, BW 6:162, Estonian VÕS §§ 1043 and following, the tort of negligence in the UK. There must be damage, a breach of a duty of care and a causal link. Many systems protect pure financial loss less than injury or property.
 - **Likely.** The duty of care of someone who releases an agent includes: tests before release, limits, supervision in proportion to the risk, reaction to reports, and protection against attacks that are known. Manipulation by hostile text is known: `controls-and-evidence.md`, section 2.
 - **France, open.** The keeper of a thing answers for damage the thing causes (Art. 1242, first paragraph). Whether an AI agent is a "thing" and who keeps it is a question for a French lawyer.
-- **UK.** The UK Jurisdiction Taskforce, a group led by the judiciary and the profession, published a legal statement on liability for AI harms in July 2026. According to a law firm's summary, which is all this skill's author could open: AI has no legal personality, contract is the main basis, negligence can apply to developers and deployers. The statement does not deal with the formation of contracts. It is persuasive, not binding. Read the original before you cite it.
+- **UK.** The UK Jurisdiction Taskforce, a group led by the judiciary and the profession, published a legal statement on liability for AI harms. According to a law firm's summary: AI has no legal personality, contract is the main basis, negligence can apply to developers and deployers. The statement does not deal with the formation of contracts. It is persuasive, not binding. Read the original on the Taskforce's page at [LawtechUK](https://lawtechuk.io/ukjt/) before you cite it.
 
 ## 4. Liability for helpers
 
@@ -50,7 +50,7 @@ Every code has a rule for damage done by people you use: Polish Civil Code Arts 
 
 **Settled.** Your subcontractors are helpers. If the model provider fails, you answer to your customer and then try to recover from the provider, whose own terms limit what you get back. The gap stays with you. That gap is what the liability cap and the insurance are for.
 
-A useful comparison comes from the UK Competition and Markets Authority, in guidance on AI agents of March 2026: a business is responsible for its agent as it would be for an employee, also when another company built the agent.
+A useful comparison comes from the UK Competition and Markets Authority, in its [guidance on AI agents](https://www.gov.uk/government/publications/complying-with-consumer-law-when-using-ai-agents/complying-with-consumer-law-when-using-ai-agents): a business is responsible for its agent as it would be for an employee, also when another company built the agent.
 
 ## 5. Limits that a contract cannot remove
 
@@ -66,11 +66,11 @@ A useful comparison comes from the UK Competition and Markets Authority, in guid
 
 A sentence such as "the user is solely responsible for everything the agent does" fails twice. It does not bind outsiders, and towards consumers, often also in standard terms between businesses, it may be void.
 
-## 6. The AI Liability Directive will not arrive
+## 6. There is no AI Liability Directive
 
-The proposal of 2022 (procedure 2022/0303(COD)) would have eased the burden of proof in fault claims about AI. The Commission withdrew it. The notice is in the Official Journal of 6 October 2025, C/2025/5423. So fault liability for AI stays national. Correct any document that announces the directive.
+The proposal (procedure 2022/0303(COD)) would have eased the burden of proof in fault claims about AI. The Commission withdrew it. The notice is [C/2025/5423](https://eur-lex.europa.eu/eli/C/2025/5423/oj/eng) in the Official Journal. So fault liability for AI stays national. Correct any document that announces the directive.
 
-What remains at EU level is the new product liability directive: `product-liability.md`.
+What remains at EU level is the product liability directive: `product-liability.md`.
 
 ## 7. The split used in our documents
 

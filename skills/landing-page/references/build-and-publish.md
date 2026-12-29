@@ -1,6 +1,6 @@
 # Build and publish
 
-Checked on 24 December 2026. Hosting prices are left out because they change: read them at the provider and say when.
+Hosting prices are left out because they change: read them at the provider and say when.
 
 ## Contents
 

@@ -23,7 +23,14 @@
   "fundraising": "planned",
   "terms_discussed": "no",
   "investors": "no",
-  "founder_leaving": "no"
+  "founder_leaving": "no",
+  "cofounder_trial": "no",
+  "names_customers": "planned",
+  "partners": "no",
+  "cloud_service": "planned",
+  "ships_software": "no",
+  "ai_acts": "no",
+  "customer_paper": "unknown"
  },
  "documents": [
   {

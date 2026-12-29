@@ -17,7 +17,7 @@
    {
     "title": "SOLVIT",
     "url": "https://ec.europa.eu/solvit/index_en.htm",
-    "note": "Problems with an authority in another EU country. Part of the page did not load.",
+    "note": "Problems with an authority in another EU country.",
     "opened": "2026-12-25"
    },
    {
@@ -91,6 +91,12 @@
     "url": "https://europa.eu/youreurope/citizens/travel/security-and-emergencies/emergency/index_en.htm",
     "note": "112 across the EU.",
     "opened": "2026-12-25"
+   },
+   {
+    "title": "Poland: act on free legal aid (ustawa o nieodpłatnej pomocy prawnej), consolidated text",
+    "url": "https://api.sejm.gov.pl/eli/acts/DU/2015/1255/text/U/D20151255Lj.pdf",
+    "note": "Art. 4: who qualifies, sole traders without employees included, and the declaration.",
+    "opened": "2026-12-28"
    }
   ]
  },

@@ -21,7 +21,7 @@ Terms protect the company only if it can show three things later: what the text 
 - Separate things stay separate: accepting the terms, consenting to marketing, the express request to start a service within the withdrawal period, and the acknowledgement that the right of withdrawal ends. One box for all of them makes each of them doubtful.
 - Do not ask anyone to "accept" the privacy policy. It is information. At most: "I have read the privacy policy".
 - For consumers the order button carries the payment wording of the country (CRD Art. 8(2)).
-- Repeat acceptance at the moment that matters: ask for it again when a trial becomes a paid subscription, and record both.
+- Repeat acceptance when it matters: ask for it again when a trial becomes a paid subscription, and record both.
 
 ## 3. What to log for each acceptance
 

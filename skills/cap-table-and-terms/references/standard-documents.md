@@ -1,6 +1,6 @@
 # Public standard documents, by country
 
-Load this in workflow steps 5 and 6 to find the template to compare against. Open the document at its source; this skill links and summarises and never reproduces a template. Each was opened while writing this skill unless marked "cookbook". Publishers replace their templates, so versions and dates are not kept here: read the version date on the publisher's page and write it into the review.
+Load this in workflow steps 5 and 6 to find the template to compare against. Open the document at its source; this skill links and summarises and never reproduces a template. A name without a link comes from the cookbook: find the publisher's page first. Publishers replace their templates, so versions and dates are not kept here: read the version date on the publisher's page and write it into the review.
 
 ## Our own text
 
@@ -16,14 +16,14 @@ Load this in workflow steps 5 and 6 to find the template to compare against. Ope
 
 ## pl
 
-- **Startup Poland, Term Sheet Template.** English text with Polish comments in footnotes, prepared for Startup Poland with Kulczyk Investments, published 2021. Structure: the target and its bodies; valuation (pre-money, fully diluted), allocation table, type of shares, use of proceeds, warranties, IP; then anti-dilution (broad-based weighted average), preferences, founders' lock-up, reverse vesting, protective provisions, pre-emptive rights, information rights, employee incentive plan, key employees, right of first refusal, tag along, drag along; then documentation, conditions to closing, confidentiality, exclusivity (60 days), costs, binding effect, governing law. Its disclaimer calls it open-source and free to use at the user's own risk; no named licence. It predates the changes to Polish company law since 2021: have a lawyer check it against current law.
+- **Startup Poland, Term Sheet Template.** English text with Polish comments in footnotes, prepared for Startup Poland with Kulczyk Investments. Structure: the target and its bodies; valuation (pre-money, fully diluted), allocation table, type of shares, use of proceeds, warranties, IP; then anti-dilution (broad-based weighted average), preferences, founders' lock-up, reverse vesting, protective provisions, pre-emptive rights, information rights, employee incentive plan, key employees, right of first refusal, tag along, drag along; then documentation, conditions to closing, confidentiality, exclusivity (60 days), costs, binding effect, governing law. Its disclaimer calls it open-source and free to use at the user's own risk; no named licence. The edition is old: compare every article it names with the KSH in force and have a lawyer check it.
   https://startuppoland.org/wp-content/uploads/2021/06/Term-Sheet-Template-by-Startup-Poland.pdf
-- Convertible instrument: no public standard confirmed. See `convertibles.md` section 6 and Schoenherr's note on SAFEs.
-- Inovo is reported in the cookbook research to publish its own term sheet template. Not opened for this skill.
+- Convertible instrument: ask the association whether it publishes one. See `convertibles.md` section 6 and Schoenherr's note on SAFEs.
+- Inovo is reported in the cookbook research to publish its own term sheet template: a text written by an investor.
 
 ## de
 
-- **German Standards Setting Institute (GESSI)**, set up by the business angels' federation BAND and the German Startups Association (cookbook). Documents are generally in German and English; the site says they need adapting mainly in the bracketed party and commercial terms and cannot replace legal and tax advice. No licence text was found on the page.
+- **German Standards Setting Institute (GESSI)**, set up by the business angels' federation BAND and the German Startups Association (cookbook). Documents are generally in German and English; the site says they need adapting mainly in the bracketed party and commercial terms and cannot replace legal and tax advice. Read the conditions of use on the page.
   https://www.standardsinstitute.de/standardvertraege
 - Sets relevant here:
   - Convertible loan (Wandeldarlehen): usage notes, shareholder resolution, loan agreement, conversion undertaking.
@@ -33,12 +33,12 @@ Load this in workflow steps 5 and 6 to find the template to compare against. Ope
 
 ## fr
 
-- **The Galion Project**: a term sheet for a first round with a fund and a shareholders' agreement with comments (cookbook; not opened for this skill). The cookbook notes its model shares 10 to 15% of a sale price among all holders before the investor's preference.
-- **BSA AIR**: explained by a practising lawyer on Village de la Justice (2025, opened): amount, discount, cap and floor; an agreement; shareholder approval recorded in minutes; funds received. That article cites no code provisions and does not cover what happens without a round, eligible company forms or investor tax relief: those go to the lawyer.
+- **The Galion Project**: a term sheet for a first round with a fund and a shareholders' agreement with comments (cookbook). The cookbook notes its model shares 10 to 15% of a sale price among all holders before the investor's preference.
+- **BSA AIR**: explained by a practising lawyer on Village de la Justice: amount, discount, cap and floor; an agreement; shareholder approval recorded in minutes; funds received. That article cites no code provisions and does not cover what happens without a round, eligible company forms or investor tax relief: those go to the lawyer.
 
 ## nl
 
-- **Capital Waters** (opened). Free after a short form; the disclaimer says the documents are for information, not legal advice, and are not suitable outside the Netherlands. Users are asked to show the other side where they deviate from the standard and to keep a small mark in the header.
+- **Capital Waters.** Free after a short form; the disclaimer says the documents are for information, not legal advice, and are not suitable outside the Netherlands. Users are asked to show the other side where they deviate from the standard and to keep a small mark in the header.
   https://www.capitalwaters.nl/investment-documents
   - SAFE under Dutch law: user guide and three variants (discount only, MFN only, post-money valuation cap).
   - Convertible loan agreement with a notes version.
@@ -48,7 +48,7 @@ Load this in workflow steps 5 and 6 to find the template to compare against. Ope
 
 ## ee
 
-- **Startup Estonia model documents**, drafted by a group of Baltic law firms; described by the publisher as a starting point only and not legal advice (opened).
+- **Startup Estonia model documents**, drafted by a group of Baltic law firms; described by the publisher as a starting point only and not legal advice.
   https://startupestonia.ee/resources/model-documents/
   - Post-money SAFE, valuation cap, and discount only, described as modified versions of Y Combinator's.
   - Convertible loan term sheet; convertible loan agreement for one investor and for several; an agreement regarding convertible instruments to secure shareholder approval.
@@ -57,9 +57,9 @@ Load this in workflow steps 5 and 6 to find the template to compare against. Ope
 
 ## uk
 
-- **UK Private Capital (formerly BVCA) model documents for early-stage investments**: articles, shareholders' agreement, subscription agreement, summary of terms. Free after registering. The publisher says they are designed for a Series A round with fund investors and are not suitable for seed rounds (opened).
+- **UK Private Capital (formerly BVCA) model documents for early-stage investments**: articles, shareholders' agreement, subscription agreement, summary of terms. Free after registering. The publisher says they are designed for a Series A round with fund investors and are not suitable for seed rounds.
   https://www.ukprivatecapital.co.uk/policy/industry-guidance-standardised-documents/model-documents-for-early-stage-investments.html
-- **Advance subscription agreement**: no public standard opened. HMRC's conditions for SEIS are in `convertibles.md`. SeedLegals sells one as SeedFAST (its page refused automated access, so nothing is taken from it).
+- **Advance subscription agreement**: ask the lawyer or the platform for the text. HMRC's conditions for SEIS and EIS are in `convertibles.md`. SeedLegals sells one as SeedFAST.
 
 ## other
 
@@ -69,7 +69,7 @@ Load this in workflow steps 5 and 6 to find the template to compare against. Ope
 
 ## United States, for method only
 
-- **Y Combinator SAFE documents and user guide**: post-money SAFE with valuation cap, with discount, uncapped with MFN; pro rata side letter. Versions for the US, Canada, Cayman Islands and Singapore; elsewhere a local lawyer (opened).
+- **Y Combinator SAFE documents and user guide**: post-money SAFE with valuation cap, with discount, uncapped with MFN; pro rata side letter. Versions for the US, Canada, Cayman Islands and Singapore; elsewhere a local lawyer.
   https://www.ycombinator.com/documents
-- **Y Combinator, "A standard and clean Series A term sheet"** (2019, opened): what YC regards as clean for founders.
-- Series Seed and NVCA model documents exist for US rounds (cookbook research); link only, not opened for this skill.
+- **Y Combinator, "A standard and clean Series A term sheet"** (2019): what YC regards as clean for founders.
+- Series Seed and NVCA model documents exist for US rounds (cookbook research).

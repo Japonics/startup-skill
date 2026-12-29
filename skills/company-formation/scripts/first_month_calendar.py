@@ -9,6 +9,7 @@ Standard library only. No network access. Prints to stdout unless --out is given
 
 Examples:
   first_month_calendar.py --country pl --signed 2027-01-11 --registered 2027-01-14 --online-template
+  first_month_calendar.py --country pl --form psa --signed 2027-01-11 --registered 2027-01-14 --online-template
   first_month_calendar.py --country de --signed 2027-02-01 --registered 2027-02-19
   first_month_calendar.py --country uk --registered 2027-03-02 --format ics --out company.ics
   first_month_calendar.py --country pl --registered 2027-01-14 --us-parent
@@ -28,9 +29,9 @@ RULES = {
     "pl": [
         ("Report beneficial owners to CRBR", "registered", 14,
          "AML act (ustawa o przeciwdziałaniu praniu pieniędzy), art. 60(1); Saturdays and public holidays are not counted (art. 60(2)), so this calendar-day date is early and safe; fine for missing it, art. 153", None),
-        ("File NIP-8 with bank account and address", "registered", 21, "ustawa o NIP, art. 5", None),
-        ("File PCC-3 and pay the tax on the articles (company formed from the S24 online template)",
-         "signed", 14, "ustawa o PCC, art. 10(1); with a notarial deed the notary collects the tax, art. 10(2)", "online_template"),
+        ("File NIP-8 with bank account and address", "registered", 21, "ustawa o NIP, art. 5(2c)", None),
+        ("File PCC-3 and pay the tax on the articles (sp. z o.o. formed from the S24 online template)",
+         "signed", 14, "ustawa o PCC, art. 10(1); with a notarial deed the notary collects the tax, art. 10(2)", "pcc"),
     ],
     "de": [
         ("Notify the Finanzamt and the municipality of the new company", "signed", "month",
@@ -40,22 +41,24 @@ RULES = {
 }
 
 UNDATED = {
-    "pl": ["VAT-R before the first sale with VAT",
+    "pl": ["Address for electronic delivery (e-Doręczenia, ADE) in the national database, mailbox read every week by two people: a letter nobody opens counts as delivered after 14 days (Electronic Delivery Act, art. 9(1)(8) and 42(2))",
+           "VAT-R before the first sale with VAT",
            "KSeF access set up before the first invoice to a business",
-           "Contract between the company and a board member: proxy or supervisory board signs (KSH art. 210)"],
+           "Contract between the company and a board member: proxy or supervisory board signs (KSH art. 210; PSA art. 300-67 or 300-79)"],
     "de": ["Notify the Gewerbeamt before business starts",
            "Enter beneficial owners in the Transparenzregister without delay (GwG s. 20)",
            "Ask the Steuerberater how and when the tax questionnaire and VAT number are handled"],
-    "fr": ["Beneficial owners are declared with the registration filing; later changes within 30 days",
+    "fr": ["Beneficial owners are declared with the registration filing; later changes within 30 days (Service Public, F36703)",
            "Agree the VAT scheme with the accountant before the registration filing"],
     "nl": ["Get written confirmation from the notary of what was registered with KVK, including the UBOs",
+           "Report every later change of registered data, beneficial owners included, within one week (Handelsregisterwet 2007, art. 20(2))",
            "Wait for the Tax Administration's letter with the tax and VAT numbers",
            "Settle the customary salary for a director with 5% or more before the first payroll month"],
-    "ee": ["Beneficial owners are given at formation in the e-Business Register: check the entry",
+    "ee": ["Beneficial owners are given at formation in the e-Business Register: check the entry; a later change within 30 days after the company learns of it (Money Laundering and Terrorist Financing Prevention Act, s. 77(5))",
            "Register paid board members and employees in the employment register",
            "If the company is run from another country, settle where it pays tax before the first invoice"],
     "uk": ["Add Corporation Tax to the business tax account when the UTR arrives",
-           "Check that every director and PSC has verified their identity",
+           "Check that every director and PSC has verified their identity: who, by when and what follows is on gov.uk, Verifying your identity for Companies House",
            "Register for VAT once taxable turnover of the last 12 months passes the threshold on gov.uk/register-for-vat, or at once if based outside the UK and supplying the UK",
            "Confirmation statement at least once a year (a fee applies): take the due date from the Companies House account",
            "Register for PAYE before paying the director a salary"],
@@ -97,6 +100,9 @@ def parse_date(s):
 
 def build(args):
     items, notes = [], []
+    args.pcc = args.online_template and args.form == "sp-zoo"
+    if args.country == "pl" and args.form == "psa":
+        notes.append("No PCC-3 for a PSA: it is not among the companies the tax covers (ustawa o PCC, art. 1a(2)). The accountant confirms.")
     for label, base, span, source, flag in RULES[args.country]:
         if flag and not getattr(args, flag):
             continue
@@ -167,6 +173,7 @@ def main():
     p.add_argument("--signed", type=parse_date, help="date the articles were signed, YYYY-MM-DD")
     p.add_argument("--registered", type=parse_date, help="date of the register entry, YYYY-MM-DD")
     p.add_argument("--online-template", action="store_true", help="pl: company formed from the S24 online template")
+    p.add_argument("--form", choices=["sp-zoo", "psa"], default="sp-zoo", help="pl: legal form; a PSA files no PCC-3")
     p.add_argument("--us-parent", action="store_true", help="add the Delaware 1 March deadline for a US parent")
     p.add_argument("--format", choices=["md", "ics"], default="md")
     p.add_argument("--out", help="write to this file instead of stdout")

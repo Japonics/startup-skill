@@ -2,7 +2,7 @@ Status: draft. Not reviewed by a lawyer. Do not publish, sign or file before rev
 
 # Reporting procedure under Art. 14: [company]
 
-One page to use at three in the morning. In force since 11 September 2026. Print it.
+One page to use at three in the morning. Print it. Start of the duty: [date in Art. 71(2), read on (page) on (day)].
 
 ## Ready before anything happens
 
@@ -10,7 +10,7 @@ One page to use at three in the morning. In force since 11 September 2026. Print
 |---|---|---|
 | Decides, stand-in | [name, phone], [name, phone] | |
 | Main establishment, coordinating CSIRT | [country, CSIRT], because [where security decisions are taken] | |
-| EU Login with second factor | [person 1], [person 2] | |
+| EU Login with second factor (personal accounts; register the company on the platform only when you notify) | [person 1], [person 2] | |
 | Platform | https://portal.cra-srp.enisa.europa.eu/ | |
 | CSIRT contact if the platform is down | | |
 | Lawyer, insurer, main customers with notice clauses | | |
@@ -36,7 +36,7 @@ Learned of it: [date, hour, time zone], from [source]. A first check follows at 
 | Report | Due | Filed at | By |
 |---|---|---|---|
 | Early warning | aware + 24 h = | | |
-| Notification | aware + 72 h = | | |
+| Notification (from awareness, whatever the counter on the platform shows) | aware + 72 h = | | |
 | Final, exploited vulnerability | fix or workaround available + 14 days = | | |
 | Final, severe incident | 72 h notification + 1 month = | | |
 | GDPR, personal data affected | 72 h, separate authority | | |

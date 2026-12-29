@@ -26,7 +26,9 @@ Each offer (JSON object or flags):
     read_on, source, note   the day you read the terms, the page or document, remarks
 
 --cap is the valuation cap or post-money valuation of the NEXT round, in millions of the offer's
-currency; it is your estimate, so there is no default: give several separated by commas. --sold is the percentage new investors buy in that round.
+currency; it is your estimate, so there is no default: give several separated by commas (4,8.5,15), or by
+semicolons when you write decimal commas ("4;8,5;15"). --sold is the percentage new investors buy in
+that round. An amount such as 1,500 can mean two numbers and is refused.
 
 Simplifications, same as the cookbook calculator: the cap is treated as post-money, percentages are
 added, option pools are ignored. Use the result to compare offers, not to fill in a cap table.
@@ -37,6 +39,7 @@ from __future__ import annotations
 
 import argparse
 import json
+import re
 import sys
 from datetime import date, datetime
 
@@ -64,13 +67,43 @@ def fail(message: str) -> "NoReturn":
     sys.exit(2)
 
 
+def parse_number(raw):
+    """1500, 1500.50, 1500,50, 1 500,50, 1.500,50 and 1,500.50 are clear. 1,500 and 1.500 are not, so they are refused."""
+    clean = re.sub(r"[\s\u00a0\u202f_']", "", raw)
+    if re.fullmatch(r"[-+]?[1-9]\d{0,2}[.,]\d{3}", clean):
+        raise ValueError(f"'{raw}' can mean two numbers: write {re.sub('[.,]', '', clean)} or {float(clean.replace(',', '.'))}")
+    if re.fullmatch(r"[-+]?\d*\.?\d+", clean) or re.fullmatch(r"[-+]?\d+\.", clean):
+        return float(clean)
+    if re.fullmatch(r"[-+]?\d+,(\d{1,2}|\d{4,})", clean) or re.fullmatch(r"[-+]?0,\d+", clean):
+        return float(clean.replace(",", "."))
+    if re.fullmatch(r"[-+]?\d{1,3}(\.\d{3})+,\d+", clean):
+        return float(clean.replace(".", "").replace(",", "."))
+    if re.fullmatch(r"[-+]?\d{1,3}(,\d{3})+\.\d+", clean) or re.fullmatch(r"[-+]?\d{1,3}(,\d{3}){2,}", clean):
+        return float(clean.replace(",", ""))
+    if re.fullmatch(r"[-+]?\d{1,3}(\.\d{3}){2,}", clean):
+        return float(clean.replace(".", ""))
+    raise ValueError(f"'{raw}' is not a number")
+
+
+def number_arg(raw: str) -> float:
+    try:
+        return parse_number(raw)
+    except ValueError as error:
+        raise argparse.ArgumentTypeError(str(error))
+
+
+def number_list(raw: str) -> list:
+    """Several numbers: commas between them, or semicolons when the numbers have decimal commas."""
+    return [parse_number(part) for part in raw.split(";" if ";" in raw else ",") if part.strip()]
+
+
 def number(value, field: str, name: str) -> float:
     if value is None or value == "":
         return 0.0
     try:
-        result = float(value)
-    except (TypeError, ValueError):
-        fail(f'"{field}" of "{name}" is not a number: {value!r}')
+        result = parse_number(value) if isinstance(value, str) else float(value)
+    except (TypeError, ValueError) as error:
+        fail(f'"{field}" of "{name}": {error}')
     if not 0 <= result < float("inf"):
         fail(f'"{field}" of "{name}" must be zero or more')
     return result
@@ -154,21 +187,21 @@ def main() -> int:
     parser.add_argument("--file", help="JSON file with a list of offers")
     parser.add_argument("--only", help="comma-separated parts of names to keep from the file")
     parser.add_argument("--cap", help="next-round valuation cap(s) in millions, comma-separated: your own estimates, required")
-    parser.add_argument("--sold", type=float, default=20.0, help="percent bought by new investors in the next round (default 20, an example value)")
+    parser.add_argument("--sold", type=number_arg, default=20.0, help="percent bought by new investors in the next round (default 20, an example value)")
     parser.add_argument("--today", help="date to compare read_on with, YYYY-MM-DD (default: today)")
     parser.add_argument("--json", action="store_true", help="machine-readable output")
     parser.add_argument("--template", action="store_true", help="print an empty offers file and exit")
     single = parser.add_argument_group("one offer from flags")
     single.add_argument("--name")
     single.add_argument("--currency", default="EUR")
-    single.add_argument("--fixed-cash", type=float, default=0)
-    single.add_argument("--fixed-pct", type=float)
-    single.add_argument("--mfn-cash", type=float, default=0)
-    single.add_argument("--fee-cash", type=float, default=0)
-    single.add_argument("--fee-pct", type=float, default=0)
-    single.add_argument("--own-costs", type=float, default=0)
-    single.add_argument("--later-cash", type=float, default=0)
-    single.add_argument("--weeks", type=float, default=0)
+    single.add_argument("--fixed-cash", type=number_arg, default=0)
+    single.add_argument("--fixed-pct", type=number_arg)
+    single.add_argument("--mfn-cash", type=number_arg, default=0)
+    single.add_argument("--fee-cash", type=number_arg, default=0)
+    single.add_argument("--fee-pct", type=number_arg, default=0)
+    single.add_argument("--own-costs", type=number_arg, default=0)
+    single.add_argument("--later-cash", type=number_arg, default=0)
+    single.add_argument("--weeks", type=number_arg, default=0)
     single.add_argument("--read-on", default="", help="day the terms were read, YYYY-MM-DD")
     single.add_argument("--source", default="", help="page or document the terms come from")
     args = parser.parse_args()
@@ -180,9 +213,9 @@ def main() -> int:
     if not args.cap:
         fail("--cap is required: the valuation cap(s) you expect in the next round, in millions, for example --cap 4,8,15")
     try:
-        caps = [float(c) for c in args.cap.split(",") if c.strip()]
-    except ValueError:
-        fail("--cap takes numbers in millions, for example --cap 4,8,15")
+        caps = number_list(args.cap)
+    except ValueError as error:
+        fail(f"--cap takes numbers in millions, for example --cap 4,8,15 or --cap '4,5;8': {error}")
     if not caps or any(not 0 < c < float("inf") for c in caps):
         fail("--cap values must be above zero")
     if not 0 <= args.sold < 100:

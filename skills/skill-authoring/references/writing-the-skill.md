@@ -8,6 +8,7 @@ Load this at Step 4, after the baseline has shown what the model gets wrong with
 - The description
 - The body
 - Facts go in a dated file
+- Facts set by others: name where to read them
 - Judgment in the model, arithmetic in code
 - How much to prescribe
 - Common mistakes
@@ -94,9 +95,34 @@ Company rules, kept by Marta. Read on 2027-01-12.
 | Who approves discounts | Jonas | decision log |
 ```
 
-Two kinds of fact need different care. The company's own (its price list, who approves) are correct until the company changes them: name the owner and the place of the original. Facts set by others (a tax rate, a fee, a supplier's price) are better left out: give the official page and the rule "read the current figure there and say when you read it". A figure copied into a skill looks checked long after it is wrong. Garry Tan describes the same hygiene for an agent's memory in his Startup School talk: a source for every fact, contradictions flagged and not silently overwritten, and regular removal of stale material.
+Two kinds of fact need different care. The company's own (its price list, who approves) are correct until the company changes them: name the owner and the place of the original. Facts set by others (a tax rate, a fee, a supplier's price) are better left out: give the official page and the rule "read the current figure there and say when you read it". A figure copied into a skill looks checked long after it is wrong. The next section shows how to write them. Garry Tan describes the same hygiene for an agent's memory in his Startup School talk: a source for every fact, contradictions flagged and not silently overwritten, and regular removal of stale material.
 
 Never put personal data, passwords or keys in any file of a skill. The file is copied to wherever the skill is installed and shared.
+
+## Facts set by others: name where to read them
+
+Laws, tax rates, official fees, a supplier's prices and a platform's limits change without telling the skill. The model's own memory of them is old too. So the skill carries the part that lasts and points to the page for the rest.
+
+| Kind | In the skill | Read on the day |
+|---|---|---|
+| A legal rule | The rule in the present tense, its act and article, a direct link to the official text | Whether it applies, since when, any amendment |
+| A rate, fee, fine or threshold | What it depends on, who sets it, the page | The figure |
+| A rule that starts in stages or is about to change | Which article names the stages, and what to do before and after each | Which stage has started |
+| A supplier's price or limit | What to compare | The figure on the supplier's own page |
+
+Write it as an instruction with an ending for every case:
+
+```markdown
+Before you state the late-payment rate, open [official page] and read the rate for the period of the invoice.
+Write the figure with the page and the day. If the page does not open, give the link, write "unchecked", and leave the figure out.
+```
+
+Four habits that keep it honest:
+
+- **Link the text, not an article about it.** The official publication or the supplier's own page, and the address that always shows the current version, not one dated copy.
+- **No words that age.** "New", "today", "from next year" are true on the day of writing only. Name the article that holds the date.
+- **A script asks for the figure.** A rate or a threshold is a required input, never a built-in default. A default is a stale figure that nobody sees.
+- **A test case for it.** Add one case that needs a current figure. It passes when the result names page and day, or says "unchecked". A figure with no page is a serious error.
 
 ## Judgment in the model, arithmetic in code
 

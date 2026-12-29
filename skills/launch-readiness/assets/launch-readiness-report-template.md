@@ -1,3 +1,5 @@
+Status: draft. Not reviewed by a security specialist or a lawyer. Do not show it outside the company as proof before review.
+
 # Launch readiness report: <product>
 
 Date: <YYYY-MM-DD> · Prepared by: <who, with which tools> · Valid until the next large change.
@@ -74,7 +76,7 @@ Cookbook tool `ai-code-before-launch`: <score and verdict>. Answers supported by
 | GDPR Art. 32, security of processing | | | |
 | GDPR Art. 33, breach notification within 72 hours and breach register | | | |
 | NIS2 Directive (EU) 2022/2555 | | | |
-| Cyber Resilience Act, Regulation (EU) 2024/2847 (reporting duties apply; date of the main duties read at Art. 71 on <date>) | | | |
+| Cyber Resilience Act, Regulation (EU) 2024/2847 (start of the reporting duties and of the main duties read in Art. 71(2) on <date>) | | | |
 | <United Kingdom or other national rules> | | | |
 
 This is general information, not legal advice. Questions for a lawyer: <...>

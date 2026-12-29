@@ -27,7 +27,7 @@ from labels import Language  # noqa: E402
 
 DRAFT = "Status: draft. Not reviewed by an accountant. Do not send to an investor, a bank or a grant body before review."
 UNITS = {"money": "{cur}", "cents": "{cur}", "quantity": "number", "percent": "%", "months": "months", "month": "month number", "month0": "month number",
-         "count": "number", "switch": "1 or 0", "period": "1, 3 or 12"}
+         "count": "number", "switch": "1 or 0", "period": "1, 2, 3, 6 or 12"}
 WHOLE = ("months", "month", "month0", "switch", "period")
 NAMES = dict(M.SCENARIOS)
 
@@ -115,9 +115,9 @@ class Model:
                 if not isinstance(raw, dict):
                     self.errors.append(f"{where}: must be an object")
                     continue
-                known = {"name", "status", "source", "low", "matures"} | {f[0] for f in fields}
+                known = {"name", "status", "source"} | {f[0] for f in fields}
                 self.errors += [f"{where}: the model does not know '{k}'" for k in raw if k not in known and not k.startswith("_")]
-                row = {"name": str(raw.get("name") or self.t("line {0}", count)), "status": raw.get("status"), "source": str(raw.get("source") or ""), "matures": raw.get("matures")}
+                row = {"name": str(raw.get("name") or self.t("line {0}", count)), "status": raw.get("status"), "source": str(raw.get("source") or "")}
                 if row["status"] not in M.STATUS:
                     self.errors.append(f"{where}: status must be known, assumed or unknown")
                     row["status"] = "unknown"
@@ -136,7 +136,7 @@ class Model:
                         self.errors.append(f"{where}, {field}: {value!r} is not {'a whole number' if unit in WHOLE else 'a number'} from {low:g} to {high:g}")
                         row[field] = None
                     else:
-                        row[field] = value / 100 if unit == "percent" else value
+                        row[field] = value / 100 if unit == "percent" else int(value) if unit in WHOLE else value
                 if row.get("end") and row.get("start") and row["end"] < row["start"]:
                     self.errors.append(f"{where}: ends before it starts")
                 rows.append(row)

@@ -12,7 +12,14 @@ metadata:
 # Customer support
 
 <!-- review:start -->
-> **Review required.** The result is a working draft, not legal, tax or accounting advice. Before the founder publishes, signs, files or pays anything based on it, a lawyer qualified in the right country must check it. Say this in your reply every time, and keep the draft status line at the top of each document until the founder names who reviewed it and when.
+> **Review required.** This skill makes a base to work from, not a document ready to use, and it does not replace a lawyer. Never call a result final, safe, compliant or ready to sign. Keep the draft status line at the top of each document until the founder names who reviewed it and when.
+>
+> **End every reply that has a legal, tax or accounting side with this note**, in the founder's language, also when you only answer a question and write no file. Fill in the brackets:
+>
+> - English: "This is a starting point, not legal or tax advice and not a document ready to use. Confirm it with a lawyer in [country] before you publish, sign, file or pay. Ask first about: [the points that matter most here]."
+> - Polish: "To baza do dalszej pracy, a nie porada prawna ani podatkowa i nie dokument gotowy do użycia. Potwierdź to z prawnikiem ([kraj]), zanim coś opublikujesz, podpiszesz, złożysz lub zapłacisz. Zapytaj najpierw o: [najważniejsze punkty]."
+>
+> **Check the law on the day.** This skill gives rules, article numbers and places, not the state of the law today. Before you rely on a rule, open its text through `references/official-sources.md`, see whether it applies and since when, and write the page and the day into the result.
 <!-- review:end -->
 
 The founder leaves with a support setup that survives a holiday: one place for all messages, hours that are true, a table that says what comes first, texts for the hard cases, ten help articles, and a Friday check that finds the complaint nobody answered. Or with one good reply to the message on the table.
@@ -26,8 +33,8 @@ This skill does not write replies that deny a right, does not let a bot pretend 
 3. **Known, assumed, unknown.** Mark every important statement as one of the three. An assumption is never written as a fact.
 4. **Say the uncomfortable thing.** If the evidence says stop, wait or start over, say so first and plainly, then show the evidence.
 5. **Nothing invented.** No made-up numbers, quotes, customers, statistics, legal provisions or links. If you cannot support it, say what to check and where.
-6. **No stale figures.** Programme amounts, deadlines, prices, tax rates and fees change, so this skill leaves them out or marks them as historical. Before you state a current figure, open the official page and say where and when you read it. If you cannot open it, give the link and no number.
-7. **A specialist must check it.** This is general information, not legal, tax, financial or medical advice. When the result has legal, tax or accounting effect, tell the founder plainly that a lawyer, tax adviser or accountant in the right country must review it before they publish, sign, file or pay, and say what to bring.
+6. **Nothing stale.** Laws, rates, fees, deadlines, prices, programme terms and platform rules change, so this skill gives the rule and the place to read it, not today's state. Before you say that a rule applies now, or name a current figure, open the official page and say where and when you read it. If you cannot open it, give the link and say the point is unchecked.
+7. **A base, not a finished document.** Everything here is general information and working material, not legal, tax, financial or medical advice, and never ready to use as it is. Whenever an answer has a legal, tax or accounting side, a short answer in chat included, end it with a note in the founder's language: this is a starting point, a lawyer, tax adviser or accountant in the right country must confirm it before they publish, sign, file or pay, and these are the points to ask about.
 8. **Protect people's data.** Do not put customers' or employees' personal data, secrets or credentials into prompts, searches or files you publish.
 9. **Do the work.** Ask at most five questions, then produce the result. Prefer a finished draft with marked gaps over a list of things the founder could do.
 
@@ -53,7 +60,7 @@ Founders should answer themselves for as long as they can. No report tells them 
 
 3. **Triage.** Load `references/triage.md` and fill `assets/triage-table.md` with sentences from the founder's own messages. Name who receives data leaks, security reports, legal letters and people in danger, with a stand-in. Done when a new person could sort ten real messages the same way as the founder. Try it.
 
-4. **The legal frame.** Load `references/law-contact-and-complaints.md` for the company's country and each customer country. Check contact data on the site, phone rates, contact points of hosting services, complaint deadlines, dispute body. Recommend one house deadline of 14 days for all complaints. Remove links to the EU dispute platform. Open the source for each national rule you use and note the day. Done when each duty is met, or on the list with an owner.
+4. **The legal frame.** Load `references/law-contact-and-complaints.md` for the company's country and each customer country. Check contact data on the site, phone rates, contact points of hosting services, complaint deadlines, dispute body. Recommend one house deadline of 14 days for all complaints. Remove links to the EU dispute platform. Open the source linked beside each national rule you use (more places in `references/official-sources.md`), read it as it applies today, and note page and day in `legal-check.md`. If a page does not open, write "unchecked". Done when each duty is met, or on the list with an owner.
 
 5. **Data, bot, recordings.** Load `references/data-ai-and-recordings.md`. Settle retention of tickets, tools that see them, and who gets data requests. If a bot is used or wanted: fill `assets/chatbot-rules.md` and do not let it go live before the tests are done and a person can be reached from its first message. If calls are recorded or an AI note taker listens in: stop until the country's rule is clear. Done when each tool that sees a message has an agreement and a line in the privacy policy.
 
@@ -89,7 +96,7 @@ python3 scripts/cookbook_tool.py run interface-copy action="send the invoice" re
 python3 scripts/cookbook_tool.py run first-crm answers=1,2,1
 ```
 
-The CSV needs `created`, `first_reply`, `closed` and `topic`. With `type` (complaint, data_request, data_complaint, withdrawal) and `country` it warns about deadlines. Tickets are named by line number, customers are never printed, and topics that look like free text are hidden. It knows the complaint deadlines of Poland, Estonia and Spain and uses the founder's own rule elsewhere. A receipt does not count as an answer to a complaint. It does not move deadlines past weekends, on purpose. Dates and hours above are examples.
+The CSV needs `created`, `first_reply`, `closed` and `topic`. With `type` and `country` it warns about deadlines: complaint, data_request, data_complaint and withdrawal have a clock, and the other types of `assets/support-setup.md` are known and have none. It adds a note when there are content notices or legal letters, whose deadlines it cannot know. Tickets are named by line number, customers are never printed, and topics that look like free text are hidden. It knows the complaint deadlines of Poland, Estonia and Spain and uses the founder's own rule elsewhere. A receipt does not count as an answer to a complaint. It does not move deadlines past weekends, on purpose. Dates and hours above are examples.
 
 If Python is not available: sort the export by date, list everything open, and write the last day next to each complaint, data request and withdrawal by hand.
 
@@ -116,6 +123,7 @@ For one message: the reply in the chat, and `startup/support/case-<number>.md` w
 - Does each complaint have its last day, and is an automatic receipt never counted as an answer?
 - Are data requests recognised without the word GDPR, with one month from receipt?
 - Does the site show the contact data the law asks for, with a phone line at no more than the basic rate for consumers?
+- Does each legal deadline, contact duty and dispute body name the page and the day it was read, or say "unchecked"?
 - Is every link to the EU dispute platform gone, and does a final no name the competent body?
 - Does the bot say that it is one, offer a person from the first message, and promise nothing?
 - Has every tool that sees a message a data processing agreement?
@@ -161,4 +169,4 @@ Founders who answer their own support can compare hours, tools and hard cases in
 
 Built on the Startup Cookbook articles [Your first CRM](https://japonics.io/startups/cookbook/first-crm) and [Interface copy](https://japonics.io/startups/cookbook/interface-copy).
 
-The law was read at the source: Directives 2000/31/EC, 2002/58/EC, 2011/83/EU, 2013/11/EU, (EU) 2019/882 and (EU) 2025/2647, Regulations (EU) 2016/679, 2022/2065, 2024/1689 and 2024/3228, two judgments of the Court of Justice, national acts and official pages, a press release of the Higher Regional Court of Hamm and the guidance of the UK competition authority. The Canadian chatbot case and the content of the Digital Fairness Act proposal were read in secondary sources. Every page, with the day it was opened, is in `references/sources.md`. No lawyer has reviewed this skill.
+The law comes from the source: Directives 2000/31/EC, 2002/58/EC, 2011/83/EU, 2013/11/EU, (EU) 2019/882 and (EU) 2025/2647, Regulations (EU) 2016/679, 2022/2065, 2024/1689 and 2024/3228, two judgments of the Court of Justice, national acts and official pages, a press release of the Higher Regional Court of Hamm and the guidance of the UK competition authority. The Canadian chatbot case was read in a secondary source. Every page, with the day it was opened, is in `references/sources.md`. No lawyer has reviewed this skill.

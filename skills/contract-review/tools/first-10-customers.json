@@ -213,8 +213,8 @@
         "en": "Do not send without consent"
       },
       "body": {
-        "pl": "Tu oferta wymaga co do zasady uprzedniej zgody. Wyjątki są wąskie, na przykład obecny klient i podobny produkt albo adres, który firma w Holandii opublikowała właśnie do ofert. Poszukaj wspólnej znajomej osoby, wydarzenia lub społeczności.",
-        "en": "Here an offer needs prior consent as a rule. Exceptions are narrow, such as a current customer and a similar product, or an address a Dutch company published for receiving offers. Look for a mutual contact, an event or a community."
+        "en": "Here an offer needs prior consent as a rule. Exceptions are narrow and differ by country: Germany and the Netherlands know one for a current customer and a similar product, Poland does not. The Netherlands also has one for an address a company published for receiving offers. Read the country's section of this skill, then look for a mutual contact, an event or a community.",
+        "pl": "Tu oferta wymaga co do zasady uprzedniej zgody. Wyjątki są wąskie i różne w każdym kraju: Niemcy i Holandia mają wyjątek dla obecnego klienta i podobnego produktu, Polska go nie ma. W Holandii jest też wyjątek dla adresu, który firma opublikowała właśnie do ofert. Przeczytaj sekcję kraju w tym skillu, a potem poszukaj wspólnej znajomej osoby, wydarzenia lub społeczności."
       }
     },
     {

@@ -12,7 +12,14 @@ metadata:
 # Cookie consent
 
 <!-- review:start -->
-> **Review required.** The result is a working draft, not legal, tax or accounting advice. Before the founder publishes, signs, files or pays anything based on it, a lawyer qualified in the right country must check it. Say this in your reply every time, and keep the draft status line at the top of each document until the founder names who reviewed it and when.
+> **Review required.** This skill makes a base to work from, not a document ready to use, and it does not replace a lawyer. Never call a result final, safe, compliant or ready to sign. Keep the draft status line at the top of each document until the founder names who reviewed it and when.
+>
+> **End every reply that has a legal, tax or accounting side with this note**, in the founder's language, also when you only answer a question and write no file. Fill in the brackets:
+>
+> - English: "This is a starting point, not legal or tax advice and not a document ready to use. Confirm it with a lawyer in [country] before you publish, sign, file or pay. Ask first about: [the points that matter most here]."
+> - Polish: "To baza do dalszej pracy, a nie porada prawna ani podatkowa i nie dokument gotowy do użycia. Potwierdź to z prawnikiem ([kraj]), zanim coś opublikujesz, podpiszesz, złożysz lub zapłacisz. Zapytaj najpierw o: [najważniejsze punkty]."
+>
+> **Check the law on the day.** This skill gives rules, article numbers and places, not the state of the law today. Before you rely on a rule, open its text through `references/official-sources.md`, see whether it applies and since when, and write the page and the day into the result.
 <!-- review:end -->
 
 The founder walks away with a list of everything their site stores or reads on a visitor's device, a decision on whether a banner is needed, and, if it is, banner copy, a cookie policy and a tested setup. This skill does not certify a site as compliant, and it does not design a banner around rules that are still a draft.
@@ -26,8 +33,8 @@ The cookbook article behind this skill has not yet been reviewed by a lawyer. Sa
 3. **Known, assumed, unknown.** Mark every important statement as one of the three. An assumption is never written as a fact.
 4. **Say the uncomfortable thing.** If the evidence says stop, wait or start over, say so first and plainly, then show the evidence.
 5. **Nothing invented.** No made-up numbers, quotes, customers, statistics, legal provisions or links. If you cannot support it, say what to check and where.
-6. **No stale figures.** Programme amounts, deadlines, prices, tax rates and fees change, so this skill leaves them out or marks them as historical. Before you state a current figure, open the official page and say where and when you read it. If you cannot open it, give the link and no number.
-7. **A specialist must check it.** This is general information, not legal, tax, financial or medical advice. When the result has legal, tax or accounting effect, tell the founder plainly that a lawyer, tax adviser or accountant in the right country must review it before they publish, sign, file or pay, and say what to bring.
+6. **Nothing stale.** Laws, rates, fees, deadlines, prices, programme terms and platform rules change, so this skill gives the rule and the place to read it, not today's state. Before you say that a rule applies now, or name a current figure, open the official page and say where and when you read it. If you cannot open it, give the link and say the point is unchecked.
+7. **A base, not a finished document.** Everything here is general information and working material, not legal, tax, financial or medical advice, and never ready to use as it is. Whenever an answer has a legal, tax or accounting side, a short answer in chat included, end it with a note in the founder's language: this is a starting point, a lawyer, tax adviser or accountant in the right country must confirm it before they publish, sign, file or pay, and these are the points to ask about.
 8. **Protect people's data.** Do not put customers' or employees' personal data, secrets or credentials into prompts, searches or files you publish.
 9. **Do the work.** Ask at most five questions, then produce the result. Prefer a finished draft with marked gaps over a list of things the founder could do.
 
@@ -65,7 +72,7 @@ For each entry decide one category and write the reason next to it:
 
 - **Transmission**: needed only to carry the communication (load balancing).
 - **Strictly necessary**: without it the service the visitor explicitly asked for does not work (login session, cart, CSRF token, the consent choice itself).
-- **Country exemption**: audience measurement or site improvement that a specific national rule exempts, with every condition of that rule met. Load `references/law-by-country.md`.
+- **Country exemption**: audience measurement or site improvement that a specific national rule exempts, with every condition of that rule met. Load `references/law-by-country.md`, open the national provision linked there and see that it applies today; note page and day.
 - **Consent**: everything else. Statistics by default, advertising, remarketing, session recording, most embeds, A/B testing that follows people.
 
 "Useful to us" is not "necessary for the visitor". The data protection authorities' taskforce noted that sites label things essential that are not (EDPB Cookie Banner Taskforce report, paragraphs 26 to 30), and that the site owner must be able to show why each one is essential. When in doubt, classify as consent.
@@ -162,12 +169,12 @@ Update `startup/brief.md` with the analytics and advertising tools in use, and a
 
 - Is every entry in the table backed by a scan, a recording or the vendor's documentation, and marked which?
 - Does each "strictly necessary" entry say which requested service breaks without it?
-- For each country the site serves, does the result name the national provision and the authority?
+- For each country the site serves, does the result name the national provision and the authority, with the page and the day you read them, or "unchecked"?
 - Is any exemption for statistics tied to a specific country and to all of its conditions, not applied EU-wide?
 - Does the banner have Reject next to Accept, no pre-ticked box, a per-purpose choice and a way back?
 - Does the result say plainly whether scripts were tested to wait for the choice, or that this was not tested?
 - Does the policy list exactly what the table lists?
-- If the Digital Omnibus comes up: did you check its status on EUR-Lex today, and keep the design on the law in force?
+- If a change of the cookie rule comes up: did you open the procedure file and follow section 10 of the country reference?
 - Did you say that the source article is not yet lawyer-reviewed and list what a lawyer must confirm?
 
 ## When to bring in a specialist
@@ -199,8 +206,8 @@ What a lawyer must confirm before the result is relied on: the classification of
 - Japonics Startup Cookbook: [Cookies and consent](https://japonics.io/startups/cookbook/cookies-and-consent), with the same decision tool in the browser. Not yet reviewed by a lawyer.
 - Directive 2002/58/EC (ePrivacy), Art. 5(3), and its national versions listed in `references/law-by-country.md`.
 - Regulation (EU) 2016/679 (GDPR), Art. 4(11), 6, 7, 13 and recital 32.
-- EDPB, Report of the Cookie Banner Taskforce, 17 January 2023.
-- EDPB, Guidelines 2/2023 on the technical scope of Art. 5(3), version 2.0, 7 October 2024.
+- EDPB, Report of the Cookie Banner Taskforce.
+- EDPB, Guidelines 2/2023 on the technical scope of Art. 5(3), version 2.0.
 - CNIL, cookies and other trackers: questions and answers, and audience measurement.
 - UK: PECR regulation 6 and Schedule A1.
 - The full list with notes is in `references/sources.md`; the pages opened while writing are in `sources.extra.json`.

@@ -12,7 +12,14 @@ metadata:
 # Waitlist
 
 <!-- review:start -->
-> **Review required.** The result is a working draft, not legal, tax or accounting advice. Before the founder publishes, signs, files or pays anything based on it, a lawyer qualified in the right country must check it. Say this in your reply every time, and keep the draft status line at the top of each document until the founder names who reviewed it and when.
+> **Review required.** This skill makes a base to work from, not a document ready to use, and it does not replace a lawyer. Never call a result final, safe, compliant or ready to sign. Keep the draft status line at the top of each document until the founder names who reviewed it and when.
+>
+> **End every reply that has a legal, tax or accounting side with this note**, in the founder's language, also when you only answer a question and write no file. Fill in the brackets:
+>
+> - English: "This is a starting point, not legal or tax advice and not a document ready to use. Confirm it with a lawyer in [country] before you publish, sign, file or pay. Ask first about: [the points that matter most here]."
+> - Polish: "To baza do dalszej pracy, a nie porada prawna ani podatkowa i nie dokument gotowy do użycia. Potwierdź to z prawnikiem ([kraj]), zanim coś opublikujesz, podpiszesz, złożysz lub zapłacisz. Zapytaj najpierw o: [najważniejsze punkty]."
+>
+> **Check the law on the day.** This skill gives rules, article numbers and places, not the state of the law today. Before you rely on a rule, open its text through `references/official-sources.md`, see whether it applies and since when, and write the page and the day into the result.
 <!-- review:end -->
 
 The founder ends with a sign-up that works, can show who consented to what and when, deletes what it should, and a habit of writing to every person within days. This skill refuses to build single opt-in lists, pre-ticked or bundled consent, invented counters and queues, and it will not treat a number of sign-ups as proof of demand.
@@ -24,8 +31,8 @@ The founder ends with a sign-up that works, can show who consented to what and w
 3. **Known, assumed, unknown.** Mark every important statement as one of the three. An assumption is never written as a fact.
 4. **Say the uncomfortable thing.** If the evidence says stop, wait or start over, say so first and plainly, then show the evidence.
 5. **Nothing invented.** No made-up numbers, quotes, customers, statistics, legal provisions or links. If you cannot support it, say what to check and where.
-6. **No stale figures.** Programme amounts, deadlines, prices, tax rates and fees change, so this skill leaves them out or marks them as historical. Before you state a current figure, open the official page and say where and when you read it. If you cannot open it, give the link and no number.
-7. **A specialist must check it.** This is general information, not legal, tax, financial or medical advice. When the result has legal, tax or accounting effect, tell the founder plainly that a lawyer, tax adviser or accountant in the right country must review it before they publish, sign, file or pay, and say what to bring.
+6. **Nothing stale.** Laws, rates, fees, deadlines, prices, programme terms and platform rules change, so this skill gives the rule and the place to read it, not today's state. Before you say that a rule applies now, or name a current figure, open the official page and say where and when you read it. If you cannot open it, give the link and say the point is unchecked.
+7. **A base, not a finished document.** Everything here is general information and working material, not legal, tax, financial or medical advice, and never ready to use as it is. Whenever an answer has a legal, tax or accounting side, a short answer in chat included, end it with a note in the founder's language: this is a starting point, a lawyer, tax adviser or accountant in the right country must confirm it before they publish, sign, file or pay, and these are the points to ask about.
 8. **Protect people's data.** Do not put customers' or employees' personal data, secrets or credentials into prompts, searches or files you publish.
 9. **Do the work.** Ask at most five questions, then produce the result. Prefer a finished draft with marked gaps over a list of things the founder could do.
 
@@ -71,7 +78,7 @@ Done when: promise, question, "what happens next" sentence and button label are 
 
 ### 3. Fix the legal ground and the consent texts
 
-Load `references/legal-basis.md` and take the row for each country people will sign up from. The ground is consent under GDPR Art. 6(1)(a) and the national rule on marketing email; the existing-customer exception does not apply to a waitlist. Write the consent texts from `assets/texts.md`: one for the waitlist, a separate optional one for the newsletter only if a newsletter exists, and the line under the form. Give them a version and save the exact wording in `consent-versions.md`.
+Load `references/legal-basis.md` and take the row for each country people will sign up from. Open the provision linked in that row, see that it applies today, and note page and day in `consent-versions.md`. The ground is consent under GDPR Art. 6(1)(a) and the national rule on marketing email; the existing-customer exception does not apply to a waitlist. Write the consent texts from `assets/texts.md`: one for the waitlist, a separate optional one for the newsletter only if a newsletter exists, and the line under the form. Give them a version and save the exact wording in `consent-versions.md`.
 
 Set the retention periods with the founder: unconfirmed sign-ups (a few days), confirmed entries (until launch, with a hard limit), proof of consent (a fixed period after the end). State that these are a pattern, not law, and that a lawyer should confirm them. The cookbook article has not been reviewed by a lawyer yet: say so.
 
@@ -159,6 +166,7 @@ Never write the list itself, addresses or tokens into the workspace. Append to `
 - If the product does not exist yet, does the page say so before the address is entered?
 - Does the form ask for an email address and one open question about the past, and nothing without a purpose?
 - Does the consent text say who will write and exactly what will arrive, in an unticked box, separate from the newsletter and from any terms?
+- Did you open the marketing rule of each sign-up country, and are page and day noted, or "unchecked"?
 - Is nothing but one bare confirmation email sent before the address is confirmed?
 - Does opening the confirmation link change nothing, with a button doing the confirming?
 - Is consent recorded per person with text version, timestamps and IP address, and is each text version saved?
@@ -197,4 +205,4 @@ Never write the list itself, addresses or tokens into the workspace. Append to `
 
 Built on the Startup Cookbook article [A waitlist that teaches you something](https://japonics.io/startups/cookbook/waitlist), where the founder can read the human version and use the same calculator in a browser. Its legal part has not been reviewed by a lawyer yet.
 
-Law opened for this skill: GDPR Art. 4(11), 5, 6, 7 and 8 with recitals 32, 42 and 43; Directive 2002/58/EC Art. 13; EDPB Guidelines 05/2020 on consent; Poland's Prawo komunikacji elektronicznej Art. 398; Germany's § 7 UWG and the Federal Court's double opt-in judgment; France's CNIL guidance; the Dutch ACM's rules for senders; UK PECR regulation 22. Method: Joel Gascoigne on Buffer's first pages, Y Combinator's Kat Mañalac and Eric Migicovsky, Paul Graham. The full list with notes, and what could not be opened, is in `references/sources.md`.
+Law opened for this skill: GDPR Art. 4(11), 5, 6, 7 and 8 with recitals 32, 42 and 43; Directive 2002/58/EC Art. 13; EDPB Guidelines 05/2020 on consent; Poland's Prawo komunikacji elektronicznej Art. 398; Germany's § 7 UWG and the Federal Court's double opt-in judgment; France's CNIL guidance; the Dutch ACM's rules for senders; UK PECR regulation 22. Method: Joel Gascoigne on Buffer's first pages, Y Combinator's Kat Mañalac and Eric Migicovsky, Paul Graham. The full list with notes is in `references/sources.md`.

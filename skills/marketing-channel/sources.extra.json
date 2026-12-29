@@ -32,8 +32,8 @@
         "opened": "2026-12-24"
       },
       {
-        "title": "Directive 2005/29/EC, consolidated version of 28 May 2022",
-        "url": "https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02005L0029-20220528",
+        "title": "Directive 2005/29/EC, consolidated text",
+        "url": "https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX:32005L0029",
         "note": "Art. 7(6) on reviews; Annex I points 11a, 23b and 23c on paid search placement and fake or unchecked reviews.",
         "opened": "2026-12-24"
       },
@@ -46,24 +46,18 @@
       {
         "title": "Directive (EU) 2024/825 empowering consumers for the green transition",
         "url": "https://eur-lex.europa.eu/eli/dir/2024/825/oj/eng",
-        "note": "New Annex I points 2a, 4a, 4b, 4c, 10a; new Art. 6(2)(d) on future environmental performance; transposition by 27 March 2026, application from 27 September 2026.",
-        "opened": "2026-12-24"
-      },
-      {
-        "title": "Loyens & Loeff: Green Claims Directive set to be withdrawn, anti-greenwashing rules remain (5 November 2026)",
-        "url": "https://www.loyensloeff.com/insights/news--events/news/esg-update-green-claims-directive-set-to-be-withdrawn-but-anti-greenwashing-rules-remain/",
-        "note": "Status of the separate Green Claims Directive proposal after the Commission's 2027 work programme. A law firm note, used only for status; to be confirmed on the Commission's site.",
+        "note": "Annex I points 2a, 4a, 4b, 4c, 10a and Art. 6(2)(d) on future environmental performance; Art. 4 on transposition and start.",
         "opened": "2026-12-24"
       },
       {
         "title": "ePrivacy Directive 2002/58/EC, Article 13",
-        "url": "https://www.legislation.gov.uk/eudr/2002/58/article/13",
+        "url": "https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX:32002L0058#art_13",
         "note": "Consent for email marketing to natural persons, the existing-customer exception, legal persons left to each country.",
         "opened": "2026-12-24"
       },
       {
         "title": "General Data Protection Regulation (EU) 2016/679",
-        "url": "https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:32016R0679",
+        "url": "https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX:32016R0679",
         "note": "Art. 14 duty to inform people whose data was not obtained from them, used for the rule against bought journalist and prospect lists.",
         "opened": "2026-12-24"
       }
@@ -79,7 +73,7 @@
         "opened": "2026-12-24"
       },
       {
-        "title": "European Commission, Influencer Legal Hub, Legal Brief no. 6: how to disclose advertising on social media (11 October 2023)",
+        "title": "European Commission, Influencer Legal Hub, Legal Brief no. 6: how to disclose advertising on social media",
         "url": "https://commission.europa.eu/system/files/2023-10/Legal%20brief%206.pdf",
         "note": "Money, barter and affiliate deals all need disclosure; the label must be visible without scrolling or 'read more'; platform tools plus own words; national wording via the DiscloseMe tool.",
         "opened": "2026-12-24"
@@ -91,7 +85,7 @@
         "opened": "2026-12-24"
       },
       {
-        "title": "ASA and CAP: Recognising ads, social media (United Kingdom, 6 August 2026)",
+        "title": "ASA and CAP: Recognising ads, social media (United Kingdom)",
         "url": "https://www.asa.org.uk/advice-online/recognising-ads-social-media.html",
         "note": "Owners, employees, shareholders and directors posting about their brand are advertising; accepted and rejected labels.",
         "opened": "2026-12-24"
@@ -109,7 +103,7 @@
         "opened": "2026-12-24"
       },
       {
-        "title": "CNIL: la prospection commerciale par courrier électronique (10 June 2026)",
+        "title": "CNIL: la prospection commerciale par courrier électronique",
         "url": "https://www.cnil.fr/fr/la-prospection-commerciale-par-courrier-electronique",
         "note": "France: consent for consumers, information and objection for professionals, generic addresses outside the rules, consent not given by accepting terms.",
         "opened": "2026-12-24"
@@ -138,9 +132,9 @@
         "opened": "2026-12-25"
       },
       {
-        "title": "Act of 23 August 2007 on counteracting unfair market practices, consolidated (Sejm)",
+        "title": "Act of 23 August 2007 on counteracting unfair market practices (Sejm)",
         "url": "https://api.sejm.gov.pl/eli/acts/DU/2007/1206/text/U/D20071206Lj.pdf",
-        "note": "review rules, burden of proof in Art. 13, and the entry into force of the green claims additions",
+        "note": "review rules, burden of proof in Art. 13, and where the start of the green claims additions is set",
         "opened": "2026-12-25"
       }
     ]

@@ -1,6 +1,6 @@
 # PR without an agency, and a plan for sudden attention
 
-Knowledge checked on 2026-12-24. Load this in workflow steps 8 and 9.
+Load this in workflow steps 8 and 9.
 
 ## 1. First question: is there a story
 
@@ -65,8 +65,8 @@ Do not assume you will see the text before it is published. The rule differs by 
 
 | Country | What to know | Source |
 |---|---|---|
-| pl | The press law gives the person interviewed a right to authorise quotes, with short deadlines: 6 hours for a daily and 24 hours for a magazine, and silence means consent | Prawo prasowe Art. 14a, as cited in the cookbook article (consolidated text of the Sejm Chancellery) |
-| de, fr, nl, ee, uk, other | We found no statutory right of this kind in the sources we opened. Treat it as an agreement with the journalist, and ask before the interview begins. Check the press law or the press council's code in that country if it matters | To check: national press council or journalists' code |
+| pl | The press law gives the person interviewed a right to authorise quotes, with short deadlines: 6 hours for a daily and 24 hours for a magazine, and silence means consent | Prawo prasowe Art. 14a: read it on [ISAP](https://isap.sejm.gov.pl/) before you rely on the hours |
+| de, fr, nl, ee, uk, other | Do not assume a statutory right. Treat it as an agreement with the journalist, and ask before the interview begins. If it matters, look for "authorisation" or "interview" in the country's press act and in the press council's code | National press council or journalists' code |
 
 Ask to check quotes for numbers and names, promise a reply within two hours, and do not ask for the whole article. Check facts and leave the tone alone. Approving a quote is not a chance to add new claims.
 

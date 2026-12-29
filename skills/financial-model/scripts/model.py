@@ -126,7 +126,8 @@ TABLES = {
         ("kind", "Kind", KINDS, True, 0, 0), ("amount", "Amount", "money", True, 0, BIG), ("month", "Month it arrives (0: already here)", "month0", True, 0, 36),
         ("fee", "Legal and other costs of the deal", "percent", False, 0, 50), ("interest", "Interest a year", "percent", False, 0, 100),
         ("grace", "Loan: months before repayment", "months", False, 0, 60), ("term", "Loan: repaid over (months)", "months", False, 0, 240),
-        ("converts", "Convertible: turns into shares in month", "month", False, 1, 36), ("signed", "Signed", YES, True, 0, 0)]),
+        ("converts", "Convertible: turns into shares in month", "month", False, 1, 36),
+        ("matures", "Convertible: falls due in month", "month", False, 1, 240), ("signed", "Signed", YES, True, 0, 0)]),
 }
 
 ON = 'OR(~needs_round~<>"yes",[round_on]=1)'
@@ -218,7 +219,7 @@ LINES = [
         ("team", "People", "{head#}", {"open": "{head#}", "as": "number", "flow": False}),
         ("burn", "Net burn (cash used without new funding)", "-({cash}-{cash@prev}-{in_equity}-{in_loans})", {}),
         ("burn3", "Net burn, average of three months", "({burn}+{burn@-1}+{burn@-2})/3", {"early": "{burn}", "early_to": 2, "flow": False}),
-        ("runway", "Runway at that burn, months (0: not burning)", "IF({cash}<=0,0,IF({burn3}<=0,0,{cash}/{burn3}))", {"as": "number", "flow": False}),
+        ("runway", "Runway at that burn, without money owed to the state, months (0: not burning)", "IF({burn3}<=0,0,MAX(0,{cash}-{state})/{burn3})", {"as": "number", "flow": False}),
     ]),
     ("Working: customers and billing", [
         ("new", "New customers", "IF({m}<[launch_month],0,MIN([new_max],[new_first]*(1+[new_growth])^({m}-[launch_month])))", {"as": "number"}),
@@ -239,7 +240,7 @@ LINES = [
         ("invoiced", "Invoiced, with VAT", "{billed}+{vat_out}", {}),
     ]),
     ("Working: people and purchases", [
-        ("head", "People", f'IF(AND(~start~>0,{ON},{{m}}>=~start~+IF(~start~>1,[hire_delay],0)+{SHIFT},OR(~end~=0,{{m}}<=~end~+{SHIFT})),~people~,0)', {"table": "headcount", "as": "number", "open": f"IF(AND(~start~=1,{ON},{SHIFT}=0),~people~,0)", "flow": False}),
+        ("head", "People", f'IF(AND(~start~>0,{ON},{{m}}>=~start~+IF(~start~>1,[hire_delay],0)+{SHIFT},OR(~end~=0,{{m}}<=~end~+IF(~start~>1,[hire_delay],0)+{SHIFT})),~people~,0)', {"table": "headcount", "as": "number", "open": f"IF(AND(~start~=1,{ON},{SHIFT}=0),~people~,0)", "flow": False}),
         ("pay", "Pay with employer's cost", "{head}*~pay~*(1+~employer~)*(1+[pay_rise])^INT(({m}-1)/12)", {"table": "headcount"}),
         ("hiring", "One-off cost of hiring", "MAX(0,{head}-{head@prev})*~hire_cost~", {"table": "headcount"}),
         ("payroll", "All pay with employer's cost", "{pay#}", {}),

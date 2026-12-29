@@ -97,7 +97,7 @@ Read the programme's rules before using any tool on the text. The table says wha
 |---|---|---|
 | Emergent Ventures | Tests all submissions and rejects those using AI for anything beyond proofreading | [Mercatus Center](https://www.mercatus.org/emergent-ventures) |
 | a16z speedrun | Video recorded by the founders, not with a generated voice | [speedrun FAQ](https://speedrun.a16z.com/faq) |
-| NLnet | Requires disclosure of AI use (per the cookbook; not opened for this skill) | [NLnet](https://nlnet.nl/propose/) |
+| NLnet | Forbids generative AI in writing the proposal and in answering reviewers, translation and shortening included; the founder writes alone. Read the current policy first | [NLnet policy](https://nlnet.nl/foundation/policies/generativeAI/2.0/), [form](https://nlnet.nl/propose/) |
 | Y Combinator | The pages read state no rule. Its partners' advice is that the text must be the founders' own plain words | `writing-the-application.md` |
 
 The practice that is safe everywhere: you ask, the founder answers, you point at what is unclear, the founder rewrites. You may correct grammar where the rules allow proofreading. You never supply facts.

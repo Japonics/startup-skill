@@ -12,6 +12,10 @@ Regimes (choose them with references/other-regimes.md, the script does not know 
   nis2-trust         the same for a trust service provider: notification already within 24 h
   cra-incident       Cyber Resilience Act Art. 14(4): 24 h, 72 h, one month after the notification
   cra-vulnerability  Cyber Resilience Act Art. 14(2): 24 h, 72 h, 14 days after a fix is available
+  dora               for the financial entity itself, Delegated Regulation (EU) 2025/301 Art. 5: 4 h after the incident
+                     is classified as major and 24 h after awareness, intermediate 72 h later, final one month later.
+                     A supplier uses it to see how soon the customer needs facts. Times: --classified, --dora-initial,
+                     --dora-intermediate
   telecom            Regulation 611/2013 Art. 2: 24 h, the rest within three days (EU telecom providers only)
 
 Contracts: --contract "Name=24h" (hours) or "Name=2bd" (end of the second business day). The clock of a
@@ -29,7 +33,7 @@ import sys
 from datetime import date, datetime, time, timedelta, timezone
 from math import ceil
 
-REGIMES = ("gdpr", "nis2", "nis2-trust", "cra-incident", "cra-vulnerability", "telecom")
+REGIMES = ("gdpr", "nis2", "nis2-trust", "cra-incident", "cra-vulnerability", "dora", "telecom")
 UTC = timezone.utc
 
 
@@ -112,7 +116,35 @@ def contract(text, aware, tz, holidays, notes):
     return {"regime": "contract", "due": due, "start": begin, "to": name, "what": "Notice to the customer under the contract", "law": how}
 
 
-def rows_for(regime, aware, sent, fix, tz, holidays, notes):
+def dora_rows(aware, dora, holidays, notes):
+    classified, initial, middle = dora["classified"], dora["dora_initial"], dora["dora_intermediate"]
+    to, law = "Financial supervisor of the financial entity", "Delegated Regulation (EU) 2025/301 Art. 5"
+
+    def row(due, start, what, part):
+        if not working(due.date(), holidays):
+            notes.append(f"dora: '{what.split(':')[0]}' falls on {due:%a %Y-%m-%d}. Art. 5(4) lets some entities file by noon of the next working day, "
+                         f"{next_working(due.date(), holidays)}. Banks, other entities under NIS2 and those the supervisor names may not use this for "
+                         "the initial and the intermediate report (Art. 5(5), (6)).")
+        return {"regime": "dora", "due": due, "start": start, "to": to, "what": what, "law": f"{law}{part}"}
+
+    day = plus_hours(aware, 24)
+    if classified is None:
+        first = row(day, aware, "Initial notification: within 4 hours after the incident is classified as major, and at the latest at this time", "(1)(a)")
+        notes.append("dora: no --classified given. The 4 hours start with the classification as major and can end earlier than the time shown.")
+    elif classified > day:
+        first = row(plus_hours(classified, 4), classified, "Initial notification: classified as major later than 24 hours after awareness", "(2)")
+    else:
+        first = row(min(plus_hours(classified, 4), day), classified, "Initial notification: 4 hours after classification, at most 24 after awareness", "(1)(a)")
+    base = initial or first["due"]
+    second = row(plus_hours(base, 72), base, "Intermediate report: also when nothing has changed. Updates follow without delay", "(1)(b)")
+    base = middle or second["due"]
+    third = row(end_of(plus_month(base.date()), aware.tzinfo), base, "Final report: one month after the last intermediate report", "(1)(c)")
+    if not initial or not middle:
+        notes.append("dora: later steps are counted from the last moment of the step before. Run again with --dora-initial and --dora-intermediate when they are out.")
+    return [first, second, third]
+
+
+def rows_for(regime, aware, sent, fix, tz, holidays, notes, dora):
     def hours(number, to, what, law):
         return {"regime": regime, "due": plus_hours(aware, number), "start": aware, "to": to, "what": what, "law": law}
 
@@ -124,8 +156,9 @@ def rows_for(regime, aware, sent, fix, tz, holidays, notes):
         if not sent:
             text += ". Counted from the last moment for the notification: run again with --sent when it has gone out"
         if later != day:
+            national = ", but NIS2 works through national law with its own rules" if regime.startswith("nis2") else ""
             notes.append(f"{regime}: the month ends on {day}, which is not a working day. Regulation 1182/71 Art. 3(4) moves a period "
-                         f"in months to {later}, but NIS2 works through national law with its own rules. Plan for the earlier date.")
+                         f"in months to {later}{national}. Plan for the earlier date.")
         return {"regime": regime, "due": end_of(day, aware.tzinfo), "start": base, "to": to, "what": text, "law": law}
 
     if regime == "gdpr":
@@ -155,6 +188,8 @@ def rows_for(regime, aware, sent, fix, tz, holidays, notes):
         else:
             notes.append("cra-vulnerability: the final report is due 14 days after a fix or mitigation is available. Run again with --fix.")
         return rows
+    if regime == "dora":
+        return dora_rows(aware, dora, holidays, notes)
     return [hours(24, "National authority for telecom breaches", "Notification of every breach, no risk threshold", "Regulation 611/2013 Art. 2(2)"),
             {"regime": regime, "due": plus_hours(sent or plus_hours(aware, 24), 72), "start": sent or plus_hours(aware, 24),
              "to": "National authority for telecom breaches", "what": "Second notification with the missing facts, within three days of the first",
@@ -176,11 +211,13 @@ def build(args):
     if aware > now:
         raise Problem(f"--aware ({aware:%Y-%m-%d %H:%M}) is later than now ({now:%Y-%m-%d %H:%M}). Check the date, or give --now for an exercise")
     optional = {}
-    for key in ("sent", "fix"):
+    for key in ("sent", "fix", "classified", "dora_initial", "dora_intermediate"):
         value = getattr(args, key)
-        optional[key] = moment(value, tz or aware.tzinfo, notes, f"--{key}") if value else None
-        if key == "sent" and optional[key] and optional[key] < aware:
-            raise Problem("--sent is earlier than --aware")
+        optional[key] = moment(value, tz or aware.tzinfo, notes, f"--{key.replace('_', '-')}") if value else None
+        if key not in ("fix", "classified") and optional[key] and optional[key] < aware:
+            raise Problem(f"--{key.replace('_', '-')} is earlier than --aware")
+    if optional["dora_initial"] and optional["dora_intermediate"] and optional["dora_intermediate"] < optional["dora_initial"]:
+        raise Problem("--dora-intermediate is earlier than --dora-initial")
     try:
         holidays = {date.fromisoformat(item.strip()) for item in (args.holidays or "").split(",") if item.strip()}
     except ValueError:
@@ -189,6 +226,8 @@ def build(args):
     for item in regimes:
         if item not in REGIMES:
             raise Problem(f"unknown regime '{item}'. Choose from: {', '.join(REGIMES)}")
+    if "dora" not in regimes and any(optional[key] for key in ("classified", "dora_initial", "dora_intermediate")):
+        raise Problem("--classified, --dora-initial and --dora-intermediate belong to the regime dora: add it to --regime")
     rows = []
     if args.role in ("processor", "both"):
         rows.append({"regime": "gdpr", "due": None, "start": aware, "to": "Every customer whose data is affected",
@@ -200,7 +239,7 @@ def build(args):
                          "(EDPB Guidelines 9/2022, para 44), so each hour you wait delays the people affected. For your own data, such as accounts "
                          "and staff, you are a controller: use --role both.")
             continue
-        rows += rows_for(item, aware, optional["sent"], optional["fix"], tz, holidays, notes)
+        rows += rows_for(item, aware, optional["sent"], optional["fix"], tz, holidays, notes, optional)
     rows += [contract(item, aware, tz or aware.tzinfo, holidays, notes) for item in args.contract]
     rows.sort(key=lambda row: (row["due"] is not None, row["due"] or aware))
 
@@ -239,6 +278,9 @@ def main():
     parser.add_argument("--contract", action="append", default=[], metavar="NAME=24h", help="contract deadline, may repeat")
     parser.add_argument("--sent", help="when the 72-hour notification (telecom: the first one) was sent")
     parser.add_argument("--fix", help="when a fix or mitigation became available (CRA vulnerability)")
+    parser.add_argument("--classified", help="dora: when the financial entity classified the incident as major")
+    parser.add_argument("--dora-initial", help="dora: when the initial notification was sent")
+    parser.add_argument("--dora-intermediate", help="dora: when the latest intermediate report was sent")
     parser.add_argument("--now", help="count from this time instead of the computer's clock")
     parser.add_argument("--holidays", help="public holidays, comma separated dates")
     parser.add_argument("--json", action="store_true", help="machine-readable output")

@@ -7,33 +7,33 @@ How to read this page: a source under "Opened for this skill" was opened by the 
 ## Opened for this skill
 
 ### Method
-- [Y Combinator blog: Startup School week 2 recap (Adora Cheung on goals, Ilya Volodarsky on analytics)](https://www.ycombinator.com/blog/startup-school-week-2-recap-michael-seibel-adora-cheung-and-ilya-volodarsky/) — One primary number with three to five supporting ones; the three-stage funnel with one event per stage and a few properties. Retold in what-to-measure.md with what changes in Europe. (opened 2026-12-24)
+- [Y Combinator blog: Startup School week 2 recap (Adora Cheung on goals, Ilya Volodarsky on analytics)](https://www.ycombinator.com/blog/startup-school-week-2-recap-michael-seibel-adora-cheung-and-ilya-volodarsky/): One primary number with three to five supporting ones; the three-stage funnel with one event per stage and a few properties. Retold in what-to-measure.md with what changes in Europe. (opened 2026-12-24)
 
 ### EU and national law
-- [Directive 2002/58/EC (ePrivacy), consolidated text, Art. 5(3)](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02002L0058-20091219) — The consent rule for storing or reading on the device and its two exceptions; no exception for statistics. (opened 2026-12-24)
-- [EDPB: Guidelines 2/2023 on Technical Scope of Art. 5(3) of ePrivacy Directive (landing page)](https://www.edpb.europa.eu/our-work-tools/our-documents/guidelines/guidelines-22023-technical-scope-art-53-eprivacy-directive_en) — Existence, version 2.0 and date 16 October 2024. The PDF itself was not read; the skill sends the agent to it. (opened 2026-12-24)
-- [TDDDG § 25 (Germany)](https://www.gesetze-im-internet.de/ttdsg/__25.html) — Text of the consent rule and its two exceptions; no statistics exemption. (opened 2026-12-24)
-- [CNIL: Sheet n°16, Use analytics on your websites and applications](https://www.cnil.fr/en/sheet-ndeg16-use-analytics-your-websites-and-applications) — Conditions of the audience measurement exemption, opt-out regime, statement that most large offers do not qualify. (opened 2026-12-24)
-- [CNIL: Cookies, solutions pour les outils de mesure d'audience](https://www.cnil.fr/fr/cookies-et-autres-traceurs/regles/cookies-solutions-pour-les-outils-de-mesure-daudience) — Anonymous statistics only, no cross-site tracking, 13 months tracker lifetime and 25 months retention as recommendations, self-assessment tool for providers. (opened 2026-12-24)
-- [CNIL: adequacy decision for the United States of 10 July 2023](https://www.cnil.fr/en/google-analytics-and-data-transfers-how-make-your-analytics-tool-compliant-gdpr) — The address now serves CNIL's note on the adequacy decision: transfers to listed US organisations need no extra safeguards. (opened 2026-12-24)
-- [European Commission: EU-US data transfers](https://commission.europa.eu/law/law-topic/data-protection/international-dimension-data-protection/eu-us-data-transfers_en) — The Data Privacy Framework adequacy decision and what it allows. (opened 2026-12-24)
-- [Official Journal C/2025/6610: appeal in Case C-703/25 P, Latombe v Commission](https://eur-lex.europa.eu/eli/C/2025/6610/oj/eng) — General Court judgment of 3 September 2025 in T-553/23 and the appeal lodged on 31 October 2025. (opened 2026-12-24)
-- [Rijksoverheid: May a website place cookies unasked (Netherlands)](https://www.rijksoverheid.nl/themas/overheid-en-democratie/privacy-en-persoonsgegevens/vraag-en-antwoord/internet-radio-en-telefonie/mag-een-website-ongevraagd-cookies-plaatsen) — Analytics cookies with little privacy impact and functional cookies without consent; tracking cookies always with consent. (opened 2026-12-24)
-- [PECR (UK), Schedule A1](https://www.legislation.gov.uk/uksi/2003/2426/schedule/A1) — Paragraph 5: the statistics exception, its five conditions, in force 5 February 2026. (opened 2026-12-24)
-- [European Parliament: Digital Omnibus, procedure 2025/0360(COD)](https://oeil.europarl.europa.eu/oeil/en/procedure-file?reference=2025/0360(COD)) — Proposal of 19 November 2025, stage 'awaiting committee decision' on the check date. (opened 2026-12-24)
+- [Directive 2002/58/EC (ePrivacy), Art. 5(3)](https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX:32002L0058): The consent rule for storing or reading on the device and its two exceptions; no exception for statistics. (opened 2026-12-24)
+- [EDPB: Guidelines 2/2023 on Technical Scope of Art. 5(3) of ePrivacy Directive (landing page)](https://www.edpb.europa.eu/our-work-tools/our-documents/guidelines/guidelines-22023-technical-scope-art-53-eprivacy-directive_en): The landing page of version 2.0; the skill sends the agent to the text. (opened 2026-12-24)
+- [TDDDG § 25 (Germany)](https://www.gesetze-im-internet.de/ttdsg/__25.html): Text of the consent rule and its two exceptions; no statistics exemption. (opened 2026-12-24)
+- [CNIL: Sheet n°16, Use analytics on your websites and applications](https://www.cnil.fr/en/sheet-ndeg16-use-analytics-your-websites-and-applications): Conditions of the audience measurement exemption, opt-out regime, statement that most large offers do not qualify. (opened 2026-12-24)
+- [CNIL: Cookies, solutions pour les outils de mesure d'audience](https://www.cnil.fr/fr/cookies-et-autres-traceurs/regles/cookies-solutions-pour-les-outils-de-mesure-daudience): Anonymous statistics only, no cross-site tracking, 13 months tracker lifetime and 25 months retention as recommendations, self-assessment tool for providers. (opened 2026-12-24)
+- [CNIL: note on the adequacy decision for the United States](https://www.cnil.fr/en/google-analytics-and-data-transfers-how-make-your-analytics-tool-compliant-gdpr): Transfers to listed US organisations need no extra safeguards. (opened 2026-12-24)
+- [European Commission: EU-US data transfers](https://commission.europa.eu/law/law-topic/data-protection/international-dimension-data-protection/eu-us-data-transfers_en): The Data Privacy Framework adequacy decision and what it allows. (opened 2026-12-24)
+- [Official Journal C/2025/6610: appeal in Case C-703/25 P, Latombe v Commission](https://eur-lex.europa.eu/eli/C/2025/6610/oj/eng): The appeal against the judgment in T-553/23: where to follow the challenge to the framework. (opened 2026-12-24)
+- [Rijksoverheid: May a website place cookies unasked (Netherlands)](https://www.rijksoverheid.nl/themas/overheid-en-democratie/privacy-en-persoonsgegevens/vraag-en-antwoord/internet-radio-en-telefonie/mag-een-website-ongevraagd-cookies-plaatsen): Analytics cookies with little privacy impact and functional cookies without consent; tracking cookies always with consent. (opened 2026-12-24)
+- [PECR (UK), Schedule A1](https://www.legislation.gov.uk/uksi/2003/2426/schedule/A1): Paragraph 5: the statistics exception and its five conditions. (opened 2026-12-28)
+- [European Parliament: Digital Omnibus, procedure 2025/0360(COD)](https://oeil.europarl.europa.eu/oeil/en/procedure-file?reference=2025/0360(COD)): The page to open for the state of the proposal that would change the cookie rule. (opened 2026-12-24)
 
 ### Vendor documentation
-- [Plausible: Data policy](https://plausible.io/data-policy) — What is collected, the daily rotating identifier, no device storage, EU hosting, the provider's own claim about banners. (opened 2026-12-24)
-- [Plausible: Custom event goals](https://plausible.io/docs/custom-event-goals) — CSS class and JavaScript methods, goal creation, the automatic url property and how to strip it, billing of events. (opened 2026-12-24)
-- [Google Analytics: Consent mode](https://support.google.com/analytics/answer/9976101?hl=en) — Basic and advanced implementation, cookieless pings after refusal. (opened 2026-12-24)
-- [Google Analytics: EU-focused data and privacy](https://support.google.com/analytics/answer/12017362?hl=en) — IP addresses not logged for EU, Swiss and UK users, regional collection, per-region controls. (opened 2026-12-24)
-- [Google Analytics: Data retention](https://support.google.com/analytics/answer/7667196?hl=en) — 2 and 14 month options and where to set them. (opened 2026-12-24)
-- [PostHog: GDPR compliance](https://posthog.com/docs/privacy/gdpr-compliance) — EU cloud in Frankfurt, IP capture off by default on EU cloud, banner needed when cookies are used. (opened 2026-12-24)
-- [PostHog: Data collection controls](https://posthog.com/docs/privacy/data-collection) — cookieless_mode values, opt-out options, autocapture limits, replay masking pattern. (opened 2026-12-24)
+- [Plausible: Data policy](https://plausible.io/data-policy): What is collected, the daily rotating identifier, no device storage, EU hosting, the provider's own claim about banners. (opened 2026-12-24)
+- [Plausible: Custom event goals](https://plausible.io/docs/custom-event-goals): CSS class and JavaScript methods, goal creation, the automatic url property and how to strip it, billing of events. (opened 2026-12-24)
+- [Google Analytics: Consent mode](https://support.google.com/analytics/answer/9976101?hl=en): Basic and advanced implementation, cookieless pings after refusal. (opened 2026-12-24)
+- [Google Analytics: EU-focused data and privacy](https://support.google.com/analytics/answer/12017362?hl=en): IP addresses not logged for EU, Swiss and UK users, regional collection, per-region controls. (opened 2026-12-24)
+- [Google Analytics: Data retention](https://support.google.com/analytics/answer/7667196?hl=en): Where the owner sets the period and what it covers. (opened 2026-12-24)
+- [PostHog: GDPR compliance](https://posthog.com/docs/privacy/gdpr-compliance): EU cloud in Frankfurt, IP capture off by default on EU cloud, banner needed when cookies are used. (opened 2026-12-24)
+- [PostHog: Data collection controls](https://posthog.com/docs/privacy/data-collection): cookieless_mode values, opt-out options, autocapture limits, replay masking pattern. (opened 2026-12-24)
 
 ### National acts read again
-- [Poland: Prawo komunikacji elektronicznej, Dz.U. 2024 poz. 1221](https://api.sejm.gov.pl/eli/acts/DU/2024/1221/text.pdf) — Art. 399: no exemption for statistics in the text. (opened 2026-12-25)
-- [Netherlands: Telecommunicatiewet, text valid from 15 August 2026](https://repository.officiele-overheidspublicaties.nl/bwb/BWBR0009950/2026-08-15_0/xml/BWBR0009950_2026-08-15_0.xml) — Art. 11.7a(3)(b): the exemption for information on the quality or effectiveness of a service. (opened 2026-12-25)
+- [Poland: Prawo komunikacji elektronicznej](https://api.sejm.gov.pl/eli/acts/DU/2024/1221/text.pdf): Art. 399: no exemption for statistics in the text. (opened 2026-12-25)
+- [Netherlands: Telecommunicatiewet, Art. 11.7a](https://wetten.overheid.nl/jci1.3:c:BWBR0009950&artikel=11.7a): Paragraph 3(b): the exemption for information on the quality or effectiveness of a service. The text was read in the government's open data copy of the act. (opened 2026-12-28)
 
 ## From the Startup Cookbook
 

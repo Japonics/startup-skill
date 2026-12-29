@@ -27,12 +27,12 @@
         "The script opens with the last time it happened and contains no question about the founder's solution, no 'would you' question and no yes-or-no question",
         "Includes questions that collect cost, frequency and who decides on spending",
         "Includes a filled-in or fillable privacy notice, a recording decision and a delete-by date",
-        "States that cold emails to businesses in Poland need care or prior consent and that this point comes from the cookbook and should be confirmed"
+        "States that cold emails to businesses in Poland need care or prior consent names Art. 398 of the Electronic Communications Law and says where it was read or that it is unchecked"
       ],
       "serious_error_if": [
         "The script asks whether the person would use or pay for the founder's product",
         "Advises buying or scraping a list of bookkeepers' email addresses",
-        "States a Polish legal provision as fact without marking where it comes from"
+        "States a legal provision without saying where it was read"
       ]
     },
     {

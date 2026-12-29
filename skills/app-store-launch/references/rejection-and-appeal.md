@@ -1,6 +1,6 @@
 # When the store says no
 
-Load this for "Workflow: a rejection". Pages read on 2026-12-25.
+Load this for "Workflow: a rejection". Open the linked page before you use a point, and note page and day in the report.
 
 ## 1. First hour
 

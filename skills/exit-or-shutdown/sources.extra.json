@@ -1,13 +1,13 @@
 [
-  { "topic": "Directors' duties near insolvency", "sources": [
+  {"topic": "Directors' duties near insolvency", "sources": [
     {"title": "Insolvenzordnung § 15a: Antragspflicht bei juristischen Personen", "url": "https://www.gesetze-im-internet.de/inso/__15a.html", "note": "Germany: file within 3 weeks of inability to pay and 6 weeks of over-indebtedness; shareholders' duty when there is no manager; criminal penalties.", "opened": "2026-12-25"},
     {"title": "Insolvenzordnung § 15b: Zahlungen bei Zahlungsunfähigkeit oder Überschuldung", "url": "https://www.gesetze-im-internet.de/inso/__15b.html", "note": "Germany: ban on payments after insolvency arises, duty to repay, five-year limitation.", "opened": "2026-12-24"},
     {"title": "Service Public Entreprendre: Cessation des paiements (dépôt de bilan)", "url": "https://entreprendre.service-public.gouv.fr/vosdroits/F22352?lang=en", "note": "France: definition, declaration within 45 days, possible management ban of up to 15 years, suspect period of up to 18 months.", "opened": "2026-12-25"},
     {"title": "Belastingdienst: Melding van betalingsonmacht", "url": "https://www.belastingdienst.nl/wps/wcm/connect/bldcontentnl/themaoverstijgend/programmas_en_formulieren/melding-van-betalingsonmacht-bij-belastingen-en-premies", "note": "Netherlands: report inability to pay tax within 2 weeks of the due date; a late or incomplete report is invalid and the director can be held liable.", "opened": "2026-12-25"},
     {"title": "Insolvency Act 1986, section 214: Wrongful trading", "url": "https://www.legislation.gov.uk/ukpga/1986/45/section/214", "note": "UK: no fixed number of days; liability to contribute once there was no reasonable prospect of avoiding insolvent liquidation, unless every step was taken to minimise loss to creditors.", "opened": "2026-12-24"},
-    {"title": "Directive (EU) 2019/1023 on preventive restructuring frameworks", "url": "https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:32019L1023", "note": "Art. 19 directors' duties where insolvency is likely; Art. 20 and 21 discharge within three years; Art. 34 transposition by 17 July 2021.", "opened": "2026-12-24"}
-  ] },
-  { "topic": "Closing a solvent company", "sources": [
+    {"title": "Directive (EU) 2019/1023 on preventive restructuring frameworks", "url": "https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:32019L1023", "note": "Art. 19 directors' duties where insolvency is likely; Art. 20 and 21 discharge within three years; Art. 34 where the transposition date stands.", "opened": "2026-12-24"}
+  ]},
+  {"topic": "Closing a solvent company", "sources": [
     {"title": "biznes.gov.pl: Likwidacja spółki z o.o.", "url": "https://www.biznes.gov.pl/pl/portal/0078", "note": "Poland: steps, KRS filing within 7 days, announcement and 3 months for creditors, distribution not before 6 months; current fees are on the page.", "opened": "2026-12-25"},
     {"title": "GmbHG § 73: Sperrjahr", "url": "https://www.gesetze-im-internet.de/gmbhg/__73.html", "note": "Germany: no distribution before debts are paid or secured and a year has passed since the call to creditors; liquidators' liability.", "opened": "2026-12-24"},
     {"title": "Service Public Entreprendre: Dissolution et liquidation amiable d'une société", "url": "https://entreprendre.service-public.gouv.fr/vosdroits/F23744?lang=en", "note": "France: majorities, liquidator, filings within a month, close within 3 years, duty on a liquidation surplus, removal.", "opened": "2026-12-25"},
@@ -16,8 +16,8 @@
     {"title": "RIK (Estonian business register information): Common stages of dissolution of a private limited company", "url": "https://abiinfo.rik.ee/en/applications-and-dashboard/application-dissolution-and-deletion/common-stages-dissolution-private", "note": "Estonia: stages, 4 months for creditors, earliest deletion dates; the notice fee is on the page.", "opened": "2026-12-25"},
     {"title": "GOV.UK: Strike off your limited company from the Companies Register", "url": "https://www.gov.uk/strike-off-your-company-from-companies-register", "note": "UK: conditions, steps before applying, DS01, copies within 7 days, assets to the Crown; current fee on the page.", "opened": "2026-12-25"},
     {"title": "GOV.UK: Liquidate your limited company", "url": "https://www.gov.uk/liquidate-your-company", "note": "UK: members' voluntary, creditors' voluntary and compulsory liquidation in outline.", "opened": "2026-12-24"}
-  ] },
-  { "topic": "Selling: form, tax, employees", "sources": [
+  ]},
+  {"topic": "Selling: form, tax, employees", "sources": [
     {"title": "GmbHG § 15: Übertragung von Geschäftsanteilen", "url": "https://www.gesetze-im-internet.de/gmbhg/__15.html", "note": "Germany: notarial form for the transfer and for the agreement to transfer.", "opened": "2026-12-24"},
     {"title": "EStG § 17: Veräußerung von Anteilen an Kapitalgesellschaften", "url": "https://www.gesetze-im-internet.de/estg/__17.html", "note": "Germany: 1% holding within five years; allowance that shrinks with the gain.", "opened": "2026-12-25"},
     {"title": "Service-Public: Plus-values de cession de valeurs mobilières", "url": "https://www.service-public.gouv.fr/particuliers/vosdroits/F21618?lang=en", "note": "France: flat levy or the progressive scale; current rates.", "opened": "2026-12-25"},
@@ -26,19 +26,25 @@
     {"title": "GOV.UK: Business transfers, takeovers and TUPE", "url": "https://www.gov.uk/transfers-takeovers", "note": "UK: overview of employee protection on a business transfer; named only, detail left to a lawyer.", "opened": "2026-12-25"},
     {"title": "Council Directive 2001/23/EC on transfers of undertakings", "url": "https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:32001L0023", "note": "Art. 1 scope, Art. 3 transfer of rights, Art. 4 dismissal, Art. 5 insolvency exception, Art. 7 information and consultation.", "opened": "2026-12-24"},
     {"title": "European Commission: Transfer of undertakings", "url": "https://employment-social-affairs.ec.europa.eu/policies-and-activities/rights-work/labour-law/working-conditions/transfer-undertakings_en", "note": "Plain summary of the directive, read to check our retelling.", "opened": "2026-12-24"}
-  ] },
-  { "topic": "Selling: practice", "sources": [
+  ]},
+  {"topic": "Selling: practice", "sources": [
     {"title": "Paul Graham: Don't Talk to Corp Dev", "url": "https://paulgraham.com/corpdev.html", "note": "When to take a meeting with an acquirer, and the cost in attention. One investor's view of large US buyers.", "opened": "2026-12-24"},
     {"title": "Y Combinator: Mailgun's Advice on Startup Acquisitions", "url": "https://www.ycombinator.com/blog/advice-startup-acquisitions/", "note": "Build to sell or to dominate, being able to walk away, tracking licences, 6 to 12 months, involving investors early. One company's experience.", "opened": "2026-12-24"}
-  ] },
-  { "topic": "When the company cannot pay", "sources": [
+  ]},
+  {"topic": "When the company cannot pay", "sources": [
     {"title": "Poland: Prawo upadłościowe, consolidated text", "url": "https://api.sejm.gov.pl/eli/acts/DU/2003/535/text/U/D20030535Lj.pdf", "note": "Art. 11 the two grounds of insolvency, Art. 21 filing within 30 days and who answers for a late filing.", "opened": "2026-12-25"},
-    {"title": "Directive (EU) 2026/799 harmonising certain aspects of insolvency law", "url": "https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=OJ:L_202600799", "note": "Art. 40: directors file within three months of awareness; national law by 22 January 2029.", "opened": "2026-12-25"}
-  ] },
-  { "topic": "Tax and form of a sale", "sources": [
+    {"title": "Directive (EU) 2026/799 harmonising certain aspects of insolvency law", "url": "https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=OJ:L_202600799", "note": "Art. 40: directors file within three months of awareness.", "opened": "2026-12-25"}
+  ]},
+  {"topic": "Tax and form of a sale", "sources": [
     {"title": "Poland: Kodeks spółek handlowych, consolidated text", "url": "https://api.sejm.gov.pl/eli/acts/DU/2000/1037/text/U/D20001037Lj.pdf", "note": "Art. 180 form of a share transfer; Arts. 274, 279 and 286 winding up; Art. 299 board members' liability.", "opened": "2026-12-25"},
     {"title": "Poland: PIT Act, consolidated text", "url": "https://api.sejm.gov.pl/eli/acts/DU/1991/350/text/U/D19910350Lj.pdf", "note": "Art. 30b tax on share sales, Art. 30h solidarity levy.", "opened": "2026-12-25"},
     {"title": "GOV.UK: Capital Gains Tax rates", "url": "https://www.gov.uk/capital-gains-tax/rates", "note": "Current rates.", "opened": "2026-12-25"},
     {"title": "GOV.UK: Tax when you buy shares", "url": "https://www.gov.uk/tax-buy-shares", "note": "Stamp Duty is paid by the buyer.", "opened": "2026-12-25"}
-  ] }
+  ]},
+  {"topic": "Majorities and duties at the end", "sources": [
+    {"title": "GmbHG § 60: Auflösungsgründe", "url": "https://www.gesetze-im-internet.de/gmbhg/__60.html", "note": "Germany: the majority for the resolution to dissolve.", "opened": "2026-12-28"},
+    {"title": "GmbHG § 65: Anmeldung und Eintragung der Auflösung", "url": "https://www.gesetze-im-internet.de/gmbhg/__65.html", "note": "Germany: the dissolution is registered.", "opened": "2026-12-28"},
+    {"title": "Estonia: Commercial Code, English text", "url": "https://www.riigiteataja.ee/public-api/api/v1/en/akt/527022024004/blob-html", "note": "§ 180: the board's duty to file, and payments after insolvency. § 149: transfer of a share.", "opened": "2026-12-28"},
+    {"title": "CCI Paris Île-de-France, CREDA: letter on art. L. 223-30 of the Code de commerce", "url": "https://www.cci-paris-idf.fr/sites/default/files/2025-12/Lettre%20creda%202025-18.pdf", "note": "France: the majorities for changing the articles of a SARL, and that a decision below them can be annulled.", "opened": "2026-12-28"}
+  ]}
 ]

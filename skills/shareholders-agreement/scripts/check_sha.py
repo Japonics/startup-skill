@@ -23,11 +23,11 @@ ROLES = {"founder": "founder", "założyciel": "founder", "założycielka": "fou
          "pool": "pool", "pula": "pool", "other": "other", "inny": "other", "inna": "other"}
 
 # Share of votes that can change the articles on its own by statute.
-# "strict" means the law asks for more than this figure. Checked at the source on 2026-12-27.
+# "strict" means the law asks for more than this figure. Open the provision before you rely on the line.
 # France is absent: in an SAS the articles set the majority.
 ARTICLES = {
     "pl:spzoo": (200 / 3, False, "KSH art. 246 § 1"),
-    "pl:psa": (75, False, "KSH art. 300[98] § 2"),
+    "pl:psa": (75, False, "KSH art. 300⁹⁸ § 2"),
     "de": (75, False, "GmbHG § 53(2)"),
     "ee": (200 / 3, False, "Commercial Code § 175"),
     "nl": (50, True, "BW 2:231, simple majority unless the articles ask for more"),
@@ -68,32 +68,48 @@ class InputError(Exception):
     pass
 
 
-def number(value):
-    """Read 420,000 / 420 000 / 5.00 / 12,5 / 8.000.000 / 30 000 zł. None if there is no single number."""
+RATIOS = {"round.share_price", "pool.pct", "preference.multiple", "preference.cap_multiple", "preference.carve_out_pct",
+          "reserved.majority_pct", "transfer.founder_free_pct", "tag.threshold_pct", "drag.majority_pct", "percent"}
+FIGURE = r"-?\d[\d\s.,'\u00a0\u202f]*"
+MONEY = {"zł": "pln", "€": "eur", "euro": "eur", "£": "gbp", "$": "usd"}
+
+
+def number(value, small=False):
+    """Read 420,000 / 420 000 / 5.00 / 12,5 / 8.000.000 / 30 000 zł. None if there is no single clear number.
+
+    1.250 or 1,250 is read as a thousand and more in a count or an amount. In a price per share, a
+    multiple or a percentage (small=True) it can mean two numbers, so it is refused: see unclear().
+    """
     if isinstance(value, bool) or value is None:
         return None
     if isinstance(value, (int, float)):
         return float(value)
-    found = re.findall(r"-?\d[\d\s.,'\u00a0\u202f]*", str(value))
+    found = re.findall(FIGURE, str(value))
     if len(found) != 1:
         return None
     text = re.sub(r"[\s'\u00a0\u202f]", "", found[0]).rstrip(".,")
+    if small and unclear(value):
+        return None
     for mark in ",.":
         other = "." if mark == "," else ","
         if text.count(mark) > 1 or (mark in text and other in text and text.rfind(mark) < text.rfind(other)):
             text = text.replace(mark, "")
-    if text.count(",") == 1:
-        head, tail = text.split(",")
-        text = head + tail if len(tail) == 3 and head.lstrip("-") != "0" else head + "." + tail
-    elif text.count(".") == 1:
-        head, tail = text.split(".")
-        # 4.000 in a European file is four thousand; 1.500 as a multiple would be odd
-        if len(tail) == 3 and head.lstrip("-") != "0":
-            text = head + tail
+    mark = "," if "," in text else "."
+    if text.count(mark) == 1:
+        head, tail = text.split(mark)
+        whole = len(tail) == 3 and head.lstrip("-") not in ("", "0") and len(head.lstrip("-")) <= 3
+        text = head + tail if whole else head + "." + tail
     try:
         return float(text)
     except ValueError:
         return None
+
+
+def unclear(value):
+    """True for text such as 1.250 or 1,250, which can mean two numbers."""
+    found = re.findall(FIGURE, value) if isinstance(value, str) else []
+    text = re.sub(r"[\s'\u00a0\u202f]", "", found[0]).rstrip(".,") if len(found) == 1 else ""
+    return bool(re.fullmatch(r"-?[1-9]\d{0,2}[.,]\d{3}", text))
 
 
 def get(data, path):
@@ -105,7 +121,7 @@ def get(data, path):
 
 
 def num(data, path):
-    return number(get(data, path))
+    return number(get(data, path), path in RATIOS)
 
 
 def show(value):
@@ -157,7 +173,7 @@ def rows(data, key, shares, percent, report, label):
         if count is None or count < 0:
             report.add("ERROR", label, f"{name}: '{shares}' is not a usable number: {item.get(shares)!r}")
             continue
-        out.append((name, role, count, number(item.get(percent))))
+        out.append((name, role, count, number(item.get(percent), True)))
     total = sum(row[2] for row in out)
     if len(out) != len(items) or not total:
         report.add("ERROR", label, f"the list '{key}' is not usable as it stands, so checks that need it were skipped")
@@ -310,6 +326,11 @@ def check_terms(data, table, report, label, investor):
     if None not in seats and seats[1] >= seats[0]:
         report.add("WARN", label, f"the investors name {show(seats[1])} Board members and the founders {show(seats[0])}. "
                                   "The founders have no majority there")
+    elif None not in seats and get(data, "board.independent") is True:
+        neutral = num(data, "board.independent_seats") or 0
+        if seats[0] <= seats[1] + neutral:
+            report.add("WARN", label, f"the founders name {show(seats[0])} of {show(sum(seats) + neutral)} Board members: with the "
+                                      "independent members counted they have no majority there")
     if table and seats[1] and not any(r[1] == "investor" for r in table):
         report.add("ERROR", label, "the investors have Board seats, but nobody in the table is an investor")
 
@@ -326,14 +347,30 @@ def check_vesting(data, on, report, label):
         report.add("INFO", label, "acceleration on a sale alone (single): buyers often lower the price for it")
 
 
-def same(a, b):
+def same(a, b, small=False):
     if isinstance(a, bool) or isinstance(b, bool):
         return a is b
-    x, y = number(a), number(b)
-    if x is not None and y is not None and not re.search(r"[^\W\d_]{3,}", f"{a}{b}"):
-        return close(x, y, 1e-9)
-    clean = [re.sub(r"\s+", " ", str(v)).strip().rstrip(".").lower() for v in (a, b)]
-    return clean[0] == clean[1]
+    x, y = number(a, small), number(b, small)
+    if x is not None and y is not None:
+        return close(x, y, 1e-9) and words(a) == words(b)
+    return words(a, False) == words(b, False)
+
+
+def words(value, drop_number=True):
+    """The text around the figure, with one spelling for each currency."""
+    text = re.sub(FIGURE, " ", str(value)) if drop_number else str(value)
+    for sign, code in MONEY.items():
+        text = re.sub(rf"\b{sign}\b" if sign.isalpha() else re.escape(sign), f" {code} ", text, flags=re.I)
+    return re.sub(r"\s+", " ", text).strip().rstrip(".").lower()
+
+
+def check_unclear(data, report, label):
+    for path in sorted(RATIOS - {"percent"}):
+        value = get(data, path)
+        if unclear(value):
+            digits = re.sub(r"[^\d.,-]", "", value)
+            report.add("ERROR", label, f"{path}: '{value}' can mean two numbers. Write {re.sub('[.,]', '', digits)} or "
+                                       f"{digits.replace(',', '.').rstrip('0').rstrip('.')}. Checks that need it were skipped")
 
 
 def compare(sha, sheet, table_sha, table_sheet, report):
@@ -376,7 +413,7 @@ def compare(sha, sheet, table_sha, table_sheet, report):
             continue
         if old in (None, "") or new in (None, ""):
             absent.append(f"{title} (only in the {'agreement' if old in (None, '') else 'term sheet'})")
-        elif not same(old, new):
+        elif not same(old, new, path in RATIOS):
             report.add("ERROR", where, f"{title}: term sheet {old!s}, agreement {new!s}")
     if absent:
         report.add("INFO", where, "in one document only: " + "; ".join(absent))
@@ -432,6 +469,7 @@ def main():
                 check_round(sha, None, table_sha, report, label)
             check_pool(sha, table_sha, report, label)
             check_votes(sha, table_sha, report, label)
+            check_unclear(sha, report, label)
             check_terms(sha, table_sha, report, label, investor)
             check_vesting(sha, get(sha, "vesting.place") == "here", report, label)
             if get(sha, "vesting.place") == "founders_agreement" and get(sha, "founders_agreement.status") != "kept":
@@ -448,6 +486,7 @@ def main():
             check_round(sheet, before, table_sheet, report, label)
             check_pool(sheet, table_sheet, report, label)
             check_votes(sheet, table_sheet, report, label)
+            check_unclear(sheet, report, label)
             check_terms(sheet, table_sheet, report, label, True)
             check_vesting(sheet, get(sheet, "vesting.on") is True, report, label)
             if get(sheet, "exclusivity.on") is True and not get(sheet, "exclusivity.until"):

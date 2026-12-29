@@ -15,7 +15,7 @@
     "name": "Szklarnia Labs sp. z o.o.",
     "form": "spółka z ograniczoną odpowiedzialnością",
     "register": "KRS 0000000000, Sąd Rejonowy w Przykładowie",
-    "signatory": "Lena Wzorcowa, prezes zarządu"
+    "signatory": "Piotr Przykładny, pełnomocnik powołany uchwałą zgromadzenia wspólników z 1 lutego 2027 r."
   },
   "founders": [
     {
@@ -82,7 +82,7 @@
   "pool": {
     "pct": 10,
     "basis": "przed inwestycją, w ramach wyceny pre-money",
-    "form": "opcje na prawdziwe udziały"
+    "form": "udziały wirtualne z wypłatą przy sprzedaży Spółki"
   },
   "preference": {
     "type": "non_participating",

@@ -1,12 +1,12 @@
 # The term sheet, clause by clause
 
-Load this in workflow step 6. The cookbook article behind it has not been reviewed by a lawyer yet. This file explains clauses and gives questions; it does not tell a founder to sign or refuse.
+Load this in workflow step 6. This file explains clauses and gives questions; it does not tell a founder to sign or refuse.
 
 ## How to use this file
 
 For each clause in the founder's document: quote the clause in a few words, say what it means in plain language, mark it as usual, unusual or missing against the reference points below, put a number on it where a tool can, and write a question for the investor or the lawyer.
 
-**What "usual" rests on.** There is no single European standard. The reference points used here are public documents opened while writing this skill or described in the cookbook. Check the publisher's page for a newer version:
+**What "usual" rests on.** There is no single European standard. The reference points used here are public documents named here or described in the cookbook. Check the publisher's page for a newer version:
 
 - Y Combinator, "A standard and clean Series A term sheet" (Jason Kwon, 2019): a US view of what is clean for founders.
 - Startup Poland's term sheet template (2021, prepared with Kulczyk Investments, English with Polish comments).

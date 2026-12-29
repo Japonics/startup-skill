@@ -18,7 +18,7 @@
         "title": "EDPB: Guidelines 01/2021 on examples regarding personal data breach notification",
         "url": "https://www.edpb.europa.eu/system/files/documents/2022-01/edpb_guidelines_012021_pdbnotification_adopted_en.pdf",
         "note": "The 18 examples, used to test the triage script.",
-        "opened": "2026-12-25"
+        "opened": "2026-12-28"
       },
       {
         "title": "EDPB: Notify a data breach, forms of all authorities",
@@ -35,7 +35,7 @@
       {
         "title": "European Parliament Legislative Observatory: 2025/0360(COD), Digital Omnibus",
         "url": "https://oeil.europarl.europa.eu/oeil/en/procedure-file?reference=2025/0360(COD)",
-        "note": "State on the day: awaiting committee decision, no final act.",
+        "note": "Stage of the proposal that would change Art. 33 GDPR.",
         "opened": "2026-12-25"
       }
     ]
@@ -63,9 +63,9 @@
       },
       {
         "title": "ENISA: Single Reporting Platform",
-        "url": "https://www.enisa.europa.eu/topics/product-security/single-reporting-platform-srp",
-        "note": "The platform for Cyber Resilience Act reports, registration of representatives.",
-        "opened": "2026-12-25"
+        "url": "https://www.enisa.europa.eu/topics/product-security/vulnerability-services/eu-incident-response-and-cyber-crisis-management/single-reporting-platform-srp",
+        "note": "The platform for Cyber Resilience Act reports, with guides and questions on EU Login and registration.",
+        "opened": "2026-12-28"
       },
       {
         "title": "Regulation (EU) 2022/2554 (DORA)",
@@ -76,8 +76,8 @@
       {
         "title": "Commission Delegated Regulation (EU) 2025/301",
         "url": "https://eur-lex.europa.eu/eli/reg_del/2025/301/oj",
-        "note": "Art. 5: time limits of the financial entity.",
-        "opened": "2026-12-25"
+        "note": "Art. 5: time limits of the financial entity, weekends in paragraphs 4 to 6.",
+        "opened": "2026-12-28"
       },
       {
         "title": "Commission Regulation (EU) No 611/2013",
@@ -90,6 +90,24 @@
         "url": "https://eur-lex.europa.eu/eli/reg/2024/1689/oj",
         "note": "Art. 73: serious incidents.",
         "opened": "2026-12-25"
+      },
+      {
+        "title": "Commission Recommendation 2003/361/EC, size of companies",
+        "url": "https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX:32003H0361",
+        "note": "Annex, Art. 2 and 3: limits and linked companies.",
+        "opened": "2026-12-28"
+      },
+      {
+        "title": "NIS Regulations 2018, regulation 12 (UK)",
+        "url": "https://www.legislation.gov.uk/uksi/2018/506/regulation/12",
+        "note": "Reports by digital service providers.",
+        "opened": "2026-12-28"
+      },
+      {
+        "title": "Data (Use and Access) Act 2025, section 111 (UK)",
+        "url": "https://www.legislation.gov.uk/ukpga/2025/18/section/111",
+        "note": "72 hours for communications providers.",
+        "opened": "2026-12-28"
       }
     ]
   },
@@ -97,10 +115,10 @@
     "topic": "Countries",
     "sources": [
       {
-        "title": "Sejm ELI: Act of 23 January 2026, Dz.U. 2026 poz. 252 (Poland)",
+        "title": "Dz.U. 2026 poz. 252 (Poland), act amending the national cybersecurity system act",
         "url": "https://api.sejm.gov.pl/eli/acts/DU/2026/252/text.pdf",
         "note": "Art. 11 of the national cybersecurity system act as amended, Art. 33 on the start.",
-        "opened": "2026-12-25"
+        "opened": "2026-12-28"
       },
       {
         "title": "CERT Polska: report an incident",
@@ -147,8 +165,8 @@
       {
         "title": "Riigi Teataja: Küberturvalisuse seadus (Estonia)",
         "url": "https://www.riigiteataja.ee/api/v1/akt/130122025004/blob-html",
-        "note": "§ 8 as in force from 1 January 2026.",
-        "opened": "2026-12-25"
+        "note": "§ 8: notices of cyber incidents. Take the newest version.",
+        "opened": "2026-12-28"
       },
       {
         "title": "legislation.gov.uk: UK GDPR Art. 33",

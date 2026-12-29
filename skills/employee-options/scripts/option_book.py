@@ -1,11 +1,11 @@
 #!/usr/bin/env python3
 """The option book: every grant, what has vested, what is left in the pool, and what one grant could be worth.
 
-    python3 scripts/option_book.py check    startup/team/options/book.json
-    python3 scripts/option_book.py schedule startup/team/options/book.json --as-of 2027-06-30 [--person dev-1] [--csv out.csv]
-    python3 scripts/option_book.py pool     startup/team/options/book.json --as-of 2027-06-30
-    python3 scripts/option_book.py exit     startup/team/options/book.json --grant G-001 --price 0 --price 3000000 --price 20000000
-    python3 scripts/option_book.py explain  startup/team/options/book.json --grant G-001 --price 0 ... --into explainer.json
+    python3 scripts/option_book.py check    startup/team/equity/book.json
+    python3 scripts/option_book.py schedule startup/team/equity/book.json --as-of 2027-06-30 [--person dev-1] [--csv out.csv]
+    python3 scripts/option_book.py pool     startup/team/equity/book.json --as-of 2027-06-30
+    python3 scripts/option_book.py exit     startup/team/equity/book.json --grant G-001 --price 0 --price 3000000 --price 20000000
+    python3 scripts/option_book.py explain  startup/team/equity/book.json --grant G-001 --price 0 ... --into explainer.json
 
 check     contradictions: grants above the pool, a cliff longer than the vesting, no approval date, and others. Exit code 1 on an error
 schedule  the vesting of each grant, or month by month for one person or grant
@@ -20,6 +20,7 @@ import argparse
 import csv
 import datetime as dt
 import json
+import re
 import sys
 from calendar import monthrange
 from pathlib import Path
@@ -29,14 +30,14 @@ POOL = {"units", "shareholders_approved_on", "returned_units_reusable"}
 PLAN = {"vesting_months", "cliff_months", "step_months", "life_years", "leaver_months", "serious_breach_ends_vested",
         "earliest_exercise_months"}
 GRANT = {"id", "person", "contract", "units", "strike", "granted_on", "board_approved_on", "accepted_on", "vesting_start",
-         "vesting_months", "cliff_months", "step_months", "paused_months", "left_on", "leave_reason", "exercised"}
+         "vesting_months", "cliff_months", "step_months", "paused_months", "left_on", "leave_reason", "exercised", "exercised_on"}
 EXIT = {"debts_and_costs", "preferences", "shares_without_preference", "accelerate"}
 NEEDED = ("id", "person", "units", "strike", "granted_on")
 NUMBERS = ("units", "strike", "vesting_months", "cliff_months", "step_months", "paused_months", "exercised")
 CONTRACTS = {"employee", "board", "mandate", "contractor"}
 
 
-class Bad(Exception):
+class Bad(ValueError):
     pass
 
 
@@ -64,11 +65,28 @@ def is_number(value):
 
 
 def number(text):
-    try:
-        value = float(text)
-    except ValueError:
-        return text
+    """1.5, 1,5, 1 500,50 and 1.500,50 are clear. 1,500 and 1.500 are not, so they are refused."""
+    clean = re.sub(r"[\s\u00a0\u202f_']", "", str(text))
+    if not isinstance(text, (int, float)) and re.fullmatch(r"[-+]?[1-9]\d{0,2}[.,]\d{3}", clean):
+        raise Bad(f"'{text}' can mean two numbers. Write 1500 or 1500.50, without a thousands separator.")
+    if re.fullmatch(r"[-+]?\d*\.?\d+", clean):
+        value = float(clean)
+    elif re.fullmatch(r"[-+]?\d+,(\d{1,2}|\d{4,})", clean) or re.fullmatch(r"[-+]?0,\d+", clean):
+        value = float(clean.replace(",", "."))
+    elif re.fullmatch(r"[-+]?\d{1,3}(\.\d{3})+,\d+", clean):
+        value = float(clean.replace(".", "").replace(",", "."))
+    elif re.fullmatch(r"[-+]?\d{1,3}(,\d{3})+\.\d+", clean):
+        value = float(clean.replace(",", ""))
+    else:
+        raise Bad(f"'{text}' is not a clear number. Write 1500 or 1500.50, without a thousands separator")
     return int(value) if value == int(value) else value
+
+
+def price(text):
+    try:
+        return number(text)
+    except Bad as error:
+        raise argparse.ArgumentTypeError(str(error))
 
 
 def load(path, grants_csv=None):
@@ -91,6 +109,10 @@ def load(path, grants_csv=None):
             raise Bad(f"'{key}' must be an object")
     if not isinstance(book.setdefault("grants", []), list) or not all(isinstance(g, dict) for g in book["grants"]):
         raise Bad("'grants' must be a list of objects")
+    for grant in book["grants"]:
+        for key in NUMBERS:
+            if isinstance(grant.get(key), str) and grant[key].strip():
+                grant[key] = number(grant[key])
     return book
 
 
@@ -133,6 +155,8 @@ def state(book, grant, on, accelerate=False):
     if accelerate and not gone:
         vested = total
     exercised = grant.get("exercised") or 0
+    if grant.get("exercised_on") and on < day(grant["exercised_on"], grant["id"]):
+        exercised = 0
     lapsed, unvested = (total - vested, 0) if gone else (0, total - vested)
     end = lapse_date(book, grant)
     life = book["plan"].get("life_years")
@@ -208,8 +232,11 @@ def check(book, today=None):
                 errors.append(f"{name}: the cliff ({cliff} months) is longer than the vesting ({months} months)")
             elif step > 0 and months % step:
                 warnings.append(f"{name}: vesting of {months} months does not divide into steps of {step}. The last step is shorter")
+            if step > 0 and cliff % step:
+                warnings.append(f"{name}: the cliff of {cliff} months is not a multiple of the step of {step}. At the end of the cliff only "
+                                f"{cliff // step * step} months count; compare it with the plan")
         dates = {}
-        for key in ("granted_on", "board_approved_on", "accepted_on", "vesting_start", "left_on"):
+        for key in ("granted_on", "board_approved_on", "accepted_on", "vesting_start", "left_on", "exercised_on"):
             if grant.get(key):
                 try:
                     dates[key] = day(grant[key], f"{name}: {key}")
@@ -247,9 +274,17 @@ def check(book, today=None):
         if len(errors) == before:
             good.append(grant)
             exercised = grant.get("exercised") or 0
+            if exercised and not grant.get("exercised_on"):
+                warnings.append(f"{name}: {exercised:,} exercised but no 'exercised_on'. For a day before the exercise the figures are wrong")
+            if grant.get("exercised_on") and not exercised:
+                warnings.append(f"{name}: 'exercised_on' without 'exercised'")
+            if dates.get("exercised_on") and granted and dates["exercised_on"] < granted:
+                errors.append(f"{name}: exercised on {dates['exercised_on']}, before the grant")
             most = state(book, grant, today or dt.date.today())
+            if dates.get("exercised_on"):
+                most = state(book, grant, max(dates["exercised_on"], granted))
             if exercised > most["vested"]:
-                errors.append(f"{name}: {exercised:,} exercised, but only {most['vested']:,} have vested")
+                errors.append(f"{name}: {exercised:,} exercised, but only {most['vested']:,} had vested")
             if exercised and book.get("instrument") == "virtual":
                 warnings.append(f"{name}: virtual units are paid out, not exercised. Check 'exercised'")
 
@@ -272,7 +307,7 @@ def check(book, today=None):
     vesting = max([term(book, g, "vesting_months", 0) for g in good] + [plan.get("vesting_months") or 0], default=0)
     if country == "de" and is_number(after) and after < vesting:
         warnings.append(f"plan: vested units lapse {after} months after leaving, faster than they were earned ({vesting} months). The German Federal "
-                        "Labour Court held such a clause in standard terms void: 19 March 2025, 10 AZR 67/24. Ask the lawyer")
+                        "Labour Court held such a clause in standard terms void: 10 AZR 67/24. Ask the lawyer")
     elif after == 0 and country != "de":
         warnings.append("plan: vested units end on the day of leaving. German law forbids it in standard terms, other courts may follow. Ask the lawyer")
     if country == "ee" and book.get("instrument") == "options" and (plan.get("earliest_exercise_months") or 0) < 36:
@@ -370,10 +405,11 @@ def per_unit(book, price, on, accelerate):
         if not is_number(p.get("amount")) or not is_number(p.get("shares")) or p["amount"] < 0 or p["shares"] <= 0:
             raise Bad("exit: every preference needs 'amount' (what comes back first) and 'shares'")
 
-    virtual = book.get("instrument") == "virtual"  # the plan counts virtual units as shares, without giving back the base price
+    # The plan counts a virtual unit as a share once a share is worth more than its base price; below that it takes nothing.
+    virtual = book.get("instrument") == "virtual"
 
     def claims(value):
-        total = common * value + sum(n * (value if virtual else max(0.0, value - strike)) for n, strike in open_units)
+        total = common * value + sum(n * (value if virtual else value - strike) for n, strike in open_units if value > strike)
         for p in prefs:
             total += p["amount"] + p["shares"] * value if p.get("participating") else max(p["amount"], p["shares"] * value)
         return total
@@ -468,7 +504,7 @@ def main():
             one.add_argument("--person"); one.add_argument("--grant"); one.add_argument("--csv")
         if name in ("exit", "explain"):
             one.add_argument("--grant", required=True)
-            one.add_argument("--price", type=float, action="append", required=True)
+            one.add_argument("--price", type=price, action="append", required=True)
             one.add_argument("--accelerate", action="store_true", help="everything vests at the sale")
         if name == "explain":
             one.add_argument("--into", required=True)

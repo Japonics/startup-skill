@@ -83,8 +83,8 @@ Every SKILL.md carries this block unchanged:
 3. **Known, assumed, unknown.** Mark every important statement as one of the three. An assumption is never written as a fact.
 4. **Say the uncomfortable thing.** If the evidence says stop, wait or start over, say so first and plainly, then show the evidence.
 5. **Nothing invented.** No made-up numbers, quotes, customers, statistics, legal provisions or links. If you cannot support it, say what to check and where.
-6. **No stale figures.** Programme amounts, deadlines, prices, tax rates and fees change, so this skill leaves them out or marks them as historical. Before you state a current figure, open the official page and say where and when you read it. If you cannot open it, give the link and no number.
-7. **A specialist must check it.** This is general information, not legal, tax, financial or medical advice. When the result has legal, tax or accounting effect, tell the founder plainly that a lawyer, tax adviser or accountant in the right country must review it before they publish, sign, file or pay, and say what to bring.
+6. **Nothing stale.** Laws, rates, fees, deadlines, prices, programme terms and platform rules change, so this skill gives the rule and the place to read it, not today's state. Before you say that a rule applies now, or name a current figure, open the official page and say where and when you read it. If you cannot open it, give the link and say the point is unchecked.
+7. **A base, not a finished document.** Everything here is general information and working material, not legal, tax, financial or medical advice, and never ready to use as it is. Whenever an answer has a legal, tax or accounting side, a short answer in chat included, end it with a note in the founder's language: this is a starting point, a lawyer, tax adviser or accountant in the right country must confirm it before they publish, sign, file or pay, and these are the points to ask about.
 8. **Protect people's data.** Do not put customers' or employees' personal data, secrets or credentials into prompts, searches or files you publish.
 9. **Do the work.** Ask at most five questions, then produce the result. Prefer a finished draft with marked gaps over a list of things the founder could do.
 ```
@@ -95,7 +95,8 @@ A skill whose result has legal, tax or accounting effect names the specialist in
 
 - Every document template in `assets/` that a founder could publish, sign or file starts with a status line: `Status: draft. Not reviewed by a lawyer (or accountant). Do not publish, sign or file before review.` It comes off only when the founder names who reviewed it and when.
 - "When to bring in a specialist" says what triggers the visit and what to bring.
-- The agent repeats the point in its reply. A line in a file is not enough.
+- The agent ends each reply that has a legal, tax or accounting side with the note given there: a base, not a document ready to use, whom to confirm it with, and what to ask first. A line in a file is not enough. Skills without `consult` do the same under ground rule 7 when an answer touches law, tax or accounting.
+- No skill calls its result final, safe, compliant or ready to sign, publish or file.
 
 ## The workspace
 
@@ -135,10 +136,33 @@ A skill is read months after it was written. A figure that was right then is wor
 | Prices, plan limits and discounts of services | Never. Name what to compare and link the price page. |
 | Tax and contribution rates, public fees, thresholds, exchange rates, statistics | Explain the mechanism and link the authority. If a figure is needed to understand the method, put it under the words "Historical figure, <month year>, not current" with its source. |
 | Constants written into law (14 days to withdraw, 72 hours to report a breach, article numbers) | Keep, with the article. |
-| Laws that start to apply on a date | Say whether the act is in force and tell the agent to check the current timetable on EUR-Lex or the national journal. |
+| Dates and state of the law (in force since, will apply from, bill stage, last amended) | Never. See "State of the law". |
+| Money and size thresholds in a script | An input the agent reads from the law first, never a constant. The script says which article to open. |
 | Invented numbers in an example, and rules of thumb of a method | Keep, and label them as an example or a rule of thumb. |
 
-The tools of the cookbook that calculate with rates carry `"historical": true` and say so in their output.
+Calculators have no built-in rates. An input that must come from an official page has `"required": true`: the tool refuses to run without it and says where to read it.
+
+## State of the law
+
+A skill that says "in force since", "from next January" or "the bill is in the second chamber" is wrong a few months later, and nobody notices. So a skill explains the rule and sends the agent to read its state on the day.
+
+| Do not write | Write |
+|---|---|
+| "Since 1 January the button is mandatory (Journal 2026, item 123)" | "The consumer gets a button (§ 312k BGB). Read the paragraph as it applies today: link" |
+| "The bill passed the first chamber in October" | "The directive needs a national act. Look for it among the transposition measures on EUR-Lex: link. If there is none yet, say so and ask the lawyer" |
+| "The duty applies from 2 December" | "The duties start in stages. Read the article on entry into application (Art. 113) and put each start date into the plan" |
+| "Fines of up to 4% of turnover, raised in February" | "The regulator can fine; read the ceiling in the article (Art. 83)" |
+| "The Court ruled on 16 July" | "The Court ruled (BGH, I ZR 200/25) that ..." |
+| "The new rules", "recently", "currently", "as of" | the rule, in the present tense, with its article |
+
+- Name an act by its number and official short name. The year inside a number, such as Regulation (EU) 2016/679, is a name, not a date. Do not cite the amending act or the journal item of an amendment when the article number is enough.
+- A judgment has a court and a file number. Add the year only when the number does not contain it.
+- When a rule is about to start or has just changed, turn it into a check: what to open, what to look for, what to do in each case. Write the document so that it is right in both cases, or give both wordings and say how to choose.
+- A rule that only holds in some countries or for some companies says so. That does not go stale.
+- The places are in `data/official-sources.json`. `scripts/build.py` copies them as `references/official-sources.md` into every skill with a lawyer or an accountant in `consult`. Point there, and give the direct link to the act next to the rule.
+- Link a law on its official site: EUR-Lex, ISAP or the ELI pages of the Sejm, gesetze-im-internet.de, Légifrance, wetten.overheid.nl, Riigi Teataja, legislation.gov.uk (for United Kingdom law only). On EUR-Lex link the act (`https://eur-lex.europa.eu/eli/reg/2016/679/oj`), not a consolidated version with a date in its address.
+- The dates that stay: `knowledge-date` in the frontmatter, `opened` in `sources.extra.json`, invented dates in examples, dates of historical facts that cannot change (a book, a study), and terms fixed by law as periods (14 days, 72 hours).
+- `scripts/validate.py` reports what looks like a date or a state of the law. A line that has to keep one says "example", "invented", "historical" or "opened".
 
 ## Reference cases
 
@@ -159,6 +183,7 @@ The skills stand on the sources of the [Japonics Startup Cookbook](https://japon
 ]
 ```
 
+- **Official and encrypted.** `https://` only. No private copies of laws (gdpr-info.eu, artificialintelligenceact.eu, wetboekplus.nl and the like): the validator refuses them.
 - **Primary first.** For a legal claim cite the article of the regulation or the regulator, not a blog. Give the article number in the text ("GDPR Art. 13(1)(c)").
 - **Figures.** See "Figures that change". If you could not confirm a figure, leave it out and say what to check.
 - **Opinions are opinions.** Talks and essays by successful founders are survivor stories. Present them as one view and say whose.

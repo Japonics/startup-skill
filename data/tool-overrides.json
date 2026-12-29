@@ -2125,71 +2125,1288 @@
     }
   },
   "company-taxes": {
-    "historical": true,
-    "set": {
-      "/note": {
-        "en": "Historical rates, December 2026, not current. Poland, Germany, the Netherlands and Estonia as published for 2027, France for 2026, the United Kingdom for the 2026/27 tax year. Germany: corporate tax with surcharge plus trade tax at a 400% municipal multiplier, without church tax. United Kingdom: thresholds converted at €1.196 to the pound and the basic dividend rate; higher earners paid 35.75% or 39.35%. Reliefs, allowances and social contributions are left out. Check every rate with the tax authority or an accountant.",
-        "pl": "Stawki historyczne z grudnia 2026, nieaktualne. Polska, Niemcy, Holandia i Estonia według stawek ogłoszonych na 2027 rok, Francja na 2026, Wielka Brytania na rok podatkowy 2026/27. Niemcy: podatek dochodowy z dodatkiem i podatek gminny przy mnożniku 400%, bez podatku kościelnego. Wielka Brytania: progi przeliczone po 1,196 € za funta i podstawowa stawka od dywidendy, a przy wyższych dochodach było to 35,75% lub 39,35%. Pominięto ulgi, kwoty wolne i składki. Każdą stawkę sprawdź w urzędzie skarbowym lub z księgowością."
+    "replace": {
+      "type": "calculator",
+      "title": {
+        "en": "Company tax and dividend tax",
+        "pl": "Podatek spółki i podatek od dywidendy"
+      },
+      "intro": {
+        "en": "See how much of a year's profit both taxes take. The tool does not know any rate: take each one from the tax authority of the country and write down the page and the day.",
+        "pl": "Zobacz, ile rocznego zysku zabierają oba podatki. Narzędzie nie zna żadnej stawki: weź każdą ze strony administracji skarbowej danego kraju i zapisz stronę oraz dzień."
+      },
+      "inputs": [
+        {
+          "id": "profit",
+          "label": {
+            "en": "Company profit before tax",
+            "pl": "Zysk spółki przed podatkiem"
+          },
+          "unit": {
+            "en": "€",
+            "pl": "€"
+          },
+          "value": 100000,
+          "min": 0,
+          "max": 100000000.0,
+          "step": 1
+        },
+        {
+          "id": "share",
+          "label": {
+            "en": "Share of profit paid to shareholders",
+            "pl": "Część zysku wypłacana wspólnikom"
+          },
+          "unit": {
+            "en": "%",
+            "pl": "%"
+          },
+          "value": 50,
+          "min": 0,
+          "max": 100,
+          "step": 1
+        },
+        {
+          "id": "citrate",
+          "label": {
+            "en": "Company tax: main rate",
+            "pl": "Podatek spółki: stawka podstawowa"
+          },
+          "hint": {
+            "en": "Read it on the tax authority's page today. There is no default.",
+            "pl": "Odczytaj dziś na stronie administracji skarbowej. Nie ma wartości domyślnej."
+          },
+          "unit": {
+            "en": "%",
+            "pl": "%"
+          },
+          "required": true,
+          "value": 20,
+          "min": 0,
+          "max": 100,
+          "step": 0.001
+        },
+        {
+          "id": "citlow",
+          "label": {
+            "en": "Company tax: lower rate",
+            "pl": "Podatek spółki: stawka niższa"
+          },
+          "hint": {
+            "en": "Only if the company meets the conditions. Used up to the amount below.",
+            "pl": "Tylko gdy spółka spełnia warunki. Działa do kwoty podanej niżej."
+          },
+          "unit": {
+            "en": "%",
+            "pl": "%"
+          },
+          "value": 0,
+          "min": 0,
+          "max": 100,
+          "step": 0.001
+        },
+        {
+          "id": "citband",
+          "label": {
+            "en": "The lower rate applies up to this profit",
+            "pl": "Stawka niższa działa do tego zysku"
+          },
+          "hint": {
+            "en": "0 when there is no lower rate. When it covers the whole profit, enter the profit.",
+            "pl": "0, gdy nie ma niższej stawki. Gdy obejmuje cały zysk, wpisz kwotę zysku."
+          },
+          "unit": {
+            "en": "€",
+            "pl": "€"
+          },
+          "value": 0,
+          "min": 0,
+          "max": 100000000.0,
+          "step": 1
+        },
+        {
+          "id": "onpayout",
+          "label": {
+            "en": "Is profit taxed only when it is paid out?",
+            "pl": "Czy zysk jest opodatkowany dopiero przy wypłacie?"
+          },
+          "hint": {
+            "en": "Estonia works this way.",
+            "pl": "Tak działa Estonia."
+          },
+          "value": 0,
+          "options": [
+            {
+              "value": 0,
+              "label": {
+                "en": "No, every year",
+                "pl": "Nie, co roku"
+              }
+            },
+            {
+              "value": 1,
+              "label": {
+                "en": "Yes",
+                "pl": "Tak"
+              }
+            }
+          ]
+        },
+        {
+          "id": "divrate",
+          "label": {
+            "en": "Shareholder's tax on the dividend: first rate",
+            "pl": "Podatek wspólnika od dywidendy: pierwsza stawka"
+          },
+          "hint": {
+            "en": "Read it on the tax authority's page today. There is no default.",
+            "pl": "Odczytaj dziś na stronie administracji skarbowej. Nie ma wartości domyślnej."
+          },
+          "unit": {
+            "en": "%",
+            "pl": "%"
+          },
+          "required": true,
+          "value": 20,
+          "min": 0,
+          "max": 100,
+          "step": 0.001
+        },
+        {
+          "id": "divband",
+          "label": {
+            "en": "The first rate applies up to this dividend per person",
+            "pl": "Pierwsza stawka działa do tej dywidendy na osobę"
+          },
+          "hint": {
+            "en": "0 when there is one rate only.",
+            "pl": "0, gdy jest tylko jedna stawka."
+          },
+          "unit": {
+            "en": "€",
+            "pl": "€"
+          },
+          "value": 0,
+          "min": 0,
+          "max": 100000000.0,
+          "step": 1
+        },
+        {
+          "id": "divhigh",
+          "label": {
+            "en": "Rate on the dividend above that",
+            "pl": "Stawka od dywidendy powyżej tej kwoty"
+          },
+          "unit": {
+            "en": "%",
+            "pl": "%"
+          },
+          "value": 0,
+          "min": 0,
+          "max": 100,
+          "step": 0.001
+        },
+        {
+          "id": "owners",
+          "label": {
+            "en": "Number of shareholders with equal shares",
+            "pl": "Liczba wspólników z równymi udziałami"
+          },
+          "value": 2,
+          "min": 1,
+          "max": 100,
+          "step": 1
+        }
+      ],
+      "outputs": [
+        {
+          "id": "cit",
+          "label": {
+            "en": "Company tax",
+            "pl": "Podatek spółki"
+          },
+          "formula": "(onpayout == 1 ? profit * share / 100 : profit) * citrate / 100 - min(onpayout == 1 ? profit * share / 100 : profit, citband) * (citband > 0 ? citrate - citlow : 0) / 100",
+          "format": "money",
+          "digits": 0
+        },
+        {
+          "id": "paid",
+          "label": {
+            "en": "Dividend before the shareholders' tax",
+            "pl": "Dywidenda przed podatkiem wspólników"
+          },
+          "formula": "onpayout == 1 ? profit * share / 100 - cit : (profit - cit) * share / 100",
+          "format": "money",
+          "digits": 0
+        },
+        {
+          "id": "divtax",
+          "label": {
+            "en": "Shareholders' tax on the dividend",
+            "pl": "Podatek wspólników od dywidendy"
+          },
+          "formula": "divband > 0 ? min(paid, divband * owners) * divrate / 100 + max(paid - divband * owners, 0) * divhigh / 100 : paid * divrate / 100",
+          "format": "money",
+          "digits": 0
+        },
+        {
+          "id": "total",
+          "label": {
+            "en": "Both taxes together",
+            "pl": "Oba podatki razem"
+          },
+          "formula": "cit + divtax",
+          "format": "money",
+          "digits": 0,
+          "primary": true
+        },
+        {
+          "id": "rate",
+          "label": {
+            "en": "Share of profit taken by tax",
+            "pl": "Część zysku zabrana przez podatki"
+          },
+          "formula": "profit > 0 ? total / profit * 100 : 0",
+          "format": "percent",
+          "digits": 1
+        },
+        {
+          "id": "hand",
+          "label": {
+            "en": "Shareholders keep",
+            "pl": "Zostaje wspólnikom"
+          },
+          "formula": "paid - divtax",
+          "format": "money",
+          "digits": 0
+        }
+      ],
+      "bars": [
+        "cit",
+        "divtax"
+      ],
+      "verdicts": [
+        {
+          "when": "profit == 0",
+          "tone": "good",
+          "text": {
+            "en": "No profit means no tax on profit. Still, check whether the country charges a minimum tax or fee, and file on time.",
+            "pl": "Brak zysku oznacza brak podatku od zysku. Sprawdź jednak, czy kraj nie pobiera podatku minimalnego lub opłaty, i złóż zeznanie w terminie."
+          }
+        },
+        {
+          "when": "divband > 0 && divhigh == 0",
+          "tone": "bad",
+          "text": {
+            "en": "You gave a limit for the first dividend rate but no rate above it. Enter the higher rate.",
+            "pl": "Podany jest limit pierwszej stawki od dywidendy, ale brakuje stawki powyżej. Wpisz wyższą stawkę."
+          }
+        },
+        {
+          "when": "onpayout == 1 && share < 100",
+          "tone": "good",
+          "text": {
+            "en": "There is no tax yet on the profit that stays in the company. It arises when you pay it out.",
+            "pl": "Zysk, który zostaje w spółce, nie jest jeszcze opodatkowany. Podatek powstaje przy wypłacie."
+          }
+        },
+        {
+          "when": "share == 0",
+          "tone": "good",
+          "text": {
+            "en": "Only the company pays. The second tax waits until the day you pay the profit out.",
+            "pl": "Płaci tylko spółka. Drugi podatek czeka do dnia wypłaty zysku."
+          }
+        },
+        {
+          "when": "true",
+          "tone": "good",
+          "text": {
+            "en": "Put both amounts in a separate account. Then compare the result with paying yourself a salary, because its cost lowers the company's profit.",
+            "pl": "Odłóż obie kwoty na osobne konto. Potem porównaj wynik z wypłatą wynagrodzenia, bo jego koszt obniża zysk spółki."
+          }
+        }
+      ],
+      "note": {
+        "en": "A model with two steps for each tax. Some countries have more steps, a surcharge, a local trade tax, a relief that tapers off, a minimum tax for high incomes or contributions on dividends: work out the average rate for your amounts first and enter that. Write the source and the day next to each rate. An accountant or tax adviser must check the result.",
+        "pl": "Model z dwoma progami dla każdego podatku. Niektóre kraje mają więcej progów, dopłatę, lokalny podatek od działalności, ulgę malejącą z zyskiem, podatek minimalny od wysokich dochodów albo składki od dywidend: najpierw policz średnią stawkę dla swoich kwot i wpisz ją. Obok każdej stawki zapisz źródło i dzień. Wynik musi sprawdzić księgowy lub doradca podatkowy."
       }
     }
   },
   "founder-social-insurance": {
-    "historical": true,
-    "set": {
-      "/note": {
-        "en": "Historical rates, December 2026, not current. Poland: bases published for 2027 with sickness insurance, the 2026 health contribution for a sole shareholder, PLN 4.43 to the euro. Germany: voluntary public health and care insurance 2027 at one public insurer for a person without children and without sick pay, pension not included. For directors it assumes at least 50% of the shares. France: a services micro-enterprise and the president of an SAS, 2026 rates. Netherlands: 5.02% plus about €169 for the insurer; other contributions sit inside income tax. Estonia: rates for 2027. United Kingdom: 2026/27, €1.196 to the pound. Ask an accountant for the current contributions.",
-        "pl": "Stawki historyczne z grudnia 2026, nieaktualne. Polska: podstawy ogłoszone na 2027 rok ze składką chorobową, dla jedynego wspólnika składka zdrowotna z 2026, kurs 4,43 zł. Niemcy: dobrowolne ubezpieczenie zdrowotne i pielęgnacyjne 2027 w jednej z kas publicznych dla osoby bezdzietnej bez zasiłku chorobowego, bez emerytury. W zarządzie przyjęto co najmniej 50% udziałów. Francja: mikrofirma usługowa i prezes SAS, stawki z 2026 roku. Holandia: 5,02% i ok. 169 € składki do ubezpieczyciela, a reszta składek jest w podatku dochodowym. Estonia: stawki na 2027. Wielka Brytania: rok 2026/27, funt po 1,196 €. O aktualne składki zapytaj księgowość."
+    "replace": {
+      "type": "calculator",
+      "title": {
+        "en": "What your contributions cost",
+        "pl": "Ile kosztują Twoje składki"
       },
-      "/verdicts/1/text": {
-        "en": "In the Netherlands a shareholder who works in the company is usually expected to take a minimum salary set by the tax authority for each year (gebruikelijk loon). You need good grounds for a lower amount.",
-        "pl": "W Holandii wspólnik pracujący w spółce ma zwykle brać co najmniej wynagrodzenie, które urząd skarbowy ustala na dany rok (gebruikelijk loon). Niższą kwotę trzeba umieć uzasadnić."
+      "intro": {
+        "en": "An estimate in euro per month: what you pay and what your company pays for you. The tool does not know any rate. First establish which rules cover you (self-employed, paid director, sole shareholder), then copy the rates and bases of that group.",
+        "pl": "Szacunek w euro na miesiąc: ile płacisz Ty i ile płaci za Ciebie Twoja spółka. Narzędzie nie zna żadnej stawki. Najpierw ustal, które zasady Cię obejmują (samozatrudnienie, płatny zarząd, jedyny wspólnik), a potem przepisz stawki i podstawy tej grupy."
+      },
+      "inputs": [
+        {
+          "id": "income",
+          "label": {
+            "en": "Income or gross pay a month",
+            "pl": "Dochód lub płaca brutto na miesiąc"
+          },
+          "unit": {
+            "en": "€",
+            "pl": "€"
+          },
+          "value": 2500,
+          "min": 0,
+          "max": 1000000.0,
+          "step": 1
+        },
+        {
+          "id": "rate",
+          "label": {
+            "en": "Your contributions: total rate",
+            "pl": "Twoje składki: łączna stawka"
+          },
+          "hint": {
+            "en": "Read it at the social insurance institution today. There is no default; enter 0 if it does not exist in your case.",
+            "pl": "Odczytaj dziś na stronie instytucji ubezpieczeń społecznych. Nie ma wartości domyślnej; wpisz 0, jeśli w Twoim przypadku nie istnieje."
+          },
+          "unit": {
+            "en": "%",
+            "pl": "%"
+          },
+          "required": true,
+          "value": 0,
+          "min": 0,
+          "max": 100,
+          "step": 0.001
+        },
+        {
+          "id": "free",
+          "label": {
+            "en": "Income free of your contributions",
+            "pl": "Dochód wolny od Twoich składek"
+          },
+          "unit": {
+            "en": "€",
+            "pl": "€"
+          },
+          "value": 0,
+          "min": 0,
+          "max": 1000000.0,
+          "step": 1
+        },
+        {
+          "id": "floor",
+          "label": {
+            "en": "Lowest base your contributions are counted from",
+            "pl": "Najniższa podstawa Twoich składek"
+          },
+          "hint": {
+            "en": "0 when there is none.",
+            "pl": "0, gdy nie istnieje."
+          },
+          "unit": {
+            "en": "€",
+            "pl": "€"
+          },
+          "value": 0,
+          "min": 0,
+          "max": 1000000.0,
+          "step": 1
+        },
+        {
+          "id": "ceiling",
+          "label": {
+            "en": "Highest base",
+            "pl": "Najwyższa podstawa"
+          },
+          "hint": {
+            "en": "0 when there is no ceiling.",
+            "pl": "0, gdy nie ma limitu."
+          },
+          "unit": {
+            "en": "€",
+            "pl": "€"
+          },
+          "value": 0,
+          "min": 0,
+          "max": 1000000.0,
+          "step": 1
+        },
+        {
+          "id": "flat",
+          "label": {
+            "en": "Fixed contributions a month",
+            "pl": "Stałe składki na miesiąc"
+          },
+          "hint": {
+            "en": "Amounts owed whatever you earn. One person can owe a fixed and a percentage contribution at the same time, for example a sole shareholder who is also paid as a director.",
+            "pl": "Kwoty należne niezależnie od dochodu. Jedna osoba może płacić składkę stałą i procentową naraz, na przykład jedyny wspólnik, który pobiera też wynagrodzenie z powołania."
+          },
+          "unit": {
+            "en": "€",
+            "pl": "€"
+          },
+          "value": 0,
+          "min": 0,
+          "max": 100000.0,
+          "step": 1
+        },
+        {
+          "id": "crate",
+          "label": {
+            "en": "Your company's contributions on your pay: rate",
+            "pl": "Składki spółki od Twojej płacy: stawka"
+          },
+          "hint": {
+            "en": "Read it at the social insurance institution today. There is no default; enter 0 if it does not exist in your case.",
+            "pl": "Odczytaj dziś na stronie instytucji ubezpieczeń społecznych. Nie ma wartości domyślnej; wpisz 0, jeśli w Twoim przypadku nie istnieje."
+          },
+          "unit": {
+            "en": "%",
+            "pl": "%"
+          },
+          "required": true,
+          "value": 0,
+          "min": 0,
+          "max": 100,
+          "step": 0.001
+        },
+        {
+          "id": "cfree",
+          "label": {
+            "en": "Pay free of the company's contributions",
+            "pl": "Płaca wolna od składek spółki"
+          },
+          "unit": {
+            "en": "€",
+            "pl": "€"
+          },
+          "value": 0,
+          "min": 0,
+          "max": 1000000.0,
+          "step": 1
+        }
+      ],
+      "outputs": [
+        {
+          "id": "base",
+          "label": {
+            "en": "Base of your contributions",
+            "pl": "Podstawa Twoich składek"
+          },
+          "formula": "max(max(ceiling > 0 ? min(income, ceiling) : income, floor) - free, 0)",
+          "format": "money",
+          "digits": 0
+        },
+        {
+          "id": "own",
+          "label": {
+            "en": "You pay a month",
+            "pl": "Płacisz miesięcznie"
+          },
+          "formula": "flat + base * rate / 100",
+          "format": "money",
+          "digits": 0
+        },
+        {
+          "id": "company",
+          "label": {
+            "en": "Your company pays a month",
+            "pl": "Spółka płaci miesięcznie"
+          },
+          "formula": "max(income - cfree, 0) * crate / 100",
+          "format": "money",
+          "digits": 0
+        },
+        {
+          "id": "total",
+          "label": {
+            "en": "Contributions a month",
+            "pl": "Składki na miesiąc"
+          },
+          "formula": "own + company",
+          "format": "money",
+          "digits": 0,
+          "primary": true
+        },
+        {
+          "id": "year",
+          "label": {
+            "en": "Contributions over 12 months",
+            "pl": "Składki przez 12 miesięcy"
+          },
+          "formula": "total * 12",
+          "format": "money",
+          "digits": 0
+        },
+        {
+          "id": "ratio",
+          "label": {
+            "en": "Compared with your income or pay",
+            "pl": "W stosunku do dochodu lub płacy"
+          },
+          "formula": "income > 0 ? total / income * 100 : 0",
+          "format": "percent",
+          "digits": 1
+        }
+      ],
+      "verdicts": [
+        {
+          "when": "total == 0",
+          "tone": "bad",
+          "text": {
+            "en": "You pay no contributions, so nothing here insures you. Check what will cover illness and a pension: a job, voluntary insurance, family cover or residence. In some countries a small contribution also gives no health cover.",
+            "pl": "Nie płacisz składek, więc nic Cię tu nie ubezpiecza. Sprawdź, co pokryje chorobę i emeryturę: etat, ubezpieczenie dobrowolne, ubezpieczenie rodzinne czy miejsce zamieszkania. W niektórych krajach mała składka też nie daje ubezpieczenia zdrowotnego."
+          }
+        },
+        {
+          "when": "total > income",
+          "tone": "bad",
+          "text": {
+            "en": "Contributions exceed your income. Ask about start-up relief, suspending the business or another way to be insured.",
+            "pl": "Składki są wyższe niż dochód. Zapytaj o ulgę na start, zawieszenie działalności lub inny sposób ubezpieczenia."
+          }
+        },
+        {
+          "when": "flat > 0",
+          "tone": "warn",
+          "text": {
+            "en": "The fixed part is owed even when the company earns nothing. Put it in your household budget.",
+            "pl": "Część stała należy się nawet wtedy, gdy firma nic nie zarabia. Wpisz ją do budżetu domowego."
+          }
+        },
+        {
+          "when": "true",
+          "tone": "good",
+          "text": {
+            "en": "Set this amount aside as soon as money comes in. Work out income tax separately.",
+            "pl": "Odkładaj tę kwotę, gdy tylko wpłyną pieniądze. Podatek dochodowy policz osobno."
+          }
+        }
+      ],
+      "note": {
+        "en": "Ask the institution or an accountant three things: which group you are in, whether a second contribution applies at the same time, and from which amount you are really insured. Write the source and the day next to each rate.",
+        "pl": "Zapytaj instytucję lub księgowego o trzy rzeczy: do której grupy należysz, czy równolegle należy się druga składka i od jakiej kwoty naprawdę masz ubezpieczenie. Obok każdej stawki zapisz źródło i dzień."
       }
     }
   },
   "uk-estonia-taxes": {
-    "historical": true,
-    "set": {
-      "/note": {
-        "en": "Historical rates, December 2026, not current. Rates of 2026 for a small company that meets the conditions; your personal dividend tax, reliefs and exchange rates are left out. Germany: about 30% including local trade tax. Estonia: 22/78 of the net payout equals 22% of pre-tax profit. Check the current rates in each country with an adviser.",
-        "pl": "Stawki historyczne z grudnia 2026, nieaktualne. Stawki z 2026 roku dla małej spółki, która spełnia warunki; bez Twojego podatku od dywidendy, ulg i kursów walut. Niemcy: około 30% razem z podatkiem lokalnym. Estonia: 22/78 od wypłaty netto to 22% zysku przed podatkiem. Aktualne stawki w każdym kraju sprawdź z doradcą."
+    "replace": {
+      "type": "calculator",
+      "title": {
+        "en": "Company at home, in the UK or in Estonia",
+        "pl": "Spółka w kraju, w Wielkiej Brytanii czy w Estonii"
       },
-      "/inputs/1/hint": {
-        "en": "Used only with \"Another country\". The default is an example, enter your own rate.",
-        "pl": "Liczy się tylko przy odpowiedzi „Inny kraj”. Wartość startowa to przykład, wpisz własną stawkę."
+      "intro": {
+        "en": "Compare the tax on paper with the extra cost of a foreign company. Take all three rates from the tax authorities today.",
+        "pl": "Porównaj podatek na papierze z dodatkowym kosztem zagranicznej spółki. Wszystkie trzy stawki weź dziś ze stron administracji skarbowych."
       },
-      "/inputs/2/hint": {
-        "en": "The tool covers small profits only, where the lower UK rate applied.",
-        "pl": "Narzędzie obejmuje tylko małe zyski, dla których działała niższa stawka brytyjska."
-      },
-      "/outputs/1/label": {
-        "en": "United Kingdom, historical rate plus costs",
-        "pl": "Wielka Brytania, stawka historyczna i koszty"
-      },
-      "/outputs/2/label": {
-        "en": "Estonia, historical rate on the payout plus costs",
-        "pl": "Estonia, stawka historyczna od wypłaty i koszty"
+      "inputs": [
+        {
+          "id": "profit",
+          "label": {
+            "en": "Annual profit before tax",
+            "pl": "Roczny zysk przed podatkiem"
+          },
+          "unit": {
+            "en": "€",
+            "pl": "€"
+          },
+          "value": 40000,
+          "min": 0,
+          "max": 100000000.0,
+          "step": 1
+        },
+        {
+          "id": "payout",
+          "label": {
+            "en": "Share of profit you pay out",
+            "pl": "Część zysku, którą wypłacasz"
+          },
+          "unit": {
+            "en": "%",
+            "pl": "%"
+          },
+          "value": 60,
+          "min": 0,
+          "max": 100,
+          "step": 1
+        },
+        {
+          "id": "home",
+          "label": {
+            "en": "Company tax rate at home, average for this profit",
+            "pl": "Stawka podatku spółki w kraju, średnia dla tego zysku"
+          },
+          "hint": {
+            "en": "Read it on the tax authority's page today. There is no default.",
+            "pl": "Odczytaj dziś na stronie administracji skarbowej. Nie ma wartości domyślnej."
+          },
+          "unit": {
+            "en": "%",
+            "pl": "%"
+          },
+          "required": true,
+          "value": 20,
+          "min": 0,
+          "max": 100,
+          "step": 0.001
+        },
+        {
+          "id": "ukrate",
+          "label": {
+            "en": "United Kingdom: corporation tax rate for this profit",
+            "pl": "Wielka Brytania: stawka corporation tax dla tego zysku"
+          },
+          "hint": {
+            "en": "Read it on the tax authority's page today. There is no default.",
+            "pl": "Odczytaj dziś na stronie administracji skarbowej. Nie ma wartości domyślnej."
+          },
+          "unit": {
+            "en": "%",
+            "pl": "%"
+          },
+          "required": true,
+          "value": 20,
+          "min": 0,
+          "max": 100,
+          "step": 0.001
+        },
+        {
+          "id": "eerate",
+          "label": {
+            "en": "Estonia: income tax rate on the gross payout",
+            "pl": "Estonia: stawka podatku od wypłaty brutto"
+          },
+          "hint": {
+            "en": "Read it on the tax authority's page today. There is no default.",
+            "pl": "Odczytaj dziś na stronie administracji skarbowej. Nie ma wartości domyślnej."
+          },
+          "unit": {
+            "en": "%",
+            "pl": "%"
+          },
+          "required": true,
+          "value": 20,
+          "min": 0,
+          "max": 100,
+          "step": 0.001
+        },
+        {
+          "id": "extra",
+          "label": {
+            "en": "Extra yearly cost of a foreign company",
+            "pl": "Dodatkowy roczny koszt zagranicznej spółki"
+          },
+          "hint": {
+            "en": "Invented example: accounting, address, contact person, advice in two countries.",
+            "pl": "Zmyślony przykład: księgowość, adres, osoba kontaktowa, doradztwo w dwóch krajach."
+          },
+          "unit": {
+            "en": "€",
+            "pl": "€"
+          },
+          "value": 2500,
+          "min": 0,
+          "max": 1000000.0,
+          "step": 1
+        }
+      ],
+      "outputs": [
+        {
+          "id": "athome",
+          "label": {
+            "en": "Company at home",
+            "pl": "Spółka w kraju"
+          },
+          "formula": "profit * home / 100",
+          "format": "money",
+          "digits": 0
+        },
+        {
+          "id": "uk",
+          "label": {
+            "en": "United Kingdom, tax plus costs",
+            "pl": "Wielka Brytania, podatek i koszty"
+          },
+          "formula": "profit * ukrate / 100 + extra",
+          "format": "money",
+          "digits": 0
+        },
+        {
+          "id": "ee",
+          "label": {
+            "en": "Estonia, tax on the payout plus costs",
+            "pl": "Estonia, podatek od wypłaty i koszty"
+          },
+          "formula": "profit * payout / 100 * eerate / 100 + extra",
+          "format": "money",
+          "digits": 0
+        },
+        {
+          "id": "gap",
+          "label": {
+            "en": "Difference on paper: cheaper foreign option minus home",
+            "pl": "Różnica na papierze: tańsza opcja zagraniczna minus kraj"
+          },
+          "formula": "min(uk, ee) - athome",
+          "format": "money",
+          "digits": 0,
+          "primary": true
+        }
+      ],
+      "bars": [
+        "athome",
+        "uk",
+        "ee"
+      ],
+      "verdicts": [
+        {
+          "when": "gap >= 0",
+          "tone": "bad",
+          "text": {
+            "en": "The foreign company is no cheaper even on paper. If you run it from home, tax in your country comes on top.",
+            "pl": "Zagraniczna spółka nie jest tańsza nawet na papierze. Jeśli prowadzisz ją z domu, dochodzi podatek w Twoim kraju."
+          }
+        },
+        {
+          "when": "true",
+          "tone": "warn",
+          "text": {
+            "en": "The saving exists only on paper while you run the company from home. You get it only if the company is really run abroad.",
+            "pl": "Oszczędność istnieje tylko na papierze, dopóki prowadzisz spółkę z domu. Dostaniesz ją tylko wtedy, gdy firma jest naprawdę zarządzana za granicą."
+          }
+        }
+      ],
+      "note": {
+        "en": "Your personal tax on dividends, reliefs and exchange rates are left out. Check the result with an adviser in each country.",
+        "pl": "Pominięte: Twój podatek od dywidendy, ulgi i kursy walut. Sprawdź wynik z doradcą w każdym z krajów."
       }
     }
   },
   "selling-a-company": {
-    "historical": true,
-    "set": {
-      "/note": {
-        "en": "Historical rates, December 2026, not current. A simplification for an individual who sells shares in one year, with no other income, holding company or investor preferences. Poland: 19% plus a 4% levy above PLN 1 million, here €225,000. Germany: the top rate on 60% of the gain, no church tax. France: the flat rate plus the high-income contribution for a single person. Netherlands: rates published for 2027. United Kingdom: 24%, without Business Asset Disposal Relief. Adviser costs do not reduce the tax here. Check the current rates and the result with a tax adviser.",
-        "pl": "Stawki historyczne z grudnia 2026, nieaktualne. Uproszczenie dla osoby fizycznej, która sprzedaje udziały w jednym roku, bez innych dochodów, holdingu i preferencji inwestorów. Polska: 19% i 4% daniny powyżej 1 mln zł, tu 225 tys. euro. Niemcy: najwyższa stawka od 60% zysku, bez podatku kościelnego. Francja: ryczałt i danina od wysokich dochodów dla jednej osoby. Holandia: stawki ogłoszone na 2027 rok. Wielka Brytania: 24%, bez ulgi BADR. Koszty doradców nie pomniejszają tu podatku. Aktualne stawki i wynik sprawdź z doradcą podatkowym."
+    "replace": {
+      "type": "calculator",
+      "title": {
+        "pl": "Ile zostanie Ci ze sprzedaży",
+        "en": "What you keep from the sale"
+      },
+      "intro": {
+        "en": "Take the tax rates for a sale of shares from the tax authority of the country where you pay tax. The tool does not know them.",
+        "pl": "Stawki podatku od sprzedaży udziałów weź ze strony administracji skarbowej kraju, w którym płacisz podatek. Narzędzie ich nie zna."
+      },
+      "inputs": [
+        {
+          "id": "rate",
+          "label": {
+            "en": "Tax rate on the gain",
+            "pl": "Stawka podatku od zysku"
+          },
+          "hint": {
+            "en": "Read it on the tax authority's page today. There is no default.",
+            "pl": "Odczytaj dziś na stronie administracji skarbowej. Nie ma wartości domyślnej."
+          },
+          "unit": {
+            "en": "%",
+            "pl": "%"
+          },
+          "required": true,
+          "value": 25,
+          "min": 0,
+          "max": 100,
+          "step": 0.001
+        },
+        {
+          "id": "band",
+          "label": {
+            "en": "That rate applies up to this gain",
+            "pl": "Ta stawka działa do tego zysku"
+          },
+          "hint": {
+            "en": "0 when there is one rate only.",
+            "pl": "0, gdy jest tylko jedna stawka."
+          },
+          "unit": {
+            "en": "€",
+            "pl": "€"
+          },
+          "value": 0,
+          "min": 0,
+          "max": 1000000000.0,
+          "step": 1
+        },
+        {
+          "id": "high",
+          "label": {
+            "en": "Rate on the gain above that",
+            "pl": "Stawka od zysku powyżej tej kwoty"
+          },
+          "hint": {
+            "en": "Include a surtax, a solidarity levy or a minimum tax on high incomes.",
+            "pl": "Uwzględnij podatek dodatkowy, daninę solidarnościową lub podatek minimalny od wysokich dochodów."
+          },
+          "unit": {
+            "en": "%",
+            "pl": "%"
+          },
+          "value": 0,
+          "min": 0,
+          "max": 100,
+          "step": 0.001
+        },
+        {
+          "id": "price",
+          "label": {
+            "pl": "Cena za całą firmę",
+            "en": "Price for the whole company"
+          },
+          "unit": {
+            "pl": "€",
+            "en": "€"
+          },
+          "value": 2000000,
+          "min": 50000,
+          "max": 100000000,
+          "step": 100000
+        },
+        {
+          "id": "share",
+          "label": {
+            "pl": "Twój udział",
+            "en": "Your share"
+          },
+          "unit": {
+            "pl": "%",
+            "en": "%"
+          },
+          "value": 60,
+          "min": 1,
+          "max": 100,
+          "step": 1
+        },
+        {
+          "id": "later",
+          "label": {
+            "pl": "Część ceny w earn-oucie",
+            "en": "Part of the price in the earn-out"
+          },
+          "hint": {
+            "pl": "Płatna po spełnieniu warunków",
+            "en": "Paid once conditions are met"
+          },
+          "unit": {
+            "pl": "%",
+            "en": "%"
+          },
+          "value": 25,
+          "min": 0,
+          "max": 80,
+          "step": 5
+        },
+        {
+          "id": "hit",
+          "label": {
+            "pl": "Ile z earn-outu realnie dostaniesz",
+            "en": "How much of the earn-out you will really get"
+          },
+          "unit": {
+            "pl": "%",
+            "en": "%"
+          },
+          "value": 50,
+          "min": 0,
+          "max": 100,
+          "step": 10
+        },
+        {
+          "id": "basis",
+          "label": {
+            "pl": "Koszt nabycia Twoich udziałów",
+            "en": "What your shares cost you"
+          },
+          "unit": {
+            "pl": "€",
+            "en": "€"
+          },
+          "value": 10000,
+          "min": 0,
+          "max": 5000000,
+          "step": 1000
+        },
+        {
+          "id": "fees",
+          "label": {
+            "pl": "Prawnicy i doradcy, Twoja część",
+            "en": "Lawyers and advisers, your part"
+          },
+          "unit": {
+            "pl": "€",
+            "en": "€"
+          },
+          "value": 40000,
+          "min": 0,
+          "max": 3000000,
+          "step": 5000
+        }
+      ],
+      "outputs": [
+        {
+          "id": "now",
+          "label": {
+            "pl": "Dostajesz przy zamknięciu",
+            "en": "You receive at closing"
+          },
+          "formula": "price * share / 100 * (100 - later) / 100",
+          "format": "money",
+          "currency": "EUR"
+        },
+        {
+          "id": "then",
+          "label": {
+            "pl": "Dostajesz później",
+            "en": "You receive later"
+          },
+          "formula": "price * share / 100 * later / 100 * hit / 100",
+          "format": "money",
+          "currency": "EUR"
+        },
+        {
+          "id": "gain",
+          "label": {
+            "pl": "Dochód do opodatkowania",
+            "en": "Taxable gain"
+          },
+          "formula": "max(0, now + then - basis)",
+          "format": "money",
+          "currency": "EUR"
+        },
+        {
+          "id": "tax",
+          "label": {
+            "pl": "Szacowany podatek",
+            "en": "Estimated tax"
+          },
+          "formula": "band > 0 ? min(gain, band) * rate / 100 + max(0, gain - band) * high / 100 : gain * rate / 100",
+          "format": "money",
+          "currency": "EUR"
+        },
+        {
+          "id": "net",
+          "label": {
+            "pl": "Zostaje Ci",
+            "en": "You keep"
+          },
+          "formula": "now + then - tax - fees",
+          "format": "money",
+          "currency": "EUR",
+          "primary": true
+        }
+      ],
+      "bars": [
+        "now",
+        "then",
+        "net"
+      ],
+      "verdicts": [
+        {
+          "when": "band > 0 && high == 0",
+          "tone": "bad",
+          "text": {
+            "en": "You gave a limit for the first rate but no rate above it. Enter the higher rate.",
+            "pl": "Podany jest limit pierwszej stawki, ale brakuje stawki powyżej. Wpisz wyższą stawkę."
+          }
+        },
+        {
+          "when": "net <= 0",
+          "tone": "bad",
+          "text": {
+            "pl": "Koszty i podatki zjadają całą cenę. Zastanów się, czy ta sprzedaż ma sens.",
+            "en": "Costs and taxes eat the whole price. Think about whether this sale makes sense."
+          }
+        },
+        {
+          "when": "later > 40",
+          "tone": "warn",
+          "text": {
+            "pl": "Duża część ceny zależy od przyszłości, na którą po sprzedaży masz mniejszy wpływ. Negocjuj większą kwotę przy zamknięciu.",
+            "en": "A large part of the price depends on a future you will control less after the sale. Negotiate more at closing."
+          }
+        },
+        {
+          "when": "true",
+          "tone": "good",
+          "text": {
+            "pl": "Większość pieniędzy dostajesz przy zamknięciu. Sprawdź jeszcze, czy sama ta kwota Cię zadowala.",
+            "en": "Most of the money comes at closing. Now check whether that amount alone would satisfy you."
+          }
+        }
+      ],
+      "note": {
+        "en": "A simplification for an individual who sells shares in one year, with no other income, holding company or investor preferences. Adviser costs do not reduce the tax here. Ask a tax adviser before signing whether the earn-out is taxed at once, and which reliefs need a step taken before the sale.",
+        "pl": "Uproszczenie dla osoby fizycznej, która sprzedaje udziały w jednym roku, bez innych dochodów, holdingu i preferencji inwestorów. Koszty doradców nie obniżają tu podatku. Przed podpisaniem zapytaj doradcę podatkowego, czy earn-out jest opodatkowany od razu i które ulgi wymagają kroku przed sprzedażą."
       }
     }
   },
   "trademarks": {
-    "historical": true,
-    "set": {
-      "/note": {
-        "en": "Historical rates, December 2026, not current. Electronic filing. Złoty and pounds converted at the ECB rate of 22 December 2026. Excludes oppositions, appeals and searches. Read the current fee table of the office before you file.",
-        "pl": "Stawki historyczne z grudnia 2026, nieaktualne. Zgłoszenie elektroniczne. Złoty i funt przeliczone po kursie EBC z 22 grudnia 2026. Bez sprzeciwów, odwołań i badania znaku. Przed zgłoszeniem przeczytaj aktualną tabelę opłat urzędu."
+    "replace": {
+      "type": "calculator",
+      "title": {
+        "pl": "Jeden kraj czy cała Unia: opłaty urzędowe",
+        "en": "One country or the whole EU: official fees"
       },
-      "/verdicts/2/text": {
-        "en": "The gap was moderate at these historical fees. If you plan for even one more EU country, consider the EU mark straight away.",
-        "pl": "Przy tych historycznych opłatach różnica była umiarkowana. Jeśli planujesz choć jeden kolejny kraj Unii, od razu rozważ znak unijny."
+      "intro": {
+        "en": "Compare one country with the whole EU. Take the fees for electronic filing from the national office and from EUIPO, in one currency.",
+        "pl": "Porównaj jeden kraj z całą Unią. Opłaty za zgłoszenie elektroniczne weź z urzędu krajowego i z EUIPO, w jednej walucie."
+      },
+      "inputs": [
+        {
+          "id": "classes",
+          "label": {
+            "en": "Number of classes",
+            "pl": "Liczba klas"
+          },
+          "value": 2,
+          "min": 1,
+          "max": 45,
+          "step": 1
+        },
+        {
+          "id": "nfirst",
+          "label": {
+            "en": "National office: fee with the first class",
+            "pl": "Urząd krajowy: opłata z pierwszą klasą"
+          },
+          "hint": {
+            "en": "Read it in the current fee table of the office. There is no default.",
+            "pl": "Odczytaj w aktualnej tabeli opłat urzędu. Nie ma wartości domyślnej."
+          },
+          "unit": {
+            "en": "€",
+            "pl": "€"
+          },
+          "required": true,
+          "value": 0,
+          "min": 0,
+          "max": 100000.0,
+          "step": 1
+        },
+        {
+          "id": "nfree",
+          "label": {
+            "en": "National office: classes included in that fee",
+            "pl": "Urząd krajowy: ile klas obejmuje ta opłata"
+          },
+          "value": 1,
+          "min": 1,
+          "max": 45,
+          "step": 1
+        },
+        {
+          "id": "nnext",
+          "label": {
+            "en": "National office: each further class",
+            "pl": "Urząd krajowy: każda kolejna klasa"
+          },
+          "hint": {
+            "en": "Read it in the current fee table of the office. There is no default.",
+            "pl": "Odczytaj w aktualnej tabeli opłat urzędu. Nie ma wartości domyślnej."
+          },
+          "unit": {
+            "en": "€",
+            "pl": "€"
+          },
+          "required": true,
+          "value": 0,
+          "min": 0,
+          "max": 100000.0,
+          "step": 1
+        },
+        {
+          "id": "nlater",
+          "label": {
+            "en": "National office: grant or registration fee, all classes",
+            "pl": "Urząd krajowy: opłata za ochronę lub rejestrację, wszystkie klasy"
+          },
+          "hint": {
+            "en": "0 when filing covers it. Poland charges for protection separately.",
+            "pl": "0, gdy obejmuje ją zgłoszenie. W Polsce opłata za ochronę jest osobna."
+          },
+          "unit": {
+            "en": "€",
+            "pl": "€"
+          },
+          "value": 0,
+          "min": 0,
+          "max": 100000.0,
+          "step": 1
+        },
+        {
+          "id": "efirst",
+          "label": {
+            "en": "EUIPO: fee with the first class",
+            "pl": "EUIPO: opłata z pierwszą klasą"
+          },
+          "hint": {
+            "en": "Read it in the current fee table of the office. There is no default.",
+            "pl": "Odczytaj w aktualnej tabeli opłat urzędu. Nie ma wartości domyślnej."
+          },
+          "unit": {
+            "en": "€",
+            "pl": "€"
+          },
+          "required": true,
+          "value": 0,
+          "min": 0,
+          "max": 100000.0,
+          "step": 1
+        },
+        {
+          "id": "esecond",
+          "label": {
+            "en": "EUIPO: second class",
+            "pl": "EUIPO: druga klasa"
+          },
+          "hint": {
+            "en": "Read it in the current fee table of the office. There is no default.",
+            "pl": "Odczytaj w aktualnej tabeli opłat urzędu. Nie ma wartości domyślnej."
+          },
+          "unit": {
+            "en": "€",
+            "pl": "€"
+          },
+          "required": true,
+          "value": 0,
+          "min": 0,
+          "max": 100000.0,
+          "step": 1
+        },
+        {
+          "id": "enext",
+          "label": {
+            "en": "EUIPO: third and each further class",
+            "pl": "EUIPO: trzecia i każda kolejna klasa"
+          },
+          "hint": {
+            "en": "Read it in the current fee table of the office. There is no default.",
+            "pl": "Odczytaj w aktualnej tabeli opłat urzędu. Nie ma wartości domyślnej."
+          },
+          "unit": {
+            "en": "€",
+            "pl": "€"
+          },
+          "required": true,
+          "value": 0,
+          "min": 0,
+          "max": 100000.0,
+          "step": 1
+        },
+        {
+          "id": "lawyer",
+          "label": {
+            "en": "Trade mark attorney's quote",
+            "pl": "Wycena rzecznika patentowego"
+          },
+          "unit": {
+            "en": "€",
+            "pl": "€"
+          },
+          "value": 0,
+          "min": 0,
+          "max": 1000000.0,
+          "step": 1
+        },
+        {
+          "id": "uk",
+          "label": {
+            "en": "Is the one country the United Kingdom?",
+            "pl": "Czy tym jednym krajem jest Wielka Brytania?"
+          },
+          "value": 0,
+          "options": [
+            {
+              "value": 0,
+              "label": {
+                "en": "No",
+                "pl": "Nie"
+              }
+            },
+            {
+              "value": 1,
+              "label": {
+                "en": "Yes",
+                "pl": "Tak"
+              }
+            }
+          ]
+        }
+      ],
+      "outputs": [
+        {
+          "id": "national",
+          "label": {
+            "en": "This one country",
+            "pl": "Ten jeden kraj"
+          },
+          "formula": "nfirst + nnext * max(classes - nfree, 0) + nlater + lawyer",
+          "format": "money",
+          "digits": 0
+        },
+        {
+          "id": "eu",
+          "label": {
+            "en": "The whole EU",
+            "pl": "Cała Unia"
+          },
+          "formula": "efirst + (classes >= 2 ? esecond : 0) + enext * max(classes - 2, 0) + lawyer",
+          "format": "money",
+          "digits": 0
+        },
+        {
+          "id": "times",
+          "label": {
+            "en": "The EU costs this many times more",
+            "pl": "Unia kosztuje tyle razy więcej"
+          },
+          "formula": "national > 0 ? eu / national : 0",
+          "format": "number",
+          "digits": 1,
+          "primary": true
+        }
+      ],
+      "bars": [
+        "national",
+        "eu"
+      ],
+      "verdicts": [
+        {
+          "when": "uk == 1",
+          "tone": "warn",
+          "text": {
+            "en": "An EU mark has no effect in the United Kingdom. If you sell both there and in the EU, add the two amounts together.",
+            "pl": "Znak unijny nie działa w Wielkiej Brytanii. Jeśli sprzedajesz i tam, i w Unii, dodaj obie kwoty."
+          }
+        },
+        {
+          "when": "classes >= 4",
+          "tone": "warn",
+          "text": {
+            "en": "That is a lot of classes. Keep those where you really sell or will start within a few years.",
+            "pl": "To dużo klas. Zostaw te, w których naprawdę sprzedajesz albo zaczniesz w ciągu kilku lat."
+          }
+        },
+        {
+          "when": "true",
+          "tone": "neutral",
+          "text": {
+            "en": "Count the countries on your list: if within three years you enter about as many markets as the last number shows, one EU mark costs about the same and is simpler to manage.",
+            "pl": "Policz kraje na liście: jeśli w trzy lata wejdziesz na mniej więcej tyle rynków, ile pokazuje ostatnia liczba, jeden znak unijny kosztuje podobnie i jest prostszy w obsłudze."
+          }
+        }
+      ],
+      "note": {
+        "en": "Leaves out oppositions, appeals, searches and renewals. Write the page and the day next to each fee.",
+        "pl": "Bez sprzeciwów, odwołań, badania znaku i przedłużeń. Obok każdej opłaty zapisz stronę i dzień."
       }
     }
   },
@@ -2490,6 +3707,287 @@
       "/intro": {
         "en": "The NLnet form is in English with short character limits. NLnet's policy bars generative AI from writing proposals: use this tool only to collect your own facts, write the text yourself and read the current policy on nlnet.nl first.",
         "pl": "Formularz NLnet jest po angielsku i ma krótkie limity znaków. Zasady NLnet zabraniają pisania wniosków przez generatywną AI: użyj tego narzędzia tylko do zebrania własnych faktów, tekst napisz samodzielnie i najpierw przeczytaj aktualne zasady na nlnet.nl."
+      }
+    }
+  },
+  "honest-validation": {
+    "set": {
+      "/inputs": [
+        {
+          "id": "target",
+          "label": {
+            "pl": "Przychód miesięczny, przy którym to ma sens",
+            "en": "Monthly revenue that makes this worthwhile"
+          },
+          "unit": {
+            "pl": "€",
+            "en": "€"
+          },
+          "value": 2500,
+          "min": 0,
+          "max": 100000,
+          "step": 100
+        },
+        {
+          "id": "price",
+          "label": {
+            "pl": "Cena dla jednego klienta miesięcznie",
+            "en": "Price per customer per month"
+          },
+          "unit": {
+            "pl": "€",
+            "en": "€"
+          },
+          "value": 50,
+          "min": 1,
+          "max": 10000,
+          "step": 5
+        },
+        {
+          "id": "reach",
+          "label": {
+            "pl": "Do ilu osób z tej grupy dotrzesz w ciągu roku",
+            "en": "How many people in this group you can reach in a year"
+          },
+          "hint": {
+            "pl": "Licz realnie: osobiste kontakty, polecenia, wydarzenia.",
+            "en": "Be realistic: personal contacts, referrals, events."
+          },
+          "value": 1000,
+          "min": 1,
+          "max": 100000,
+          "step": 10
+        },
+        {
+          "id": "test",
+          "label": {
+            "pl": "Ile osób zobaczy ofertę w teście",
+            "en": "How many people will see the offer in the test"
+          },
+          "value": 40,
+          "min": 1,
+          "max": 5000,
+          "step": 1
+        },
+        {
+          "id": "paid",
+          "label": {
+            "pl": "Ile z nich zapłaciło (po teście)",
+            "en": "How many of them paid (after the test)"
+          },
+          "hint": {
+            "pl": "Przed testem zostaw 0.",
+            "en": "Leave 0 before the test."
+          },
+          "value": 0,
+          "min": 0,
+          "max": 5000,
+          "step": 1
+        },
+        {
+          "id": "done",
+          "label": {
+            "en": "Is the test finished?",
+            "pl": "Czy test jest zakończony?"
+          },
+          "value": 0,
+          "options": [
+            {
+              "value": 0,
+              "label": {
+                "en": "No, still planning or running",
+                "pl": "Nie, dopiero planuję lub trwa"
+              }
+            },
+            {
+              "value": 1,
+              "label": {
+                "en": "Yes",
+                "pl": "Tak"
+              }
+            }
+          ]
+        }
+      ],
+      "/verdicts": [
+        {
+          "when": "needed > 20",
+          "tone": "bad",
+          "text": {
+            "pl": "Plan zakłada, że kupi więcej niż co piąta osoba. Podnieś cenę, poszerz grupę albo zmniejsz cel, zanim zaczniesz test.",
+            "en": "The plan needs more than one person in five to buy. Raise the price, widen the group or lower the goal before you test."
+          }
+        },
+        {
+          "when": "miss > 30",
+          "tone": "bad",
+          "text": {
+            "pl": "Test jest za mały. Nawet dobry pomysł może w nim dać zero. Pokaż ofertę większej liczbie osób.",
+            "en": "The test is too small. Even a good idea may score zero in it. Show the offer to more people."
+          }
+        },
+        {
+          "when": "paid >= threshold",
+          "tone": "good",
+          "text": {
+            "pl": "Wynik osiągnął próg. Możesz planować następny krok, a wpłaty potraktuj jak zobowiązanie.",
+            "en": "The result reached the threshold. You can plan the next step, and treat the payments as a commitment."
+          }
+        },
+        {
+          "when": "paid > 0",
+          "tone": "bad",
+          "text": {
+            "pl": "Ktoś zapłacił, ale wynik jest poniżej progu. Porozmawiaj z tymi, którzy odmówili, zanim zmienisz próg.",
+            "en": "Somebody paid, but the result is below the threshold. Talk to those who said no before you touch the threshold."
+          }
+        },
+        {
+          "when": "done == 1",
+          "tone": "bad",
+          "text": {
+            "en": "The test is finished and nobody paid. The threshold was not reached, so this offer failed for this group. Talk to the people who said no before you change the offer or the price, and do not move the threshold.",
+            "pl": "Test się skończył i nikt nie zapłacił. Próg nie został osiągnięty, więc ta oferta nie zadziałała w tej grupie. Porozmawiaj z osobami, które odmówiły, zanim zmienisz ofertę lub cenę, i nie przesuwaj progu."
+          }
+        },
+        {
+          "when": "true",
+          "tone": "good",
+          "text": {
+            "pl": "Test ma sensowną wielkość. Zapisz próg i datę końca, a potem zacznij.",
+            "en": "The test is a sensible size. Write down the threshold and the end date, then begin."
+          }
+        }
+      ]
+    }
+  },
+  "first-10-customers": {
+    "set": {
+      "/results/4/body": {
+        "en": "Here an offer needs prior consent as a rule. Exceptions are narrow and differ by country: Germany and the Netherlands know one for a current customer and a similar product, Poland does not. The Netherlands also has one for an address a company published for receiving offers. Read the country's section of this skill, then look for a mutual contact, an event or a community.",
+        "pl": "Tu oferta wymaga co do zasady uprzedniej zgody. Wyjątki są wąskie i różne w każdym kraju: Niemcy i Holandia mają wyjątek dla obecnego klienta i podobnego produktu, Polska go nie ma. W Holandii jest też wyjątek dla adresu, który firma opublikowała właśnie do ofert. Przeczytaj sekcję kraju w tym skillu, a potem poszukaj wspólnej znajomej osoby, wydarzenia lub społeczności."
+      }
+    }
+  },
+  "stage-quiz": {
+    "set": {
+      "/questions/1/text": {
+        "en": "Is the base in order: agreements between founders written down and, once anybody pays or signs, a legal form?",
+        "pl": "Czy podstawy są w porządku: ustalenia między founderami spisane, a gdy ktoś już płaci lub podpisuje umowę, także forma prawna?"
+      },
+      "/questions/1/hint": {
+        "en": "Working alone and nobody has paid yet? Answer yes: you can build and test before you set up a company.",
+        "pl": "Działasz bez wspólników i nikt jeszcze nie zapłacił? Odpowiedz „tak”: możesz budować i testować przed założeniem firmy."
+      }
+    }
+  },
+  "product-market-fit": {
+    "set": {
+      "/verdicts": [
+        {
+          "when": "total < 20",
+          "tone": "bad",
+          "text": {
+            "pl": "Za mało odpowiedzi na wniosek z procentów. Zadzwoń do każdej z tych osób i zapytaj, dlaczego tak odpowiedziała.",
+            "en": "Too few answers to conclude anything from percentages. Call each of these people and ask why they answered that way."
+          }
+        },
+        {
+          "when": "high < 40",
+          "tone": "bad",
+          "text": {
+            "pl": "Nawet w najlepszym razie jesteś poniżej progu 40%. Popraw produkt dla osób najbardziej zadowolonych, zanim zaczniesz go reklamować.",
+            "en": "Even at best you are below the 40% mark. Improve the product for your happiest users before you advertise it."
+          }
+        },
+        {
+          "when": "low < 40",
+          "tone": "bad",
+          "text": {
+            "pl": "Wynik mieści się w granicach błędu wokół progu 40%. Zbierz więcej odpowiedzi i oprzyj decyzję na tym, ilu klientów zostaje.",
+            "en": "The result is within the margin of error around the 40% mark. Collect more answers and base the decision on how many customers stay."
+          }
+        },
+        {
+          "when": "began < 10",
+          "tone": "bad",
+          "text": {
+            "en": "The survey looks good, but fewer than ten customers started three months ago, so the share who stayed says little yet. Look at each of them by name and wait for a larger group.",
+            "pl": "Ankieta wypada dobrze, ale trzy miesiące temu zaczęło mniej niż dziesięciu klientów, więc odsetek tych, którzy zostali, niewiele jeszcze mówi. Przejrzyj ich po nazwisku i poczekaj na większą grupę."
+          }
+        },
+        {
+          "when": "kept < 50",
+          "tone": "bad",
+          "text": {
+            "pl": "Ankieta wypada dobrze, ale większość klientów odchodzi lub nie masz jeszcze tych danych. Uwierz zachowaniu, a nie deklaracjom.",
+            "en": "The survey looks good, but most customers leave or you do not have that data yet. Trust behaviour over words."
+          }
+        },
+        {
+          "when": "true",
+          "tone": "good",
+          "text": {
+            "pl": "Dwa niezależne sygnały są dobre. Sprawdź jeszcze, czy nowi klienci przychodzą z polecenia, i zwiększaj sprzedaż stopniowo.",
+            "en": "Two independent signals look good. Check whether new customers come from referrals, and increase sales step by step."
+          }
+        }
+      ]
+    }
+  },
+  "where-to-get-help": {
+    "set": {
+      "/results/5/title": {
+        "en": "116 006 or 116 123",
+        "pl": "116 006 albo 116 123"
+      },
+      "/results/5/body": {
+        "en": "116 006 is the crisis line of the state victim support service: free, day and night, in Estonian, Russian and English. 116 123 is the emotional support line, also free, but not open all night: read its hours at palunabi.ee or sotsiaalkindlustusamet.ee. When a life is in danger, call 112.",
+        "pl": "116 006 to kryzysowy telefon państwowej pomocy ofiarom: bezpłatny, całą dobę, po estońsku, rosyjsku i angielsku. 116 123 to telefon wsparcia emocjonalnego, też bezpłatny, ale nie czynny całą noc: godziny są na palunabi.ee i sotsiaalkindlustusamet.ee. Gdy życie jest zagrożone, dzwoń pod 112."
+      },
+      "/results/4/body": {
+        "en": "Both lead to 113 Zelfmoordpreventie, around the clock and anonymous. 0800-0113 is free; for 113 your provider may charge. The page 113.nl also has a chat.",
+        "pl": "Oba numery łączą z 113 Zelfmoordpreventie, całą dobę i anonimowo. 0800-0113 jest bezpłatny, za 113 operator może naliczyć opłatę. Na 113.nl jest też czat."
+      },
+      "/results/6/body": {
+        "en": "Samaritans answer free of charge, day and night, every day of the year. For urgent medical help call NHS 111 and choose the mental health option. Northern Ireland has its own line: read nidirect.gov.uk.",
+        "pl": "Samaritans odbierają bezpłatnie o każdej porze, każdego dnia w roku. Gdy potrzebujesz pilnej pomocy medycznej, zadzwoń pod NHS 111 i wybierz opcję zdrowia psychicznego. Irlandia Północna ma własną linię: sprawdź nidirect.gov.uk."
+      },
+      "/results/8/body": {
+        "en": "In many countries this is the shortest way to further care. The country notes of this skill say who to call and whether you need a referral. If you cannot hold out until the appointment, call a support line today.",
+        "pl": "W wielu krajach to najkrótsza droga do dalszej pomocy. W uwagach krajowych tego skilla jest napisane, do kogo zadzwonić i czy potrzebne jest skierowanie. Jeśli nie wytrzymasz do terminu wizyty, zadzwoń na linię wsparcia już dziś."
+      },
+      "/results/9/body": {
+        "en": "Call a support line in your country and describe the situation: run this tool again with the country to see the number. If the person talks about dying or says goodbye to people, take it seriously. In immediate danger call 112.",
+        "pl": "Zadzwoń na linię wsparcia w swoim kraju i opisz sytuację: uruchom to narzędzie jeszcze raz z wyborem kraju, żeby zobaczyć numer. Jeśli ta osoba mówi o śmierci lub żegna się z ludźmi, potraktuj to poważnie. Przy bezpośrednim zagrożeniu dzwoń pod 112."
+      },
+      "/results/4/title": {
+        "en": "113 or 0800-0113",
+        "pl": "113 albo 0800-0113"
+      }
+    }
+  },
+  "closing-a-company": {
+    "set": {
+      "/results/1/body": {
+        "en": "Make two lists: what the company has and what it owes, with due dates. Mark the payments that are already late and read your country's deadline in this skill's country notes. If in doubt, take the lists to a lawyer the same week.",
+        "pl": "Zrób dwie listy: co spółka ma i co jest winna, z terminami. Zaznacz płatności już spóźnione i sprawdź termin swojego kraju w uwagach krajowych tego skilla. W razie wątpliwości idź z listami do prawnika w tym samym tygodniu."
+      }
+    }
+  },
+  "legal-form": {
+    "set": {
+      "/intro": {
+        "en": "Answer for the next 12 months. The names of the forms in each country are in the skill's country table and in the article.",
+        "pl": "Odpowiadaj o najbliższych 12 miesiącach. Nazwy form w każdym kraju są w tabeli krajów tego skilla i w artykule."
+      }
+    }
+  },
+  "stock-options": {
+    "set": {
+      "/results/3/body": {
+        "en": "Read the section for your country in this skill. Then ask a tax adviser: when will this person pay tax and contributions if they get options in our company? Promise nothing until you know.",
+        "pl": "Przeczytaj sekcję swojego kraju w tym skillu. Potem zapytaj doradcę podatkowego: kiedy ta osoba zapłaci podatek i składki, jeśli dostanie opcje w naszej spółce? Do tego czasu niczego nie obiecuj."
       }
     }
   }

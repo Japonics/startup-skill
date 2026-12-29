@@ -1,0 +1,66 @@
+<!doctype html>
+<html lang="pl">
+<head>
+<meta charset="utf-8">
+<meta name="review" content="lawyer">
+<title>Plan reagowania na incydenty</title>
+</head>
+<body>
+<h1>Plan reagowania na incydenty: {{company|nazwa firmy}}</h1>
+<p class="meta">Wersja z dnia: {{version|data}}. Następny przegląd: {{next_check|data, najpóźniej za sześć miesięcy}}. Kopie: {{copies|gdzie, w tym jedna poza naszymi systemami}}.</p>
+<aside class="note">Plan ma mieć dwie, najwyżej trzy strony. Jeżeli wiersz nie przyda się o drugiej w nocy, usuń go. Prawnik sprawdza plan raz: role administratora i podmiotu przetwarzającego, organ nadzorczy, inne przepisy, teksty.</aside>
+
+<h2>Kiedy uruchamiamy plan</h2>
+<p>Gdy tylko pojawi się podejrzenie, że doszło do jednego z tych zdarzeń: {{triggers|dane osobowe ujawnione, zmienione lub utracone; dostęp ma ktoś obcy; przerwa w działaniu dłuższa, niż obiecaliśmy; pieniądze wysłane na złe konto}}. Kto to zauważy, dzwoni do osoby decydującej, o każdej porze. Nikt nie ponosi konsekwencji za to, że zadzwonił.</p>
+
+<h2>Kto za co odpowiada</h2>
+<table>
+<thead><tr><th>Rola</th><th>Imię i nazwisko</th><th>Telefon</th><th>Zastępstwo</th></tr></thead>
+<tbody><tr data-each="roles"><td>{{.role|decyduje, zatrzymuje incydent, pisze}}</td><td>{{.name|imię i nazwisko}}</td><td>{{.phone|telefon}}</td><td>{{.standin|imię i nazwisko, telefon}}</td></tr></tbody>
+</table>
+<p>Kanał zapasowy, gdy ktoś może czytać pocztę i czat: {{safe_channel|jaki}}. Produkt lub funkcję może wyłączyć bez pytania: {{off_authority|kto}}. Sposób: {{off_switch|kolejne kroki}}.</p>
+
+<h2>Co robimy</h2>
+<ol>
+<li>Pierwsza godzina: karta "Pierwsza godzina". Zatrzymaj, zabezpiecz dowody, załóż dziennik, dzwoń.</li>
+<li>Zapisz w dzienniku chwilę stwierdzenia naruszenia i oblicz terminy.</li>
+<li>Ustal dane, osoby, okres i stan. Źródła: {{log_sources|które logi, gdzie, jak długo przechowywane}}.</li>
+<li>Zdecyduj o zgłoszeniach i zawiadomieniach. Po rozmowie z prawnikiem decyzję podejmuje, uzasadnia na piśmie i podpisuje: {{decides_notice|imię i nazwisko}}.</li>
+<li>Powiadom klientów, organ, osoby, których dane dotyczą, i pozostałych. Wszystkie teksty powstają z jednego zestawienia faktów.</li>
+<li>Odtwórz systemy z czystego stanu. Kopie zapasowe: {{backups|gdzie, kto, ostatni test}}.</li>
+<li>Zrób wpis w rejestrze naruszeń i przegląd w ciągu dwóch tygodni: najwyżej pięć działań, każde z osobą i datą.</li>
+</ol>
+
+<h2>Kogo powiadamiamy</h2>
+<table>
+<thead><tr><th>Kogo</th><th>Kiedy</th><th>Jak, kontakt</th></tr></thead>
+<tbody>
+<tr><td>Klienci biznesowi, w sprawie ich danych</td><td>bez zbędnej zwłoki (art. 33 ust. 2 RODO); najkrótszy termin w umowach: {{contract_shortest|ile godzin, od kiedy, który klient}}</td><td>{{contract_list|gdzie jest lista kontaktów i terminów}}</td></tr>
+<tr><td>{{authority.name|organ nadzorczy, w Polsce Prezes UODO}}</td><td>bez zbędnej zwłoki, nie później niż w terminie 72 godzin po stwierdzeniu naruszenia, chyba że jest mało prawdopodobne, by skutkowało ono ryzykiem naruszenia praw lub wolności osób (art. 33 ust. 1)</td><td>{{authority.form|formularz, data sprawdzenia logowania}}</td></tr>
+<tr><td>Osoby, których dane dotyczą</td><td>bez zbędnej zwłoki, gdy naruszenie może powodować wysokie ryzyko dla ich praw lub wolności (art. 34)</td><td>{{people_channel|kanał i kanał zapasowy}}</td></tr>
+<tr data-each="others"><td>{{.who|ubezpieczyciel, CSIRT, Policja, bank, platforma, inne przepisy}}</td><td>{{.when|kiedy}}</td><td>{{.how|kontakt}}</td></tr>
+</tbody>
+</table>
+
+<h2>Które przepisy nas dotyczą</h2>
+<table>
+<thead><tr><th>Przepisy</th><th>Czy dotyczą</th><th>Dlaczego, kto i kiedy to sprawdził</th></tr></thead>
+<tbody>
+<tr data-each="regimes"><td>{{.rule|NIS2 i ustawa o krajowym systemie cyberbezpieczeństwa, akt o cyberodporności, klienci objęci DORA, telekomunikacja, UK GDPR}}</td><td>{{.applies|tak, nie, do ustalenia}}</td><td>{{.why|powód}}</td></tr>
+</tbody>
+</table>
+
+<h2>Pomoc z zewnątrz</h2>
+<table>
+<thead><tr><th>Kto</th><th>Kontakt</th><th>Ustalenia</th></tr></thead>
+<tbody><tr data-each="help"><td>{{.who|prawnik, informatyka śledcza, hosting, baza danych, poczta, repozytorium}}</td><td>{{.contact|telefon, e-mail, numer umowy}}</td><td>{{.agreed|dostępność, budżet}}</td></tr></tbody>
+</table>
+
+<h2>Co postanowiliśmy z góry</h2>
+<ul>
+<li>Wydatki na prawnika i specjalistów, które nie wymagają osobnej zgody: do {{budget|kwota}}.</li>
+<li>Okup: {{ransom_rule|na przykład: nie płacimy. Wyjątek tylko po rozmowie z prawnikiem, ubezpieczycielem i Policją}}</li>
+<li>Ćwiczenia: {{exercise|terminy}}. Ostatni wynik: {{exercise_result|jedno zdanie}}</li>
+</ul>
+</body>
+</html>

@@ -1,6 +1,6 @@
 # Written updates: for the team and for investors
 
-Written in December 2026. Load this in workflow step 5.
+Load this in workflow step 5.
 
 ## 1. Why write
 
@@ -29,7 +29,7 @@ Rules:
 
 Made-up example:
 
-> **Week of 11 January 2027.** Goal: 30 paying practices by 31 March. Last week 14, this week 15.
+> **Example: week of 11 January 2027.** Goal: 30 paying practices by 31 March. Last week 14, this week 15.
 > **Customers:** two practices asked for reminders by text message. One said she compared us with a local calendar at half the price that has none.
 > **Blocked:** the payment provider has not confirmed the new method; Mateo calls them Tuesday.
 > **Bad news:** the January invoice run failed for three customers. Fixed by hand; cause not yet known.
@@ -37,7 +37,7 @@ Made-up example:
 
 ## 3. The investor update
 
-Only if the company has investors or advisers who agreed to help. We could not open Y Combinator's own page on investor updates on the day of writing, so the outline below is the common practice as we know it, not a quotation of YC's template; third-party summaries attribute to YC partner Aaron Harris the advice to lead with the key numbers, put the requests for help where they will be seen, and keep it short. Check the YC Library for the original before citing it.
+Only if the company has investors or advisers who agreed to help. The outline below is common practice, not a quotation of anyone's template: lead with the key numbers, put the requests for help where they will be seen, keep it short. If the founder wants Y Combinator's own advice, look it up in the [YC Library](https://www.ycombinator.com/library) before you cite it.
 
 Send it monthly, on the same day, good month or bad. A regular short update is worth more than an occasional polished one, and silence is read as bad news.
 

@@ -4,7 +4,7 @@ Load this in workflow step 5. Seven tests, about forty minutes for three pages. 
 
 If you, the agent, can drive a browser, do the tests and write down what you observed. If not, read one test at a time to the founder and record the answers. Never fill in a result nobody observed: write "not tested".
 
-W3C's Easy Checks (a draft update, last changed 21 March 2024) is the model for this kind of first review: quick checks that find the common problems and are not exhaustive.
+W3C's [Easy Checks](https://www.w3.org/WAI/test-evaluate/easy-checks/) is the model for this kind of first review: quick checks that find the common problems and are not exhaustive.
 
 ## Test 1: Keyboard only (10 minutes)
 

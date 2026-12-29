@@ -1,6 +1,6 @@
 # Outreach rules and privacy for interviews
 
-Load this in steps 3 and 5. Two separate bodies of law apply. Rules on unsolicited electronic messages decide whether the founder may write to someone at all. Data protection law decides what the founder may do with what they learn. Written in December 2026. This page is general information and has not been reviewed by a lawyer.
+Load this in steps 3 and 5. Two separate bodies of law apply. Rules on unsolicited electronic messages decide whether the founder may write to someone at all. Data protection law decides what the founder may do with what they learn. This page is general information. Open the text behind each rule before you rely on it (links here and in `official-sources.md`), check that it applies today, and write the page and the day into the result. Not reviewed by a lawyer.
 
 ## Part 1: May I write to this person?
 
@@ -27,17 +27,19 @@ Unknown, and it depends on the country and the message. A request to talk that c
 
 ### Country table for cold electronic messages
 
-"Opened" means we read the source in December 2026. "Cookbook" means the statement comes from the Japonics Startup Cookbook article on first customers, which is awaiting a lawyer's review, and we did not open the law ourselves.
+Open the text linked in the row before you rely on it, see that it applies today, and note page and day in the interview plan. Details, calls and penalties: the `consent-and-forms` skill, its country reference.
 
-| Code | Private persons | Companies and people at work | Source and status |
+| Code | Private persons | Companies and people at work | Open |
 |---|---|---|---|
-| pl | prior consent | prior consent too, companies included. The ministry's position is that contact made only to ask for consent is not allowed either | Cookbook (Electronic Communications Law, Art. 398). Not opened by us: confirm before relying on it |
-| de | prior express consent | prior express consent for email, with no distinction between consumers and businesses. Phone calls to businesses need at least presumed consent, to consumers express consent | Opened: UWG § 7(2) and (3) |
-| fr | prior consent | no consent needed if the message relates to the person's profession, they are told and can object easily. Generic addresses such as contact@ are outside these rules | Opened: CNIL, page dated 10 June 2026 |
-| nl | prior consent | prior consent too, with a narrow exception for addresses published for that purpose | Cookbook. Not opened by us: confirm with the regulator (ACM) |
-| ee | prior consent for natural persons | legal persons may be written to if each message offers an easy, free opt-out | Cookbook. Not opened by us: confirm |
-| uk | prior consent for "individual subscribers", which per the cookbook includes sole traders and some partnerships | the consent rule in regulation 22 names individual subscribers only, so limited companies fall outside it | Opened: PECR 2003, regulation 22. The UK is outside the EU: check separately |
-| other | assume prior consent | ask the data protection authority or telecoms regulator: does a message to a company need consent, does a one-person business count as a private person, is there a do-not-call list | |
+| pl | prior consent | prior consent too: Art. 398 protects every "subscriber or end user", companies included. No exception for existing customers. The act does not say whether a message that only asks for consent is allowed: assume it is not, and ask a lawyer | [Electronic Communications Law](https://api.sejm.gov.pl/eli/acts/DU/2024/1221/text.pdf), Art. 398; penalties by the President of UKE in Art. 446(5), petty offence in Art. 448 |
+| de | prior express consent | prior express consent for email, with no distinction between consumers and businesses. Phone calls to businesses need at least presumed consent, to consumers express consent | [UWG § 7](https://www.gesetze-im-internet.de/uwg_2004/__7.html)(2) and (3) |
+| fr | prior consent | no consent needed if the message relates to the person's profession, they are told and can object easily. Generic addresses such as contact@ are outside these rules | [CNIL on email](https://www.cnil.fr/fr/la-prospection-commerciale-par-courrier-electronique); [CPCE](https://www.legifrance.gouv.fr/codes/texte_lc/LEGITEXT000006070987/) Art. L34-5 |
+| nl | prior consent | prior consent too, with an exception for an address the company made known for that purpose (paragraph 3) | [Telecommunicatiewet Art. 11.7](https://wetten.overheid.nl/jci1.3:c:BWBR0009950&artikel=11.7); regulator ACM |
+| ee | prior consent for natural persons | legal persons may be written to if each message offers a clear, easy, free opt-out | [Electronic Communications Act](https://www.riigiteataja.ee/akt/ESS) § 103¹(1) and (2), in a browser; regulator AKI |
+| uk | prior consent for "individual subscribers": read the definition in regulation 2, sole traders and some partnerships can be among them | the consent rule names individual subscribers only, so limited companies fall outside it. UK GDPR still applies to a named person's address | PECR [regulation 22](https://www.legislation.gov.uk/uksi/2003/2426/regulation/22); penalties through [regulation 31](https://www.legislation.gov.uk/uksi/2003/2426/regulation/31). The UK is outside the EU: check separately |
+| other | assume prior consent | ask the data protection authority or telecoms regulator: does a message to a company need consent, does a one-person business count as a private person, is there a do-not-call list | the national act behind ePrivacy Art. 13 |
+
+The exception for a company's own customers (Art. 13(2)) needs a sale and a similar product. Somebody you want to interview has bought nothing, so it rarely helps, and Poland does not have it.
 
 How to use the table: the recipient's country decides, not the founder's. When recipients are in several countries, follow the strictest. In Poland, Germany and the Netherlands, assume a cold email to a business is not allowed unless a lawyer says this message is not marketing.
 
@@ -54,9 +56,11 @@ The duties are light at this scale if the founder does five things.
 | Activity | Usual basis | Notes |
 |---|---|---|
 | Keeping the contact list and arranging the call | legitimate interests, Art. 6(1)(f) | the person expects it after agreeing to talk |
-| Taking and keeping notes of what the person said | legitimate interests, Art. 6(1)(f), or consent, Art. 6(1)(a) | we suggest asking for agreement in plain words either way, because it costs nothing and removes doubt |
+| Taking and keeping notes of what the person said | legitimate interests, Art. 6(1)(f) | say that you take notes and stop if the person objects (Art. 21). That is courtesy and the right to object, not consent in the sense of Art. 6(1)(a) |
 | Recording audio or video | consent, Art. 6(1)(a) | asked before recording starts, freely given, and as easy to withdraw as to give (Art. 7(3)) |
 | Quoting the person by name in public | consent, specific to that use | default: never quote by name |
+
+One basis per purpose, named before you start. Do not write "legitimate interests and consent" for the same thing: whoever asks for consent has to stop when it is withdrawn, and may not switch to another basis afterwards (EDPB Guidelines 05/2020, paragraphs 121 to 123). In the UK the same articles are read in the [UK GDPR](https://www.legislation.gov.uk/eur/2016/679/contents).
 
 Which basis fits is a judgement for the controller. The table is the common approach for small research projects, not a ruling for the founder's case.
 
@@ -96,8 +100,20 @@ The simplest safe setup for five interviews: handwritten or typed notes, coded, 
 - Ask before recording starts, then again once it is running so the consent is on the recording.
 - Say what the recording is for (the founder's own notes), who will hear it (the founders), and when it is deleted (after the note is written, or by the delete-by date).
 - If the person hesitates, do not record. Notes are enough.
-- Never record covertly. In Germany, recording another person's non-public spoken words without authorisation is a criminal offence punishable by up to three years' imprisonment or a fine, and so is using such a recording or passing it on (StGB § 201). We have not checked the criminal law of the other countries in this skill: assume it is forbidden everywhere and ask a lawyer before doing anything else.
+- Never record covertly, in any country. The table shows how far the criminal law goes; the rule of this skill is stricter: everybody in the conversation says yes first.
 - A meeting tool that joins and records automatically counts as recording. Turn it off or ask first.
+
+| Code | Criminal law on recording | Open |
+|---|---|---|
+| pl | Penal Code Art. 267 § 3 punishes using a listening or recording device to obtain information one is not entitled to. The words do not name the participant who records their own conversation: a lawyer confirms what that means for you | [Kodeks karny](https://api.sejm.gov.pl/eli/acts/DU/2026/1342/text.pdf), Art. 267 |
+| de | Recording another person's non-public spoken words without authorisation is an offence, also for a participant, and so is using or passing on the recording | [StGB § 201](https://www.gesetze-im-internet.de/stgb/__201.html) |
+| fr | Recording or passing on words spoken in private or in confidence without the speaker's consent is an offence | [Code pénal](https://www.legifrance.gouv.fr/codes/section_lc/LEGITEXT000006070719/LEGISCTA000006165309/), Art. 226-1, in a browser |
+| nl | Recording a conversation secretly is an offence for somebody who takes no part in it and has no instruction from a participant (Art. 139a and 139b). A participant's own recording is not covered by these articles | [Wetboek van Strafrecht](https://wetten.overheid.nl/jci1.3:c:BWBR0001854&artikel=139a), Art. 139a, 139b |
+| ee | Not settled here: search the Penal Code for secret recording and violation of the confidentiality of messages, or ask a lawyer | [Karistusseadustik](https://www.riigiteataja.ee/akt/KarS), in a browser |
+| uk | Intercepting a communication in the course of its transmission without lawful authority is an offence. Whether a recorder on a call does that depends on the set-up: read sections 3 to 6 | [Investigatory Powers Act 2016](https://www.legislation.gov.uk/ukpga/2016/25/section/3), section 3 |
+| other | Ask: may a participant record without telling the others, and may the recording be passed on? | the penal code, a local lawyer |
+
+Where the criminal law lets a participant record, data protection law still applies: tell the person, have the basis (consent), limit the use. With people in two countries, follow the stricter one.
 
 ## Special categories and people needing extra care
 
@@ -119,6 +135,7 @@ Interviews drift there easily: a patient describing their treatment, an employee
 - [ ] Decision on recording written down. Default: no
 - [ ] Notes will be under a code. Contact list is separate and private
 - [ ] Delete-by date set
+- [ ] Rule for the recipient's country opened, page and day noted
 - [ ] Tools checked for where data goes
 - [ ] No special-category topics, or a lawyer has seen the script
 

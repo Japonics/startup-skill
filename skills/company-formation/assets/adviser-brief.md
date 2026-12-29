@@ -1,3 +1,5 @@
+Status: draft. Not reviewed by a lawyer or an accountant. Take the answers from them before anyone signs, registers or pays.
+
 # Brief for the lawyer or notary, and for the accountant or tax adviser
 
 Date: YYYY-MM-DD. One page. Send it before the meeting so the hour is spent on answers.

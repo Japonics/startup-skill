@@ -83,4 +83,4 @@ In a public group, a forum, a large chat or an AI tool, assume that a competitor
 
 A small closed group is better, and still not a safe. Before the first open conversation agree on one rule: what is said here stays here, and names go nowhere. Ask for the rule about competitors.
 
-If something slipped out: delete it, tell the people concerned, and if it was personal data or a key, treat it as an incident with `launch-readiness`.
+If something slipped out: delete it, tell the people concerned, and if it was personal data or a key, treat it as an incident with `incident-and-breach-response`: a breach of personal data can have to be reported to the authority within 72 hours of learning of it (GDPR, Art. 33).

@@ -1,6 +1,6 @@
 # Tools and setup
 
-Load this in workflow step 5. Tool facts were read on 2026-12-24 in the providers' own documentation and change without notice: open the page again before you rely on one. No prices or plan limits are given here.
+Load this in workflow step 5. Tool facts come from the providers' own documentation and change without notice: open the page before you rely on one, and note the day. No prices or plan limits are given here.
 
 ## Which tool, in one table
 
@@ -40,7 +40,7 @@ A row with nothing in the last column is data you do not need: switch it off. Ma
 
 ## Plausible
 
-Facts from Plausible's data policy and documentation (opened 2026-12-24). They are the provider's statements.
+Facts from Plausible's [data policy](https://plausible.io/data-policy) and documentation. They are the provider's statements.
 
 - No cookies and no persistent identifiers. The script stores nothing on the device. It reads one optional local storage flag, `plausible_ignore`, used to exclude your own visits.
 - Unique visitors are counted with a daily identifier built from a salt, the site domain, the IP address and the user agent. The salt is rotated and deleted every 24 hours. Raw IP addresses and user agents are not stored.
@@ -69,7 +69,7 @@ Use it when Google ads must be judged. Otherwise it brings a banner for little g
 
 ## PostHog
 
-Facts from PostHog's documentation (opened 2026-12-24).
+Facts from PostHog's documentation ([data collection](https://posthog.com/docs/privacy/data-collection), [GDPR](https://posthog.com/docs/privacy/gdpr-compliance)).
 
 - PostHog Cloud EU is hosted in Frankfurt. Choose the EU region at registration. A project cannot simply be moved later.
 - On Cloud EU, IP data capture is disabled by default for new projects. The setting is under project settings, "IP data capture configuration".

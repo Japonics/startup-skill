@@ -12,7 +12,14 @@ metadata:
 # Customer interviews
 
 <!-- review:start -->
-> **Review required.** The result is a working draft, not legal, tax or accounting advice. Before the founder publishes, signs, files or pays anything based on it, a lawyer qualified in the right country must check it. Say this in your reply every time, and keep the draft status line at the top of each document until the founder names who reviewed it and when.
+> **Review required.** This skill makes a base to work from, not a document ready to use, and it does not replace a lawyer. Never call a result final, safe, compliant or ready to sign. Keep the draft status line at the top of each document until the founder names who reviewed it and when.
+>
+> **End every reply that has a legal, tax or accounting side with this note**, in the founder's language, also when you only answer a question and write no file. Fill in the brackets:
+>
+> - English: "This is a starting point, not legal or tax advice and not a document ready to use. Confirm it with a lawyer in [country] before you publish, sign, file or pay. Ask first about: [the points that matter most here]."
+> - Polish: "To baza do dalszej pracy, a nie porada prawna ani podatkowa i nie dokument gotowy do użycia. Potwierdź to z prawnikiem ([kraj]), zanim coś opublikujesz, podpiszesz, złożysz lub zapłacisz. Zapytaj najpierw o: [najważniejsze punkty]."
+>
+> **Check the law on the day.** This skill gives rules, article numbers and places, not the state of the law today. Before you rely on a rule, open its text through `references/official-sources.md`, see whether it applies and since when, and write the page and the day into the result.
 <!-- review:end -->
 
 The founder ends with conversations that produced facts: what people did last time, what it cost, what they tried. Then a one-page synthesis that says go on, narrow down, change the problem or stop. This skill does not play the customer, does not invent quotes, and does not help send a sales pitch dressed up as research.
@@ -24,8 +31,8 @@ The founder ends with conversations that produced facts: what people did last ti
 3. **Known, assumed, unknown.** Mark every important statement as one of the three. An assumption is never written as a fact.
 4. **Say the uncomfortable thing.** If the evidence says stop, wait or start over, say so first and plainly, then show the evidence.
 5. **Nothing invented.** No made-up numbers, quotes, customers, statistics, legal provisions or links. If you cannot support it, say what to check and where.
-6. **No stale figures.** Programme amounts, deadlines, prices, tax rates and fees change, so this skill leaves them out or marks them as historical. Before you state a current figure, open the official page and say where and when you read it. If you cannot open it, give the link and no number.
-7. **A specialist must check it.** This is general information, not legal, tax, financial or medical advice. When the result has legal, tax or accounting effect, tell the founder plainly that a lawyer, tax adviser or accountant in the right country must review it before they publish, sign, file or pay, and say what to bring.
+6. **Nothing stale.** Laws, rates, fees, deadlines, prices, programme terms and platform rules change, so this skill gives the rule and the place to read it, not today's state. Before you say that a rule applies now, or name a current figure, open the official page and say where and when you read it. If you cannot open it, give the link and say the point is unchecked.
+7. **A base, not a finished document.** Everything here is general information and working material, not legal, tax, financial or medical advice, and never ready to use as it is. Whenever an answer has a legal, tax or accounting side, a short answer in chat included, end it with a note in the founder's language: this is a starting point, a lawyer, tax adviser or accountant in the right country must confirm it before they publish, sign, file or pay, and these are the points to ask about.
 8. **Protect people's data.** Do not put customers' or employees' personal data, secrets or credentials into prompts, searches or files you publish.
 9. **Do the work.** Ask at most five questions, then produce the result. Prefer a finished draft with marked gaps over a list of things the founder could do.
 
@@ -73,7 +80,7 @@ Done when: the plan names the group, the sources and a target number, and the fo
 
 ### 3. Make the outreach lawful and likely to be answered
 
-Load `references/outreach-and-privacy.md`. Before any message goes out:
+Load `references/outreach-and-privacy.md`. Open the rule linked for each recipient's country, see that it applies today, and note page and day in the plan. Before any message goes out:
 
 - Ask the country of the recipients. Rules on unsolicited email, text and calls differ by country and by whether the recipient is a private person, a sole trader or a company.
 - A research invitation must contain no offer, no price, no sign-up link and no product description. If the founder wants to add one, it stops being research: say so and move the task to `first-customers`.
@@ -153,7 +160,7 @@ Run every command from this skill's folder. If Python is unavailable, read `tool
 |---|---|
 | `python3 scripts/cookbook_tool.py show customer-conversations` | the five fields of the script builder |
 | `python3 scripts/cookbook_tool.py run customer-conversations name="Nora" who="people who run a physiotherapy practice" task="booking and cancelling visits" link="Mikkel from the course gave me your contact." time="Tuesday 5 pm or Thursday 8:30 am"` | an invitation, eight questions in order and the after-call note. Add `--lang pl` for Polish |
-| `python3 scripts/check_notes.py /path/to/startup/interviews/notes` | reads the notes folder and reports email addresses, phone numbers, profile links, missing consent lines, recordings without consent, passed delete-by dates and words hinting at special-category data. Pass the full path to the founder's notes folder. `--help` lists options |
+| `python3 scripts/check_notes.py /path/to/startup/interviews/notes` | reads the notes folder and reports email addresses, phone numbers, profile links, missing consent lines, recordings without consent, passed delete-by dates and words hinting at special-category data. Pass the full path to the founder's notes folder. Reads notes with labels in English, Polish, German, French, Dutch or Estonian. `--help` lists options |
 
 `check_notes.py` uses the standard library only, reads files and changes nothing, makes no network calls and does not print the personal data it finds. It cannot detect names in running text: read the notes once yourself.
 
@@ -187,6 +194,8 @@ Outline of `synthesis.md`:
 - Is the founder's idea absent from the invitation and from the first three quarters of the script?
 - Does the invitation contain no offer, price or sign-up link?
 - Was the recipients' country asked before the outreach advice was given?
+- Did you open the outreach rule, and the recording rule if anything is recorded, for each country, with page and day noted, or "unchecked"?
+- Does the notice give one legal basis for notes and another for recording?
 - Is there a filled-in privacy notice, a recording decision and a delete-by date?
 - Are the notes free of names, emails and phone numbers, and did `check_notes.py` run clean?
 - Does every claim in the synthesis say how many of the people said it?
@@ -219,4 +228,4 @@ Outline of `synthesis.md`:
 
 Built on the [Japonics Startup Cookbook](https://japonics.io/startups/cookbook) article [Talking to customers](https://japonics.io/startups/cookbook/customer-conversations), where the same script builder runs in the browser.
 
-The method follows Y Combinator's two "How to talk to users" talks (Eric Migicovsky at Startup School, and Gustaf Alströmer's later version in the YC library) and the ideas of Rob Fitzpatrick's book The Mom Test, credited and retold in our own words. The legal side rests on the GDPR and the ePrivacy Directive as published on EUR-Lex, and on national sources for Germany, France and the United Kingdom that we opened. Notes on Poland, the Netherlands and Estonia rely on the cookbook's article on first customers, which is awaiting a lawyer's review. The full list with what each source gave is in `references/sources.md`. Japonics builds software for startups and gains nothing from how many interviews a founder runs.
+The method follows Y Combinator's two "How to talk to users" talks (Eric Migicovsky at Startup School, and Gustaf Alströmer's later version in the YC library) and the ideas of Rob Fitzpatrick's book The Mom Test, credited and retold in our own words. The legal side rests on the GDPR and the ePrivacy Directive as published on EUR-Lex, and on the national acts and authorities linked in `references/outreach-and-privacy.md`. A lawyer has not reviewed it. The full list with what each source gave is in `references/sources.md`. Japonics builds software for startups and gains nothing from how many interviews a founder runs.

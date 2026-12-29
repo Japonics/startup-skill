@@ -1,6 +1,6 @@
 # What the reviewers look for
 
-Load this for step 4. Apple numbers point to the [App Review Guidelines](https://developer.apple.com/app-store/review/guidelines/), read on 2026-12-25 (last updated 16 October 2026 by Apple's note). Google pages are linked. Both change: open the item before you quote it to the founder.
+Load this for step 4. Apple numbers point to the [App Review Guidelines](https://developer.apple.com/app-store/review/guidelines/). Google pages are linked. Both change and get renumbered: open the item before you quote it to the founder, and note the day.
 
 Go through sections 1 to 3 for every app. From section 4 on, only what applies.
 

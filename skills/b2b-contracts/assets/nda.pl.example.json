@@ -31,5 +31,6 @@
   "confidentiality_period": "3 lata",
   "return_days": 14,
   "penalty_amount": "20 000 zł",
-  "courts": "Warszawa"
+  "courts": "Warszawa",
+  "signature": "qualified"
 }

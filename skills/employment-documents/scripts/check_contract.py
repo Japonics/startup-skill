@@ -12,9 +12,10 @@ Three kinds of lines come out:
   ERROR  an item is missing or a value is outside a statutory limit, with the article
   CHECK  the script cannot decide this: a person has to look
   OK     what was tested and passed (only with --verbose)
-Exit code: 0 no error, 1 errors, 2 the file cannot be read. No error does not mean the contract is valid.
+Exit code: 0 no error, 1 errors, 2 the file or a number in it cannot be read. No error does not mean the contract is valid.
 Collective agreements, minimum wage and case law are not checked. A lawyer in the country checks the result.
-The provisions were read on 27 December 2026. Python 3.9+, standard library only, no network.
+The script knows periods and percentages fixed by an act, with the article. An act can be amended: open the article
+through references/official-sources.md before you rely on a line. Python 3.9+, standard library only, no network.
 """
 import argparse
 import json
@@ -59,14 +60,14 @@ CONDITIONS_PL = [
 ]
 NO_WORK_RULES_PL = [("pay date", ["pay_day"]), ("place and way of payment", ["pay_place"]), ("night time", ["night_hours"]),
                     ("confirming presence", ["presence"]), ("justifying absence", ["absence"])]
-LIMITS = """Statutory limits this script applies (read on 27 December 2026)
+LIMITS = """Statutory limits this script applies. Open the article on the day you use one: references/official-sources.md
 pl  probation   3 months; 1 or 2 months before a planned fixed term under 6 or under 12 months; one extra month if the work justifies it (KP art. 25)
     fixed term  33 months and 3 contracts in total, with exceptions (KP art. 25[1])
     non-compete separate written agreement, at least 25 percent (KP art. 101[2], 101[3])
 de  probation   6 months (BGB § 622(3)), in proportion to a fixed term (TzBfG § 15(3))
     fixed term  without a reason 2 years and 3 extensions, new companies 4 years (TzBfG § 14(2), (2a))
     non-compete 2 years, at least half of the last contractual benefits (HGB §§ 74, 74a; GewO § 110)
-fr  probation   indefinite: 2, 3 or 4 months by category (Art. L1221-19); fixed term: 1 day a week, at most 2 weeks or 1 month (Art. L1242-10)
+fr  probation   indefinite: 2, 3 or 4 months by category (Art. L1221-19); fixed term: 1 day per week of the term, at most 2 weeks up to 6 months, 1 month above (Art. L1242-10)
     fixed term  18 months unless a branch agreement or the case says otherwise (Art. L1242-8-1)
     non-compete money is a condition (case law)
 nl  probation   none up to 6 months; 1 month under 2 years; 2 months otherwise (BW 7:652)
@@ -75,7 +76,8 @@ nl  probation   none up to 6 months; 1 month under 2 years; 2 months otherwise (
 ee  probation   4 months, at most half of a fixed term of up to 8 months (TLS § 10[1])
     fixed term  5 years and a good reason (TLS § 9), chains (TLS § 10)
     non-compete 1 year, monthly compensation, in writing (TLS §§ 23 to 25)
-uk  probation   no statutory maximum found
+uk  probation   no maximum here; look up the qualifying period for unfair dismissal and decide before it ends (acas.org.uk)
+    fixed term  4 years of successive contracts, then permanent unless objectively justified (SI 2002/2034 reg. 8)
 all other EU    probation 6 months (Directive (EU) 2019/1152 Art. 8)"""
 
 MONTHS = {}
@@ -121,24 +123,64 @@ def read_date(text):
 def read_months(text):
     """'6 months' -> 6.0, '2 weeks' -> 0.46, '3 miesiące' -> 3.0. None if it cannot be read."""
     text = str(text or "").lower().strip()
-    found = re.search(r"(\d+(?:[.,]\d+)?|[^\W\d]+)[ -]+(month|miesi|week|tydz|tygod|day|dni|dzień|year|rok|lat)", text)
+    found = re.search(r"(-?\d[\d.,]*|[^\W\d]+)[ -]+(month|miesi|week|tydz|tygod|day|dni|dzień|year|rok|lat)", text)
     if not found:
         return None
     raw = found.group(1)
-    number = float(raw.replace(",", ".")) if raw[0].isdigit() else WORDS.get(raw)
-    if number is None:
+    count = WORDS.get(raw) if raw[0].isalpha() else number(raw)
+    if count is None:
         return None
     unit = found.group(2)
     if unit in ("month", "miesi"):
-        return number
+        return count
     if unit in ("week", "tydz", "tygod"):
-        return number * 7 / 30.4
-    return number * 12 if unit in ("year", "rok", "lat") else number / 30.4
+        return count * 7 / 30.4
+    return count * 12 if unit in ("year", "rok", "lat") else count / 30.4
+
+
+class Unclear(ValueError):
+    pass
+
+
+def number(raw):
+    """1500, 1500.50, 1500,50, 1 500,50 and 1.500,50 are clear. 1,500 and 1.500 are not, so they are refused."""
+    clean = re.sub(r"[\s\u00a0\u202f_']", "", str(raw))
+    if not isinstance(raw, (int, float)) and re.fullmatch(r"[-+]?[1-9]\d{0,2}[.,]\d{3}", clean):
+        raise Unclear(f"'{raw}' can mean two numbers. Write 1500 or 1500.50, without a thousands separator.")
+    if re.fullmatch(r"[-+]?\d*\.?\d+", clean):
+        return float(clean)
+    if re.fullmatch(r"[-+]?\d+,(\d{1,2}|\d{4,})", clean) or re.fullmatch(r"[-+]?0,\d+", clean):
+        return float(clean.replace(",", "."))
+    if re.fullmatch(r"[-+]?\d{1,3}(\.\d{3})+,\d+", clean):
+        return float(clean.replace(".", "").replace(",", "."))
+    if re.fullmatch(r"[-+]?\d{1,3}(,\d{3})+\.\d+", clean):
+        return float(clean.replace(",", ""))
+    raise Unclear(f"'{raw}' is not a clear number. Write 1500 or 1500.50, without a thousands separator.")
 
 
 def number_of(value):
-    found = re.search(r"\d+(?:[.,]\d+)?", str(value if value is not None else ""))
-    return float(found.group().replace(",", ".")) if found else None
+    """The first number in a value such as 40, '33,3' or '25 percent'. None if there is none."""
+    if isinstance(value, bool) or value is None:
+        return None
+    if isinstance(value, (int, float)):
+        return float(value)
+    found = re.search(r"[-+]?\d[\d.,]*", str(value))
+    return number(found.group().rstrip(".,")) if found else None
+
+
+def duration(value):
+    """Months from '12', 12, '12 months', '2 years' or '26 weeks'."""
+    return read_months(value) if read_months(value) is not None else number_of(value)
+
+
+def probation_days(text):
+    """French fixed terms count probation in days: '10 days' -> 10, '2 weeks' -> 14, '1 month' -> 30."""
+    months = read_months(text)
+    if months is None:
+        return None
+    if re.search(r"month|miesi|mois", str(text).lower()):
+        return months * 30
+    return round(months * 30.4)
 
 
 def term_months(start, end):
@@ -153,7 +195,7 @@ def term_months(start, end):
 
 
 def show(months):
-    return f"{months:.1f}".rstrip("0").rstrip(".") + (" month" if months == 1 else " months")
+    return f"{months:.2f}".rstrip("0").rstrip(".") + (" month" if months == 1 else " months")
 
 
 class Checker:
@@ -181,7 +223,7 @@ class Checker:
             empty = [k for k in keys if not filled(get(data or self.data, k))]
             where = source
             if point:
-                where = f"{source} {point[0]}" if source.startswith("KP art. 29 § 3") else self.source(point[0])
+                where = f"{source} {point[0]}".replace("pkt 1 pkt 2", "pkt 2") if source.startswith("KP art. 29 § 3") else self.source(point[0])
             if empty:
                 self.error(f"missing: {item} ({', '.join(empty)})", where)
             else:
@@ -194,7 +236,9 @@ class Checker:
         return directive if self.country == "other" else f"{directive}; national list: {ACT[self.country]}"
 
     def limit(self, what, value, maximum, source):
-        if value > maximum + 0.05:
+        if value <= 0:
+            self.error(f"{what} is {show(value)}: write a length above zero", source)
+        elif value > maximum + 1e-6:
             self.error(f"{what} is {show(value)}, the limit is {show(maximum)}", source)
         else:
             self.ok(f"{what}: {show(value)}, limit {show(maximum)}", source)
@@ -245,8 +289,19 @@ class Checker:
         if filled(self.data.get("start")) and not self.start:
             self.check(f"cannot read the start date {self.data.get('start')!r}: write it as 1 February 2027 or 2027-02-01")
         if signed and self.start and signed > self.start:
-            source = "KP art. 29 § 2" if self.country == "pl" else ("TzBfG § 14(4)" if self.country == "de" and self.kind == "fixed" else "Directive (EU) 2019/1152 Art. 5")
-            self.error("the contract is dated after the first working day", source)
+            late = (signed - self.start).days
+            strict = {"pl": "KP art. 29 § 2: in writing, or the terms confirmed in writing, before the person starts",
+                      "uk": "Employment Rights Act 1996 s. 1(2): the statement is due when the employment begins"}
+            if self.country == "de" and self.kind == "fixed":
+                strict["de"] = "TzBfG § 14(4), § 16: without written form before the start the contract is indefinite"
+            if self.country in strict:
+                self.error("the contract is dated after the first working day", strict[self.country])
+            elif late > 7:
+                self.error(f"the contract is dated {late} days after the first working day: the main terms are due within 7 days", "Directive (EU) 2019/1152 Art. 5(1)")
+            else:
+                self.check("the contract is dated after the first working day. The information has 7 days, but probation, a fixed term and a "
+                           "non-compete count only from a valid signature, and national law can want some items on day one"
+                           + (" (NachwG § 2(1): names, pay and hours)" if self.country == "de" else ""), "Directive (EU) 2019/1152 Art. 5(1)")
         if self.kind == "fixed" and filled(self.data.get("fixed_end")) and self.term is None:
             self.error("the fixed term cannot be calculated: end date unreadable or before the start", ACT[self.country])
 
@@ -264,7 +319,11 @@ class Checker:
             if is_true(data.get("fixed_exception")):
                 if not filled(data.get("fixed_reason")):
                     self.error("the exception needs its reason in the contract (fixed_reason)", "KP art. 29 § 1[1]")
-                self.check("objective reasons on the employer's side: notify the labour inspectorate within 5 working days", "KP art. 25[1] § 5")
+                ground = data.get("fixed_ground")
+                if ground not in ("replacement", "seasonal", "term_of_office", "objective"):
+                    self.error("name the ground (fixed_ground): replacement, seasonal, term_of_office or objective", "KP art. 25[1] § 4")
+                elif ground == "objective":
+                    self.check("notify the district labour inspector of the contract and its reasons within 5 working days of signing", "KP art. 25[1] § 5")
                 return
             self.limit("total length of fixed-term contracts", total, 33, "KP art. 25[1] § 1")
             if count > 3:
@@ -297,7 +356,10 @@ class Checker:
         elif country == "other":
             self.check("limits on successive fixed terms are national: look them up")
         else:
-            self.check("ask the lawyer about successive fixed terms and about the end of the term, which counts as a dismissal")
+            if count > 1 and total >= 48:
+                text = "four years or more on successive fixed terms: the contract counts as permanent unless the last renewal was objectively justified"
+                (self.check if reason else self.error)(text + (". Ask the lawyer whether the reason holds" if reason else ""), "SI 2002/2034 reg. 8")
+            self.check("the end of a fixed term counts as a dismissal: fair reason and procedure", "gov.uk/fixed-term-contracts")
         if country in ("de", "nl") and data.get("fixed_early_exit") is not True:
             self.check("nobody can give notice before the end date unless the contract says so",
                        "TzBfG § 15(4)" if country == "de" else "BW 7:667(3)")
@@ -321,6 +383,8 @@ class Checker:
                     maximum, source = (1 if planned < 6 else 2), "KP art. 25 § 2[2]"
                     if is_true(data.get("probation_extended")):
                         maximum, source = maximum + 1, "KP art. 25 § 2[3]"
+                elif is_true(data.get("probation_extended")):
+                    self.error("the extra month exists only before a planned fixed term shorter than 12 months", "KP art. 25 § 2[3]")
             elif is_true(data.get("probation_extended")):
                 self.error("the extra month exists only before a planned fixed term shorter than 12 months", "KP art. 25 § 2[3]")
             self.limit("probation", length, maximum, source)
@@ -336,9 +400,18 @@ class Checker:
             if self.kind == "fixed":
                 if self.term is None:
                     return
-                weeks = self.term * 30.4 / 7
-                maximum = min(weeks / 30.4, 14 / 30.4) if self.term <= 6.05 else 1
-                self.limit("probation in a fixed-term contract", length, maximum, "Code du travail Art. L1242-10")
+                weeks = ((self.end - self.start).days + 1) / 7
+                cap = 14 if self.term <= 6 else 30
+                maximum, days, source = min(int(weeks), cap), probation_days(data.get("probation_length")), "Code du travail Art. L1242-10"
+                if days <= 0:
+                    self.error("probation: write a length above zero", source)
+                elif days > maximum and days <= min(weeks + 1, cap):
+                    self.check(f"probation is {days:g} days in a term of {weeks:.1f} weeks: one day per full week gives {maximum}", source)
+                elif days > maximum:
+                    self.error(f"probation in this fixed term is {days:g} days, the limit is {maximum} (one day per week, at most "
+                               + ("two weeks)" if cap == 14 else "one month)"), source)
+                else:
+                    self.ok(f"probation: {days:g} days, limit {maximum}", source)
             elif not self.args.category:
                 self.check("name the category with --category worker, technician or manager: the limit is 2, 3 or 4 months", "Code du travail Art. L1221-19")
             else:
@@ -347,7 +420,7 @@ class Checker:
             if self.kind == "fixed":
                 if self.term is None:
                     return
-                if self.term <= 6.05:
+                if self.term <= 6:
                     self.error("no probation is allowed in a contract of six months or less: the clause is void", "BW 7:652")
                     return
                 self.limit("probation", length, 1 if self.term < 24 else 2, "BW 7:652")
@@ -355,11 +428,11 @@ class Checker:
                 self.limit("probation", length, 2, "BW 7:652")
         elif country == "ee":
             maximum = 4
-            if self.kind == "fixed" and self.term and self.term <= 8.05:
+            if self.kind == "fixed" and self.term and self.term <= 8:
                 maximum = min(4, self.term / 2)
             self.limit("probation", length, maximum, "TLS § 10[1]")
         elif country == "uk":
-            self.check("no statutory maximum found. From 1 January 2027 protection from unfair dismissal starts after six months in Great Britain, so decide well before", "business.gov.uk")
+            self.check("no maximum in this script. Open the qualifying period for unfair dismissal for the day the job may end, and decide before it is over", "acas.org.uk/dismissals/unfair-dismissal")
         else:
             self.limit("probation", length, 6, "Directive (EU) 2019/1152 Art. 8(1); national law may be stricter")
         if self.kind == "fixed" and country == "other":
@@ -367,9 +440,11 @@ class Checker:
 
     def noncompete(self):
         data, country = self.data, self.country
-        percent, months = number_of(data.get("noncompete_percent")), number_of(data.get("noncompete_months"))
+        percent, months = number_of(data.get("noncompete_percent")), duration(data.get("noncompete_months"))
         if months is None:
             self.error("the non-compete has no duration (noncompete_months)", "KP art. 101[2] § 1" if country == "pl" else "")
+        elif months <= 0:
+            self.error(f"the non-compete lasts {show(months)}: write a length above zero, or remove the clause (noncompete_months)", "")
         for key, what in (("noncompete_scope", "activity"), ("noncompete_area", "area"), ("noncompete_reason", "legitimate interest")):
             if not filled(data.get(key)):
                 self.error(f"the non-compete does not name the {what} ({key})", "BW 7:653" if country == "nl" and key == "noncompete_reason" else "")
@@ -379,13 +454,13 @@ class Checker:
         if country == "de":
             if percent is None or percent < 50:
                 self.error(f"compensation is {percent or 0:g} percent, the minimum is half of the last contractual benefits", "HGB § 74(2), GewO § 110")
-            if months:
+            if months and months > 0:
                 self.limit("non-compete", months, 24, "HGB § 74a(1), GewO § 110")
             self.check("the employee needs the document with your original signature", "HGB § 74(1)")
         elif country == "ee":
-            if months:
+            if months and months > 0:
                 self.limit("non-compete", months, 12, "TLS § 24")
-            if not percent:
+            if not percent or percent <= 0:
                 self.error("reasonable monthly compensation is required", "TLS § 24")
         elif country == "fr":
             if not percent:
@@ -394,11 +469,11 @@ class Checker:
         elif country == "nl":
             if self.kind == "fixed":
                 self.check("fixed term: the contract itself must explain why weighty business interests require it", "BW 7:653(2)")
-            self.check("a reform with a duration limit and compensation is before parliament: check its status")
+            self.check("open BW 7:653 on the day of signing: see whether it sets a maximum duration, compensation or a notice before you use the clause", "wetten.overheid.nl")
         else:
             if not percent:
                 self.check("a non-compete without compensation: valid in few countries, ask the lawyer")
-            self.check("the rules for this clause were not verified for this country")
+            self.check("the limits of this clause are national law and case law: the lawyer in the country names them")
 
     def hours(self):
         hours = number_of(self.data.get("hours_week"))
@@ -435,6 +510,9 @@ class Checker:
         if is_true(self.data.get("after")):
             percent = number_of(self.data.get("noncompete_percent"))
             self.need([("important information the employee knows", ["secrets"]), ("duration", ["noncompete_months"])], "KP art. 101[2] § 1")
+            months = duration(self.data.get("noncompete_months"))
+            if filled(self.data.get("noncompete_months")) and (months is None or months <= 0):
+                self.error(f"the ban has no usable length: {self.data.get('noncompete_months')!r}", "KP art. 101[2] § 1")
             if percent is None or percent < 25:
                 self.error(f"compensation is {percent or 0:g} percent, the minimum is 25 percent", "KP art. 101[2] § 3")
             else:
@@ -459,7 +537,7 @@ def main():
     parser.add_argument("--conditions", help="Poland: JSON data of employment-conditions.pl")
     parser.add_argument("--category", choices=("worker", "technician", "manager"), help="France: category for the probation limit")
     parser.add_argument("--contracts", type=int, help="number of fixed-term contracts with this person, this one included")
-    parser.add_argument("--total-months", type=float, help="length of all fixed-term contracts together, this one included")
+    parser.add_argument("--total-months", type=number, help="length of all fixed-term contracts together, this one included")
     parser.add_argument("--new-company", action="store_true", help="Germany: the company is in its first four years")
     parser.add_argument("--limits", action="store_true", help="print the limits and stop")
     parser.add_argument("--verbose", action="store_true", help="also show what passed")
@@ -486,11 +564,15 @@ def main():
     if "during" in data or "after" in data:
         if country != "pl":
             parser.error("this looks like the Polish non-compete agreement: use --country pl")
-        checker.separate_noncompete()
+        work = [checker.separate_noncompete]
     else:
-        checker.run()
-        if extra:
-            checker.conditions(extra)
+        work = [checker.run] + ([lambda: checker.conditions(extra)] if extra else [])
+    try:
+        for step in work:
+            step()
+    except Unclear as problem:
+        print(problem, file=sys.stderr)
+        return 2
     errors = sum(1 for level, *_ in checker.lines if level == "ERROR")
     for level in ("ERROR", "CHECK", "OK"):
         for _, text, source in [l for l in checker.lines if l[0] == level]:

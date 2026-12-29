@@ -1,6 +1,6 @@
 # Interface copy rules
 
-Load this in workflow steps 6 to 9. Written in December 2026. All product examples are made up.
+Load this in workflow steps 6 to 9. All product examples are made up.
 
 ## Why it matters: two stories from the first Macintosh
 
@@ -120,23 +120,23 @@ When something takes more than a few seconds, say what is happening and how long
 
 ## Declines and persuasion
 
-A decline button that shames ("No thanks, I prefer losing money") damages trust. Offer a neutral "No thanks". The same goes for hiding the cancel route, pre-ticked boxes and countdowns that reset. Consumer and platform law in the EU restricts such manipulative designs. We did not open those provisions for this skill, so do not cite an article: leave the patterns out and hand questions to `terms-of-service`.
+A decline button that shames ("No thanks, I prefer losing money") damages trust. Offer a neutral "No thanks". The same goes for hiding the cancel route, pre-ticked boxes and countdowns that reset. Law restricts such designs: Directive 2005/29/EC (Art. 5 to 9) towards consumers, Regulation (EU) 2022/2065 (Art. 25) for online platforms, Directive 2011/83/EU (Art. 22) for pre-ticked extra payments. Leave the patterns out; `honest-marketing` has the checklist.
 
 ## The button whose text the law decides
 
 When a consumer places an order that has to be paid for through a website or app, Directive 2011/83/EU Art. 8(2) requires that the consumer explicitly acknowledges the duty to pay. If the order is placed with a button, the button must be labelled in an easily legible way only with the words "order with obligation to pay" or an equally unambiguous wording. If the trader does not comply, the consumer is not bound by the contract or order. The same paragraph requires the main characteristics, total price and duration to be shown directly before the order is placed. Art. 8(3) asks for delivery restrictions and accepted means of payment to be stated at the latest at the start of the ordering process.
 
-National wording, from the cookbook article (marked there as not yet reviewed by a lawyer; we opened the Directive, not the national acts):
+National wording. Open the article of each country sold to before the button text is final, and note page and day in the copy deck. Not reviewed by a lawyer.
 
-| Country | Wording |
-|---|---|
-| pl | The act gives "zamówienie z obowiązkiem zapłaty" as the model. "Kupuję i płacę" is shorter and says the same |
-| de | The Civil Code (BGB § 312j) gives "zahlungspflichtig bestellen" as the model |
-| fr | "Commande avec obligation de paiement" or a similar phrase that leaves no doubt |
-| nl | The authority ACM's checklist: "Bestellen" alone is not enough, "Bestel en betaal" is |
-| ee | The Law of Obligations Act requires the words for "order with obligation to pay" or an equally clear phrase. Settle the Estonian wording with someone who knows local consumer law |
-| uk | The Consumer Contracts Regulations 2013 (reg. 14) give "order with obligation to pay" as the model |
-| other | In the EU the rule comes from Art. 8(2). Find the words in the national act that implements the Directive |
+| Country | Article | Wording |
+|---|---|---|
+| pl | [Consumer rights act](https://api.sejm.gov.pl/eli/acts/DU/2026/1244/text.pdf), Art. 17(3) | The act gives "zamówienie z obowiązkiem zapłaty" as the model. "Kupuję i płacę" is shorter and says the same |
+| de | [BGB § 312j(3)](https://www.gesetze-im-internet.de/bgb/__312j.html); without it no contract, § 312j(4) | The act gives "zahlungspflichtig bestellen" as the model |
+| fr | Code de la consommation, Art. L. 221-14, on [Légifrance](https://www.legifrance.gouv.fr/); explained by [Service-Public](https://entreprendre.service-public.gouv.fr/vosdroits/F23455) | "Commande avec obligation de paiement" or a similar phrase that leaves no doubt |
+| nl | [BW Art. 6:230v(3)](https://wetten.overheid.nl/jci1.3:c:BWBR0005289&boek=6&artikel=230v) | The authority ACM's checklist: "Bestellen" alone is not enough, "Bestel en betaal" is |
+| ee | [Law of Obligations Act](https://www.riigiteataja.ee/public-api/api/v1/en/akt/525112025001/blob-html) § 62²(3) | The act requires the words for "order with obligation to pay" or an equally clear phrase. Settle the Estonian wording with someone who knows local consumer law |
+| uk | [Consumer Contracts Regulations 2013](https://www.legislation.gov.uk/uksi/2013/3134/regulation/14), reg. 14 | The regulations give "order with obligation to pay" as the model |
+| other | the national act for Directive 2011/83/EU | In the EU the rule comes from Art. 8(2). Find the words in the national act that implements the Directive |
 
 "Next", "Confirm", "Continue" and "Complete order" do not say that money is owed. If the founder wants wording of their own, a lawyer should see it together with the whole order screen.
 

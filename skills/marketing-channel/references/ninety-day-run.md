@@ -1,6 +1,6 @@
 # Running the bet: thresholds, rhythm, numbers, verdict
 
-Knowledge checked on 2026-12-24. Load this in workflow steps 4 to 7.
+Load this in workflow steps 4 to 7.
 
 ## 1. Why the thresholds are written first
 

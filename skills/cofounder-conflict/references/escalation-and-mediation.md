@@ -103,16 +103,18 @@ Then go to `departure.md`.
 
 ## 7. Why court is a weak fallback, by country
 
-A case takes time, and meanwhile the company loses customers and people. These are the routes we could confirm in the statutes. None is a recommendation to sue.
+A case takes time, and meanwhile the company loses customers and people. These are the routes in the statutes. Open the article before you name one to the founder. None is a recommendation to sue.
 
 | Country | Route | Source | Limit |
 |---|---|---|---|
-| pl | for important reasons a court can exclude a shareholder at the request of all the others, if they hold more than half of the capital; a shareholder or a member of a company body can ask a court to dissolve the company if its purpose has become impossible or for other important reasons in the company's relations | commercial companies code, Art. 266 and 271 | at 50/50 nobody has more than half |
-| de | shareholders holding together at least one tenth of the share capital can sue for dissolution of a GmbH if its purpose has become impossible or for other important reasons in the company's circumstances | GmbHG § 61(1) and (2) | dissolution ends the company; a last resort |
-| uk | a member can petition the court on the ground that the company's affairs are conducted in a manner unfairly prejudicial to members' interests | Companies Act 2006, s. 994 | a court case: ask a solicitor about time, cost and likely orders |
-| uk | a director can be removed by ordinary resolution at a meeting, with special notice, whatever their contract says, keeping any claim to compensation | Companies Act 2006, s. 168 | at 50/50 an ordinary resolution cannot pass against the other's vote |
-| ee | where there is no supervisory board, shareholders with at least one tenth of the share capital can ask a court to remove a management board member for good reason; shareholders can remove a board member by resolution for any reason | Commercial Code § 184(3) and (5) | a resolution needs more than half of the votes represented (§ 174(1)) |
-| fr, nl, other | not confirmed for this skill | | ask a lawyer: "what can a 50% shareholder do if the other blocks every decision, and how long does it take?" |
+| pl | for important reasons a court can exclude a shareholder at the request of all the others, if they hold more than half of the capital; a shareholder or a member of a company body can ask a court to dissolve the company if its purpose has become impossible or for other important reasons in the company's relations | [commercial companies code](https://api.sejm.gov.pl/eli/acts/DU/2000/1037/text/U/D20001037Lj.pdf), Art. 266 and 271 | at 50/50 nobody has more than half |
+| de | shareholders holding together at least one tenth of the share capital can sue for dissolution of a GmbH if its purpose has become impossible or for other important reasons in the company's circumstances | [GmbHG § 61(1) and (2)](https://www.gesetze-im-internet.de/gmbhg/__61.html) | dissolution ends the company; a last resort |
+| uk | a member can petition the court on the ground that the company's affairs are conducted in a manner unfairly prejudicial to members' interests | [Companies Act 2006, s. 994](https://www.legislation.gov.uk/ukpga/2006/46/section/994) | a court case: ask a solicitor about time, cost and likely orders |
+| uk | a director can be removed by ordinary resolution at a meeting, with special notice, whatever their contract says, keeping any claim to compensation | [Companies Act 2006, s. 168](https://www.legislation.gov.uk/ukpga/2006/46/section/168) | at 50/50 an ordinary resolution cannot pass against the other's vote |
+| ee | where there is no supervisory board, shareholders with at least one tenth of the share capital can ask a court to remove a management board member for good reason; shareholders can remove a board member by resolution for any reason | Commercial Code § 184(3) and (5), in [Riigi Teataja](https://www.riigiteataja.ee/en/) | a resolution needs more than half of the votes represented (§ 174(1)) |
+| nl | holders of at least one third of the issued capital can ask a court to order a shareholder whose conduct seriously harms the company to transfer the shares; a shareholder harmed by the conduct of others can ask to be bought out | Dutch Civil Code [Art. 2:336](https://wetten.overheid.nl/jci1.3:c:BWBR0003045&boek=2&artikel=336) and [2:343](https://wetten.overheid.nl/jci1.3:c:BWBR0003045&boek=2&artikel=343) | conduct has to be proved. Ask also about an inquiry into the company's affairs (Art. 2:345 and 2:346) |
+| fr | look up dissolution by a court for good cause, such as a disagreement that paralyses the company | Code civil Art. 1844-7, on [Légifrance](https://www.legifrance.gouv.fr/) | dissolution ends the company; ask about a temporary administrator first |
+| other | the companies act of the country | | ask a lawyer: "what can a 50% shareholder do if the other blocks every decision, and how long does it take?" |
 
 The practical conclusion is the same everywhere: at an equal split, the law will not rescue the company quickly. The ladder and a written deadlock rule are the real protection.
 

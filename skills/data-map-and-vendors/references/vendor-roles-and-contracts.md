@@ -23,7 +23,7 @@ The EDPB's Guidelines 07/2020 reserve the essential decisions to the controller:
 | Advertising pixel, social plug-in | joint controllers for collection and sending | always |
 | Sign-in button | the provider is controller for its account; you are for what you receive | you also load its script on every page |
 | Maps, video | often own controller. Google's controller-to-controller terms list services where both sides act independently | the vendor offers a processor contract for the paid version |
-| Bot check | changes by vendor and over time. Google's reCAPTCHA documentation says that Google acts as processor since 2 April 2026; Cloudflare's Turnstile addendum describes both roles | read the current page, note the date |
+| Bot check | differs by vendor and changes. Google's [reCAPTCHA FAQ](https://docs.cloud.google.com/recaptcha/docs/faq) describes Google as processor for the site; Cloudflare's Turnstile addendum describes both roles | read the page and the contract, note page and day. A processor role does not settle the cookie: that is `cookie-consent` |
 | AI model through a business API | processor | a consumer account is used, or inputs may be used to improve the model |
 | AI observability, vector store | processor holding full text | nobody listed it |
 | Integration the customer connects with its own account | not your vendor: the customer's | you hold the account |

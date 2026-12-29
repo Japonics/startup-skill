@@ -1,6 +1,6 @@
 # The working documents: records, vendors, breaches, requests
 
-Checked on 24 December 2026. Not yet reviewed by a lawyer. A DPA is a set of promises. These four documents are how a small company keeps them.
+Open the text behind each rule before you rely on it (links here and in `official-sources.md`), check that it applies today, and write the page and the day into the result. Not reviewed by a lawyer. A DPA is a set of promises. These four documents are how a small company keeps them.
 
 ## Contents
 
@@ -13,7 +13,7 @@ Checked on 24 December 2026. Not yet reviewed by a lawyer. A DPA is a set of pro
 
 ## 1. Records of processing (Art. 30)
 
-**Who must keep them.** Art. 30(5) exempts organisations with fewer than 250 people, but not for processing that is not occasional, that is likely to pose a risk to people, or that includes special categories of data or criminal records. CNIL's guidance (opened 24 December 2026) calls the exemption narrow and gives payroll and customer management as examples of non-occasional processing. A startup with customer accounts keeps records.
+**Who must keep them.** Art. 30(5) exempts organisations below a headcount: read the number and the conditions there. The exemption does not hold for processing that is not occasional, that is likely to pose a risk to people, or that includes special categories of data or criminal records. [CNIL's guidance](https://www.cnil.fr/fr/RGPD-le-registre-des-activites-de-traitement) calls the exemption narrow and gives payroll and customer management as examples of non-occasional processing. A startup with customer accounts keeps records.
 
 **Two records, if the company has both roles.** CNIL recommends keeping them separate.
 
@@ -108,7 +108,7 @@ Rules that keep it honest:
 | fr | CNIL | Publishes record templates and sample clauses |
 | nl | Autoriteit Persoonsgegevens (AP) | |
 | ee | Andmekaitse Inspektsioon (AKI) | |
-| uk | Information Commissioner's Office (ICO); the cookbook notes it is formally the Information Commission since September 2026 | UK GDPR has the same 72-hour rule. Most controllers pay the ICO a yearly data protection fee: check the amount on its site |
+| uk | Information Commission (still called ICO, ico.org.uk) | UK GDPR has the same 72-hour rule. Most controllers pay the ICO a yearly data protection fee: check the amount on its site |
 | other | The EDPB's list of members links every national authority | Norway, Iceland and Liechtenstein apply the GDPR |
 
 ## 6. Mistakes seen most often

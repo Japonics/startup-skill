@@ -33,11 +33,13 @@
   "approval_days": 5,
   "secret_years": 2,
   "liability_cap": "EUR 10,000",
+  "gross_unlimited": true,
   "end_date": "31 December 2027",
   "review_date": "1 November 2027",
   "target": "15 paying customers introduced",
   "notice": "30 days'",
   "brand_stop": 30,
   "governing_law": "Estonian",
-  "courts": "Tallinn"
+  "courts": "Tallinn",
+  "signature": "electronic"
 }

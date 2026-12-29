@@ -26,69 +26,63 @@
     "topic": "EU law",
     "sources": [
       {
-        "title": "Directive 2002/58/EC (ePrivacy), consolidated",
-        "url": "https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02002L0058-20091219",
+        "title": "Directive 2002/58/EC (ePrivacy)",
+        "url": "https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX:32002L0058",
         "note": "Art. 5(3) access to devices; Art. 13 electronic mail for direct marketing and the exception for own similar products.",
         "opened": "2026-12-25"
       },
       {
         "title": "Court of Justice, C-654/23, Inteligo Media",
-        "url": "https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:62023CJ0654",
+        "url": "https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX:62023CJ0654",
         "note": "Newsletter with a free account as direct marketing, sale context, relation to GDPR Art. 6.",
         "opened": "2026-12-25"
       },
       {
         "title": "Regulation (EU) 2016/679 (GDPR)",
-        "url": "https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:32016R0679",
+        "url": "https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX:32016R0679",
         "note": "Art. 6, 17, 21.",
         "opened": "2026-12-25"
       },
       {
-        "title": "Directive 2005/29/EC (unfair commercial practices), consolidated",
-        "url": "https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02005L0029-20220528",
+        "title": "Directive 2005/29/EC (unfair commercial practices)",
+        "url": "https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX:32005L0029",
         "note": "Art. 9(d) obstacles to ending a contract; Annex I on persistent solicitations.",
         "opened": "2026-12-25"
       },
       {
-        "title": "Directive 93/13/EEC (unfair terms), consolidated",
-        "url": "https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:01993L0013-20220528",
+        "title": "Directive 93/13/EEC (unfair terms)",
+        "url": "https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX:31993L0013",
         "note": "Annex point 1(g) and (h): ending without notice, unreasonably early deadlines.",
         "opened": "2026-12-25"
       },
       {
         "title": "Directive (EU) 2019/770 (digital content and services)",
-        "url": "https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:32019L0770",
+        "url": "https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX:32019L0770",
         "note": "Art. 16: content created by the consumer after the end of the contract.",
         "opened": "2026-12-25"
       },
       {
         "title": "Regulation (EU) 2019/1150 (platforms and business users)",
-        "url": "https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:32019R1150",
+        "url": "https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX:32019R1150",
         "note": "Art. 4: 30 days and reasons before ending the service.",
         "opened": "2026-12-25"
       },
       {
         "title": "Regulation (EU) 2022/2065 (Digital Services Act)",
-        "url": "https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:32022R2065",
+        "url": "https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX:32022R2065",
         "note": "Art. 17: statement of reasons.",
         "opened": "2026-12-25"
       },
       {
         "title": "European Parliament: Digital Fairness Act, legislative train",
         "url": "https://www.europarl.europa.eu/legislative-train/package-consumer-package/file-digital-fairness-act",
-        "note": "Status: proposal COM(2026) 1100 of 11 November 2026, easier cancellation and reminders.",
+        "note": "Where to read the stage of the proposal COM(2026) 1100 on easier cancellation and reminders.",
         "opened": "2026-12-25"
       },
       {
         "title": "Freshfields: Subscriptions under the proposed Digital Fairness Act",
         "url": "https://www.freshfields.com/en/our-thinking/blogs/technology-quotient/eu-consumer-package-1-subscriptions-under-the-proposed-digital-fairness-act-102oepl",
         "note": "Secondary source on the content of the proposal; the proposal's own text was not opened.",
-        "opened": "2026-12-25"
-      },
-      {
-        "title": "UK: DMCC Act 2024 (Commencement No. 4) Regulations 2026, SI 2026/1365",
-        "url": "https://www.legislation.gov.uk/uksi/2026/1365/made",
-        "note": "Reg. 2: the subscription contracts chapter starts on 1 January 2027.",
         "opened": "2026-12-25"
       }
     ]
@@ -109,13 +103,13 @@
         "opened": "2026-12-25"
       },
       {
-        "title": "Germany: Federal Court of Justice, 10 July 2018, VI ZR 225/17",
+        "title": "Germany: Federal Court of Justice, VI ZR 225/17",
         "url": "https://datenbank.nwb.de/Dokument/757149/",
         "note": "A satisfaction request in the invoice e-mail is advertising.",
         "opened": "2026-12-25"
       },
       {
-        "title": "Germany: DSK guidance on direct marketing, February 2022",
+        "title": "Germany: DSK guidance on direct marketing",
         "url": "https://www.datenschutzkonferenz-online.de/media/oh/OH-Werbung_Februar%202022_final.pdf",
         "note": "Satisfaction requests seen as advertising.",
         "opened": "2026-12-25"
@@ -163,9 +157,21 @@
         "opened": "2026-12-25"
       },
       {
+        "title": "UK: DMCC Act 2024 (Commencement No. 4) Regulations 2026, SI 2026/1365",
+        "url": "https://www.legislation.gov.uk/uksi/2026/1365/made",
+        "note": "Reg. 2: start of the subscription contracts chapter and the contracts it covers.",
+        "opened": "2026-12-25"
+      },
+      {
+        "title": "Germany: Federal Court of Justice, press release on I ZR 200/25",
+        "url": "https://www.bundesgerichtshof.de/SharedDocs/Pressemitteilungen/DE/2026/2026128.html",
+        "note": "The content of the confirmation page in § 312k(2) BGB is exhaustive: no information on alternatives such as pausing.",
+        "opened": "2026-12-28"
+      },
+      {
         "title": "UK: Consumer Subscription Contracts (Cancellation and Information) Regulations 2026, SI 2026/1275",
         "url": "https://www.legislation.gov.uk/uksi/2026/1275/made",
-        "note": "In force 1 January 2027; reg. 32 to 36.",
+        "note": "Reg. 32 to 36: ending a contract online, notices.",
         "opened": "2026-12-25"
       },
       {
@@ -175,7 +181,7 @@
         "opened": "2026-12-25"
       },
       {
-        "title": "Spain: Ley 10/2025, consolidated",
+        "title": "Spain: Ley 10/2025",
         "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2025-26698",
         "note": "Final provision 3 changes art. 97(1)(p) of the consumer act: notice 15 days before the deadline to stop a renewal.",
         "opened": "2026-12-25"

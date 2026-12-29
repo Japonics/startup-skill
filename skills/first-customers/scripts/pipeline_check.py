@@ -36,6 +36,7 @@ import csv
 import datetime as dt
 import json
 import math
+import re
 import sys
 
 STAGES = ["list", "contacted", "conversation", "need", "offer", "decision", "customer", "not_now"]
@@ -45,6 +46,32 @@ ELECTRONIC_HINTS = ("email", "e-mail", "mail", "sms", "text", "phone", "call", "
                     "whatsapp", "messenger", "dm", "message")
 # Order used to decide how far a row has travelled.
 REACHED = {s: i for i, s in enumerate(["list", "contacted", "conversation", "need", "offer", "decision", "customer"])}
+
+
+def share(raw):
+    """A rate between 0 and 1. Accepts 0.3, 0,3 and 30%."""
+    text = re.sub(r"[\s\u00a0\u202f]", "", raw)
+    percent = text.endswith("%")
+    text = text.rstrip("%").replace(",", ".")
+    if not re.fullmatch(r"\d*\.?\d+", text):
+        raise argparse.ArgumentTypeError("write a share such as 0.3, 0,3 or 30%% (got '%s')" % raw)
+    value = float(text) / (100 if percent else 1)
+    if not 0 < value <= 1:
+        raise argparse.ArgumentTypeError("a share is above 0 and at most 1 (got '%s')" % raw)
+    return value
+
+
+def whole(raw):
+    if not re.fullmatch(r"\d+", raw) or int(raw) < 1:
+        raise argparse.ArgumentTypeError("write a whole number from 1 (got '%s')" % raw)
+    return int(raw)
+
+
+def day(raw):
+    try:
+        return dt.date.fromisoformat(raw)
+    except ValueError:
+        raise argparse.ArgumentTypeError("write the day as YYYY-MM-DD (got '%s')" % raw)
 
 
 def parse_date(value):
@@ -90,7 +117,7 @@ def label(row):
 
 def check(args):
     fields, rows = read_rows(args.file)
-    today = dt.date.fromisoformat(args.today) if args.today else dt.date.today()
+    today = args.today or dt.date.today()
     problems = {
         "missing_columns": [c for c in REQUIRED if c not in fields],
         "unknown_stage": [],
@@ -282,17 +309,17 @@ def main():
 
     p_check = sub.add_parser("check", help="report overdue steps, gaps and stage counts")
     p_check.add_argument("file", help="path to the pipeline CSV")
-    p_check.add_argument("--today", help="date to compare against, YYYY-MM-DD (default: today)")
+    p_check.add_argument("--today", type=day, help="date to compare against, YYYY-MM-DD (default: today)")
     p_check.add_argument("--json", action="store_true", help="print JSON")
     p_check.set_defaults(func=check)
 
     p_funnel = sub.add_parser("funnel", help="work backwards from a customer target")
-    p_funnel.add_argument("--customers", type=int, required=True, help="customers you want to win")
-    p_funnel.add_argument("--reply", type=float, default=0.25, help="share of people contacted who reply positively (default 0.25, a placeholder)")
-    p_funnel.add_argument("--talk", type=float, default=0.7, help="share of positive replies that become a conversation (default 0.7, a placeholder)")
-    p_funnel.add_argument("--offer", type=float, default=0.5, help="share of conversations that reach an offer with a price (default 0.5, a placeholder)")
-    p_funnel.add_argument("--win", type=float, default=0.3, help="share of offers that become paying customers (default 0.3, a placeholder)")
-    p_funnel.add_argument("--days", type=int, default=10, help="working days available (default 10, two weeks)")
+    p_funnel.add_argument("--customers", type=whole, required=True, help="customers you want to win")
+    p_funnel.add_argument("--reply", type=share, default=0.25, help="share of people contacted who reply positively (default 0.25, a placeholder)")
+    p_funnel.add_argument("--talk", type=share, default=0.7, help="share of positive replies that become a conversation (default 0.7, a placeholder)")
+    p_funnel.add_argument("--offer", type=share, default=0.5, help="share of conversations that reach an offer with a price (default 0.5, a placeholder)")
+    p_funnel.add_argument("--win", type=share, default=0.3, help="share of offers that become paying customers (default 0.3, a placeholder)")
+    p_funnel.add_argument("--days", type=whole, default=10, help="working days available (default 10, two weeks)")
     p_funnel.add_argument("--from-pipeline", help="estimate rates from this pipeline CSV where it has data")
     p_funnel.add_argument("--json", action="store_true", help="print JSON")
     p_funnel.set_defaults(func=funnel)

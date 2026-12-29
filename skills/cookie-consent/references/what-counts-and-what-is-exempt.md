@@ -1,6 +1,6 @@
 # What counts, and what is exempt
 
-Checked on 24 December 2026. The cookbook article this rests on has not yet been reviewed by a lawyer. Classification of a single entry is a legal judgement: the tables below give the usual view and the reason, not a ruling for the founder's site.
+The cookbook article this rests on has not yet been reviewed by a lawyer. Classification of a single entry is a legal judgement: the tables below give the usual view and the reason, not a ruling for the founder's site.
 
 ## Contents
 
@@ -16,11 +16,11 @@ Checked on 24 December 2026. The cookbook article this rests on has not yet been
 
 Directive 2002/58/EC, Art. 5(3): storing information on a user's device, or reading information already stored there, is allowed only after the user has been given clear information about the purposes and has consented. Two cases need no consent: storage or access whose sole purpose is to carry out a transmission over a network, and storage or access that is strictly necessary to provide a service the user explicitly asked for. Each country wrote this into its own law, so the provision you cite is national (see `law-by-country.md`). What valid consent looks like comes from the GDPR: Art. 4(11) and Art. 7.
 
-The legal basis for the storing or reading can never be "legitimate interest". The authorities' taskforce confirmed this in 2023 (EDPB Cookie Banner Taskforce report, paragraph 24). It also noted that if consent was needed and was not validly obtained, the processing that follows cannot be lawful under the GDPR either.
+The legal basis for the storing or reading can never be "legitimate interest". The authorities' taskforce confirmed this (EDPB Cookie Banner Taskforce report, paragraph 24). It also noted that if consent was needed and was not validly obtained, the processing that follows cannot be lawful under the GDPR either.
 
 ## 2. When the rule applies: three tests
 
-The European Data Protection Board set these out in Guidelines 2/2023 (version 2.0, 7 October 2024). All three must be met.
+The European Data Protection Board set these out in [Guidelines 2/2023](https://www.edpb.europa.eu/our-work-tools/our-documents/guidelines/guidelines-22023-technical-scope-art-53-eprivacy-directive_en) (version 2.0). All three must be met.
 
 | Test | Meaning | Note |
 |---|---|---|
@@ -82,7 +82,7 @@ Tests to apply, in this order:
 | Web fonts and scripts from a third-party CDN | Not a storage question if nothing is stored | It still sends the IP address to the third party: a GDPR transfer point. Self-host to remove the question |
 | Chat widget | Consent before it loads, or load when the user clicks "chat" | Once the user opens the chat, a session entry is their request |
 | Payment provider on the checkout page | Strictly necessary on the checkout step | Not on every page of the site |
-| CAPTCHA from an advertising company | Consent, or replace | The provider's own use of the data defeats the "sole purpose" test |
+| CAPTCHA or bot check | Depends on the provider's role and use. Unclear: consent, or replace | Exempt only if it does nothing but secure the form the visitor uses and the provider acts as processor without purposes of its own. If the provider uses the data for itself, the "sole purpose" test fails. A processor role alone does not exempt it: the cookie still has to be necessary. Read the role on the provider's page ([reCAPTCHA FAQ](https://docs.cloud.google.com/recaptcha/docs/faq), or `data-map-and-vendors`), note page and day, load it only on the form page |
 | Email open and click tracking | Consent | Tracking pixel and tracking link, see section 3 |
 | Mobile app analytics and advertising SDKs | Same rules as the web | Device identifiers are information on the device |
 

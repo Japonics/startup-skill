@@ -6,9 +6,9 @@ Date: [date]. Application timetable read on [Commission timeline / EUR-Lex, Art.
 
 | # | Use | Role | Duty in plain words | Article | Starts to apply (page, day read) | Status | Owner | Evidence kept |
 |---|---|---|---|---|---|---|---|---|
-| 1 | All | Provider and deployer | Support staff's AI literacy: log of tools, people, what was covered | Art. 4 | [in force, confirmed on ...] | applies now | [name] | ai-literacy-log.md |
-| 2 | [Support assistant] | Provider | Tell people at the first message that they are talking to AI | Art. 50(1), (5) | [in force, confirmed on ...] | applies now | [name] | screenshot, date |
-| 3 | [Image generation] | Provider | Machine-readable marking of outputs | Art. 50(2) | [in force, confirmed on ...] | applies now | [name] | technical note |
+| 1 | All | Provider and deployer | Support staff's AI literacy: log of tools, people, what was covered | Art. 4 | [date and page, read on ...] | [applies now / from (date)] | [name] | ai-literacy-log.md |
+| 2 | [Support assistant] | Provider | Tell people at the first message that they are talking to AI | Art. 50(1), (5) | [date and page, read on ...] | [applies now / from (date)] | [name] | screenshot, date |
+| 3 | [Image generation] | Provider | Machine-readable marking of outputs | Art. 50(2) | [date and page, read on ...] | [applies now / from (date)] | [name] | technical note |
 | 4 | [Candidate ranking, planned] | Provider | High-risk requirements, or redesign, or drop | Art. 6(2), Annex III 4(a), Chapter III | [date from Art. 113(c)(i), read on ...] | decision needed by [date] | [name] | lawyer-brief.md |
 
 Status values: applies now / from [date] / depends on [fact].

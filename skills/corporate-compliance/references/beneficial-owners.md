@@ -1,31 +1,34 @@
 # Beneficial owners: find, file, keep current
 
-A natural person who in the end owns or controls the company. Every registered company reports, also one founder with 100 percent. Texts read on 2026-12-27.
+A natural person who in the end owns or controls the company. Every registered company reports, also one founder with 100 percent. Open the page in the last column before you file, and note the day.
 
-## Today, by country
+## The national register, by country
 
 | Country | Register | Threshold | When | Source |
 |---|---|---|---|---|
-| pl | CRBR, online, free, signed by a person who may represent the company | more than 25 percent of shares or votes | 14 days from the register entry and from each change; Saturdays and public holidays not counted | AML act art. 2, 58 to 61, 153 |
-| de | Transparenzregister | more than 25 percent | without delay; data obtained, kept and updated | GwG § 3, 19, 20 |
-| fr | guichet unique, no longer open to everybody | more than 25 percent; otherwise the legal representative | at registration; change within 30 days | Entreprendre Service Public |
-| nl | UBO register at KVK | more than 25 percent | at registration and after a change | business.gov.nl |
-| ee | e-Business Register | confirm | at formation; confirm the period for changes | not confirmed |
-| uk | Companies House, "people with significant control", identity verified | more than 25 percent, or control in another way | at formation; change within 14 days | GOV.UK |
-| other | national register | ask | ask | Directive (EU) 2024/1640 Art. 10 |
+| pl | CRBR, online, free, signed by a person who may represent the company | more than 25 percent of shares or votes | 14 days from the register entry; for a change, 14 days from its entry in the KRS, or from the change itself when it needs no entry; Saturdays and public holidays not counted | [AML act](https://api.sejm.gov.pl/eli/acts/DU/2018/723/text/U/D20180723Lj.pdf) art. 2, 58 to 61, 153 |
+| de | Transparenzregister | more than 25 percent | without delay; data obtained, kept and updated | [GwG](https://www.gesetze-im-internet.de/gwg_2017/) § 3, 19, 20 |
+| fr | guichet unique, not open to everybody | more than 25 percent; otherwise the legal representative | at registration; change within 30 days | [Service Public, F36703](https://entreprendre.service-public.gouv.fr/vosdroits/F36703) |
+| nl | UBO register at KVK | more than 25 percent | at registration; a change within one week | [Handelsregisterwet 2007](https://wetten.overheid.nl/BWBR0021777/) art. 15a, 19 and 20(2) |
+| ee | e-Business Register | see § 9 of the act | at formation; a change within 30 days after the company learns of it (§ 77(5)); unchanged data is confirmed with the annual report (§ 77(6)) | Money Laundering and Terrorist Financing Prevention Act on [Riigi Teataja](https://www.riigiteataja.ee/en/) |
+| uk | Companies House, "people with significant control", identity verified | more than 25 percent, or control in another way | at formation; change within 14 days. Directors and these people verify their identity ([when and how](https://www.gov.uk/guidance/verifying-your-identity-for-companies-house)) | [GOV.UK](https://www.gov.uk/guidance/people-with-significant-control-pscs) |
+| other | national register | ask | ask | [Directive (EU) 2024/1640](https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX:32024L1640) Art. 10 |
 
-Fines for missing or false data are high in every country. In Poland they reach the company and also the owner who does not give the data (art. 60a, 153). Filing by the accountant with the accountant's own signature is a common mistake there: the law names the person who represents the company.
+Fines for missing or false data are high in every country. In Poland they reach the company and also the owner who does not give the data (art. 60a, 153). The Polish act names the person who represents the company as the one who files (art. 61), so an accountant's own signature is a common mistake.
 
-## From 10 July 2027
+## The EU regulation
 
-Regulation (EU) 2024/1624 applies directly in every EU state (Art. 90). Four changes matter to a startup:
+[Regulation (EU) 2024/1624](https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX:32024R1624) binds directly in every EU state from the day named in its Art. 90. Open that article first:
 
-1. **25 percent or more** (Art. 52). Four founders with a quarter each report nobody by shares today and four people then. An investor with exactly 25 percent appears as well.
-2. **Changes within 28 calendar days** at the latest (Art. 63(2)). A shorter national period may stay until the state changes its act: follow the shorter one.
+- **the day has not come:** the national threshold above decides what you file. Put the day into the calendar, a reminder a month earlier, and prepare the list below;
+- **the day has passed:** use the list below, and read the national act for the register, the form and a shorter time limit.
+
+Four points matter to a startup:
+
+1. **25 percent or more** (Art. 52). Under "more than 25 percent" four founders with a quarter each report nobody by shares; under this rule all four. An investor with exactly 25 percent appears as well.
+2. **Changes within 28 calendar days** at the latest (Art. 63(2)). A national period can be shorter: follow the shorter one.
 3. **A check at least once a year** (Art. 63(2)). Tie it to the annual accounts and note the date.
 4. **Nominees disclose** for whom they act (Art. 66). A friend "holding shares for" a founder must say so.
-
-Put a reminder for June 2027 into the calendar, and have the record ready before then.
 
 ## How to find them
 

@@ -69,7 +69,7 @@ At the end: three changes to the plan, each with a name and a date.
 
 ## Optional card for any scenario
 
-- You also offer a mobile app and the hole is in it. (Cyber Resilience Act: who is the assigned representative on the platform?)
+- You also offer a mobile app and the hole is in it. (Cyber Resilience Act: who has an EU Login with a second factor, and does that person know when to register the company on the platform?)
 - A bank is your customer. (DORA: it needs facts within hours.)
 - 200 of the people live in the UK.
 - The person who decides cannot be reached.

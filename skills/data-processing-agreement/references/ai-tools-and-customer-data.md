@@ -1,6 +1,6 @@
 # Customer data and AI tools
 
-Checked on 24 December 2026. Not yet reviewed by a lawyer. Vendor terms, retention periods and plan names change often, so this file gives none of them. It says what to look up; you read the current text on the vendor's own page and record the date.
+Not yet reviewed by a lawyer. Vendor terms, retention periods and plan names change often, so this file gives none of them. It says what to look up; you read the current text on the vendor's own page and record the date.
 
 ## Contents
 
@@ -46,9 +46,9 @@ Seven questions. If two have no answer, the cookbook's advice is to hold off.
 
 ## 4. How to read a vendor's pages
 
-The pattern below held for the large model vendors whose pages we opened. The details differ and move, so open the pages of the vendor in use, answer the seven questions, and write the date next to each answer.
+The pattern below is common among large model vendors. The details differ and move, so open the pages of the vendor in use, answer the seven questions, and write the date next to each answer.
 
-- **Commercial and consumer products are two different worlds.** Under commercial terms (business workspaces, the API) the vendors we read say that content is not used for training by default. Under consumer plans, paid ones included, a user setting decides. Find the sentence that names the product your account belongs to.
+- **Commercial and consumer products are two different worlds.** Under commercial terms (business workspaces, the API) vendors usually say that content is not used for training by default. Under consumer plans, paid ones included, a user setting decides. Find the sentence that names the product your account belongs to.
 - **Feedback is an exception.** A thumbs up or down can send the whole conversation to the vendor, to be kept for much longer and possibly used for training. Look for an admin setting that switches feedback off.
 - **"Not used for training" does not mean "not stored".** API inputs and outputs are usually kept for a stated time to detect abuse. Some features (files, threads, agents, batch jobs) store content until it is deleted. Look for the retention table per endpoint.
 - **The DPA is either built into the commercial terms or has to be executed.** Find out which, and save the version.
@@ -102,5 +102,5 @@ The cookbook's half-page of rules belongs in the knowledge base. `ai-for-founder
 
 - The vendor's privacy centre, commercial terms, DPA and trust centre, on the day.
 - CNIL: questions and answers on using generative AI systems (in French).
-- UODO (Poland): the cookbook's research mentions question lists for small companies buying AI tools. We could not open the page: look for it on uodo.gov.pl.
+- UODO (Poland): look on uodo.gov.pl for its question lists for companies that buy AI tools.
 - EDPB: data protection guide for small business, for countries without such lists.

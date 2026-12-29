@@ -1,6 +1,6 @@
 # Price reductions, "free", urgency and design tricks
 
-Load this in step 4. Law read on 25 December 2026. General information, not reviewed by a lawyer.
+Load this in step 4. Before you rely on an article, open it (link here or `official-sources.md`) and note page and day. General information, not reviewed by a lawyer.
 
 ## Contents
 
@@ -14,9 +14,9 @@ Load this in step 4. Law read on 25 December 2026. General information, not revi
 
 ## 1. Price reductions
 
-Directive 98/6/EC Art. 6a: whoever announces a price reduction shows the prior price, and the prior price is the lowest one applied in a period of at least 30 days before the reduction. Member states may set other rules for goods that spoil, for products on the market for less than 30 days, and for a reduction that grows step by step.
+Directive 98/6/EC Art. 6a: whoever announces a price reduction shows the prior price, and the prior price is the lowest one applied in a period of at least 30 days before the reduction. A percentage or a slogan such as "price highlight" has to be worked out from that prior price too, not from the last price (Court of Justice, C-330/23, Aldi Süd). Member states may set other rules for goods that spoil, for products on the market for less than 30 days, and for a reduction that grows step by step.
 
-**Does it reach a SaaS or an app?** The Commission's guidance (2021/C 526/02, section 1.1) says that this Directive concerns goods, that is movable items, and neither services nor digital content. Price claims for those fall under Directive 2005/29/EC (Art. 6(1)(d): the existence of a specific price advantage). But countries may go further. Poland's authority states the 30-day rule for goods **and services**. Germany's and Estonia's rules speak of goods. So:
+**Does it reach a SaaS or an app?** The Commission's guidance (2021/C 526/02, section 1.1) says that this Directive concerns goods, that is movable items, and neither services nor digital content. Price claims for those fall under Directive 2005/29/EC (Art. 6(1)(d): the existence of a specific price advantage). But countries may go further. Poland's act applies the 30-day rule to goods **and services** (act on informing about prices, Art. 4(2)). Germany's and Estonia's rules speak of goods. So:
 
 | You sell | Safe habit |
 |---|---|
@@ -74,7 +74,7 @@ Software cannot run out. If the limit is your own time ("we set up five customer
 
 "Dark pattern" is not a legal term in Directive 2005/29/EC. The guidance (section 4.2.7) applies the ordinary rules: professional diligence (Art. 5), misleading (Art. 6 and 7) and aggressive practices (Art. 8 and 9), without asking for bad intent. For **online platforms** the Digital Services Act adds a ban on designs that deceive or manipulate or impair free decisions (Regulation (EU) 2022/2065, Art. 25). It does not cover what the unfair practices rules or the GDPR already cover (Art. 25(2)), and micro and small enterprises are generally exempt from that section (Art. 19). A marketplace or community is an online platform; an ordinary SaaS tool or shop usually is not. The rules in Directive 2005/29/EC apply to every company that sells to consumers.
 
-The EU has also been preparing further rules on digital fairness. Check the state of that proposal on the Commission's site before a redesign.
+Before a redesign look for an EU act on digital fairness in the [Legislative Observatory](https://oeil.europarl.europa.eu/oeil/en). Found and applicable: add its rules to this list. A proposal only: note it, and do not cite it as law.
 
 Walk through these with the live product:
 

@@ -51,7 +51,7 @@
 <h2>Acceptance</h2>
 <p>{{ours.short}} tells {{theirs.short}} when a result is ready. {{theirs.short}} tests it within {{acceptance_days|number, at most 30}} days and then either accepts it by email or lists the faults that make the test in clause <a data-ref="results"></a> fail.</p>
 <p>Small faults that do not hinder use do not stop acceptance. {{ours.short}} still repairs them.</p>
-<p>If {{theirs.short}} does not answer in time, {{ours.short}} sends a reminder that sets a further {{reminder_acceptance_days|number}} days and explains the consequence. If no fault is named by then, the result counts as accepted. Productive use for more than {{use_days|number}} days also counts as acceptance.</p>
+<p>If {{theirs.short}} does not answer in time, {{ours.short}} sends a reminder that sets a further {{reminder_acceptance_days|number; together with the first period at most 30}} days and explains the consequence. If no fault is named by then, the result counts as accepted. Productive use for more than {{use_days|number}} days also counts as acceptance.</p>
 <p>{{ours.short}} repairs listed faults without charge and presents the result again. If a result still fails its test after the second repair, {{theirs.short}} may reduce the price for that result or cancel that part and get back what it paid for it.</p>
 <aside class="note">In the EU the time for acceptance is at most 30 days unless something else is expressly agreed and it is not grossly unfair to the supplier (Directive 2011/7/EU, Art. 3(4)). Poland does not allow more (Act on excessive delays, Art. 9(1)). In Germany the law itself knows acceptance by silence after a reasonable deadline (§ 640(2) BGB).</aside>
 </section>

@@ -1,3 +1,5 @@
+Status: draft. Not reviewed by a lawyer or accountant. Do not publish, sign or file before review.
+
 # Application calendar
 
 Planned from: [YYYY-MM-DD] · Runway today: [months], cash out in [month year]

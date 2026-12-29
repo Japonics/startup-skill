@@ -35,13 +35,13 @@ All normal duties. Two reliefs:
 
 ## 4. If you are a steward
 
-From 11 December 2027 (Art. 24):
+From the main date (Art. 24, Art. 71(2)):
 
 1. A written cybersecurity policy that promotes secure development and the handling of vulnerabilities, and voluntary reporting. Keep it in the repository.
 2. Cooperation with market surveillance authorities when they ask with reasons.
 3. Reporting of actively exploited vulnerabilities to the extent you are involved in development, and of severe incidents that hit the systems you provide for development.
 
-The Commission's reporting page and ENISA's questions and answers place the start of steward reporting on 11 December 2027, not on 11 September 2026. Stewards are not fined under this regulation (Art. 64(10)(b)). No CE marking, no declaration.
+Steward reporting does not start together with the manufacturers' reporting: the Commission's [reporting page](https://digital-strategy.ec.europa.eu/en/policies/cra-reporting) and [ENISA's questions and answers](https://www.enisa.europa.eu/topics/product-security/vulnerability-services/eu-incident-response-and-cyber-crisis-management/single-reporting-platform-srp/frequently-asked-questions) place it on the main date. Confirm it there. Stewards are not fined under this regulation (Art. 64(10)(b)). No CE marking, no declaration.
 
 ## 5. Open source inside your product
 

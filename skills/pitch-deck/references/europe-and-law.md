@@ -23,7 +23,7 @@ Public co-investment, tax relief for angels and grants change what a reader may 
 
 A panel scores against the criteria of the call. It does not buy shares.
 
-- Read the call and the form that day. Structure, page count, language, file type and video length are fixed there. On the day this was written the EIC Accelerator asked for a deck in PDF with a slide limit and a video: check the current page.
+- Read the call and the form that day. Structure, page count, language, file type and video length are fixed there. The [EIC Accelerator](https://eic.ec.europa.eu/eic-funding-opportunities/eic-accelerator_en), for example, asks for a form, a deck and a video, each with its own limit.
 - Use the words of the criteria as the order of the slides. The proof is the same, the headings are not.
 - Show what is new against the state of the art, the risk that stops a bank or a fund from paying, the milestones and who delivers them.
 - Keep costs in the call's categories. A sum in the deck that differs from the form is a mistake a panel finds.
@@ -31,13 +31,13 @@ A panel scores against the criteria of the call. It does not buy shares.
 
 ## 3. A deck is not a public offer, until it is
 
-**The rule.** An "offer of securities to the public" is a communication to persons in any form and by any means that gives enough information on the terms and the securities to let an investor decide (Prospectus Regulation (EU) 2017/1129, Art. 2(d)). Shares may be offered to the public only with a published prospectus, unless an exemption applies (Art. 3(1)). A slide with a price, a number of shares and "write to us to join" on a public page comes close to that definition.
+**The rule.** An "offer of securities to the public" is a communication to persons in any form and by any means that gives enough information on the terms and the securities to let an investor decide ([Prospectus Regulation (EU) 2017/1129](https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX:32017R1129), Art. 2(d)). Shares may be offered to the public only with a published prospectus, unless an exemption applies (Art. 3(1)). A slide with a price, a number of shares and "write to us to join" on a public page comes close to that definition.
 
-**Exemptions that usually cover a seed round.** An offer only to qualified investors, and an offer to fewer than 150 persons in each member state other than qualified investors (Art. 1(4)(a) and (b)). Small offers below a threshold are exempt too (Art. 3(2) and (2a), as changed by Regulation (EU) 2024/2809 from 5 June 2026). Member states choose between two thresholds and may still ask for a shorter document. Read the threshold and the document at the national regulator that day; the author did not confirm the choice of each country.
+**Exemptions that usually cover a seed round.** An offer only to qualified investors, and an offer to fewer than 150 persons in each member state other than qualified investors (Art. 1(4)(a) and (b)). Small offers below a threshold counted over 12 months are exempt too (Art. 3(2) and (2a)). That exemption works for an offer inside one state, without the passport to others. States choose between thresholds and may still ask for a shorter document. Two texts to open on the day: the regulation on EUR-Lex in its consolidated version (it was amended by [Regulation (EU) 2024/2809](https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX:32024R2809)), and the page of the national regulator with the threshold and the document it asks for. If national law has not caught up with the regulation, ask the lawyer which one counts.
 
 **Is a share in a private limited company a "security"?** The regulation covers transferable securities. Whether a GmbH share, a udział or a parts sociales counts is a national question, and national law can be stricter instead. Poland is: see section 8.
 
-**Crowdfunding.** A public campaign goes through a provider authorised under Regulation (EU) 2020/1503 (Art. 3(1) and 12), up to a limit counted over 12 months (Art. 1(2)(c)). The campaign needs a key investment information sheet, for whose content the company or its management answers under national law (Art. 23(9) and (10)). The deck is then marketing beside that sheet and must not say anything else.
+**Crowdfunding.** A public campaign goes through a provider authorised under [Regulation (EU) 2020/1503](https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX:32020R1503) (Art. 3(1) and 12), up to a limit counted over 12 months (Art. 1(2)(c)). The campaign needs a key investment information sheet, for whose content the company or its management answers under national law (Art. 23(9) and (10)). The deck is then marketing beside that sheet and must not say anything else.
 
 **So:**
 
@@ -68,7 +68,7 @@ Most investors do not sign a confidentiality agreement to read a deck, because t
 
 1. Leave out what is really secret: how the core works, source code, customers' names, security details.
 2. Print "Confidential, for the reader it was sent to". The line is a signal and one of the steps that show you guard your information. Alone it creates no contract. A trade secret is protected only if it was kept secret with reasonable steps (Directive (EU) 2016/943, Art. 2(1)(c)).
-3. In talks some laws give more. In Poland, whoever received information in negotiations with a reservation of confidentiality may not pass it on or use it, unless agreed otherwise (Civil Code Art. 72[1]). So say it in the email too.
+3. In talks some laws give more. In Poland, whoever received information in negotiations with a reservation of confidentiality may not pass it on or use it, unless agreed otherwise (Civil Code Art. 72¹). So say it in the email too.
 4. For the data room, with a serious investor, sign an agreement: `b2b-contracts`, one-way version.
 
 ## 6. True, complete, dated
@@ -90,10 +90,10 @@ Usual ways to mislead without meaning to: "customers" for pilots; "revenue" for 
 
 | Code | What to know | Ask the lawyer |
 |---|---|---|
-| pl | Shares in an **sp. z o.o.** may not be offered to an unspecified audience, and buying or taking them up may not be promoted to one (KSH Art. 182[1] for existing and Art. 257[1] for new shares). Breach is a crime (Art. 595[1] and 595[2]). For securities, such as shares in a joint-stock company, small public offers need a document or memorandum under the act on public offering (Art. 37a and 37b) | Is this post, event or mailing a promotion? Who may present the round? |
-| de | GmbH shares need a notary for transfer. Public offers of shares and of other investments fall under different acts | Prospectus rules and the act on capital investments (Vermögensanlagengesetz), not read by the author |
-| fr | Public offers and marketing of shares are supervised by the AMF. The author did not read the current French rules | Which offers an SAS may make, and the document needed |
-| nl | The AFM supervises public offers and exemptions. Not read by the author | Notification and the warning text for exempt offers |
-| ee | Finantsinspektsioon supervises. Not read by the author | Offers of OÜ shares to a wider group |
-| uk | A person must not, in the course of business, communicate an invitation to invest unless authorised, approved or exempt (Financial Services and Markets Act 2000, s. 21). This covers a deck. Exemptions depend on the reader. The UK is outside the EU rules above | Which exemption covers each reader, and the statement they must sign |
+| pl | Shares in an **sp. z o.o.** may not be offered to an unspecified audience, and buying or taking them up may not be promoted to one (KSH Art. 182¹ for existing and Art. 257¹ for new shares). Breach is a crime (Art. 595¹ and 595²). Texts: [KSH](https://api.sejm.gov.pl/eli/acts/DU/2000/1037/text/U/D20001037Lj.pdf). For securities, such as shares in a joint-stock company (SA) or a simple joint-stock company (PSA), small public offers need an information document (Art. 37a) or, for larger sums, an information memorandum (Art. 37b) under the [act on public offering](https://api.sejm.gov.pl/eli/acts/DU/2005/1539/text/U/D20051539Lj.pdf); the regulator is told before publication. Read the sums that separate the two and compare them with the regulation above | Is this post, event or mailing a promotion? Who may present the round? |
+| de | GmbH shares need a notary for transfer. Public offers of shares and of other investments fall under different acts | Prospectus rules ([WpPG](https://www.gesetze-im-internet.de/wppg/)) and the act on capital investments ([VermAnlG](https://www.gesetze-im-internet.de/vermanlg/)): which one covers our shares, and which exemption |
+| fr | Public offers and marketing of shares are supervised by the [AMF](https://www.amf-france.org/en). An SAS may offer shares to the public only in the cases listed in Code de commerce Art. L227-2, which refers to the Code monétaire et financier: open both on [Légifrance](https://www.legifrance.gouv.fr/) | Which offers an SAS may make, and the document needed |
+| nl | The [AFM](https://www.afm.nl/en) supervises public offers. Read its page on exemptions from the prospectus: threshold, notification, information document, warning text | Notification and the warning text for exempt offers |
+| ee | [Finantsinspektsioon](https://www.fi.ee/en) supervises. Read there and in the Securities Market Act ([Riigi Teataja](https://www.riigiteataja.ee/en/)) what counts as an offer to the public | Offers of OÜ shares to a wider group |
+| uk | A person must not, in the course of business, communicate an invitation to invest unless authorised, approved or exempt ([Financial Services and Markets Act 2000, s. 21](https://www.legislation.gov.uk/ukpga/2000/8/section/21)). This covers a deck. Exemptions depend on the reader. The UK is outside the EU rules above and has its own regime for public offers: read the [FCA](https://www.fca.org.uk/) page | Which exemption covers each reader, and the statement they must sign |
 | other | Look up: who supervises offers of securities, the small-offer threshold, whether shares of your legal form may be advertised | All three |

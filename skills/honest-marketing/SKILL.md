@@ -12,7 +12,14 @@ metadata:
 # Honest marketing
 
 <!-- review:start -->
-> **Review required.** The result is a working draft, not legal, tax or accounting advice. Before the founder publishes, signs, files or pays anything based on it, a lawyer qualified in the right country must check it. Say this in your reply every time, and keep the draft status line at the top of each document until the founder names who reviewed it and when.
+> **Review required.** This skill makes a base to work from, not a document ready to use, and it does not replace a lawyer. Never call a result final, safe, compliant or ready to sign. Keep the draft status line at the top of each document until the founder names who reviewed it and when.
+>
+> **End every reply that has a legal, tax or accounting side with this note**, in the founder's language, also when you only answer a question and write no file. Fill in the brackets:
+>
+> - English: "This is a starting point, not legal or tax advice and not a document ready to use. Confirm it with a lawyer in [country] before you publish, sign, file or pay. Ask first about: [the points that matter most here]."
+> - Polish: "To baza do dalszej pracy, a nie porada prawna ani podatkowa i nie dokument gotowy do użycia. Potwierdź to z prawnikiem ([kraj]), zanim coś opublikujesz, podpiszesz, złożysz lub zapłacisz. Zapytaj najpierw o: [najważniejsze punkty]."
+>
+> **Check the law on the day.** This skill gives rules, article numbers and places, not the state of the law today. Before you rely on a rule, open its text through `references/official-sources.md`, see whether it applies and since when, and write the page and the day into the result.
 <!-- review:end -->
 
 The founder leaves with one register of everything the company claims in public, the proof behind each line, and new wording for whatever cannot be proved. This skill does not write reviews, testimonials, customer names, numbers or urgency that are not real, and it does not certify a page as lawful.
@@ -24,8 +31,8 @@ The founder leaves with one register of everything the company claims in public,
 3. **Known, assumed, unknown.** Mark every important statement as one of the three. An assumption is never written as a fact.
 4. **Say the uncomfortable thing.** If the evidence says stop, wait or start over, say so first and plainly, then show the evidence.
 5. **Nothing invented.** No made-up numbers, quotes, customers, statistics, legal provisions or links. If you cannot support it, say what to check and where.
-6. **No stale figures.** Programme amounts, deadlines, prices, tax rates and fees change, so this skill leaves them out or marks them as historical. Before you state a current figure, open the official page and say where and when you read it. If you cannot open it, give the link and no number.
-7. **A specialist must check it.** This is general information, not legal, tax, financial or medical advice. When the result has legal, tax or accounting effect, tell the founder plainly that a lawyer, tax adviser or accountant in the right country must review it before they publish, sign, file or pay, and say what to bring.
+6. **Nothing stale.** Laws, rates, fees, deadlines, prices, programme terms and platform rules change, so this skill gives the rule and the place to read it, not today's state. Before you say that a rule applies now, or name a current figure, open the official page and say where and when you read it. If you cannot open it, give the link and say the point is unchecked.
+7. **A base, not a finished document.** Everything here is general information and working material, not legal, tax, financial or medical advice, and never ready to use as it is. Whenever an answer has a legal, tax or accounting side, a short answer in chat included, end it with a note in the founder's language: this is a starting point, a lawyer, tax adviser or accountant in the right country must confirm it before they publish, sign, file or pay, and these are the points to ask about.
 8. **Protect people's data.** Do not put customers' or employees' personal data, secrets or credentials into prompts, searches or files you publish.
 9. **Do the work.** Ask at most five questions, then produce the result. Prefer a finished draft with marked gaps over a list of things the founder could do.
 
@@ -47,7 +54,7 @@ If the founder asks for invented reviews, users or logos, go to step 3 and say n
 
 ### 1. Collect every claim
 
-Run the scanner on the files or on the founder's own public page (see Tools). It lists what matches known patterns in English, Polish, German, French and Dutch. Then read every page yourself, because the scanner does not see text in images, videos, PDFs and ads, and does not notice a false statement written in plain words.
+Run the scanner on the files or on the founder's own public page (see Tools). It lists what matches known patterns in English, Polish, German, French, Dutch and Estonian. Then read every page yourself, because the scanner does not see text in images, videos, PDFs and ads, and does not notice a false statement written in plain words.
 
 A claim is anything a reader could rely on: words, numbers, stars, logos, badges, screenshots, "as seen in", a crossed-out price, a timer, a founder's job title, an office address. Include the structured data sent to search engines and the text of ads and app stores.
 
@@ -101,7 +108,7 @@ Done when: each detail matches the register extract, or is a marked gap.
 
 ### 7. Apply the country layer
 
-Load `references/law-by-country.md` for each country of question 2. Note the authority, how it can act, who else can (competitors, associations, consumers), the self-regulation body, and what differs, such as how far the price reduction rule reaches. For companies as customers read its section on B2B: fewer rules, not none.
+Load `references/law-by-country.md` for each country of question 2. Open each article a keep, fix or remove decision depends on, there or through `references/official-sources.md`, and note page and day in the register. Note the authority, how it can act, who else can (competitors, associations, consumers), the self-regulation body, and what differs, such as how far the price reduction rule reaches. For companies as customers read its section on B2B: fewer rules, not none.
 
 Done when: the register names the countries checked and lists what a lawyer has to confirm for each.
 
@@ -169,6 +176,7 @@ Append to `startup/decisions.md`: what was removed, what stays on whose responsi
 - Does each corrected sentence say something the founder can prove, without a new claim slipping in?
 - Do price reductions, free offers and time limits match what really happens?
 - Is there a country line for each market, with the UK treated separately from the EU?
+- Does each legal point in the register carry the page and the day it was read, or the word "unchecked"?
 - Is a B2B-only company told which rules still apply?
 - Did you say that a lawyer has to review the result, and avoid calling the page compliant?
 

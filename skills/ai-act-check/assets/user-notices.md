@@ -43,13 +43,13 @@ Stop and see a lawyer before using either. If it goes ahead:
 
 > This [service] uses a system that analyses [voice / facial expression] to [purpose]. Details and your rights: [link].
 
-## 6. Workers, where the employer uses a high-risk system (Art. 26(7), deployer; starts with the Annex III stage, Art. 113(c)(i))
+## 6. Workers, where the employer uses a high-risk system (Art. 26(7), deployer; start date in Art. 113(c)(i))
 
 Before the system is used, to workers' representatives and the affected workers:
 
 > From [date] we will use [system] for [purpose]. It [what it does with which data]. [Name] oversees it and can be reached at [contact]. Decisions are made by [a person], who can depart from the system's output.
 
-## 7. People affected by a decision made with a high-risk system (Art. 26(11), deployer; starts with the Annex III stage, Art. 113(c)(i))
+## 7. People affected by a decision made with a high-risk system (Art. 26(11), deployer; start date in Art. 113(c)(i))
 
 > We use an AI system to help [assess applications / ...]. A person makes the final decision. You can ask for an explanation or a review at [contact].
 

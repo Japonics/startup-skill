@@ -74,7 +74,7 @@ Use three caps the team could really get and say which are assumptions. For a fu
 
 ## 4. Where the company must be registered
 
-YC invests in companies from a short list of countries. When this file was written the deal page named the United States, Canada, the Cayman Islands and Singapore. No European country was on it. Confirm the list on the page.
+YC invests in companies from a short list of countries, which the deal page names. Look there for the country of the founder's company. If it is not on the list, and European countries have not been, a yes means a new parent company in a listed country, usually the United States.
 
 - A company registered elsewhere, including a UK limited company, needs a parent company in one of the listed countries. The existing company usually becomes its subsidiary and goes on working at home. This is the "flip".
 - The rights to code and brand can sit in the parent or in the subsidiary: YC leaves the choice to the company.

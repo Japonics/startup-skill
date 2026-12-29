@@ -66,7 +66,7 @@ An indemnity is a promise to pay for someone else's loss, often without proof of
 
 **Ask.** Delete. If they insist, sell it: a named list of at most [three] companies, one country, [six] months, only while they pay a minimum that covers the sales you give up.
 
-**Stop.** An industry, all of Europe, or a time after the contract ends. Long exclusivity also raises competition law. EU rules exempt many agreements between supplier and buyer from the ban on cartels, but not a non-compete that is indefinite or longer than five years (Regulation (EU) 2022/720, Art. 5(1)(a)), and only below a 30% market share on both sides (Art. 3). A competition lawyer must look at anything longer or wider than a pilot.
+**Stop.** An industry, all of Europe, or a time after the contract ends. Long exclusivity also raises competition law. EU rules exempt many agreements between supplier and buyer from the ban on cartels, but not a non-compete that is indefinite or longer than five years (Regulation (EU) 2022/720, Art. 5(1)(a)), and only while both sides stay below the market share limit in Art. 3. A competition lawyer must look at anything longer or wider than a pilot.
 
 ## 5. Most favoured customer
 
@@ -148,7 +148,7 @@ For a ready product sold as a subscription, acceptance does not fit at all: ask 
 
 **Stop.** A clause that forbids you to hire anybody from a group of thousands, or that binds people who never heard of it.
 
-**Law.** Agreements between companies not to hire each other's staff are a priority of competition authorities. The Commission's 2024 policy brief treats free-standing no-poach agreements as likely restrictions by object under Art. 101 TFEU and accepts them as part of another deal only under strict conditions. So: necessary, narrow, short. Ask the lawyer about both wording and national case law.
+**Law.** Agreements between companies not to hire each other's staff are a priority of competition authorities. The Commission's policy brief on antitrust in labour markets treats free-standing no-poach agreements as likely restrictions by object under Art. 101 TFEU and accepts them as part of another deal only under strict conditions. So: necessary, narrow, short. Ask the lawyer about both wording and national case law.
 
 ## 13. One-sided termination
 

@@ -1,6 +1,6 @@
 # A banner that holds up, and Consent Mode
 
-Checked on 24 December 2026. Not yet reviewed by a lawyer.
+Not yet reviewed by a lawyer. Google changes its signals and settings: read the linked page before you write a set-up.
 
 ## Contents
 
@@ -36,14 +36,14 @@ Translate each word into a test the founder can run:
 |---|---|
 | Nothing that needs consent is set before the choice | Taskforce report, paragraph 7 |
 | A refuse option on every layer that has a consent button | Taskforce report, paragraph 8: a vast majority of authorities see its absence as an infringement. A few did not, because Art. 5(3) does not name a reject option. Design for the majority |
-| No pre-ticked boxes, also on the settings layer | Taskforce report, paragraph 10; GDPR recital 32; CJEU C-673/17 (Planet49), 1 October 2019 |
+| No pre-ticked boxes, also on the settings layer | Taskforce report, paragraph 10; GDPR recital 32; CJEU C-673/17 (Planet49) |
 | Refusal is not hidden in a text link inside a paragraph, or outside the banner | Taskforce report, paragraph 14 |
 | The banner does not suggest that consent is needed to reach the content | Taskforce report, paragraph 13 |
 | Colours and contrast do not mislead; the refuse button's label must be readable | Taskforce report, paragraphs 17 and 18. The authorities refused to set one colour standard and assess case by case |
 | No "legitimate interest" toggles for storing or reading, and no second refusal needed deeper in the banner | Taskforce report, paragraphs 22 to 24 |
 | "Essential" covers only what is strictly necessary, and the owner can show why | Taskforce report, paragraphs 26 to 28 |
 | An easy way to withdraw on every page: an icon or a link in a visible, fixed place | Taskforce report, paragraphs 32 to 35. No specific form can be imposed, the test is "as easy as giving" |
-| Access to the service does not depend on consent to trackers | EDPB Guidelines 05/2020 on consent, paragraphs 39 to 41 (read 25 December 2026) |
+| Access to the service does not depend on consent to trackers | EDPB Guidelines 05/2020 on consent, paragraphs 39 to 41 |
 | Scrolling or swiping is never consent | Same guidelines, paragraph 86 |
 
 Equal prominence in practice: two buttons of the same size, shape and visual weight, side by side or stacked, with labels of the same kind ("Accept all", "Reject all"). A filled button next to an outlined one is the most common grey area. The safe choice is identical styling.
@@ -95,18 +95,18 @@ Lifetime of the choice: no EU-wide figure. CNIL calls about 6 months good practi
 
 Consent Mode is a way for Google's tags to react to a choice. Google says of it: "Consent mode does not provide a consent banner or widget." It does not decide whether what the tags do is lawful.
 
-**The four signals** (Google tag platform documentation, opened 24 December 2026), each `granted` or `denied`:
+**The four signals** ([Google tag platform documentation](https://developers.google.com/tag-platform/security/guides/consent)), each `granted` or `denied`:
 
 | Signal | Controls |
 |---|---|
 | `ad_storage` | Advertising cookies |
 | `analytics_storage` | Analytics cookies |
-| `ad_user_data` | Sending user data to Google for advertising. Added in v2 |
-| `ad_personalization` | Personalised advertising. Added in v2 |
+| `ad_user_data` | Sending user data to Google for advertising |
+| `ad_personalization` | Personalised advertising |
 
 **Order on the page.** First the default command, with all four set to `denied`, on every page and before any Google tag. Then the Google tag. Then the consent tool, which sends an update command when the visitor chooses. Consent Mode stores nothing itself: the consent tool keeps the choice and repeats the update on later pages. `wait_for_update` (in milliseconds) holds the tags briefly while an asynchronous consent tool loads. Defaults can be set per region with ISO codes.
 
-**Two implementations** (Google Analytics help, opened 24 December 2026):
+**Two implementations** ([Google Analytics help](https://support.google.com/analytics/answer/9976101?hl=en)):
 
 | | Basic | Advanced |
 |---|---|---|

@@ -26,7 +26,7 @@ Before you send a device back: export your data, remove it from your account, re
 
 ## 4. Faulty goods
 
-If the goods are faulty or not as described, you have the statutory guarantee of at least two years from delivery [longer national period]. You choose repair or replacement. It costs you nothing, transport included. [Where the repair directive is in force: After a repair the guarantee is extended once by 12 months.] If it cannot be done in a reasonable time, you can ask for a lower price or return the goods for a refund.
+If the goods are faulty or not as described, you have the statutory guarantee of at least two years from delivery [longer national period]. You choose repair or replacement. It costs you nothing, transport included. [Where the national act extends the guarantee after a repair: After a repair the guarantee is extended once by 12 months.] If it cannot be done in a reasonable time, you can ask for a lower price or return the goods for a refund.
 
 Our own guarantee: [none / terms at (link)]. It does not limit your statutory rights.
 [EU: show the harmonised notice on the legal guarantee before the order.]

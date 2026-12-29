@@ -36,11 +36,18 @@ import sys
 LABELS = {"title", "problem", "solution", "product", "progress", "traction", "market", "model",
           "business model", "competition", "team", "ask", "funding", "why now", "vision",
           "the problem", "the solution", "the team", "the ask", "the market", "our team",
-          "our solution", "demo", "roadmap", "financials", "summary", "thank you", "contact"}
+          "our solution", "demo", "roadmap", "financials", "summary", "thank you", "contact",
+          "tytuł", "rozwiązanie", "produkt", "postępy", "trakcja", "wyniki", "rynek", "model biznesowy", "konkurencja",
+          "zespół", "runda", "finansowanie", "finanse", "dlaczego teraz", "wizja", "nasz zespół", "nasze rozwiązanie",
+          "nasz produkt", "plan rozwoju", "podsumowanie", "dziękujemy", "dziękujemy za uwagę", "kontakt"}
 EMPTY = ["innovative", "revolutionary", "disruptive", "disrupt", "world-class", "cutting-edge",
          "game-changing", "game changer", "synergy", "next-generation", "best-in-class",
          "state-of-the-art", "ai-powered", "unique solution", "leading provider", "paradigm",
-         "holistic", "end-to-end solution", "one-stop", "empower", "unlock", "ecosystem"]
+         "holistic", "end-to-end solution", "one-stop", "empower", "unlock", "ecosystem",
+         # Polish, as stems, because the ending changes with the case
+         "innowacyjn", "rewolucyjn", "przełomow", "unikaln", "unikatow", "kompleksow", "holistyczn", "synergi", "wiodąc",
+         "lider rynku", "liderem rynku", "światowej klasy", "najwyższej jakości", "najnowocześniejsz", "nowej generacji",
+         "ekosystem", "oparte na ai", "oparta na ai", "oparty na ai"]
 MONTHS = ("january february march april may june july august september october november december "
           "jan feb mar apr jun jul aug sep sept oct nov dec q1 q2 q3 q4 "
           "styczeń stycznia luty lutego marzec marca kwiecień kwietnia maj maja czerwiec czerwca lipiec lipca sierpień sierpnia wrzesień września październik października listopad listopada grudzień grudnia "
@@ -148,9 +155,9 @@ def main(argv=None):
         for w in EMPTY:
             if w in low:
                 warns.append(f"{tag}: '{w}' carries no information. Say what it does instead.")
-        if re.search(r"no (?:real |direct )?competit", low) or "brak konkurencji" in low:
+        if re.search(r"no (?:real |direct )?competit", low) or re.search(r"(?:brak|nie mamy|nie ma)(?: \w+)? konkurencji", low):
             fails.append(f"{tag}: 'no competition'. Name what customers use today, including a spreadsheet or doing nothing.")
-        if re.search(r"\b\d+(?:[.,]\d+)?\s?% of (?:the |a )?(?:[\w$€£.,]+ ){0,4}market", low):
+        if re.search(r"\b\d+(?:[.,]\d+)?\s?% of (?:the |a )?(?:[\w$€£.,]+ ){0,4}market|\b\d+(?:[.,]\d+)?\s?(?:%|procent) (?:[\w$€£.,]+ ){0,3}rynku", low):
             warns.append(f"{tag}: a per cent of a large market. Count customers you can name times price.")
         if re.search(r"\[[^\]\d][^\]]*\]|\[\]|\bTODO\b|\bTBD\b|\.\.\.|…", h + " " + on + " " + " ".join(s["notes"])):
             warns.append(f"{tag}: a placeholder is left in the text.")

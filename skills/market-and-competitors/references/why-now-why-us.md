@@ -27,8 +27,8 @@ For a founder who is not raising money the questions still matter, at lower stak
 
 Two illustrations of the form, not recommendations. Read the current dates at the source before using either:
 
-- **The European Accessibility Act**, Directive (EU) 2019/882. Member States apply its measures from 28 June 2025 (Art. 31(2)). Products and services in its scope, including e-commerce services, must meet accessibility requirements, with national laws setting the detail and exemptions. `accessibility-check` covers it.
-- **VAT in the Digital Age.** A package adopted by the EU that applies in stages, among them new rules for platforms and digital reporting for cross-border business transactions. The timetable is on the Commission's page: https://taxation-customs.ec.europa.eu/taxation/vat/vat-digital-age-vida_en. `startup-taxes-europe` covers it.
+- **The European Accessibility Act**, [Directive (EU) 2019/882](https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX:32019L0882). Products and services in its scope, including e-commerce services, must meet accessibility requirements, with national laws setting the detail. The start is in Art. 31(2) and the national act, transitional periods in Art. 32. Microenterprises that provide services are exempt (Art. 4(5)), which can remove most of the customers a founder has in mind. `accessibility-check` covers it.
+- **VAT in the Digital Age.** [Directive (EU) 2025/516](https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX:32025L0516) applies in stages, among them rules for platforms and digital reporting for cross-border business transactions. The timetable is on the Commission's page: https://taxation-customs.ec.europa.eu/taxation/vat/vat-digital-age-vida_en. `startup-taxes-europe` covers it.
 
 A regulatory "why now" has three traps:
 

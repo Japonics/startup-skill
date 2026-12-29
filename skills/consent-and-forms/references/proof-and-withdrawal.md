@@ -1,6 +1,6 @@
 # Design, proof, withdrawal, old lists
 
-Load this in workflow steps 4 to 6. EDPB paragraphs refer to Guidelines 05/2020 on consent, version 1.1, read on 25 December 2026. Not reviewed by a lawyer.
+Load this in workflow steps 4 to 6. EDPB paragraphs refer to Guidelines 05/2020 on consent, version 1.1. Not reviewed by a lawyer.
 
 ## Contents
 
@@ -133,7 +133,7 @@ Sort the list first. Send nothing.
 
 **Re-permission.** A mass email asking "do you still want our emails" to group C can itself count as marketing, and it goes to people without a valid consent. Do not send it without a lawyer's written advice for that country. Ask at the next contact the person starts: a banner after login, a line in the support reply, the checkout. For group A, a confirmation of interest is fine.
 
-**Poland, consents from before the Electronic Communications Law:** they stay valid if the way they were given meets the new act (Art. 100 of the introducing act, Dz.U. 2024 poz. 1222). Check the wording against section 1.
+**Poland, consents given under the repealed acts:** they count if the way they were given meets the Electronic Communications Law (Art. 100 of [its introducing act](https://api.sejm.gov.pl/eli/acts/DU/2024/1222/text.pdf)). Check the wording against section 1.
 
 **A move between tools, in order:** export contacts, consent history and unsubscribes from the old tool; load the suppression list; load only A and B; set the source and original date in the new tool; send to yourself; compare counts; sign the new provider's processing agreement (`data-processing-agreement`); update the policy; delete at the old provider and keep its confirmation.
 

@@ -1,0 +1,42 @@
+<!doctype html>
+<html lang="pl">
+<head>
+<meta charset="utf-8">
+<meta name="review" content="none">
+<title>Karta: pierwsza godzina</title>
+</head>
+<body>
+<h1>Pierwsza godzina: {{company|nazwa firmy}}</h1>
+<p class="meta">Wydrukuj. Jedną kopię trzymaj w domu, drugą w telefonie. Sprawdzono: {{checked|data}}.</p>
+
+<table>
+<thead><tr><th>Decyduje</th><th>Zatrzymuje incydent</th><th>Prowadzi dziennik i pisze wiadomości</th></tr></thead>
+<tbody><tr><td>{{decides|imię i nazwisko, telefon, zastępstwo}}</td><td>{{contains|imię i nazwisko, telefon, zastępstwo}}</td><td>{{writes|imię i nazwisko, telefon, zastępstwo}}</td></tr></tbody>
+</table>
+
+<h2>W tej kolejności</h2>
+<ol class="plain">
+<li><strong>Ustal, kto decyduje.</strong> Rozmawiajcie przez telefon lub przez kanał zapasowy: {{safe_channel|jaki}}. Nie w poczcie ani na czacie, które ktoś może czytać.</li>
+<li><strong>Zatrzymaj, ale nie niszcz.</strong> Zakończ sesje, unieważnij klucz, wyłącz funkcję, odłącz komputer od sieci. Jeżeli dane właśnie wypływają, to jest najważniejsze.</li>
+<li><strong>Zabezpiecz to, co zniknie.</strong> Logi, zrzuty ekranu z widoczną godziną, wiadomość, lista osób z dostępem. Niczego nie usuwaj. Niczego nie instaluj od nowa. Zainfekowanych komputerów nie wyłączaj, chyba że pliki szyfrują się na Twoich oczach.</li>
+<li><strong>Załóż dziennik.</strong> Godzina, co, kto. Pierwszy sygnał: <span class="blank"></span> Wystarczająca pewność: <span class="blank"></span></li>
+<li><strong>Zadzwoń:</strong> prawnik {{lawyer|imię i nazwisko, telefon, telefon na weekend}}; ubezpieczyciel {{insurer|infolinia i numer polisy albo: brak}}; dostawca {{provider|kontakt do spraw bezpieczeństwa w firmie hostingowej}}.</li>
+<li><strong>Ustal:</strong> jakie dane, czyje, ilu osób, od kiedy, czy to już koniec.</li>
+</ol>
+
+<h2>Terminy, które już biegną</h2>
+<table>
+<thead><tr><th>Kogo powiadomić</th><th>Termin</th><th>Gdzie</th></tr></thead>
+<tbody>
+<tr><td>Klienci biznesowi, których dane przechowujemy</td><td>bez zbędnej zwłoki, najkrótszy termin w umowach: {{contract_hours|ile godzin, który klient}}</td><td>{{customer_list|gdzie jest lista}}</td></tr>
+<tr><td>Organ nadzorczy: {{authority|nazwa}}</td><td>72 godziny od stwierdzenia naruszenia, chyba że ryzyko dla osób jest mało prawdopodobne. Weekendy się liczą</td><td>{{authority_form|adres formularza}}</td></tr>
+<tr><td>Osoby, których dane dotyczą</td><td>bez zbędnej zwłoki, jeżeli ryzyko dla nich jest wysokie</td><td>{{people_channel|jak do nich dotrzemy}}</td></tr>
+<tr data-if="other_clock" data-label="dotyczą nas też inne przepisy: NIS2, akt o cyberodporności, klient z sektora regulowanego"><td>{{other_name|które przepisy, jaki adresat}}</td><td>{{other_limit|pierwszy termin}}</td><td>{{other_where|portal}}</td></tr>
+</tbody>
+</table>
+
+<h2>Czego nie robić</h2>
+<p>Nie płać atakującemu i mu nie odpowiadaj. Nie pisz "Twoje dane są bezpieczne", zanim to sprawdzisz. Nie odtwarzaj kopii na uszkodzonym systemie. Nie szukaj winnych.</p>
+<p>Wyłączenie produktu: {{off_switch|jak i kto może to zrobić}}. Kopie zapasowe: {{backups|gdzie, kto potrafi je odtworzyć}}. Pełny plan: {{plan_place|gdzie}}.</p>
+</body>
+</html>

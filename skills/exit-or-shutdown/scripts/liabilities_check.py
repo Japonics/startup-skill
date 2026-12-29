@@ -17,24 +17,53 @@ enough ("employee 1", "landlord").
 
 Usage:
   liabilities_check.py startup/exit/liabilities.csv --cash 8200 --receivables 3000
-  liabilities_check.py liabilities.csv --cash 8200 --today 2026-12-24 --out startup/exit/solvency-check.md
+  liabilities_check.py liabilities.csv --cash 8200 --today 2031-01-15 --out startup/exit/solvency-check.md
 
 CSV columns (header row required; see assets/liabilities-template.csv):
   creditor            who is owed (a role, not a private person's name)
   kind                tax | social | salary | supplier | loan | refund | owner | other
-  amount              in the company's currency
+  amount              in the company's currency: 4200.50 or 4200,50 (in quotes, or in a file with
+                      semicolons between columns). 1,500 can mean two numbers: such a row is skipped
   due_date            YYYY-MM-DD
   related_party       yes if the creditor is a founder, shareholder, relative or their company
   personal_guarantee  yes if a founder guaranteed this debt privately
   disputed            yes if the company contests the debt
   notes               free text
+
+Exit code 0; 1 when rows were skipped and the totals are too low; 2 when the file cannot be used.
 """
 import argparse
 import csv
 import datetime as dt
+import re
 import sys
 
 REQUIRED = ["creditor", "kind", "amount", "due_date", "related_party", "personal_guarantee", "disputed"]
+
+
+def parse_number(raw):
+    """1500, 1500.50, 1500,50, 1 500,50, 1.500,50 and 1,500.50 are clear. 1,500 and 1.500 are not, so they are refused."""
+    clean = re.sub(r"[\s\u00a0\u202f_']", "", raw)
+    if re.fullmatch(r"[-+]?[1-9]\d{0,2}[.,]\d{3}", clean):
+        raise ValueError(f"'{raw}' can mean two numbers: write {re.sub('[.,]', '', clean)} or {float(clean.replace(',', '.'))}")
+    if re.fullmatch(r"[-+]?\d*\.?\d+", clean) or re.fullmatch(r"[-+]?\d+\.", clean):
+        return float(clean)
+    if re.fullmatch(r"[-+]?\d+,(\d{1,2}|\d{4,})", clean) or re.fullmatch(r"[-+]?0,\d+", clean):
+        return float(clean.replace(",", "."))
+    if re.fullmatch(r"[-+]?\d{1,3}(\.\d{3})+,\d+", clean):
+        return float(clean.replace(".", "").replace(",", "."))
+    if re.fullmatch(r"[-+]?\d{1,3}(,\d{3})+\.\d+", clean) or re.fullmatch(r"[-+]?\d{1,3}(,\d{3}){2,}", clean):
+        return float(clean.replace(",", ""))
+    if re.fullmatch(r"[-+]?\d{1,3}(\.\d{3}){2,}", clean):
+        return float(clean.replace(".", ""))
+    raise ValueError(f"'{raw}' is not a number")
+
+
+def number_arg(raw):
+    try:
+        return parse_number(raw)
+    except ValueError as error:
+        raise argparse.ArgumentTypeError(str(error))
 
 
 def yes(v):
@@ -44,8 +73,8 @@ def yes(v):
 def main(argv=None):
     ap = argparse.ArgumentParser(description=__doc__, formatter_class=argparse.RawDescriptionHelpFormatter)
     ap.add_argument("csv_file")
-    ap.add_argument("--cash", type=float, required=True, help="money in the company's bank accounts today")
-    ap.add_argument("--receivables", type=float, default=0.0,
+    ap.add_argument("--cash", type=number_arg, required=True, help="money in the company's bank accounts today")
+    ap.add_argument("--receivables", type=number_arg, default=0.0,
                     help="money owed to the company that will really arrive within 30 days (default 0)")
     ap.add_argument("--today", help="YYYY-MM-DD (default: today)")
     ap.add_argument("--out", help="also write the report to this file")
@@ -56,9 +85,16 @@ def main(argv=None):
         ap.error("--today must be YYYY-MM-DD")
     try:
         with open(a.csv_file, newline="", encoding="utf-8-sig") as fh:
-            reader = csv.DictReader(fh)
+            first = fh.readline()
+            fh.seek(0)
+            reader = csv.DictReader(fh, delimiter=";" if first.count(";") > first.count(",") else ",")
             header = [(h or "").strip() for h in (reader.fieldnames or [])]
-            rows = [{(k or "").strip(): (v or "").strip() for k, v in r.items()} for r in reader]
+            rows = []
+            for r in reader:
+                spill = r.pop(None, None)
+                row = {(k or "").strip(): (v or "").strip() for k, v in r.items()}
+                row["_spill"] = bool(spill)
+                rows.append(row)
     except OSError as err:
         print(f"Cannot read {a.csv_file}: {err}", file=sys.stderr)
         return 2
@@ -70,18 +106,30 @@ def main(argv=None):
     debts, bad = [], []
     for i, r in enumerate(rows, 2):
         if not r.get("creditor"):
+            if r.get("amount"):
+                bad.append(f"line {i}: an amount without a creditor")
+            continue
+        if r["_spill"]:
+            bad.append(f"line {i} ({r['creditor']}): more values than columns. An amount with a comma needs quotes: \"4200,50\"")
             continue
         try:
-            amount = float(r["amount"].replace(" ", "").replace(",", ""))
+            amount = parse_number(r["amount"])
+        except ValueError as err:
+            bad.append(f"line {i} ({r['creditor']}): amount {err}")
+            continue
+        if amount < 0:
+            bad.append(f"line {i} ({r['creditor']}): a debt cannot be negative; money owed to the company goes into --receivables")
+            continue
+        try:
             due = dt.date.fromisoformat(r["due_date"])
         except ValueError:
-            bad.append(f"line {i} ({r.get('creditor')}): amount or due_date unreadable")
+            bad.append(f"line {i} ({r['creditor']}): due_date '{r['due_date']}' is not YYYY-MM-DD")
             continue
         debts.append({"creditor": r["creditor"], "kind": r["kind"].lower() or "other", "amount": amount, "due": due,
                       "related": yes(r["related_party"]), "guarantee": yes(r["personal_guarantee"]),
                       "disputed": yes(r["disputed"]), "notes": r.get("notes", "")})
     if not debts:
-        print("No readable debts in the file.", file=sys.stderr)
+        print("No readable debts in the file." + "".join(f"\n  {b}" for b in bad), file=sys.stderr)
         return 2
 
     def total(items):
@@ -100,6 +148,11 @@ def main(argv=None):
     L.append("")
     L.append("Arithmetic only. Whether the company is insolvent in the legal sense is for a lawyer to say, under the law of the company's country.")
     L.append("")
+    if bad:
+        L.append(f"**{len(bad)} row(s) could not be read and are NOT in the totals, so the debts below are too low. Correct them and run again:**")
+        L.append("")
+        L.extend(f"- {b}" for b in bad)
+        L.append("")
     L.append("| | Amount | Count |")
     L.append("|---|---|---|")
     L.append(f"| Cash in bank | {a.cash:,.2f} | |")
@@ -165,12 +218,11 @@ def main(argv=None):
     dis = [d for d in debts if d["disputed"]]
     if dis:
         pts.append(f"Disputed debts: {total(dis):,.2f}, left out of comparisons 1 and 2. Ask whether they must be counted.")
+    if not pts and bad:
+        pts.append("Rows are missing from the totals: no conclusion can be drawn yet.")
     if not pts:
         pts.append("On these figures the company pays what is due with room to spare. If that is the whole picture, closing is a formality with a timetable.")
     L.extend("- " + p for p in pts)
-    if bad:
-        L.append("")
-        L.append("Rows skipped: " + "; ".join(bad))
     L.append("")
     L.append("Missing from this page: assets other than cash, debts not yet invoiced (notice pay, rent to the end of a lease, tax on the final period), and costs of the closing itself. Add them before deciding.")
     text = "\n".join(L) + "\n"
@@ -178,7 +230,7 @@ def main(argv=None):
     if a.out:
         with open(a.out, "w", encoding="utf-8") as fh:
             fh.write(text)
-    return 0
+    return 1 if bad else 0
 
 
 if __name__ == "__main__":

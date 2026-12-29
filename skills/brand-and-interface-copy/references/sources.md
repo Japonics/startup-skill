@@ -7,22 +7,27 @@ How to read this page: a source under "Opened for this skill" was opened by the 
 ## Opened for this skill
 
 ### Method and canon
-- [YC Root Access: Susan Kare on designing the original Macintosh (transcript)](https://www.ycrootaccess.com/p/susan-kare-on-designing-the-original) — The 'Do It' button and the bomb icon; salient details; avoiding specific hardware; the pixel grid as a frame; images instead of words for international use; Paul Rand's advice on symbols; showing several versions. The last part of the transcript was not read. (opened 2026-12-24)
-- [Paul Graham: Change Your Name](https://www.paulgraham.com/name.html) — Change a problematic name early; names are replaceable; the method of listing candidates and checking domains. Translated for Europe in name-checks.md. (opened 2026-12-24)
-- [Nielsen Norman Group: Error-Message Guidelines (Neusesser and Sunwall, 2023)](https://www.nngroup.com/articles/error-message-guidelines/) — Visibility, communication and efficiency guidelines, retold in interface-copy-rules.md. (opened 2026-12-24)
-- [Nielsen Norman Group: Designing Empty States in Complex Applications (Kaplan, 2021)](https://www.nngroup.com/articles/empty-state-interface-design/) — The three jobs of an empty state: status, learning cue, direct pathway. (opened 2026-12-24)
-- [Nielsen Norman Group: OK-Cancel or Cancel-OK? (Nielsen, 2008)](https://www.nngroup.com/articles/ok-cancel-or-cancel-ok/) — Name buttons after the action; platform order; do not default to a dangerous action. (opened 2026-12-24)
+- [YC Root Access: Susan Kare on designing the original Macintosh (transcript)](https://www.ycrootaccess.com/p/susan-kare-on-designing-the-original): The 'Do It' button and the bomb icon; salient details; avoiding specific hardware; the pixel grid as a frame; images instead of words for international use; Paul Rand's advice on symbols; showing several versions. The last part of the transcript was not read. (opened 2026-12-24)
+- [Paul Graham: Change Your Name](https://www.paulgraham.com/name.html): Change a problematic name early; names are replaceable; the method of listing candidates and checking domains. Translated for Europe in name-checks.md. (opened 2026-12-24)
+- [Nielsen Norman Group: Error-Message Guidelines (Neusesser and Sunwall, 2023)](https://www.nngroup.com/articles/error-message-guidelines/): Visibility, communication and efficiency guidelines, retold in interface-copy-rules.md. (opened 2026-12-24)
+- [Nielsen Norman Group: Designing Empty States in Complex Applications (Kaplan, 2021)](https://www.nngroup.com/articles/empty-state-interface-design/): The three jobs of an empty state: status, learning cue, direct pathway. (opened 2026-12-24)
+- [Nielsen Norman Group: OK-Cancel or Cancel-OK? (Nielsen, 2008)](https://www.nngroup.com/articles/ok-cancel-or-cancel-ok/): Name buttons after the action; platform order; do not default to a dangerous action. (opened 2026-12-24)
 
 ### Translation
-- [W3C Internationalization: Text size in translation](https://www.w3.org/International/articles/article-text-size) — IBM's table of average growth from English by string length; advice on flexible layout. Also used in copy_lint.py. (opened 2026-12-24)
-- [Unicode CLDR: Language plural rules](https://www.unicode.org/cldr/charts/latest/supplemental/language_plural_rules.html) — Cardinal plural categories and example numbers for the languages in writing-for-translation.md. (opened 2026-12-24)
+- [W3C Internationalization: Text size in translation](https://www.w3.org/International/articles/article-text-size): IBM's table of average growth from English by string length; advice on flexible layout. Also used in copy_lint.py. (opened 2026-12-24)
+- [Unicode CLDR: Language plural rules](https://www.unicode.org/cldr/charts/latest/supplemental/language_plural_rules.html): Cardinal plural categories and example numbers for the languages in writing-for-translation.md. (opened 2026-12-24)
 
 ### Files, fonts and law
-- [Google: Favicon in search results](https://developers.google.com/search/docs/appearance/favicon-in-search) — Square, minimum and recommended size, stable address, crawlability, one per hostname. (opened 2026-12-24)
-- [MDN: Web app manifest, icons member](https://developer.mozilla.org/en-US/docs/Web/Progressive_web_apps/Manifest/Reference/icons) — src, sizes, type and purpose (any, maskable, monochrome) used by icon_kit.py. (opened 2026-12-24)
-- [SIL Open Font License: FAQ](https://openfontlicense.org/ofl-faq/) — OFL fonts in commercial work and logos, artwork not covered by the licence, authorship of the logo stays with its maker. (opened 2026-12-24)
-- [W3C WAI: Understanding 1.4.3 Contrast (Minimum)](https://www.w3.org/WAI/WCAG22/Understanding/contrast-minimum.html) — Contrast formula used by icon_kit.py; the logotype exception. (opened 2026-12-24)
-- [Directive 2011/83/EU on consumer rights, consolidated text, Art. 8](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02011L0083-20220528) — Art. 8(2) order button wording and its consequence; Art. 8(3) delivery restrictions and means of payment. (opened 2026-12-24)
+- [Google: Favicon in search results](https://developers.google.com/search/docs/appearance/favicon-in-search): Square, minimum and recommended size, stable address, crawlability, one per hostname. (opened 2026-12-24)
+- [MDN: Web app manifest, icons member](https://developer.mozilla.org/en-US/docs/Web/Progressive_web_apps/Manifest/Reference/icons): src, sizes, type and purpose (any, maskable, monochrome) used by icon_kit.py. (opened 2026-12-24)
+- [SIL Open Font License: FAQ](https://openfontlicense.org/ofl-faq/): OFL fonts in commercial work and logos, artwork not covered by the licence, authorship of the logo stays with its maker. (opened 2026-12-24)
+- [W3C WAI: Understanding 1.4.3 Contrast (Minimum)](https://www.w3.org/WAI/WCAG22/Understanding/contrast-minimum.html): Contrast formula used by icon_kit.py; the logotype exception. (opened 2026-12-24)
+- [Directive 2011/83/EU on consumer rights, consolidated text, Art. 8](https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX:32011L0083): Art. 8(2) order button wording and its consequence; Art. 8(3) delivery restrictions and means of payment. (opened 2026-12-24)
+- [Poland: Consumer Rights Act, Dz.U. 2026 poz. 1244](https://api.sejm.gov.pl/eli/acts/DU/2026/1244/text.pdf): Art. 17(3): wording of the order button. (opened 2026-12-28)
+- [Germany: BGB § 312j](https://www.gesetze-im-internet.de/bgb/__312j.html): Order button and the consequence of leaving it out. (opened 2026-12-28)
+- [France, Service-Public: e-commerce](https://entreprendre.service-public.gouv.fr/vosdroits/F23455): Wording of the order confirmation. (opened 2026-12-28)
+- [Netherlands: Burgerlijk Wetboek Boek 6 (official repository)](https://repository.officiele-overheidspublicaties.nl/bwb/BWBR0005289/manifest.xml): Art. 6:230v(3). (opened 2026-12-28)
+- [Estonia: Law of Obligations Act (English)](https://www.riigiteataja.ee/public-api/api/v1/en/akt/525112025001/blob-html): § 62²(3). (opened 2026-12-28)
 
 ## From the Startup Cookbook
 

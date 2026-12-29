@@ -8,14 +8,15 @@ Input: a CSV with one row per ticket.
   closed        when it was settled, empty if open
   topic         a short label from a fixed list
   customer      optional: internal id, for repeated contacts. Never printed
-  type          optional: question, complaint, data_request, data_complaint, withdrawal
+  type          optional: complaint, data_request, data_complaint, withdrawal have a clock; question, bug,
+                outage, billing, security, content_notice, legal, abuse, person_in_danger, wish do not
   country       optional: pl de fr nl ee uk es other, the customer's country
 
 Deadlines this script knows (last safe day, not moved past weekends or holidays):
   complaint       pl 14 days (consumer rights act art. 7a), ee 15 days (TKS s. 24),
                   es 15 days (consumer act art. 21.3); elsewhere your own rule, --house-days
   data_request    one month (GDPR Art. 12(3); the same period in the UK GDPR)
-  data_complaint  uk: 30 days to acknowledge (DPA 2018 s. 164A); elsewhere your own rule
+  data_complaint  uk: 30 days to acknowledge, day of receipt included (DPA 2018 s. 164A); elsewhere your own rule
   withdrawal      14 days to pay back (Directive 2011/83/EU Art. 13; for goods you may
                   wait for the goods or proof of sending)
 A deadline counts as met only when the ticket is closed: "we received your message" is not an
@@ -44,7 +45,8 @@ BUCKETS = [(1, "under 1 day"), (3, "1 to 3 days"), (7, "3 to 7 days"), (14, "7 t
 COMPLAINT_DAYS = {"pl": (14, "PL consumer rights act art. 7a: silence means the complaint is accepted"),
                   "ee": (15, "EE consumer protection act s. 24"), "es": (15, "ES consumer act art. 21.3")}
 TYPES = {"complaint": "complaint", "reklamacja": "complaint", "data_request": "data_request", "dsr": "data_request", "gdpr": "data_request",
-         "data_complaint": "data_complaint", "withdrawal": "withdrawal", "refund_withdrawal": "withdrawal", "question": "question", "": ""}
+         "data_complaint": "data_complaint", "withdrawal": "withdrawal", "refund_withdrawal": "withdrawal", "": ""}
+TYPES.update({name: name for name in ("question", "bug", "outage", "billing", "security", "content_notice", "legal", "abuse", "person_in_danger", "wish")})
 
 
 def parse_time(value):
@@ -85,7 +87,7 @@ def deadline(kind, country, day, house):
         return month_later(day), "GDPR Art. 12(3)"
     if kind == "data_complaint":
         if country == "uk":
-            return day + dt.timedelta(days=29), "UK DPA 2018 s. 164A: acknowledge"
+            return day + dt.timedelta(days=29), "UK DPA 2018 s. 164A: acknowledge within 30 days, day of receipt included"
         return day + dt.timedelta(days=house), "your own rule"
     if kind == "withdrawal":
         return day + dt.timedelta(days=14), "money back, Directive 2011/83/EU Art. 13"
@@ -138,7 +140,7 @@ def load(args):
     if odd:
         notes.append(f"{odd} rows were answered or closed before they were created and were skipped. They get no deadline warning: fix them.")
     if unknown:
-        notes.append(f"{unknown['other']} rows have a type this script does not know. They get no deadline.")
+        notes.append(f"{unknown['other']} rows have a type this script does not know. They get no deadline: use the types in assets/support-setup.md.")
     if not have["type"]:
         notes.append("No type column: no deadline can be checked. Mark complaints, data requests and withdrawals when you sort.")
     if any("@" in row["customer"] for row in rows):
@@ -205,12 +207,16 @@ def analyse(args):
                            "waiting": sorted((d for d in due if d["days_left"] is not None), key=lambda d: d["last_day"])}
     if any(d["country"] == "?" for d in due):
         notes.append("Some deadline tickets have no country, so your own rule was used for complaints. Add the country column or --country.")
+    outside = Counter(r["type"] for r in opened if r["type"] in ("content_notice", "legal", "security", "person_in_danger"))
+    if outside:
+        notes.append("Open tickets with a deadline this script cannot know: " + ", ".join(f"{name} {count}" for name, count in outside.items()) + ". Read each one and write the last day into the ticket.")
     if closed_early:
         notes.append(f"{closed_early} tickets were closed without a reply by a person. Look at each: spam, or a customer who got nothing?")
     if len(period) < SMALL:
         notes.append(f"Only {len(period)} tickets in the period: read each one instead of the averages.")
     if due:
-        notes.append("Days are counted from the day after the ticket arrived and are not moved past weekends. A complaint sent in the evening counts from that day. Some countries give a later last day: do not plan on it.")
+        notes.append("The periods are the ones written into the articles named above. Open each article at the official source and check that it still says so.")
+        notes.append("Days are counted from the day after the ticket arrived and are not moved past weekends. A complaint sent in the evening counts from that day. The exception is a data complaint in the uk: its 30 days begin with the day of receipt. Some countries give a later last day: do not plan on it.")
     result["notes"] = notes
     return result
 
@@ -244,7 +250,7 @@ def show(r):
 
 def positive(text):
     try:
-        value = float(text)
+        value = float(re.sub(r"^(\d+),(\d{1,2})$", r"\1.\2", text.strip()))
     except ValueError:
         value = 0
     if not 0 < value < 1e6:

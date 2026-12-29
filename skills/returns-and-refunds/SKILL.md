@@ -12,7 +12,14 @@ metadata:
 # Returns and refunds
 
 <!-- review:start -->
-> **Review required.** The result is a working draft, not legal, tax or accounting advice. Before the founder publishes, signs, files or pays anything based on it, a lawyer qualified in the right country must check it. Say this in your reply every time, and keep the draft status line at the top of each document until the founder names who reviewed it and when.
+> **Review required.** This skill makes a base to work from, not a document ready to use, and it does not replace a lawyer. Never call a result final, safe, compliant or ready to sign. Keep the draft status line at the top of each document until the founder names who reviewed it and when.
+>
+> **End every reply that has a legal, tax or accounting side with this note**, in the founder's language, also when you only answer a question and write no file. Fill in the brackets:
+>
+> - English: "This is a starting point, not legal or tax advice and not a document ready to use. Confirm it with a lawyer in [country] before you publish, sign, file or pay. Ask first about: [the points that matter most here]."
+> - Polish: "To baza do dalszej pracy, a nie porada prawna ani podatkowa i nie dokument gotowy do użycia. Potwierdź to z prawnikiem ([kraj]), zanim coś opublikujesz, podpiszesz, złożysz lub zapłacisz. Zapytaj najpierw o: [najważniejsze punkty]."
+>
+> **Check the law on the day.** This skill gives rules, article numbers and places, not the state of the law today. Before you rely on a rule, open its text through `references/official-sources.md`, see whether it applies and since when, and write the page and the day into the result.
 <!-- review:end -->
 
 The founder leaves with a policy that fits what they sell and to whom, the texts for checkout, product and emails, and a procedure that a tired person can follow on a Friday evening. Or with one answer: what to do about the refund request on the table.
@@ -26,8 +33,8 @@ This skill does not write "no refunds" for consumers where the law gives a right
 3. **Known, assumed, unknown.** Mark every important statement as one of the three. An assumption is never written as a fact.
 4. **Say the uncomfortable thing.** If the evidence says stop, wait or start over, say so first and plainly, then show the evidence.
 5. **Nothing invented.** No made-up numbers, quotes, customers, statistics, legal provisions or links. If you cannot support it, say what to check and where.
-6. **No stale figures.** Programme amounts, deadlines, prices, tax rates and fees change, so this skill leaves them out or marks them as historical. Before you state a current figure, open the official page and say where and when you read it. If you cannot open it, give the link and no number.
-7. **A specialist must check it.** This is general information, not legal, tax, financial or medical advice. When the result has legal, tax or accounting effect, tell the founder plainly that a lawyer, tax adviser or accountant in the right country must review it before they publish, sign, file or pay, and say what to bring.
+6. **Nothing stale.** Laws, rates, fees, deadlines, prices, programme terms and platform rules change, so this skill gives the rule and the place to read it, not today's state. Before you say that a rule applies now, or name a current figure, open the official page and say where and when you read it. If you cannot open it, give the link and say the point is unchecked.
+7. **A base, not a finished document.** Everything here is general information and working material, not legal, tax, financial or medical advice, and never ready to use as it is. Whenever an answer has a legal, tax or accounting side, a short answer in chat included, end it with a note in the founder's language: this is a starting point, a lawyer, tax adviser or accountant in the right country must confirm it before they publish, sign, file or pay, and these are the points to ask about.
 8. **Protect people's data.** Do not put customers' or employees' personal data, secrets or credentials into prompts, searches or files you publish.
 9. **Do the work.** Ask at most five questions, then produce the result. Prefer a finished draft with marked gaps over a list of things the founder could do.
 
@@ -51,7 +58,7 @@ Two claims must never be mixed. A **change of mind** has a deadline and some exc
 
 2. **Decide about unclear buyers.** Can a private person or a sole trader buy the "business" plan? Then block it at sign-up or give consumer treatment. Write the choice to `startup/decisions.md`. Done when there is one policy per audience.
 
-3. **Add the countries.** Load `references/country-layer.md` for the company's country and each customer country. List the national extras: function and labels, cancellation button, renewal reminder, complaint deadline, dispute body. Open the linked source for each one you use and note the day. Done when each is in the draft or on the build list.
+3. **Add the countries.** Load `references/country-layer.md` for the company's country and each customer country. List the national extras: function and labels, cancellation button, renewal reminder, complaint deadline, dispute body. Before you write the result, open every article it depends on, at the link in the country layer or through `references/official-sources.md`, check that it applies to contracts made today, and note page and day. Done when each is in the draft or on the build list.
 
 4. **Compare with the checkout.** Load `references/withdrawal-and-refunds.md`. For each row ask: is the express request, consent, acknowledgement and confirmation really collected, stored with version and time, and findable later? What is missing decides what the policy may say today. Done when you can say for each product "today you would have to refund: all, pro rata, nothing" and why.
 
@@ -95,6 +102,7 @@ python3 scripts/refund_calc.py refund-date --kind goods --notice 2027-03-10 --go
 
 # How much
 python3 scripts/refund_calc.py amount --kind service --price 120 --period-days 365 --used-days 9 --informed yes --requested yes
+python3 scripts/refund_calc.py amount --kind service --price 500 --completed yes --informed yes --requested yes --acknowledged yes
 python3 scripts/refund_calc.py amount --kind digital --price 29 --consent yes --acknowledged yes --confirmed no
 python3 scripts/refund_calc.py amount --kind goods --price 80 --delivery 15 --standard-delivery 5 --informed yes
 
@@ -102,7 +110,7 @@ python3 scripts/refund_calc.py amount --kind goods --price 80 --delivery 15 --st
 python3 scripts/cookbook_tool.py run selling-to-consumers price=120 period=365 used=9 informed=1 asked=1
 ```
 
-`--rule uk` switches off the EU weekend rule and uses the UK refund date for goods. `--json` gives machine-readable output. A record that is missing counts as "no": that is the default. The numbers above are examples. The script explains each line with its article. It does not know national additions, holidays, or whether an exception applies.
+`--rule uk` switches off the EU weekend rule and uses the UK refund date for goods. `--json` gives machine-readable output. A record that is missing counts as "no": that is the default. So a service that is fully performed is refunded in full until you add `--informed yes`. Amounts may be written `120.50` or `120,50`; `1,500` is refused because it can mean two numbers. The numbers and dates above are examples. The script explains each line with its article. It does not know national additions, holidays, or whether an exception applies.
 
 If Python is not available, follow `references/withdrawal-and-refunds.md` sections 1, 4 and 5 by hand.
 
@@ -131,10 +139,11 @@ For one case: `startup/legal/returns/case-<number>.md` with facts, calculation, 
 - Does every sentence on losing the withdrawal right match a statement that checkout collects and a confirmation that is sent?
 - Is there no "no refunds", "credits only" or "at our discretion" where consumers have a right?
 - Are legal rights and goodwill told apart, and is no legal right sold as an extra?
-- For Poland: does the answer say that the act was not in force on the day checked, name the draft and its state, and leave the effect of the delay to a lawyer?
+- For Poland: was the act searched for the withdrawal function on the day, does the answer say what was found, and is a draft never cited as law?
 - Is the withdrawal function in the build list with two steps and a receipt, and is it apart from the cancellation button?
-- Are the national labels, complaint deadline and dispute body there for each country, with the date the source was opened?
-- Is the closed EU ODR platform absent?
+- Are the national labels, complaint deadline and dispute body there for each country?
+- Does each legal rule the result depends on carry the page and the day it was opened, or the word "unchecked"?
+- Is there no link to the former EU ODR platform?
 - Do amounts and dates come from the script, with the founder's numbers?
 - Do terms, price page and policy give the same periods?
 - Is every point the law leaves open (AI credits, units as a measure) marked as an assumption and on the lawyer's list?
@@ -171,4 +180,4 @@ Founders who already run a paid product can tell you how often refunds really ha
 
 Built on the Startup Cookbook article [Selling to consumers](https://japonics.io/startups/cookbook/selling-to-consumers). It is not yet reviewed by a lawyer.
 
-The law was read at the source: Directives 2011/83/EU (with the 2023/2673 change), (EU) 2019/770, (EU) 2019/771, (EU) 2024/1799, 2013/11/EU and 2005/29/EC, Regulation 1182/71, Court of Justice cases C-565/22, C-641/19 and C-400/22, and the national acts named in the country layer. Every page, with the day it was opened, is in `references/sources.md`. The reference cases are anonymous. Where a page could not be opened, the text says so.
+The law was read at the source: Directives 2011/83/EU (with Art. 11a on the withdrawal function), (EU) 2019/770, (EU) 2019/771, (EU) 2024/1799, 2013/11/EU and 2005/29/EC, Regulation 1182/71, Court of Justice cases C-565/22, C-641/19, C-400/22 and C-97/22, and the national acts named in the country layer. Every page is listed in `references/sources.md`; where to read the law on the day is in `references/official-sources.md`. The reference cases are anonymous.

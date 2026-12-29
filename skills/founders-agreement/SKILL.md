@@ -12,7 +12,14 @@ metadata:
 # Founders' agreement
 
 <!-- review:start -->
-> **Review required.** The result is a working draft, not legal, tax or accounting advice. Before the founder publishes, signs, files or pays anything based on it, a lawyer qualified in the right country must check it. Say this in your reply every time, and keep the draft status line at the top of each document until the founder names who reviewed it and when.
+> **Review required.** This skill makes a base to work from, not a document ready to use, and it does not replace a lawyer. Never call a result final, safe, compliant or ready to sign. Keep the draft status line at the top of each document until the founder names who reviewed it and when.
+>
+> **End every reply that has a legal, tax or accounting side with this note**, in the founder's language, also when you only answer a question and write no file. Fill in the brackets:
+>
+> - English: "This is a starting point, not legal or tax advice and not a document ready to use. Confirm it with a lawyer in [country] before you publish, sign, file or pay. Ask first about: [the points that matter most here]."
+> - Polish: "To baza do dalszej pracy, a nie porada prawna ani podatkowa i nie dokument gotowy do użycia. Potwierdź to z prawnikiem ([kraj]), zanim coś opublikujesz, podpiszesz, złożysz lub zapłacisz. Zapytaj najpierw o: [najważniejsze punkty]."
+>
+> **Check the law on the day.** This skill gives rules, article numbers and places, not the state of the law today. Before you rely on a rule, open its text through `references/official-sources.md`, see whether it applies and since when, and write the page and the day into the result.
 <!-- review:end -->
 
 The founders leave with two documents. First a term sheet: what they agreed on fourteen points, in plain language, with the reason for the split, a vesting schedule in numbers and what is still open. Then, once the main points are settled, a full draft founders' agreement with its exit clause for a lawyer in the company's country to edit. The draft is not ready to sign. This skill does not write the articles of association: it lists what must go into them. No lawyer has reviewed the templates or the cookbook articles behind them, so every legal statement here is a starting point, and the output says so on its first page.
@@ -24,8 +31,8 @@ The founders leave with two documents. First a term sheet: what they agreed on f
 3. **Known, assumed, unknown.** Mark every important statement as one of the three. An assumption is never written as a fact.
 4. **Say the uncomfortable thing.** If the evidence says stop, wait or start over, say so first and plainly, then show the evidence.
 5. **Nothing invented.** No made-up numbers, quotes, customers, statistics, legal provisions or links. If you cannot support it, say what to check and where.
-6. **No stale figures.** Programme amounts, deadlines, prices, tax rates and fees change, so this skill leaves them out or marks them as historical. Before you state a current figure, open the official page and say where and when you read it. If you cannot open it, give the link and no number.
-7. **A specialist must check it.** This is general information, not legal, tax, financial or medical advice. When the result has legal, tax or accounting effect, tell the founder plainly that a lawyer, tax adviser or accountant in the right country must review it before they publish, sign, file or pay, and say what to bring.
+6. **Nothing stale.** Laws, rates, fees, deadlines, prices, programme terms and platform rules change, so this skill gives the rule and the place to read it, not today's state. Before you say that a rule applies now, or name a current figure, open the official page and say where and when you read it. If you cannot open it, give the link and say the point is unchecked.
+7. **A base, not a finished document.** Everything here is general information and working material, not legal, tax, financial or medical advice, and never ready to use as it is. Whenever an answer has a legal, tax or accounting side, a short answer in chat included, end it with a note in the founder's language: this is a starting point, a lawyer, tax adviser or accountant in the right country must confirm it before they publish, sign, file or pay, and these are the points to ask about.
 8. **Protect people's data.** Do not put customers' or employees' personal data, secrets or credentials into prompts, searches or files you publish.
 9. **Do the work.** Ask at most five questions, then produce the result. Prefer a finished draft with marked gaps over a list of things the founder could do.
 
@@ -114,12 +121,13 @@ Go on when the points on equity, vesting and leaving are at least settled betwee
 
 Load `references/exit-clause-by-country.md` for the company's country. Then:
 
-1. **Start from the term sheet.** `python3 scripts/agreement_data.py start` copies the points marked agreed, leaves the rest empty and lists what has to be turned into a choice by hand. Use `founders-agreement.pl.html` for a company in Poland, under Polish law; `founders-agreement.html` for every other country.
-2. **Set the situation.** `company_stage=planned` when the company does not exist yet: the agreement then has the duty to form it and to sign the option again after registration. `exists` makes the company a party. Check who may sign for it.
-3. **Go through the exit clause aloud**, one case at a time: a founder falls ill, resigns after two years, is voted out, starts a competitor. For each read out the category, the price of unearned and earned shares, who buys and by when. Correct the choices until both would accept them for themselves.
-4. **Choose the route** with the country reference: option or promise, power of attorney, mirror in the articles. Recommend the route the reference describes for the country and mark it for the lawyer.
-5. **Fill the schedule** with `agreement_data.py schedule`, then run `agreement_data.py check --terms` and `document.py check`. Fix every contradiction. Take the points under "to look at" to the lawyer.
-6. **Write out** a clean copy and, for the lawyer and the founders, a copy with notes.
+1. **Read the law on the day.** Open the acts named at the top of the country section, and any other through `references/official-sources.md`. Read the articles the exit clause, the form of signature and the non-compete rest on, and note article, page and day in `term-sheet.md` for the lawyer. If a text differs from the reference, the text decides.
+2. **Start from the term sheet.** `python3 scripts/agreement_data.py start` copies the points marked agreed, leaves the rest empty and lists what has to be turned into a choice by hand. Use `founders-agreement.pl.html` for a company in Poland, under Polish law; `founders-agreement.html` for every other country.
+3. **Set the situation.** `company_stage=planned` when the company does not exist yet: the agreement then has the duty to form it and to sign the option again after registration. `exists` makes the company a party. Check who may sign for it.
+4. **Go through the exit clause aloud**, one case at a time: a founder falls ill, resigns after two years, is voted out, starts a competitor. For each read out the category, the price of unearned and earned shares, who buys and by when. Correct the choices until both would accept them for themselves.
+5. **Choose the route** with the country reference: option or promise, power of attorney, mirror in the articles. Recommend the route the reference describes for the country and mark it for the lawyer.
+6. **Fill the schedule** with `agreement_data.py schedule`, then run `agreement_data.py check --terms` and `document.py check`. Fix every contradiction. Take the points under "to look at" to the lawyer.
+7. **Write out** a clean copy and, for the lawyer and the founders, a copy with notes.
 
 **Form, by country of the company:**
 
@@ -197,7 +205,8 @@ Append to `startup/decisions.md`: the split and its reason, the vesting terms, t
 - Were the calculators run with the founders' own numbers, with defaults named?
 - Does vesting have a period, a cliff, a start date, a rule for time already worked and a rule for a sale of the company?
 - Is the leaver list closed, with a price for each case and no "one euro for everything" stated as safe?
-- Does the country note give the form a share transfer needs, cite the provision as confirmed in the current text, and say what is unsettled or unknown?
+- Does the country note give the form a share transfer needs and say what is unsettled or unknown?
+- Does every provision the result depends on carry the official page and the day it was read, or the word "unchecked" with a link?
 - Is every one of the fourteen points marked agreed, open or for the lawyer?
 - Are US terms (83(b), common stock, repurchase at par by the company) absent unless the company is in fact American?
 - Are rights to existing code, the domain and the brand listed with their current holder?

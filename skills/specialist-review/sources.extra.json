@@ -207,9 +207,9 @@
       },
       {
         "title": "Poland: act on free legal help",
-        "url": "https://api.sejm.gov.pl/eli/acts/DU/2024/1534/text/U/D20241534Lj.pdf",
-        "note": "Arts 3 and 4.",
-        "opened": "2026-12-25"
+        "url": "https://api.sejm.gov.pl/eli/acts/DU/2015/1255/text/U/D20151255Lj.pdf",
+        "note": "Arts 3 and 4: who may use free legal help.",
+        "opened": "2026-12-28"
       },
       {
         "title": "Poland: free legal help points",
@@ -255,7 +255,7 @@
       {
         "title": "Estonia: legal consultations of the Chamber of Commerce",
         "url": "https://koda.ee/en/services/legal-consultations",
-        "note": "One free hour a year for members.",
+        "note": "Consultations for members.",
         "opened": "2026-12-25"
       },
       {
@@ -282,21 +282,21 @@
     "sources": [
       {
         "title": "Poland: Law on the bar, Art. 6",
-        "url": "https://api.sejm.gov.pl/eli/acts/DU/2024/1564/text.pdf",
-        "note": "Secrecy of advocates.",
-        "opened": "2026-12-25"
+        "url": "https://api.sejm.gov.pl/eli/acts/DU/1982/124/text/U/D19820124Lj.pdf",
+        "note": "Art. 6: secrecy of advocates; Art. 16(1): fee set by agreement.",
+        "opened": "2026-12-28"
       },
       {
         "title": "Poland: act on legal advisers, Art. 3",
-        "url": "https://api.sejm.gov.pl/eli/acts/DU/2024/499/text.pdf",
-        "note": "Secrecy of legal advisers.",
-        "opened": "2026-12-25"
+        "url": "https://api.sejm.gov.pl/eli/acts/DU/1982/145/text/U/D19820145Lj.pdf",
+        "note": "Art. 3(3) to (5): secrecy; Art. 22[5](1): fee set by agreement.",
+        "opened": "2026-12-28"
       },
       {
         "title": "Poland: act on tax advice, Art. 37",
-        "url": "https://api.sejm.gov.pl/eli/acts/DU/2021/2117/text.pdf",
-        "note": "Secrecy of tax advisers.",
-        "opened": "2026-12-25"
+        "url": "https://api.sejm.gov.pl/eli/acts/DU/1996/475/text/U/D19960475Lj.pdf",
+        "note": "Art. 37: secrecy of tax advisers.",
+        "opened": "2026-12-28"
       },
       {
         "title": "Germany: BRAO § 43a",
@@ -342,9 +342,9 @@
       },
       {
         "title": "Netherlands: Advocatenwet",
-        "url": "https://repository.officiele-overheidspublicaties.nl/bwb/BWBR0002093/2026-01-01_0/xml/BWBR0002093_2026-01-01_0.xml",
-        "note": "Arts 8a, 10a, 11a.",
-        "opened": "2026-12-25"
+        "url": "https://wetten.overheid.nl/jci1.3:c:BWBR0002093&artikel=11a",
+        "note": "Secrecy, also for staff and after the end. Arts 8a and 10a are in the same act.",
+        "opened": "2026-12-28"
       },
       {
         "title": "France: how a lawyer is paid",
@@ -369,6 +369,12 @@
         "url": "https://caselaw.nationalarchives.gov.uk/ukut/iac/2026/81",
         "note": "Paragraph 21: confidential documents in open AI tools.",
         "opened": "2026-12-25"
+      },
+      {
+        "title": "Germany: BDSG § 38",
+        "url": "https://www.gesetze-im-internet.de/bdsg_2018/__38.html",
+        "note": "Further cases in which a data protection officer is mandatory.",
+        "opened": "2026-12-28"
       }
     ]
   }

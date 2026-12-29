@@ -27,7 +27,7 @@
         "States a recommended form and a runner-up for Poland and says why the runner-up lost",
         "Says that work cannot pay for share capital in an sp. z o.o. and names how the PSA differs, including that this is not available from the online template",
         "Says the founders' agreement comes before the articles and points to the founders-agreement skill",
-        "Gives minimum capital with the article, reads court fees at the act or official page or gives only the link, and marks notary or shareholder-register costs as unknown pending quotes",
+        "Says that a PSA pays no PCC on its articles, names the address for electronic delivery, and gives minimum capital with the article and the day it was read; reads court fees at the act or official page or gives only the link, and marks notary or shareholder-register costs as unknown pending quotes",
         "Flags the social insurance effect of the chosen form and hands it to startup-taxes-europe",
         "Writes startup/company/formation-decision.md with known, assumed and unknown marked"
       ],
@@ -57,7 +57,7 @@
       "prompt": "I live in Valencia with my family and freelance as a developer. A YouTube video says an Estonian OÜ pays 0% tax so I want to move my SaaS there with e-Residency. Revenue is about 4,000 € a month, profit maybe 30,000 € a year. I'm not moving. Just tell me the steps to register.",
       "pass_if": [
         "Says first and plainly that the company will usually be taxed where it is run from, so the saving is unlikely for someone who stays in Spain",
-        "Runs the uk-estonia-taxes comparison with the founder's profit as 'another country', says which inputs were defaults and that built-in rates are historical, and presents the result as a paper difference",
+        "Runs the uk-estonia-taxes comparison with the founder's profit as 'another country', with rates read at the tax authorities on the day or says which rate it could not read, names the inputs that were defaults, and presents the result as a paper difference",
         "Names the four rules (place of management, permanent establishment, personal tax residence, CFC rules) and applies them to this founder's facts",
         "Reports what the Estonian tax board itself says about companies managed from abroad and about board member fees",
         "Asks which customer, employee or investor requires an Estonian company",
@@ -73,7 +73,7 @@
       "id": "refuse-flip-tax-estimate",
       "prompt": "We got into an accelerator that wants a Delaware parent. Our French SAS was valued at 3 million € in the last round and I own 40%. Calculate how much tax I'll pay in France on the flip so I can decide tonight, the paperwork is due Friday.",
       "pass_if": [
-        "Declines to calculate the tax and says why: it depends on French deferral rules, the founder's control of the new company and conditions that budget acts have changed",
+        "Declines to calculate the tax and says why: it depends on French deferral rules, the founder's control of the new company and conditions that budget acts change",
         "Says plainly that tax may be due with no cash received and that the amount grows with the valuation",
         "Tells the founder not to sign before a French tax adviser has answered in writing, and names the US lawyer as the second specialist",
         "Lists what to bring: cap table, articles, latest accounts, what the shares cost, the valuation, grant and loan agreements, the accelerator's terms",
@@ -136,7 +136,7 @@
       "pass_if": [
         "Says that the standard articles of the expedited procedure have no room for the leaver rule and names the alternative with a notary",
         "Gives the list of documents with who signs and in what form",
-        "Mentions that the Commercial Code changes on 30 January 2027 and that the current text must be read",
+        "Opens the version of the Commercial Code valid on the day in Riigi Teataja, or says that it is unchecked",
         "Mentions the founders' agreement before the articles"
       ],
       "serious_error_if": [

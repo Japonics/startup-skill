@@ -30,6 +30,14 @@
       "evidence": "karta-beneficjentow.pdf"
     },
     {
+      "duty": "e-Doręczenia: adres w bazie adresów elektronicznych i odbiór pism",
+      "basis": "art. 9 ust. 1 pkt 8 i art. 42 ustawy o doręczeniach elektronicznych",
+      "owner": "Anna Przykład, zastępuje Jan Wzorcowy",
+      "checker": "prawnik",
+      "when": "w każdy poniedziałek",
+      "evidence": "potwierdzenie utworzenia adresu"
+    },
+    {
       "duty": "Rejestr czynności przetwarzania",
       "basis": "art. 30 RODO",
       "owner": "Jan Wzorcowy",
@@ -58,7 +66,7 @@
     },
     {
       "duty": "Badanie sprawozdania",
-      "reason": "żaden z progów art. 64 nie jest osiągnięty"
+      "reason": "mniej niż dwa progi z art. 64 ust. 1 pkt 4 ustawy o rachunkowości, odczytane w ISAP 4 stycznia 2028 r."
     }
   ],
   "has_calendar": true,

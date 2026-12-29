@@ -25,11 +25,11 @@ Seller: <legal name, legal form, registered address, registration number, VAT nu
 
 Choose one. The box is never pre-ticked. Store the tick with date and time.
 
-**Digital content to download or stream (Art. 16(m)):**
+**Digital content to download or stream (Art. 16(1)(m)):**
 
 > ☐ I ask for immediate access and acknowledge that I lose my right of withdrawal once delivery has begun.
 
-**A service that starts at once, such as a software subscription (Art. 14(3), 16(a)):**
+**A service that starts at once, such as a software subscription (Art. 14(3), 16(1)(a)):**
 
 > ☐ I ask for the service to begin now. If I withdraw within 14 days, I will pay for the part already provided.
 
@@ -43,7 +43,7 @@ Choose one. The box is never pre-ticked. Store the tick with date and time.
 
 ## 5. Online withdrawal function
 
-(Art. 11a, applied from 19 June 2026 through national law. State per country and page code: `returns-and-refunds`.)
+(Art. 11a, through national law. National act read at: [page, day]. Country check and page code: `returns-and-refunds`.)
 
 - Link label: > Withdraw from contract here
 - Form fields: name, order or contract, where to send the confirmation
@@ -89,7 +89,7 @@ Use the provider's own mandate or authorisation wording here, unchanged, and kee
 | Text | Provision (EU) | National provision | Checked by, date |
 |---|---|---|---|
 | 1, 2 | Directive 2011/83/EU Art. 6(1), 8(2) | | |
-| 3 | Art. 14(3), 14(4), 16(a), 16(m) | | |
+| 3 | Art. 14(3), 14(4), 16(1)(a), 16(1)(m) | | |
 | 4, 5 | Art. 6(1)(h), 9, 11a, 13 | | |
 | 9 | Art. 8(7) | | |
 | Cancellation | <for Germany § 312k BGB> | | |

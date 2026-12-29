@@ -1,6 +1,6 @@
 # Where to look in Europe, and how to approach someone
 
-Load at step 3. Written in December 2026. Programme and platform terms change often: this file gives none, and the current ones are on their own pages.
+Load at step 3. Programme and platform terms change often: this file gives none. Read them on the platform's or programme's own page.
 
 ## Contents
 
@@ -27,9 +27,9 @@ Work down the list. Earlier channels give people whose work the founder has alre
 
 **Y Combinator Co-Founder Matching** (free, run through Startup School). It asks for no equity and no commitment; profiles are visible only to approved users; it can be used with or without an idea. Its page (https://www.ycombinator.com/cofounder-matching) lists active profiles by city: read the count for the founder's city before deciding how much time to give it. Use it as a list of people to test, not as a verdict on anyone.
 
-What YC's own launch post (6 July 2021) says about using it: a co-founder is someone depended on for years, so more than one call is needed, and matched pairs should do a time-boxed trial project with clear expectations and goals. The post gives no structure for that trial. Ours is in `trial-project.md`.
+What YC's own launch post (2021) says about using it: a co-founder is someone depended on for years, so more than one call is needed, and matched pairs should do a time-boxed trial project with clear expectations and goals. The post gives no structure for that trial. Ours is in `trial-project.md`.
 
-Other platforms and local groups exist in most countries. This skill does not list them because we did not open and check them. Search for "co-founder matching" plus the country or city, and apply the same test to each: who can see the profile, what it costs, and what it asks in return.
+Other platforms and local groups exist in most countries. This skill does not list them. Search for "co-founder matching" plus the country or city, and apply the same test to each: who can see the profile, what it costs, and what it asks in return.
 
 ### Programmes that form teams
 
@@ -58,7 +58,7 @@ Source: Y Combinator, "What do people want in a co-founder?", 21 October 2021, a
 
 ## 3. Country notes
 
-These are pointers on where the needed people gather and what to ask. We did not verify individual organisations for this skill, so none is named as a recommendation.
+These are pointers on where the needed people gather and what to ask. No organisation is named as a recommendation: look up the ones in the founder's city and check each before you write it into the plan.
 
 | Country | Where to look first | Ask early |
 |---|---|---|

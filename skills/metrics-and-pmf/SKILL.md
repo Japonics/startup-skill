@@ -20,8 +20,8 @@ The founder leaves with one number to steer by, a handful that keep it honest, a
 3. **Known, assumed, unknown.** Mark every important statement as one of the three. An assumption is never written as a fact.
 4. **Say the uncomfortable thing.** If the evidence says stop, wait or start over, say so first and plainly, then show the evidence.
 5. **Nothing invented.** No made-up numbers, quotes, customers, statistics, legal provisions or links. If you cannot support it, say what to check and where.
-6. **No stale figures.** Programme amounts, deadlines, prices, tax rates and fees change, so this skill leaves them out or marks them as historical. Before you state a current figure, open the official page and say where and when you read it. If you cannot open it, give the link and no number.
-7. **A specialist must check it.** This is general information, not legal, tax, financial or medical advice. When the result has legal, tax or accounting effect, tell the founder plainly that a lawyer, tax adviser or accountant in the right country must review it before they publish, sign, file or pay, and say what to bring.
+6. **Nothing stale.** Laws, rates, fees, deadlines, prices, programme terms and platform rules change, so this skill gives the rule and the place to read it, not today's state. Before you say that a rule applies now, or name a current figure, open the official page and say where and when you read it. If you cannot open it, give the link and say the point is unchecked.
+7. **A base, not a finished document.** Everything here is general information and working material, not legal, tax, financial or medical advice, and never ready to use as it is. Whenever an answer has a legal, tax or accounting side, a short answer in chat included, end it with a note in the founder's language: this is a starting point, a lawyer, tax adviser or accountant in the right country must confirm it before they publish, sign, file or pay, and these are the points to ask about.
 8. **Protect people's data.** Do not put customers' or employees' personal data, secrets or credentials into prompts, searches or files you publish.
 9. **Do the work.** Ask at most five questions, then produce the result. Prefer a finished draft with marked gaps over a list of things the founder could do.
 
@@ -109,7 +109,7 @@ Load `references/pmf-evidence.md`. Collect, with dates and counts:
 - **They pay**: the full price, without permanent discounts and without chasing.
 - **They bring others**: how each new customer heard of the company; how many came by referral or unprompted.
 - **Pull**: are customers asking for dates, more seats, the next thing; does anyone call when it breaks; is the founder struggling to keep up with demand or struggling to create it.
-- **The survey**, if the founder has at least a few dozen active users to ask. Use `assets/pmf-survey.md` and run the calculator on the result:
+- **The survey**, if the founder has at least a few dozen active users to ask. Ask in the product or on a call. By e-mail it can count as marketing even towards customers: section 4 of `references/pmf-evidence.md`. Use `assets/pmf-survey.md` and run the calculator on the result:
 
 ```bash
 python3 scripts/cookbook_tool.py run product-market-fit total=25 very=11 began=12 stayed=8
@@ -175,6 +175,7 @@ All in `startup/metrics/`:
 - Is the default-alive check run at the founder's growth and at half of it?
 - Does the retention table state the activity definition, the period and the cohort sizes, and leave out the unfinished period?
 - Is the survey result given with its range, and never used alone for the verdict?
+- Is the survey asked in the product, or is there a consent or a national rule, with page and day read, for each e-mail?
 - Does the verdict name the segment, give evidence against as well as for, and carry a date and a review date?
 - Are Y Combinator's growth rates presented as what venture-backed companies in a three-month programme aim for, not as a standard?
 - Is there one decision for the coming week or month?
@@ -183,7 +184,7 @@ All in `startup/metrics/`:
 
 - **Accountant:** when revenue, cash and invoices do not reconcile; for how to book annual prepayments, grants and deferred revenue; before quoting revenue figures to investors or a bank. Bring the bank statements, the invoice list and the metric definitions.
 - **Tax adviser:** if the cash figure may include VAT or tax that is owed, or before treating a grant as income. See `startup-taxes-europe`.
-- **Data protection adviser or lawyer:** before tracking individual users' behaviour in the product, combining analytics with customer records, or sending surveys to people who are not customers. See `web-analytics`, `cookie-consent` and `privacy-policy`.
+- **Data protection adviser or lawyer:** before tracking individual users' behaviour in the product, combining analytics with customer records, or sending a survey by e-mail, to customers too in Germany and Poland. See `web-analytics`, `cookie-consent` and `privacy-policy`.
 - **Someone with statistics:** before drawing conclusions from a price or page experiment, or from differences between small groups.
 - **Other founders:** a verdict of "not yet" after a year of work is hard to hear and harder to act on alone. Talking it through with founders who have been there helps. Japonics runs Founders Dojo, small online circles of founders across Europe: https://japonics.io/startups/founders-dojo . If the numbers are affecting sleep or health, see `founder-wellbeing`.
 

@@ -59,7 +59,7 @@
     {"name": "mvp-scope", "stage": "build", "consult": "lawyer", "articles": ["mvp", "app-from-an-ai-builder", "choosing-a-software-house"]},
     {"name": "launch-readiness", "stage": "build", "consult": "lawyer", "articles": ["ai-code-before-launch", "security", "backups", "accounts", "platform-dependency"]},
     {"name": "payments-europe", "stage": "build", "consult": "lawyer, accountant", "articles": ["payments", "merchant-of-record"]},
-    {"name": "app-store-launch", "stage": "build", "consult": "lawyer", "articles": ["app-from-an-ai-builder", "platform-dependency"]},
+    {"name": "app-store-launch", "stage": "build", "consult": "lawyer, accountant", "articles": ["app-from-an-ai-builder", "platform-dependency"]},
     {"name": "incident-and-breach-response", "stage": "build", "consult": "lawyer", "documents": true, "articles": ["security", "backups"]},
 
     {"name": "positioning", "stage": "customers", "articles": ["positioning"]},
@@ -91,7 +91,7 @@
     {"name": "exit-or-shutdown", "stage": "funding", "consult": "lawyer, accountant", "articles": ["selling-a-company", "closing-a-company"], "documents": true},
 
     {"name": "ai-for-founders", "stage": "founder", "consult": "lawyer", "articles": ["what-to-delegate-to-ai", "ai-starter-toolset", "customer-data-in-ai", "checking-ai-answers"]},
-    {"name": "skill-authoring", "stage": "founder", "articles": ["agents-and-skills", "using-cookbook-skills", "testing-a-skill"]},
+    {"name": "skill-authoring", "stage": "founder", "tools": ["what-to-delegate-to-ai"], "articles": ["agents-and-skills", "using-cookbook-skills", "testing-a-skill"]},
     {"name": "founder-wellbeing", "stage": "founder", "consult": "doctor", "articles": ["where-to-get-help", "founder-mental-health", "burnout-or-tiredness", "sleep-and-working-hours", "talking-to-family"]}
   ]
 }

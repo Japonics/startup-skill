@@ -79,7 +79,7 @@ Say in the audit which of these were not covered.
 
 Write each finding the same way, so a developer can act on it without a meeting:
 
-- **Seen:** cookie `_fbp` set by `connect.facebook.net` script on `/pricing`, in state 1 (before any choice), 24 December 2026, Chrome.
+- **Seen:** cookie `_fbp` set by `connect.facebook.net` script on `/pricing`, in state 1 (before any choice), [date], Chrome.
 - **Rule:** national cookie rule of the markets served; consent needed for advertising.
 - **Why it matters:** the banner's refusal has no effect on this tag.
 - **Fix:** move the pixel into the consent tool's "marketing" group, or remove it until ads run.

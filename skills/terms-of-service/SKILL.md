@@ -12,7 +12,14 @@ metadata:
 # Terms of service
 
 <!-- review:start -->
-> **Review required.** The result is a working draft, not legal, tax or accounting advice. Before the founder publishes, signs, files or pays anything based on it, a lawyer qualified in the right country must check it. Say this in your reply every time, and keep the draft status line at the top of each document until the founder names who reviewed it and when.
+> **Review required.** This skill makes a base to work from, not a document ready to use, and it does not replace a lawyer. Never call a result final, safe, compliant or ready to sign. Keep the draft status line at the top of each document until the founder names who reviewed it and when.
+>
+> **End every reply that has a legal, tax or accounting side with this note**, in the founder's language, also when you only answer a question and write no file. Fill in the brackets:
+>
+> - English: "This is a starting point, not legal or tax advice and not a document ready to use. Confirm it with a lawyer in [country] before you publish, sign, file or pay. Ask first about: [the points that matter most here]."
+> - Polish: "To baza do dalszej pracy, a nie porada prawna ani podatkowa i nie dokument gotowy do użycia. Potwierdź to z prawnikiem ([kraj]), zanim coś opublikujesz, podpiszesz, złożysz lub zapłacisz. Zapytaj najpierw o: [najważniejsze punkty]."
+>
+> **Check the law on the day.** This skill gives rules, article numbers and places, not the state of the law today. Before you rely on a rule, open its text through `references/official-sources.md`, see whether it applies and since when, and write the page and the day into the result.
 <!-- review:end -->
 
 The founder walks away with terms that describe what the product really does: who may use it, when each contract is concluded, what a plan includes, how payment, renewal, cancellation, complaints, withdrawal, content rules and changes work. Or, in review mode, with a findings report on existing terms. Every result is a draft for a lawyer's review and says so in its first lines.
@@ -26,8 +33,8 @@ This skill does not paste a template, does not copy another company's terms, and
 3. **Known, assumed, unknown.** Mark every important statement as one of the three. An assumption is never written as a fact.
 4. **Say the uncomfortable thing.** If the evidence says stop, wait or start over, say so first and plainly, then show the evidence.
 5. **Nothing invented.** No made-up numbers, quotes, customers, statistics, legal provisions or links. If you cannot support it, say what to check and where.
-6. **No stale figures.** Programme amounts, deadlines, prices, tax rates and fees change, so this skill leaves them out or marks them as historical. Before you state a current figure, open the official page and say where and when you read it. If you cannot open it, give the link and no number.
-7. **A specialist must check it.** This is general information, not legal, tax, financial or medical advice. When the result has legal, tax or accounting effect, tell the founder plainly that a lawyer, tax adviser or accountant in the right country must review it before they publish, sign, file or pay, and say what to bring.
+6. **Nothing stale.** Laws, rates, fees, deadlines, prices, programme terms and platform rules change, so this skill gives the rule and the place to read it, not today's state. Before you say that a rule applies now, or name a current figure, open the official page and say where and when you read it. If you cannot open it, give the link and say the point is unchecked.
+7. **A base, not a finished document.** Everything here is general information and working material, not legal, tax, financial or medical advice, and never ready to use as it is. Whenever an answer has a legal, tax or accounting side, a short answer in chat included, end it with a note in the founder's language: this is a starting point, a lawyer, tax adviser or accountant in the right country must confirm it before they publish, sign, file or pay, and these are the points to ask about.
 8. **Protect people's data.** Do not put customers' or employees' personal data, secrets or credentials into prompts, searches or files you publish.
 9. **Do the work.** Ask at most five questions, then produce the result. Prefer a finished draft with marked gaps over a list of things the founder could do.
 
@@ -57,7 +64,7 @@ Y Combinator's legal talk for founders treats terms as something a generator can
 
 4. **Apply consumer law, if any consumer is involved.** Load `references/eu-consumer-law.md`. Decide for each thing sold: subscription, download, one-off service, free account. Fix the withdrawal handling, the checkout statements and the confirmation email using `assets/checkout-and-withdrawal.md`. Compute a sample refund with the cookbook tool `selling-to-consumers`. Done when each product has its row in the withdrawal table and the texts for checkout exist.
 
-5. **Apply the country layer.** Load `references/country-layer.md` for the company's country and each consumer country: legal notice, cancellation function, withdrawal function, complaint deadline, limits on liability clauses, mediator or arbitration statement, language. Done when each national duty is either met in the draft or on the founder's task list.
+5. **Apply the country layer.** Load `references/country-layer.md` for the company's country and each consumer country: legal notice, cancellation function, withdrawal function, complaint deadline, limits on liability clauses, mediator or arbitration statement, language. Before a duty goes into the draft, open its article (link in that file, or through `references/official-sources.md`), check that it applies to contracts concluded today, and note page and day in the lawyer's list. Done when each national duty is either met in the draft or on the founder's task list.
 
 6. **Draft clause by clause.** Load `references/clause-blueprint.md`, the clause map of the chosen case, and the matching outline in `assets/terms-outlines.md`. Open the worked example for the type, if there is one, to see how the clauses fit together. Its company, numbers and periods are invented: never carry them over as the founder's facts. For each clause write what it must settle from the facts sheet, keep the mandatory elements, leave out the unfair ones. Numbers come from the facts or become gaps. Point the data clause to the `data-processing-agreement` skill and attach its result as an annex instead of writing Art. 28 clauses here. Write natively with `references/native-drafting.md`. For an AI agent write the action table first (`references/case-ai-agent.md` section 3) and check each row against the product. Done when no clause describes something the product does not do.
 
@@ -67,7 +74,7 @@ Y Combinator's legal talk for founders treats terms as something a generator can
 
 9. **Review your own draft.** Load `references/review-rubric.md` and run sections A to G. Fix, or turn into gaps and lawyer points.
 
-10. **Hand over.** Write the files under Output. Tell the founder, in this order: whether the draft can go live as it stands; what must be built first (order button, statements, withdrawal and cancellation functions, acceptance log, confirmation email); the gaps; the lawyer's list, with the liability clause always on it. Append decisions to `startup/decisions.md`.
+10. **Hand over.** Write the files under Output. Tell the founder, in this order: that the draft is a base and goes live only after a lawyer has confirmed it; what must be built first (order button, statements, withdrawal and cancellation functions, acceptance log, confirmation email); the gaps; the lawyer's list, with the liability clause always on it. Append decisions to `startup/decisions.md`.
 
 ### Which case to load
 
@@ -139,6 +146,7 @@ All under `startup/legal/`:
 - Is the moment each contract is concluded stated, including trial and paid stages?
 - For consumers: are the withdrawal handling, the checkout statements, the button wording, the confirmation and the model form correct for what is sold?
 - Are the national duties of each country met or listed as tasks: legal notice, cancellation function, withdrawal function, complaint deadline, mediator?
+- Does the handover list each article the draft depends on, with the page and the day it was read, or the word "unchecked"?
 - If users store or publish content: are the moderation rules, the reporting route with its four elements, reasons for restrictions and the contact points in the terms?
 - Is every row of the case's clause map covered, or left out with a reason?
 - For SaaS and other cloud services: are the switching, export, retrieval and erasure clauses of the Data Act there, with the public page they refer to on the task list?

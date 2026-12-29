@@ -1,8 +1,8 @@
 # Product liability for software and missing updates
 
-Directive (EU) 2024/2853 replaces the rules of 1985. This page covers software products and updates. Damage caused by AI agents acting on their own: `ai-agent-liability`.
+[Directive (EU) 2024/2853](https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX:32024L2853) replaces Directive 85/374/EEC. This page covers software products and updates. Damage caused by AI agents acting on their own: `ai-agent-liability`.
 
-## 1. What changes for a software founder
+## 1. What it means for a software founder
 
 - **Software is a product**, installed or used as a service, AI included (Art. 4(1), recital 13). So pure SaaS that is outside the CRA can still be a product here. Information, the content of files and mere source code are not.
 - **Liability without fault.** The injured person shows damage, a defect and the link between them. Your care is no defence.
@@ -30,18 +30,22 @@ Time limits: three years from knowledge of damage, defect and maker (Art. 16). T
 
 ## 4. From when, and in which country
 
-The directive covers products placed on the market **after 8 December 2026**. The text first said 9 December: a corrigendum of 7 May 2026 changed Art. 2(1). Older products stay under the old national rules. A directive works through national law, so the national act decides.
+Art. 2(1) of the directive sets the day from which products placed on the market count. Read it with the corrigendum shown on EUR-Lex, because the first text gave another day. Older products stay under the earlier national rules (Art. 21). A directive works through national law, so the national act decides.
 
-| Country | State found on 25 December 2026 |
+Look the country up among the [national transposition measures](https://eur-lex.europa.eu/legal-content/EN/NIM/?uri=CELEX:32024L2853), then open the act:
+
+| Country | Act or code to open |
 |---|---|
-| de | done: Gesetz zur Modernisierung des Produkthaftungsrechts, BGBl. 2026 I Nr. 321. In force 9 December 2026; products placed up to 8 December 2026 stay under the old act |
-| nl | done: implementing act Stb. 2026, 422, in force 9 December 2026 (Stb. 2026, 423), in the Civil Code |
-| pl | late: no act found among the prints and acts of the Sejm. A government draft would change the Civil Code. Old rules apply for now |
-| fr | late: no text found. The ministry said in reply to a parliamentary question that work on Arts 1245 ff. of the Civil Code was under way |
-| ee | nothing found, no measure notified: check Riigi Teataja |
-| uk | not bound. Consumer Protection Act 1987 applies; whether software alone is a product there is disputed (`ai-agent-liability`). For sales to consumers in the EU the EU rules matter |
+| de | [Produkthaftungsgesetz](https://www.gesetze-im-internet.de/prodhaftg_2026/): software in § 2 no. 3, older products in § 23 |
+| nl | [BW Book 6](https://wetten.overheid.nl/jci1.3:c:BWBR0005289&boek=6&artikel=185), Arts 6:185 to 6:193 |
+| pl | Civil Code, Arts 449(1) to 449(11), in [ISAP](https://isap.sejm.gov.pl/), and any separate act; bills at [RCL](https://legislacja.rcl.gov.pl/) and in the [Sejm](https://www.sejm.gov.pl/sejm10.nsf/proces.xsp) |
+| fr | [Code civil](https://www.legifrance.gouv.fr/codes/id/LEGITEXT000006070721), Arts 1245 to 1245-17; bills at the [Sénat](https://www.senat.fr/) |
+| ee | VÕS § 1061 and following in [Riigi Teataja](https://www.riigiteataja.ee/en/); bills in the [Riigikogu](https://www.riigikogu.ee/tegevus/eelnoud/) |
+| uk | not bound. [Consumer Protection Act 1987](https://www.legislation.gov.uk/ukpga/1987/43/section/1); whether software alone is a product there is disputed (`ai-agent-liability`). For sales to consumers in the EU the EU rules matter |
 
-A late state does not mean no risk: courts read old law in the light of the directive as far as it goes, and you sell across borders. Ask the lawyer which law applies to your main customer countries.
+**Act found:** cite it and its transition rule. **None found:** say so with the day, and use the national rules on liability for products as they stand.
+
+A late state does not mean no risk: courts read earlier law in the light of the directive as far as it goes, and you sell across borders. Ask the lawyer which law applies to your main customer countries.
 
 ## 5. What to do
 

@@ -44,7 +44,7 @@ RULES = [
     ("not-open-source", r"busl|business source|sspl|server side public|elastic|"
                         r"commons clause|confluent community|fsl-|functional source|"
                         r"polyform|-nc\b|-nc-|noncommercial|non-commercial|"
-                        r"proprietary|commercial|unlicensed|"
+                        r"proprietary|commercial|unlicensed|\bjson\b|"
                         r"all rights reserved"),
     ("network-copyleft", r"agpl|affero|eupl|\bosl-|open software licen[cs]e|"
                          r"cpal|rpl-|reciprocal public"),
@@ -57,7 +57,7 @@ RULES = [
                    r"foundation|bsl-1|boost|artistic|ms-pl|postgresql|unicode|"
                    r"blueoak|cc-by-[1-4]|cc-by\b|public domain|\bcurl\b|ncsa|"
                    r"\bhpnd\b|\bmulanpsl|upl-1|\bntp\b|\bicu\b|openssl|libpng|"
-                   r"bzip2|\bw3c\b|zpl|zope|\bjson\b"),
+                   r"bzip2|\bw3c\b|zpl|zope"),
 ]
 COMPILED = [(c, re.compile(p, re.I)) for c, p in RULES]
 
@@ -72,32 +72,90 @@ def classify_single(lic):
     return "unknown"
 
 
+# Operators of an SPDX expression, plus the separators that package files use instead.
+TOKENS = re.compile(r"\(|\)|\|\||;|,(?!\s*Version\b)(?=\s*[A-Z(])|\b(?:OR|AND)\b|(?<=\s)or(?=\s+[A-Z(])")
+RANK = {c: i for i, c in enumerate(CLASS_ORDER)}
+
+
+def tokenize(text):
+    """Split into operators and licence names. Brackets inside a name, 'Apache License (2.0)', stay in the name."""
+    out, start = [], 0
+    opened = []
+    for match in TOKENS.finditer(text):
+        name, mark = text[start:match.start()].strip(), match.group(0)
+        if mark == "(":
+            group = not name
+            opened.append(group)
+            if not group:
+                continue
+        elif mark == ")":
+            group = opened.pop() if opened else True
+            if not group:
+                continue
+        elif opened and not opened[-1]:
+            continue  # a comma or a word inside the brackets of a name
+        if name:
+            out.append(name)
+        out.append({"(": "(", ")": ")", "||": "OR", "OR": "OR", "or": "OR"}.get(mark, "AND"))
+        start = match.end()
+    if text[start:].strip():
+        out.append(text[start:].strip())
+    return out
+
+
 def classify(expr):
     """Classify a licence string or SPDX expression.
 
-    For 'A OR B' the user may choose, so the mildest class applies.
+    For 'A OR B' the user may choose, so the mildest known class applies.
     For 'A AND B' both apply, so the strictest class applies.
+    AND binds tighter than OR, brackets go first. An expression that cannot be read is "unknown".
     """
-    if not expr:
+    tokens = tokenize(str(expr or "").strip())
+    position = 0
+
+    def peek():
+        return tokens[position] if position < len(tokens) else None
+
+    def item():
+        nonlocal position
+        token = peek()
+        if token in (None, "OR", "AND", ")"):
+            raise ValueError("a licence name is missing")
+        position += 1
+        if token != "(":
+            return classify_single(re.sub(r"\s+WITH\s+.*$", "", token))
+        value = either()
+        if peek() != ")":
+            raise ValueError("a bracket is not closed")
+        position += 1
+        # "(...) WITH exception" keeps the class of the brackets
+        if peek() and re.match(r"WITH\s", peek()):
+            position += 1
+        return value
+
+    def both():
+        nonlocal position
+        value = item()
+        while peek() == "AND":
+            position += 1
+            value = min(value, item(), key=RANK.get)
+        return value
+
+    def either():
+        nonlocal position
+        values = [both()]
+        while peek() == "OR":
+            position += 1
+            values.append(both())
+        # An unknown alternative cannot be relied on; a known one can.
+        known = [v for v in values if v != "unknown"]
+        return max(known, key=RANK.get) if known else "unknown"
+
+    try:
+        result = either()
+        return result if position == len(tokens) else "unknown"
+    except ValueError:
         return "unknown"
-    text = str(expr).strip().strip("()")
-    rank = {c: i for i, c in enumerate(CLASS_ORDER)}
-    or_parts = re.split(r"\s+OR\s+|\s*\|\|\s*|\s+or\s+(?=[A-Z])", text)
-    best = None
-    for part in or_parts:
-        and_parts = re.split(r"\s+AND\s+|\s*;\s*|\s*,\s*(?=[A-Z])", part.strip().strip("()"))
-        worst = None
-        for item in and_parts:
-            item = re.sub(r"\s+WITH\s+.*$", "", item.strip().strip("()"))
-            cls = classify_single(item)
-            if worst is None or rank[cls] < rank[worst]:
-                worst = cls
-        if worst == "unknown":
-            # An unknown alternative cannot be relied on; a known one can.
-            continue
-        if best is None or rank[worst] > rank[best]:
-            best = worst
-    return best or "unknown"
 
 
 def read_text(path):

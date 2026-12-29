@@ -12,7 +12,14 @@ metadata:
 # Payments in Europe
 
 <!-- review:start -->
-> **Review required.** The result is a working draft, not legal, tax or accounting advice. Before the founder publishes, signs, files or pays anything based on it, a lawyer and an accountant or tax adviser qualified in the right country must check it. Say this in your reply every time, and keep the draft status line at the top of each document until the founder names who reviewed it and when.
+> **Review required.** This skill makes a base to work from, not a document ready to use, and it does not replace a lawyer and an accountant or tax adviser. Never call a result final, safe, compliant or ready to sign. Keep the draft status line at the top of each document until the founder names who reviewed it and when.
+>
+> **End every reply that has a legal, tax or accounting side with this note**, in the founder's language, also when you only answer a question and write no file. Fill in the brackets:
+>
+> - English: "This is a starting point, not legal or tax advice and not a document ready to use. Confirm it with a lawyer and an accountant or tax adviser in [country] before you publish, sign, file or pay. Ask first about: [the points that matter most here]."
+> - Polish: "To baza do dalszej pracy, a nie porada prawna ani podatkowa i nie dokument gotowy do użycia. Potwierdź to z prawnikiem oraz księgowością lub doradcą podatkowym ([kraj]), zanim coś opublikujesz, podpiszesz, złożysz lub zapłacisz. Zapytaj najpierw o: [najważniejsze punkty]."
+>
+> **Check the law on the day.** This skill gives rules, article numbers and places, not the state of the law today. Before you rely on a rule, open its text through `references/official-sources.md`, see whether it applies and since when, and write the page and the day into the result.
 <!-- review:end -->
 
 The founder leaves with a written decision on how to take money, what it costs at their own volume and price, a checklist to launch it, and the wording customers see when they pay. This skill refuses to quote a provider's fee without its date and source, and it does not settle tax questions: it says who is liable in each model and what to take to a tax adviser.
@@ -24,8 +31,8 @@ The founder leaves with a written decision on how to take money, what it costs a
 3. **Known, assumed, unknown.** Mark every important statement as one of the three. An assumption is never written as a fact.
 4. **Say the uncomfortable thing.** If the evidence says stop, wait or start over, say so first and plainly, then show the evidence.
 5. **Nothing invented.** No made-up numbers, quotes, customers, statistics, legal provisions or links. If you cannot support it, say what to check and where.
-6. **No stale figures.** Programme amounts, deadlines, prices, tax rates and fees change, so this skill leaves them out or marks them as historical. Before you state a current figure, open the official page and say where and when you read it. If you cannot open it, give the link and no number.
-7. **A specialist must check it.** This is general information, not legal, tax, financial or medical advice. When the result has legal, tax or accounting effect, tell the founder plainly that a lawyer, tax adviser or accountant in the right country must review it before they publish, sign, file or pay, and say what to bring.
+6. **Nothing stale.** Laws, rates, fees, deadlines, prices, programme terms and platform rules change, so this skill gives the rule and the place to read it, not today's state. Before you say that a rule applies now, or name a current figure, open the official page and say where and when you read it. If you cannot open it, give the link and say the point is unchecked.
+7. **A base, not a finished document.** Everything here is general information and working material, not legal, tax, financial or medical advice, and never ready to use as it is. Whenever an answer has a legal, tax or accounting side, a short answer in chat included, end it with a note in the founder's language: this is a starting point, a lawyer, tax adviser or accountant in the right country must confirm it before they publish, sign, file or pay, and these are the points to ask about.
 8. **Protect people's data.** Do not put customers' or employees' personal data, secrets or credentials into prompts, searches or files you publish.
 9. **Do the work.** Ask at most five questions, then produce the result. Prefer a finished draft with marked gaps over a list of things the founder could do.
 
@@ -50,7 +57,7 @@ Load `references/provider-or-merchant-of-record.md` and place the founder in one
 
 | Situation | Usual answer |
 |---|---|
-| A few business customers a month | An invoice and a SEPA bank transfer. No integration, no provider fee. |
+| A few business customers a month | An invoice with the account holder's exact name and a SEPA bank transfer. No integration, no provider fee. |
 | Consumers, mostly one country | A payment service provider with cards plus the local method people there expect. |
 | Subscriptions | A provider with cards, and SEPA Direct Debit in the euro area. |
 | A digital product for consumers in many countries | Work out whether a merchant of record pays for itself. |
@@ -81,7 +88,7 @@ Load `references/sca-subscriptions-and-trials.md` when there is a subscription, 
 
 ### 7. Write the checkout texts
 
-Load `references/checkout-law-and-texts.md`. Draft from `assets/checkout-texts.md`, in the language of each market: the summary before the button, the button label, the digital-content consent where consumers get immediate access, the subscription terms, the withdrawal information and the online withdrawal function, the merchant-of-record notice, the confirmation email. Mark each text with the provision it serves. The refund policy itself and the procedure behind it belong to `returns-and-refunds`. These are drafts for the founder's lawyer, not final legal wording.
+Load `references/checkout-law-and-texts.md`. Before you write, open the article and the national act for each market (links there, more in `references/official-sources.md`), read them as they apply today, and note page and day beside each text. Draft from `assets/checkout-texts.md`, in the language of each market: the summary before the button, the button label, the digital-content consent where consumers get immediate access, the subscription terms, the withdrawal information and the online withdrawal function, the merchant-of-record notice, the confirmation email. Mark each text with the provision it serves. The refund policy itself and the procedure behind it belong to `returns-and-refunds`. These are drafts for the founder's lawyer, not final legal wording.
 
 ### 8. Plan operations
 
@@ -130,6 +137,8 @@ Each answer must be yes.
 - If a merchant of record is proposed, was eligibility checked for the company's country and the product, and is the provider still operating?
 - Does the decision say who is the seller, who owes VAT where, and that the founder still accounts for revenue at home?
 - For consumers: are the pre-payment summary, the button wording, the withdrawal right or its lawful loss, and the confirmation covered?
+- Does each legal text name the article, the page and the day it was read, or say "unchecked"?
+- For bank transfers: is the account holder's exact name on the invoice, and has a test transfer shown no name warning?
 - For subscriptions: are authentication at sign-up, trial end, failed renewals and cancellation covered?
 - Is the United Kingdom treated separately from the EU wherever it appears?
 - Are the tax and legal points marked as general information, with what to bring to the adviser?
@@ -160,7 +169,7 @@ Each answer must be yes.
 
 ## Sources
 
-Provider facts come from the providers' own pricing and documentation pages. Fees are left out on purpose: read them on the day. Legal statements cite the Consumer Rights Directive 2011/83/EU, Directive (EU) 2023/2673, the regulatory technical standards on strong customer authentication (Delegated Regulation (EU) 2018/389), Implementing Regulation (EU) No 282/2011 and the Commission's One Stop Shop pages. Method on charging early is Y Combinator's, noted where used. All are listed in `references/sources.md` and `sources.extra.json`.
+Provider facts come from the providers' own pricing and documentation pages. Fees are left out on purpose: read them on the day. Legal statements cite the Consumer Rights Directive 2011/83/EU, the Payment Services Directive (EU) 2015/2366, Regulations (EU) No 260/2012 and (EU) 2018/302, the regulatory technical standards on strong customer authentication (Delegated Regulation (EU) 2018/389), Implementing Regulation (EU) No 282/2011 and the Commission's One Stop Shop pages. Method on charging early is Y Combinator's, noted where used. All are listed in `references/sources.md` and `sources.extra.json`.
 
 Built on these Japonics Startup Cookbook articles, where the same calculators run in the browser:
 

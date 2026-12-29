@@ -58,7 +58,7 @@ Rules for the content:
 4. A number that is a deal term is a field, not text. Put a usual range into the note only as a rule of thumb, and say so.
 5. Mandatory law that differs between countries goes into a note or a condition such as `law=pl`, with the article.
 6. Each template `x.html` has `x.example.json` beside it, with invented companies and every field filled. The validator renders it. Leave `_status` empty in it.
-7. A version for another legal system is a separate file, `x.pl.html` with `x.pl.example.json`, drafted under that law and not translated. It keeps the same keys, so that one data file serves both.
+7. A version for another legal system is a separate file, `x.pl.html` with `x.pl.example.json`, drafted under that law and not translated. It keeps the same keys, so that one data file serves both. A key only one country needs (`pesel`, `krs`, the consent of a spouse) may exist in that version alone: put it in that version's example, and never give the same key two meanings.
 8. Look at the PDF once with your own eyes before you finish.
 
 ## Signing

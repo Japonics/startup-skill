@@ -43,7 +43,7 @@ Fill for each country you sell to. Take the wording from that country's act in i
 | acknowledgement on a durable medium with content, date and time | | |
 | mentioned in the pre-contract information | | |
 
-Country labels confirmed on 2026-12-24: Germany "Vertrag widerrufen" and "Widerruf bestätigen" (§ 356a BGB); Estonia "Taganen lepingust" and "Kinnitan taganemise" (VÕS § 56⁴). The directive's own words, read on 2026-12-25: French "renoncer au contrat ici" and "confirmer la rétractation"; Dutch "hier de overeenkomst herroepen" and "herroeping bevestigen" (the Dutch act prescribes no words); Polish "odstąp od umowy tutaj" and "potwierdź odstąpienie od umowy" (also in the Polish draft act, not yet law). For other countries take the label from the national act. Page pattern: `withdrawal-function.html` in the `returns-and-refunds` skill.
+Country labels: Germany "Vertrag widerrufen" and "Widerruf bestätigen" (§ 356a BGB); Estonia "Taganen lepingust" and "Kinnitan taganemise" (VÕS § 56⁴). The directive's own words, for countries whose act prescribes none: French "renoncer au contrat ici" and "confirmer la rétractation"; Dutch "hier de overeenkomst herroepen" and "herroeping bevestigen"; Polish "odstąp od umowy tutaj" and "potwierdź odstąpienie od umowy". Compare each with the national act on the day you build it. Page pattern: `withdrawal-function.html` in the `returns-and-refunds` skill.
 
 ## 5. Model withdrawal form
 

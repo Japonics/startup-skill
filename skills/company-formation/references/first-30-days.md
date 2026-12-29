@@ -44,16 +44,17 @@ Items 6 to 8 are worked out in `startup-taxes-europe`, 9 in `ip-and-open-source`
 
 ## Country deadlines
 
-Only rules with a source are listed. "Ask" means we have no confirmed deadline: do not invent one.
+Only rules with a source are listed. "Ask" means that the reference has no deadline: do not invent one. Open the act or page in the last column before the date goes into the calendar.
 
 ### pl
 
 | What | Deadline | Runs from | Source |
 |---|---|---|---|
 | Tax number (NIP) and statistical number (REGON) | issued automatically | register entry | ustawa o NIP |
-| Beneficial owners to CRBR | 14 days, Saturdays and public holidays not counted (art. 60(2)); the script counts calendar days, so its date is early and safe | KRS entry | AML act (ustawa o przeciwdziałaniu praniu pieniędzy), art. 60(1); a high fine for missing it or for wrong data, art. 153 |
-| Form NIP-8 (bank account, address and other supplementary data) | 21 days | KRS entry | ustawa o NIP, art. 5; later changes within 7 days, art. 9(1) |
-| PCC-3 (tax on the articles) | 14 days | the tax obligation, normally the signing of the articles, for a company formed from the online template (S24) | ustawa o PCC, art. 10(1); with a notarial deed the notary collects the tax, art. 10(2) |
+| Address for electronic delivery (e-Doręczenia, ADE) in the national database, mailbox read by two people | with the registration; the register application can create it (art. 11) | | [Electronic Delivery Act (ustawa o doręczeniach elektronicznych)](https://api.sejm.gov.pl/eli/acts/DU/2020/2320/text/U/D20202320Lj.pdf), art. 9(1)(8). A letter nobody opens counts as delivered after 14 days, art. 42(2). Steps: [e-Doręczenia](https://www.gov.pl/web/e-doreczenia) |
+| Beneficial owners to CRBR | 14 days, Saturdays and public holidays not counted (art. 60(2)); the script counts calendar days, so its date is early and safe | KRS entry | [AML act](https://api.sejm.gov.pl/eli/acts/DU/2018/723/text/U/D20180723Lj.pdf), art. 60(1); a high fine for missing it or for wrong data, art. 153 |
+| Form NIP-8 (bank account, address and other supplementary data) | 21 days | KRS entry | [ustawa o NIP](https://api.sejm.gov.pl/eli/acts/DU/1995/702/text/U/D19950702Lj.pdf), art. 5(2c); later changes within 7 days, art. 9(1) |
+| PCC-3 (tax on the articles), sp. z o.o. only | 14 days | the tax obligation, normally the signing of the articles, for a company formed from the online template (S24) | [ustawa o PCC](https://api.sejm.gov.pl/eli/acts/DU/2000/959/text/U/D20000959Lj.pdf), art. 10(1); with a notarial deed the notary collects the tax, art. 10(2). A PSA is not in the list of companies the tax covers (art. 1a(2)): no PCC-3, confirm with the accountant |
 | VAT-R | before the first sale with VAT | | ustawa o VAT |
 | KSeF (state e-invoicing) access set up | before the first invoice to a business | | see `startup-taxes-europe` |
 
@@ -61,34 +62,34 @@ Only rules with a source are listed. "Ask" means we have no confirmed deadline: 
 
 | What | Deadline | Runs from | Source |
 |---|---|---|---|
-| Notify the tax office (Finanzamt) and the municipality of the new company | one month | the event to be reported (the formation); confirm the start date with the notary | Abgabenordnung s. 137 |
-| Trade office (Gewerbeamt) | before business starts | | Germany Trade & Invest |
-| Beneficial owners in the Transparenzregister | without delay | | Geldwäschegesetz s. 20 |
+| Notify the tax office (Finanzamt) and the municipality of the new company | one month | the event to be reported (the formation); confirm the start date with the notary | [Abgabenordnung s. 137](https://www.gesetze-im-internet.de/ao_1977/__137.html) |
+| Trade office (Gewerbeamt) | before business starts | | [Germany Trade & Invest](https://www.gtai.de/en/invest/investment-guide/setting-up-a-gmbh-630322) |
+| Beneficial owners in the Transparenzregister | without delay | | [Geldwäschegesetz s. 20](https://www.gesetze-im-internet.de/gwg_2017/__20.html) |
 | Tax registration questionnaire and VAT number | ask the Steuerberater in what form and when | | |
 
 ### fr
 
 | What | Deadline | Runs from | Source |
 |---|---|---|---|
-| Beneficial owners | declared with the registration filing, for a small fee | | Entreprendre Service Public |
-| Change of beneficial owners | 30 days | the change | Entreprendre Service Public |
+| Beneficial owners | declared with the registration filing, for a small fee | | [Service Public, F36703](https://entreprendre.service-public.gouv.fr/vosdroits/F36703) |
+| Change of beneficial owners | 30 days | the change | the same page |
 | VAT scheme choice | in the registration filing: ask the accountant before filing | | |
 
 ### nl
 
-The notary registers the company, its directors and its beneficial owners with KVK. The Tax Administration then writes on its own initiative and sends VAT numbers if the company is liable. No dated deadline to compute. Ask the accountant about the customary salary for a director with 5% or more (see `legal-forms-by-country.md`) before the first payroll month.
+The notary registers the company, its directors and its beneficial owners with KVK. The Tax Administration then writes on its own initiative and sends VAT numbers if the company is liable. No dated deadline to compute at the start. Every later change of registered data, beneficial owners included, is reported within one week ([Handelsregisterwet 2007](https://wetten.overheid.nl/BWBR0021777/) art. 20(2)). Ask the accountant about the customary salary for a director with 5% or more (see `legal-forms-by-country.md`) before the first payroll month.
 
 ### ee
 
-Beneficial owners are given when the company is formed in the e-Business Register. Paid board members and employees go into the employment register. No dated deadline to compute. If the company is run from another country, settle where it pays tax before the first invoice (`foreign-company-and-tax-residence.md`).
+Beneficial owners are given when the company is formed in the e-Business Register; a change is reported within 30 days after the company learns of it (Money Laundering and Terrorist Financing Prevention Act § 77(5), [Riigi Teataja](https://www.riigiteataja.ee/en/)). Paid board members and employees go into the employment register. No dated deadline to compute. If the company is run from another country, settle where it pays tax before the first invoice (`foreign-company-and-tax-residence.md`).
 
 ### uk
 
 | What | Deadline | Source |
 |---|---|---|
 | Corporation Tax | usually set up at registration; add the service to the business tax account once the UTR arrives | GOV.UK |
-| People with significant control | given at registration; identity verified | GOV.UK |
-| VAT | register when taxable turnover of the last 12 months passes the threshold shown on the page, or is expected to in the next 30 days; a business based outside the UK that supplies the UK registers whatever its turnover | GOV.UK "Register for VAT" |
+| People with significant control | given at registration; identity of directors and of these people verified: read who, when and what is refused without it | [GOV.UK](https://www.gov.uk/guidance/verifying-your-identity-for-companies-house) |
+| VAT | register when taxable turnover of the last 12 months passes the threshold shown on the page, or is expected to in the next 30 days; a business based outside the UK that supplies the UK registers whatever its turnover | [GOV.UK](https://www.gov.uk/register-for-vat) |
 | Confirmation statement | at least once a year, with a fee; the due date is shown in the Companies House account | GOV.UK |
 | PAYE | before the director is paid a salary: ask the accountant | |
 
@@ -104,7 +105,7 @@ Annual report and franchise tax are due by 1 March each year for the previous ca
 
 The founder wrote code or designed the brand before the company existed and now transfers the rights to it. The same person stands on both sides.
 
-- **Poland.** In a contract between the company and a board member, the company is represented by a supervisory board or by a proxy appointed by a shareholders' resolution (KSH art. 210 s. 1). Where the sole shareholder is also the sole board member, the legal act needs a notarial deed (art. 210 s. 2; an exception exists for acts made with a template in the state system, s. 3).
+- **Poland.** In a contract between the company and a board member, the company is represented by a supervisory board or by a proxy appointed by a shareholders' resolution (KSH art. 210 s. 1; in a PSA art. 300⁶⁷ for a management board and art. 300⁷⁹ for a board of directors). Appoint the proxy at a meeting and by secret ballot (art. 247 s. 2, matters concerning a person), not by a written vote. Where the sole shareholder is also the sole board member, the legal act needs a notarial deed (art. 210 s. 2; an exception exists for acts made with a template in the state system, s. 3).
 - **Elsewhere.** The table "The same person on both sides" in `incorporation-documents.md` gives the rule for each country. Templates: `assets/shareholders-resolution.html` (consent and who signs) and `assets/founder-loan.html`. Ask the notary or lawyer at formation: "who signs for the company when I am the other party, and in what form?"
 
 Keep the signed transfer with the resolution that authorised it. An investor asks for it on the first day of due diligence. The made-up example from the cookbook: two founders in Prague, one wrote the prototype; they ask a lawyer who may sign before the transfer, file the document with the resolution, and two years later hand it to an investor in five minutes.

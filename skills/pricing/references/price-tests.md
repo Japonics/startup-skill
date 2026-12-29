@@ -80,7 +80,7 @@ When existing customers' prices do change:
 1. **Check the contract and the law first.** A fixed-term contract fixes the price for the term unless it says otherwise. Open-ended contracts need the notice the contract and national law require. For consumers, a unilateral price increase without a contractual basis and a right to leave is likely to be an unfair term under national law. Ask a lawyer before the first increase affecting consumers, and see `terms-of-service` for the price-change clause.
 2. **Give notice in writing**, well ahead, with the new price, the date, and what the customer can do.
 3. **Give a reason that is true**: what has been added since they joined, or what costs changed.
-4. **Reward early customers visibly**: keep their old price for a stated period, and say so. "As a founding customer you keep €90 until 31 December 2027."
+4. **Reward early customers visibly**: keep their old price for a stated period, and say so. "As a founding customer you keep €90 until [date]."
 5. **Expect some to leave.** Decide beforehand how many departures would make the increase a mistake.
 
 Blomfield's observation is that prices rise naturally as the product gains modules that can be sold separately, and as new customers come in at higher prices. Increases through added value are easier than increases on the same thing.

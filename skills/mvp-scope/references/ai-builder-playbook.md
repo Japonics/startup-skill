@@ -2,7 +2,7 @@
 
 For founders who build the first version themselves with Lovable or a similar tool. Load this in step 7 when the route is a builder or a no-code platform.
 
-Written in December 2026. Product details are examples from Lovable's documentation. Builders change and differ in names and limits, so open the documentation of the one in use before repeating a detail.
+Product details are examples from Lovable's documentation. Builders change and differ in names and limits, so open the documentation of the one in use before repeating a detail.
 
 ## Before the first prompt
 

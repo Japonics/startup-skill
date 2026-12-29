@@ -138,6 +138,13 @@ def verdict(row, flat_points, min_size):
     return "uneven: %.0f%% -> %.0f%% -> %.0f%%%s" % (last3[0], last3[1], last3[2], note)
 
 
+def points(text):
+    try:
+        return float(text.strip().replace(",", "."))
+    except ValueError:
+        raise argparse.ArgumentTypeError("must be a number of percentage points, such as 5 or 2.5")
+
+
 def main():
     parser = argparse.ArgumentParser(
         description="Cohort retention table from activity rows. Read-only, offline.",
@@ -147,7 +154,7 @@ def main():
     parser.add_argument("--customer-col", default="customer", help="name of the customer column (default customer)")
     parser.add_argument("--date-col", default="date", help="name of the date column (default date)")
     parser.add_argument("--until", help="last complete period: YYYY-MM for months, any date in the last complete week for weeks")
-    parser.add_argument("--flat", type=float, default=5.0, help="points of difference still counted as flat (default 5)")
+    parser.add_argument("--flat", type=points, default=5.0, help="points of difference still counted as flat (default 5)")
     parser.add_argument("--min-size", type=int, default=20, help="cohort size below which a warning is added (default 20)")
     parser.add_argument("--json", action="store_true", help="print JSON")
     args = parser.parse_args()

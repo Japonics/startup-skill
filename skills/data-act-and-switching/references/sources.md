@@ -7,29 +7,26 @@ How to read this page: a source under "Opened for this skill" was opened by the 
 ## Opened for this skill
 
 ### Data Act: the law
-- [Regulation (EU) 2023/2854, Data Act](http://publications.europa.eu/resource/celex/32023R2854) — Read: Arts 1 to 14, 23 to 41, 50 and recitals on switching. For reading: https://eur-lex.europa.eu/eli/reg/2023/2854/oj (opened 2026-12-25)
-- [Proposal COM(2025) 837, Digital Omnibus](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:52025PC0837) — New Art. 31(1a), (1b) and other changes. Not adopted on the day of reading. (opened 2026-12-25)
-- [Council document ST 14532/26: negotiating position on the Digital Omnibus](https://data.consilium.europa.eu/doc/document/ST-14532-2026-INIT/en/pdf) — How the Council changed the draft of Art. 31. (opened 2026-12-25)
-- [Council note ST 16354/26 on the state of the file, 11 December 2026](https://data.consilium.europa.eu/doc/document/ST-16354-2026-INIT/en/pdf) — Parliament's position still open. (opened 2026-12-25)
-- [Commission Recommendation (EU) 2026/2394: model contractual terms and standard contractual clauses](http://publications.europa.eu/resource/oj/L_202602394) — Annexes II to V data, VI to XII cloud. Non-binding. For reading: https://eur-lex.europa.eu/eli/reco/2026/2394/oj (opened 2026-12-25)
+- [Regulation (EU) 2023/2854, Data Act](https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX:32023R2854): Choose the current consolidated version. Arts 1 to 14, 23 to 41; start dates in Arts 29 and 50. (opened 2026-12-28)
+- [Proposal COM(2025) 837, Digital Omnibus](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:52025PC0837): Proposed Art. 31(1a), (1b) and other changes. (opened 2026-12-25)
+- [Commission Recommendation (EU) 2026/2394: model contractual terms and standard contractual clauses](https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX:32026H2394): Annexes II to V data, VI to XII cloud. Non-binding. For reading: https://eur-lex.europa.eu/eli/reco/2026/2394/oj (opened 2026-12-25)
 
 ### Commission guidance
-- [European Commission: Data Act](https://digital-strategy.ec.europa.eu/en/policies/data-act) — Entry page with helpdesk, updated 27 November 2026. (opened 2026-12-25)
-- [European Commission: Data Act explained](https://digital-strategy.ec.europa.eu/en/factpages/data-act-explained) — Short overview. (opened 2026-12-25)
-- [European Commission: page of the questions and answers on the Data Act](https://digital-strategy.ec.europa.eu/en/library/commission-publishes-frequently-asked-questions-about-data-act) — Download of the current version. (opened 2026-12-25)
-- [Commission services: questions and answers on the Data Act, version 1.4, 22 January 2026, copy](https://www.dirittobancario.it/wp-content/uploads/2026/01/FAQ-Data-Act-versione-1.4-22-gennaio-2026.pdf) — Read in this copy on a legal news site. Compare with the Commission's own file. (opened 2026-12-25)
+- [European Commission: Data Act](https://digital-strategy.ec.europa.eu/en/policies/data-act): Entry page with the legal helpdesk. (opened 2026-12-28)
+- [European Commission: Data Act explained](https://digital-strategy.ec.europa.eu/en/factpages/data-act-explained): Short overview. (opened 2026-12-25)
+- [European Commission: page of the questions and answers on the Data Act](https://digital-strategy.ec.europa.eu/en/library/commission-publishes-frequently-asked-questions-about-data-act): Page of the document, with the version to download. (opened 2026-12-28)
+- [Commission services: questions and answers on the Data Act, document](https://ec.europa.eu/newsroom/dae/redirection/document/108144): The text itself. Not binding. (opened 2026-12-28)
 
 ### Countries
-- [Germany: DADG, BGBl. 2026 I Nr. 157](https://bundesnetzagentur.de/DE/Fachthemen/Digitales/DataAct/DL/DADG.pdf) — Authority in § 2, data protection in § 3, fines in § 15. (opened 2026-12-25)
-- [Bundesnetzagentur: first dispute settlement body, 9 December 2026](https://www.bundesnetzagentur.de/SharedDocs/Pressemitteilungen/DE/2026/20261209_DataAct_.html) — Who can use it. (opened 2026-12-25)
-- [Netherlands: ACM authorised to enforce the Data Act](https://www.acm.nl/en/publications/acm-now-authorized-enforce-data-act) — Since 21 November 2025, cloud included. (opened 2026-12-25)
-- [France: Arcep on data of connected objects and the Data Act](https://www.arcep.fr/la-regulation/grands-dossiers-internet-et-numerique/les-donnees-des-objets-connectes.html) — Tasks of Arcep and CNIL. (opened 2026-12-25)
-- [France: Arcep, opinion on the bill that names it for the Data Act](https://en.arcep.fr/news/press-releases/view/n/arcep-050126.html) — Cloud powers come from the SREN act 2024-449. (opened 2026-12-25)
-- [Freshfields: France's Data Act regime takes shape](https://www.freshfields.com/en/our-thinking/blogs/technology-quotient/france-tech-law-insights-1-frances-data-act-regime-takes-shape-102nzxs) — Law firm summary: order of 17 November 2025 and Arcep guidelines of 2 July 2026. (opened 2026-12-25)
-- [Poland: bill on fair access to and use of data, druk 3266](https://api.sejm.gov.pl/sejm/term10/prints/3266/3266-ustawa.docx) — Art. 4 names the President of UKE, Art. 31 the fines, Art. 44 entry into force. (opened 2026-12-25)
-- [Poland: committee report, druk 3288](https://api.sejm.gov.pl/sejm/term10/prints/3288/3288.pdf) — Text as sent to the vote. (opened 2026-12-25)
-- [Poland: course of the bill](https://api.sejm.gov.pl/sejm/term10/processes/3266) — Passed 19 November 2026, signed 22 December 2026. (opened 2026-12-25)
-- [United Kingdom: Data (Use and Access) Act 2025, contents](https://www.legislation.gov.uk/ukpga/2025/18/contents) — Part 1: access to customer data and business data. (opened 2026-12-25)
+- [Germany: DADG](https://www.gesetze-im-internet.de/dadg/): Authority in section 2, data protection in section 3, fines in section 15. (opened 2026-12-28)
+- [Bundesnetzagentur: dispute settlement body under the Data Act](https://www.bundesnetzagentur.de/SharedDocs/Pressemitteilungen/DE/2026/20261209_DataAct_.html): Who can use it. (opened 2026-12-25)
+- [Netherlands: ACM authorised to enforce the Data Act](https://www.acm.nl/en/publications/acm-now-authorized-enforce-data-act): ACM as the authority, cloud included. (opened 2026-12-28)
+- [France: Arcep on data of connected objects and the Data Act](https://www.arcep.fr/la-regulation/grands-dossiers-internet-et-numerique/les-donnees-des-objets-connectes.html): Tasks of Arcep and CNIL. (opened 2026-12-25)
+- [France: Arcep, opinion on the bill that names it for the Data Act](https://en.arcep.fr/news/press-releases/view/n/arcep-050126.html): Arcep and its cloud powers under the SREN act 2024-449. (opened 2026-12-25)
+- [Freshfields: France's Data Act regime takes shape](https://www.freshfields.com/en/our-thinking/blogs/technology-quotient/france-tech-law-insights-1-frances-data-act-regime-takes-shape-102nzxs): Law firm summary of the order on transfer fees and Arcep's guidelines. Open the official texts before you rely on them. (opened 2026-12-25)
+- [Poland: bill on fair access to and use of data, druk 3266](https://api.sejm.gov.pl/sejm/term10/prints/3266/3266-ustawa.docx): Art. 4 names the President of UKE, Art. 31 the fines. Read the published act instead once it is in the journal. (opened 2026-12-25)
+- [Poland: course of the bill](https://www.sejm.gov.pl/sejm10.nsf/PrzebiegProc.xsp?nr=3266): The stages, and a link to the published act. (opened 2026-12-25)
+- [United Kingdom: Data (Use and Access) Act 2025, contents](https://www.legislation.gov.uk/ukpga/2025/18/contents): Part 1: access to customer data and business data. (opened 2026-12-25)
 
 ## From the Startup Cookbook
 

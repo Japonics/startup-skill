@@ -12,7 +12,14 @@ metadata:
 # B2B contracts
 
 <!-- review:start -->
-> **Review required.** The result is a working draft, not legal, tax or accounting advice. Before the founder publishes, signs, files or pays anything based on it, a lawyer qualified in the right country must check it. Say this in your reply every time, and keep the draft status line at the top of each document until the founder names who reviewed it and when.
+> **Review required.** This skill makes a base to work from, not a document ready to use, and it does not replace a lawyer. Never call a result final, safe, compliant or ready to sign. Keep the draft status line at the top of each document until the founder names who reviewed it and when.
+>
+> **End every reply that has a legal, tax or accounting side with this note**, in the founder's language, also when you only answer a question and write no file. Fill in the brackets:
+>
+> - English: "This is a starting point, not legal or tax advice and not a document ready to use. Confirm it with a lawyer in [country] before you publish, sign, file or pay. Ask first about: [the points that matter most here]."
+> - Polish: "To baza do dalszej pracy, a nie porada prawna ani podatkowa i nie dokument gotowy do użycia. Potwierdź to z prawnikiem ([kraj]), zanim coś opublikujesz, podpiszesz, złożysz lub zapłacisz. Zapytaj najpierw o: [najważniejsze punkty]."
+>
+> **Check the law on the day.** This skill gives rules, article numbers and places, not the state of the law today. Before you rely on a rule, open its text through `references/official-sources.md`, see whether it applies and since when, and write the page and the day into the result.
 <!-- review:end -->
 
 The founder walks away with the smallest set of contracts that fits one deal, filled with its facts, ready for a lawyer and then for signature, and with one page that says in plain words what the company promises, what it costs if that goes wrong, and which dates belong in the calendar.
@@ -26,8 +33,8 @@ This skill does not promise what the product cannot do, does not hide traps for 
 3. **Known, assumed, unknown.** Mark every important statement as one of the three. An assumption is never written as a fact.
 4. **Say the uncomfortable thing.** If the evidence says stop, wait or start over, say so first and plainly, then show the evidence.
 5. **Nothing invented.** No made-up numbers, quotes, customers, statistics, legal provisions or links. If you cannot support it, say what to check and where.
-6. **No stale figures.** Programme amounts, deadlines, prices, tax rates and fees change, so this skill leaves them out or marks them as historical. Before you state a current figure, open the official page and say where and when you read it. If you cannot open it, give the link and no number.
-7. **A specialist must check it.** This is general information, not legal, tax, financial or medical advice. When the result has legal, tax or accounting effect, tell the founder plainly that a lawyer, tax adviser or accountant in the right country must review it before they publish, sign, file or pay, and say what to bring.
+6. **Nothing stale.** Laws, rates, fees, deadlines, prices, programme terms and platform rules change, so this skill gives the rule and the place to read it, not today's state. Before you say that a rule applies now, or name a current figure, open the official page and say where and when you read it. If you cannot open it, give the link and say the point is unchecked.
+7. **A base, not a finished document.** Everything here is general information and working material, not legal, tax, financial or medical advice, and never ready to use as it is. Whenever an answer has a legal, tax or accounting side, a short answer in chat included, end it with a note in the founder's language: this is a starting point, a lawyer, tax adviser or accountant in the right country must confirm it before they publish, sign, file or pay, and these are the points to ask about.
 8. **Protect people's data.** Do not put customers' or employees' personal data, secrets or credentials into prompts, searches or files you publish.
 9. **Do the work.** Ask at most five questions, then produce the result. Prefer a finished draft with marked gaps over a list of things the founder could do.
 
@@ -60,19 +67,22 @@ So the order is: the right documents, the facts once in one file, the few decisi
    - **Who owns custom work:** default "supplier" or "licence". For "customer" read `references/form-and-signature.md` section 3 before anything else.
    - **Leaving early and switching:** the Data Act part of `references/clause-guide.md`. Keep `data_act` true unless a reason is written down.
    - **Law and courts:** `references/law-and-courts.md`.
+   - **Signature:** `signature` is `qualified` or `electronic`. Between two Polish companies `qualified`: `references/form-and-signature.md` section 3.
    Append each decision to `startup/decisions.md`. Done when no decision is open.
 
 5. **Add the documents from other skills.** Personal data: `data-processing-agreement`, signed before the first record. An agent that acts by itself: `ai-agent-liability`. Both use the same names for the parties and can be listed in `documents` by path. Done when the order form lists each document with its version.
 
-6. **Check.** Run `deal_pack.py check`. Repair each error in the data. For each "check" line tell the founder what it means for this deal. Then test the text against the product: export formats, deletion days, incident hours, support hours, AI functions. Done when there are no errors and each promise has a person who can keep it.
+6. **Read the law on the day.** For the governing law open the articles this deal depends on: liability, payment period and compensation, form of signature, and the Data Act if `data_act` is true. The links are in the tables of the references, the search pages in `references/official-sources.md`. Note page and day in `review-list.md`. If a text differs from the reference, the official text wins and the lawyer hears about it.
 
-7. **Adapt the wording only if needed.** Copy the template into the deal folder and change the copy: it is used instead of the original. Keep changes few and list them for the lawyer. **Polish law and Polish language:** do not translate, use the finished `assets/<name>.pl.html`. Any other language: copy, translate the whole text for that legal system, set `lang`, and let a lawyer of that country read it. Do not mix clauses of two legal systems.
+7. **Check.** Run `deal_pack.py check`. Repair each error in the data. For each "check" line tell the founder what it means for this deal. Then test the text against the product: export formats, deletion days, incident hours, support hours, AI functions. Done when there are no errors and each promise has a person who can keep it.
 
-8. **Render and read it.** Render Markdown and read it as the customer. Make the PDF when the founder wants to sign or send it, and look at its pages. Render once more with `--notes` into another folder for the founder and the lawyer. Never send that version out. Done when you have read each page.
+8. **Adapt the wording only if needed.** Copy the template into the deal folder and change the copy: it is used instead of the original. Keep changes few and list them for the lawyer. **Polish law and Polish language:** do not translate, use the finished `assets/<name>.pl.html`. Any other language: copy, translate the whole text for that legal system, set `lang`, and let a lawyer of that country read it. Do not mix clauses of two legal systems.
 
-9. **Prepare the review.** Load `references/tax-and-invoicing.md` and write the message to the accountant. Write the lawyer's list: law and country, the liability clause, all changed clauses, open points. Check on both sides who may sign (`references/form-and-signature.md` section 4). Done when the founder can send both messages.
+9. **Render and read it.** Render Markdown and read it as the customer. Make the PDF when the founder wants to sign or send it, and look at its pages. Render once more with `--notes` into another folder for the founder and the lawyer. Never send that version out. Done when you have read each page.
 
-10. **Hand over.** Say in this order: can it be sent today or not; what the company commits to, in five sentences; the three clauses they will push back on, with the answer; what the lawyer and the accountant must check; what to do on the day of signing. After the review the founder names who reviewed it and when. Then `--final`.
+10. **Prepare the review.** Load `references/tax-and-invoicing.md` and write the message to the accountant. Write the lawyer's list: law and country, the liability clause, all changed clauses, open points. Check on both sides who may sign (`references/form-and-signature.md` section 4). Done when the founder can send both messages.
+
+11. **Hand over.** Say in this order: can it be sent today or not; what the company commits to, in five sentences; the three clauses they will push back on, with the answer; what the lawyer and the accountant must check; what to do on the day of signing. After the review the founder names who reviewed it and when. Then `--final`.
 
 ### After signing
 
@@ -149,7 +159,8 @@ Under `startup/contracts/<customer>/`:
 - Is each availability or support promise backed by a measurement or by named people?
 - Can the product export and delete what the contract says, in that time?
 - Is a processing agreement in the list if personal data is involved, and dated before the first use?
-- Does a transfer of rights have the form its country needs?
+- Does a transfer of rights have the form its country needs, and does `signature` fit the choice of court?
+- Was each article the deal depends on opened today, with page and day in `review-list.md`?
 - Is the renewal date, the notice and the reminder on the page of commitments?
 - Is every changed clause marked for the lawyer?
 - Does the version for the customer contain no drafting notes?
@@ -188,4 +199,4 @@ Founders who have just signed their first business customer know which clauses w
 
 Built on two articles of the Japonics Startup Cookbook: [First 10 customers](https://japonics.io/startups/cookbook/first-10-customers) and [First price](https://japonics.io/startups/cookbook/first-price).
 
-Primary sources opened for this skill are listed in `references/sources.md`: Regulations (EU) 2023/2854, No 910/2014, No 1215/2012 and (EC) No 593/2008; Directives 2011/7/EU and 2006/112/EC; the civil codes and special acts of Poland, Germany, France, the Netherlands, Estonia and the United Kingdom named in the references. Some French pages could not be opened. The references say where. The wording of the templates is ours.
+Primary sources opened for this skill are listed in `references/sources.md`: Regulations (EU) 2023/2854, No 910/2014, No 1215/2012 and (EC) No 593/2008; Directives 2011/7/EU and 2006/112/EC; the civil codes and special acts of Poland, Germany, France, the Netherlands, Estonia and the United Kingdom named in the references. The wording of the templates is ours.

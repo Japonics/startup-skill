@@ -8,7 +8,7 @@
 <body>
 <h1>Uchwała nr {{resolution_number|numer}} w sprawie programu motywacyjnego</h1>
 <p class="meta">{{company.name|pełna firma z rejestru}}, {{company.register|rejestr i numer}}, {{company.address|adres siedziby}}. {{resolution_place|miejscowość}}, {{resolution_date|data, bez "r."}} r.</p>
-<aside class="note">Dwa warianty. Spółka z o.o. z programem wirtualnym (capital_step=none): zwykła uchwała wspólników, na zgromadzeniu albo pisemnie, jeżeli wszyscy zgodzą się na to postanowienie albo na głosowanie pisemne (KSH art. 227 § 2), wpisana do księgi protokołów (art. 248). PSA z opcjami (capital_step=conditional): uchwała walnego zgromadzenia o warunkowej emisji zmienia umowę spółki, więc protokołuje ją notariusz (art. 300[100] § 2), a pozbawienie prawa poboru wymaga czterech piątych głosów (art. 300[106] § 2 w związku z art. 300[115] § 2). Sprawdź też umowę spółki i umowę inwestycyjną: inwestor często ma tu prawo sprzeciwu. Notariusz pisze własny tekst, ten daje mu treść.</aside>
+<aside class="note">Dwa warianty. Spółka z o.o. z programem wirtualnym (capital_step=none): zwykła uchwała wspólników, na zgromadzeniu albo pisemnie, jeżeli wszyscy zgodzą się na to postanowienie albo na głosowanie pisemne (KSH art. 227 § 2), wpisana do księgi protokołów (art. 248). Jeżeli uchwała powołuje pełnomocnika do umów z członkami zarządu, podejmij ją na zgromadzeniu: głosowanie w sprawach osobowych jest tajne (art. 247 § 2), a tryb pisemny tajności nie zapewnia. PSA z opcjami (capital_step=conditional): uchwała walnego zgromadzenia o warunkowej emisji zmienia umowę spółki, więc protokołuje ją notariusz (art. 300[100] § 2), a pozbawienie prawa poboru wymaga czterech piątych głosów (art. 300[106] § 2 w związku z art. 300[115] § 2). Sprawdź też umowę spółki i umowę inwestycyjną: inwestor często ma tu prawo sprzeciwu. Notariusz pisze własny tekst, ten daje mu treść.</aside>
 
 <section class="clause" id="meeting">
 <h2>Tryb podjęcia uchwały</h2>
@@ -70,8 +70,9 @@
 <tr data-each="management_grant_rows"><td>{{.person|imię, nazwisko i funkcja}}</td><td>{{.units|liczba}}</td><td>{{.price|cena, z walutą}}</td><td>{{.start|data}}</td></tr>
 </tbody>
 </table>
-<p>Do zawarcia tych umów powołuje się pełnomocnika spółki: {{special_signatory|imię i nazwisko pełnomocnika}}.</p>
-<aside class="note">Pełnomocnik musi pochodzić z uchwały: KSH art. 210 § 1 w spółce z o.o., art. 300[67] § 1 i art. 300[79] § 1 w PSA. Jeżeli jedyny wspólnik jest zarazem jedynym członkiem zarządu, czynność wymaga aktu notarialnego (art. 210 § 2). Art. 244 nie wymienia głosowania nad własnymi opcjami, ale sprawdź umowę spółki i zapytaj prawnika.</aside>
+<p data-if="!single_shareholder">W głosowaniu tajnym powołuje się pełnomocnika spółki do zawarcia tych umów: {{special_signatory|imię i nazwisko pełnomocnika, nie członek zarządu, którego umowa dotyczy}}. Głosy za: {{proxy_for|liczba}}, przeciw: {{proxy_against|liczba}}, wstrzymujące się: {{proxy_abstain|liczba}}.</p>
+<p data-if="single_shareholder" data-label="spółka ma jednego wspólnika albo akcjonariusza">Jedyny wspólnik powołuje pełnomocnika spółki do zawarcia tych umów: {{special_signatory}}.</p>
+<aside class="note">Pełnomocnik musi pochodzić z uchwały: KSH art. 210 § 1 w spółce z o.o., art. 300[67] § 1 i art. 300[79] § 1 w PSA. Jeżeli jedyny wspólnik jest zarazem jedynym członkiem zarządu, czynność wymaga aktu notarialnego (art. 210 § 2). Powołanie pełnomocnika to sprawa osobowa, więc głosowanie jest tajne (art. 247 § 2). Przy jedynym wspólniku tajność nie ma sensu, bo i tak wiadomo, jak głosował. Uchwała podjęta jawnie albo pisemnie grozi podważeniem umów, dlatego zwołaj zgromadzenie i zapisz tajność w protokole. W PSA sprawdź odpowiedni przepis o głosowaniu z prawnikiem. <a href="https://api.sejm.gov.pl/eli/acts/DU/2000/1037/text/U/D20001037Lj.pdf">Tekst KSH</a>. Art. 244 nie wymienia głosowania nad własnymi opcjami, ale sprawdź umowę spółki i zapytaj prawnika.</aside>
 </section>
 
 <section class="clause" id="vote">

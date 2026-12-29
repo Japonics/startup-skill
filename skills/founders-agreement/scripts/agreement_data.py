@@ -307,7 +307,7 @@ def check(data, terms=None):
     if law == "uk" and "deed" not in form:
         look.append("Form: in the United Kingdom sign as a deed, because of the power of attorney.")
     if law == "fr" and data.get("in_articles") is not True:
-        look.append("France: exclusion of a shareholder is valid only from the articles (Court of Cassation, 16 December 2026). Without them everything rests on the personal promise to sell.")
+        look.append("France: exclusion of a shareholder is valid only from the articles (reported from Court of Cassation, no 25-18.171: read it at courdecassation.fr). Without them everything rests on the personal promise to sell.")
     if data.get("nc_after") is True and data.get("nc_pay") == "unpaid" and law in EMPLOYEE_BAN:
         look.append(f"Competition: an unpaid ban does not bind a founder who is also an employee ({EMPLOYEE_BAN[law]}). Check which contract each founder has.")
     if data.get("company_stage") == "planned":

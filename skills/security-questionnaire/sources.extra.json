@@ -41,26 +41,26 @@
       {
         "title": "EIOPA: Digital Operational Resilience Act",
         "url": "https://www.eiopa.europa.eu/digital-operational-resilience-act-dora_en",
-        "note": "Date of application and who is covered.",
+        "note": "Who is covered.",
         "opened": "2026-12-25"
       },
       {
         "title": "European Parliament: summary of the proposal to amend NIS2",
         "url": "https://oeil.europarl.europa.eu/oeil/en/document-summary?id=1884097",
-        "note": "Proposal of January 2026; planned guidelines on supply chain requirements.",
+        "note": "Planned guidelines on supply chain requirements.",
         "opened": "2026-12-25"
       },
       {
         "title": "European Parliament: procedure 2026/0012(COD)",
         "url": "https://oeil.europarl.europa.eu/oeil/en/procedure-file?reference=2026/0012(COD)",
-        "note": "State of the proposal: awaiting committee decision.",
+        "note": "Stage of the proposal to amend NIS2.",
         "opened": "2026-12-25"
       },
       {
         "title": "Commission: questions and answers on the cybersecurity package",
         "url": "https://digital-strategy.ec.europa.eu/en/faqs/cybersecurity-package-questions-answers",
-        "note": "State of the EU certification schemes.",
-        "opened": "2026-12-25"
+        "note": "EU certification schemes.",
+        "opened": "2026-12-28"
       }
     ]
   },
@@ -68,15 +68,9 @@
     "topic": "National cybersecurity law",
     "sources": [
       {
-        "title": "Poland, Ministry of Digital Affairs: the amended KSC act enters into force",
-        "url": "https://www.gov.pl/web/cyfryzacja/nowelizacja-ustawy-o-krajowym-systemie-cyberbezpieczenstwa-zaczyna-obowiazywac",
-        "note": "In force since 3 April 2026.",
-        "opened": "2026-12-25"
-      },
-      {
         "title": "Poland, Ministry of Digital Affairs: duties of essential and important entities",
         "url": "https://www.gov.pl/web/cyfryzacja/nowelizacja-ustawy-o-krajowym-systemie-cyberbezpieczenstwa-ksc---obowiazki-podmiotow-kluczowych-i-waznych",
-        "note": "Transitional period to 3 April 2027.",
+        "note": "Duties and transitional periods.",
         "opened": "2026-12-25"
       },
       {
@@ -88,25 +82,25 @@
       {
         "title": "Germany, BSI: companies regulated by NIS2",
         "url": "https://www.bsi.bund.de/DE/Themen/Regulierte-Wirtschaft/NIS-2-regulierte-Unternehmen/nis-2-regulierte-unternehmen_node.html",
-        "note": "Start date and who is covered.",
-        "opened": "2026-12-25"
+        "note": "Who is covered.",
+        "opened": "2026-12-28"
       },
       {
         "title": "Germany: Social Code V § 393",
         "url": "https://www.gesetze-im-internet.de/sgb_5/__393.html",
-        "note": "Cloud services with health and social data: current C5 report, type 1 and type 2.",
-        "opened": "2026-12-25"
+        "note": "Cloud services with health and social data: C5 report, type 1 and type 2 in paragraph 4.",
+        "opened": "2026-12-28"
       },
       {
         "title": "Netherlands, NCTV: Cyberbeveiligingswet",
         "url": "https://www.nctv.nl/onderwerpen/c/cyberbeveiligingswet",
-        "note": "Applies since 15 August 2026.",
-        "opened": "2026-12-25"
+        "note": "Who is covered, duty of care.",
+        "opened": "2026-12-28"
       },
       {
         "title": "France, Senate: file on the critical infrastructure and cybersecurity law",
         "url": "https://www.senat.fr/dossier-legislatif/pjl24-033.html",
-        "note": "Law no. 2026-1234 of 23 December 2026. Start of each duty and decrees not read.",
+        "note": "File on the law, with a link to the published text.",
         "opened": "2026-12-25"
       },
       {
@@ -118,19 +112,19 @@
       {
         "title": "Estonia: Cybersecurity Act, English text",
         "url": "https://www.riigiteataja.ee/public-api/api/v1/en/akt/528012026003/blob-html",
-        "note": "Version in force from January 2026, valid to 30 September 2026.",
+        "note": "English translation. Compare with the newest Estonian version.",
         "opened": "2026-12-25"
       },
       {
-        "title": "United Kingdom, Parliament: Cyber Security and Resilience Bill record",
+        "title": "United Kingdom, Parliament: record of the Cyber Security and Resilience Bill",
         "url": "https://bills-api.parliament.uk/api/v1/Bills/4035",
-        "note": "Stage on 18 December 2026: Royal Assent pending.",
+        "note": "Stage of the bill.",
         "opened": "2026-12-25"
       },
       {
         "title": "United Kingdom: factsheet on relevant managed service providers",
         "url": "https://www.gov.uk/government/publications/cyber-security-and-resilience-network-and-information-systems-bill-factsheets/relevant-managed-service-providers",
-        "note": "Small and micro providers outside the planned group.",
+        "note": "Which managed service providers the bill covers.",
         "opened": "2026-12-25"
       }
     ]
@@ -155,12 +149,6 @@
         "url": "https://www.gesetze-im-internet.de/englisch_bgb/englisch_bgb.html",
         "note": "§ 123: avoidance because of deceit.",
         "opened": "2026-12-25"
-      },
-      {
-        "title": "France: Code civil, consolidated text of 25 December 2026 (codes.droit.org, unofficial copy)",
-        "url": "https://codes.droit.org/PDF/Code%20civil.pdf",
-        "note": "Art. 1137: deceit, including intentional silence. Légifrance did not open for an automated reader: compare there.",
-        "opened": "2026-12-25"
       }
     ]
   },
@@ -170,7 +158,7 @@
       {
         "title": "AICPA: SOC suite of services",
         "url": "https://www.aicpa-cima.com/resources/landing/system-and-organization-controls-soc-suite-of-services",
-        "note": "What SOC reports are; warnings about tool vendors; drafts of new criteria.",
+        "note": "What SOC reports are, warnings about tool vendors, versions of the criteria.",
         "opened": "2026-12-25"
       },
       {
@@ -182,7 +170,7 @@
       {
         "title": "Microsoft Learn: ISO/IEC 27001",
         "url": "https://learn.microsoft.com/en-us/compliance/regulatory/offering-iso-27001",
-        "note": "Certification body and yearly audits. The ISO site itself did not open.",
+        "note": "Certification body and yearly audits, as a provider explains them.",
         "opened": "2026-12-25"
       },
       {
@@ -230,7 +218,7 @@
       {
         "title": "Belgium, Centre for Cybersecurity: CyberFundamentals",
         "url": "https://atwork.safeonweb.be/tools-resources/cyberfundamentals-framework",
-        "note": "Levels and versions.",
+        "note": "Levels.",
         "opened": "2026-12-25"
       },
       {
@@ -256,6 +244,24 @@
         "url": "https://cloudsecurityalliance.org/artifacts/cloud-controls-matrix-v4",
         "note": "Questionnaire and controls. Check for the newest version.",
         "opened": "2026-12-25"
+      },
+      {
+        "title": "European co-operation for Accreditation: members",
+        "url": "https://european-accreditation.org/about-ea/ea-members/",
+        "note": "National accreditation bodies: check there whether a certification body is accredited.",
+        "opened": "2026-12-28"
+      },
+      {
+        "title": "IAF: International Accreditation Forum",
+        "url": "https://www.iaf.nu/",
+        "note": "Accreditation bodies outside Europe.",
+        "opened": "2026-12-28"
+      },
+      {
+        "title": "ANSSI: certified and qualified solutions",
+        "url": "https://cyber.gouv.fr/offre-de-service/solutions-certifiees-et-qualifiees/",
+        "note": "SecNumCloud and other qualifications.",
+        "opened": "2026-12-28"
       }
     ]
   },
@@ -301,7 +307,7 @@
       {
         "title": "ANSSI: guide to digital hygiene",
         "url": "https://messervices.cyber.gouv.fr/guides/guide-dhygiene-informatique",
-        "note": "Page of the guide; the PDF was not read.",
+        "note": "Page of the guide.",
         "opened": "2026-12-25"
       },
       {

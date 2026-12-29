@@ -1,6 +1,6 @@
 # Handing over to the lawyer
 
-Load at step 8. The aim: the lawyer spends their hours drafting and warning, not asking what the founders want.
+Load at step 9. The aim: the lawyer spends their hours drafting and warning, not asking what the founders want.
 
 ## Contents
 
@@ -102,7 +102,7 @@ If one founder is absent or the agent is talking to one side only: prepare that 
 ## 8. How to write the term sheet
 
 - Plain sentences in the present tense: "Ana decides pricing and discounts up to 15%."
-- Numbers with units and dates: "48 months from 1 February 2027, cliff at 12 months."
+- Numbers with units and dates: "48 months from [date], cliff at 12 months."
 - One status per point: **agreed**, **open** (who will resolve it, by when) or **for the lawyer** (the question).
 - No legal drafting: no "hereinafter", no "shall", no clause numbers that look like a contract. It should be impossible to mistake it for one.
 - Known, assumed, unknown: mark assumptions ("assumes the company is a GmbH; not yet formed").

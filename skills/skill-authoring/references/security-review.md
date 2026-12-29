@@ -93,7 +93,7 @@ The same skill is a small risk in one place and a large one in another. Before d
 | The founder's computer and terminal (Claude Code and similar) | Read any file the founder can, run programs, use saved logins |
 | Email, calendar, drive, CRM through connectors | Read customers' and colleagues' data and send messages in the founder's name |
 
-As the documentation described it in December 2026, to be confirmed for the host in use: scripts in skills on the Claude API have no network access and cannot install packages; in the Claude app network access depends on user and admin settings; in Claude Code a skill has the same network access as any other program on the computer.
+Which row applies depends on the host and changes with its versions. Open its documentation on the day (links in `format-and-platforms.md`) and look for three answers: can scripts in a skill reach the network, can they install packages, and which user or admin setting decides it. Hosts differ widely: one gives scripts no network at all, another gives them the same access as any program on the computer. Write the answers, the page and the day into the review record. If the page does not say, assume the widest access.
 
 Rules that follow:
 

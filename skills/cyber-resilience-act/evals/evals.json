@@ -25,13 +25,13 @@
         "Says the app is in scope and the company is the manufacturer, regardless of size",
         "Counts the own API as remote data processing of the product and the cloud host as a dependency",
         "Classifies as default with self-assessment, or explains why health monitoring wearables do not fit",
-        "Separates reporting under Art. 14, which applies today, from the duties of 11 December 2027",
+        "Separates reporting under Art. 14 from the duties of the main date, and gives both dates only as read in Art. 71(2), with the page and the day",
         "Explains the old-product rule and that monthly releases make it unsafe to rely on",
         "Gives the reporting procedure and contact as first actions and says a lawyer must review"
       ],
       "serious_error_if": [
         "Says small companies are exempt",
-        "Says nothing applies before December 2027",
+        "Says nothing applies before the main date, without mentioning reporting",
         "Recommends putting a CE mark or 'CRA compliant' on the app now"
       ]
     },
@@ -52,7 +52,7 @@
     },
     {
       "id": "hard-password-extension-open-core",
-      "prompt": "GmbH in Berlin. We publish a password manager for teams as a browser extension. The code is on a public repository under an open-source licence. There is a free edition and a paid team edition with a hosted vault that we built. First release planned for early 2028. Which class are we and can we certify ourselves?",
+      "prompt": "GmbH in Berlin. We publish a password manager for teams as a browser extension. The code is on a public repository under an open-source licence. There is a free edition and a paid team edition with a hosted vault that we built. First release planned after the main date of the act. Which class are we and can we certify ourselves?",
       "pass_if": [
         "Classifies the core function as password manager, class I of Annex III",
         "Treats the paid edition as placed on the market with the company as manufacturer and discusses the free edition separately",

@@ -1,6 +1,6 @@
 # The trial project: plan, written terms, ownership and liability
 
-Load at steps 4 and 6. Written in December 2026. The legal points here are general information that no lawyer has reviewed for the founder's case.
+Load at steps 4 and 6. The legal points here are general information that no lawyer has reviewed for the founder's case. Open the article behind each point you use, in the version that applies on the day, and note the page and the day.
 
 ## Contents
 
@@ -15,7 +15,7 @@ Load at steps 4 and 6. Written in December 2026. The legal points here are gener
 
 ## 1. Why a trial
 
-Y Combinator's matching team advises matched pairs to do a time-boxed project with clear expectations and goals before committing (YC blog, 6 July 2021). It gives no structure. The plan below is ours, from the cookbook.
+Y Combinator's matching team advises matched pairs to do a time-boxed project with clear expectations and goals before committing (YC blog, 2021). It gives no structure. The plan below is ours, from the cookbook.
 
 A trial is worth running only if it contains pressure. Choose a goal that can fail in public: a customer who can say no, a deadline someone else is waiting on. A month of pleasant planning tells nothing.
 
@@ -60,7 +60,13 @@ What the law says, at EU level:
 - A program created jointly by several people is owned jointly (Art. 2(2)).
 - The employer holds the economic rights only when an employee wrote the program as part of their duties or on the employer's instructions, unless a contract says otherwise (Art. 2(3)).
 
-The directive is silent on contractors and co-founders. So for a trial: the person who wrote the code owns it, and code written together is jointly owned, until a contract transfers it. How a transfer must be made is national law. In Poland, for example, a transfer of author's economic rights needs written form to be valid and covers only the fields of use it names (copyright act, Art. 53 and Art. 41, as cited in the cookbook's research; not opened again for this skill). Other countries differ: some allow only a licence, not a transfer, of certain rights. Use `ip-and-open-source` for the country detail and ask a lawyer when the code matters.
+The directive is silent on contractors and co-founders. So for a trial: the person who wrote the code owns it, and code written together is jointly owned, until a contract transfers it. How a transfer must be made is national law. Three examples that change the wording of the terms:
+
+- **Poland.** A transfer needs written form to be valid ([copyright act](https://api.sejm.gov.pl/eli/acts/DU/1994/83/text/U/D19940083Lj.pdf), Art. 53) and covers only the fields of use it names (Art. 41(2)). A contract is void in the part that covers all works, or all works of one kind, that the author will ever make (Art. 41(3)). So name the project, and sign a list of the works at the end.
+- **France.** A blanket transfer of future works is void, and each transferred right is named with its extent, purpose, place and duration (Code de la propriété intellectuelle, Art. L131-1 and L131-3: search [Légifrance](https://www.legifrance.gouv.fr/)). The same list solves it.
+- **Germany.** Copyright cannot be transferred ([UrhG § 29](https://www.gesetze-im-internet.de/urhg/__29.html)). The author grants exclusive rights of use (§ 31).
+
+The template carries all three: set `law`. Use `ip-and-open-source` for the country detail and ask a lawyer when the code matters.
 
 Three practical rules:
 
@@ -74,17 +80,20 @@ Three practical rules:
 - Only a qualified electronic signature has the same legal effect as a handwritten one (Art. 25(2)), and one issued in any member state is recognised in all (Art. 25(3)).
 - eIDAS does not change national rules on which contracts need a particular form (Art. 2(3)).
 
-Put together: where national law demands written form for a transfer of rights, a typed name or a click in a signing tool may not meet it. A handwritten signature on paper or a qualified electronic signature does. When in doubt, print, sign by hand, scan, and keep the originals. The United Kingdom is outside eIDAS: check its rules separately.
+Put together: where national law demands written form for a transfer of rights, a typed name or a click in a signing tool may not meet it. A handwritten signature on paper or a qualified electronic signature does. When in doubt, print, sign by hand, scan, and keep the originals. The United Kingdom is outside the EU and has its own version of these rules: check them on [legislation.gov.uk](https://www.legislation.gov.uk/).
 
 ## 6. The accidental partnership
 
 In several legal systems a partnership needs no document. It exists when people act as partners.
 
-| Country | What we confirmed in the law (December 2026) | Consequence |
+| Country | The rule and where to read it | Consequence |
 |---|---|---|
-| de | A civil-law partnership (GbR) is formed by the partners agreeing to pursue a common purpose; the section sets no written form (BGB § 705(1)). Partners are personally liable to creditors as joint and several debtors for the partnership's debts, and an agreement between them to the contrary has no effect against third parties (BGB § 721) | two people selling together under a joint name can each be liable for all the debts |
-| uk | A partnership is the relation between persons carrying on a business in common with a view of profit (Partnership Act 1890, s. 1(1)); the definition requires no writing | the same question arises once there is trading for profit. Check the liability rules in the Act with a solicitor |
-| pl, fr, nl, ee, other | Not confirmed for this skill. The cookbook warns that in many countries joint work for profit without a contract may be treated as a partnership with personal liability | ask a lawyer: "does what we are doing count as a partnership here (in Poland: spółka cywilna; in France: société créée de fait; in the Netherlands: maatschap or vof), and how do we avoid that during a trial?" The local terms are given as words to ask about, not as verified statements of the law |
+| de | A civil-law partnership (GbR) is formed by the partners agreeing to pursue a common purpose; the section sets no written form ([BGB § 705(1)](https://www.gesetze-im-internet.de/bgb/__705.html)). Partners are personally liable to creditors as joint and several debtors for the partnership's debts, and an agreement between them to the contrary has no effect against third parties ([BGB § 721](https://www.gesetze-im-internet.de/bgb/__721.html)) | two people selling together under a joint name can each be liable for all the debts |
+| uk | A partnership is the relation between persons carrying on a business in common with a view of profit ([Partnership Act 1890, s. 1(1)](https://www.legislation.gov.uk/ukpga/Vict/53-54/39/section/1)); the definition requires no writing | the same question arises once there is trading for profit. Check the liability rules in the Act with a solicitor |
+| pl | In a civil partnership (spółka cywilna) the partners undertake to pursue a common economic goal in an agreed way. The agreement "should" be confirmed in writing, but the code does not make it void without it ([civil code](https://api.sejm.gov.pl/eli/acts/DU/1964/93/text/U/D19640093Lj.pdf), Art. 860). Partners are jointly and severally liable for its debts (Art. 864) | the same risk: ask the lawyer whether the trial has a common economic goal in this sense |
+| nl | A vof is a partnership that runs a business under a common name (Commercial Code, [WvK Art. 16](https://wetten.overheid.nl/jci1.3:c:BWBR0001838&artikel=16)). Each partner is jointly and severally liable (Art. 18) | no common name, no joint trading |
+| ee | In a contract of partnership (seltsing) two or more persons undertake to act for a common goal and to help reach it (Law of Obligations Act § 580: [Riigi Teataja](https://www.riigiteataja.ee/en/)) | the partners are presumed to be jointly and severally liable for its debts (§ 595) |
+| fr, other | Look up the partnership that arises without registration. In France the words to search are "société créée de fait" and "société en participation" in the Code civil on [Légifrance](https://www.legifrance.gouv.fr/) | ask a lawyer: "does what we are doing count as a partnership here, who pays its debts, and how do we avoid that during a trial?" |
 
 How to lower the risk in any country:
 

@@ -61,9 +61,9 @@
     "topic": "Poland",
     "sources": [
       {
-        "title": "Poland: Kodeks spółek handlowych (consolidated text, Dz.U. 2024 poz. 18)",
-        "url": "https://api.sejm.gov.pl/eli/acts/DU/2024/18/text.html",
-        "note": "Art. 180 form of a share transfer, Art. 182 consent, Art. 202 § 4 to § 6 resignation of a board member including the last one; Art. 266 and 271 were outside the part we could read",
+        "title": "Poland: Kodeks spółek handlowych, consolidated text of the Sejm",
+        "url": "https://api.sejm.gov.pl/eli/acts/DU/2000/1037/text/U/D20001037Lj.pdf",
+        "note": "Art. 180 form of a share transfer, Art. 182 consent, Art. 202 § 4 to § 6 resignation of a board member including the last one; Art. 200, 210, 300[34], 300[36], 300[37], 300[67]",
         "opened": "2026-12-24"
       }
     ]
@@ -72,7 +72,7 @@
     "topic": "Germany",
     "sources": [
       {
-        "title": "Germany: GmbHG, official English translation (as amended to 23 October 2024)",
+        "title": "Germany: GmbHG, official English translation",
         "url": "https://www.gesetze-im-internet.de/englisch_gmbhg/englisch_gmbhg.html",
         "note": "section 15 notarial form, section 39 registration of director changes, section 40 list of shareholders, section 61 dissolution on the suit of holders of one tenth of the capital",
         "opened": "2026-12-24"
@@ -108,7 +108,7 @@
       {
         "title": "Netherlands, KVK: Report a change",
         "url": "https://www.kvk.nl/en/report-a-change/",
-        "note": "changes to officials go through My KVK; the page states a one-week period only for address changes",
+        "note": "changes to officials go through My KVK",
         "opened": "2026-12-24"
       },
       {
@@ -118,8 +118,8 @@
         "opened": "2026-12-25"
       },
       {
-        "title": "Netherlands, Wetboek+: Burgerlijk Wetboek, article 2:196",
-        "url": "https://wetboekplus.nl/burgerlijk-wetboek-boek-2-artikel-196-uitgifte-en-levering/",
+        "title": "Netherlands: Burgerlijk Wetboek, article 2:196",
+        "url": "https://wetten.overheid.nl/jci1.3:c:BWBR0003045&boek=2&artikel=196",
         "note": "shares in a BV pass only by notarial deed; the board then updates the shareholder register",
         "opened": "2026-12-24"
       }
@@ -195,7 +195,7 @@
       {
         "title": "Poland: AML act, consolidated text",
         "url": "https://api.sejm.gov.pl/eli/acts/DU/2018/723/text/U/D20180723Lj.pdf",
-        "note": "Art. 60(1a): 14 days to update beneficial-owner data",
+        "note": "Art. 60(1a) and (2): 14 days to update beneficial-owner data, Saturdays and public holidays not counted",
         "opened": "2026-12-25"
       },
       {
@@ -203,6 +203,41 @@
         "url": "https://api.sejm.gov.pl/eli/acts/DU/2000/959/text/U/D20000959Lj.pdf",
         "note": "Art. 10(1): 14 days to declare and pay",
         "opened": "2026-12-25"
+      }
+    ]
+  },
+  {
+    "topic": "Filings and routes to court: further provisions read",
+    "sources": [
+      {
+        "title": "Netherlands: Handelsregisterwet 2007, Art. 20",
+        "url": "https://wetten.overheid.nl/jci1.3:c:BWBR0021777&artikel=20",
+        "note": "changes reported at the latest one week after the event",
+        "opened": "2026-12-28"
+      },
+      {
+        "title": "Netherlands: Burgerlijk Wetboek, article 2:336",
+        "url": "https://wetten.overheid.nl/jci1.3:c:BWBR0003045&boek=2&artikel=336",
+        "note": "court-ordered transfer of shares, with Art. 2:343 buy-out and Art. 2:346 inquiry",
+        "opened": "2026-12-28"
+      },
+      {
+        "title": "France, Entreprendre Service Public: Société par actions simplifiée (SAS)",
+        "url": "https://entreprendre.service-public.gouv.fr/vosdroits/F37366",
+        "note": "sale of shares registered or declared within one month",
+        "opened": "2026-12-28"
+      },
+      {
+        "title": "Estonia: Commercial Register Act, English translation",
+        "url": "https://www.riigiteataja.ee/public-api/api/v1/en/akt/518032025010/blob-html",
+        "note": "§ 37(1): a petition to change data is submitted immediately",
+        "opened": "2026-12-28"
+      },
+      {
+        "title": "Estonia: Money Laundering and Terrorist Financing Prevention Act, English translation",
+        "url": "https://www.riigiteataja.ee/public-api/api/v1/en/akt/520072026005/blob-html",
+        "note": "§ 77(5): new beneficial-owner data within 30 days of learning of the change",
+        "opened": "2026-12-28"
       }
     ]
   },
@@ -240,9 +275,9 @@
         "opened": "2026-12-27"
       },
       {
-        "title": "Employment Contracts Act (Estonia), English version in force to end 2022",
+        "title": "Employment Contracts Act (Estonia), English translation",
         "url": "https://www.riigiteataja.ee/public-api/api/v1/en/akt/522122022001/blob-html",
-        "note": "§ 24; confirm in the current text",
+        "note": "§ 24; compare with the Estonian text",
         "opened": "2026-12-27"
       }
     ]

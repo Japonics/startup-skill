@@ -2,7 +2,7 @@ Status: draft. Not reviewed by a lawyer. Do not publish, sign or file before rev
 
 # Plain email to affected people
 
-Same content as `assets/letter-to-people.html`, for sending as text. Plain text, no tracking, no attachments, at most one address, which people can also type. One message for each recipient, never a visible list.
+Same content as `assets/letter-to-people.html`, for sending as text. Everything in brackets is an example, the dates too. Plain text, no tracking, no attachments, at most one address, which people can also type. One message for each recipient, never a visible list.
 
 ## English
 
@@ -10,7 +10,7 @@ Subject: [Your name and email address were seen by someone else]
 
 > Hello [name],
 >
-> [between 3 and 5 March 2027] [someone we do not know had access to] your [name, email address and protected password]. [One sentence: how it happened.] [We closed the access on ...]
+> [example: between 3 and 5 March 2027] [someone we do not know had access to] your [name, email address and protected password]. [One sentence: how it happened.] [We closed the access on ...]
 >
 > What this can mean for you: [for example false emails that use your name].
 >
@@ -35,7 +35,7 @@ Temat: [Ktoś zobaczył Twoje imię, nazwisko i adres e-mail]
 
 > Dzień dobry,
 >
-> [między 3 a 5 marca 2027 r.] [nieznana nam osoba miała dostęp do] Twoich danych: [imienia i nazwiska, adresu e-mail oraz zabezpieczonego hasła]. [Jedno zdanie: jak do tego doszło.] [Dostęp zamknęliśmy ...]
+> [przykład: między 3 a 5 marca 2027 r.] [nieznana nam osoba miała dostęp do] Twoich danych: [imienia i nazwiska, adresu e-mail oraz zabezpieczonego hasła]. [Jedno zdanie: jak do tego doszło.] [Dostęp zamknęliśmy ...]
 >
 > Co to może dla Ciebie oznaczać: [na przykład fałszywe wiadomości, które zwracają się do Ciebie po imieniu].
 >

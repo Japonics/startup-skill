@@ -12,7 +12,14 @@ metadata:
 # Web analytics
 
 <!-- review:start -->
-> **Review required.** The result is a working draft, not legal, tax or accounting advice. Before the founder publishes, signs, files or pays anything based on it, a lawyer qualified in the right country must check it. Say this in your reply every time, and keep the draft status line at the top of each document until the founder names who reviewed it and when.
+> **Review required.** This skill makes a base to work from, not a document ready to use, and it does not replace a lawyer. Never call a result final, safe, compliant or ready to sign. Keep the draft status line at the top of each document until the founder names who reviewed it and when.
+>
+> **End every reply that has a legal, tax or accounting side with this note**, in the founder's language, also when you only answer a question and write no file. Fill in the brackets:
+>
+> - English: "This is a starting point, not legal or tax advice and not a document ready to use. Confirm it with a lawyer in [country] before you publish, sign, file or pay. Ask first about: [the points that matter most here]."
+> - Polish: "To baza do dalszej pracy, a nie porada prawna ani podatkowa i nie dokument gotowy do użycia. Potwierdź to z prawnikiem ([kraj]), zanim coś opublikujesz, podpiszesz, złożysz lub zapłacisz. Zapytaj najpierw o: [najważniejsze punkty]."
+>
+> **Check the law on the day.** This skill gives rules, article numbers and places, not the state of the law today. Before you rely on a rule, open its text through `references/official-sources.md`, see whether it applies and since when, and write the page and the day into the result.
 <!-- review:end -->
 
 The founder leaves with one page that says which question the numbers must answer, the three to five events that answer it, one tool chosen for stated reasons, how to install it on their stack, what the choice means for consent in their visitors' countries, and a fifteen-minute weekly review. This skill does not set up five tools, does not promise that a "cookieless" label settles the legal question, and does not read meaning into ten visits.
@@ -24,8 +31,8 @@ The founder leaves with one page that says which question the numbers must answe
 3. **Known, assumed, unknown.** Mark every important statement as one of the three. An assumption is never written as a fact.
 4. **Say the uncomfortable thing.** If the evidence says stop, wait or start over, say so first and plainly, then show the evidence.
 5. **Nothing invented.** No made-up numbers, quotes, customers, statistics, legal provisions or links. If you cannot support it, say what to check and where.
-6. **No stale figures.** Programme amounts, deadlines, prices, tax rates and fees change, so this skill leaves them out or marks them as historical. Before you state a current figure, open the official page and say where and when you read it. If you cannot open it, give the link and no number.
-7. **A specialist must check it.** This is general information, not legal, tax, financial or medical advice. When the result has legal, tax or accounting effect, tell the founder plainly that a lawyer, tax adviser or accountant in the right country must review it before they publish, sign, file or pay, and say what to bring.
+6. **Nothing stale.** Laws, rates, fees, deadlines, prices, programme terms and platform rules change, so this skill gives the rule and the place to read it, not today's state. Before you say that a rule applies now, or name a current figure, open the official page and say where and when you read it. If you cannot open it, give the link and say the point is unchecked.
+7. **A base, not a finished document.** Everything here is general information and working material, not legal, tax, financial or medical advice, and never ready to use as it is. Whenever an answer has a legal, tax or accounting side, a short answer in chat included, end it with a note in the founder's language: this is a starting point, a lawyer, tax adviser or accountant in the right country must confirm it before they publish, sign, file or pay, and these are the points to ask about.
 8. **Protect people's data.** Do not put customers' or employees' personal data, secrets or credentials into prompts, searches or files you publish.
 9. **Do the work.** Ask at most five questions, then produce the result. Prefer a finished draft with marked gaps over a list of things the founder could do.
 
@@ -51,7 +58,7 @@ If the founder gives a URL, run the tracker scan (see Tools) before asking quest
 
 3. **Check what is already running.** If there is a site, run `scripts/tracker_scan.py` on the home page and the page with the form. List each tool found, whether it loads before consent, cookies set by the first response, and personal data in addresses. This is where most surprises appear: an old pixel, a tag manager nobody opened for a year, an email address in a thank-you URL. Tell the founder the scan reads raw HTML only and that the browser test in the reference is the real one. Done when the list is in the plan under "Current state".
 
-4. **Choose the consent path.** Load `references/consent-and-law.md`. Two paths exist. Path A: a tool that stores nothing on the device and reads nothing from it, so ePrivacy Art. 5(3) is not triggered, and GDPR still applies to the processing. Path B: a tool that uses cookies or similar storage, which needs prior consent in most of Europe, with national exemptions for plain statistics in France, the Netherlands and the United Kingdom under conditions. Apply the country table for every country with meaningful traffic and take the strictest. Write the reasoning, not only the verdict, and mark the provider's own statements as the provider's. Done when the plan states: path, legal basis under GDPR, whether a banner is needed and in which countries, and what remains unknown.
+4. **Choose the consent path.** Load `references/consent-and-law.md`. Two paths exist. Path A: a tool that stores nothing on the device and reads nothing from it, so ePrivacy Art. 5(3) is not triggered, and GDPR still applies to the processing. Path B: a tool that uses cookies or similar storage, which needs prior consent in most of Europe, with national exemptions for plain statistics in France, the Netherlands and the United Kingdom under conditions. Apply the country table for every country with meaningful traffic and take the strictest. Before you write the verdict, open the provision for each of those countries (links in the table and in `references/official-sources.md`), see that it applies today, and note page and day. Write the reasoning, not only the verdict, and mark the provider's own statements as the provider's. Done when the plan states: path, legal basis under GDPR, whether a banner is needed and in which countries, and what remains unknown.
 
 5. **Pick one tool and write the setup.** Load `references/tools-and-setup.md`. One tool for the site. A second only when there is an app with users (product analytics) or paid ads (the ad platform's own measurement). Write install steps for the founder's actual stack, the configuration that keeps the chosen consent path true (region, retention, IP, replay masking, consent mode), goal or event definitions, how to exclude the team, and UTM conventions. Write the table "what goes to whom": for each kind of data the company that receives it, its role, the country, and whether it may use the data for itself. State no price or plan limit from memory: name what to compare and read the provider's page. Done when a non-technical founder could hand the section to whoever edits the site.
 
@@ -106,6 +113,7 @@ Write to `startup/analytics/`:
 - Are there five events or fewer, each tied to something the founder would change?
 - Is exactly one site analytics tool recommended, with the reason a second one is or is not added?
 - Does the consent section name ePrivacy Art. 5(3) or its national version for each country considered, and mark vendor statements as vendor statements?
+- Does each national rule carry the page and the day it was read, or the word "unchecked"?
 - Are prices and plan limits left out, or read today on the provider's page with the address and date?
 - Does the plan say, for each kind of data, which company receives it, in which country, and whether it reuses it?
 - Is everything collected tied to an event in the table, with automatic capture switched off or justified?

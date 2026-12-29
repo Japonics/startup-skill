@@ -1,6 +1,6 @@
 # Which specialist, and why
 
-Read this in step 2. Checked 2026-12-25.
+Read this in step 2.
 
 A general lawyer who "also does contracts" is slower and, for special fields, riskier than a specialist who sees the question every week. One visit to the right person costs less than three to the wrong one.
 
@@ -37,12 +37,12 @@ A general lawyer who "also does contracts" is slower and, for special fields, ri
 ## 2. What each profession may do
 
 - **Lawyer admitted to the bar.** Advises on law, represents you, is bound by secrecy. In Poland both *adwokat* and *radca prawny* are full lawyers with separate registers. In the UK the work of solicitors and barristers differs: a start-up usually begins with a solicitor.
-- **Legal adviser without admission.** The rules differ. In Germany out-of-court legal services are allowed only where a statute permits them (RDG § 3). In the Netherlands and in Estonia people without admission also give legal advice: the word "jurist" says nothing about admission, secrecy or insurance. Ask: "Are you admitted to the bar, and under which number?"
+- **Legal adviser without admission.** The rules differ. In Germany out-of-court legal services are allowed only where a statute permits them ([RDG § 3](https://www.gesetze-im-internet.de/rdg/__3.html)). In the Netherlands and in Estonia people without admission also give legal advice: the word "jurist" says nothing about admission, secrecy or insurance. Ask: "Are you admitted to the bar, and under which number?"
 - **Notary.** In Poland, Germany, France, the Netherlands and Estonia a public office. The notary draws up or certifies acts for which the law demands it, and must stay neutral. A notary does not represent you against the other founder. The UK has notaries mainly for documents used abroad.
 - **Tax adviser.** A regulated profession with a register in Poland and Germany. In the Netherlands, Estonia and the UK anyone may use a similar title: look for membership in a professional body. In France tax advice as such comes from lawyers, and accountants give it in connection with their work.
 - **Accountant.** The title is regulated in some countries and free in others. For the company's books this may be enough. For structure and shares it is not.
 - **Patent attorney.** Own registers in Poland, Germany, France and the UK. Before the European Patent Office a qualified representative acts: look in its database.
-- **Data protection officer.** Not a reviewer you hire for one afternoon. Appointment is mandatory in three cases: public authorities; core activity with regular and systematic monitoring of people on a large scale; core activity with sensitive data on a large scale (GDPR Art. 37(1)). National law can add cases: ask in Germany about BDSG § 38, which was not opened for this skill. The officer advises and monitors independently. The company stays responsible.
+- **Data protection officer.** Not a reviewer you hire for one afternoon. Appointment is mandatory in three cases: public authorities; core activity with regular and systematic monitoring of people on a large scale; core activity with sensitive data on a large scale ([GDPR](https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX:32016R0679) Art. 37(1)). National law can add cases. In Germany [BDSG § 38](https://www.gesetze-im-internet.de/bdsg_2018/__38.html) adds one that depends on the number of people who process data by automated means: read the number there on the day. The officer advises and monitors independently. The company stays responsible.
 - **Insurance broker or agent.** Must be in a public register. Ask whom the person acts for: you or the insurer.
 
 The country details above on titles without protection are general knowledge except where an act is cited. Confirm them with the register in `find-and-check.md`.

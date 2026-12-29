@@ -20,8 +20,8 @@ The founder leaves with three files: a market size built from counted customers,
 3. **Known, assumed, unknown.** Mark every important statement as one of the three. An assumption is never written as a fact.
 4. **Say the uncomfortable thing.** If the evidence says stop, wait or start over, say so first and plainly, then show the evidence.
 5. **Nothing invented.** No made-up numbers, quotes, customers, statistics, legal provisions or links. If you cannot support it, say what to check and where.
-6. **No stale figures.** Programme amounts, deadlines, prices, tax rates and fees change, so this skill leaves them out or marks them as historical. Before you state a current figure, open the official page and say where and when you read it. If you cannot open it, give the link and no number.
-7. **A specialist must check it.** This is general information, not legal, tax, financial or medical advice. When the result has legal, tax or accounting effect, tell the founder plainly that a lawyer, tax adviser or accountant in the right country must review it before they publish, sign, file or pay, and say what to bring.
+6. **Nothing stale.** Laws, rates, fees, deadlines, prices, programme terms and platform rules change, so this skill gives the rule and the place to read it, not today's state. Before you say that a rule applies now, or name a current figure, open the official page and say where and when you read it. If you cannot open it, give the link and say the point is unchecked.
+7. **A base, not a finished document.** Everything here is general information and working material, not legal, tax, financial or medical advice, and never ready to use as it is. Whenever an answer has a legal, tax or accounting side, a short answer in chat included, end it with a note in the founder's language: this is a starting point, a lawyer, tax adviser or accountant in the right country must confirm it before they publish, sign, file or pay, and these are the points to ask about.
 8. **Protect people's data.** Do not put customers' or employees' personal data, secrets or credentials into prompts, searches or files you publish.
 9. **Do the work.** Ask at most five questions, then produce the result. Prefer a finished draft with marked gaps over a list of things the founder could do.
 
@@ -154,11 +154,11 @@ Run from this skill's folder. Both scripts use the Python standard library only.
 | Command | Use |
 |---|---|
 | `python3 scripts/eurostat_enterprises.py --search TEXT` | find activity codes by English label |
-| `python3 scripts/eurostat_enterprises.py --nace CODE --geo PL DE ...` | enterprises by size band for a division or group. Add `--indicator ENT_NR EMP_NR NETTUR_MEUR` for persons employed and turnover |
+| `python3 scripts/eurostat_enterprises.py --nace CODE --geo PL DE ...` | enterprises by size band for a division or group. `--years 5` prints one table per year. Add `--indicator ENT_NR EMP_NR NETTUR_MEUR` for persons employed and turnover |
 | `python3 scripts/eurostat_enterprises.py --nace CODE --geo PL --detailed` | four-digit classes, no size bands |
 | `python3 scripts/eurostat_enterprises.py --population --geo PL EE` | population on 1 January |
 | `python3 scripts/market_size.py --template` | an empty model to fill in |
-| `python3 scripts/market_size.py model.json` | the funnel for low, base and high, the check against the goal, the weak lines. `--json` for machine output |
+| `python3 scripts/market_size.py model.json` | the funnel for low, base and high, the check against the goal (it warns when more than one in five of the units you reach would have to buy), the weak lines. `--json` for machine output |
 
 `eurostat_enterprises.py` makes network calls to `ec.europa.eu` only, sending activity and country codes. It writes nothing. If the network is closed, read the same tables in Eurostat's data browser and enter the figures by hand with the table code and date. `market_size.py` makes no network calls and writes nothing.
 

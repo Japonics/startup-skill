@@ -50,21 +50,21 @@ Limits: only your own side (Art. 24). You do not have to invent technology, hand
 
 Two things to publish: how to switch, with methods, formats and known limits (Art. 26(a)), and an online **register** of data structures, formats and standards (Art. 26(b)). `assets/switching-page.md` covers both together with Art. 28 and 29.
 
-**Parallel use** (Art. 34): a customer who uses you next to another provider gets most of these rights too. Then egress may be charged at cost, also after January 2027.
+**Parallel use** (Art. 34): a customer who uses you next to another provider gets most of these rights too. Then egress may be charged at cost, also after the end of switching charges (Art. 34(2)).
 
 ## 5. Money
 
 | Item | Allowed? |
 |---|---|
-| Switching charges: fees for what this law makes you do, data egress included (Art. 2(36)) | until 11 January 2027 at direct cost, if disclosed before the contract. From 12 January 2027: no |
-| France | an order of 17 November 2025 already sets data transfer fees for a change of provider at zero; Arcep's guidelines of 2 July 2026 separate basic switching help from extra services |
+| Switching charges: fees for what this law makes you do, data egress included (Art. 2(36)) | No, from the day in Art. 29(1). Before it: at direct cost only, if disclosed before the contract (Art. 29(2) to (4)). Read the day in the article |
+| France | the SREN act (loi 2024-449, Art. 27) has its own rule on data transfer fees for a change of provider, with an order on the amount. Read both on [Légifrance](https://www.legifrance.gouv.fr/), and [Arcep](https://www.arcep.fr/)'s guidelines, which separate basic switching help from extra services |
 | Normal subscription fees until the contract ends | yes (recital 89) |
 | Extra services beyond the duties: consulting, transformation for the new system, staff training | yes, if the customer orders them freely and the basic help stays free and complete |
 | **Early termination penalty** in a fixed term | the Act knows them (Art. 29(4), recital 89) and wants them disclosed before signing. They may not work as an obstacle to switching (Art. 23). How much is proportionate is open |
 
 Working rule for the penalty until courts decide: never the full remaining fee. Name a share or a formula that falls over time and reflects what you lose: the discount given for the long term, minus what you save. Show it on the price page and in the order form. If prepaid, say what is returned. A monthly plan needs none of this.
 
-Business side: annual prepaid contracts are weaker than before. Count part of that revenue as cancellable with two months' notice: `runway-and-unit-economics`. Investors ask.
+Business side: annual prepaid contracts are weaker than they look. Count part of that revenue as cancellable with two months' notice: `runway-and-unit-economics`. Investors ask.
 
 ## 6. Customers who are private persons
 
@@ -85,4 +85,4 @@ No counter-offer that blocks the way. One friendly question about the reason is 
 
 ## 8. Order of work for a small team
 
-1. Zero switching charges, now. 2. Export of all categories, tested once with a real tenant. 3. Clauses for new contracts. 4. One web page with method, register, jurisdictions, penalties. 5. Note to existing customers: the rights apply to old contracts too, so an additional agreement is cleaner than a dispute. 6. Procedure and owner.
+1. Zero switching charges. 2. Export of all categories, tested once with a real tenant. 3. Clauses for new contracts. 4. One web page with method, register, jurisdictions, penalties. 5. Note to existing customers: the rights apply to old contracts too, so an additional agreement is cleaner than a dispute. 6. Procedure and owner.

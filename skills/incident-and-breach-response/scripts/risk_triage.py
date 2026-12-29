@@ -2,7 +2,7 @@
 """Personal data breach: record only, notify the authority, or also tell the people. A reasoned recommendation, not a decision.
 
     python3 scripts/risk_triage.py questions
-    python3 scripts/risk_triage.py run personal_data=yes role=controller kind=confidentiality data=contact,passwords-hashed \\
+    python3 scripts/risk_triage.py run personal_data=yes role=controller kind=confidentiality data=contact,passwords-strong-hash \\
         people=1200 vulnerable=no recipient=attacker accessed=yes protected=no backup=not-affected harm=identity ongoing=no
     python3 scripts/risk_triage.py run --file facts.json --json
 
@@ -22,7 +22,10 @@ QUESTIONS = {
     "role": ("Your role for this data. controller: you decide why it is used. processor: you hold it for customers", ["controller", "processor", "both"]),
     "kind": ("What happened to the data. Several allowed: confidentiality (seen or taken), integrity (changed), availability (lost or out of reach)",
              ["confidentiality", "integrity", "availability"]),
-    "data": ("What data. Several allowed", ["contact", "account", "usage", "passwords-hashed", "passwords-readable", "financial", "identity-documents",
+    "data": ("What data. Several allowed. contact: name, email, phone, address. account: user name and settings without contact details. "
+             "passwords-strong-hash: a current password hash with a salt for each user, and the salts did not leak. passwords-weak-hash: "
+             "anything else that is hashed, or you do not know the method",
+             ["contact", "account", "usage", "passwords-strong-hash", "passwords-weak-hash", "passwords-readable", "financial", "identity-documents",
                                             "health-or-special", "location", "private-content", "employment", "criminal", "already-public"]),
     "people": ("How many people, about. A number", None),
     "vulnerable": ("Children, patients, people in danger or others who would be hurt more?", ["yes", "no"]),
@@ -35,7 +38,7 @@ QUESTIONS = {
     "harm": ("What could realistically happen to them. Several allowed", ["none", "nuisance", "money", "identity", "reputation", "discrimination", "safety"]),
     "ongoing": ("Is it still going on?", ["yes", "no"]),
 }
-SENSITIVE = {"passwords-readable", "financial", "identity-documents", "health-or-special", "private-content", "criminal", "location"}
+SENSITIVE = {"passwords-readable", "passwords-weak-hash", "financial", "identity-documents", "health-or-special", "private-content", "criminal", "location"}
 SEVERE = {"money", "identity", "reputation", "discrimination", "safety"}
 HOW = {
     "personal_data": "look at the affected tables, files or mailbox, not at the plan of the database",
@@ -93,6 +96,9 @@ def read(pairs, path):
                 raise Problem("people: write a whole number, 1200, or unknown")
             facts[key] = int(items[0])
             continue
+        if key == "data" and "passwords-hashed" in items:
+            raise Problem("data: say which kind of hash. passwords-strong-hash: current method, a salt for each user, salts not leaked. "
+                          "passwords-weak-hash: anything else, or not known")
         for item in items:
             if item not in allowed:
                 raise Problem(f"{key}: '{item}' is not an answer. Choose from: {', '.join(allowed)}, unknown")
@@ -139,6 +145,11 @@ def assess(facts):
         elif data == {"already-public"} and get("vulnerable") == "no":
             exposed = False
             down.append("Everything exposed was lawfully public before (Guidelines 9/2022, para 75).")
+        elif (get("data") and "passwords-strong-hash" in data and data <= {"passwords-strong-hash", "account"} and get("vulnerable") == "no"
+              and get("harm") is not None and not harm & SEVERE):
+            exposed = False
+            down.append("Only user names and well-hashed passwords, no contact data (compare case 6 in Guidelines 01/2021). Check that the site itself "
+                        "says nothing sensitive about its users. Tell them to change the password all the same: the EDPB strongly advises it.")
         elif (get("recipient") == "trusted" and get("deleted") == "yes" and get("data") and not sensitive and get("vulnerable") == "no"
               and isinstance(get("people"), int) and get("people") <= 50 and get("harm") is not None and not harm & SEVERE):
             exposed = False
@@ -172,9 +183,11 @@ def assess(facts):
                         + ("someone you cannot rely on." if hostile else "a recipient you do not know yet. The worse case counts until you do."))
         elif sensitive:
             up.append(f"Sensitive data ({', '.join(sorted(sensitive))}), although the recipient is trusted. Ask the lawyer whether the people must be told.")
-        if "contact" in data and data & {"passwords-hashed", "account", "employment"} and hostile:
+        if "contact" in data and data & {"passwords-strong-hash", "passwords-weak-hash", "account", "employment"} and hostile:
             up.append("Contact details together with other account data make convincing phishing possible.")
-        if "passwords-hashed" in data:
+        if "passwords-weak-hash" in data:
+            up.append("A weak or unknown hash can be turned back into the password. The script counts it like a readable one.")
+        if data & {"passwords-strong-hash", "passwords-weak-hash"}:
             up.append("Passwords were involved. Tell the users even if you need not: they may use the same one elsewhere (Guidelines 01/2021, case 6).")
         if get("vulnerable") == "yes" and get("recipient") != "trusted":
             high.append("The people are vulnerable, so the same leak hurts them more.")

@@ -18,13 +18,13 @@ A term about access to data, its use, or liability and remedies for data duties 
 
 Not covered: the main subject, whether the price is right, terms that only repeat the law, and clauses that have nothing to do with data (Art. 13(2), (8), recital 60). General liability clauses are covered as far as data duties are concerned (FAQ 42a).
 
-Dates: contracts after 12 September 2025. From 12 September 2027 also older ones without an end or running to 11 January 2034 or longer.
+Which contracts: Art. 50 of the [regulation](https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX:32023R2854), last paragraphs. Newer contracts are caught from the general start; older ones follow later if they have no end or a long remaining term. Read the days and compare them with the date of the contract.
 
-**As the author of terms:** remove the left column today. For the right column add the reason, the notice and the exit. **As the receiver:** name the letter, ask for the change in writing, keep the answer. `contract-review` handles the rest of the contract. National law on standard terms applies too and is often stricter.
+**As the author of terms:** remove the left column first. For the right column add the reason, the notice and the exit. **As the receiver:** name the letter, ask for the change in writing, keep the answer. `contract-review` handles the rest of the contract. National law on standard terms applies too and is often stricter.
 
 ## 2. The Commission's models
 
-Recommendation (EU) 2026/2394 of 29 October 2026 (OJ L, 6 November 2026). Not binding. May be changed. Written for contracts between companies.
+[Recommendation (EU) 2026/2394](https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX:32026H2394). Not binding. May be changed: look for a newer one on its EUR-Lex page. Written for contracts between companies.
 
 | Part | For | Use it when |
 |---|---|---|

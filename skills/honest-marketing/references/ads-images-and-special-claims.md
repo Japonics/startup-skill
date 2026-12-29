@@ -1,6 +1,6 @@
 # Ad labels, generated images, green and health claims
 
-Load this in step 5. Law read on 25 December 2026. General information, not reviewed by a lawyer.
+Load this in step 5. Before you rely on an article, open it (link here or `official-sources.md`) and note page and day. General information, not reviewed by a lawyer.
 
 ## Contents
 
@@ -38,7 +38,7 @@ A link or code that earns someone money makes the recommendation advertising. Ne
 
 ## 4. AI-generated text, images, voices and video
 
-Regulation (EU) 2024/1689 (AI Act) Art. 50 sets transparency duties, in force for the general case since the Act's main application date. Which of them reaches a marketing team:
+Regulation (EU) 2024/1689 (AI Act) Art. 50 sets transparency duties. Art. 113 says from when each part of the Act applies: read it together with later amendments. Which of them reaches a marketing team:
 
 | You publish | What to do |
 |---|---|
@@ -58,7 +58,7 @@ Good uses: abstract illustration, background, a drawing of how something works. 
 
 ## 5. Green claims
 
-Directive (EU) 2024/825 amended Directive 2005/29/EC. It had to be applied by member states from 27 September 2026 (Art. 4). A directive works through national law and the start can differ: the consolidated Polish act marks its new entries as taking effect a year later. Check in each market whether the national rules apply and from when.
+Directive (EU) 2024/825 amended Directive 2005/29/EC. Its Art. 4 says when member states must apply it. A directive works through national law, and the national start can be later. Open the national act of each market and look for the added points and their start. They apply: the table below is a list of banned claims. They do not apply yet: plan for them, and use the general rules below the table.
 
 What it adds, in our words:
 
@@ -72,7 +72,7 @@ What it adds, in our words:
 | Art. 6(2)(d) | a promise about the future without a public, detailed, verifiable plan checked by an independent expert |
 | nos. 23d, 23e | for software: keeping quiet that an update makes the product work worse, or presenting a functional update as necessary |
 
-Before it applies, vague or unproved green claims can already mislead under Art. 6 and 7. For a software company the honest version is small and concrete: "Our servers run in [data centre], which reports [figure] renewable electricity for [year]: [link]". If the point does not matter to the buyer, leave it out.
+Where it does not apply yet, vague or unproved green claims can already mislead under Art. 6 and 7. For a software company the honest version is small and concrete: "Our servers run in [data centre], which reports [figure] renewable electricity for [year]: [link]". If the point does not matter to the buyer, leave it out.
 
 ## 6. Health claims
 

@@ -1,6 +1,6 @@
 # An app, or stay on the web
 
-Load this first when no app is in the stores yet, or when the app is a website in a frame. Pages read on 2026-12-25.
+Load this first when no app is in the stores yet, or when the app is a website in a frame. Open the linked page before you use a point, and note page and day in the report.
 
 ## The question behind the question
 

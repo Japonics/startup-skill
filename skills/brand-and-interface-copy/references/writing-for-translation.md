@@ -1,6 +1,6 @@
 # Writing for translation
 
-Load this in workflow step 10. Written in December 2026. A European product meets its second language early. These rules cost nothing if followed from the first screen and a rewrite if not.
+Load this in workflow step 10. A European product meets its second language early. These rules cost nothing if followed from the first screen and a rewrite if not.
 
 ## Length
 
@@ -82,7 +82,7 @@ English "you" hides a choice that German, French, Polish, Dutch and Estonian mak
 | Dutch | je / jij | u | je is common in consumer products; u in formal sectors |
 | Estonian | sina | teie | teie is the polite form for strangers |
 
-These are observations about usage, not rules from a source we opened. The right choice depends on the customers: look at how they write to you and what the products they already use say, and ask five of them. If interview notes exist in `startup/interviews/`, read how customers address the founder.
+These are observations about usage, not rules. The right choice depends on the customers: look at how they write to you and what the products they already use say, and ask five of them. If interview notes exist in `startup/interviews/`, read how customers address the founder.
 
 Consequences to plan for:
 

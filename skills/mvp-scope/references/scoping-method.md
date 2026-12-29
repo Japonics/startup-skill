@@ -2,8 +2,6 @@
 
 How to get from "a validated problem" to one page that somebody can build. Load this for steps 2 to 5 of the workflow.
 
-Written in December 2026.
-
 ## What Y Combinator teaches, in our words
 
 These are views of people who run a US accelerator. They are useful as method and they are survivor stories: the companies they name are the ones that made it.
@@ -117,7 +115,7 @@ Set the box, then fit the scope.
 4. Add what is not building: a week for the first users' corrections, time for the security check before real data, the founder's own hours for decisions and testing.
 5. Keep money back. The cookbook's test is budget and time for at least two rounds of changes after launch. As a working rule from this skill, plan to spend no more than half of what is available on the first version. That is a rule of thumb, not a statistic.
 
-This skill gives no price ranges for freelancers or agencies, because rates differ by country and year and we hold no dated source. The honest way to learn the price is the same one-page description sent to three suppliers on the same day (see `references/software-house-selection.md`).
+This skill gives no price ranges for freelancers or agencies, because rates differ by country and change. The honest way to learn the price is the same one-page description sent to three suppliers on the same day (see `references/software-house-selection.md`).
 
 ## Worked example (made up)
 

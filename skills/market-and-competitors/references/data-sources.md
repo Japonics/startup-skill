@@ -24,7 +24,7 @@ Things to know:
 - A company is counted under its main activity only. A hotel with a restaurant is a hotel.
 - The code is self-declared at registration in many countries and often out of date.
 - New kinds of business have no code of their own. They sit in "other" classes.
-- The published tables used by this skill's script use NACE Rev. 2. A revised classification, NACE Rev. 2.1, has been adopted, and tables will move to it over time (we did not open the source for the timetable: read the notes of the table you use). When a table changes classification, codes and counts are not directly comparable across the break.
+- **Two versions exist side by side.** The classification is revised from time to time: NACE Rev. 2.1 ([Delegated Regulation (EU) 2023/137](https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX:32023R0137)) amends NACE Rev. 2, and national lists follow (in Poland PKD 2025 after PKD 2007). A statistical table and a company register can use different versions on the same day. Read the version in the title or notes of the table, and in the register extract. The same number can mean another activity in the other version: match by description, with the correspondence table on [Eurostat's NACE page](https://ec.europa.eu/eurostat/web/nace). Counts are not comparable across a change of version.
 
 Find a code with `python3 scripts/eurostat_enterprises.py --search TEXT`, which searches the English labels of the classes Eurostat publishes.
 
@@ -57,19 +57,19 @@ python3 scripts/eurostat_enterprises.py --population --geo EU DE PL
 
 The first gives all enterprises of the business economy by size band, the second population. Use them for scale, then go to the activity code of the actual customer.
 
-What the size split shows in every country we looked at: the great majority of enterprises have fewer than ten people. A product that needs a customer with a department and a budget is selling to the small remainder. Always run the size split before quoting a headline count, and state which band the product is for.
+What the size split usually shows: the great majority of enterprises have fewer than ten people. A product that needs a customer with a department and a budget is selling to the small remainder. Always run the size split before quoting a headline count, and state which band the product is for.
 
 ### The EU definition of small and medium-sized enterprises
 
-Used in grant rules and often in sales segmentation (Commission Recommendation 2003/361/EC):
+Used in grant rules and often in sales segmentation ([Commission Recommendation 2003/361/EC](https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX:32003H0361), Annex, Art. 2):
 
-| Category | Staff | and turnover | or balance sheet total |
-|---|---|---|---|
-| Micro | under 10 | up to €2 million | up to €2 million |
-| Small | under 50 | up to €10 million | up to €10 million |
-| Medium | under 250 | up to €50 million | up to €43 million |
+| Category | Staff | and one of two money limits |
+|---|---|---|
+| Micro | under 10 | turnover, or balance sheet total: read both amounts in Art. 2(3) |
+| Small | under 50 | Art. 2(2) |
+| Medium | under 250 | Art. 2(1) |
 
-Headcount is the main test, and a firm that belongs to a group may have to count the group. The Commission's page says a further category for small mid-caps is being introduced: check whether it applies to the scheme in question. Statistical size bands use persons employed only, so "micro" in a table and "micro" in a grant rule are close and not identical.
+Headcount is the main test, and a firm that belongs to a group may have to count the group (Art. 3 and 6). Some schemes add a category above "medium" (small mid-caps): read the scheme's own definition. Statistical size bands use persons employed only, so "micro" in a table and "micro" in a grant rule are close and not identical.
 
 ## National statistical offices
 
@@ -95,7 +95,7 @@ Different sources give different totals for the same country because they count 
 - **Public procurement.** The EU's Tenders Electronic Daily and national portals show what public bodies buy and from whom. Useful when the customer is a public body.
 - **Analyst reports and press articles.** Use as a cross-check on the order of magnitude. Method and unit are rarely stated. Never the base of a count.
 
-We did not open the chamber, association or procurement sites for this skill. They are named as places to look, and what each publishes has to be read there.
+These are places to look. What each publishes, and how it counts, has to be read on its own site.
 
 ## Recording a figure
 

@@ -7,57 +7,64 @@ How to read this page: a source under "Opened for this skill" was opened by the 
 ## Opened for this skill
 
 ### Method: working together, hard conversations, disputes (practitioners' views, used as opinion)
-- [Y Combinator: Startup School Week 5 Recap, Kevin Hale, How to Work Together (2 October 2019, with transcript)](https://www.ycombinator.com/blog/startup-school-week-5-recap-kirsty-nathoo-and-kevin-hale) — the four behaviours from Gottman's research and an antidote for each, dividing areas with signs of success and trouble, a written disagreement process, observation-feeling-need-request, emotional debt, three levels of conversation, check-in topics (opened 2026-12-24)
-- [Y Combinator: Amy Buechler and Michael Seibel on Founder Coaching and Having Hard Conversations (27 March 2019)](https://www.ycombinator.com/blog/amy-buechler-and-michael-seibel-on-founder-coaching-and-having-hard-conversations) — schedule the conversation, map roles first, talk about the task and from one's own experience, state role changes plainly, the timer practice, fights about minor matters as a sign of unclear ownership, resentment over equity, peers as coaches, revisiting roles every six to eight months (opened 2026-12-24)
-- [Y Combinator: Turning a Best Friend into a Co-Founder (Michael Seibel, 1 April 2016)](https://www.ycombinator.com/blog/ask-yc-best-friends-cofounders) — each founder owns areas with the final say, which makes disagreements manageable (opened 2026-12-24)
-- [Paul Graham: The 18 Mistakes That Kill Startups (October 2006)](https://www.paulgraham.com/startupmistakes.html) — about a fifth of YC-funded startups had lost a founder by then; a departure need not kill the company; most disputes come from the people and can be raised before starting (opened 2026-12-24)
-- [de Wit, Greer, Jehn: The paradox of intragroup conflict: a meta-analysis (Journal of Applied Psychology, 2012)](https://repub.eur.nl/pub/37902) — 116 studies, 8,880 groups: relationship and process conflict harm group outcomes, task conflict has no strong negative link and is less harmful when not mixed with relationship conflict (opened 2026-12-24)
+- [Y Combinator: Startup School Week 5 Recap, Kevin Hale, How to Work Together (2 October 2019, with transcript)](https://www.ycombinator.com/blog/startup-school-week-5-recap-kirsty-nathoo-and-kevin-hale): the four behaviours from Gottman's research and an antidote for each, dividing areas with signs of success and trouble, a written disagreement process, observation-feeling-need-request, emotional debt, three levels of conversation, check-in topics (opened 2026-12-24)
+- [Y Combinator: Amy Buechler and Michael Seibel on Founder Coaching and Having Hard Conversations (27 March 2019)](https://www.ycombinator.com/blog/amy-buechler-and-michael-seibel-on-founder-coaching-and-having-hard-conversations): schedule the conversation, map roles first, talk about the task and from one's own experience, state role changes plainly, the timer practice, fights about minor matters as a sign of unclear ownership, resentment over equity, peers as coaches, revisiting roles every six to eight months (opened 2026-12-24)
+- [Y Combinator: Turning a Best Friend into a Co-Founder (Michael Seibel, 1 April 2016)](https://www.ycombinator.com/blog/ask-yc-best-friends-cofounders): each founder owns areas with the final say, which makes disagreements manageable (opened 2026-12-24)
+- [Paul Graham: The 18 Mistakes That Kill Startups (October 2006)](https://www.paulgraham.com/startupmistakes.html): about a fifth of YC-funded startups had lost a founder by then; a departure need not kill the company; most disputes come from the people and can be raised before starting (opened 2026-12-24)
+- [de Wit, Greer, Jehn: The paradox of intragroup conflict: a meta-analysis (Journal of Applied Psychology, 2012)](https://repub.eur.nl/pub/37902): 116 studies, 8,880 groups: relationship and process conflict harm group outcomes, task conflict has no strong negative link and is less harmful when not mixed with relationship conflict (opened 2026-12-24)
 
 ### Mediation in the European Union
-- [European Union: Directive 2008/52/EC on certain aspects of mediation in civil and commercial matters](https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX:32008L0052) — scope (cross-border), definitions in Art. 3, enforceability in Art. 6, confidentiality in Art. 7, limitation periods in Art. 8, Denmark excluded (opened 2026-12-24)
-- [European e-Justice Portal: Mediation](https://e-justice.europa.eu/topics/taking-legal-action/mediation_en) — what mediation is, that it is usually quicker and cheaper than court, and that national rules differ (opened 2026-12-24)
-- [European e-Justice Portal: Mediation in EU countries](https://e-justice.europa.eu/topics/taking-legal-action/mediation/mediation-eu-countries_en) — the entry point to a national page for each of the 27 member states (opened 2026-12-24)
+- [European Union: Directive 2008/52/EC on certain aspects of mediation in civil and commercial matters](https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX:32008L0052): scope (cross-border), definitions in Art. 3, enforceability in Art. 6, confidentiality in Art. 7, limitation periods in Art. 8, Denmark excluded (opened 2026-12-24)
+- [European e-Justice Portal: Mediation](https://e-justice.europa.eu/topics/taking-legal-action/mediation_en): what mediation is, that it is usually quicker and cheaper than court, and that national rules differ (opened 2026-12-24)
+- [European e-Justice Portal: Mediation in EU countries](https://e-justice.europa.eu/topics/taking-legal-action/mediation/mediation-eu-countries_en): the entry point to a national page for each of the 27 member states (opened 2026-12-24)
 
 ### Poland
-- [Poland: Kodeks spółek handlowych (consolidated text, Dz.U. 2024 poz. 18)](https://api.sejm.gov.pl/eli/acts/DU/2024/18/text.html) — Art. 180 form of a share transfer, Art. 182 consent, Art. 202 § 4 to § 6 resignation of a board member including the last one; Art. 266 and 271 were outside the part we could read (opened 2026-12-24)
+- [Poland: Kodeks spółek handlowych, consolidated text of the Sejm](https://api.sejm.gov.pl/eli/acts/DU/2000/1037/text/U/D20001037Lj.pdf): Art. 180 form of a share transfer, Art. 182 consent, Art. 202 § 4 to § 6 resignation of a board member including the last one; Art. 200, 210, 300[34], 300[36], 300[37], 300[67] (opened 2026-12-24)
 
 ### Germany
-- [Germany: GmbHG, official English translation (as amended to 23 October 2024)](https://www.gesetze-im-internet.de/englisch_gmbhg/englisch_gmbhg.html) — section 15 notarial form, section 39 registration of director changes, section 40 list of shareholders, section 61 dissolution on the suit of holders of one tenth of the capital (opened 2026-12-24)
-- [Germany: Geldwäschegesetz, section 20](https://www.gesetze-im-internet.de/gwg_2017/__20.html) — beneficial-owner details reported to the Transparenzregister without undue delay, electronically (opened 2026-12-25)
+- [Germany: GmbHG, official English translation](https://www.gesetze-im-internet.de/englisch_gmbhg/englisch_gmbhg.html): section 15 notarial form, section 39 registration of director changes, section 40 list of shareholders, section 61 dissolution on the suit of holders of one tenth of the capital (opened 2026-12-24)
+- [Germany: Geldwäschegesetz, section 20](https://www.gesetze-im-internet.de/gwg_2017/__20.html): beneficial-owner details reported to the Transparenzregister without undue delay, electronically (opened 2026-12-25)
 
 ### France
-- [France, Entreprendre Service Public: Changer le dirigeant de la société](https://entreprendre.service-public.gouv.fr/vosdroits/F36173) — decision, legal notice within a month, filing on the Guichet within a month, documents required (opened 2026-12-25)
-- [France, Entreprendre Service Public: Déclaration des bénéficiaires effectifs](https://entreprendre.service-public.gouv.fr/vosdroits/F36703?lang=fr) — who is a beneficial owner, amended declaration within 30 days, fee, sanctions (opened 2026-12-25)
+- [France, Entreprendre Service Public: Changer le dirigeant de la société](https://entreprendre.service-public.gouv.fr/vosdroits/F36173): decision, legal notice within a month, filing on the Guichet within a month, documents required (opened 2026-12-25)
+- [France, Entreprendre Service Public: Déclaration des bénéficiaires effectifs](https://entreprendre.service-public.gouv.fr/vosdroits/F36703?lang=fr): who is a beneficial owner, amended declaration within 30 days, fee, sanctions (opened 2026-12-25)
 
 ### Netherlands
-- [Netherlands, KVK: Report a change](https://www.kvk.nl/en/report-a-change/) — changes to officials go through My KVK; the page states a one-week period only for address changes (opened 2026-12-24)
-- [Netherlands, Business.gov.nl: UBO register](https://business.gov.nl/regulations/ubo-register/) — who is a UBO and the 7-day deadline for changes (opened 2026-12-25)
-- [Netherlands, Wetboek+: Burgerlijk Wetboek, article 2:196](https://wetboekplus.nl/burgerlijk-wetboek-boek-2-artikel-196-uitgifte-en-levering/) — shares in a BV pass only by notarial deed; the board then updates the shareholder register (opened 2026-12-24)
+- [Netherlands, KVK: Report a change](https://www.kvk.nl/en/report-a-change/): changes to officials go through My KVK (opened 2026-12-24)
+- [Netherlands, Business.gov.nl: UBO register](https://business.gov.nl/regulations/ubo-register/): who is a UBO and the 7-day deadline for changes (opened 2026-12-25)
+- [Netherlands: Burgerlijk Wetboek, article 2:196](https://wetten.overheid.nl/jci1.3:c:BWBR0003045&boek=2&artikel=196): shares in a BV pass only by notarial deed; the board then updates the shareholder register (opened 2026-12-24)
 
 ### Estonia
-- [Estonia: Commercial Code (English translation, Riigi Teataja)](https://www.riigiteataja.ee/public-api/api/v1/en/akt/527022024004/blob-html) — section 149 transfer of a share, section 174 majorities, section 184 election, removal and resignation of management board members (opened 2026-12-24)
+- [Estonia: Commercial Code (English translation, Riigi Teataja)](https://www.riigiteataja.ee/public-api/api/v1/en/akt/527022024004/blob-html): section 149 transfer of a share, section 174 majorities, section 184 election, removal and resignation of management board members (opened 2026-12-24)
 
 ### United Kingdom
-- [United Kingdom, GOV.UK: Make changes to your private limited company](https://www.gov.uk/make-changes-to-your-limited-company) — director changes reported to Companies House within 14 days (opened 2026-12-25)
-- [United Kingdom, GOV.UK: People with significant control (PSCs)](https://www.gov.uk/guidance/people-with-significant-control-pscs) — who is a PSC, 14 days to report a change, identity verification (opened 2026-12-25)
-- [United Kingdom, GOV.UK: Tax when you buy shares](https://www.gov.uk/tax-buy-shares) — Stamp Duty on stock transfer forms above a limit; current rate and limit (opened 2026-12-25)
-- [United Kingdom: Companies Act 2006, section 994](https://www.legislation.gov.uk/ukpga/2006/46/section/994) — the unfair prejudice petition (opened 2026-12-24)
-- [United Kingdom: Companies Act 2006, section 168](https://www.legislation.gov.uk/ukpga/2006/46/section/168) — removal of a director by ordinary resolution with special notice (opened 2026-12-24)
+- [United Kingdom, GOV.UK: Make changes to your private limited company](https://www.gov.uk/make-changes-to-your-limited-company): director changes reported to Companies House within 14 days (opened 2026-12-25)
+- [United Kingdom, GOV.UK: People with significant control (PSCs)](https://www.gov.uk/guidance/people-with-significant-control-pscs): who is a PSC, 14 days to report a change, identity verification (opened 2026-12-25)
+- [United Kingdom, GOV.UK: Tax when you buy shares](https://www.gov.uk/tax-buy-shares): Stamp Duty on stock transfer forms above a limit; current rate and limit (opened 2026-12-25)
+- [United Kingdom: Companies Act 2006, section 994](https://www.legislation.gov.uk/ukpga/2006/46/section/994): the unfair prejudice petition (opened 2026-12-24)
+- [United Kingdom: Companies Act 2006, section 168](https://www.legislation.gov.uk/ukpga/2006/46/section/168): removal of a director by ordinary resolution with special notice (opened 2026-12-24)
 
 ### Filings: provisions read
-- [Poland: KRS Act, consolidated text](https://api.sejm.gov.pl/eli/acts/DU/1997/769/text/U/D19970769Lj.pdf) — Art. 22(1): seven days to file (opened 2026-12-25)
-- [Poland: Commercial Companies Code, consolidated text](https://api.sejm.gov.pl/eli/acts/DU/2000/1037/text/U/D20001037Lj.pdf) — Art. 188 share register and list of shareholders, Art. 202 resignation, Arts. 266 and 271 exclusion and dissolution by a court (opened 2026-12-25)
-- [United Kingdom, GOV.UK: Completing a stock transfer form](https://www.gov.uk/guidance/stamp-duty-on-shares) — 30 days from signing to send the form and pay Stamp Duty (opened 2026-12-25)
-- [Poland: AML act, consolidated text](https://api.sejm.gov.pl/eli/acts/DU/2018/723/text/U/D20180723Lj.pdf) — Art. 60(1a): 14 days to update beneficial-owner data (opened 2026-12-25)
-- [Poland: act on tax on civil law transactions (PCC), consolidated text](https://api.sejm.gov.pl/eli/acts/DU/2000/959/text/U/D20000959Lj.pdf) — Art. 10(1): 14 days to declare and pay (opened 2026-12-25)
+- [Poland: KRS Act, consolidated text](https://api.sejm.gov.pl/eli/acts/DU/1997/769/text/U/D19970769Lj.pdf): Art. 22(1): seven days to file (opened 2026-12-25)
+- [Poland: Commercial Companies Code, consolidated text](https://api.sejm.gov.pl/eli/acts/DU/2000/1037/text/U/D20001037Lj.pdf): Art. 188 share register and list of shareholders, Art. 202 resignation, Arts. 266 and 271 exclusion and dissolution by a court (opened 2026-12-25)
+- [United Kingdom, GOV.UK: Completing a stock transfer form](https://www.gov.uk/guidance/stamp-duty-on-shares): 30 days from signing to send the form and pay Stamp Duty (opened 2026-12-25)
+- [Poland: AML act, consolidated text](https://api.sejm.gov.pl/eli/acts/DU/2018/723/text/U/D20180723Lj.pdf): Art. 60(1a) and (2): 14 days to update beneficial-owner data, Saturdays and public holidays not counted (opened 2026-12-25)
+- [Poland: act on tax on civil law transactions (PCC), consolidated text](https://api.sejm.gov.pl/eli/acts/DU/2000/959/text/U/D20000959Lj.pdf): Art. 10(1): 14 days to declare and pay (opened 2026-12-25)
+
+### Filings and routes to court: further provisions read
+- [Netherlands: Handelsregisterwet 2007, Art. 20](https://wetten.overheid.nl/jci1.3:c:BWBR0021777&artikel=20): changes reported at the latest one week after the event (opened 2026-12-28)
+- [Netherlands: Burgerlijk Wetboek, article 2:336](https://wetten.overheid.nl/jci1.3:c:BWBR0003045&boek=2&artikel=336): court-ordered transfer of shares, with Art. 2:343 buy-out and Art. 2:346 inquiry (opened 2026-12-28)
+- [France, Entreprendre Service Public: Société par actions simplifiée (SAS)](https://entreprendre.service-public.gouv.fr/vosdroits/F37366): sale of shares registered or declared within one month (opened 2026-12-28)
+- [Estonia: Commercial Register Act, English translation](https://www.riigiteataja.ee/public-api/api/v1/en/akt/518032025010/blob-html): § 37(1): a petition to change data is submitted immediately (opened 2026-12-28)
+- [Estonia: Money Laundering and Terrorist Financing Prevention Act, English translation](https://www.riigiteataja.ee/public-api/api/v1/en/akt/520072026005/blob-html): § 77(5): new beneficial-owner data within 30 days of learning of the change (opened 2026-12-28)
 
 ### Exit agreement
-- [Polish Civil Code, consolidated text](https://api.sejm.gov.pl/eli/acts/DU/1964/93/text/U/D19640093Lj.pdf) — Art. 58, 101, 353[1], 395, 508, 917: withdrawal, release from debt, settlement, power of attorney (opened 2026-12-27)
-- [Polish Labour Code, consolidated text](https://api.sejm.gov.pl/eli/acts/DU/1974/141/text/U/D19740141Lj.pdf) — Art. 84 wages cannot be given up; Art. 101[2] and 101[3] ban on competition (opened 2026-12-27)
-- [Polish Copyright Act, consolidated text](https://api.sejm.gov.pl/eli/acts/DU/1994/83/text/U/D19940083Lj.pdf) — Art. 41 and 53: form and scope of a transfer of rights (opened 2026-12-27)
-- [BGB § 623](https://www.gesetze-im-internet.de/bgb/__623.html) — writing on paper for ending employment by agreement (opened 2026-12-27)
-- [HGB § 74](https://www.gesetze-im-internet.de/hgb/__74.html) — compensation for a ban on competition (opened 2026-12-27)
-- [Employment Contracts Act (Estonia), English version in force to end 2022](https://www.riigiteataja.ee/public-api/api/v1/en/akt/522122022001/blob-html) — § 24; confirm in the current text (opened 2026-12-27)
+- [Polish Civil Code, consolidated text](https://api.sejm.gov.pl/eli/acts/DU/1964/93/text/U/D19640093Lj.pdf): Art. 58, 101, 353[1], 395, 508, 917: withdrawal, release from debt, settlement, power of attorney (opened 2026-12-27)
+- [Polish Labour Code, consolidated text](https://api.sejm.gov.pl/eli/acts/DU/1974/141/text/U/D19740141Lj.pdf): Art. 84 wages cannot be given up; Art. 101[2] and 101[3] ban on competition (opened 2026-12-27)
+- [Polish Copyright Act, consolidated text](https://api.sejm.gov.pl/eli/acts/DU/1994/83/text/U/D19940083Lj.pdf): Art. 41 and 53: form and scope of a transfer of rights (opened 2026-12-27)
+- [BGB § 623](https://www.gesetze-im-internet.de/bgb/__623.html): writing on paper for ending employment by agreement (opened 2026-12-27)
+- [HGB § 74](https://www.gesetze-im-internet.de/hgb/__74.html): compensation for a ban on competition (opened 2026-12-27)
+- [Employment Contracts Act (Estonia), English translation](https://www.riigiteataja.ee/public-api/api/v1/en/akt/522122022001/blob-html): § 24; compare with the Estonian text (opened 2026-12-27)
 
 ## From the Startup Cookbook
 

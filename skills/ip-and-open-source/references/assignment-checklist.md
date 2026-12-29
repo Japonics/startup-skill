@@ -56,7 +56,7 @@ A "no" or "not clear" on 2, 3, 5 or 6 is a gap in most of the countries covered.
 | de | Exclusive rights of use, not assignment. Name the types of use; cover unknown types in writing. Consent to onward transfer and sub-licensing. For employees add other works beyond code |
 | fr | Each right listed with extent, purpose, place, duration. No global assignment of future works: assign on each delivery or by purchase order. Check whether the founder is an employee or a corporate officer |
 | nl | A deed that itself transfers ("hereby transfers"), signed, describing the work so it can be identified. Holding-company structures: both the person and the holding sign |
-| ee | Written author's contract; state that the transfer is unlimited in purpose, term, territory and manner. For employees, describe duties broadly enough to cover what they build. Confirm the signature type |
+| ee | Written author's contract; state that the transfer is unlimited in purpose, term, territory and manner. Employee code: the company has an exclusive licence by law, not the copyright (§ 32(5)); add a transfer if it must own the code. For other works describe duties broadly enough to cover what they build. Confirm the signature type |
 | uk | Written assignment signed by the assignor. Use present-tense words of assignment; an agreement to assign in future gives a weaker position. Consider a deed where no payment is made |
 | other | The four questions in the country reference, section 9 |
 

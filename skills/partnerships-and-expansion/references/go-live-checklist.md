@@ -1,6 +1,6 @@
 # Going live in the second country: the checklist
 
-Written in December 2026. Load this for Track B, step 5, only after the six-week test met its threshold. No lawyer or tax adviser has reviewed it. Each item is marked done, not needed (with the reason), or assigned to a person with a date. Write the result to `startup/expansion/<country>/go-live.md`.
+Load this for Track B, step 5, only after the six-week test met its threshold. No lawyer or tax adviser has reviewed it. Each item is marked done, not needed (with the reason), or assigned to a person with a date. Write the result to `startup/expansion/<country>/go-live.md`.
 
 The order matters: money and law first, because mistakes there cost most to undo; polish last.
 
@@ -23,12 +23,14 @@ The order matters: money and law first, because mistakes there cost most to undo
 ## 3. Law
 
 - [ ] If selling to private people: terms, withdrawal information and the order button are redrafted for that country's law and language, not translated (`terms-of-service`). The checkout records the consumer's express consent where a digital service starts before the withdrawal period ends.
+- [ ] If consumers conclude contracts on the site or in the app and may withdraw: the withdrawal function, the confirmation step and the acknowledgement of receipt work in the local language, with the words and from the day the national act names (Directive 2011/83/EU Art. 11a; `what-changes-per-country.md` section 5; `returns-and-refunds`).
+- [ ] Each legal line was read on the official page of that country, with page and day in `what-changes.md`.
 - [ ] The legal notice required in that country is on the site and reachable from every page.
 - [ ] The privacy policy exists in the local language and covers any new processor or transfer (`privacy-policy`).
 - [ ] Sector rules for the product in that country are checked (`regulated-product-check`).
 - [ ] The way you contact prospects there follows that country's rules on unsolicited messages.
 - [ ] The name is free as a trade mark there and does not mean something unfortunate (`ip-and-open-source`).
-- [ ] Every claim on the localised page is supportable there (`marketing-channel`, EU marketing rules).
+- [ ] Every claim on the localised page is supportable there (`marketing-channel`, EU marketing rules). Environmental claims and labels were checked against the national act that carries out Directive (EU) 2024/825, or were left out.
 - [ ] `legal-docs-audit` has been run on the localised site.
 
 ## 4. Language and product

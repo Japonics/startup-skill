@@ -119,16 +119,34 @@
     "topic": "Trial terms: provisions read",
     "sources": [
       {
-        "title": "Polish Copyright Act, consolidated text Dz.U. 2025 poz. 24",
-        "url": "https://api.sejm.gov.pl/eli/acts/DU/2025/24/text/U/D20250024Lj.pdf",
-        "note": "Art. 41 and 53: named fields of use and written form.",
-        "opened": "2026-12-25"
+        "title": "Polish Copyright Act, consolidated text of the Sejm",
+        "url": "https://api.sejm.gov.pl/eli/acts/DU/1994/83/text/U/D19940083Lj.pdf",
+        "note": "Art. 41 and 53: named fields of use, no transfer of all future works, written form.",
+        "opened": "2026-12-28"
       },
       {
         "title": "German Copyright Act § 29",
         "url": "https://www.gesetze-im-internet.de/urhg/__29.html",
         "note": "Copyright cannot be transferred; exclusive rights of use instead.",
         "opened": "2026-12-25"
+      },
+      {
+        "title": "Poland: civil code, consolidated text of the Sejm",
+        "url": "https://api.sejm.gov.pl/eli/acts/DU/1964/93/text/U/D19640093Lj.pdf",
+        "note": "Art. 860 and 864: civil partnership, its form and the partners' liability",
+        "opened": "2026-12-28"
+      },
+      {
+        "title": "Netherlands: Wetboek van Koophandel, Art. 16 and 18",
+        "url": "https://wetten.overheid.nl/jci1.3:c:BWBR0001838&artikel=16",
+        "note": "vof: business under a common name, joint and several liability",
+        "opened": "2026-12-28"
+      },
+      {
+        "title": "Estonia: Law of Obligations Act, English translation",
+        "url": "https://www.riigiteataja.ee/public-api/api/v1/en/akt/510092026001/blob-html",
+        "note": "§ 580 contract of partnership, § 595 liability; compare with the Estonian text",
+        "opened": "2026-12-28"
       }
     ]
   }

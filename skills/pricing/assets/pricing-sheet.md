@@ -11,6 +11,7 @@ Seller: [company, country, VAT-registered yes/no]
 Buyers: [businesses / consumers / both] in [countries]
 Prices are stated: [net plus VAT / total including VAT]
 Sole traders among buyers: [yes / no / unknown: check consumer status]
+Price rules read for: [country: act or authority page, day / unchecked]
 
 ## 2. What we charge for
 

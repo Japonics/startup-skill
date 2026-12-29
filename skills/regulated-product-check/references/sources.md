@@ -7,23 +7,26 @@ How to read this page: a source under "Opened for this skill" was opened by the 
 ## Opened for this skill
 
 ### Finance
-- [Directive (EU) 2015/2366 (PSD2), Article 3: Exclusions](https://www.legislation.gov.uk/eudr/2015/2366/article/3) — Wording of the commercial agent, technical service provider, limited network and telecom exclusions and their conditions. (opened 2026-12-24)
-- [ESMA: Markets in Crypto-Assets Regulation (MiCA)](https://www.esma.europa.eu/esmas-activities/digital-finance-and-innovation/markets-crypto-assets-regulation-mica) — End of the transitional period, authorisation by national authorities, the interim register. (opened 2026-12-24)
-- [EUR-Lex: Regulation (EU) 2023/1114 (MiCA)](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:32023R1114) — Recitals on what is outside scope (unique non-fungible assets, fully decentralised services), the list of services, the white paper exemptions. (opened 2026-12-24)
-- [EUR-Lex: Directive (EU) 2023/2225 on credit agreements for consumers](https://eur-lex.europa.eu/eli/dir/2023/2225/oj/eng) — Art. 2(2)(h) deferred payment exclusion and its conditions; application through national laws. (opened 2026-12-24)
-- [EIOPA: Digital Operational Resilience Act (DORA)](https://www.eiopa.europa.eu/digital-operational-resilience-act-dora_en) — The entity types covered, the place of ICT third-party providers. (opened 2026-12-24)
+- [Directive (EU) 2015/2366 (PSD2), Article 3: Exclusions](https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX:32015L2366): Annex I and Art. 3: the commercial agent, technical service provider, limited network and telecom exclusions. Art. 32: small institutions. (opened 2026-12-24)
+- [ESMA: Markets in Crypto-Assets Regulation (MiCA)](https://www.esma.europa.eu/esmas-activities/digital-finance-and-innovation/markets-crypto-assets-regulation-mica): Transitional period, authorisation by national authorities, the register. (opened 2026-12-28)
+- [EUR-Lex: Regulation (EU) 2023/1114 (MiCA)](https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX:32023R1114): Recitals on what is outside scope (unique non-fungible assets, fully decentralised services), the list of services, the white paper exemptions. (opened 2026-12-28)
+- [EUR-Lex: Directive (EU) 2023/2225 on credit agreements for consumers](https://eur-lex.europa.eu/eli/dir/2023/2225/oj/eng): Art. 2(2)(h) deferred payment exclusion and its conditions; application through national laws. (opened 2026-12-28)
+- [EIOPA: Digital Operational Resilience Act (DORA)](https://www.eiopa.europa.eu/digital-operational-resilience-act-dora_en): The entity types covered, the place of ICT third-party providers. (opened 2026-12-24)
 
 ### Health, food, gambling
-- [MDCG 2019-11 rev.1: Qualification and classification of software (June 2025)](https://health.ec.europa.eu/document/download/b45335c5-1679-4c71-a91c-fc7a4d37f12b_en?filename=mdcg_2019_11_en.pdf) — Read as extracted text: the decision steps for medical device software and the reading of Rule 11 by class. (opened 2026-12-24)
-- [European Commission: Food supplements](https://food.ec.europa.eu/food-safety/labelling-and-nutrition/food-supplements_en) — Directive 2002/46/EC: harmonised lists, national notification, maximum levels not yet set. (opened 2026-12-24)
-- [European Commission: Online gambling](https://single-market-economy.ec.europa.eu/sectors/online-gambling_en) — No sector-specific EU legislation; member states regulate. (opened 2026-12-24)
-- [Y Combinator: The Pre-Product Startup and the FDA (R. Khilnani, J. Seehafer, 3 March 2021)](https://www.ycombinator.com/blog/the-pre-product-startup-and-the-fda/) — When to think about regulation, what to prepare before hiring a consultant, the investor's view. US practice, translated to Europe in the workflow and the health screen. (opened 2026-12-24)
+- [MDCG 2019-11: Qualification and classification of software](https://health.ec.europa.eu/document/download/b45335c5-1679-4c71-a91c-fc7a4d37f12b_en?filename=mdcg_2019_11_en.pdf): The decision steps for medical device software and Rule 11 by class. Look for a newer revision. (opened 2026-12-24)
+- [European Commission: Food supplements](https://food.ec.europa.eu/food-safety/labelling-and-nutrition/food-supplements_en): Directive 2002/46/EC: harmonised lists, national notification, maximum levels. (opened 2026-12-24)
+- [European Commission: Online gambling](https://single-market-economy.ec.europa.eu/sectors/online-gambling_en): No sector-specific EU legislation; member states regulate. (opened 2026-12-24)
+- [Y Combinator: The Pre-Product Startup and the FDA (R. Khilnani, J. Seehafer)](https://www.ycombinator.com/blog/the-pre-product-startup-and-the-fda/): When to think about regulation, what to prepare before hiring a consultant, the investor's view. US practice, translated to Europe in the workflow and the health screen. (opened 2026-12-24)
 
 ### Cybersecurity, products, accessibility
-- [EUR-Lex: Directive (EU) 2022/2555 (NIS2)](https://eur-lex.europa.eu/eli/dir/2022/2555/oj/eng) — Art. 2 and 3 scope and size rule, Art. 20, 21(2), 23 and 34, and the sector lists in the annexes. (opened 2026-12-24)
-- [European Commission: NIS2 Directive](https://digital-strategy.ec.europa.eu/en/policies/nis2-directive) — Transposition deadline and the proposed amendments. (opened 2026-12-24)
-- [European Commission: Cyber Resilience Act](https://digital-strategy.ec.europa.eu/en/policies/cyber-resilience-act) — Entry into force, application in stages, guidance for manufacturers. (opened 2026-12-24)
-- [EUR-Lex: Directive (EU) 2019/882 (European Accessibility Act)](https://eur-lex.europa.eu/eli/dir/2019/882/oj/eng) — Art. 2 scope, Art. 3 microenterprise definition, Art. 4(5) exemption, Art. 14, Art. 32 transition. (opened 2026-12-24)
+- [EUR-Lex: Directive (EU) 2022/2555 (NIS2)](https://eur-lex.europa.eu/eli/dir/2022/2555/oj/eng): Art. 2 scope and size rule, Art. 3, 20, 21(2), 23 and 34, and the sector lists in the annexes. (opened 2026-12-28)
+- [European Commission: NIS2 Directive](https://digital-strategy.ec.europa.eu/en/policies/nis2-directive): Overview and proposed amendments. (opened 2026-12-24)
+- [European Commission: Cyber Resilience Act](https://digital-strategy.ec.europa.eu/en/policies/cyber-resilience-act): Application in stages, guidance for manufacturers. (opened 2026-12-24)
+- [EUR-Lex: Directive (EU) 2019/882 (European Accessibility Act)](https://eur-lex.europa.eu/eli/dir/2019/882/oj/eng): Art. 2 scope, Art. 3 microenterprise definition, Art. 4(5) exemption, Art. 14, Art. 32 transition. (opened 2026-12-28)
+- [Commission Recommendation 2003/361/EC, size of companies](https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX:32003H0361): Annex, Art. 2, 3 and 6: limits, linked and partner companies. (opened 2026-12-28)
+- [European Commission: NIS2 transposition by country](https://digital-strategy.ec.europa.eu/en/policies/nis-transposition): National acts and authorities. (opened 2026-12-28)
+- [European Commission: AI Act authorities](https://digital-strategy.ec.europa.eu/en/policies/market-surveillance-authorities-under-ai-act): List of national authorities. (opened 2026-12-28)
 
 ## From the Startup Cookbook
 

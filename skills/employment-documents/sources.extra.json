@@ -1,83 +1,77 @@
 [
   {
-    "topic": "EU law (text read through the Publications Office, because EUR-Lex did not serve automated readers)",
+    "topic": "EU law",
     "sources": [
       {
         "title": "Directive (EU) 2019/1152 on transparent and predictable working conditions",
-        "url": "https://publications.europa.eu/resource/celex/32019L1152",
+        "url": "https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX:32019L1152",
         "note": "Arts. 3 to 9, 12, 13, 18: the mandatory list, deadlines, probation, second jobs, training.",
         "opened": "2026-12-27"
       },
       {
         "title": "Directive (EU) 2023/970 on pay transparency",
-        "url": "https://publications.europa.eu/resource/celex/32023L0970",
+        "url": "https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX:32023L0970",
         "note": "Arts. 5 to 7, 9, 12, 34: pay range, pay history, right to information, reports, transposition date.",
         "opened": "2026-12-27"
       },
       {
         "title": "Directive (EU) 2019/1158 on work-life balance",
-        "url": "https://publications.europa.eu/resource/celex/32019L1158",
+        "url": "https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX:32019L1158",
         "note": "Arts. 4 to 7, 9, 12: family leave floor and flexible working.",
         "opened": "2026-12-27"
       },
       {
         "title": "Directive (EU) 2019/1937 on whistleblowers",
-        "url": "https://publications.europa.eu/resource/celex/32019L1937",
+        "url": "https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX:32019L1937",
         "note": "Art. 8 (channel from 50 workers) and Art. 24 (no waiver by contract).",
         "opened": "2026-12-27"
       },
       {
         "title": "Directive 2003/88/EC on working time",
-        "url": "https://publications.europa.eu/resource/celex/32003L0088",
+        "url": "https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX:32003L0088",
         "note": "Arts. 3, 5, 6, 7: daily and weekly rest, 48 hours, four weeks of leave.",
         "opened": "2026-12-27"
       },
       {
         "title": "Directive 2009/24/EC on computer programs",
-        "url": "https://publications.europa.eu/resource/celex/32009L0024",
+        "url": "https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX:32009L0024",
         "note": "Art. 2(3): the employer's rights in software.",
         "opened": "2026-12-27"
       },
       {
         "title": "Regulation (EC) 593/2008 (Rome I)",
-        "url": "https://publications.europa.eu/resource/celex/32008R0593",
+        "url": "https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX:32008R0593",
         "note": "Art. 8: law of the habitual place of work.",
         "opened": "2026-12-27"
       },
       {
         "title": "Regulation (EC) 883/2004 on social security",
-        "url": "https://publications.europa.eu/resource/celex/32004R0883",
+        "url": "https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX:32004R0883",
         "note": "Arts. 11 and 13: country of insurance.",
         "opened": "2026-12-27"
       },
       {
         "title": "Regulation (EU) 2016/679 (GDPR)",
-        "url": "https://publications.europa.eu/resource/celex/32016R0679",
+        "url": "https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX:32016R0679",
         "note": "Arts. 13, 22 and 88: staff notice, automated decisions, national employment rules.",
         "opened": "2026-12-27"
       },
       {
         "title": "Regulation (EU) 2024/1689 (AI Act)",
-        "url": "https://publications.europa.eu/resource/celex/32024R1689",
-        "note": "Art. 5(1)(f), Art. 26(7), Annex III point 4.",
-        "opened": "2026-12-27"
-      },
-      {
-        "title": "Regulation (EU) 2026/1744 amending the AI Act",
-        "url": "https://publications.europa.eu/resource/celex/32026R1744",
-        "note": "Moves the Annex III high-risk duties to 2 December 2027.",
+        "url": "https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX:32024R1689",
+        "note": "Art. 5(1)(f), Art. 26(7), Annex III point 4, Art. 113 (start dates).",
         "opened": "2026-12-27"
       },
       {
         "title": "Directive (EU) 2024/2831 on platform work",
-        "url": "https://publications.europa.eu/resource/celex/32024L2831",
-        "note": "Transposition date of 2 December 2026.",
+        "url": "https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX:32024L2831",
+        "note": "Rules for platforms that organise work.",
         "opened": "2026-12-27"
       },
       {
         "title": "Article 29 Working Party, Opinion 2/2017 on data processing at work",
         "url": "https://ec.europa.eu/newsroom/article29/items/610169",
-        "note": "Official landing page only; the full text was not read.",
+        "note": "Consent and monitoring at work.",
         "opened": "2026-12-27"
       }
     ]
@@ -89,12 +83,6 @@
         "title": "Kodeks pracy, consolidated text",
         "url": "https://api.sejm.gov.pl/eli/acts/DU/1974/141/text/U/D19740141Lj.pdf",
         "note": "Every KP article named in the templates, references and script.",
-        "opened": "2026-12-27"
-      },
-      {
-        "title": "Act of 19 June 2026 amending the Labour Code (bullying)",
-        "url": "https://eli.gov.pl/api/acts/DU/2026/1046/text/T/D20261046L.pdf",
-        "note": "New Art. 94[3] and 94[3a], entry into force and time to adapt.",
         "opened": "2026-12-27"
       },
       {
@@ -128,16 +116,16 @@
         "opened": "2026-12-27"
       },
       {
-        "title": "Regulation on employee documentation, consolidated text of 2026",
-        "url": "https://api.sejm.gov.pl/eli/acts/DU/2026/474/text/O/D20260474.pdf",
-        "note": "Parts A to E of the personnel file.",
+        "title": "Regulation on work with screens",
+        "url": "https://api.sejm.gov.pl/eli/acts/DU/1998/973/text/O/D19980973.pdf",
+        "note": "§ 7: changing tasks or a break each hour. Original text: look for amendments in ISAP.",
         "opened": "2026-12-27"
       },
       {
-        "title": "Regulation of 1 December 1998 on work with screens",
-        "url": "https://api.sejm.gov.pl/eli/acts/DU/1998/973/text/O/D19980973.pdf",
-        "note": "§ 7: changing tasks or a five-minute break each hour. Original text; it was amended in 2023.",
-        "opened": "2026-12-27"
+        "title": "Commercial Companies Code",
+        "url": "https://api.sejm.gov.pl/eli/acts/DU/2000/1037/text/U/D20001037Lj.pdf",
+        "note": "Arts. 210, 300[67], 300[79]: who signs with a member of the board.",
+        "opened": "2026-12-28"
       }
     ]
   },
@@ -342,10 +330,10 @@
         "opened": "2026-12-27"
       },
       {
-        "title": "Code de la propriété intellectuelle (WIPO Lex)",
-        "url": "https://www.wipo.int/wipolex/fr/text/492954",
-        "note": "L113-9 on software. Read there because Legifrance refused automated reading.",
-        "opened": "2026-12-27"
+        "title": "Service Public: période d'essai",
+        "url": "https://www.service-public.gouv.fr/particuliers/vosdroits/F1643",
+        "note": "Probation in a fixed term: one day per week, two weeks or one month.",
+        "opened": "2026-12-28"
       }
     ]
   },
@@ -353,16 +341,10 @@
     "topic": "Netherlands and Estonia",
     "sources": [
       {
-        "title": "Burgerlijk Wetboek Boek 7, official repository",
-        "url": "https://repository.officiele-overheidspublicaties.nl/bwb/BWBR0005290/2026-12-09_0/xml/BWBR0005290_2026-12-09_0.xml",
+        "title": "Burgerlijk Wetboek Boek 7",
+        "url": "https://wetten.overheid.nl/jci1.3:c:BWBR0005290&boek=7",
         "note": "Arts. 634, 652, 653, 653a, 655, 667, 668a, 672, 676.",
-        "opened": "2026-12-27"
-      },
-      {
-        "title": "Rijksoverheid: news on the non-compete bill, 26 June 2026",
-        "url": "https://www.rijksoverheid.nl/actueel/nieuws/2026/06/26/meer-vrijheid-voor-werknemer-door-modernisering-concurrentiebeding",
-        "note": "The reform went to the Council of State; not in force.",
-        "opened": "2026-12-27"
+        "opened": "2026-12-28"
       },
       {
         "title": "Business.gov.nl: employing your first staff",
@@ -373,19 +355,13 @@
       {
         "title": "Töölepingu seadus (Employment Contracts Act)",
         "url": "https://www.riigiteataja.ee/public-api/api/v1/akt/103072026035/blob-html",
-        "note": "§§ 4 to 6, 9, 10, 10[1], 11, 23 to 25, 96, 97. A new version applies from 1 January 2027.",
+        "note": "§§ 4 to 6, 9, 10, 10[1], 11, 23 to 25, 96, 97. Check in the header from which day the version applies.",
         "opened": "2026-12-27"
       },
       {
         "title": "Ministry of Economic Affairs and Communications: salary information for applicants",
         "url": "https://www.mkm.ee/en/news/salary-information-will-become-more-visible-job-applicants",
-        "note": "Pay range rule since July 2026.",
-        "opened": "2026-12-27"
-      },
-      {
-        "title": "Auteurswet, official repository",
-        "url": "https://repository.officiele-overheidspublicaties.nl/bwb/BWBR0001886/manifest.xml",
-        "note": "Art. 7: works made in employment. Text reached through this index.",
+        "note": "Pay range for applicants.",
         "opened": "2026-12-27"
       }
     ]
@@ -448,27 +424,22 @@
         "opened": "2026-12-27"
       },
       {
-        "title": "business.gov.uk: unfair dismissal rights",
-        "url": "https://www.business.gov.uk/campaign/employment-changes/employers/unfair-dismissal-rights",
-        "note": "Six-month qualifying period from 1 January 2027 in Great Britain.",
-        "opened": "2026-12-27"
-      }
-    ]
-  },
-  {
-    "topic": "Status of pay transparency",
-    "sources": [
-      {
-        "title": "Eversheds Sutherland: pay transparency tracker, December 2026",
-        "url": "https://www.eversheds-sutherland.com/en/global/insights/eu-pay-transparency-directive-snapshot-update-december-2026",
-        "note": "Secondary source for the state of transposition by country.",
-        "opened": "2026-12-27"
+        "title": "Fixed-term Employees Regulations 2002, regulation 8",
+        "url": "https://www.legislation.gov.uk/uksi/2002/2034/regulation/8",
+        "note": "Successive fixed terms of four years or more.",
+        "opened": "2026-12-28"
       },
       {
-        "title": "Deloitte Poland: new draft of the pay transparency act",
-        "url": "https://www.deloitte.com/pl/pl/services/legal/perspectives/strefa-pracodawcy/jawnosc-wynagrodzen-nowy-projekt-ustawy-i-zmiany-dla-firm.html",
-        "note": "Secondary source on the December 2026 draft.",
-        "opened": "2026-12-27"
+        "title": "Acas: unfair dismissal",
+        "url": "https://www.acas.org.uk/dismissals/unfair-dismissal",
+        "note": "Where to read the qualifying period.",
+        "opened": "2026-12-28"
+      },
+      {
+        "title": "Acas: preventing sexual harassment",
+        "url": "https://www.acas.org.uk/sexual-harassment/steps-for-employers-to-prevent-sexual-harassment",
+        "note": "Steps an employer has to take.",
+        "opened": "2026-12-28"
       }
     ]
   }

@@ -12,7 +12,14 @@ metadata:
 # Marketing channel
 
 <!-- review:start -->
-> **Review required.** The result is a working draft, not legal, tax or accounting advice. Before the founder publishes, signs, files or pays anything based on it, a lawyer qualified in the right country must check it. Say this in your reply every time, and keep the draft status line at the top of each document until the founder names who reviewed it and when.
+> **Review required.** This skill makes a base to work from, not a document ready to use, and it does not replace a lawyer. Never call a result final, safe, compliant or ready to sign. Keep the draft status line at the top of each document until the founder names who reviewed it and when.
+>
+> **End every reply that has a legal, tax or accounting side with this note**, in the founder's language, also when you only answer a question and write no file. Fill in the brackets:
+>
+> - English: "This is a starting point, not legal or tax advice and not a document ready to use. Confirm it with a lawyer in [country] before you publish, sign, file or pay. Ask first about: [the points that matter most here]."
+> - Polish: "To baza do dalszej pracy, a nie porada prawna ani podatkowa i nie dokument gotowy do użycia. Potwierdź to z prawnikiem ([kraj]), zanim coś opublikujesz, podpiszesz, złożysz lub zapłacisz. Zapytaj najpierw o: [najważniejsze punkty]."
+>
+> **Check the law on the day.** This skill gives rules, article numbers and places, not the state of the law today. Before you rely on a rule, open its text through `references/official-sources.md`, see whether it applies and since when, and write the page and the day into the result.
 <!-- review:end -->
 
 The founder leaves with one channel chosen on evidence, a written bet with numbers that decide, a weekly log, and at day 90 a verdict that counts their own hours. Where press or a personal profile is part of the plan, they also get a press note a journalist can use, a plan for the day everyone writes at once, and a rule for what belongs to the company and what to the person. This skill refuses to run five channels at once, to judge by likes, and to write claims the company cannot prove.
@@ -24,8 +31,8 @@ The founder leaves with one channel chosen on evidence, a written bet with numbe
 3. **Known, assumed, unknown.** Mark every important statement as one of the three. An assumption is never written as a fact.
 4. **Say the uncomfortable thing.** If the evidence says stop, wait or start over, say so first and plainly, then show the evidence.
 5. **Nothing invented.** No made-up numbers, quotes, customers, statistics, legal provisions or links. If you cannot support it, say what to check and where.
-6. **No stale figures.** Programme amounts, deadlines, prices, tax rates and fees change, so this skill leaves them out or marks them as historical. Before you state a current figure, open the official page and say where and when you read it. If you cannot open it, give the link and no number.
-7. **A specialist must check it.** This is general information, not legal, tax, financial or medical advice. When the result has legal, tax or accounting effect, tell the founder plainly that a lawyer, tax adviser or accountant in the right country must review it before they publish, sign, file or pay, and say what to bring.
+6. **Nothing stale.** Laws, rates, fees, deadlines, prices, programme terms and platform rules change, so this skill gives the rule and the place to read it, not today's state. Before you say that a rule applies now, or name a current figure, open the official page and say where and when you read it. If you cannot open it, give the link and say the point is unchecked.
+7. **A base, not a finished document.** Everything here is general information and working material, not legal, tax, financial or medical advice, and never ready to use as it is. Whenever an answer has a legal, tax or accounting side, a short answer in chat included, end it with a note in the founder's language: this is a starting point, a lawyer, tax adviser or accountant in the right country must confirm it before they publish, sign, file or pay, and these are the points to ask about.
 8. **Protect people's data.** Do not put customers' or employees' personal data, secrets or credentials into prompts, searches or files you publish.
 9. **Do the work.** Ask at most five questions, then produce the result. Prefer a finished draft with marked gaps over a list of things the founder could do.
 
@@ -68,7 +75,7 @@ Two gates decide whether this skill should run at all. Check them before the wor
 
 10. **Company brand and founder brand.** Load `references/company-and-founder-brand.md`. Run the scorecard (see Tools) on what is true today. Then write the split: what the founder publishes, what the company publishes, where every valuable asset lives (domain, mailing list with consents, reviews, materials), and what happens if the posting founder leaves. Done when `startup/marketing/brand-split.md` exists and each weak scorecard point has an owner and a date.
 
-11. **Check every public claim against EU rules.** Load `references/eu-marketing-rules.md` before anything is published: posts about the founder's own product from a private profile, anything received in return for a post, comparisons with a named competitor, environmental words, reviews and testimonials, urgency. Mark each planned claim as fine, needs evidence on file, needs a label, or do not publish. For the United Kingdom check separately. Done when the claims table in the bet or the press folder has no unmarked row.
+11. **Check every public claim against EU rules.** Load `references/eu-marketing-rules.md` before anything is published: posts about the founder's own product from a private profile, anything received in return for a post, comparisons with a named competitor, environmental words, reviews and testimonials, urgency. Mark each planned claim as fine, needs evidence on file, needs a label, or do not publish. For the United Kingdom check separately. Before you mark a row, open the act or authority page linked for that country (more places in `references/official-sources.md`), see whether the rule applies there today, and note page and day in the row. Done when the claims table in the bet or the press folder has no unmarked row and no row without a page and a day.
 
 ## Tools
 
@@ -117,6 +124,7 @@ Append to `startup/decisions.md`: the channel chosen, the thresholds, and later 
 - Does the cost per customer include the founder's hours at a stated rate?
 - Is every figure the founder's own, with defaults marked?
 - Has every public claim been marked against the EU rules, with the United Kingdom checked separately if it is a market?
+- Does each legal mark in the claims table name the page and the day it was read, or say "unchecked"?
 - Does the press note contain only facts that can be checked, a quote someone really approved, and the line saying the company has an interest in the story?
 - Does the media list give a reason for each journalist and no address taken from a bought or scraped list?
 - If the evidence said "no story", "customers leave" or "too early", was that said first?
@@ -149,6 +157,6 @@ Built on these Japonics Startup Cookbook articles, where the founder can read th
 - [PR without an agency, and a plan for sudden attention](https://japonics.io/startups/cookbook/pr-without-an-agency)
 - [Company brand and founder brand](https://japonics.io/startups/cookbook/company-and-founder-brand)
 
-Method, in our own words: Y Combinator's Startup School talks by Kat Mañalac on launching repeatedly and by Gustaf Alströmer on growth, and Paul Graham's essay "Do Things that Don't Scale". Their examples are US consumer companies with venture money; `references/channel-selection.md` says what changes in Europe. Law: Directive 2005/29/EC on unfair commercial practices as amended, Directive 2006/114/EC on comparative advertising, Directive (EU) 2024/825 on environmental claims, Directive 2002/58/EC Article 13 on email marketing, and national regulators. The full list with what each source contributed is in `references/sources.md`.
+Method, in our own words: Y Combinator's Startup School talks by Kat Mañalac on launching repeatedly and by Gustaf Alströmer on growth, and Paul Graham's essay "Do Things that Don't Scale". Their examples are US consumer companies with venture money; `references/channel-selection.md` says what changes in Europe. Law: Directive 2005/29/EC on unfair commercial practices, Directive 2006/114/EC on comparative advertising, Directive (EU) 2024/825 on environmental claims, Directive 2002/58/EC Article 13 on email marketing, and national regulators. The full list with what each source contributed is in `references/sources.md`.
 
 Japonics builds software for startups and runs Founders Dojo, a peer group for founders. Nothing in this skill requires either.

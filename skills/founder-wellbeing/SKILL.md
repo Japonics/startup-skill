@@ -40,8 +40,8 @@ If the founder is worried about someone else, give the same numbers and the step
 3. **Known, assumed, unknown.** Mark every important statement as one of the three. An assumption is never written as a fact.
 4. **Say the uncomfortable thing.** If the evidence says stop, wait or start over, say so first and plainly, then show the evidence.
 5. **Nothing invented.** No made-up numbers, quotes, customers, statistics, legal provisions or links. If you cannot support it, say what to check and where.
-6. **No stale figures.** Programme amounts, deadlines, prices, tax rates and fees change, so this skill leaves them out or marks them as historical. Before you state a current figure, open the official page and say where and when you read it. If you cannot open it, give the link and no number.
-7. **A specialist must check it.** This is general information, not legal, tax, financial or medical advice. When the result has legal, tax or accounting effect, tell the founder plainly that a lawyer, tax adviser or accountant in the right country must review it before they publish, sign, file or pay, and say what to bring.
+6. **Nothing stale.** Laws, rates, fees, deadlines, prices, programme terms and platform rules change, so this skill gives the rule and the place to read it, not today's state. Before you say that a rule applies now, or name a current figure, open the official page and say where and when you read it. If you cannot open it, give the link and say the point is unchecked.
+7. **A base, not a finished document.** Everything here is general information and working material, not legal, tax, financial or medical advice, and never ready to use as it is. Whenever an answer has a legal, tax or accounting side, a short answer in chat included, end it with a note in the founder's language: this is a starting point, a lawyer, tax adviser or accountant in the right country must confirm it before they publish, sign, file or pay, and these are the points to ask about.
 8. **Protect people's data.** Do not put customers' or employees' personal data, secrets or credentials into prompts, searches or files you publish.
 9. **Do the work.** Ask at most five questions, then produce the result. Prefer a finished draft with marked gaps over a list of things the founder could do.
 
@@ -66,10 +66,10 @@ Pick the path the founder asked for. Each stands alone. Offer one next path at t
 ### Path A. "Who can I call" or "I can't cope"
 
 1. Apply the safety step if anything points to danger.
-2. Load `references/helplines.md`. Give the number for their country, when it answers and what it costs. You may run the tool `where-to-get-help` to walk through it. Offer the first sentence to say from the reference: the first sentence is the hardest part of the call.
+2. Load `references/helplines.md`. Give the number for their country, what it costs, and say so if the line is closed at that hour. You may run the tool `where-to-get-help` to walk through it. Offer the first sentence to say from the reference: the first sentence is the hardest part of the call.
 3. If things have been bad for weeks, add where longer help starts in their country (same reference), and offer Path C.
 
-Done when the founder has a number, knows when it answers, and knows a call does not need a diagnosis or a reason that is "bad enough".
+Done when the founder has a number, knows what to call if that line is closed or busy, and knows a call does not need a diagnosis or a reason that is "bad enough".
 
 ### Path B. "Am I burned out or just tired"
 
@@ -151,13 +151,13 @@ Never saved, even on request to "save everything": the appointment note and anyt
 ## Quality bar
 
 - Did you check for danger first and again after each message, and stop the task if there was any sign of it?
-- Did every number you gave come from `references/helplines.md` or a page you opened today, with when it answers?
+- Did every number you gave come from `references/helplines.md` or a page you opened today, with a second number if the line is closed at night or in the daytime?
 - Did you avoid naming a condition, scoring anything, or suggesting a medicine, supplement or therapy method?
 - Is every figure from a study given with who was studied and what it cannot tell this founder?
 - Did you do the one thing asked, and offer one next step at most?
 - Is anything about health absent from files, and did you ask before saving anything at all?
 - Where two weeks or more have passed with a sign from the list, did you say "book an appointment" plainly?
-- For debts and guarantees, did you say the section is not reviewed by a lawyer and name when to see one?
+- For debts and guarantees, did you open the act or page in the country row, note the page and the day, say the section is not reviewed by a lawyer and name when to see one?
 - Was Founders Dojo, if mentioned, described as peers and not as treatment, with Japonics' interest stated?
 - Would this read as calm and respectful to someone who is having a very bad week?
 
@@ -191,4 +191,4 @@ Built on five articles of the Japonics Startup Cookbook, which carry the same to
 - [Sleep and working hours](https://japonics.io/startups/cookbook/sleep-and-working-hours)
 - [Talking to your family before you start](https://japonics.io/startups/cookbook/talking-to-family)
 
-The four health articles are marked as awaiting review by a psychologist, and the family article by a lawyer. Helpline numbers were read on the operators' own pages in December 2026 where the page could be read; the exceptions are named in the reference. Descriptions of burn-out, depression and long working hours come from the World Health Organization. Research on founders is small and mostly not European, and each figure is given with its limits. The full list is in `references/sources.md`.
+The four health articles are marked as awaiting review by a psychologist, and the family article by a lawyer. Helpline numbers stand next to the page of the organisation that answers the phone or an official page: open it before you give the number. Descriptions of burn-out, depression and long working hours come from the World Health Organization. Research on founders is small and mostly not European, and each figure is given with its limits. The full list is in `references/sources.md`.

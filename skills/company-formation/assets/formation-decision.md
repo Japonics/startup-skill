@@ -56,7 +56,7 @@ Online template or individual articles: <choice and reason>
 Did it come up: yes / no.
 Named customer, employee or investor who requires it: <who, in which document, or "none">
 Where decisions are made and contracts signed: <...>
-Result of the comparison (inputs given / defaults used; tax rates in the tool are historical): <...>
+Result of the comparison (inputs given / defaults used; the three tax rates with page and day): <...>
 Which of the four rules applies (management, establishment, residence, CFC): <...>
 Answer: <...>
 

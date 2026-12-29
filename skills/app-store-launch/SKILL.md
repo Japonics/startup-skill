@@ -12,7 +12,14 @@ metadata:
 # App store launch
 
 <!-- review:start -->
-> **Review required.** The result is a working draft, not legal, tax or accounting advice. Before the founder publishes, signs, files or pays anything based on it, a lawyer qualified in the right country must check it. Say this in your reply every time, and keep the draft status line at the top of each document until the founder names who reviewed it and when.
+> **Review required.** This skill makes a base to work from, not a document ready to use, and it does not replace a lawyer and an accountant or tax adviser. Never call a result final, safe, compliant or ready to sign. Keep the draft status line at the top of each document until the founder names who reviewed it and when.
+>
+> **End every reply that has a legal, tax or accounting side with this note**, in the founder's language, also when you only answer a question and write no file. Fill in the brackets:
+>
+> - English: "This is a starting point, not legal or tax advice and not a document ready to use. Confirm it with a lawyer and an accountant or tax adviser in [country] before you publish, sign, file or pay. Ask first about: [the points that matter most here]."
+> - Polish: "To baza do dalszej pracy, a nie porada prawna ani podatkowa i nie dokument gotowy do użycia. Potwierdź to z prawnikiem oraz księgowością lub doradcą podatkowym ([kraj]), zanim coś opublikujesz, podpiszesz, złożysz lub zapłacisz. Zapytaj najpierw o: [najważniejsze punkty]."
+>
+> **Check the law on the day.** This skill gives rules, article numbers and places, not the state of the law today. Before you rely on a rule, open its text through `references/official-sources.md`, see whether it applies and since when, and write the page and the day into the result.
 <!-- review:end -->
 
 The founder leaves with a report that says "submit", "submit after these fixes" or "stay on the web", and with everything the two consoles ask for, filled in. After a refusal: with the right answer to it.
@@ -26,8 +33,8 @@ This skill does not promise approval or a date. It does not hide a feature from 
 3. **Known, assumed, unknown.** Mark every important statement as one of the three. An assumption is never written as a fact.
 4. **Say the uncomfortable thing.** If the evidence says stop, wait or start over, say so first and plainly, then show the evidence.
 5. **Nothing invented.** No made-up numbers, quotes, customers, statistics, legal provisions or links. If you cannot support it, say what to check and where.
-6. **No stale figures.** Programme amounts, deadlines, prices, tax rates and fees change, so this skill leaves them out or marks them as historical. Before you state a current figure, open the official page and say where and when you read it. If you cannot open it, give the link and no number.
-7. **A specialist must check it.** This is general information, not legal, tax, financial or medical advice. When the result has legal, tax or accounting effect, tell the founder plainly that a lawyer, tax adviser or accountant in the right country must review it before they publish, sign, file or pay, and say what to bring.
+6. **Nothing stale.** Laws, rates, fees, deadlines, prices, programme terms and platform rules change, so this skill gives the rule and the place to read it, not today's state. Before you say that a rule applies now, or name a current figure, open the official page and say where and when you read it. If you cannot open it, give the link and say the point is unchecked.
+7. **A base, not a finished document.** Everything here is general information and working material, not legal, tax, financial or medical advice, and never ready to use as it is. Whenever an answer has a legal, tax or accounting side, a short answer in chat included, end it with a note in the founder's language: this is a starting point, a lawyer, tax adviser or accountant in the right country must confirm it before they publish, sign, file or pay, and these are the points to ask about.
 8. **Protect people's data.** Do not put customers' or employees' personal data, secrets or credentials into prompts, searches or files you publish.
 9. **Do the work.** Ask at most five questions, then produce the result. Prefer a finished draft with marked gaps over a list of things the founder could do.
 
@@ -62,7 +69,7 @@ An installed version cannot be called back. So a release plan with a stop rule b
 
 6. **Settle the money.** Only if something costs money or an account is paid elsewhere: load `references/payments-and-subscriptions.md`. For each thing sold: used in the app or outside, way to pay, seller, refunds, VAT, for each region. Recommend one way. Done when each has a line and the questions for the accountant are written.
 
-7. **Age, trader, access, country.** Load `references/law-and-countries.md` for the company's country and the launch countries. Prepare the answers to the age questionnaire, the trader declaration with the address, the accessibility labels that were tested. Done when each answer has a proof.
+7. **Age, trader, access, country.** Load `references/law-and-countries.md` for the company's country and the launch countries. Open the act or store page linked there (more in `references/official-sources.md`), read it as it applies today, and note page and day in the report. Prepare the answers to the age questionnaire, the trader declaration with the address, the accessibility labels that were tested. Done when each answer has a proof.
 
 8. **Write the store page.** Load `references/listing-and-ratings.md`. Fill `assets/listing-texts.md` and the JSON file for each language, natively. Run `listing_check.py`. Done when there are no errors, each claim has a proof, and the pictures show this version.
 
@@ -130,7 +137,7 @@ Under `startup/launch/app-store/`:
 
 - Does the report start with a verdict, and are blockers separate from wishes?
 - Was "stay on the web" really considered, with a reason written down?
-- Does every rule have its number or link and the date it was read?
+- Does every store rule and legal duty have its number or article, the page and the day it was read, or the word "unchecked"?
 - Was every "likely" finding confirmed in the code or on a phone?
 - Do both privacy forms, the manifest, the policy and the data map say the same, and are Apple's and Google's answers filled separately?
 - Was the traffic recorded, or does the report say that it was not?
@@ -181,4 +188,4 @@ Say this in the reply, with what to bring. Founders who have been through review
 
 Built on the Startup Cookbook articles [An app from an AI builder](https://japonics.io/startups/cookbook/app-from-an-ai-builder) and [Platform dependency](https://japonics.io/startups/cookbook/platform-dependency).
 
-Store rules were read on the official pages of Apple and Google on 2026-12-25, law in the EU's Official Journal texts and on legislation.gov.uk. Every page with its day is in `references/sources.md`. Not opened, because the sites refused access: guidance of the ICO and Ofcom. Store rules change several times a year: open the page again before you rely on a point.
+Store rules come from the official pages of Apple and Google, law from EUR-Lex and legislation.gov.uk. Every page with its day is in `references/sources.md`. For the UK, read the guidance of the ICO and Ofcom yourself. Store rules change several times a year: open the page again before you rely on a point.

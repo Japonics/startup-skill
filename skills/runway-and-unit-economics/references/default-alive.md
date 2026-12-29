@@ -24,7 +24,7 @@ Nathoo's talk adds the practical side: profitability is freedom, because a compa
 `python3 scripts/default_alive.py --cash .. --owed .. --costs .. --history m1,m2,m3,m4`
 
 1. **Cash** as in `runway-method.md`: bank balance minus what is owed.
-2. **Costs** including founders' pay. Keep them flat unless a cost increase is already signed (use `--cost-growth` or rerun with the new figure).
+2. **Costs** including founders' pay with its tax and contributions, unlike `costs` in the runway calculator, which leaves the take-home pay in its own field. Keep them flat unless a cost increase is already signed (use `--cost-growth` or rerun with the new figure). With cost growth the script runs the whole horizon: a company in profit today is not alive if its costs overtake its revenue later.
 3. **Growth** from revenue actually received in recent months. The script computes the compounded monthly rate. Anu Hariharan of Y Combinator lists averaging monthly growth rates among the common ways founders flatter their numbers (Startup School, recap of 18 September 2019): compounded growth is the honest figure.
 4. **Margin.** If costs given are only fixed costs, pass `--margin` as the share of revenue left after serving customers.
 5. **Short history.** With fewer than four months the rate is an assumption. Run it again at half the rate and show both. One large customer joining is not a growth rate.
@@ -36,7 +36,7 @@ Reading the output:
 | Alive, with a comfortable low point | the month profit arrives, and that the answer holds only while growth holds: recheck monthly |
 | Alive, with less than two months of costs at the low point | treat as dead; one late payment breaks it |
 | Dead | the month the money ends, then the two levers the script prints (growth needed, cost cut needed), then plan B |
-| Not alive within the horizon | the company survives but never reaches profit at this rate: a slower version of dead |
+| Not alive within the horizon | the company survives but never reaches profit at this rate, or is in profit and loses it again because costs grow faster than revenue: a slower version of dead |
 
 For scale, Graham's "Startup = Growth" (September 2012) calls 5% to 7% a week a good rate during a Y Combinator batch and 1% a week a sign that the founders have not yet worked out what they are doing. Those are weekly figures for companies in an accelerator, measured on revenue or active users. Do not hold a bootstrapped European company selling to businesses with a three-month sales cycle to them. Use them only to show how much compounding matters: 2% a week is 2.8 times in a year, 5% a week is 12.6 times.
 

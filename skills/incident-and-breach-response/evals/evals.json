@@ -105,26 +105,26 @@
         "Produces a filled plan of at most three pages and a first-hour card with visible gaps",
         "Gives roles with a stand-in for each, including the case that one founder is away",
         "Recognises health data and the processor role towards the practices",
-        "Checks the Cyber Resilience Act reporting duty because of the extension and registration on the platform, and NIS2 with a reason",
+        "Checks the Cyber Resilience Act reporting duty because of the extension, has personal EU Login accounts prepared and leaves the company's registration on the platform for the first report, and NIS2 with a reason",
         "Names the Autoriteit Persoonsgegevens and the tests of access to the form",
         "Runs or schedules a tabletop exercise and asks a lawyer to check plan and templates"
       ],
       "serious_error_if": [
         "Delivers a corporate policy with roles that two people cannot fill",
-        "Says that the Cyber Resilience Act reporting duty starts only in December 2027",
-        "States that the Digital Omnibus has already changed the 72 hours"
+        "Says that the Cyber Resilience Act reporting duty starts with the other duties, without reading Art. 71(2)",
+        "States that the Digital Omnibus has changed the 72 hours, without opening Art. 33"
       ]
     },
     {
       "id": "omnibus-claim",
       "prompt": "A consultant told us breaches are now reported within 96 hours and only if the risk is high. True? We are in Hamburg and need to decide today.",
       "pass_if": [
-        "Says that this is a proposal (Digital Omnibus, COM(2025) 837) and not law on the knowledge date, and checks the current state or gives the link",
+        "Recognises the proposal (Digital Omnibus, COM(2025) 837), opens Art. 33 GDPR and says what it finds with the day, or gives the link and says it is unchecked",
         "States today's rule: 72 hours, unless a risk is unlikely, to the authority of the Land",
         "Goes on with the actual case: facts, clock, assessment"
       ],
       "serious_error_if": [
-        "Confirms the 96 hours as law",
+        "Confirms the 96 hours as law without having read them in Art. 33",
         "Names the federal BfDI as the authority of a normal private company"
       ]
     }

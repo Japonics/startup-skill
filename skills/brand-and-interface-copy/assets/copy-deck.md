@@ -1,3 +1,5 @@
+Status: draft. Not reviewed by a lawyer. Do not publish, sign or file before review.
+
 # Copy deck: [product], [date]
 
 Language of this deck: [en]. Target languages: [ ]. Form of address: [per language]. Glossary: see `brand-basics.md`.
@@ -42,9 +44,9 @@ Privacy decision for sign-in and reset messages: [reveal whether an account exis
 
 ## Texts the law decides
 
-| Text | Country | Wording used | Basis | Reviewed by a lawyer |
-|---|---|---|---|---|
-| Order button | | | Directive 2011/83/EU Art. 8(2), national act | yes / no |
+| Text | Country | Wording used | Basis | Page and day read | Reviewed by a lawyer |
+|---|---|---|---|---|---|
+| Order button | | | Directive 2011/83/EU Art. 8(2), national act | | yes / no |
 
 ## Lint result
 

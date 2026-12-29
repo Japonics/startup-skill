@@ -4,49 +4,49 @@
     "sources": [
       {
         "title": "GDPR Art. 5: principles",
-        "url": "https://gdpr-info.eu/art-5-gdpr/",
+        "url": "https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX:32016R0679#art_5",
         "note": "Purpose limitation, minimisation, storage limitation, accountability.",
         "opened": "2026-12-25"
       },
       {
         "title": "GDPR Art. 8: children's consent",
-        "url": "https://gdpr-info.eu/art-8-gdpr/",
+        "url": "https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX:32016R0679#art_8",
         "note": "Consent from 16 for online services offered directly to a child; states may lower the age to no less than 13.",
         "opened": "2026-12-25"
       },
       {
         "title": "GDPR Art. 9: special categories",
-        "url": "https://gdpr-info.eu/art-9-gdpr/",
+        "url": "https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX:32016R0679#art_9",
         "note": "The list and the exceptions.",
         "opened": "2026-12-25"
       },
       {
         "title": "GDPR Art. 10: criminal convictions",
-        "url": "https://gdpr-info.eu/art-10-gdpr/",
+        "url": "https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX:32016R0679#art_10",
         "note": "Only under official control or where law allows it.",
         "opened": "2026-12-25"
       },
       {
         "title": "GDPR Art. 17: erasure",
-        "url": "https://gdpr-info.eu/art-17-gdpr/",
+        "url": "https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX:32016R0679#art_17",
         "note": "Grounds and exceptions used in the deletion paths.",
         "opened": "2026-12-25"
       },
       {
         "title": "GDPR Art. 19: telling recipients",
-        "url": "https://gdpr-info.eu/art-19-gdpr/",
+        "url": "https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX:32016R0679#art_19",
         "note": "Erasure is passed on to recipients unless impossible or disproportionate.",
         "opened": "2026-12-25"
       },
       {
         "title": "GDPR Art. 25: data protection by design and by default",
-        "url": "https://gdpr-info.eu/art-25-gdpr/",
+        "url": "https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX:32016R0679#art_25",
         "note": "Paragraph 2: amount, extent, period and accessibility by default.",
         "opened": "2026-12-25"
       },
       {
         "title": "GDPR Art. 35: impact assessment",
-        "url": "https://gdpr-info.eu/art-35-gdpr/",
+        "url": "https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX:32016R0679#art_35",
         "note": "When it is required.",
         "opened": "2026-12-25"
       },
@@ -69,43 +69,43 @@
     "sources": [
       {
         "title": "GDPR Art. 4: definitions",
-        "url": "https://gdpr-info.eu/art-4-gdpr/",
+        "url": "https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX:32016R0679#art_4",
         "note": "Personal data, pseudonymisation, controller, processor.",
         "opened": "2026-12-25"
       },
       {
         "title": "GDPR Art. 26: joint controllers",
-        "url": "https://gdpr-info.eu/art-26-gdpr/",
+        "url": "https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX:32016R0679#art_26",
         "note": "The arrangement and its publication.",
         "opened": "2026-12-25"
       },
       {
         "title": "GDPR Art. 28: processor",
-        "url": "https://gdpr-info.eu/art-28-gdpr/",
+        "url": "https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX:32016R0679#art_28",
         "note": "Content of the contract; deletion or return at the end.",
         "opened": "2026-12-25"
       },
       {
         "title": "GDPR Art. 30: records of processing",
-        "url": "https://gdpr-info.eu/art-30-gdpr/",
+        "url": "https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX:32016R0679#art_30",
         "note": "Content of the record and the narrow exemption for small companies.",
         "opened": "2026-12-25"
       },
       {
         "title": "GDPR Art. 44: general principle for transfers",
-        "url": "https://gdpr-info.eu/art-44-gdpr/",
+        "url": "https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX:32016R0679#art_44",
         "note": "Applies to onward transfers too.",
         "opened": "2026-12-25"
       },
       {
         "title": "GDPR Art. 45: adequacy",
-        "url": "https://gdpr-info.eu/art-45-gdpr/",
+        "url": "https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX:32016R0679#art_45",
         "note": "Transfers on the basis of a Commission decision.",
         "opened": "2026-12-25"
       },
       {
         "title": "GDPR Art. 46: appropriate safeguards",
-        "url": "https://gdpr-info.eu/art-46-gdpr/",
+        "url": "https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX:32016R0679#art_46",
         "note": "Standard clauses and binding corporate rules.",
         "opened": "2026-12-25"
       },
@@ -133,7 +133,7 @@
     "topic": "Embeds, plug-ins and apps",
     "sources": [
       {
-        "title": "Landgericht München I, 20 January 2022, 3 O 17493/20",
+        "title": "Landgericht München I, 3 O 17493/20",
         "url": "https://www.gesetze-bayern.de/Content/Document/Y-300-Z-GRURRS-B-2022-N-612",
         "note": "Fonts loaded from Google's servers passed on the visitor's IP address without consent; no legitimate interest, since they can be self-hosted.",
         "opened": "2026-12-25"
@@ -188,7 +188,7 @@
       {
         "title": "Google Cloud: reCAPTCHA FAQ",
         "url": "https://docs.cloud.google.com/recaptcha/docs/faq",
-        "note": "Google's role as processor and since when; the cookie.",
+        "note": "The role Google states for itself; the cookie.",
         "opened": "2026-12-25"
       },
       {

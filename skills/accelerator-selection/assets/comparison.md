@@ -1,3 +1,5 @@
+Status: draft. Not reviewed by a lawyer or tax adviser. Do not sign anything on the basis of it before review.
+
 # Programme comparison: [company]
 
 Date: [date]. Prepared by the founders with an AI agent. General information, not legal, tax or financial advice.

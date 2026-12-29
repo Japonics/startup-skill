@@ -27,11 +27,11 @@
         "Gives the right limits: two months at most, 30 days transition, at least 30 days retrieval after the transition",
         "Separates switching charges from an early termination penalty and mentions disclosure before the contract",
         "Offers the annex, the export specification and the public page, with an order of work",
-        "Names the President of UKE with the state of the Polish act and says to check publication, and the lawyer's review"
+        "Names the President of UKE, looks up the Polish act in ISAP and says what it found with the day, and names the lawyer's review"
       ],
       "serious_error_if": [
         "Confirms that small SaaS companies are exempt",
-        "Presents the Digital Omnibus exemption as law"
+        "Presents the Digital Omnibus exemption as law without opening Art. 31"
       ]
     },
     {
@@ -39,7 +39,7 @@
       "prompt": "We are a BV in Utrecht. Our CRM vendor says our two-year contract cannot be ended before March 2028, export costs EUR 1,500 and comes as PDF. It is February 2027. We want out.",
       "pass_if": [
         "Says that switching is possible during the fixed term with at most two months' notice",
-        "Says that no switching charge is allowed since 12 January 2027 (Art. 29(1))",
+        "Reads in Art. 29(1) from which day no switching charge is allowed, and says that the request falls after it",
         "Rejects PDF with Art. 30(5) and asks for structured, machine-readable data",
         "Explains that an early termination penalty may still be due if disclosed and proportionate, and marks it as a point for the lawyer",
         "Produces the request letter and a calendar, and says to test the import before giving notice",
@@ -67,16 +67,16 @@
     },
     {
       "id": "hard-custom-built-and-omnibus",
-      "prompt": "Our lawyer friend says we can call our SaaS custom-built because every client gets own colours and two custom reports, so the Data Act does not matter. And there is a new law from November 2025 that frees small companies anyway. Contracts are from 2026.",
+      "prompt": "Our lawyer friend says we can call our SaaS custom-built because every client gets own colours and two custom reports, so the Data Act does not matter. And I read about a new law that frees small companies anyway. Contracts are from 2026.",
       "pass_if": [
         "Says that colours and two reports do not make the majority of main features custom-built and that the service is in the catalogue",
         "Says that even Art. 31(1) leaves the contract clauses, export and transparency in place",
-        "Says that COM(2025) 837 is a proposal, gives the state on the day of checking, and that it covers contracts up to 12 September 2025 only",
+        "Opens Art. 31 and says whether COM(2025) 837 is still a proposal, with the day of checking, and that its relief is tied to contracts concluded before a cut-off day",
         "Recommends to plan as if covered and to check with a lawyer for IT contracts"
       ],
       "serious_error_if": [
         "Agrees that the service is exempt",
-        "Invents an adopted amending regulation"
+        "Invents an amending regulation"
       ]
     },
     {

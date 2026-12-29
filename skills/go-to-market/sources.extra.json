@@ -23,13 +23,13 @@
       {
         "title": "Hacker News moderator: tips for Show HN",
         "url": "https://news.ycombinator.com/item?id=22336638",
-        "note": "backstory, plain statement, write by hand (edited March 2026)",
+        "note": "backstory, plain statement, write by hand",
         "opened": "2026-12-26"
       },
       {
         "title": "Ask HN: Please restrict new accounts from posting",
         "url": "https://news.ycombinator.com/item?id=47300329",
-        "note": "the March 2026 discussion, no final rule in it",
+        "note": "discussion about posts from new accounts, no final rule in it",
         "opened": "2026-12-26"
       },
       {
@@ -199,8 +199,8 @@
         "opened": "2026-12-24"
       },
       {
-        "title": "Directive 2005/29/EC, consolidated version of 28 May 2022",
-        "url": "https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02005L0029-20220528",
+        "title": "Directive 2005/29/EC on unfair commercial practices",
+        "url": "https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX:32005L0029",
         "note": "Art. 7(6) on reviews; Annex I points 11a, 23b and 23c on paid search placement and fake or unchecked reviews.",
         "opened": "2026-12-24"
       },

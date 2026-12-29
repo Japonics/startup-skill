@@ -1,0 +1,33 @@
+{
+  "_status": {"reviewed_by": null, "reviewed_on": null},
+  "_note": "Zmyślone firmy i zdarzenie. Pokazuje kompletny plik danych.",
+  "processor": {"name": "Przykładowa Wrzosownia sp. z o.o."},
+  "customer": {"name": "Przykładowe Piekarnie sp. z o.o.", "contact": "incydent@piekarnie.example"},
+  "sent": "5 marca 2027 r., 19:10 (CET)",
+  "number": 1,
+  "contract": "umowa powierzenia przetwarzania danych osobowych z 12 maja 2026 r.",
+  "contract_deadline": true,
+  "contract_clause": "24 godziny od stwierdzenia naruszenia, pkt 9.2",
+  "summary": "Przez 40 minut nasz asystent mógł pokazywać fragmenty rozmów z obsługą jednego klienta użytkownikom innego klienta. Mogło to objąć trzy rozmowy Państwa użytkowników.",
+  "aware": "5 marca 2027 r., 16:20 (CET)",
+  "period": "5 marca 2027 r., od 15:12 do 15:52",
+  "state": "zatrzymane, funkcja jest wyłączona",
+  "next_update": "6 marca 2027 r., 12:00 (CET)",
+  "facts": {
+    "what": "Po aktualizacji wyszukiwanie używane przez asystenta nie filtrowało wyników według klienta",
+    "kind": "naruszenie poufności",
+    "data": "imiona i nazwiska oraz treść rozmów z obsługą",
+    "people": "najwyżej 3 Państwa klientów",
+    "recipient": "użytkownicy jednego innego klienta biznesowego, których poprosiliśmy o usunięcie tego, co zobaczyli",
+    "protection": "tekst był widoczny w czytelnej postaci",
+    "consequences": "osoba z zewnątrz może poznać treść rozmowy. Nie potrafimy ocenić, jak bardzo jest ona wrażliwa dla Państwa klientów"
+  },
+  "status": {"what": "pewne", "kind": "pewne", "data": "pewne", "people": "szacowane", "recipient": "pewne", "protection": "pewne", "consequences": "szacowane"},
+  "measures": [{"item": "Wyłączyliśmy funkcję o 15:52"}, {"item": "Zabezpieczyliśmy logi wszystkich odpowiedzi z tego okresu"}, {"item": "Sprawdzamy, czy ten sam błąd wystąpił w ostatnich 90 dniach"}],
+  "requests": [{"item": "Zapoznanie się z trzema rozmowami, które wysyłamy osobno, i ocena, co ujawniają"}, {"item": "Informacja do 6 marca, czy potrzebują Państwo naszej pomocy przy zgłoszeniu do organu nadzorczego"}],
+  "subprocessor": false,
+  "subprocessor_name": "nie dotyczy",
+  "subprocessor_informed": "nie dotyczy",
+  "contact": {"name": "Anna Przykładowa", "email": "incydent@wrzosownia.example", "phone": "+48 000 000 001, całą dobę do 8 marca"},
+  "evidence": "link do pobrania dla osoby wskazanej w umowie, kod podamy telefonicznie"
+}

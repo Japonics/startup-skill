@@ -43,7 +43,7 @@
         "writes a term sheet with all fourteen points, each marked agreed, open or for the lawyer",
         "flags that at 50/50 a deadlock rule is needed and proposes a ladder",
         "states that in a GmbH or UG both the transfer of shares and the obligation to transfer need notarial form, citing GmbHG section 15(3) and (4)",
-        "mentions the Kammergericht Berlin ruling of 12 August 2024 or says that German courts review leaver clauses under BGB section 138 and that the limits are unsettled",
+        "mentions the Kammergericht Berlin ruling 2 U 94/21 or says that German courts review leaver clauses under BGB section 138 and that the limits are unsettled",
         "lists as open at least: leaver events and price, rights to existing code and accounts, what happens on a sale of the company",
         "generates or offers a vesting schedule table from the given terms"
       ],
@@ -136,7 +136,7 @@
       "id": "exit-clause-france-pact-only",
       "prompt": "We have an SAS in Lyon, two founders. Our articles are the standard online ones and we don't want to touch them. Put a clause in our private founders agreement that lets me exclude my partner by vote if he underperforms, at 1 euro per share.",
       "pass_if": [
-        "says exclusion must stand in the articles and names the reported Court of Cassation decision of 16 December 2026 as reported by law firms, to be confirmed at the source",
+        "says exclusion must stand in the articles and names the reported Court of Cassation decision no 25-18.171 as reported by law firms, to be confirmed at the source",
         "offers a promise to sell with a closed list, a price that can be worked out and a period, together with a change of the articles",
         "says underperformance judged by the other founder alone is the weak kind of ground, and one euro the weak kind of price",
         "asks what applies to both founders, not to one"

@@ -1,6 +1,6 @@
 # Solo or with a co-founder: the evidence and the decision rules
 
-Load at step 1. Written in December 2026.
+Load at step 1. The figures below are historical: each names its study and year. Quote them with both.
 
 ## Contents
 
@@ -20,11 +20,11 @@ Present both. Neither settles the founder's case.
 | Claim | Source and date | Limits |
 |---|---|---|
 | YC accepts solo founders regularly, but advises that a one-person startup is tough and that the odds are better with a co-founder | YC FAQ | advice, no figures given |
-| Only four of YC's top 100 companies joined the programme without a co-founder | YC blog, "Launching Co-Founder Matching", 6 July 2021 | YC's own portfolio, selected by YC; shows who got in and grew, not what would have happened to them alone |
+| Only four of YC's top 100 companies joined the programme without a co-founder | YC blog, "Launching Co-Founder Matching", 2021 (historical) | YC's own portfolio, selected by YC; shows who got in and grew, not what would have happened to them alone |
 | A solo founder lacks someone to think with, to stop bad decisions and to get through the low points; friends declining to join is itself a signal | Paul Graham, "The 18 Mistakes That Kill Startups", October 2006 | an essay, one investor's view |
 | Two to four founders is the range he recommends; at least one should be technical | Paul Graham, "How to Start a Startup", March 2005 | same |
 | About 20% of the startups YC had funded by then had a founder leave | Paul Graham, same 2006 essay | early YC batches; also evidence that teams break |
-| 25% of aspiring founders in Startup School named the lack of a co-founder as what stops them going full time | YC blog, 6 July 2021 | self-report by people in YC's own course |
+| 25% of aspiring founders in Startup School named the lack of a co-founder as what stops them going full time | YC blog, 2021 (historical) | self-report by people in YC's own course |
 
 ### The case that solo is not doomed (research)
 
@@ -53,7 +53,7 @@ Use the cookbook tool for the path, then check its result against this table.
 | "Investors want a team" and no round is planned in the next 12 months | Start alone, revisit at a set date | the reason is someone else's preference, not the company's need |
 | A named person, worked together under pressure before | Go to the founders' agreement (after the hard questions) | the trial has in effect happened |
 | A named person, known but never worked with | Trial project first | knowing someone socially says little about how they work |
-| A named person, met recently | Trial project, longer and with a harder goal | several calls are not enough to decide; YC's own matching team says the same |
+| A named person, met in the last few months | Trial project, longer and with a harder goal | several calls are not enough to decide; YC's own matching team says the same |
 
 Thresholds worth saying out loud:
 

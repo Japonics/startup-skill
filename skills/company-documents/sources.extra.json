@@ -21,10 +21,10 @@
         "opened": "2026-12-27"
       },
       {
-        "title": "eIDAS Regulation Art. 25 (legislation.gov.uk copy)",
-        "url": "https://www.legislation.gov.uk/eur/2014/910/article/25",
+        "title": "eIDAS Regulation (EU) No 910/2014, Art. 25",
+        "url": "https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX:32014R0910#art_25",
         "note": "legal effect of electronic and qualified signatures",
-        "opened": "2026-12-27"
+        "opened": "2026-12-28"
       },
       {
         "title": "Copyright, Designs and Patents Act 1988 s. 90",
@@ -37,6 +37,30 @@
         "url": "https://www.legislation.gov.uk/ukpga/2006/46/section/44",
         "note": "how a company signs a document",
         "opened": "2026-12-27"
+      },
+      {
+        "title": "NachwG § 2",
+        "url": "https://www.gesetze-im-internet.de/nachwg/__2.html",
+        "note": "proof of working conditions: writing or text form, with exceptions",
+        "opened": "2026-12-28"
+      },
+      {
+        "title": "TzBfG § 14",
+        "url": "https://www.gesetze-im-internet.de/tzbfg/__14.html",
+        "note": "written form for a fixed term (subsection 4)",
+        "opened": "2026-12-28"
+      },
+      {
+        "title": "HGB § 74",
+        "url": "https://www.gesetze-im-internet.de/hgb/__74.html",
+        "note": "written form and handover for a non-compete",
+        "opened": "2026-12-28"
+      },
+      {
+        "title": "Kodeks pracy, consolidated text",
+        "url": "https://api.sejm.gov.pl/eli/acts/DU/1974/141/text/U/D19740141Lj.pdf",
+        "note": "Art. 29 § 2, 30 § 3 and 4, 101(3): form of contract, notice and non-compete",
+        "opened": "2026-12-28"
       }
     ]
   },

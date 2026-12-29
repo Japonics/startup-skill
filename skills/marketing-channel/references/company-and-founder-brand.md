@@ -1,6 +1,6 @@
 # Company brand and founder brand
 
-Knowledge checked on 2026-12-24. Load this in workflow step 10.
+Load this in workflow step 10.
 
 ## 1. Two brands, two jobs
 

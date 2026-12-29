@@ -1,0 +1,42 @@
+{
+  "_status": {"reviewed_by": null, "reviewed_on": null},
+  "_note": "Zmyślona firma i osoby. Pokazuje kompletny plik danych.",
+  "company": "Przykładowa Wrzosownia sp. z o.o.",
+  "version": "4 stycznia 2027 r.",
+  "next_check": "1 lipca 2027 r.",
+  "copies": "czerwona teczka w domu u każdego z założycieli, oba telefony, sejf haseł",
+  "triggers": "dane osobowe mogły zostać ujawnione, zmienione lub utracone; dostęp ma ktoś obcy; produkt nie działa dłużej niż dwie godziny; pieniądze poszły na złe konto",
+  "roles": [
+    {"role": "Decyduje, rozmawia z prawnikiem i ubezpieczycielem", "name": "Anna Przykładowa", "phone": "+48 000 000 001", "standin": "Bartosz Przykładowy"},
+    {"role": "Zatrzymuje incydent, zabezpiecza dowody", "name": "Bartosz Przykładowy", "phone": "+48 000 000 002", "standin": "Celina Przykładowa, współpracowniczka, +48 000 000 006"},
+    {"role": "Prowadzi dziennik i pisze wiadomości", "name": "Anna Przykładowa", "phone": "+48 000 000 001", "standin": "Dorota Przykładowa, +48 000 000 007"}
+  ],
+  "safe_channel": "grupa telefoniczna \"Wrzosownia czerwona\"",
+  "off_authority": "Anna lub Bartosz",
+  "off_switch": "panel hostingu, tryb konserwacji; asystent: flaga 'assistant_enabled'",
+  "log_sources": "hosting 90 dni, audyt bazy danych 90 dni, poczta 180 dni, repozytorium 180 dni",
+  "decides_notice": "Anna Przykładowa",
+  "backups": "drugie konto u innego dostawcy, Bartosz, test z 2 grudnia 2026 r., 3 godziny",
+  "contract_shortest": "24 godziny od stwierdzenia naruszenia, Przykładowy Szpital",
+  "contract_list": "czerwona teczka, strona 3",
+  "authority": {"name": "Prezes Urzędu Ochrony Danych Osobowych", "form": "formularz na uodo.gov.pl, logowanie sprawdzone 3 stycznia 2027 r."},
+  "people_channel": "e-mail z produktu; zapasowo: cotygodniowy eksport adresów w sejfie",
+  "others": [
+    {"who": "Ubezpieczyciel", "when": "tego samego dnia, przed zatrudnieniem specjalisty", "how": "+48 000 000 005, polisa EX-000"},
+    {"who": "CERT Polska", "when": "atak lub złośliwe oprogramowanie", "how": "incydent.cert.pl"},
+    {"who": "Policja", "when": "podejrzenie przestępstwa", "how": "najbliższa jednostka albo Centralne Biuro Zwalczania Cyberprzestępczości, cbzc.policja.gov.pl"}
+  ],
+  "regimes": [
+    {"rule": "NIS2 (ustawa o krajowym systemie cyberbezpieczeństwa)", "applies": "nie", "why": "4 osoby, oprogramowanie udostępniane online, żadna usługa z załączników. Założenie, pytanie do prawnika"},
+    {"rule": "Akt o cyberodporności", "applies": "do ustalenia", "why": "oferujemy rozszerzenie do przeglądarki. Pytanie do prawnika"},
+    {"rule": "UK GDPR", "applies": "tak", "why": "około 40 użytkowników w Wielkiej Brytanii"}
+  ],
+  "help": [
+    {"who": "Prawnik, ochrona danych", "contact": "Ewa Przykładowa, +48 000 000 003", "agreed": "odbiera także w weekendy"},
+    {"who": "Hosting", "contact": "security@host.example", "agreed": "plan wsparcia, odpowiedź w 4 godziny"}
+  ],
+  "budget": "20 000 zł",
+  "ransom_rule": "nie płacimy. Wyjątek tylko po rozmowie z prawnikiem, ubezpieczycielem i Policją",
+  "exercise": "marzec i wrzesień",
+  "exercise_result": "tylko Bartosz mógł wejść na konto DNS; naprawione"
+}

@@ -1,12 +1,12 @@
 # Making a test lawful in Europe
 
-Load this in step 4, before any test that shows a price, takes money or collects contact details. Law read on 24 and 25 December 2026. General information, not reviewed by a lawyer, and not advice for the founder's case. EU directives are applied through national laws that add detail: the directive tells you what to expect, the national law decides.
+Load this in step 4, before any test that shows a price, takes money or collects contact details. General information, not reviewed by a lawyer, and not advice for the founder's case. EU directives are applied through national laws that add detail: the directive tells you what to expect, the national law decides. Before you hand over a page that takes money or shows consumers a price, open the articles you rely on in the version in force (`official-sources.md` says how) and note the page and the day.
 
 ## Who the rules protect
 
 | The person on the other side | What applies |
 |---|---|
-| A private person (consumer) | the Unfair Commercial Practices Directive 2005/29/EC (Art. 3(1): business-to-consumer practices) and, once they pay or agree to pay, the Consumer Rights Directive 2011/83/EU (Art. 3(1)) |
+| A private person (consumer) | the [Unfair Commercial Practices Directive 2005/29/EC](https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX:32005L0029) (Art. 3(1): business-to-consumer practices) and, once they pay or agree to pay, the [Consumer Rights Directive 2011/83/EU](https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX:32011L0083) (Art. 3(1)) |
 | A company | neither directive. National contract law and unfair-competition law still require honesty. Simpler, not lawless |
 | A sole trader | depends on the country and the purchase. Some states extend parts of consumer protection to one-person businesses. Ask before assuming they are "a company" |
 | Anyone whose email address or name is collected | the GDPR and the national e-privacy rules, consumer or not |
@@ -41,7 +41,7 @@ Say this plainly before the founder chooses. The Unfair Commercial Practices Dir
 - Annex I lists practices that are always unfair. No. 5 covers offering a product at a stated price without disclosing reasonable grounds for believing that it cannot be supplied. No. 6 covers refusing to take orders for the advertised item with the intention of promoting a different one: do not use the reveal screen to push another product. No. 7 covers false time limits.
 - A practice that fits none of these can still be unfair if it is contrary to professional diligence and likely to distort what consumers do (Art. 5(2)).
 
-An immediate, clear reveal, no data and no money lower the risk. They do not remove it, and we found no authority that has approved the pattern. How a given page is judged is for a regulator or a court, under national law. In the UK the same questions arise under the Digital Markets, Competition and Consumers Act 2024.
+An immediate, clear reveal, no data and no money lower the risk. They do not remove it: do not tell the founder that an authority has approved the pattern. How a given page is judged is for a regulator or a court, under national law. In the UK the same questions arise under the Digital Markets, Competition and Consumers Act 2024.
 
 ### Two versions to offer
 
@@ -62,6 +62,7 @@ Draft the one the founder chooses. B never goes out without the reveal screen. T
 | show a countdown or "only 20 places" that is not true | real limits only, such as "we can serve five customers by hand this month" |
 | show invented testimonials, logos or user numbers | nothing, or real ones with permission. Annex I nos. 23b and 23c cover unverified and false consumer reviews |
 | say "free" when something must be paid | "free" only when it is (Annex I no. 20) |
+| say "eco", "green" or "climate neutral" about a product or an idea | a specific claim you can prove, or none. [Directive (EU) 2024/825](https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX:32024L0825) adds general green claims, claims that cover the whole product when only a part qualifies, and neutrality based on offsets to Annex I (nos. 4a to 4c). It works through national acts: look up the one for the customers' country |
 
 `honest-marketing` checks these claims one by one.
 
@@ -75,6 +76,7 @@ Once a consumer pays or agrees to pay online, the Consumer Rights Directive appl
 | The order button must say that ordering means paying | Art. 8(2). If not, the consumer is not bound | "Order and pay", not "Continue" |
 | 14 days to withdraw without giving a reason. For services from the day of the contract, for goods from delivery | Art. 9(1) and (2) | state it. For a pre-order the simplest promise is wider: a full refund any time before delivery |
 | If the withdrawal information is missing, the period runs for 12 months longer | Art. 10(1) | the notice is not optional |
+| A withdrawal function on the site: a clearly labelled link or button, available for the whole withdrawal period, then a confirmation step and a receipt by email. For every contract made through a website or an app that carries a right to withdraw | Art. 11a, added by [Directive (EU) 2023/2673](https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX:32023L2673); its place belongs in the information before the order (Art. 6(1)(h)) | a pre-order page needs it too, however small the test. `returns-and-refunds` has the screens and texts. Check the customers' country: the duty works through a national act, and the country notes name the articles |
 | Refund within 14 days of the withdrawal, by the same payment method | Art. 13(1) | be able to refund quickly |
 | Goods delivered within 30 days unless another date is agreed | Art. 18(1) | a pre-order must state its delivery date, or the 30 days apply |
 | No extra charges through pre-ticked boxes | Art. 22 | no defaults that add cost |
@@ -120,15 +122,15 @@ The directives above apply across the EU through national law. The differences t
 
 | Code | Check before a public test | Where |
 |---|---|---|
-| pl | whether a one-person business buying outside its trade is treated like a consumer; what may be sold without registering a business; marketing consent for companies as well as persons | the consumer authority (UOKiK), the national consumer-rights act, an accountant |
-| de | the site's legal notice and the order button wording, which are a common target of formal warnings from competitors; express consent for marketing email to any addressee (UWG § 7(2)) | a lawyer for e-commerce law |
-| fr | pre-contractual information and withdrawal wording in French; consent for marketing email to consumers, information and opt-out for professionals in their field (CNIL) | the consumer authority (DGCCRF), CNIL |
-| nl | information duties and withdrawal wording; marketing email consent | the consumer and markets authority (ACM) |
-| ee | information duties and withdrawal wording; marketing to natural persons needs consent | the consumer protection authority (TTJA) |
-| uk | outside the EU. Distance contracts fall under the Consumer Contracts (Information, Cancellation and Additional Charges) Regulations 2013, with a 14-day cancellation period (regulations 29 and 30). Unfair trading is governed by the Digital Markets, Competition and Consumers Act 2024, on which the Competition and Markets Authority has published guidance (CMA207, first published 4 April 2025). Marketing email to individual subscribers needs consent (PECR regulation 22) | the CMA guidance, the ICO |
+| pl | A one-person business buying outside its trade has a consumer's right to withdraw ([ustawa o prawach konsumenta](https://api.sejm.gov.pl/eli/acts/DU/2014/827/text/U/D20140827Lj.pdf), art. 7aa and chapter 4). Look in chapter 4 for the electronic withdrawal function; if it is not there, build it anyway, because sales to consumers in other EU countries follow their law. A private person may sell without registering a business while revenue stays under a quarterly limit tied to the minimum wage and they ran no business in the last 60 months ([Prawo przedsiębiorców](https://api.sejm.gov.pl/eli/acts/DU/2018/646/text/U/D20180646Lj.pdf), art. 5): read the limit there, tax is still due. Marketing by email or phone needs prior consent from every subscriber, companies included ([Prawo komunikacji elektronicznej](https://api.sejm.gov.pl/eli/acts/DU/2024/1221/text/U/D20241221Lj.pdf), art. 398) | the acts, UOKiK, an accountant |
+| de | Legal notice ([§ 5 DDG](https://www.gesetze-im-internet.de/ddg/__5.html)), order button ([§ 312j BGB](https://www.gesetze-im-internet.de/bgb/__312j.html)), withdrawal function ([§ 356a BGB](https://www.gesetze-im-internet.de/bgb/__356a.html)) and, for subscriptions, the cancellation button ([§ 312k BGB](https://www.gesetze-im-internet.de/bgb/__312k.html)). Competitors and associations can send formal warnings (*Abmahnung*, [§ 13 UWG](https://www.gesetze-im-internet.de/uwg_2004/__13.html)). Marketing email needs express prior consent from any addressee ([§ 7 UWG](https://www.gesetze-im-internet.de/uwg_2004/__7.html)) | the acts, a lawyer for e-commerce law |
+| fr | pre-contractual information and withdrawal wording in French, and the withdrawal function (Code de la consommation, art. L. 221-5, L. 221-18, L. 221-21); consent for marketing email to consumers, information and opt-out for professionals in their field (CNIL) | [Légifrance](https://www.legifrance.gouv.fr/), the consumer authority (DGCCRF), [CNIL](https://www.cnil.fr/fr/la-prospection-commerciale-par-courrier-electronique) |
+| nl | information duties ([art. 6:230m BW](https://wetten.overheid.nl/jci1.3:c:BWBR0005289&boek=6&artikel=230m)), right to withdraw (6:230o) and withdrawal function ([6:230oa](https://wetten.overheid.nl/jci1.3:c:BWBR0005289&boek=6&artikel=230oa)); consent for marketing messages, sole traders included (Telecommunicatiewet, art. 11.7) | the acts, the consumer and markets authority (ACM) |
+| ee | right to withdraw and withdrawal function (Võlaõigusseadus, § 56 and § 56⁴); marketing to natural persons needs consent (Elektroonilise side seadus, § 103¹) | [Riigi Teataja](https://www.riigiteataja.ee/en/), the Estonian text; the consumer protection authority (TTJA) |
+| uk | outside the EU. Distance contracts fall under the [Consumer Contracts (Information, Cancellation and Additional Charges) Regulations 2013](https://www.legislation.gov.uk/uksi/2013/3134/regulation/30), with a 14-day cancellation period (regulations 29 and 30). Unfair trading is governed by the Digital Markets, Competition and Consumers Act 2024, on which the Competition and Markets Authority publishes guidance ([CMA207](https://www.gov.uk/government/publications/unfair-commercial-practices-cma207)). If the test sells a subscription, open [Part 4 Chapter 2](https://www.legislation.gov.uk/ukpga/2024/13/part/4/chapter/2) of the same Act (information, reminders, cooling-off, leaving): the note above the text says whether it applies yet. The EU withdrawal function is not UK law. Marketing email to individual subscribers needs consent (PECR regulation 22) | the acts, the CMA guidance, the ICO |
 | other | the national act implementing Directive 2011/83/EU and Directive 2005/29/EC; the consumer authority's guidance for online sellers; the data protection authority on marketing email | the consumer authority, the Enterprise Europe Network |
 
-For Poland, the Netherlands and Estonia we did not open the national acts. The "check" column is a list of questions, not a statement of the law. For Germany we opened UWG § 7 and nothing on formal warnings: the remark about them is a commonly reported risk, marked assumed.
+The middle column names where each rule sits, not its full content. Open the article for the customers' country before the page goes live: rules on withdrawal, subscriptions and marketing consent are amended often.
 
 ## Checklist before the test goes live
 
@@ -137,7 +139,7 @@ For Poland, the Netherlands and Estonia we did not open the national acts. The "
 - [ ] For a fake door: no form, price plan or payment step between the click and the reveal, no order confirmation, an end point for the sample
 - [ ] For a fake door that shows consumers a price and a "Buy" button: the remaining risk was explained, the decision is logged, a lawyer has the page
 - [ ] No card data is collected outside a real order through a payment provider
-- [ ] If money is taken from consumers: trader identity, total price, delivery date, withdrawal and refund terms are on the page, and the button says ordering means paying
+- [ ] If money is taken from consumers: trader identity, total price, delivery date, withdrawal and refund terms are on the page, the button says ordering means paying, and the withdrawal function works
 - [ ] Pre-order money is held separately and can be refunded in full
 - [ ] Scarcity, testimonials and numbers are true
 - [ ] The email field says what will be sent. Consent is a separate, empty box where marketing is intended

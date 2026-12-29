@@ -37,7 +37,7 @@ The table is written by AI too. Step 3 is ours.
 
 - it is level 4
 - the source cannot be found, or two sources disagree
-- the rule changed recently
+- the rule may have changed since the source was written
 - being wrong costs more than an hour of the specialist's time
 - I notice I want a particular answer
 - I am tired

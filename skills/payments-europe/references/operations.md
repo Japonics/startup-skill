@@ -13,7 +13,7 @@ What to have ready:
 - A registered business. A company that does not exist yet cannot open a business payment account. See `company-formation`.
 - The company's registration details exactly as in the register, and its tax numbers.
 - A person who represents the company, and the people who own or control it. Expect identity documents to be asked for.
-- A business bank account in the company's name.
+- A business bank account in the company's name. Know the exact name the bank holds: payers' banks check it before a transfer (`references/methods-and-fees-by-country.md`, "Bank transfer").
 - A working website or product description that shows what is sold, the price, the terms, the privacy policy, the refund policy and contact details. Providers read it.
 - Public details shown to customers: business name and site, a support email, phone and address, and the statement descriptor (Stripe's activation page).
 

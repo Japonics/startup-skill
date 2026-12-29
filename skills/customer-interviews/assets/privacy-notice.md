@@ -14,7 +14,9 @@ Fill in the brackets, translate into the language of the person you talk to, and
 
 **Where your contact details came from.** [You gave them to us / (name) introduced us / your published business address at (website).]
 
-**On what basis.** Our legitimate interest in researching a business problem (GDPR Art. 6(1)(f)), and your consent for [note-taking and] any recording (Art. 6(1)(a)). You can withdraw consent at any time, which does not affect what was done before.
+**On what basis.** Contact details and notes: our legitimate interest in researching a business problem (GDPR Art. 6(1)(f)); you can object at any time. [Recording: your consent (GDPR Art. 6(1)(a)). You can withdraw it at any time, which does not affect what was done before.]
+
+[For people in the UK: write "UK GDPR" in place of "GDPR"; the authority is the Information Commission (ICO, ico.org.uk).]
 
 **Who sees it.** [The founders, names or number.] We do not share your details or what you said in a way that identifies you. [Tools that process the notes or recording: name, and country where data is stored. If outside the EU or UK, the safeguard used.]
 
@@ -26,16 +28,17 @@ Fill in the brackets, translate into the language of the person you talk to, and
 
 ## Spoken version (30 seconds, at the start)
 
-"Before we begin: I am [name]. I am researching how [activity] works day to day and I am not selling anything. I would like to take notes. I keep them under a code, without your name, and I delete your contact details by [month]. You can ask me to delete everything at any time. Is that all right with you?"
+"Before we begin: I am [name]. I am researching how [activity] works day to day and I am not selling anything. I take notes. I keep them under a code, without your name, and I delete your contact details by [month]. If you would rather I did not write something down, tell me, and you can ask me to delete everything at any time. Shall we start?"
 
 If recording: "I would also like to record this, only so that I can write accurate notes. Nobody but [me / the two of us] will hear it and I delete it [once the notes are written]. Is that all right? If you would prefer no recording, that is completely fine." Start the recording, then: "The recording is on now. You are happy for me to record, yes?"
 
-If the person says no to notes, have the conversation without them and keep nothing that identifies the person.
+If the person does not want notes (that is an objection under GDPR Art. 21, and you respect it), have the conversation without them and keep nothing that identifies the person.
 
 ## Checklist
 
 - [ ] The notice names the controller and a working contact address
 - [ ] It says where the contact details came from
+- [ ] It names one basis for each purpose: notes, and recording if there is any
 - [ ] It gives a real delete-by date
 - [ ] It lists every tool that will receive notes or recordings
 - [ ] It names the right supervisory authority for the person's country

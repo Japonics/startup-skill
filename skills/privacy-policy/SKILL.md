@@ -12,7 +12,14 @@ metadata:
 # Privacy policy
 
 <!-- review:start -->
-> **Review required.** The result is a working draft, not legal, tax or accounting advice. Before the founder publishes, signs, files or pays anything based on it, a lawyer qualified in the right country must check it. Say this in your reply every time, and keep the draft status line at the top of each document until the founder names who reviewed it and when.
+> **Review required.** This skill makes a base to work from, not a document ready to use, and it does not replace a lawyer. Never call a result final, safe, compliant or ready to sign. Keep the draft status line at the top of each document until the founder names who reviewed it and when.
+>
+> **End every reply that has a legal, tax or accounting side with this note**, in the founder's language, also when you only answer a question and write no file. Fill in the brackets:
+>
+> - English: "This is a starting point, not legal or tax advice and not a document ready to use. Confirm it with a lawyer in [country] before you publish, sign, file or pay. Ask first about: [the points that matter most here]."
+> - Polish: "To baza do dalszej pracy, a nie porada prawna ani podatkowa i nie dokument gotowy do użycia. Potwierdź to z prawnikiem ([kraj]), zanim coś opublikujesz, podpiszesz, złożysz lub zapłacisz. Zapytaj najpierw o: [najważniejsze punkty]."
+>
+> **Check the law on the day.** This skill gives rules, article numbers and places, not the state of the law today. Before you rely on a rule, open its text through `references/official-sources.md`, see whether it applies and since when, and write the page and the day into the result.
 <!-- review:end -->
 
 The founder walks away with a privacy policy drafted from what the product does: one row per real situation, each with its data, purpose, legal basis with the article, retention with its reason, and named recipients. Or, in review mode, with a findings report on an existing policy. Every result is a draft for a lawyer's review and says so in its first lines.
@@ -26,8 +33,8 @@ This skill does not produce a policy from a template, does not guess facts it co
 3. **Known, assumed, unknown.** Mark every important statement as one of the three. An assumption is never written as a fact.
 4. **Say the uncomfortable thing.** If the evidence says stop, wait or start over, say so first and plainly, then show the evidence.
 5. **Nothing invented.** No made-up numbers, quotes, customers, statistics, legal provisions or links. If you cannot support it, say what to check and where.
-6. **No stale figures.** Programme amounts, deadlines, prices, tax rates and fees change, so this skill leaves them out or marks them as historical. Before you state a current figure, open the official page and say where and when you read it. If you cannot open it, give the link and no number.
-7. **A specialist must check it.** This is general information, not legal, tax, financial or medical advice. When the result has legal, tax or accounting effect, tell the founder plainly that a lawyer, tax adviser or accountant in the right country must review it before they publish, sign, file or pay, and say what to bring.
+6. **Nothing stale.** Laws, rates, fees, deadlines, prices, programme terms and platform rules change, so this skill gives the rule and the place to read it, not today's state. Before you say that a rule applies now, or name a current figure, open the official page and say where and when you read it. If you cannot open it, give the link and say the point is unchecked.
+7. **A base, not a finished document.** Everything here is general information and working material, not legal, tax, financial or medical advice, and never ready to use as it is. Whenever an answer has a legal, tax or accounting side, a short answer in chat included, end it with a note in the founder's language: this is a starting point, a lawyer, tax adviser or accountant in the right country must confirm it before they publish, sign, file or pay, and these are the points to ask about.
 8. **Protect people's data.** Do not put customers' or employees' personal data, secrets or credentials into prompts, searches or files you publish.
 9. **Do the work.** Ask at most five questions, then produce the result. Prefer a finished draft with marked gaps over a list of things the founder could do.
 
@@ -59,13 +66,13 @@ The underlying cookbook articles carry the mark "not yet reviewed by a lawyer". 
 
 3. **Settle roles.** For each data set decide controller, processor for a customer, separate controller or joint controller (`references/inventory-method.md`, section 6). If business customers enter data about their own people, the policy covers only the company's controller part, states the split clearly, and you tell the founder that a processing agreement is needed: `data-processing-agreement`. Done when every row has a role.
 
-4. **Choose a legal basis per purpose.** Load `references/lawful-bases.md`. One basis per purpose with its Art. 6(1) letter; the Art. 9(2) ground for special categories; the national e-communications provision next to every marketing row. Write a four-line balancing note for each legitimate-interest row. Done when no row says "consent" where consent is not needed and no row says "legitimate interest" without naming it.
+4. **Choose a legal basis per purpose.** Load `references/lawful-bases.md`. One basis per purpose with its Art. 6(1) letter; the Art. 9(2) ground for special categories; the national e-communications provision in every marketing row (the existing-customer exception stands alone, without an Art. 6 letter). Write a four-line balancing note for each legitimate-interest row. Done when no row says "consent" where consent is not needed and no row says "legitimate interest" without naming it.
 
 5. **Set retention.** Load `references/retention-periods.md`. Use what the system does. Where the law fixes a period, use it and name the kind of law. Add backups, logs and what survives deletion. Describe deletion per role. Done when each row has a period with a reason, or a gap.
 
 6. **Check recipients and transfers.** Take entity, country, role and mechanism from the vendor register if there is one. Load `references/international-transfers.md`. For each vendor: contracting entity, job, region, access from outside the EEA, mechanism. Ask the founder to look up each US vendor on the Data Privacy Framework list and to open the vendor's data processing agreement; record the date. Run the cookbook tool `customer-data-in-ai` for each AI use. Done when no vendor has "unknown" without a matching gap.
 
-7. **Apply the country layer.** Load `references/country-layer.md`. Take the authority with its address, the child age, the marketing rule and the language for the countries involved. For the UK add the complaints procedure. Done when the authority line is copied from a source dated in the reference or looked up today.
+7. **Apply the country layer.** Load `references/country-layer.md`. Take the authority with its address, the child age, the marketing rule and the language for the countries involved. For the UK add the complaints procedure. Open every article and page the draft depends on, see that it applies today, and note page and day in the inventory. Done when the authority line is copied from the authority's own page and each rule has its page and day, or is marked "unchecked" and on the lawyer list.
 
 8. **Compare with a reference case.** Load the one or two cases that fit: `references/case-saas-b2b.md` (controller and processor split), `references/case-consumer-app.md`, `references/case-ai-product.md` (prompts, training, agents with access to mail or files), `references/case-waitlist-and-landing-page.md`. They are anonymous and their periods are examples. Use the table to find situations the inventory missed and the closing questions to test it. A row enters the policy only if the product does it; a row the case has and the product lacks is not a gap. Done when every question at the end of the case has an answer or a gap.
 
@@ -75,7 +82,7 @@ The underlying cookbook articles carry the mark "not yet reviewed by a lawyer". 
 
 11. **Review your own draft.** Load `references/review-rubric.md`. Run sections A to F. Fix what you can, turn the rest into gaps or lawyer points. Done when no blocker remains except open gaps, which you list.
 
-12. **Hand over.** Write the files listed under Output. Tell the founder in this order: whether the draft is publishable as it stands and why not if not; the gaps that block; the points for the lawyer; what else they need (cookie information, processing agreement, a short notice next to each form, a line in the terms). Append the decisions taken to `startup/decisions.md`.
+12. **Hand over.** Write the files listed under Output. Tell the founder in this order: that the draft is a base and is published only after a lawyer has confirmed it; the gaps that block; the points for the lawyer; what else they need (cookie information, processing agreement, a short notice next to each form, a line in the terms). Append the decisions taken to `startup/decisions.md`.
 
 ## Workflow: review mode
 
@@ -136,7 +143,8 @@ Also write a short notice for each form (who, why, link to the policy) into the 
 
 - Is the first line of the draft the status line, and does your reply say that a lawyer must review it before it is published?
 - Is every row of the policy backed by an inventory row with evidence?
-- Does each purpose have exactly one legal basis with its article, and each legitimate interest a name?
+- Does each purpose have exactly one legal basis with its article (existing-customer mail: the national exception alone), and each legitimate interest a name?
+- Did you open each national rule, period and transfer decision the text relies on, with page and day in the inventory, or "unchecked"?
 - Does each period have a number or an event, and a reason?
 - Is every recipient named with what it does, and every transfer given a mechanism per vendor?
 - Is the complaint authority correct for the country, with a current address?

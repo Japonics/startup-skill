@@ -7,45 +7,49 @@ How to read this page: a source under "Opened for this skill" was opened by the 
 ## Opened for this skill
 
 ### Method: Y Combinator and Paul Graham
-- [Paul Graham: How to Raise Money](https://paulgraham.com/fr.html) — Two modes, parallel talks ranked by expected value, reading actions not words, the first commitment, several plans for different amounts, starting with a low target, dilution reference points, one founder runs the round, when to stop. Retold and translated to Europe. (opened 2026-12-24)
-- [Paul Graham: How to Convince Investors](https://paulgraham.com/convince.html) — What investors look for (founders, market, evidence), sticking to the truth, why now, handling rejection, never inventing other investors' interest. (opened 2026-12-24)
-- [Paul Graham: Default Alive or Default Dead?](https://paulgraham.com/aord.html) — The break-even-before-cash-runs-out test behind scripts/default_alive.py, the fatal pinch, the written plan B. (opened 2026-12-24)
-- [Paul Graham: The Equity Equation](https://paulgraham.com/equity.html) — The 1/(1-n) test, applied here to advisers who ask for shares. (opened 2026-12-24)
-- [Y Combinator (Geoff Ralston): A Guide to Seed Fundraising](https://www.ycombinator.com/library/4A-a-guide-to-seed-fundraising) — When to raise, sizing by months and people, dilution ranges, angels versus funds, meeting conduct, light diligence at seed, the do and do not list. US figures are quoted as reference points only. (opened 2026-12-24)
-- [Y Combinator (Michael Seibel): How to email early stage investors](https://www.ycombinator.com/blog/how-to-email-early-stage-investors/) — The three-part short message, company address, no hunting for warm introductions. (opened 2026-12-24)
-- [Y Combinator (Michael Seibel): How To Cold Email Investors](https://www.ycombinator.com/blog/how-to-cold-email-investors-michael-seibel) — What an investor looks for in a cold message, length, no rapid follow-ups. (opened 2026-12-24)
-- [Y Combinator (Anu Hariharan): How to create and manage a board](https://www.ycombinator.com/library/3w-how-to-create-and-manage-a-board) — Short status reporting with highlights, lowlights and key indicators; used as background for the investor update structure, which is our own. (opened 2026-12-24)
+- [Paul Graham: How to Raise Money](https://paulgraham.com/fr.html): Two modes, parallel talks ranked by expected value, reading actions not words, the first commitment, several plans for different amounts, starting with a low target, dilution reference points, one founder runs the round, when to stop. Retold and translated to Europe. (opened 2026-12-24)
+- [Paul Graham: How to Convince Investors](https://paulgraham.com/convince.html): What investors look for (founders, market, evidence), sticking to the truth, why now, handling rejection, never inventing other investors' interest. (opened 2026-12-24)
+- [Paul Graham: Default Alive or Default Dead?](https://paulgraham.com/aord.html): The break-even-before-cash-runs-out test behind scripts/default_alive.py, the fatal pinch, the written plan B. (opened 2026-12-24)
+- [Paul Graham: The Equity Equation](https://paulgraham.com/equity.html): The 1/(1-n) test, applied here to advisers who ask for shares. (opened 2026-12-24)
+- [Y Combinator (Geoff Ralston): A Guide to Seed Fundraising](https://www.ycombinator.com/library/4A-a-guide-to-seed-fundraising): When to raise, sizing by months and people, dilution ranges, angels versus funds, meeting conduct, light diligence at seed, the do and do not list. US figures are quoted as reference points only. (opened 2026-12-24)
+- [Y Combinator (Michael Seibel): How to email early stage investors](https://www.ycombinator.com/blog/how-to-email-early-stage-investors/): The three-part short message, company address, no hunting for warm introductions. (opened 2026-12-24)
+- [Y Combinator (Michael Seibel): How To Cold Email Investors](https://www.ycombinator.com/blog/how-to-cold-email-investors-michael-seibel): What an investor looks for in a cold message, length, no rapid follow-ups. (opened 2026-12-24)
+- [Y Combinator (Anu Hariharan): How to create and manage a board](https://www.ycombinator.com/library/3w-how-to-create-and-manage-a-board): Short status reporting with highlights, lowlights and key indicators; used as background for the investor update structure, which is our own. (opened 2026-12-24)
 
 ### Europe: rules and public money
-- [Regulation (EU) 2020/1503 on European crowdfunding service providers for business](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:32020R1503) — Art. 1(2)(c) threshold over 12 months, Art. 2(1) covered instruments, Art. 3 and 12 authorisation. (opened 2026-12-24)
-- [European Commission: Crowdfunding](https://finance.ec.europa.eu/financial-markets/financial-markets-policy/securities-markets/crowdfunding_en) — Date of application and the single authorisation across the Union. (opened 2026-12-24)
-- [ESMA: Q&A 2437 on the crowdfunding threshold](https://www.esma.europa.eu/publications-data/questions-answers/2437) — What is added up towards the crowdfunding threshold. (opened 2026-12-24)
-- [ESMA: Databases and registers](https://www.esma.europa.eu/databases-and-registers) — Which registers help check a fund manager, an investment firm or a crowdfunding platform. (opened 2026-12-24)
-- [European Innovation Council: EIC Accelerator](https://eic.ec.europa.eu/eic-funding-opportunities/eic-accelerator_en) — Grant and investment components, the short proposal at any time and the full proposal. (opened 2026-12-25)
-- [EBAN: Membership directory](https://www.eban.org/our-network-2/) — What the directory lists and how it filters; used for the 'other country' route to angel networks. (opened 2026-12-24)
+- [Regulation (EU) 2020/1503 on European crowdfunding service providers for business](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:32020R1503): Art. 1(2)(c) threshold over 12 months, Art. 2(1) covered instruments, Art. 3 and 12 authorisation. (opened 2026-12-24)
+- [European Commission: Crowdfunding](https://finance.ec.europa.eu/financial-markets/financial-markets-policy/securities-markets/crowdfunding_en): Date of application and the single authorisation across the Union. (opened 2026-12-24)
+- [ESMA: Q&A 2437 on the crowdfunding threshold](https://www.esma.europa.eu/publications-data/questions-answers/2437): What is added up towards the crowdfunding threshold. (opened 2026-12-24)
+- [ESMA: Databases and registers](https://www.esma.europa.eu/databases-and-registers): Which registers help check a fund manager, an investment firm or a crowdfunding platform. (opened 2026-12-24)
+- [European Innovation Council: EIC Accelerator](https://eic.ec.europa.eu/eic-funding-opportunities/eic-accelerator_en): Grant and investment components, the short proposal at any time and the full proposal. (opened 2026-12-25)
+- [EBAN: Membership directory](https://www.eban.org/our-network-2/): What the directory lists and how it filters; used for the 'other country' route to angel networks. (opened 2026-12-24)
 
 ### Angel tax relief
-- [GOV.UK: Apply to use the Seed Enterprise Investment Scheme](https://www.gov.uk/guidance/venture-capital-schemes-apply-to-use-the-seed-enterprise-investment-scheme) — Company-side SEIS conditions, the order before EIS and the compliance statement. (opened 2026-12-25)
-- [GOV.UK: Apply to use the Enterprise Investment Scheme](https://www.gov.uk/guidance/venture-capital-schemes-apply-for-the-enterprise-investment-scheme) — Company-side EIS limits, age and spending rules. (opened 2026-12-25)
-- [GOV.UK: Tax relief for investors using venture capital schemes](https://www.gov.uk/guidance/venture-capital-schemes-tax-relief-for-investors) — How the investor's relief works and who cannot claim. (opened 2026-12-25)
-- [BAFA: INVEST, Zuschuss für Wagniskapital](https://www.bafa.de/DE/Wirtschaft/Beratung_Finanzierung/Invest/invest_node.html) — The acquisition grant for private investors, company conditions, convertible loans, exit grant, and the order of applications before the contract. (opened 2026-12-25)
+- [GOV.UK: Apply to use the Seed Enterprise Investment Scheme](https://www.gov.uk/guidance/venture-capital-schemes-apply-to-use-the-seed-enterprise-investment-scheme): Company-side SEIS conditions, the order before EIS and the compliance statement. (opened 2026-12-25)
+- [GOV.UK: Apply to use the Enterprise Investment Scheme](https://www.gov.uk/guidance/venture-capital-schemes-apply-for-the-enterprise-investment-scheme): Company-side EIS limits, age and spending rules. (opened 2026-12-25)
+- [GOV.UK: Tax relief for investors using venture capital schemes](https://www.gov.uk/guidance/venture-capital-schemes-tax-relief-for-investors): How the investor's relief works and who cannot claim. (opened 2026-12-25)
+- [BAFA: INVEST, Zuschuss für Wagniskapital](https://www.bafa.de/DE/Wirtschaft/Beratung_Finanzierung/Invest/invest_node.html): The acquisition grant for private investors, company conditions, convertible loans, exit grant, and the order of applications before the contract. (opened 2026-12-25)
+- [Poland: personal income tax act, consolidated text](https://api.sejm.gov.pl/eli/acts/DU/1991/350/text/U/D19910350Lj.pdf): Art. 26hc: relief for investments in or together with an alternative investment company, its conditions. (opened 2026-12-28)
+- [HMRC Venture Capital Schemes Manual: VCM33025, advance subscription agreements under SEIS](https://www.gov.uk/hmrc-internal-manuals/venture-capital-schemes-manual/vcm33025): Conditions and the longstop date. (opened 2026-12-28)
+- [HMRC Venture Capital Schemes Manual: VCM12025, advance subscription agreements under EIS](https://www.gov.uk/hmrc-internal-manuals/venture-capital-schemes-manual/vcm12025): The same conditions for EIS. (opened 2026-12-28)
 
 ### Public loans and guarantees (official pages)
-- [BGK: Gwarancja de minimis](https://www.bgk.pl/produkty/gwarancja-de-minimis/) — How the Polish guarantee works, that it is de minimis aid and which banks take part. (opened 2026-12-25)
-- [KfW: ERP-Gründerkredit StartGeld](https://www.kfw.de/inlandsfoerderung/Unternehmen/Gr%C3%BCnden-Nachfolgen/F%C3%B6rderprodukte/ERP-Gr%C3%BCnderkredit-Startgeld-(067)/) — A loan through the founder's bank with part of the risk taken by KfW, applied for before the project starts. (opened 2026-12-25)
-- [RVO: Vroegefasefinanciering](https://www.rvo.nl/subsidies-financiering/vroegefasefinanciering) — An early-stage loan repaid with interest, its target groups, national and regional desks, and a yearly budget that can run out. (opened 2026-12-25)
-- [EIS (Estonia): home page](https://eis.ee/en/) — That the agency offers loans and loan guarantees; the starting point for current terms. (opened 2026-12-25)
-- [GOV.UK: Apply for a Start Up Loan](https://www.gov.uk/apply-start-up-loan) — A government-backed, unsecured personal loan at a fixed rate with a credit check. (opened 2026-12-25)
+- [BGK: Gwarancja de minimis](https://www.bgk.pl/produkty/gwarancja-de-minimis/): How the Polish guarantee works, that it is de minimis aid and which banks take part. (opened 2026-12-25)
+- [KfW: ERP-Gründerkredit StartGeld](https://www.kfw.de/inlandsfoerderung/Unternehmen/Gr%C3%BCnden-Nachfolgen/F%C3%B6rderprodukte/ERP-Gr%C3%BCnderkredit-Startgeld-(067)/): A loan through the founder's bank with part of the risk taken by KfW, applied for before the project starts. (opened 2026-12-25)
+- [RVO: Vroegefasefinanciering](https://www.rvo.nl/subsidies-financiering/vroegefasefinanciering): An early-stage loan repaid with interest, its target groups, national and regional desks, and a yearly budget that can run out. (opened 2026-12-25)
+- [EIS (Estonia): home page](https://eis.ee/en/): That the agency offers loans and loan guarantees; the starting point for current terms. (opened 2026-12-25)
+- [GOV.UK: Apply for a Start Up Loan](https://www.gov.uk/apply-start-up-loan): A government-backed, unsecured personal loan at a fixed rate with a credit check. (opened 2026-12-25)
 
 ### Cloud credits (programme pages)
-- [AWS Activate credits](https://aws.amazon.com/startups/credits) — Tiers by funding stage, conditions on age and account, the partner code for larger tiers. (opened 2026-12-25)
-- [Google for Startups Cloud Program](https://cloud.google.com/startup) — The start tier and the funded tiers, and who is excluded. (opened 2026-12-25)
-- [Cloudflare for Startups](https://www.cloudflare.com/startups/) — Conditions, limited validity without extension, excluded services and applicants. (opened 2026-12-25)
-- [MongoDB for Startups](https://www.mongodb.com/solutions/startups) — Eligibility, no agencies, validity from activation. (opened 2026-12-25)
-- [NVIDIA Inception](https://www.nvidia.com/en-us/startups/) — What the programme offers. (opened 2026-12-25)
+- [AWS Activate credits](https://aws.amazon.com/startups/credits): Tiers by funding stage, conditions on age and account, the partner code for larger tiers. (opened 2026-12-25)
+- [Google for Startups Cloud Program](https://cloud.google.com/startup): The start tier and the funded tiers, and who is excluded. (opened 2026-12-25)
+- [Cloudflare for Startups](https://www.cloudflare.com/startups/): Conditions, limited validity without extension, excluded services and applicants. (opened 2026-12-25)
+- [MongoDB for Startups](https://www.mongodb.com/solutions/startups): Eligibility, no agencies, validity from activation. (opened 2026-12-25)
+- [NVIDIA Inception](https://www.nvidia.com/en-us/startups/): What the programme offers. (opened 2026-12-25)
 
 ### Public offers in Poland
-- [Kodeks spółek handlowych, Dz.U. 2024 item 18](https://api.sejm.gov.pl/eli/acts/DU/2024/18/text.pdf) — Art. 182[1], 257[1], 595[1], 595[2]: no offer or promotion of sp. z o.o. shares to an unspecified audience (opened 2026-12-27)
+- [Kodeks spółek handlowych, consolidated text](https://api.sejm.gov.pl/eli/acts/DU/2000/1037/text/U/D20001037Lj.pdf): Art. 182¹, 257¹, 595¹, 595²: no offer or promotion of sp. z o.o. shares to an unspecified audience (opened 2026-12-28)
+- [Poland: act on tax on civil law transactions (PCC), consolidated text](https://api.sejm.gov.pl/eli/acts/DU/2000/959/text/U/D20000959Lj.pdf): Art. 1a(2), 2(4), 9(10)(i), 10(1): when a loan before the round is taxed. (opened 2026-12-28)
 
 ## From the Startup Cookbook
 

@@ -12,7 +12,14 @@ metadata:
 # Employee options
 
 <!-- review:start -->
-> **Review required.** The result is a working draft, not legal, tax or accounting advice. Before the founder publishes, signs, files or pays anything based on it, a lawyer and an accountant or tax adviser qualified in the right country must check it. Say this in your reply every time, and keep the draft status line at the top of each document until the founder names who reviewed it and when.
+> **Review required.** This skill makes a base to work from, not a document ready to use, and it does not replace a lawyer and an accountant or tax adviser. Never call a result final, safe, compliant or ready to sign. Keep the draft status line at the top of each document until the founder names who reviewed it and when.
+>
+> **End every reply that has a legal, tax or accounting side with this note**, in the founder's language, also when you only answer a question and write no file. Fill in the brackets:
+>
+> - English: "This is a starting point, not legal or tax advice and not a document ready to use. Confirm it with a lawyer and an accountant or tax adviser in [country] before you publish, sign, file or pay. Ask first about: [the points that matter most here]."
+> - Polish: "To baza do dalszej pracy, a nie porada prawna ani podatkowa i nie dokument gotowy do użycia. Potwierdź to z prawnikiem oraz księgowością lub doradcą podatkowym ([kraj]), zanim coś opublikujesz, podpiszesz, złożysz lub zapłacisz. Zapytaj najpierw o: [najważniejsze punkty]."
+>
+> **Check the law on the day.** This skill gives rules, article numbers and places, not the state of the law today. Before you rely on a rule, open its text through `references/official-sources.md`, see whether it applies and since when, and write the page and the day into the result.
 <!-- review:end -->
 
 Give the team a part of the outcome with papers that hold, and tell each person honestly that it may be worth nothing.
@@ -24,8 +31,8 @@ Give the team a part of the outcome with papers that hold, and tell each person 
 3. **Known, assumed, unknown.** Mark every important statement as one of the three. An assumption is never written as a fact.
 4. **Say the uncomfortable thing.** If the evidence says stop, wait or start over, say so first and plainly, then show the evidence.
 5. **Nothing invented.** No made-up numbers, quotes, customers, statistics, legal provisions or links. If you cannot support it, say what to check and where.
-6. **No stale figures.** Programme amounts, deadlines, prices, tax rates and fees change, so this skill leaves them out or marks them as historical. Before you state a current figure, open the official page and say where and when you read it. If you cannot open it, give the link and no number.
-7. **A specialist must check it.** This is general information, not legal, tax, financial or medical advice. When the result has legal, tax or accounting effect, tell the founder plainly that a lawyer, tax adviser or accountant in the right country must review it before they publish, sign, file or pay, and say what to bring.
+6. **Nothing stale.** Laws, rates, fees, deadlines, prices, programme terms and platform rules change, so this skill gives the rule and the place to read it, not today's state. Before you say that a rule applies now, or name a current figure, open the official page and say where and when you read it. If you cannot open it, give the link and say the point is unchecked.
+7. **A base, not a finished document.** Everything here is general information and working material, not legal, tax, financial or medical advice, and never ready to use as it is. Whenever an answer has a legal, tax or accounting side, a short answer in chat included, end it with a note in the founder's language: this is a starting point, a lawyer, tax adviser or accountant in the right country must confirm it before they publish, sign, file or pay, and these are the points to ask about.
 8. **Protect people's data.** Do not put customers' or employees' personal data, secrets or credentials into prompts, searches or files you publish.
 9. **Do the work.** Ask at most five questions, then produce the result. Prefer a finished draft with marked gaps over a list of things the founder could do.
 
@@ -44,7 +51,7 @@ If the founder does not know the pool size, size it from the hiring plan with `c
 ## Workflow
 
 1. **Ask whether equity is right.** Read `references/choose-the-instrument.md`. If a bonus, a profit share or founder shares fit better, say so and stop here.
-2. **Choose the instrument.** Use the table by country and legal form, then the conditions in `references/tax-by-country.md` for the country of the company and of each person. Write the choice, the runner-up and the conditions that are not confirmed. Done when each person has a line with instrument, tax moment and "confirmed by" (empty for now).
+2. **Choose the instrument.** Use the table by country and legal form, then the conditions in `references/tax-by-country.md` for the country of the company and of each person. Open the act or page linked at each condition (more in `references/official-sources.md`), see whether the rule applies on the day of the grant, and write the page and the day next to the condition. A rule that is not in the text yet goes into the plan with its date, never into a promise. Write the choice, the runner-up and the conditions that are not confirmed. Done when each person has a line with instrument, tax moment and "confirmed by" (empty for now).
 3. **Fix the terms.** Vesting, cliff, price, exercise, leaving, exit. Read `references/leavers-and-employment.md` before you write the leaver rule. The default keeps vested rights. If the founder or an investor wants to take them away, show the German judgment and mark it for the lawyer.
 4. **Build the option book.** Copy `assets/option-book.example.json` to `startup/team/equity/book.json`, replace every value and run `check`. An error stops the work: a grant above the pool or without a board date is not a detail. Read `references/numbers-and-explaining.md` for the fields.
 5. **Draft the set.** Start each document with `document.py start`, fill it from the book and the brief, run `check`. Use one plan, not both. Order and form: `references/form-by-country.md`. Leave a field empty rather than guess, and list it.
@@ -83,7 +90,7 @@ python3 scripts/cookbook_tool.py run cap-table mine=50 pre=4000000 inv=1000000 p
 
 Markdown is enough to read, correct and discuss. When the founder asks for a file to sign or send, use `--pdf` in place of `--md`; `--docx` makes a Word file if the other side wants one.
 
-If the founder's project is elsewhere, use absolute paths. Without Python: fill the templates by hand, divide the units by the months of vesting for the schedule, and go through the error list in the head of `scripts/option_book.py`. A CSV of grants has the columns of `assets/grants.example.csv`.
+If the founder's project is elsewhere, use absolute paths. Amounts may be written `1.5` or `1,5`; `1,500` is refused. If units were exercised, give `exercised_on`. Without Python: fill the templates by hand, divide the units by the months of vesting for the schedule, and go through the error list in the head of `scripts/option_book.py`. A CSV of grants has the columns of `assets/grants.example.csv`.
 
 | Template | For | Form |
 |---|---|---|
@@ -112,7 +119,7 @@ Add the choice, its reason and its open points to `startup/decisions.md`. In the
 ## Quality bar
 
 - [ ] The instrument fits the legal form and every person's country and contract.
-- [ ] Each scheme condition has a source and "confirmed" or "not confirmed".
+- [ ] Each scheme condition has an official page, the day it was read, and "confirmed" or "not confirmed".
 - [ ] `option_book.py check` shows no error, and every point to check was answered or passed to an adviser.
 - [ ] Units, price and dates are the same in the book, the grant, the resolution and the explanation.
 - [ ] Grants come after the shareholders' decision, the register entry where needed, and the board resolution.
@@ -142,4 +149,4 @@ Refuse to put an earlier date on a grant or to hide preferences from the team. E
 
 ## Sources
 
-`references/sources.md` lists every page opened, with the date and what could not be read. Laws change: before the review, open the page for the founder's country again.
+`references/sources.md` lists the pages behind the references. Laws change: `references/official-sources.md` says where to read what applies on the day.

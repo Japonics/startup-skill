@@ -100,7 +100,8 @@ Refunds, complaints and the withdrawal function: `returns-and-refunds`. Payment 
 - **Ask:** nothing for this vacancy. The old Polish line "I consent to the processing of my personal data for recruitment" is not needed for the data listed in the Labour Code.
 - **Later vacancies:** C7, optional, with a period the founder chooses and keeps (12 months is a rule of thumb). A calendar job deletes at the end.
 - **CV screening software:** say it is used. Automated decisions fall under GDPR Art. 22, and recruitment AI is a high-risk use under the AI Act: `ai-act-check` before switching it on.
-- **Do not ask:** photo, date of birth, marital status, children, nationality (ask "do you have the right to work in [country]"), health, criminal record without a legal ground.
+- **Pay:** ask for expected pay at most. Never current or earlier pay, a payslip or "last salary": Directive (EU) 2023/970 Art. 5(2), Poland Labour Code Art. 22¹ § 1(6). State the starting pay or its range yourself.
+- **Do not ask:** current or earlier pay, photo, date of birth, marital status, children, nationality (ask "do you have the right to work in [country]"), health, criminal record without a legal ground.
 - **Where it goes:** a form tool or shared inbox is a recipient. More in `first-hire`.
 
 ## 10. File upload
@@ -129,6 +130,7 @@ Test each field with one sentence: "Without [field] we cannot [what the person a
 | Postal address | delivery, invoice | contact, demo |
 | Gender, title | almost nothing | everywhere. Write to people by name |
 | National identity number | tax or payroll duty | any form on a website |
+| Current or earlier pay | nothing: an employer may not ask | job application. Expected pay, if you need it |
 | Company size, budget, role | nothing the person asked for | demo: optional at most |
 | "How did you hear about us" | useful to you | always optional |
 

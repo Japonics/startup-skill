@@ -37,7 +37,7 @@ Their advice, in our words:
 
 What changes in Europe:
 
-- **Consumers already have a way out.** For distance contracts with consumers there is a 14-day right of withdrawal (Directive 2011/83/EU Art. 9), with the digital-content exception in Art. 16(m). A "14-day money-back guarantee" to consumers is partly the law restated. Do not present a legal right as a special favour.
+- **Consumers already have a way out.** For distance contracts with consumers there is a 14-day right of withdrawal (Directive 2011/83/EU Art. 9). For a service such as online software the consumer who asked for an early start and then withdraws pays only the share already provided (Art. 14(3)), and the right ends only on full performance (Art. 16(1)(a)). The exception in Art. 16(1)(m) is for digital content such as a download. A "14-day money-back guarantee" to consumers is partly the law restated. Do not present a legal right as a special favour.
 - **Auto-converting and auto-renewing contracts need care.** For consumers the duration, renewal and termination conditions must be stated before they are bound (Art. 6(1)(o)), and the paid step needs a clearly labelled order button (Art. 8(2)). National laws add rules on renewal and cancellation. For businesses the contract governs, but a pilot that silently becomes a twelve-month commitment will be disputed. Put the conversion in a sentence the customer initials, and have a lawyer check the clause. Blomfield's own advice to accept nearly any contract change the customer asks for was given for the United States; get local legal advice before signing or offering unusual liability terms.
 - **Buying habits.** European mid-sized and public buyers often need a written offer, a purchase order and a supplier registration before any payment, even a small one. Ask about the steps in the first conversation.
 - **Pilots touch personal data.** If the pilot runs on the customer's customer or employee data, a data processing agreement under GDPR Art. 28 is needed before the data moves. See `data-processing-agreement`.
@@ -103,7 +103,7 @@ Rules that stop a discount becoming the price:
 1. **The full price is always written down**, on the offer, the contract and the invoice, with the discount as a separate line and an end date.
 2. **Trade, do not give.** If the price moves, something else moves: scope, term, payment timing, the reference.
 3. **One person decides**, with a limit written in the sheet (for example "up to 20% for six months, founder only").
-4. **No public discount calendar.** Regular sales teach buyers to wait, and for consumer goods trigger the prior-price rule (see `eu-price-display.md`).
+4. **No public discount calendar.** Regular sales teach buyers to wait, and for consumer goods trigger the 30-day prior-price rule, in some countries for services as well (see `eu-price-display.md`, section 3).
 5. **No fake deadlines.** A stated end date is kept. To consumers a false "only until Friday" is a prohibited practice (Directive 2005/29/EC Annex I point 7).
 6. **Reduce scope before price.** A smaller package at a lower price protects the value of the full one.
 7. **Prefer a credit to a cut.** "The pilot fee is credited against the first month" rewards continuing without lowering the price.
@@ -132,7 +132,7 @@ Guidance:
 
 - Put the term in the offer and on the invoice: for example 14 days from the invoice date.
 - For pilots and first customers ask for payment in advance or at the start of each period.
-- Without an agreed term, statutory interest starts 30 days after the invoice is received, with €40 fixed compensation per late invoice as the minimum in Directive 2011/7/EU (Poland and the United Kingdom use steps by invoice amount: `b2b-contracts`). Large buyers often impose longer terms: ask before agreeing a price that assumes prompt payment.
+- Without an agreed term, statutory interest starts 30 days after the invoice is received, with a fixed compensation per late invoice (Directive 2011/7/EU Art. 6; read the amount in the national act, some countries use steps by invoice amount: `b2b-contracts`). Large buyers often impose longer terms: ask before agreeing a price that assumes prompt payment.
 - A price in a currency other than the founder's adds exchange risk and bank fees. State the currency in the offer.
 - Invoicing rules (mandatory fields, e-invoicing systems) are national: see `payments-europe` and `startup-taxes-europe`.
 

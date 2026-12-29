@@ -118,17 +118,39 @@ def links(args):
         print(f"{place}: {urlunsplit(parts._replace(query=urlencode(tags)))}{note}")
 
 
+def parse_number(raw):
+    """1500, 1500.50, 1500,50, 1.500,50 and 1,500.50 are clear. 1,500 and 1.500 are not, so they are refused."""
+    clean = re.sub(r"[\s\u00a0\u202f_']", "", raw or "")
+    if re.fullmatch(r"[-+]?[1-9]\d{0,2}[.,]\d{3}", clean):
+        raise ValueError(f"'{raw}' can mean two numbers: write {re.sub('[.,]', '', clean)} or {float(clean.replace(',', '.'))}")
+    if re.fullmatch(r"\d*\.?\d+|\d+\.", clean):
+        return float(clean)
+    if re.fullmatch(r"\d+,(\d{1,2}|\d{4,})|0,\d+", clean):
+        return float(clean.replace(",", "."))
+    if re.fullmatch(r"\d{1,3}(\.\d{3})+,\d+", clean):
+        return float(clean.replace(".", "").replace(",", "."))
+    if re.fullmatch(r"\d{1,3}(,\d{3})+\.\d+|\d{1,3}(,\d{3}){2,}", clean):
+        return float(clean.replace(",", ""))
+    if re.fullmatch(r"\d{1,3}(\.\d{3}){2,}", clean):
+        return float(clean.replace(".", ""))
+    raise ValueError(f"'{raw}' is not a number of zero or more")
+
+
+def amount(raw):
+    try:
+        return parse_number(raw)
+    except ValueError as error:
+        raise argparse.ArgumentTypeError(str(error))
+
+
 def number(row, field, line):
-    text = (row.get(field) or "").strip().replace(",", ".")
+    text = (row.get(field) or "").strip()
     if not text:
         return None
     try:
-        value = float(text)
-    except ValueError:
-        sys.exit(f"Row {line}: '{text}' in column '{field}' is not a number")
-    if not 0 <= value < float("inf"):
-        sys.exit(f"Row {line}: column '{field}' must be zero or more")
-    return value
+        return parse_number(text)
+    except ValueError as error:
+        sys.exit(f"Row {line}, column '{field}': {error}")
 
 
 def verdict(total):
@@ -214,12 +236,10 @@ def main():
 
     three = commands.add_parser("report", help="what each place brought")
     three.add_argument("log")
-    three.add_argument("--rate", type=float, required=True, help="what an hour of the founder's work costs")
+    three.add_argument("--rate", type=amount, required=True, help="what an hour of the founder's work costs")
     three.set_defaults(run=report)
 
     args = parser.parse_args()
-    if args.command == "report" and not 0 <= args.rate < float("inf"):
-        parser.error("--rate must be zero or more")
     args.run(args)
 
 

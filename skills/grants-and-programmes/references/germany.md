@@ -8,7 +8,7 @@ Three levels and no single counter: the federal state (EXIST, KfW loans, INVEST)
 
 ## Order of documents
 
-In Germany the sequence decides more often than the content. EXIST: no company before funding starts. KfW and Länder schemes: apply before spending. INVEST: both applications before the investment agreement is signed. Gründungszuschuss: talk to the agency before resigning. One signature too early loses the money.
+In Germany the sequence decides more often than the content. EXIST: no company before funding starts. KfW and Länder schemes: apply before spending. INVEST: first investment only, and both applications before the investment agreement is signed. Gründungszuschuss: talk to the agency before resigning. One signature too early loses the money.
 
 ## Programmes
 
@@ -53,9 +53,10 @@ In Germany the sequence decides more often than the content. EXIST: no company b
 - **For**: business angels, directly or through an own investment company, and young, small, innovative companies. Innovation is shown by the sector, a patent, a recent public R&D grant or prize, or a short expert report.
 - **How applying works**: the company applies first and gets a certificate of eligibility; then the investor applies; only then may the contracts be signed. For an investment in a company still to be founded, the investor applies first.
 - **Takes**: a minimum investment and holding period for the investor; de minimis rules can cap the subsidy.
-- **Typical mistake**: signing or transferring the money before both applications are in.
+- **First investment only**: the investor must not already hold shares in the company. Follow-on investments are not supported, so an angel from an earlier round brings nothing here.
+- **Typical mistakes**: signing or transferring the money before both applications are in; promising the subsidy to an existing shareholder.
 - **Open**: https://www.bafa.de/DE/Wirtschaft/Beratung_Finanzierung/Invest/invest_node.html
-- **Read there now**: is the guideline in force and until when (this scheme has been extended from period to period, so ask BAFA before promising it to an investor); rate; minimum and maximum investment; age limit of the company.
+- **Read there now**: the end date of the guideline (Richtlinie) and whether a decision, not only an application, must fall before it. If the end date is near or past, look for an extension on the page and ask BAFA in writing before promising anything to an investor; rate; minimum and maximum investment; age limit of the company.
 
 ### Gründungsstipendium NRW
 
@@ -78,7 +79,7 @@ In Germany the sequence decides more often than the content. EXIST: no company b
 
 ### Others
 
-- **Mikromezzaninfonds**: mezzanine capital for small and young companies, with a fixed fee and a share of profit instead of voting rights, through the guarantee companies of each Land. Not opened for this skill: ask the Bürgschaftsbank or MBG of the Land.
+- **Mikromezzaninfonds**: mezzanine capital for small and young companies, with a fixed fee and a share of profit instead of voting rights, through the guarantee companies of each Land. Ask the Bürgschaftsbank or MBG of the Land.
 - **High-Tech Gründerfonds** (https://www.htgf.de/en/): a venture fund with public and corporate money that takes equity. See `fundraising-strategy`.
 - **Any other Land**: find the Förderbank and the start-up centre of the chamber of commerce (IHK), and search https://www.foerderdatenbank.de/ by Land and target group.
 

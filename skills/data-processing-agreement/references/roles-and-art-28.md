@@ -1,6 +1,6 @@
 # Roles, and Article 28 item by item
 
-Checked on 24 December 2026. Not yet reviewed by a lawyer. Article numbers are from Regulation (EU) 2016/679 (GDPR). The UK GDPR has the same article numbers and wording for these points; check it separately all the same.
+Open the text behind each rule before you rely on it (links here and in `official-sources.md`), check that it applies today, and write the page and the day into the result. Not reviewed by a lawyer. Article numbers are from Regulation (EU) 2016/679 (GDPR). The UK GDPR has the same article numbers and wording for these points; check it separately all the same.
 
 ## Contents
 
@@ -79,7 +79,7 @@ From Guidelines 07/2020 (final version after consultation), which the authoritie
 | The period | The contract states the time for approval or objection and how the parties communicate about it. It must be reasonable for the type and complexity of processing | paragraph 158 |
 | After an objection | The contract states what happens next, for example a time within which the parties decide whether processing ends | paragraph 158 |
 | Liability | The processor stays fully liable to the controller for its sub-processors | Art. 28(4); paragraph 159 |
-| The whole chain | The controller should have the identity (name, address, contact person) of all processors and sub-processors, all the way down, readily available at all times, whatever the risk. The processor should provide this proactively and keep it current | EDPB Opinion 22/2024, adopted 7 October 2024, executive summary |
+| The whole chain | The controller should have the identity (name, address, contact person) of all processors and sub-processors, all the way down, readily available at all times, whatever the risk. The processor should provide this proactively and keep it current | EDPB [Opinion 22/2024](https://www.edpb.europa.eu/system/files/2024-10/edpb_opinion_202422_relianceonprocessors-sub-processors_en.pdf), executive summary |
 | Transfers | Each onward transfer outside the EEA needs its own tool, and the controller remains responsible for checking it | Opinion 22/2024; Art. 44 |
 
 Usual numbers in SaaS practice (commercial choices, not law): 14 to 30 days' notice of a new sub-processor; notice by email to the account owner or by a subscribable page; on an unresolved objection the customer may end the contract before the change takes effect and gets back the unused prepaid fee.
@@ -94,8 +94,8 @@ What a good list entry holds: legal entity and country; the service it provides;
 | de | Auftragsverarbeitungsvertrag (AVV), Vertrag zur Auftragsverarbeitung | Customers often send their own form and expect a detailed measures annex ("TOM") |
 | fr | contrat de sous-traitance (de données personnelles) | "Sous-traitant" means processor. CNIL publishes guidance and sample clauses |
 | nl | verwerkersovereenkomst | |
-| ee | Look up the term AKI uses on aki.ee | We did not confirm the Estonian term while writing |
-| uk | data processing agreement or addendum | UK GDPR Art. 28. The Commission's clauses are an EU instrument: see `commission-clauses-how-to.md`, section 5 |
+| ee | Look up the term AKI uses on aki.ee | Open the Estonian text of the GDPR on EUR-Lex, Art. 28, and take the word for processor ("volitatud töötleja") and contract from there |
+| uk | data processing agreement or addendum | UK GDPR Art. 28. The Commission's clauses are an EU instrument: see `commission-clauses-how-to.md`, section 7 |
 | other | Search the national authority's site for its Art. 28 template | Several authorities publish one. The Commission's clauses are available in every EU language |
 
 ## 6. Worked example (made up)

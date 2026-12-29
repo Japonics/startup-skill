@@ -5,7 +5,7 @@
       {
         "title": "App Review Guidelines",
         "url": "https://developer.apple.com/app-store/review/guidelines/",
-        "note": "Last updated 16 October 2026 by Apple's note. All rule numbers in this skill.",
+        "note": "All rule numbers in this skill.",
         "opened": "2026-12-25"
       },
       {
@@ -170,7 +170,7 @@
       {
         "title": "Apps in the EU",
         "url": "https://developer.apple.com/support/apps-in-the-eu",
-        "note": "Terms since 1 October 2026, marketplaces, web distribution, notarisation.",
+        "note": "Terms, marketplaces, web distribution, notarisation.",
         "opened": "2026-12-25"
       },
       {
@@ -573,11 +573,11 @@
       {
         "title": "Digital Markets Act, Regulation (EU) 2022/1925",
         "url": "https://eur-lex.europa.eu/eli/reg/2022/1925/oj",
-        "note": "Arts 5(4), 5(5), 5(7), 6(4). Same way.",
+        "note": "Arts 5(4), 5(5), 5(7), 6(4).",
         "opened": "2026-12-25"
       },
       {
-        "title": "Commission: fine for Google, 23 July 2026",
+        "title": "Commission: decision on steering in Google Play",
         "url": "https://digital-markets-act.ec.europa.eu/commission-fines-google-eur890-million-breaches-digital-markets-act-2026-07-23_en",
         "note": "Limits on steering in Google Play.",
         "opened": "2026-12-25"
@@ -585,43 +585,43 @@
       {
         "title": "Implementing Regulation (EU) 282/2011",
         "url": "https://eur-lex.europa.eu/eli/reg_impl/2011/282/oj",
-        "note": "Art. 9a, added by Regulation 1042/2013. Same way.",
+        "note": "Art. 9a.",
         "opened": "2026-12-25"
       },
       {
         "title": "Consumer Rights Directive 2011/83/EU",
         "url": "https://eur-lex.europa.eu/eli/dir/2011/83/oj",
-        "note": "Arts 11a and 16(m), consolidated text. Same way.",
+        "note": "Arts 11a and 16(1)(m).",
         "opened": "2026-12-25"
       },
       {
         "title": "Digital Content Directive (EU) 2019/770",
         "url": "https://eur-lex.europa.eu/eli/dir/2019/770/oj",
-        "note": "Conformity. Same way.",
+        "note": "Conformity.",
         "opened": "2026-12-25"
       },
       {
         "title": "ePrivacy Directive 2002/58/EC",
         "url": "https://eur-lex.europa.eu/eli/dir/2002/58/oj",
-        "note": "Art. 5(3), consolidated text of 2009. Same way.",
+        "note": "Art. 5(3).",
         "opened": "2026-12-25"
       },
       {
         "title": "European Accessibility Act, Directive (EU) 2019/882",
         "url": "https://eur-lex.europa.eu/eli/dir/2019/882/oj",
-        "note": "Arts 2(2)(f), 4(5). Same way.",
+        "note": "Arts 2(2)(f), 4(5).",
         "opened": "2026-12-25"
       },
       {
         "title": "GDPR, Regulation (EU) 2016/679",
         "url": "https://eur-lex.europa.eu/eli/reg/2016/679/oj",
-        "note": "Art. 8. Same way.",
+        "note": "Art. 8.",
         "opened": "2026-12-25"
       },
       {
         "title": "Cyber Resilience Act, Regulation (EU) 2024/2847",
         "url": "https://eur-lex.europa.eu/eli/reg/2024/2847/oj",
-        "note": "Art. 3, definition. Same way.",
+        "note": "Art. 3, definition.",
         "opened": "2026-12-25"
       },
       {
@@ -633,7 +633,7 @@
       {
         "title": "Commission: EU age verification app",
         "url": "https://digital-strategy.ec.europa.eu/en/news/commission-urges-member-states-rollout-eu-age-verification-app",
-        "note": "Recommendation of April 2026.",
+        "note": "Recommendation on proof of age.",
         "opened": "2026-12-25"
       },
       {
@@ -651,19 +651,25 @@
       {
         "title": "UK: DMCC Act 2024, Part 4, Chapter 2",
         "url": "https://www.legislation.gov.uk/ukpga/2024/13/part/4/chapter/2",
-        "note": "Subscription contracts, not in force on the day read.",
+        "note": "Subscription contracts; the page shows whether each section has started.",
         "opened": "2026-12-25"
       },
       {
         "title": "UK: response on subscription contracts",
         "url": "https://www.gov.uk/government/consultations/consultation-on-the-implementation-of-the-new-subscription-contracts-regime/outcome/government-response-to-consultation-on-the-implementation-of-the-new-subscription-contracts-regime-web-accessible-version",
-        "note": "Expected start named there. Reports of a change could not be confirmed.",
+        "note": "Government response on the subscription rules.",
         "opened": "2026-12-25"
+      },
+      {
+        "title": "UK: Consumer Subscription Contracts Regulations, SI 2026/1275",
+        "url": "https://www.legislation.gov.uk/uksi/2026/1275/made",
+        "note": "Ending a contract online, information and notices for subscriptions.",
+        "opened": "2026-12-28"
       },
       {
         "title": "UK: DMCC Act 2024 (Commencement No. 4) Regulations 2026, SI 2026/1365",
         "url": "https://www.legislation.gov.uk/uksi/2026/1365/made",
-        "note": "Reg. 2: the subscription contracts chapter starts on 1 January 2027.",
+        "note": "Reg. 2: start of the subscription contracts chapter.",
         "opened": "2026-12-25"
       }
     ]

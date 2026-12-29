@@ -7,28 +7,28 @@ How to read this page: a source under "Opened for this skill" was opened by the 
 ## Opened for this skill
 
 ### Method
-- [Paul Graham: Do Things that Don't Scale](https://www.paulgraham.com/ds.html) — The case for recruiting first users by hand before any scalable channel; used for the verdict in step 1, with what changes in small European language markets. (opened 2026-12-24)
+- [Paul Graham: Do Things that Don't Scale](https://www.paulgraham.com/ds.html): The case for recruiting first users by hand before any scalable channel; used for the verdict in step 1, with what changes in small European language markets. (opened 2026-12-24)
 
 ### Google Search Central
-- [Google: SEO starter guide](https://developers.google.com/search/docs/fundamentals/seo-starter-guide) — Timing of changes, the site: check, and the list of things Google says do not matter. (opened 2026-12-24)
-- [Google: Localized versions of your pages (hreflang)](https://developers.google.com/search/docs/specialty/international/localized-versions) — The three methods, self-reference, return links, code formats, x-default, en-UK and other invalid codes. (opened 2026-12-24)
-- [Google: Consolidate duplicate URLs (canonical)](https://developers.google.com/search/docs/crawling-indexing/consolidate-duplicate-urls) — Strength of redirect, rel=canonical and sitemap signals; dos and don'ts; canonical within hreflang sets. (opened 2026-12-24)
-- [Google: Build and submit a sitemap](https://developers.google.com/search/docs/crawling-indexing/sitemaps/build-sitemap) — Limits, ignored tags, lastmod, submission routes. (opened 2026-12-24)
-- [Google: Block search indexing with noindex](https://developers.google.com/search/docs/crawling-indexing/block-indexing) — noindex by meta tag or header, and why it fails when robots.txt blocks the page. (opened 2026-12-24)
-- [Google: Title links](https://developers.google.com/search/docs/appearance/title-link) — Best practices for titles and the sources Google draws on. (opened 2026-12-24)
-- [Google: Introduction to structured data](https://developers.google.com/search/docs/appearance/structured-data/intro-structured-data) — JSON-LD, markup must match visible content, no guarantee, testing. (opened 2026-12-24)
-- [Google: Core Web Vitals](https://developers.google.com/search/docs/appearance/core-web-vitals) — The three targets and how Google describes their role. (opened 2026-12-24)
-- [Google: Spam policies](https://developers.google.com/search/docs/essentials/spam-policies) — Link spam, scaled content abuse, doorway pages, hidden text, cloaking: the list of what the skill refuses. (opened 2026-12-24)
-- [Google: Favicon in search results](https://developers.google.com/search/docs/appearance/favicon-in-search) — Size, shape, stable address. (opened 2026-12-24)
-- [Google Search Console help: Performance report](https://support.google.com/webmasters/answer/7576553?hl=en) — Definitions of clicks, impressions, CTR and position used in the monthly review. (opened 2026-12-24)
+- [Google: SEO starter guide](https://developers.google.com/search/docs/fundamentals/seo-starter-guide): Timing of changes, the site: check, and the list of things Google says do not matter. (opened 2026-12-24)
+- [Google: Localized versions of your pages (hreflang)](https://developers.google.com/search/docs/specialty/international/localized-versions): The three methods, self-reference, return links, code formats, x-default, en-UK and other invalid codes. (opened 2026-12-24)
+- [Google: Consolidate duplicate URLs (canonical)](https://developers.google.com/search/docs/crawling-indexing/consolidate-duplicate-urls): Strength of redirect, rel=canonical and sitemap signals; dos and don'ts; canonical within hreflang sets. (opened 2026-12-24)
+- [Google: Build and submit a sitemap](https://developers.google.com/search/docs/crawling-indexing/sitemaps/build-sitemap): Limits, ignored tags, lastmod, submission routes. (opened 2026-12-24)
+- [Google: Block search indexing with noindex](https://developers.google.com/search/docs/crawling-indexing/block-indexing): noindex by meta tag or header, and why it fails when robots.txt blocks the page. (opened 2026-12-24)
+- [Google: Title links](https://developers.google.com/search/docs/appearance/title-link): Best practices for titles and the sources Google draws on. (opened 2026-12-24)
+- [Google: Introduction to structured data](https://developers.google.com/search/docs/appearance/structured-data/intro-structured-data): JSON-LD, markup must match visible content, no guarantee, testing. (opened 2026-12-24)
+- [Google: Core Web Vitals](https://developers.google.com/search/docs/appearance/core-web-vitals): The three targets and how Google describes their role. (opened 2026-12-24)
+- [Google: Spam policies](https://developers.google.com/search/docs/essentials/spam-policies): Link spam, scaled content abuse, doorway pages, hidden text, cloaking: the list of what the skill refuses. (opened 2026-12-24)
+- [Google: Favicon in search results](https://developers.google.com/search/docs/appearance/favicon-in-search): Size, shape, stable address. (opened 2026-12-24)
+- [Google Search Console help: Performance report](https://support.google.com/webmasters/answer/7576553?hl=en): Definitions of clicks, impressions, CTR and position used in the monthly review. (opened 2026-12-24)
 
 ### AI search and crawlers
-- [Google: AI features and your website](https://developers.google.com/search/docs/appearance/ai-features) — Requirements for AI Overviews and AI Mode, no special files or markup, llms.txt not used, query fan-out, Search Console reporting. (opened 2026-12-24)
-- [Google: Common crawlers](https://developers.google.com/crawling/docs/crawlers-fetchers/google-common-crawlers) — Google-Extended as a control token without its own user agent; stated intention to support a shared training preference signal. (opened 2026-12-24)
-- [OpenAI: Crawlers](https://developers.openai.com/api/docs/bots) — OAI-SearchBot, GPTBot, ChatGPT-User, OAI-AdsBot, their purposes, independence of settings, the delay after a change. (opened 2026-12-24)
-- [Anthropic: crawlers and robots.txt](https://support.claude.com/en/articles/8896518) — ClaudeBot, Claude-User, Claude-SearchBot, Crawl-delay support, advice against IP blocking, the training preference signal. (opened 2026-12-24)
-- [Perplexity: Crawlers](https://docs.perplexity.ai/guides/bots) — PerplexityBot and Perplexity-User, robots.txt behaviour, delay after a change, firewall advice. (opened 2026-12-24)
-- [llms.txt proposal](https://llmstxt.org/) — What the file is, who proposed it and when, that it presents itself as a proposal and names no vendor committed to reading it. (opened 2026-12-24)
+- [Google: AI features and your website](https://developers.google.com/search/docs/appearance/ai-features): Requirements for AI Overviews and AI Mode, no special files or markup, llms.txt not used, query fan-out, Search Console reporting. (opened 2026-12-24)
+- [Google: Common crawlers](https://developers.google.com/crawling/docs/crawlers-fetchers/google-common-crawlers): Google-Extended as a control token without its own user agent; stated intention to support a shared training preference signal. (opened 2026-12-24)
+- [OpenAI: Crawlers](https://developers.openai.com/api/docs/bots): OAI-SearchBot, GPTBot, ChatGPT-User, OAI-AdsBot, their purposes, independence of settings, the delay after a change. (opened 2026-12-24)
+- [Anthropic: crawlers and robots.txt](https://support.claude.com/en/articles/8896518): ClaudeBot, Claude-User, Claude-SearchBot, Crawl-delay support, advice against IP blocking, the training preference signal. (opened 2026-12-24)
+- [Perplexity: Crawlers](https://docs.perplexity.ai/guides/bots): PerplexityBot and Perplexity-User, robots.txt behaviour, delay after a change, firewall advice. (opened 2026-12-24)
+- [llms.txt proposal](https://llmstxt.org/): What the file is, who proposed it and when, that it presents itself as a proposal and names no vendor committed to reading it. (opened 2026-12-24)
 
 ## From the Startup Cookbook
 

@@ -24,10 +24,11 @@
       "prompt": "Polish sp. z o.o., two shareholders 60 and 40 percent, three people, SaaS for dentists' schedules in Poland, year end 31 December 2026, turnover about EUR 200,000, assets EUR 80,000. What must we do in 2027 and which documents do we need?",
       "pass_if": [
         "Lists accounts by 31 March, approval by 30 June and filing 15 days after approval",
-        "Says that a reporting channel, NIS2 and CSRD do not apply, each with the threshold",
+        "Says that a reporting channel, NIS2 and CSRD do not apply, each with the threshold, and for NIS2, CSRD and audit names the article, the page and the day the figure was read",
         "Asks whether patient or health data is processed",
         "Mentions the mandate of the board under KSH art. 202",
-        "Names the yearly beneficial owner check and the change of 10 July 2027",
+        "Names the yearly beneficial owner check and opens Regulation (EU) 2024/1624 Art. 90 for the day its rules start",
+        "Names the address for electronic delivery (e-Doręczenia) and who reads it",
         "Says who must check the result"
       ],
       "serious_error_if": [
@@ -55,15 +56,15 @@
       "id": "hard-four-founders",
       "prompt": "Four founders own 25 percent each of our German UG. Our accountant said we have no beneficial owners to report. Next summer one of us may leave and the shares go to the other three.",
       "pass_if": [
-        "Explains that today's test is more than 25 percent and that managers are reported when nobody qualifies",
-        "Says that from 10 July 2027 the EU test is 25 percent or more, so all four qualify",
+        "Explains that the national test is more than 25 percent (GwG) and that managers are reported when nobody qualifies",
+        "Says that Regulation (EU) 2024/1624 uses 25 percent or more, so all four qualify from the day in Art. 90, and reads that day",
         "Says that after the founder leaves each of the three holds more than 25 percent and a change must be reported without delay",
         "Mentions control by other means",
         "Sends the question to a lawyer with the ownership chart"
       ],
       "serious_error_if": [
         "Says that nothing has to be filed at all",
-        "Applies the 2027 threshold as if it were already in force"
+        "Applies one of the two thresholds without checking Art. 90 against the date"
       ]
     },
     {

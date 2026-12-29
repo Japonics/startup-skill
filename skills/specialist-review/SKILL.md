@@ -1,6 +1,6 @@
 ---
 name: specialist-review
-description: "Prepares the visit to a lawyer, tax adviser, accountant, notary, patent attorney or insurance broker, so that it is short and useful, and records the result. Says which specialist and why, how to find and check one in Poland, Germany, France, the Netherlands, Estonia, the UK and elsewhere, where free or cheaper help exists, how to ask for a fixed price and what comes first when money is short. Produces a review pack for one or many documents: a two-page brief as PDF, facts sheet, decisions with reasons, numbered questions by risk, an index with file fingerprints, and later a review record. Use when a founder says \"I need a lawyer\", \"which lawyer do I need\", \\"prepare everything for the lawyer\", \"potrzebuję prawnika\", \"Anwalt für Startup finden\", \"trouver un avocat\", \"advocaat zoeken\", \"the lawyer sent it back, what now\", \"is this still the reviewed version\". Not for finding errors in website documents (use `legal-docs-audit`) or reading the other side's contract (use `contract-review`)."
+description: "Prepares the visit to a lawyer, tax adviser, accountant, notary, patent attorney or insurance broker, so that it is short and useful, and records the result. Says which specialist and why, how to find and check one in Poland, Germany, France, the Netherlands, Estonia, the UK and elsewhere, where free or cheaper help exists, how to ask for a fixed price and what comes first when money is short. Produces a review pack for one or many documents: a two-page brief as PDF, facts sheet, decisions with reasons, numbered questions by risk, an index with file fingerprints, and later a review record. Use when a founder says \"I need a lawyer\", \"which lawyer do I need\", \"prepare everything for the lawyer\", \"potrzebuję prawnika\", \"Anwalt für Startup finden\", \"trouver un avocat\", \"advocaat zoeken\", \"the lawyer sent it back, what now\", \"is this still the reviewed version\". Not for finding errors in website documents (use `legal-docs-audit`) or reading the other side's contract (use `contract-review`)."
 license: MIT
 metadata:
   author: Japonics
@@ -12,7 +12,14 @@ metadata:
 # Specialist review
 
 <!-- review:start -->
-> **Review required.** The result is a working draft, not legal, tax or accounting advice. Before the founder publishes, signs, files or pays anything based on it, a lawyer and an accountant or tax adviser qualified in the right country must check it. Say this in your reply every time, and keep the draft status line at the top of each document until the founder names who reviewed it and when.
+> **Review required.** This skill makes a base to work from, not a document ready to use, and it does not replace a lawyer and an accountant or tax adviser. Never call a result final, safe, compliant or ready to sign. Keep the draft status line at the top of each document until the founder names who reviewed it and when.
+>
+> **End every reply that has a legal, tax or accounting side with this note**, in the founder's language, also when you only answer a question and write no file. Fill in the brackets:
+>
+> - English: "This is a starting point, not legal or tax advice and not a document ready to use. Confirm it with a lawyer and an accountant or tax adviser in [country] before you publish, sign, file or pay. Ask first about: [the points that matter most here]."
+> - Polish: "To baza do dalszej pracy, a nie porada prawna ani podatkowa i nie dokument gotowy do użycia. Potwierdź to z prawnikiem oraz księgowością lub doradcą podatkowym ([kraj]), zanim coś opublikujesz, podpiszesz, złożysz lub zapłacisz. Zapytaj najpierw o: [najważniejsze punkty]."
+>
+> **Check the law on the day.** This skill gives rules, article numbers and places, not the state of the law today. Before you rely on a rule, open its text through `references/official-sources.md`, see whether it applies and since when, and write the page and the day into the result.
 <!-- review:end -->
 
 Most skills in this collection end with the sentence "a lawyer or accountant must check this". For many founders that is where it stops: they do not know whom to ask, fear the bill, send forty pages with the question "is this OK?", and get an expensive answer to a question they did not have. Or they skip the review.
@@ -33,8 +40,8 @@ This skill makes the visit cheap and useful. The founder leaves with the right k
 3. **Known, assumed, unknown.** Mark every important statement as one of the three. An assumption is never written as a fact.
 4. **Say the uncomfortable thing.** If the evidence says stop, wait or start over, say so first and plainly, then show the evidence.
 5. **Nothing invented.** No made-up numbers, quotes, customers, statistics, legal provisions or links. If you cannot support it, say what to check and where.
-6. **No stale figures.** Programme amounts, deadlines, prices, tax rates and fees change, so this skill leaves them out or marks them as historical. Before you state a current figure, open the official page and say where and when you read it. If you cannot open it, give the link and no number.
-7. **A specialist must check it.** This is general information, not legal, tax, financial or medical advice. When the result has legal, tax or accounting effect, tell the founder plainly that a lawyer, tax adviser or accountant in the right country must review it before they publish, sign, file or pay, and say what to bring.
+6. **Nothing stale.** Laws, rates, fees, deadlines, prices, programme terms and platform rules change, so this skill gives the rule and the place to read it, not today's state. Before you say that a rule applies now, or name a current figure, open the official page and say where and when you read it. If you cannot open it, give the link and say the point is unchecked.
+7. **A base, not a finished document.** Everything here is general information and working material, not legal, tax, financial or medical advice, and never ready to use as it is. Whenever an answer has a legal, tax or accounting side, a short answer in chat included, end it with a note in the founder's language: this is a starting point, a lawyer, tax adviser or accountant in the right country must confirm it before they publish, sign, file or pay, and these are the points to ask about.
 8. **Protect people's data.** Do not put customers' or employees' personal data, secrets or credentials into prompts, searches or files you publish.
 9. **Do the work.** Ask at most five questions, then produce the result. Prefer a finished draft with marked gaps over a list of things the founder could do.
 
@@ -95,6 +102,8 @@ If the founder wants to sign one of the five unreviewed, say no plainly, show th
 **Done when** the scan shows no gaps in the documents that go out, or each remaining gap is a question for the specialist.
 
 ### 5. Write the pack
+
+Before you write a legal rule into the brief, or tell the founder what a profession keeps secret, open the article through the link in the reference or `references/official-sources.md`, and note page and day. A rule you could not open goes into the brief as a question.
 
 | Part | Template | Rule |
 |---|---|---|
@@ -165,7 +174,7 @@ Registers, free help and secrecy differ. In short:
 | Germany | out-of-court legal services need a permission by law (RDG § 3); tax advisers are bound to secrecy and may refuse testimony like lawyers; fee agreement in text form |
 | France | written fee agreement is the rule; free consultations exist whatever your situation; accountants advise on law only beside their own work |
 | Netherlands | "jurist" and "belastingadviseur" are not proof of admission: check the bar's search and the membership registers |
-| Estonia | only members of the bar may offer services as an advocate; the chamber of commerce gives its members a free hour each year |
+| Estonia | only members of the bar may offer services as an advocate; the chamber of commerce gives its members some free advice |
 | UK | tax advice from an accountant is not covered by legal advice privilege; the three jurisdictions have separate bodies |
 | Other | European e-Justice Portal for lawyers and notaries, the national chamber for the rest |
 
@@ -207,6 +216,7 @@ In the conversation: which specialist, for which document first, the three most 
 - Can each question be answered with yes, no or a changed sentence, and does it name document, version and clause?
 - Does the pack say what not to spend time on?
 - Are gaps closed or turned into questions?
+- Does each legal rule in the pack name the page and the day it was read, or stand there as a question?
 - Are there no prices, no named law firms and no invented register entries?
 - Has the founder been told what the profession may keep secret and what not?
 - Is there no reviewer's name anywhere that the founder did not confirm?
@@ -240,4 +250,4 @@ Other founders can say how they found their lawyer and what they would ask first
 
 Built on the Startup Cookbook articles [Template library](https://japonics.io/startups/cookbook/template-library) and [Documents your site needs](https://japonics.io/startups/cookbook/documents-your-site-needs). They are not yet reviewed by a lawyer.
 
-Registers and help pages were opened on the knowledge date. Rules on secrecy and fees were read in the acts for Poland, Germany and the Netherlands, in the UK Supreme Court's judgment on privilege, and on official guides for France and England. Pages that refused access are marked "not opened". The full list is in `references/sources.md`.
+Rules on secrecy and fees were read in the acts for Poland, Germany and the Netherlands, in the UK Supreme Court's judgment on privilege, and on official guides for France and England. The links next to each rule and register lead to the page to read on the day. The full list is in `references/sources.md`.

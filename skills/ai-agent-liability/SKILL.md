@@ -12,7 +12,14 @@ metadata:
 # AI agent liability
 
 <!-- review:start -->
-> **Review required.** The result is a working draft, not legal, tax or accounting advice. Before the founder publishes, signs, files or pays anything based on it, a lawyer qualified in the right country must check it. Say this in your reply every time, and keep the draft status line at the top of each document until the founder names who reviewed it and when.
+> **Review required.** This skill makes a base to work from, not a document ready to use, and it does not replace a lawyer. Never call a result final, safe, compliant or ready to sign. Keep the draft status line at the top of each document until the founder names who reviewed it and when.
+>
+> **End every reply that has a legal, tax or accounting side with this note**, in the founder's language, also when you only answer a question and write no file. Fill in the brackets:
+>
+> - English: "This is a starting point, not legal or tax advice and not a document ready to use. Confirm it with a lawyer in [country] before you publish, sign, file or pay. Ask first about: [the points that matter most here]."
+> - Polish: "To baza do dalszej pracy, a nie porada prawna ani podatkowa i nie dokument gotowy do użycia. Potwierdź to z prawnikiem ([kraj]), zanim coś opublikujesz, podpiszesz, złożysz lub zapłacisz. Zapytaj najpierw o: [najważniejsze punkty]."
+>
+> **Check the law on the day.** This skill gives rules, article numbers and places, not the state of the law today. Before you rely on a rule, open its text through `references/official-sources.md`, see whether it applies and since when, and write the page and the day into the result.
 <!-- review:end -->
 
 An assistant writes a text and a person uses it. An agent sends the email, places the order, deletes the file. From then on the question is no longer "is the output good" but "who allowed this, who could have stopped it, and who pays".
@@ -33,8 +40,8 @@ This skill turns that question into a design, a table and a contract. The founde
 3. **Known, assumed, unknown.** Mark every important statement as one of the three. An assumption is never written as a fact.
 4. **Say the uncomfortable thing.** If the evidence says stop, wait or start over, say so first and plainly, then show the evidence.
 5. **Nothing invented.** No made-up numbers, quotes, customers, statistics, legal provisions or links. If you cannot support it, say what to check and where.
-6. **No stale figures.** Programme amounts, deadlines, prices, tax rates and fees change, so this skill leaves them out or marks them as historical. Before you state a current figure, open the official page and say where and when you read it. If you cannot open it, give the link and no number.
-7. **A specialist must check it.** This is general information, not legal, tax, financial or medical advice. When the result has legal, tax or accounting effect, tell the founder plainly that a lawyer, tax adviser or accountant in the right country must review it before they publish, sign, file or pay, and say what to bring.
+6. **Nothing stale.** Laws, rates, fees, deadlines, prices, programme terms and platform rules change, so this skill gives the rule and the place to read it, not today's state. Before you say that a rule applies now, or name a current figure, open the official page and say where and when you read it. If you cannot open it, give the link and say the point is unchecked.
+7. **A base, not a finished document.** Everything here is general information and working material, not legal, tax, financial or medical advice, and never ready to use as it is. Whenever an answer has a legal, tax or accounting side, a short answer in chat included, end it with a note in the founder's language: this is a starting point, a lawyer, tax adviser or accountant in the right country must confirm it before they publish, sign, file or pay, and these are the points to ask about.
 8. **Protect people's data.** Do not put customers' or employees' personal data, secrets or credentials into prompts, searches or files you publish.
 9. **Do the work.** Ask at most five questions, then produce the result. Prefer a finished draft with marked gaps over a list of things the founder could do.
 
@@ -47,7 +54,7 @@ For this skill in addition:
 
 ## Before you start
 
-Read what exists: `startup/profile.md`, `startup/legal/ai-act/`, `startup/legal/terms/`, `startup/contracts/`, `startup/legal/data-map/`. If you have the code, look at the tool definitions, the permission checks, the approval logic and the log: they answer more than the founder can.
+Read what exists: `startup/brief.md`, `startup/legal/ai-act/`, `startup/legal/terms/`, `startup/contracts/`, `startup/legal/data-map/`. If you have the code, look at the tool definitions, the permission checks, the approval logic and the log: they answer more than the founder can.
 
 Then ask only what is missing, at most five questions:
 
@@ -85,7 +92,7 @@ Run `python3 scripts/action_risk.py startup/legal/ai-agent/actions.json`. The sc
 
 The strictest fact decides. Discuss each result with the founder. Stricter is always allowed. Looser needs a written reason, a tested control, and from C upwards a lawyer's view. Record it in `assets/action-map.md`.
 
-Level E means now: decisions about a person's job, credit, insurance, benefits, health or education; activities that need a licence; physical effects. Hand over to `ai-act-check` and `regulated-product-check` and leave the action out of the product.
+Level E covers: decisions about a person's job, credit, insurance, benefits, health or education; activities that need a licence; physical effects. Hand over to `ai-act-check` and `regulated-product-check` and leave the action out of the product.
 
 **Done when** every action has a level, a limit, an undo or a repair step, and an owner.
 
@@ -102,6 +109,8 @@ Report the gap plainly: "The approval screen shows a summary written by the mode
 Load `references/who-answers-for-what.md`, and for orders, acceptances and promises also `references/contracts-made-by-agents.md`. Load `references/consumers-data-payments.md` for consumers, personal data or payments, and `references/product-liability.md` if the agent could injure someone, damage property or destroy private data.
 
 Fill `assets/responsibility-table.md`: per action what can go wrong, who is hurt, who answers between the parties, what the injured person can do against whom, and whether that is settled, likely or open.
+
+Before you write a rule into the table, open its article through the link in the reference or `references/official-sources.md`, and note the page and the day. If it does not open, mark the row "unchecked".
 
 **Done when** each action of level B to D has a row and every "open" is a question on the lawyer's list.
 
@@ -165,8 +174,8 @@ Tell the founder in this order: what must be switched off or limited today; what
 `references/country-layer.md` gives for each country what to watch and what to ask. Three points that founders get wrong:
 
 - **Germany:** limits of liability in standard terms are reviewed strictly also between businesses. The annex's clause must be rewritten there by a German lawyer.
-- **Product liability for software:** Directive (EU) 2024/2853 applies to products placed on the market after 8 December 2026. On the knowledge date the national act is in force in Germany and the Netherlands. It is missing in Poland, France and Estonia. The UK is outside. Check the state again.
-- **UK:** separate acts on every point, and a consultation that may bring software into product liability.
+- **Product liability for software:** Directive (EU) 2024/2853 works through a national act, and countries do not carry it out at the same time. Look the country up among the [national measures on EUR-Lex](https://eur-lex.europa.eu/legal-content/EN/NIM/?uri=CELEX:32024L2853) and follow `references/product-liability.md`, section 6. The UK is outside the directive.
+- **UK:** separate acts on every point. Whether software alone is a product there is disputed: read the state of the [Law Commission's project](https://lawcom.gov.uk/project/product-liability/).
 
 ## Tools
 
@@ -202,6 +211,7 @@ In the conversation give the short version: the verdict, a table of actions with
 - Does every tool the agent can call appear in the action map?
 - Is every limit enforced in code outside the model, and did somebody test it?
 - Is each legal statement marked settled, likely or open, with an article or a decision that was opened?
+- Does each article the result depends on carry the page and the day it was read?
 - Does the split in the annex match the terms of service and the settings page?
 - Does the text avoid putting on the user what the provider controls?
 - Are the limits that no contract can remove stated?
@@ -245,4 +255,4 @@ People who already run agents for paying customers know which approvals get clic
 
 Built on the Startup Cookbook articles [AI Act for small companies](https://japonics.io/startups/cookbook/ai-act-for-small-companies) and [Who owns AI output](https://japonics.io/startups/cookbook/who-owns-ai-output). They are not yet reviewed by a lawyer.
 
-The law was read at the source where a page opened: Directives (EU) 2024/2853, 2000/31/EC, 2005/29/EC, 93/13/EEC, 2011/83/EU and (EU) 2015/2366, Regulations (EU) 2016/679, 2024/1689 and 2026/1744, the civil codes of the countries in the version named in the text, UK acts, the UNCITRAL model law, and the decisions in `references/case-law.md`. Every page with the day it was opened is in `references/sources.md`. Where only a secondary source or an older translation could be read, the text says so.
+The law was read at the source where a page opened: Directives (EU) 2024/2853, 2000/31/EC, 2005/29/EC, 93/13/EEC, 2011/83/EU and (EU) 2015/2366, Regulations (EU) 2016/679 and 2024/1689, the civil codes of the countries, UK acts, the UNCITRAL model law, and the decisions in `references/case-law.md`. Every page with the day it was opened is in `references/sources.md`. Where only a secondary source or a translation was read, the text says so: open the original before you rely on it.

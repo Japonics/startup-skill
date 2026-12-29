@@ -39,6 +39,7 @@
   "data_cap": "EUR 50,000",
   "governing_law": "Estonian",
   "courts": "Tallinn",
+  "signature_form": "electronically, with the signing service named in the signature record",
   "processing": {
     "subject": "planning shifts and recording absences of the Controller's staff",
     "purpose": "providing the service to the Controller, nothing else",

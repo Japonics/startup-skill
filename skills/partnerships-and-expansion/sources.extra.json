@@ -3,13 +3,13 @@
     "topic": "Method: Y Combinator, Paul Graham and Startup School talks",
     "sources": [
       {
-        "title": "Paul Graham: Do Things that Don't Scale (July 2013)",
+        "title": "Paul Graham: Do Things that Don't Scale",
         "url": "https://paulgraham.com/ds.html",
         "note": "His view that partnerships usually do not work for a young company; narrow start before expansion. Basis for treating a partnership as a small trial.",
         "opened": "2026-12-24"
       },
       {
-        "title": "Y Combinator blog: Going Global with Your Startup, Kwindla Hultman Kramer (19 January 2018)",
+        "title": "Y Combinator blog: Going Global with Your Startup, Kwindla Hultman Kramer",
         "url": "https://www.ycombinator.com/blog/going-global-with-your-startup",
         "note": "Local lawyers and accountants once there are full-time staff, local revenue or a lease; a trusted insider for any new office; travel. A US company's view; the skill says what differs at a European border.",
         "opened": "2026-12-24"
@@ -26,7 +26,7 @@
     "topic": "VAT across borders",
     "sources": [
       {
-        "title": "Your Europe: cross-border VAT (checked 13 July 2026)",
+        "title": "Your Europe: cross-border VAT",
         "url": "https://europa.eu/youreurope/business/taxation/vat/cross-border-vat/index_en.htm",
         "note": "Reverse charge for B2B services, VIES check, digital services to consumers taxed in the customer's country, the EU-wide threshold, sales outside the EU.",
         "opened": "2026-12-24"
@@ -44,7 +44,7 @@
         "opened": "2026-12-24"
       },
       {
-        "title": "gov.uk: VAT rules for supplies of digital services to consumers (updated 28 March 2022)",
+        "title": "gov.uk: VAT rules for supplies of digital services to consumers",
         "url": "https://www.gov.uk/guidance/the-vat-rules-if-you-supply-digital-services-to-private-consumers",
         "note": "A business outside the UK supplying digital services to UK consumers must register for UK VAT if the supplies are liable; what counts as a digital service.",
         "opened": "2026-12-24"
@@ -55,10 +55,28 @@
     "topic": "Consumer law, applicable law and geo-blocking",
     "sources": [
       {
-        "title": "Directive 2011/83/EU on consumer rights, consolidated version of 28 May 2022",
-        "url": "https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02011L0083-20220528",
+        "title": "Directive 2011/83/EU on consumer rights",
+        "url": "https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX:32011L0083",
         "note": "Arts. 4, 6(1), 6(7), 8(2), 9, 10, 16(a) and 16(m): what is the same across the EU and what member states may still vary (language).",
         "opened": "2026-12-24"
+      },
+      {
+        "title": "Directive (EU) 2023/2673 amending Directive 2011/83/EU",
+        "url": "https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX:32023L2673",
+        "note": "Art. 1: inserts Art. 11a, withdrawal function for contracts concluded through an online interface, and the information about it in Art. 6(1)(h); Art. 2: transposition.",
+        "opened": "2026-12-28"
+      },
+      {
+        "title": "Directive (EU) 2024/825 on empowering consumers for the green transition",
+        "url": "https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX:32024L0825",
+        "note": "Generic environmental claims and sustainability labels as unfair practices.",
+        "opened": "2026-12-28"
+      },
+      {
+        "title": "UK: Digital Markets, Competition and Consumers Act 2024",
+        "url": "https://www.legislation.gov.uk/ukpga/2024/13",
+        "note": "Part 4: consumer protection, with a chapter on subscription contracts.",
+        "opened": "2026-12-28"
       },
       {
         "title": "Regulation (EC) No 593/2008 (Rome I)",
@@ -73,7 +91,7 @@
         "opened": "2026-12-24"
       },
       {
-        "title": "Your Europe: unfair contract terms (checked 29 April 2026)",
+        "title": "Your Europe: unfair contract terms",
         "url": "https://europa.eu/youreurope/business/dealing-with-customers/consumer-contracts-guarantees/consumer-contracts/index_en.htm",
         "note": "EU rules on unfair terms are a minimum that national law can strengthen: a reason to redraft consumer terms per country.",
         "opened": "2026-12-24"
@@ -96,14 +114,14 @@
         "opened": "2026-12-24"
       },
       {
-        "title": "CNIL: la prospection commerciale par courrier électronique (10 June 2026)",
+        "title": "CNIL: la prospection commerciale par courrier électronique",
         "url": "https://www.cnil.fr/fr/la-prospection-commerciale-par-courrier-electronique",
         "note": "France: job-related messages to professionals allowed with information and an opt-out; generic addresses outside the rules.",
         "opened": "2026-12-24"
       },
       {
         "title": "ePrivacy Directive 2002/58/EC, Article 13",
-        "url": "https://www.legislation.gov.uk/eudr/2002/58/article/13",
+        "url": "https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX:32002L0058#art_13",
         "note": "Consent for email to natural persons across the EU; legal persons left to each country.",
         "opened": "2026-12-24"
       },
@@ -114,7 +132,7 @@
         "opened": "2026-12-24"
       },
       {
-        "title": "European Commission, Influencer Legal Hub, Legal Brief no. 6 (11 October 2023)",
+        "title": "European Commission, Influencer Legal Hub, Legal Brief no. 6",
         "url": "https://commission.europa.eu/system/files/2023-10/Legal%20brief%206.pdf",
         "note": "Payment in products or services counts like money for the duty to label.",
         "opened": "2026-12-24"
@@ -125,9 +143,9 @@
     "topic": "Payment habits",
     "sources": [
       {
-        "title": "European Central Bank: Study on the payment attitudes of consumers in the euro area (SPACE) 2024",
+        "title": "European Central Bank: study on the payment attitudes of consumers in the euro area (SPACE), 2024 edition",
         "url": "https://www.ecb.europa.eu/stats/ecb_surveys/space/html/ecb.space2024~19d46f0f17.en.html",
-        "note": "How online payment habits differ between euro area countries, with the Netherlands, Germany and Estonia as the exceptions named. Only the first part of the page was read.",
+        "note": "How online payment habits differ between euro area countries. The skill sends the reader to the latest edition.",
         "opened": "2026-12-24"
       }
     ]
@@ -137,13 +155,25 @@
     "sources": [
       {
         "title": "Directive 86/653/EEC on self-employed commercial agents",
-        "url": "https://publications.europa.eu/resource/celex/31986L0653",
+        "url": "https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX:31986L0653",
         "note": "Art. 1(2), 13, 15, 17 to 20: who is an agent, notice, indemnity or compensation, no waiver in advance.",
         "opened": "2026-12-25"
       },
       {
+        "title": "Poland: Code of Civil Procedure",
+        "url": "https://api.sejm.gov.pl/eli/acts/DU/1964/296/text/U/D19640296Lj.pdf",
+        "note": "Art. 46 § 1: a choice of court needs writing.",
+        "opened": "2026-12-28"
+      },
+      {
+        "title": "Poland: Industrial Property Law",
+        "url": "https://api.sejm.gov.pl/eli/acts/DU/2001/508/text/U/D20010508Lj.pdf",
+        "note": "Art. 163(1) with Art. 76(1): written form of a trade mark licence.",
+        "opened": "2026-12-28"
+      },
+      {
         "title": "Court of Justice, C-410/19, The Software Incubator",
-        "url": "https://publications.europa.eu/resource/celex/62019CJ0410",
+        "url": "https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX:62019CJ0410",
         "note": "Software supplied for a fee with a perpetual licence can be a sale of goods.",
         "opened": "2026-12-25"
       },
@@ -154,10 +184,10 @@
         "opened": "2026-12-25"
       },
       {
-        "title": "Polish Civil Code, Dz.U. 2026 poz. 795",
-        "url": "https://api.sejm.gov.pl/eli/acts/DU/2026/795/text/O/D20260795.pdf",
-        "note": "Art. 764[1], 764[3], 764[5].",
-        "opened": "2026-12-25"
+        "title": "Poland: Civil Code",
+        "url": "https://api.sejm.gov.pl/eli/acts/DU/1964/93/text/U/D19640093Lj.pdf",
+        "note": "Art. 519, 522, 764[1], 764[3], 764[5].",
+        "opened": "2026-12-28"
       },
       {
         "title": "Commercial Agents (Council Directive) Regulations 1993",
@@ -167,7 +197,7 @@
       },
       {
         "title": "Regulation (EU) 2022/720",
-        "url": "https://publications.europa.eu/resource/celex/32022R0720",
+        "url": "https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX:32022R0720",
         "note": "Art. 4(a): resale prices.",
         "opened": "2026-12-25"
       }

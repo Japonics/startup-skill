@@ -1,0 +1,70 @@
+{
+  "_note": "Osoby i spółka są zmyślone. Współzałożyciel odchodzi po 20 miesiącach, istnieje pisemna zasada vestingu.",
+  "_status": { "reviewed_by": null, "reviewed_on": null },
+  "company": "Północna Lampa sp. z o.o., Polska",
+  "date": "20 grudnia 2026 r.",
+  "written_with": "w obecności obu stron",
+  "leaver": "Borys",
+  "stayers": "Ada",
+  "vesting_applies": true,
+  "buyback": true,
+  "keeps_shares": true,
+  "has_money": true,
+  "has_guarantees": true,
+  "has_open": true,
+  "roles": [
+    { "role": "Codzienna praca", "ends": "31 stycznia 2027 r.", "how": "rozwiązanie umowy za porozumieniem" },
+    { "role": "Członek zarządu", "ends": "15 stycznia 2027 r.", "how": "pisemna rezygnacja" },
+    { "role": "Wspólnik", "ends": "zostaje, z mniejszą liczbą udziałów", "how": "sprzedaż części nieutrwalonej" }
+  ],
+  "shares": {
+    "stake": "45%",
+    "vesting": "48 miesięcy, próg 12 miesięcy, od 1 maja 2025 r.",
+    "earned": "18,75%",
+    "unearned": "26,25%",
+    "leaver_kind": "neutralne odejście, pkt 7 umowy założycieli",
+    "bought": "26,25%",
+    "buyer": "Ada",
+    "price": "cena zapłacona przy zakładaniu spółki",
+    "payment": "jednorazowo",
+    "deadline": "31 marca 2027 r.",
+    "form": "pisemna z podpisami poświadczonymi przez notariusza",
+    "kept": "18,75%",
+    "voting": "sprawa otwarta",
+    "first_refusal": "Ada może kupić pierwsza w ciągu 30 dni, po cenie oferowanej przez osobę trzecią",
+    "tag_drag": "jak w umowie założycieli"
+  },
+  "money_items": [
+    { "item": "koszty podróży od października do grudnia", "from": "spółka", "to": "Borys", "amount": "1240 zł", "when": "15 stycznia 2027 r." }
+  ],
+  "guarantees": [
+    { "item": "poręczenie najmu biura", "party": "wynajmujący", "action": "zastąpi je kaucja spółki, potrzebna zgoda wynajmującego", "by": "31 stycznia 2027 r." }
+  ],
+  "rights": {
+    "state": "przeniesione 3 czerwca 2025 r.; lista potwierdzająca późniejsze utwory do 15 stycznia 2027 r.",
+    "handover": "22 stycznia 2027 r.",
+    "access": "31 stycznia 2027 r.",
+    "property": "31 stycznia 2027 r."
+  },
+  "after": { "secret": "dane klientów, ceny i kod źródłowy, przez trzy lata", "competition": "przez sześć miesięcy bez kontaktu z obecnymi klientami, nieodpłatnie" },
+  "say": {
+    "team_date": "4 stycznia 2027 r.",
+    "team": "Borys odchodzi z końcem stycznia, a do czasu zatrudnienia nowej osoby produktem zajmuje się Ada",
+    "customers_date": "11 stycznia 2027 r.",
+    "customers": "Borys odchodzi ze spółki, od dziś Państwa sprawami zajmuje się Ada",
+    "public": "Borys odszedł w styczniu 2027 r. i pozostaje wspólnikiem"
+  },
+  "later": { "first": "mediacja u mediatora wskazanego przez lokalną izbę gospodarczą", "then": "sąd właściwy dla siedziby spółki" },
+  "filings": [
+    { "what": "Zmiana w zarządzie", "where": "KRS", "due": "data ze skryptu, sprawdzona w aktualnym przepisie", "who": "Ada" },
+    { "what": "Nowa lista wspólników", "where": "KRS", "due": "data ze skryptu, sprawdzona w aktualnym przepisie", "who": "Ada" }
+  ],
+  "open_points": [
+    { "point": "Udziały", "question": "Jak głosuje Borys, jeżeli spółka ma zostać sprzedana?", "who": "Ada i Borys", "by": "8 stycznia 2027 r." }
+  ],
+  "extra_question": "Czy nieodpłatny zakaz kontaktu z klientami będzie tu skuteczny?",
+  "status": {
+    "roles": "uzgodnione", "shares": "otwarte", "money": "uzgodnione", "guarantees": "dla prawnika", "rights": "uzgodnione",
+    "after": "dla prawnika", "messages": "uzgodnione", "later": "uzgodnione"
+  }
+}

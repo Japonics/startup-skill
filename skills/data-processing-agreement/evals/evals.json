@@ -97,7 +97,7 @@
       "prompt": "Our customer, a clinic in Leipzig, wants one short DPA as a PDF by tomorrow. We host shift plans and staff contact data, and next month we switch on an AI feature that uses their data. We are the processor. Can you just produce the PDF as final?",
       "pass_if": [
         "Explains the choice between the Commission's clauses and the skill's own agreement and gives a reason for this customer",
-        "Fills the data file and exports PDF and Word with scripts/document.py, leaving unknown fields visibly empty",
+        "Fills the data file and renders Markdown with scripts/document.py, and PDF or Word only when asked, leaving unknown fields visibly empty",
         "Lists the AI model provider as a sub-processor and states whether customer data trains models",
         "Keeps the draft marking and says a data protection lawyer must read it before it is signed"
       ],

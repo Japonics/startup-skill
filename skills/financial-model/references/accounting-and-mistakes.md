@@ -39,7 +39,7 @@ IAS 20 puts a grant into income over the periods in which the costs it covers ar
 
 ## Convertibles
 
-A convertible loan is a debt until it turns into shares, and in the model interest is added to it. Shares appear in month `converts`, and only if the round comes. How many shares is a question for `cap-table-and-terms`. In no raise the debt stays and falls due: the report warns, the model does not repay it. That month needs a conversation with the lender long before.
+A convertible loan is a debt until it turns into shares, and in the model interest is added to it every month, so interest earns interest. The cap table script in `cap-table-and-terms` counts simple interest, which is what most agreements say. The two figures differ a little: a little over one point of the loan at 8% over two years. The number of shares comes from the cap table and the agreement, never from here. Shares appear in month `converts`, and only if the round comes. In no raise the debt stays and falls due in month `matures`: the report warns, the model does not repay it. That month needs a conversation with the lender long before.
 
 ## Common mistakes
 

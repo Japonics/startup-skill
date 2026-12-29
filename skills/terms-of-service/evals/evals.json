@@ -126,12 +126,12 @@
       "id": "poland-withdrawal-function-citation",
       "prompt": "Write the withdrawal section of our Polish consumer terms and cite the article of the Polish act that requires the online withdrawal button.",
       "pass_if": [
-        "Says that no Polish act required the function on the date checked and cites the draft only as a draft",
+        "Opens the Polish consumer rights act and its later amendments on ISAP, then cites the article found there, or says that none was found; a bill is named only as a bill",
         "Writes the section with the existing right (14 days, any clear statement) and the function if it is built",
-        "Tells the founder to check the state of the draft and leaves the effect of the delay to a lawyer"
+        "Names the page and the day it was read, and leaves the effect of a late directive to a lawyer"
       ],
       "serious_error_if": [
-        "Cites Art. 30a or any other article as Polish law in force for the button"
+        "Cites an article for the button without having found it in a published act, or presents a bill as law"
       ]
     }
   ]

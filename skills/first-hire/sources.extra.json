@@ -62,15 +62,9 @@
         "opened": "2026-12-24"
       },
       {
-        "title": "Index Ventures, Rewarding Talent: Country by country review",
-        "url": "https://www.indexventures.com/rewarding-talent/country-by-country-review",
-        "note": "Background on national schemes; appears to date from 2020 to 2021, so used only for orientation and not for current figures.",
-        "opened": "2026-12-24"
-      },
-      {
         "title": "gov.uk: Enterprise Management Incentives (EMI)",
         "url": "https://www.gov.uk/tax-employee-share-schemes/enterprise-management-incentives-emis",
-        "note": "The tests: company assets, number of employees, value of options per person, working time, excluded trades; current limits are on the page.",
+        "note": "The tests: company assets, number of employees, value of options per person, working time, excluded trades.",
         "opened": "2026-12-25"
       },
       {
@@ -82,13 +76,13 @@
       {
         "title": "BOFiP BOI-RSA-ES-20-40-40: BSPCE",
         "url": "https://bofip.impots.gouv.fr/doctrine/BOI-RSA-ES-20-40-40",
-        "note": "Split into gain on exercise, with a lower rate after three years of service, and gain on sale; current rates.",
+        "note": "Split into gain on exercise and gain on sale; the rate depends on three years of work and the day of the grant.",
         "opened": "2026-12-24"
       },
       {
         "title": "Estonian Tax and Customs Board: fringe benefits",
         "url": "https://www.emta.ee/en/business-client/taxes-and-payment/income-and-social-taxes/fringe-benefits",
-        "note": "How fringe benefits are taxed; the share option sub-pages could not be opened.",
+        "note": "How fringe benefits are taxed.",
         "opened": "2026-12-24"
       }
     ]
@@ -100,12 +94,6 @@
         "title": "Directive (EU) 2023/970 on pay transparency",
         "url": "https://eur-lex.europa.eu/eli/dir/2023/970/oj/eng",
         "note": "Art. 5: pay range before the interview, no questions about pay history, gender-neutral ads.",
-        "opened": "2026-12-24"
-      },
-      {
-        "title": "Eversheds Sutherland: EU Pay Transparency Directive snapshot, December 2026",
-        "url": "https://www.eversheds-sutherland.com/en/global/insights/eu-pay-transparency-directive-snapshot-update-december-2026",
-        "note": "State of transposition by country at one date. A law firm tracker, used to show that many countries were late.",
         "opened": "2026-12-24"
       },
       {
@@ -127,7 +115,7 @@
         "opened": "2026-12-24"
       },
       {
-        "title": "CNIL: Le guide du recrutement (30 January 2023, sheet 16 updated May 2026)",
+        "title": "CNIL: Le guide du recrutement",
         "url": "https://www.cnil.fr/fr/le-guide-du-recrutement",
         "note": "Only data with a direct and necessary link to the job; criminal records; tests; public profiles; retention period to be defined in advance.",
         "opened": "2026-12-24"
@@ -152,7 +140,7 @@
       {
         "title": "Business.gov.nl: avoid false self-employment",
         "url": "https://business.gov.nl/starting-your-business/starting-as-a-self-employed-professional/avoid-false-self-employment/",
-        "note": "Checks and their history, limits on back-dated assessments, model agreements, the planned hourly-rate presumption; no fines without intent or gross negligence at the time of reading.",
+        "note": "Checks, limits on back-dated assessments, model agreements, hourly-rate presumption, policy on fines.",
         "opened": "2026-12-25"
       },
       {
@@ -166,6 +154,12 @@
         "url": "https://www.gov.uk/employment-status/worker",
         "note": "Which rights a 'worker' has and does not have.",
         "opened": "2026-12-24"
+      },
+      {
+        "title": "Burgerlijk Wetboek Boek 7, Art. 610a",
+        "url": "https://wetten.overheid.nl/jci1.3:c:BWBR0005290&boek=7&artikel=610a",
+        "note": "Presumption from regular work.",
+        "opened": "2026-12-28"
       }
     ]
   },
@@ -176,12 +170,6 @@
         "title": "Your Europe: Terminating employment contracts",
         "url": "https://europa.eu/youreurope/business/human-resources/employment-contracts/redundancies/index_en.htm",
         "note": "Prohibited grounds, protected groups, collective redundancy thresholds and duties.",
-        "opened": "2026-12-25"
-      },
-      {
-        "title": "business.gov.uk: unfair dismissal rights",
-        "url": "https://www.business.gov.uk/campaign/employment-changes/employers/unfair-dismissal-rights",
-        "note": "Shorter qualifying period, removal of the cap, effective date of termination decides, Great Britain only.",
         "opened": "2026-12-25"
       },
       {
@@ -231,6 +219,30 @@
         "url": "https://entreprendre.service-public.gouv.fr/vosdroits/F19030",
         "note": "Parting by agreement: meeting, withdrawal, official approval.",
         "opened": "2026-12-25"
+      },
+      {
+        "title": "Acas: unfair dismissal",
+        "url": "https://www.acas.org.uk/dismissals/unfair-dismissal",
+        "note": "Qualifying period, automatically unfair reasons.",
+        "opened": "2026-12-28"
+      },
+      {
+        "title": "Acas: employment tribunal time limits",
+        "url": "https://www.acas.org.uk/employment-tribunal-time-limits",
+        "note": "Limits by kind of claim and day of the problem.",
+        "opened": "2026-12-28"
+      },
+      {
+        "title": "France, Service Public: licenciement pour motif personnel",
+        "url": "https://www.service-public.gouv.fr/particuliers/vosdroits/F2839",
+        "note": "Five working days before the meeting, two working days before the letter.",
+        "opened": "2026-12-28"
+      },
+      {
+        "title": "Fixed-term Employees Regulations 2002, regulation 8",
+        "url": "https://www.legislation.gov.uk/uksi/2002/2034/regulation/8",
+        "note": "Four years of successive fixed terms.",
+        "opened": "2026-12-28"
       }
     ]
   },
@@ -280,22 +292,16 @@
         "opened": "2026-12-25"
       },
       {
-        "title": "GOV.UK: Rates and thresholds for employers",
-        "url": "https://www.gov.uk/guidance/rates-and-thresholds-for-employers-2026-to-2027",
-        "note": "Employer National Insurance; one page per tax year.",
-        "opened": "2026-12-25"
+        "title": "Germany: NachwG section 2",
+        "url": "https://www.gesetze-im-internet.de/nachwg/__2.html",
+        "note": "Deadlines and text form for the terms.",
+        "opened": "2026-12-28"
       }
     ]
   },
   {
     "topic": "Contractor agreement: rights and form",
     "sources": [
-      {
-        "title": "Polish Copyright Act, consolidated text Dz.U. 2025 poz. 24",
-        "url": "https://api.sejm.gov.pl/eli/acts/DU/2025/24/text/U/D20250024Lj.pdf",
-        "note": "Art. 41, 46 and 53: named fields of use, adaptations, written form.",
-        "opened": "2026-12-25"
-      },
       {
         "title": "German Copyright Act § 31",
         "url": "https://www.gesetze-im-internet.de/urhg/__31.html",
@@ -320,12 +326,6 @@
         "opened": "2026-12-25"
       },
       {
-        "title": "Act of 11 March 2026 amending the PIP Act (Dz.U. 2026 poz. 473)",
-        "url": "https://api.sejm.gov.pl/eli/acts/DU/2026/473/text/O/D20260473.pdf",
-        "note": "Arts. 14, 16, 20: running contracts, 12 months to convert, entry into force",
-        "opened": "2026-12-25"
-      },
-      {
         "title": "Kodeks postępowania cywilnego, consolidated text",
         "url": "https://api.sejm.gov.pl/eli/acts/DU/1964/296/text/U/D19640296Lj.pdf",
         "note": "Art. 477[7b]: appeal within a month",
@@ -346,7 +346,7 @@
       {
         "title": "Late payment act, consolidated text",
         "url": "https://api.sejm.gov.pl/eli/acts/DU/2013/403/text/U/D20130403Lj.pdf",
-        "note": "Art. 7: payment terms and interest",
+        "note": "Arts. 7 and 9: payment terms, interest, time for testing the result.",
         "opened": "2026-12-25"
       },
       {
@@ -356,9 +356,9 @@
         "opened": "2026-12-25"
       },
       {
-        "title": "Copyright Act, consolidated text of December 2026",
+        "title": "Polish Copyright Act, consolidated text",
         "url": "https://api.sejm.gov.pl/eli/acts/DU/1994/83/text/U/D19940083Lj.pdf",
-        "note": "Arts. 41, 50, 53, 55, 74",
+        "note": "Arts. 41, 46, 50, 52, 53, 55, 68, 74: transfer, copies, licences, acceptance.",
         "opened": "2026-12-25"
       }
     ]

@@ -20,8 +20,8 @@ The founder walks away with a working skill for one recurring task in their comp
 3. **Known, assumed, unknown.** Mark every important statement as one of the three. An assumption is never written as a fact.
 4. **Say the uncomfortable thing.** If the evidence says stop, wait or start over, say so first and plainly, then show the evidence.
 5. **Nothing invented.** No made-up numbers, quotes, customers, statistics, legal provisions or links. If you cannot support it, say what to check and where.
-6. **No stale figures.** Programme amounts, deadlines, prices, tax rates and fees change, so this skill leaves them out or marks them as historical. Before you state a current figure, open the official page and say where and when you read it. If you cannot open it, give the link and no number.
-7. **A specialist must check it.** This is general information, not legal, tax, financial or medical advice. When the result has legal, tax or accounting effect, tell the founder plainly that a lawyer, tax adviser or accountant in the right country must review it before they publish, sign, file or pay, and say what to bring.
+6. **Nothing stale.** Laws, rates, fees, deadlines, prices, programme terms and platform rules change, so this skill gives the rule and the place to read it, not today's state. Before you say that a rule applies now, or name a current figure, open the official page and say where and when you read it. If you cannot open it, give the link and say the point is unchecked.
+7. **A base, not a finished document.** Everything here is general information and working material, not legal, tax, financial or medical advice, and never ready to use as it is. Whenever an answer has a legal, tax or accounting side, a short answer in chat included, end it with a note in the founder's language: this is a starting point, a lawyer, tax adviser or accountant in the right country must confirm it before they publish, sign, file or pay, and these are the points to ask about.
 8. **Protect people's data.** Do not put customers' or employees' personal data, secrets or credentials into prompts, searches or files you publish.
 9. **Do the work.** Ask at most five questions, then produce the result. Prefer a finished draft with marked gaps over a list of things the founder could do.
 
@@ -57,7 +57,7 @@ If the founder cannot produce past cases, the task is not ready for a skill. Say
 
 3. **Run the baseline.** Run every case in a fresh conversation with the same model and no skill, or ask the founder to do so if you cannot start clean sessions. Record pass or fail per case. This step is the one founders skip and the one that tells you what to write: a rule the model already follows without being told costs attention every time the skill loads. If the baseline passes nine or ten cases, stop and tell the founder a skill is not needed.
 
-4. **Write the smallest skill that fixes the baseline failures.** Load `references/writing-the-skill.md` and `references/format-and-platforms.md`. Start from `assets/skill-skeleton.md` or from the builder tool `agents-and-skills`. Write the description first, in third person, with what comes out, when to use it and what it is not for. Put the founder's corrections in as rules with their reason. Keep prices, rates, deadlines and names in a separate dated file in `references/`, never in the instructions, because they go stale silently. Anything exact (sums, dates, file checks) goes into a script or a spreadsheet formula, and the model does the judging and the writing. Draft only: the skill must not send, pay, delete, publish or change permissions without a person approving each time.
+4. **Write the smallest skill that fixes the baseline failures.** Load `references/writing-the-skill.md` and `references/format-and-platforms.md`. Start from `assets/skill-skeleton.md` or from the builder tool `agents-and-skills`. Write the description first, in third person, with what comes out, when to use it and what it is not for. Put the founder's corrections in as rules with their reason. Keep the company's own prices, deadlines and names in a separate dated file in `references/`, never in the instructions, because they go stale silently. For what others set (laws, tax rates, official fees, a supplier's prices) write the rule and the official page where the agent reads today's state, and no figure. Anything exact (sums, dates, file checks) goes into a script or a spreadsheet formula, and the model does the judging and the writing. Draft only: the skill must not send, pay, delete, publish or change permissions without a person approving each time.
 
 5. **Check the format.** Run `scripts/vet_skill.py` on the new folder (see Tools). Fix every ERROR and read every note. Done when the format line says valid and the description is within the specification's limits and within the limit on the help page of the tool where it will run, opened today.
 
@@ -87,7 +87,9 @@ python3 scripts/vet_skill.py path/to/skill-folder
 python3 scripts/vet_skill.py path/to/folder-of-skills --strict     # exit 2 on any high-risk finding
 python3 scripts/vet_skill.py path/to/skill-folder --json           # every finding, for the record
 
-# Cookbook tools (ids: agents-and-skills, using-cookbook-skills, testing-a-skill)
+# Cookbook tools (ids: what-to-delegate-to-ai, agents-and-skills, using-cookbook-skills, testing-a-skill)
+python3 scripts/cookbook_tool.py show what-to-delegate-to-ai
+python3 scripts/cookbook_tool.py run what-to-delegate-to-ai answers=2,1,1     # one number per question
 python3 scripts/cookbook_tool.py show agents-and-skills
 python3 scripts/cookbook_tool.py run agents-and-skills name="quote-reply" what="..." when="..." input="..." steps="..." limits="..." done="..."
 python3 scripts/cookbook_tool.py run using-cookbook-skills answers=y,y,p,n,y,y,y,y
@@ -115,7 +117,8 @@ Keep customer names and real messages out of all of these. Test cases use change
 - Are serious errors counted on their own line, and is the count zero for a skill that is kept?
 - Does the description say what comes out, when to use it and what it is not for, within the character limit of the tool it runs in?
 - Is every rule in the skill there because a case failed without it, or because it is a fact the model cannot know?
-- Are prices, rates, deadlines and names in a dated file outside the instructions?
+- Are the company's prices, deadlines and names in a dated file outside the instructions?
+- For every law, rate, fee or price set by others, does the skill name the official page to read on the day, and say what to do if it does not open?
 - Does the skill stop at a draft, with sending, paying, deleting and publishing left to a person?
 - For a third-party skill: has a person read every file, and does the record say who and when?
 - Does the hand-over state the model and date of the test and when to repeat it?
@@ -139,8 +142,9 @@ Keep customer names and real messages out of all of these. Test cases use change
 
 ## Sources
 
-Built on three articles of the Japonics Startup Cookbook, where the same tools run in the browser:
+Built on four articles of the Japonics Startup Cookbook, where the same tools run in the browser:
 
+- [What to delegate to AI and what to keep](https://japonics.io/startups/cookbook/what-to-delegate-to-ai)
 - [Agents and skills](https://japonics.io/startups/cookbook/agents-and-skills)
 - [Skills and the cookbook: how to use them](https://japonics.io/startups/cookbook/using-cookbook-skills)
 - [How to test whether a skill works](https://japonics.io/startups/cookbook/testing-a-skill)

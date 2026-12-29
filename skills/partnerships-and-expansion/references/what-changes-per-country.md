@@ -1,6 +1,6 @@
 # What changes when you sell in another European country
 
-Written in December 2026. Load this for Track B, step 3. No lawyer or tax adviser has reviewed it. It tells the agent what to fill in and where to check; where we could not open a primary source, the line says so.
+Load this for Track B, step 3. No lawyer or tax adviser has reviewed it. It says what to fill in and where to read it. For each line that depends on law, open the linked page or the row for the country in `official-sources.md`, and note page and day in the table of section 11. If the page does not open, the line stays "unknown".
 
 ## Contents
 
@@ -36,22 +36,22 @@ Do the layers in this order. A perfect translation of an offer nobody there want
 
 - **What to translate first:** the one page of the test, the sign-up and payment steps, the confirmation and invoice emails, the cancellation path. The rest of the product can wait if customers say so; ask them.
 - **Who checks it:** a native speaker who knows the trade. Machine translation is a draft. Legal texts are not translated, they are redrafted for the country (`terms-of-service`).
-- **Legal duties:** EU consumer law lets member states keep language requirements for contract information given to consumers (Directive 2011/83/EU Art. 6(7)). Some states have general laws on the use of the national language in commerce; France and Poland are the two we know of and we did not open either text for this skill. Check with the national consumer authority before selling to private people in a language other than the country's own.
+- **Legal duties:** EU consumer law lets member states keep language requirements for contract information given to consumers (Directive 2011/83/EU Art. 6(7)). Some states have general laws on the use of the national language in commerce, France and Poland among them. Search the statute database of the country for the act on its language (France: "emploi de la langue française"; Poland: "ustawa o języku polskim") and read what it says about offers, contracts, instructions and invoices for consumers. Do this before selling to private people in a language other than the country's own.
 - **Formal or informal address:** many European languages make the buyer choose. Ask a native speaker what the trade uses.
 - **Support:** if you sell in a language, expect support requests and complaints in it. Statement 6 of the scorecard is about this.
 
 ## 3. How people pay
 
-Cards are not the default everywhere. The European Central Bank studies payment habits in the euro area (SPACE). Its 2024 edition found cards the most used instrument for online payments in most countries, with two exceptions that matter here: in the Netherlands e-payment solutions, iDEAL among them, made up most online payments, and in Germany they were close to half. For current shares open the latest edition on ecb.europa.eu. The study covers consumers and the euro area only: Poland and the United Kingdom are outside it, and so are business buyers.
+Cards are not the default everywhere. The European Central Bank studies payment habits in the euro area ([SPACE](https://www.ecb.europa.eu/stats/ecb_surveys/space/html/index.en.html)). Open the latest edition and look up, for the target country, which instrument leads in online payments: cards, or e-payment solutions such as iDEAL in the Netherlands. The study covers consumers and the euro area only: Poland and the United Kingdom are outside it, and so are business buyers.
 
 What to do:
 
 1. Ask five customers what they last paid with for a tool or service like yours.
 2. Check that your payment provider supports that method in that country and what it costs (`payments-europe`).
 3. For business customers ask how they pay suppliers: bank transfer on invoice with a payment term is common, and a card-only checkout loses them.
-4. Check the invoice requirements of the buyer's country if you invoice businesses there; several countries are introducing mandatory electronic invoicing (`startup-taxes-europe`).
+4. Check the invoice requirements of the buyer's country if you invoice businesses there; look for a duty to send or accept electronic invoices, whom it covers and from when (`startup-taxes-europe`).
 
-Under the Geo-blocking Regulation (EU) 2018/302 Art. 5, within the payment means you accept you may not apply different conditions because of the customer's nationality, residence or the place of their account or card issuer. You are not obliged to accept every method.
+Under the [Geo-blocking Regulation (EU) 2018/302](https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX:32018R0302) Art. 5, within the payment means you accept you may not apply different conditions because of the customer's nationality, residence or the place of their account or card issuer. You are not obliged to accept every method.
 
 ## 4. VAT
 
@@ -67,15 +67,17 @@ From Your Europe and the Commission's One Stop Shop portal. Details and filing a
 
 - OSS returns are in addition to your domestic VAT returns, and opting in covers all relevant sales in all member states.
 - Read the current threshold on the Commission's One Stop Shop portal, https://vat-one-stop-shop.ec.europa.eu/one-stop-shop_en, and compare it with the founder's cross-border consumer sales in this and the previous calendar year.
-- **United Kingdom:** outside the EU VAT system. HMRC's guidance says a business outside the UK that supplies digital services to UK consumers must register for UK VAT if those supplies are liable to it; the page mentions no threshold for such businesses. A sale to a UK business that gives a valid VAT number is treated as business to business. Check with a UK adviser.
+- **United Kingdom:** outside the EU VAT system. [HMRC's guidance](https://www.gov.uk/guidance/the-vat-rules-if-you-supply-digital-services-to-private-consumers) says a business outside the UK that supplies digital services to UK consumers must register for UK VAT if those supplies are liable to it. Read there whether any threshold applies to a business based abroad. A sale to a UK business that gives a valid VAT number is treated as business to business. Check with a UK adviser.
 - **Switzerland and Norway** are also outside. Ask before selling.
 - If taxes in several states start taking the founder's time, a merchant of record can take over the VAT on consumer sales (`payments-europe`).
 
 ## 5. Consumer law (selling to private people)
 
-- **Whose law.** If you pursue or direct your activities to the consumer's country, the contract is governed by the law of that country, and choosing your own law in the terms cannot take away the protection of its mandatory rules (Rome I Regulation (EC) 593/2008 Art. 6(1) and 6(2)). A site in the country's language with local prices and local payment methods is directing activity there.
-- **What is harmonised.** The Consumer Rights Directive 2011/83/EU is a full-harmonisation directive (Art. 4), so the core is the same everywhere in the EU: information before the contract (Art. 6(1): main characteristics, identity, address, phone and email, total price with taxes, payment and delivery, withdrawal conditions, duration, the legal guarantee); an order button that says the order comes with an obligation to pay, or equally clear words, otherwise the consumer is not bound (Art. 8(2)); 14 days to withdraw from a distance contract (Art. 9), extended by 12 months if you did not tell them about the right (Art. 10).
+- **Whose law.** If you pursue or direct your activities to the consumer's country, the contract is governed by the law of that country, and choosing your own law in the terms cannot take away the protection of its mandatory rules ([Rome I Regulation (EC) 593/2008](https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX:32008R0593) Art. 6(1) and 6(2)). A site in the country's language with local prices and local payment methods is directing activity there.
+- **What is harmonised.** The [Consumer Rights Directive 2011/83/EU](https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX:32011L0083) is a full-harmonisation directive (Art. 4), so the core is the same everywhere in the EU: information before the contract (Art. 6(1): main characteristics, identity, address, phone and email, total price with taxes, payment and delivery, withdrawal conditions, duration, the legal guarantee); an order button that says the order comes with an obligation to pay, or equally clear words, otherwise the consumer is not bound (Art. 8(2)); 14 days to withdraw from a distance contract (Art. 9), extended by 12 months if you did not tell them about the right (Art. 10).
 - **Digital products.** No withdrawal once a service has been fully performed, or once performance of digital content has begun, only if the consumer first gave express consent and acknowledged losing the right, and you confirmed it (Art. 16(a) and (m)). Build that consent into the checkout or you owe refunds for 14 days.
+- **Withdrawal function on the site.** Where a consumer concludes a distance contract through a website or an app and has a right to withdraw, the trader must offer a withdrawal function there: labelled "withdraw from contract here" or in equally clear words, prominent and available during the whole withdrawal period, followed by a confirmation function and an acknowledgement of receipt on a durable medium (Art. 11a of the same directive, inserted by [Directive (EU) 2023/2673](https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX:32023L2673)). The trader also tells the consumer before the contract that the function exists and where it is (Art. 6(1)(h)). This is a directive: open the target country's act that carries it out, read the prescribed words in the national language and the day from which it applies there, and plan it into the build. `returns-and-refunds` has the steps.
+- **Environmental claims.** Directive 2005/29/EC on unfair commercial practices, as changed by [Directive (EU) 2024/825](https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX:32024L0825), bans general claims such as "green" or "eco-friendly" without recognised excellent performance, and sustainability labels without a certification scheme or public authority behind them. Before such a claim goes on the localised page, read the national act and its start date. No proof at hand: leave the claim out.
 - **What still differs.** Language requirements (Art. 6(7)), the length of the legal guarantee beyond the EU minimum, rules on unfair terms (EU rules are a minimum that national law can strengthen: Your Europe), which authority enforces, and how.
 - **Selling without targeting.** If a consumer from a country you do not target finds you and buys, the Geo-blocking Regulation says you may not refuse an electronically supplied service or apply different general conditions because of where they live (Art. 4(1)(b)), though you need not adapt to their country's non-contractual rules (Art. 4(3)). Services whose main feature is access to copyright-protected works are excluded, and businesses under the VAT small-business exemption are exempt from this point (Art. 4(4)).
 - **United Kingdom.** Its own consumer law. Do not carry the EU terms over. See `terms-of-service`.
@@ -88,7 +90,7 @@ From Your Europe and the Commission's One Stop Shop portal. Details and filing a
 
 ## 7. Legal notice and documents on the site
 
-EU law requires a provider of online services to state who it is and how to reach it; each country implements this in its own act with its own details. Germany is the strictest in practice: section 5 of the Digital Services Act (DDG) lists what a commercial provider must show, easy to recognise, directly reachable and permanently available: name and address, legal form and authorised representatives for legal entities, contact details including an email address, the register and registration number, the VAT identification number where there is one, the supervisory authority for licensed activities, and more for regulated professions. Germans call this page the Impressum and look for it.
+EU law requires a provider of online services to state who it is and how to reach it; each country implements this in its own act with its own details. Germany is the strictest in practice: [section 5 of the Digital Services Act (DDG)](https://www.gesetze-im-internet.de/ddg/__5.html) lists what a commercial provider must show, easy to recognise, directly reachable and permanently available: name and address, legal form and authorised representatives for legal entities, contact details including an email address, the register and registration number, the VAT identification number where there is one, the supervisory authority for licensed activities, and more for regulated professions. Germans call this page the Impressum and look for it.
 
 For any new country check: the legal notice, the privacy policy in the local language with the local authority named, terms for consumers under local law if you sell to private people, the cookie banner (national regulators differ on details), and accessibility duties if you sell to consumers (`accessibility-check`). Run `legal-docs-audit` on the localised site before going live.
 
@@ -114,16 +116,16 @@ What does vary, and is worth checking each time: whether buyers expect a trial o
 
 ## 10. Country notes
 
-Only what we could support from sources opened for this skill or from the cookbook. Everything else is "to check".
+What we could tie to an official page. "To check" means: look it up in the row of `official-sources.md` for that country before you go live.
 
 | | Currency | Unsolicited email to companies | Payment habits (consumers, online) | Legal notice | Other |
 |---|---|---|---|---|---|
-| pl | złoty (PLN) | See `first-customers` | Not in the ECB study; ask customers which local method they use | To check: national implementation | To check: rules on using Polish in consumer dealings |
-| de | euro | Prior express consent for email advertising to any addressee; exception for existing customers under four conditions (UWG section 7(2) no. 2, 7(3)) | E-payment solutions are close to half of online payments (ECB SPACE 2024) | Impressum under DDG section 5 | Holidays differ by federal state |
-| fr | euro | Allowed to a professional about job-related matters, with information and an opt-out; generic addresses outside the rules (CNIL) | Cards are the most used online instrument (ECB SPACE 2024, no France figure given) | To check: national implementation | To check: rules on using French in commerce |
-| nl | euro | See `first-customers` | E-payment solutions, iDEAL above all, are most online payments (ECB SPACE 2024) | To check | |
-| ee | euro | See `first-customers` | Estonia had the highest share of online payments by value in day-to-day payments (ECB SPACE 2024); direct debit is not available, e-invoices with automatic payment are used instead | To check | One hour ahead of CET |
-| uk | pound sterling (GBP) | Ban on email without consent covers individual subscribers, including some small unincorporated businesses (PECR regulation 22, as cited in the cookbook) | Not in the ECB study | To check | Outside the EU: own VAT, own consumer law, UK GDPR, data transfers to check |
+| pl | złoty (PLN) | See `first-customers` | Not in the ECB study; ask customers which local method they use | To check: [act on services by electronic means](https://api.sejm.gov.pl/eli/acts/DU/2002/1204/text/U/D20021204Lj.pdf) | To check: the act on the Polish language, for consumer dealings |
+| de | euro | Prior express consent for email advertising to any addressee; exception for existing customers under four conditions ([UWG section 7](https://www.gesetze-im-internet.de/uwg_2004/__7.html)(2) no. 2, 7(3)) | Cards and e-payment solutions side by side: read the shares in the ECB study | Impressum under [DDG section 5](https://www.gesetze-im-internet.de/ddg/__5.html) | Holidays differ by federal state |
+| fr | euro | Allowed to a professional about job-related matters, with information and an opt-out; generic addresses outside the rules ([CNIL](https://www.cnil.fr/fr/la-prospection-commerciale-par-courrier-electronique)) | Read the ECB study | To check: search "mentions légales" at https://entreprendre.service-public.gouv.fr/ | To check: the law on the use of the French language |
+| nl | euro | See `first-customers` | Bank-based e-payment, iDEAL above all: confirm in the ECB study | To check at https://business.gov.nl/ | |
+| ee | euro | See `first-customers` | Read the ECB study, and ask about payment links of the local banks and e-invoices with automatic payment | To check: Information Society Services Act at https://www.riigiteataja.ee/en/ | One hour ahead of CET |
+| uk | pound sterling (GBP) | Ban on email without consent covers individual subscribers, including some small unincorporated businesses ([PECR regulation 22](https://www.legislation.gov.uk/uksi/2003/2426/regulation/22)). Read the maximum penalty at the [ICO](https://ico.org.uk/) | Not in the ECB study | To check | Outside the EU: own VAT, own consumer law, UK GDPR, data transfers to check. Subscriptions sold to consumers have a chapter of their own in the [Digital Markets, Competition and Consumers Act 2024](https://www.legislation.gov.uk/ukpga/2024/13), Part 4: read which sections are in force. Details: `terms-of-service`, `cookie-consent` |
 | other | | Ask the national data protection or telecoms authority | Ask five customers | Search the national e-commerce act | Your Europe has a page per country for VAT and consumer rules |
 
 ## 11. The what-changes table to fill in
@@ -137,7 +139,7 @@ Write this to `startup/expansion/<country>/what-changes.md`.
 | Language: page, product, emails, invoices, support | | | | |
 | Payment methods | | | | |
 | VAT treatment of our sales there | | | | |
-| Consumer law (if B2C): withdrawal, order button, terms | | | | |
+| Consumer law (if B2C): withdrawal, withdrawal function, order button, terms | | | | |
 | Legal notice and site documents | | | | |
 | Sector rules | | | | |
 | How we may contact prospects | | | | |

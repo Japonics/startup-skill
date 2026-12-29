@@ -6,31 +6,34 @@ How to read this page: a source under "Opened for this skill" was opened by the 
 
 ## Opened for this skill
 
-### The regulation and its 2026 amendment
-- [EUR-Lex: Regulation (EU) 2026/1744 amending Regulation (EU) 2024/1689](https://eur-lex.europa.eu/eli/reg/2026/1744/oj/eng) — Read in two parts. New Art. 4 wording; Art. 5(1)(ba), (bb); Art. 6(1a)-(1c); SME and SMC measures (Art. 3(14a), (14b), 11(1), 17(2), 63, 99); sandboxes (Art. 57); the amended Art. 111 and 113, which hold the application timetable. (opened 2026-12-25)
-- [European Commission, AI Act Service Desk: Timeline for the implementation of the EU AI Act](https://ai-act-service-desk.ec.europa.eu/en/ai-act/timeline/timeline-implementation-eu-ai-act) — The page to read before stating any application date. Takes the 2026 amendment into account. (opened 2026-12-25)
-- [European Commission: AI Act, regulatory framework](https://digital-strategy.ec.europa.eu/en/policies/regulatory-framework-ai) — Which stages apply and what the 2026 amendment changed. (opened 2026-12-25)
-- [Future of Life Institute: AI Act implementation timeline](https://artificialintelligenceact.eu/implementation-timeline/) — Cross-check of every date in the timeline table against the amended text. (opened 2026-12-24)
-- [AI Act, Article 3: Definitions (consolidated text)](https://artificialintelligenceact.eu/article/3/) — Definitions of AI system, provider, deployer, intended purpose, substantial modification, general-purpose model, deep fake, AI literacy. (opened 2026-12-24)
-- [AI Act, Article 5: Prohibited AI practices (consolidated text)](https://artificialintelligenceact.eu/article/5/) — The list (a) to (h) and the added points (ba) and (bb) with their conditions. (opened 2026-12-24)
-- [AI Act, Article 6: Classification rules for high-risk AI systems (consolidated text)](https://artificialintelligenceact.eu/article/6/) — Both routes into high-risk, the new paragraphs 1a to 1c, the four conditions of the 6(3) exception, the profiling limit, documentation and registration. (opened 2026-12-24)
-- [AI Act, Annex III: High-risk AI systems referred to in Article 6(2)](https://artificialintelligenceact.eu/annex/3/) — The eight areas point by point. (opened 2026-12-24)
-- [AI Act, Article 25: Responsibilities along the AI value chain](https://artificialintelligenceact.eu/article/25/) — When a deployer or distributor becomes a provider; the original provider's duty to co-operate after the amendment. (opened 2026-12-24)
-- [AI Act, Article 26: Obligations of deployers of high-risk AI systems](https://artificialintelligenceact.eu/article/26/) — Deployer duties paragraph by paragraph: oversight, logs for six months, informing workers and affected persons. (opened 2026-12-24)
-- [AI Act, Article 50: Transparency obligations](https://artificialintelligenceact.eu/article/50/) — Who owes each transparency duty, the exceptions, timing and accessibility. (opened 2026-12-24)
-- [AI Act, Article 99: Penalties](https://artificialintelligenceact.eu/article/99/) — Fine tiers and the lower-of rule for SMEs and, after the amendment, SMCs. (opened 2026-12-24)
+### The regulation
+- [EUR-Lex: Regulation (EU) 2026/1744, amending the AI Act](https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX:32026R1744): The amending text: Art. 4, 5(1)(ba) and (bb), 6(1a) to (1c), 57, 99(6a), 111 and 113. Read the consolidated AI Act for the text in force. (opened 2026-12-28)
+- [European Commission, AI Act Service Desk: Timeline for the implementation of the EU AI Act](https://ai-act-service-desk.ec.europa.eu/en/ai-act/timeline/timeline-implementation-eu-ai-act): The page to read before stating any application date. If it differs from Art. 113 in the consolidated text, the regulation decides. (opened 2026-12-25)
+- [European Commission: AI Act, regulatory framework](https://digital-strategy.ec.europa.eu/en/policies/regulatory-framework-ai): The Commission's overview of the act, its tiers and its guidelines. (opened 2026-12-25)
+- [EUR-Lex: Regulation (EU) 2024/1689 (AI Act)](https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX:32024R1689): The act. Choose the current consolidated version. Art. 113 and 111 hold the start dates, Art. 99 the ceilings of fines. (opened 2026-12-28)
+- [AI Act, Article 3: Definitions (consolidated text)](https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX:32024R1689#art_3): Definitions of AI system, provider, deployer, intended purpose, substantial modification, general-purpose model, deep fake, AI literacy. (opened 2026-12-24)
+- [AI Act, Article 5: Prohibited AI practices (consolidated text)](https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX:32024R1689#art_5): The list of prohibited practices, points (ba) and (bb) included, with their conditions. (opened 2026-12-24)
+- [AI Act, Article 6: Classification rules for high-risk AI systems (consolidated text)](https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX:32024R1689#art_6): Both routes into high-risk, paragraphs 1a to 1c, the four conditions of the 6(3) exception, the profiling limit, documentation and registration. (opened 2026-12-24)
+- [AI Act, Annex III: High-risk AI systems referred to in Article 6(2)](https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX:32024R1689#anx_3): The eight areas point by point. (opened 2026-12-24)
+- [AI Act, Article 25: Responsibilities along the AI value chain](https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX:32024R1689#art_25): When a deployer or distributor becomes a provider; the original provider's duty to co-operate. (opened 2026-12-24)
+- [AI Act, Article 26: Obligations of deployers of high-risk AI systems](https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX:32024R1689#art_26): Deployer duties paragraph by paragraph: oversight, logs for six months, informing workers and affected persons. (opened 2026-12-24)
+- [AI Act, Article 50: Transparency obligations](https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX:32024R1689#art_50): Who owes each transparency duty, the exceptions, timing and accessibility. (opened 2026-12-24)
+- [AI Act, Article 99: Penalties](https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX:32024R1689#art_99): Fine tiers, the lower-of rule for SMEs (paragraph 6) and for SMCs (paragraph 6a, not for prohibited practices). (opened 2026-12-24)
 
 ### Where to ask
-- [European Commission: AI Act Service Desk](https://ai-act-service-desk.ec.europa.eu/en) — The Explorer, the Compliance Checker and the question form, and who runs them. (opened 2026-12-24)
-- [European Commission: Market surveillance authorities under the AI Act](https://digital-strategy.ec.europa.eu/en/policies/market-surveillance-authorities-under-ai-act) — Contact points for pl, de, fr, nl, ee and which were still marked pending on the day. (opened 2026-12-24)
-- [Y Combinator: The Pre-Product Startup and the FDA (R. Khilnani, J. Seehafer, 3 March 2021)](https://www.ycombinator.com/blog/the-pre-product-startup-and-the-fda/) — Method for approaching a regulator early with facts, comparables and a proposed pathway; translated to the European set-up in the authorities reference. (opened 2026-12-24)
+- [European Commission: AI Act Service Desk](https://ai-act-service-desk.ec.europa.eu/en): The Explorer, the Compliance Checker and the question form, and who runs them. (opened 2026-12-24)
+- [European Commission: Market surveillance authorities under the AI Act](https://digital-strategy.ec.europa.eu/en/policies/market-surveillance-authorities-under-ai-act): Contact point of each member state. An asterisk marks a designation without a final decision. (opened 2026-12-28)
+- [Gesetze im Internet: KI-MIG](https://www.gesetze-im-internet.de/ki-mig/): Germany: which authority supervises which AI system (section 2), help for companies and sandboxes (sections 12 and 13). (opened 2026-12-28)
+- [Dziennik Ustaw 2026 poz. 1003: ustawa o systemach sztucznej inteligencji](https://api.sejm.gov.pl/eli/acts/DU/2026/1003/text.pdf): Poland: the individual opinion of KRiBSI, Art. 8 to 15: who may ask, content, fee, time limit, silence, binding effect. (opened 2026-12-28)
+- [KRiBSI on gov.pl](https://www.gov.pl/web/kribsi): The Polish authority's page. (opened 2026-12-28)
+- [Y Combinator: The Pre-Product Startup and the FDA (R. Khilnani, J. Seehafer)](https://www.ycombinator.com/blog/the-pre-product-startup-and-the-fda/): Method for approaching a regulator early with facts, comparables and a proposed pathway; translated to the European set-up in the authorities reference. (opened 2026-12-24)
 
 ### Ownership of AI output
-- [Amtsgericht München, Endurteil of 13 February 2026, 142 C 9786/25](https://www.gesetze-bayern.de/Content/Document/Y-300-Z-GRURRS-B-2026-N-1513) — Reasoning on prompts, human creative influence, burden of proof and when protection remains conceivable. (opened 2026-12-24)
-- [US Copyright Office: Copyright and Artificial Intelligence, Part 2: Copyrightability (announcement, 29 January 2025)](https://www.copyright.gov/newsnet/2025/1060.html) — The Office's conclusions on human authorship, prompts and AI as a tool. (opened 2026-12-24)
-- [US Copyright Office: Copyright and Artificial Intelligence (overview)](https://www.copyright.gov/ai/) — Dates and status of the three report parts. (opened 2026-12-24)
-- [legislation.gov.uk: Copyright, Designs and Patents Act 1988, section 9](https://www.legislation.gov.uk/ukpga/1988/48/section/9) — Section 9(3) on computer-generated works. (opened 2026-12-24)
-- [Anthropic: Commercial Terms of Service](https://www.anthropic.com/legal/commercial-terms) — Assignment of output 'if any', the IP indemnity and its exclusions including trademark claims. (opened 2026-12-24)
+- [Amtsgericht München, 142 C 9786/25](https://www.gesetze-bayern.de/Content/Document/Y-300-Z-GRURRS-B-2026-N-1513): Reasoning on prompts, human creative influence, burden of proof and when protection remains conceivable. (opened 2026-12-24)
+- [US Copyright Office: Copyright and Artificial Intelligence, Part 2: Copyrightability (announcement)](https://www.copyright.gov/newsnet/2025/1060.html): The Office's conclusions on human authorship, prompts and AI as a tool. (opened 2026-12-24)
+- [US Copyright Office: Copyright and Artificial Intelligence (overview)](https://www.copyright.gov/ai/): The parts of the report and links to each. (opened 2026-12-24)
+- [legislation.gov.uk: Copyright, Designs and Patents Act 1988, section 9](https://www.legislation.gov.uk/ukpga/1988/48/section/9): Section 9(3) on computer-generated works. (opened 2026-12-24)
+- [Anthropic: Commercial Terms of Service](https://www.anthropic.com/legal/commercial-terms): Assignment of output 'if any', the IP indemnity and its exclusions including trademark claims. (opened 2026-12-24)
 
 ## From the Startup Cookbook
 

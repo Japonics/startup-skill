@@ -7,17 +7,21 @@ How to read this page: a source under "Opened for this skill" was opened by the 
 ## Opened for this skill
 
 ### Form of documents
-- [GmbHG § 15](https://www.gesetze-im-internet.de/gmbhg/__15.html) — notarial form for the transfer of a share and for the duty to transfer (opened 2026-12-27)
-- [BGB § 623](https://www.gesetze-im-internet.de/bgb/__623.html) — written form for the end of employment, electronic form excluded (opened 2026-12-27)
-- [Kodeks spółek handlowych, Dz.U. 2024 item 18](https://api.sejm.gov.pl/eli/acts/DU/2024/18/text.pdf) — Art. 180 (form of a share transfer) and Art. 210 (who signs for the company with a board member) (opened 2026-12-27)
-- [eIDAS Regulation Art. 25 (legislation.gov.uk copy)](https://www.legislation.gov.uk/eur/2014/910/article/25) — legal effect of electronic and qualified signatures (opened 2026-12-27)
-- [Copyright, Designs and Patents Act 1988 s. 90](https://www.legislation.gov.uk/ukpga/1988/48/section/90) — writing for an assignment of copyright (opened 2026-12-27)
-- [Companies Act 2006 s. 44](https://www.legislation.gov.uk/ukpga/2006/46/section/44) — how a company signs a document (opened 2026-12-27)
+- [GmbHG § 15](https://www.gesetze-im-internet.de/gmbhg/__15.html): notarial form for the transfer of a share and for the duty to transfer (opened 2026-12-27)
+- [BGB § 623](https://www.gesetze-im-internet.de/bgb/__623.html): written form for the end of employment, electronic form excluded (opened 2026-12-27)
+- [Kodeks spółek handlowych, Dz.U. 2024 item 18](https://api.sejm.gov.pl/eli/acts/DU/2024/18/text.pdf): Art. 180 (form of a share transfer) and Art. 210 (who signs for the company with a board member) (opened 2026-12-27)
+- [eIDAS Regulation (EU) No 910/2014, Art. 25](https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX:32014R0910#art_25): legal effect of electronic and qualified signatures (opened 2026-12-28)
+- [Copyright, Designs and Patents Act 1988 s. 90](https://www.legislation.gov.uk/ukpga/1988/48/section/90): writing for an assignment of copyright (opened 2026-12-27)
+- [Companies Act 2006 s. 44](https://www.legislation.gov.uk/ukpga/2006/46/section/44): how a company signs a document (opened 2026-12-27)
+- [NachwG § 2](https://www.gesetze-im-internet.de/nachwg/__2.html): proof of working conditions: writing or text form, with exceptions (opened 2026-12-28)
+- [TzBfG § 14](https://www.gesetze-im-internet.de/tzbfg/__14.html): written form for a fixed term (subsection 4) (opened 2026-12-28)
+- [HGB § 74](https://www.gesetze-im-internet.de/hgb/__74.html): written form and handover for a non-compete (opened 2026-12-28)
+- [Kodeks pracy, consolidated text](https://api.sejm.gov.pl/eli/acts/DU/1974/141/text/U/D19740141Lj.pdf): Art. 29 § 2, 30 § 3 and 4, 101(3): form of contract, notice and non-compete (opened 2026-12-28)
 
 ### Which documents
-- [GOV.UK: Company and accounting records](https://www.gov.uk/running-a-limited-company/company-and-accounting-records) — records a company has to keep (opened 2026-12-27)
-- [Your Europe: Starting a business](https://europa.eu/youreurope/business/running-business/start-ups/starting-business/index_en.htm) — national rules decide; EU targets for registration (opened 2026-12-27)
-- [Y Combinator: Startup documents](https://www.ycombinator.com/documents) — which forms exist, and that companies elsewhere need a local lawyer (opened 2026-12-27)
+- [GOV.UK: Company and accounting records](https://www.gov.uk/running-a-limited-company/company-and-accounting-records): records a company has to keep (opened 2026-12-27)
+- [Your Europe: Starting a business](https://europa.eu/youreurope/business/running-business/start-ups/starting-business/index_en.htm): national rules decide; EU targets for registration (opened 2026-12-27)
+- [Y Combinator: Startup documents](https://www.ycombinator.com/documents): which forms exist, and that companies elsewhere need a local lawyer (opened 2026-12-27)
 
 ## From the Startup Cookbook
 

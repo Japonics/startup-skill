@@ -6,9 +6,11 @@ Translate into the customers' language. Keep the first question and its three an
 
 Active users only: [definition, for example "used (key action) at least twice in the last two weeks" or "paying customer for at least one month"].
 Not asked: people who signed up and did not use it; people who left (they get a call); anyone surveyed before.
-Sent by: [the channel customers already use with us] · Dates: [from, to] · Sent to: [n] · Answered: [n]
+Asked: [in the product, after sign-in / on a call / by e-mail only to people who agreed to such messages: country rule read at (page, day)] · Dates: [from, to] · Sent to: [n] · Answered: [n]
 
 ## Message
+
+In the product. By e-mail this text can be advertising, also towards customers (Germany: § 7 UWG; Poland: Art. 398 of the electronic communications act). See `consent-and-forms` first.
 
 > Hello [name], I am [founder], and I would like four short answers about [product]. It takes two minutes. The answers go to me and are used only to decide what we build next. [If answers are linked to you: they are stored with your name in (tool) and deleted after (period).]
 

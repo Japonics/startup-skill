@@ -12,7 +12,14 @@ metadata:
 # Co-founder conflict and departure
 
 <!-- review:start -->
-> **Review required.** The result is a working draft, not legal, tax or accounting advice. Before the founder publishes, signs, files or pays anything based on it, a lawyer qualified in the right country must check it. Say this in your reply every time, and keep the draft status line at the top of each document until the founder names who reviewed it and when.
+> **Review required.** This skill makes a base to work from, not a document ready to use, and it does not replace a lawyer. Never call a result final, safe, compliant or ready to sign. Keep the draft status line at the top of each document until the founder names who reviewed it and when.
+>
+> **End every reply that has a legal, tax or accounting side with this note**, in the founder's language, also when you only answer a question and write no file. Fill in the brackets:
+>
+> - English: "This is a starting point, not legal or tax advice and not a document ready to use. Confirm it with a lawyer in [country] before you publish, sign, file or pay. Ask first about: [the points that matter most here]."
+> - Polish: "To baza do dalszej pracy, a nie porada prawna ani podatkowa i nie dokument gotowy do użycia. Potwierdź to z prawnikiem ([kraj]), zanim coś opublikujesz, podpiszesz, złożysz lub zapłacisz. Zapytaj najpierw o: [najważniejsze punkty]."
+>
+> **Check the law on the day.** This skill gives rules, article numbers and places, not the state of the law today. Before you rely on a rule, open its text through `references/official-sources.md`, see whether it applies and since when, and write the page and the day into the result.
 <!-- review:end -->
 
 The founder leaves with a dated timeline of what happened, a written plan for one conversation, the rule that came out of it, and, if someone is leaving, separation terms, a draft exit agreement for a lawyer, a handover register and a list of filings with dates. This skill hears one side. It does not judge the person who is not in the room, does not write threats or legal letters, and does not tell anyone to lock a co-founder out. The cookbook articles behind it have not yet been reviewed by a lawyer.
@@ -24,8 +31,8 @@ The founder leaves with a dated timeline of what happened, a written plan for on
 3. **Known, assumed, unknown.** Mark every important statement as one of the three. An assumption is never written as a fact.
 4. **Say the uncomfortable thing.** If the evidence says stop, wait or start over, say so first and plainly, then show the evidence.
 5. **Nothing invented.** No made-up numbers, quotes, customers, statistics, legal provisions or links. If you cannot support it, say what to check and where.
-6. **No stale figures.** Programme amounts, deadlines, prices, tax rates and fees change, so this skill leaves them out or marks them as historical. Before you state a current figure, open the official page and say where and when you read it. If you cannot open it, give the link and no number.
-7. **A specialist must check it.** This is general information, not legal, tax, financial or medical advice. When the result has legal, tax or accounting effect, tell the founder plainly that a lawyer, tax adviser or accountant in the right country must review it before they publish, sign, file or pay, and say what to bring.
+6. **Nothing stale.** Laws, rates, fees, deadlines, prices, programme terms and platform rules change, so this skill gives the rule and the place to read it, not today's state. Before you say that a rule applies now, or name a current figure, open the official page and say where and when you read it. If you cannot open it, give the link and say the point is unchecked.
+7. **A base, not a finished document.** Everything here is general information and working material, not legal, tax, financial or medical advice, and never ready to use as it is. Whenever an answer has a legal, tax or accounting side, a short answer in chat included, end it with a note in the founder's language: this is a starting point, a lawyer, tax adviser or accountant in the right country must confirm it before they publish, sign, file or pay, and these are the points to ask about.
 8. **Protect people's data.** Do not put customers' or employees' personal data, secrets or credentials into prompts, searches or files you publish.
 9. **Do the work.** Ask at most five questions, then produce the result. Prefer a finished draft with marked gaps over a list of things the founder could do.
 
@@ -39,7 +46,7 @@ The founder leaves with a dated timeline of what happened, a written plan for on
    - **C. Departure:** someone has said they are leaving, or the founders have decided to part. Step 1, then 7 and 8.
    - **D. The founder is the one leaving.** Step 1, then 7 and 8 from the leaver's side.
 4. Ask only what is missing, five questions at most, in one message:
-   - What happened most recently? One event, with the date.
+   - What was the last event? One event, with the date.
    - Which country is the company in, what legal form, and how are the shares split?
    - Is anything written down: articles, founders' agreement, vesting, who decides what?
    - What roles does each of you hold: board member or director, shareholder, the person doing the work?
@@ -124,9 +131,9 @@ Load `references/departure.md` and `references/country-filings.md`.
 1. Separate the three roles: board member, shareholder, person doing the work. Each ends separately, and forgetting one leaves a signature, a vote or a password behind. Ask which roles end and when.
 2. Run the exit checklist (see Tools) and mark what is done. The order matters: a second administrator on every account comes before anyone loses access.
 3. Work out the shares. If there is vesting, compute what was earned (the `founders-agreement` skill has the calculator). If nothing was written, say so plainly: the leaver owns their shares, and everything from here is a negotiation.
-4. Fill in `assets/separation-heads.html` (see Tools) with what the two sides have agreed and what is open. It is a list, not a contract, it has no signature block, and it transfers no shares.
+4. Fill in `assets/separation-heads.html`, or `separation-heads.pl.html` for a company in Poland (see Tools), with what the two sides have agreed and what is open. It is a list, not a contract, it has no signature block, and it transfers no shares.
 5. Copy `assets/handover-register.md`: every task, customer, account and secret, with the new owner and the date.
-6. Run `scripts/exit_deadlines.py` for the country to get the filing dates, open the provision or page printed next to each and confirm the period in the current text.
+6. Run `scripts/exit_deadlines.py` for the country to get the filing dates, open the provision or page printed next to each, confirm the period in the text that applies today, and write the page and the day into `filings.md`. Do the same for the articles behind the form of the share transfer and the ban on competition; other official pages are in `references/official-sources.md`. If a page does not open, write "unchecked" with the link.
 7. Draft the messages from `references/departure.md`: to the team (joint, the same day), to customers (short, who looks after them now), and the public line if one is needed. Write "on good terms" only if it is true.
 8. When the main points are agreed, draft the exit agreement from `assets/founder-exit-agreement.html` (company in Poland: `founder-exit-agreement.pl.html`, under Polish law). It covers the roles that end, the sale of shares and payment, kept shares, money, guarantees, rights to the work, handover, confidentiality and competition, what is said, the settlement of claims, tax and what happens if someone does not do their part; the resignation letter and the messages are annexes. Take the facts from `separation-terms.json`. Run `scripts/check_exit.py`: shares sold and kept must add up, and the leaver may not sign for the company. Leave open points empty: do not settle them in the draft.
 
@@ -162,6 +169,8 @@ python3 scripts/document.py check assets/separation-heads.html startup/founders/
 python3 scripts/document.py render assets/separation-heads.html startup/founders/conflict/separation-terms.json --out startup/founders/conflict/separation-terms --md
 ```
 
+For a company in Poland use `assets/separation-heads.pl.html` in the three commands. The keys are the same, so one data file fits both.
+
 Markdown is enough to read, correct and discuss. When the founder asks for a file to sign or send, use `--pdf` in place of `--md`; `--docx` makes a Word file if the other side wants one.
 
 The exit agreement, with the same three commands and its own check:
@@ -175,7 +184,7 @@ python3 scripts/document.py render assets/founder-exit-agreement.html startup/fo
 
 The filled example next to each template shows every field; its companies are invented. Take values from the founder, leave unknown ones null, and never fill in `_status.reviewed_by` yourself. `--notes` prints an internal copy with the explanations: it does not go to the other side.
 
-Tool ids used: `co-founder-conflict`, `when-a-founder-leaves`. Use the founder's own words in the builder and a first name only. `exit_deadlines.py` is this skill's own script: it holds the deadlines from `references/country-filings.md`, does date arithmetic and prints the provision to confirm. It holds no duty rates or fees. It reads and sends nothing.
+Tool ids used: `co-founder-conflict`, `when-a-founder-leaves`. Use the founder's own words in the builder and a first name only. `exit_deadlines.py` is this skill's own script: it holds the deadlines from `references/country-filings.md`, does date arithmetic (for the Polish beneficial-owner register without Saturdays and public holidays) and prints the provision to confirm. It holds no duty rates or fees. It reads and sends nothing.
 
 ## Output
 
@@ -205,7 +214,7 @@ In the reply for a departure or a deadlock: the next step, and which lawyer and 
 - For a departure: are the three roles treated separately, and does access change hands before it is removed?
 - Does the exit agreement count shares correctly, pay before claims are given up, and name someone other than the leaver to sign for the company?
 - Are guarantees, the rights to the work and the form of signature settled in it, or listed as open?
-- Is every deadline given with its country and provision, confirmed in the current text, and marked "confirm" where we could not open the source?
+- Is every deadline given with its country and provision, and with the official page and the day it was read, or the word "unchecked" with a link?
 - Does every statement about what a court would do carry "ask a lawyer"?
 - Were the files marked private and kept free of customers' personal data?
 - If the facts say the founders want different companies, was that said first?

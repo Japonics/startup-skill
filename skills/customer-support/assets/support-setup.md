@@ -24,12 +24,12 @@ Internal. Owner: [name]. Last review: [date]. Read by everybody who answers.
 
 **Clocks**
 
-| Type | Our last day | Law behind it (country) | Checked on |
+| Type | Our last day | Law behind it (country) | Page and day read |
 |---|---|---|---|
 | complaint | 14 days from receipt | [..] | |
 | withdrawal | refund within 14 days of the notice | `returns-and-refunds` | |
 | data_request | one month from receipt | GDPR Art. 12(3) | |
-| data_complaint (UK) | acknowledge within 30 days | DPA 2018 s. 164A | |
+| data_complaint (UK) | acknowledge within 30 days, the day of receipt included | DPA 2018 s. 164A | |
 
 **Goes at once to:** possible data leak or security report: [name, phone]. Lawyer, court, authority, press: [name]. Person in danger: [name], text in `reply-templates`.
 

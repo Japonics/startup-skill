@@ -48,7 +48,7 @@ The first question is **who the consumer contracts with**. With your own checkou
 - **The button duty covers conditional payment too** (CJEU C-400/22).
 - **A deviation from normal quality** ("works offline only on some phones") needs separate, express acceptance at the time of the contract, not a line in the terms (Directive (EU) 2019/770 Art. 8(5)).
 - **People who bought a business plan for themselves** do not lose consumer protection because a form says so.
-- **Software is a product.** Directive (EU) 2024/2853 makes makers of software, AI systems included, liable for defective products placed on the market after 8 December 2026, and no contract can exclude that towards the injured person (Art. 15). Destroyed private data counts as damage (Art. 6(1)(c)).
+- **Software is a product.** Directive (EU) 2024/2853 makes makers of software, AI systems included, liable for defective products placed on the market after the day named in its Art. 2(1), and no contract can exclude that towards the injured person (Art. 15). Destroyed private data counts as damage (Art. 6(1)(c)).
 - **Data Act switching rules can reach consumers.** A "customer" under Regulation (EU) 2023/2854 can be a natural person (Art. 2). If the app is in substance online storage or another cloud service, check `case-b2b-saas.md` section 4 too.
 - **Extra paid options** need their own active choice. Pre-ticked extras must be refunded (CRD Art. 22).
 

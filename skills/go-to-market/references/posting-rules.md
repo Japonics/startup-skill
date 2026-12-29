@@ -1,6 +1,6 @@
 # Writing for each place
 
-Load in workflow step 6. Rules opened on 2026-12-26 unless `venues.md` says otherwise.
+Load in workflow step 6. The rules belong to the places and change: open the page linked in `venues.md` before writing.
 
 ## Contents
 
@@ -20,7 +20,8 @@ Load in workflow step 6. Rules opened on 2026-12-26 unless `venues.md` says othe
 - **Do not ask for votes.** Ask people to try it and to say what is wrong.
 - **Be useful without the click.** The post should help a reader who never opens the link.
 - **No invented proof.** No round numbers of users, no quotes nobody said, no logos of companies that only tried it.
-- **Leave their data alone.** Do not collect profiles or addresses of people who voted or commented in order to write to them. A public comment is not consent to email.
+- **The law says the same.** Posing as a consumer, and posting or ordering false reviews, are banned practices everywhere in the EU ([Directive 2005/29/EC](https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX:32005L0029), Annex I points 22 and 23c, through national law). Claims and reviews: `honest-marketing`.
+- **Leave their data alone.** Do not collect profiles or addresses of people who voted or commented in order to write to them. A public comment is not consent to email: `consent-and-forms`.
 - **The founder presses the button.** An agent may prepare, never publish, vote or reply in the founder's name.
 
 ## 2. Hacker News

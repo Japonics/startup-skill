@@ -12,7 +12,14 @@ metadata:
 # Runway and unit economics
 
 <!-- review:start -->
-> **Review required.** The result is a working draft, not legal, tax or accounting advice. Before the founder publishes, signs, files or pays anything based on it, an accountant or tax adviser qualified in the right country must check it. Say this in your reply every time, and keep the draft status line at the top of each document until the founder names who reviewed it and when.
+> **Review required.** This skill makes a base to work from, not a document ready to use, and it does not replace an accountant or tax adviser. Never call a result final, safe, compliant or ready to sign. Keep the draft status line at the top of each document until the founder names who reviewed it and when.
+>
+> **End every reply that has a legal, tax or accounting side with this note**, in the founder's language, also when you only answer a question and write no file. Fill in the brackets:
+>
+> - English: "This is a starting point, not legal or tax advice and not a document ready to use. Confirm it with an accountant or tax adviser in [country] before you publish, sign, file or pay. Ask first about: [the points that matter most here]."
+> - Polish: "To baza do dalszej pracy, a nie porada prawna ani podatkowa i nie dokument gotowy do użycia. Potwierdź to z księgowością lub doradcą podatkowym ([kraj]), zanim coś opublikujesz, podpiszesz, złożysz lub zapłacisz. Zapytaj najpierw o: [najważniejsze punkty]."
+>
+> **Check the law on the day.** This skill gives rules, article numbers and places, not the state of the law today. Before you rely on a rule, open its text through `references/official-sources.md`, see whether it applies and since when, and write the page and the day into the result.
 <!-- review:end -->
 
 The founder leaves with one page: how many months the company's money lasts, how many the household's lasts, whether today's trajectory ends in profit or in an empty account, whether one customer pays back what they cost, what technology costs each month, and a calendar date on which plan B starts. Every number on it says where it came from. This skill does not build a five-year financial model, does not produce projections for an investor deck, and does not turn a guess into a number: an input nobody knows is written as unknown, with the way to find it out.
@@ -24,8 +31,8 @@ The founder leaves with one page: how many months the company's money lasts, how
 3. **Known, assumed, unknown.** Mark every important statement as one of the three. An assumption is never written as a fact.
 4. **Say the uncomfortable thing.** If the evidence says stop, wait or start over, say so first and plainly, then show the evidence.
 5. **Nothing invented.** No made-up numbers, quotes, customers, statistics, legal provisions or links. If you cannot support it, say what to check and where.
-6. **No stale figures.** Programme amounts, deadlines, prices, tax rates and fees change, so this skill leaves them out or marks them as historical. Before you state a current figure, open the official page and say where and when you read it. If you cannot open it, give the link and no number.
-7. **A specialist must check it.** This is general information, not legal, tax, financial or medical advice. When the result has legal, tax or accounting effect, tell the founder plainly that a lawyer, tax adviser or accountant in the right country must review it before they publish, sign, file or pay, and say what to bring.
+6. **Nothing stale.** Laws, rates, fees, deadlines, prices, programme terms and platform rules change, so this skill gives the rule and the place to read it, not today's state. Before you say that a rule applies now, or name a current figure, open the official page and say where and when you read it. If you cannot open it, give the link and say the point is unchecked.
+7. **A base, not a finished document.** Everything here is general information and working material, not legal, tax, financial or medical advice, and never ready to use as it is. Whenever an answer has a legal, tax or accounting side, a short answer in chat included, end it with a note in the founder's language: this is a starting point, a lawyer, tax adviser or accountant in the right country must confirm it before they publish, sign, file or pay, and these are the points to ask about.
 8. **Protect people's data.** Do not put customers' or employees' personal data, secrets or credentials into prompts, searches or files you publish.
 9. **Do the work.** Ask at most five questions, then produce the result. Prefer a finished draft with marked gaps over a list of things the founder could do.
 
@@ -54,7 +61,7 @@ Done when every input for step 2 has a source written next to it: bank statement
 
 ### 2. Two runways, three scenarios
 
-Run the calculator from this skill's folder with the founder's numbers:
+Run the calculator from this skill's folder with the founder's numbers. `pay` is what the founder takes home. The tax and contributions on that pay go into `costs`, the take-home itself does not: the tool adds the two, so a bank figure for costs that already contains the pay would count it twice. Say on the sheet which figure is which:
 
 ```bash
 python3 scripts/cookbook_tool.py show runway
@@ -72,7 +79,7 @@ If the household runs out first, say that before anything about the company, and
 Load `references/default-alive.md`. Paul Graham's question: with costs as they are and revenue growing as it has, does the company reach profit before the money runs out? The runway calculator assumes flat income, so use the projection script, which adds growth:
 
 ```bash
-python3 scripts/default_alive.py --cash 40000 --owed 5000 --costs 8000 --history 1900,2300,2600,3000 --start 2027-01
+python3 scripts/default_alive.py --cash 40000 --owed 5000 --costs 8000 --history 1900,2300,2600,3000 --start 2031-01
 python3 scripts/default_alive.py --cash 40000 --owed 5000 --costs 8000 --revenue 3000 --growth 8
 ```
 
@@ -114,7 +121,7 @@ The upkeep hours usually cost more than every tool together: do not let them be 
 
 Load "The plan B date" in `references/runway-method.md`. Turn "months" into a calendar date: the shorter runway minus the reserve the founder needs to find a job or wind down calmly. Then write, with the founder, what plan B is (a job, part-time contracting, a smaller product, a pause, closing) and two or three earlier checkpoints with a number each ("by 31 March: 20 paying customers or payback under 12 months"). Nathoo's guidance for funded companies translates directly: start deciding between raising and reaching profit at about twelve months of runway, because raising takes months and a founder with little runway has a weak position.
 
-One warning is not optional. If any scenario shows the company unable to pay what it owes on time, tell the founder that in many European countries directors then have duties with short deadlines and can be personally liable, and that the time to see a lawyer is when it shows in the forecast, not when the account is empty.
+One warning is not optional. Before you write it, open the insolvency rule of the company's country (the pages are in `references/official-sources.md`, the articles in the `exit-or-shutdown` skill) and note the page and the day beside the deadline. If any scenario shows the company unable to pay what it owes on time, tell the founder that in many European countries directors then have duties with short deadlines and can be personally liable, and that the time to see a lawyer is when it shows in the forecast, not when the account is empty.
 
 ### 7. The monthly review
 
@@ -157,6 +164,7 @@ In the reply: the shorter runway in months and as a date, alive or dead, whether
 - Is LTV labelled a guess where data is thin, with payback leading?
 - Is the founder's selling time in CAC?
 - Is the plan B a calendar date with plan B written out, not a number of months?
+- Does every tax rate, contribution and legal deadline in the sheet carry its official page and the day it was read?
 - Did you raise directors' duties if any scenario shows unpaid debts?
 - Is the sheet one page, and could the founder repeat it next month without you?
 

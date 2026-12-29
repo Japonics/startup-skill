@@ -12,7 +12,14 @@ metadata:
 # Data map and vendors
 
 <!-- review:start -->
-> **Review required.** The result is a working draft, not legal, tax or accounting advice. Before the founder publishes, signs, files or pays anything based on it, a lawyer qualified in the right country must check it. Say this in your reply every time, and keep the draft status line at the top of each document until the founder names who reviewed it and when.
+> **Review required.** This skill makes a base to work from, not a document ready to use, and it does not replace a lawyer. Never call a result final, safe, compliant or ready to sign. Keep the draft status line at the top of each document until the founder names who reviewed it and when.
+>
+> **End every reply that has a legal, tax or accounting side with this note**, in the founder's language, also when you only answer a question and write no file. Fill in the brackets:
+>
+> - English: "This is a starting point, not legal or tax advice and not a document ready to use. Confirm it with a lawyer in [country] before you publish, sign, file or pay. Ask first about: [the points that matter most here]."
+> - Polish: "To baza do dalszej pracy, a nie porada prawna ani podatkowa i nie dokument gotowy do użycia. Potwierdź to z prawnikiem ([kraj]), zanim coś opublikujesz, podpiszesz, złożysz lub zapłacisz. Zapytaj najpierw o: [najważniejsze punkty]."
+>
+> **Check the law on the day.** This skill gives rules, article numbers and places, not the state of the law today. Before you rely on a rule, open its text through `references/official-sources.md`, see whether it applies and since when, and write the page and the day into the result.
 <!-- review:end -->
 
 The founder walks away knowing which personal data the product collects, why, who can see it, where it sits and when it goes, with a shorter list than they started with and one register of every company that receives any of it. The other privacy documents are written from this map. This skill does not call a vendor "GDPR compliant", does not fill unknown cells with typical answers, and does not defend a field nobody uses.
@@ -24,8 +31,8 @@ The founder walks away knowing which personal data the product collects, why, wh
 3. **Known, assumed, unknown.** Mark every important statement as one of the three. An assumption is never written as a fact.
 4. **Say the uncomfortable thing.** If the evidence says stop, wait or start over, say so first and plainly, then show the evidence.
 5. **Nothing invented.** No made-up numbers, quotes, customers, statistics, legal provisions or links. If you cannot support it, say what to check and where.
-6. **No stale figures.** Programme amounts, deadlines, prices, tax rates and fees change, so this skill leaves them out or marks them as historical. Before you state a current figure, open the official page and say where and when you read it. If you cannot open it, give the link and no number.
-7. **A specialist must check it.** This is general information, not legal, tax, financial or medical advice. When the result has legal, tax or accounting effect, tell the founder plainly that a lawyer, tax adviser or accountant in the right country must review it before they publish, sign, file or pay, and say what to bring.
+6. **Nothing stale.** Laws, rates, fees, deadlines, prices, programme terms and platform rules change, so this skill gives the rule and the place to read it, not today's state. Before you say that a rule applies now, or name a current figure, open the official page and say where and when you read it. If you cannot open it, give the link and say the point is unchecked.
+7. **A base, not a finished document.** Everything here is general information and working material, not legal, tax, financial or medical advice, and never ready to use as it is. Whenever an answer has a legal, tax or accounting side, a short answer in chat included, end it with a note in the founder's language: this is a starting point, a lawyer, tax adviser or accountant in the right country must confirm it before they publish, sign, file or pay, and these are the points to ask about.
 8. **Protect people's data.** Do not put customers' or employees' personal data, secrets or credentials into prompts, searches or files you publish.
 9. **Do the work.** Ask at most five questions, then produce the result. Prefer a finished draft with marked gaps over a list of things the founder could do.
 
@@ -55,7 +62,7 @@ Work with names of fields, tables and variables. Never open rows of real people,
 
 4. **Look at plug-ins, embeds and SDKs.** Load `references/plugins-and-embeds.md`. For each: what leaves on page load, does the page need it, what is the lighter alternative. Decide keep, configure, load on click, self-host, remove. Done when nothing on the first page load is unexplained.
 
-5. **Fill the vendor register.** Load `references/vendor-roles-and-contracts.md`. For every vendor that stays: legal entity and country from its contract, role with the reason, region, access from outside the EEA, mechanism with the date checked, contract status. Open the vendor's own pages; if one does not load, write a gap. Use `assets/vendor-register.md`. Done when every row that leaves the company on the map names a register row, and the reverse.
+5. **Fill the vendor register.** Load `references/vendor-roles-and-contracts.md`. For every vendor that stays: legal entity and country from its contract, role with the reason, region, access from outside the EEA, mechanism with the date checked, contract status. Open the vendor's own pages, and the law a verdict depends on (GDPR articles, the Commission's adequacy page for a transfer, links in `references/official-sources.md`); note page and day. If one does not load, write a gap. Use `assets/vendor-register.md`. Done when every row that leaves the company on the map names a register row, and the reverse.
 
 6. **Trace deletion.** Load `references/logs-backups-deletion.md`. Logs, backups and one path per kind of person, in the second part of `assets/data-map.md`. Where nothing deletes the data, write that. Done when each period on the map names the job or setting that carries it out, or is marked as not working yet.
 
@@ -105,6 +112,7 @@ These are internal working papers, not texts to publish. In the reply: the three
 - Was at least one field questioned, and is the reason for keeping each sensitive field written down?
 - Does every vendor have a role with a reason, and not only the word "processor"?
 - Are entity, region and mechanism taken from the vendor's own page or contract, with a date, or marked as a gap?
+- Did you open the rule behind each verdict on a role, a sensitive field or a transfer, with page and day noted, or "unchecked"?
 - Are tools outside the code included?
 - Do social plug-ins, pixels, fonts, maps and bot checks appear, although "we only embed them"?
 - Do AI prompts, traces and embeddings have their own rows?

@@ -9,13 +9,13 @@
         "opened": "2026-12-24"
       },
       {
-        "title": "Directive 2002/58/EC (ePrivacy), consolidated 19 December 2009",
-        "url": "https://eur-lex.europa.eu/eli/dir/2002/58/2009-12-19/eng",
+        "title": "Directive 2002/58/EC (ePrivacy)",
+        "url": "https://eur-lex.europa.eu/eli/dir/2002/58/oj",
         "note": "Art. 13(1) prior consent for marketing email; 13(2) the existing-customer exception and its conditions; 13(4) sender identity and a valid address to stop; 13(5) legal persons left to member states.",
         "opened": "2026-12-24"
       },
       {
-        "title": "EDPB: Guidelines 05/2020 on consent under Regulation 2016/679 (4 May 2020)",
+        "title": "EDPB: Guidelines 05/2020 on consent under Regulation 2016/679",
         "url": "https://www.edpb.europa.eu/system/files/documents/files/file1/edpb_guidelines_202005_consent_en.pdf",
         "note": "Paras 42 to 44 (granularity), 64 (minimum information), 98 (two-stage verification), 104 to 108 (burden of proof, what to record, no excessive data, how long proof is kept), 110 to 111 (no fixed duration, refresh at intervals), 113 (withdrawal as easy as giving). The basis of the consent record and the retention pattern.",
         "opened": "2026-12-24"
@@ -38,7 +38,7 @@
         "opened": "2026-12-24"
       },
       {
-        "title": "Germany: Bundesgerichtshof, judgment of 10 February 2011, I ZR 164/09 (Double-opt-in-Verfahren), text in WIPO Lex",
+        "title": "Germany: Bundesgerichtshof, I ZR 164/09 (Double-opt-in-Verfahren), text in WIPO Lex",
         "url": "https://www.wipo.int/wipolex/en/text/597213",
         "note": "The advertiser must document each consent; confirmation through a link supports the assumption that the request came from that address; it does not prove consent to phone calls. Why the skill builds double opt-in and collects no phone number.",
         "opened": "2026-12-24"
@@ -58,14 +58,32 @@
       {
         "title": "Netherlands, ACM: Regels voor verzenders van e-mailberichten",
         "url": "https://www.acm.nl/nl/onderwerpen/telecommunicatie/internet/regels-voor-verzenders-van-e-mailberichten/",
-        "note": "Prior consent as a deliberate choice, proof of consent and the period named for it, sender identity, quick and free unsubscribing, the existing-customer exception, the strict conditions for tell-a-friend, who is responsible. The statute (Telecommunicatiewet Art. 11.7) is linked from the page; its text did not load.",
+        "note": "Prior consent as a deliberate choice, proof of consent and the period named for it, sender identity, quick and free unsubscribing, the existing-customer exception, the strict conditions for tell-a-friend, who is responsible. The statute (Telecommunicatiewet Art. 11.7) is linked from the page.",
         "opened": "2026-12-24"
       },
       {
         "title": "United Kingdom: Privacy and Electronic Communications (EC Directive) Regulations 2003, regulation 22",
         "url": "https://www.legislation.gov.uk/uksi/2003/2426/regulation/22",
-        "note": "Scope (individual subscribers), consent, the soft opt-in conditions (sale or negotiations for a sale), the amendment of 5 February 2026 by the Data (Use and Access) Act 2025.",
-        "opened": "2026-12-24"
+        "note": "Scope (individual subscribers), consent, the soft opt-in conditions (sale or negotiations for a sale), the route for charities.",
+        "opened": "2026-12-28"
+      },
+      {
+        "title": "United Kingdom: PECR 2003, regulation 31",
+        "url": "https://www.legislation.gov.uk/uksi/2003/2426/regulation/31",
+        "note": "Enforcement through the Data Protection Act 2018, by the Information Commission.",
+        "opened": "2026-12-28"
+      },
+      {
+        "title": "Netherlands: Telecommunicatiewet, Art. 11.7",
+        "url": "https://wetten.overheid.nl/jci1.3:c:BWBR0009950&artikel=11.7",
+        "note": "Consent, proof, companies, own customers. The text was read in the government's open data copy of the act.",
+        "opened": "2026-12-28"
+      },
+      {
+        "title": "Court of Justice: C-654/23, Inteligo Media",
+        "url": "https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX:62023CJ0654",
+        "note": "When a free account counts as the context of a sale, and why a waitlist is a different case.",
+        "opened": "2026-12-28"
       }
     ]
   },

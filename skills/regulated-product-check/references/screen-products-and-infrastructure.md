@@ -1,6 +1,6 @@
 # Screen: products, cybersecurity, accessibility, networks, things that move
 
-Checked on 24 December 2026. Not yet reviewed by a lawyer. "Read" means we read the text on that day; "pointer" means the law is named for the specialist and was not reopened.
+Not yet reviewed by a lawyer. "Pointer" means the law is named for the specialist: open it before you rely on it.
 
 ## Contents
 
@@ -18,7 +18,7 @@ Checked on 24 December 2026. Not yet reviewed by a lawyer. "Read" means we read 
 
 **Trigger.** The company places on the EU market a product with digital elements: hardware with a data connection, or software supplied as a product (an app, a desktop program, firmware, a library sold commercially), including its remote data processing.
 
-**Regime.** Regulation (EU) 2024/2847 (Commission page, read). In force, and applied in stages: reporting of actively exploited vulnerabilities and severe incidents already applies, the main obligations follow. Read the date in Art. 71 of the current text and the guidance on the Commission's page.
+**Regime.** [Regulation (EU) 2024/2847](https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX:32024R2847), applied in stages: the reporting of actively exploited vulnerabilities and severe incidents starts first, the main obligations follow. Read both dates in Art. 71(2) and put them into the plan.
 
 **What it asks of a manufacturer, in outline.** Security by design and by default, a risk assessment, no known exploitable vulnerabilities at release, vulnerability handling and security updates for a support period, a software bill of materials, technical documentation, a declaration of conformity and CE marking. Products in listed "important" and "critical" categories need stricter assessment.
 
@@ -36,7 +36,7 @@ Checked on 24 December 2026. Not yet reviewed by a lawyer. "Read" means we read 
 
 **Regime (pointers).**
 
-- General Product Safety Regulation (EU) 2023/988, applicable: safe products only, a risk analysis and technical documentation, traceability, a responsible economic operator established in the EU for products sold here, duties for online marketplaces.
+- General Product Safety Regulation (EU) 2023/988: safe products only, a risk analysis and technical documentation, traceability, a responsible economic operator established in the EU for products sold here, duties for online marketplaces.
 - Sector "CE" laws apply instead or as well: Radio Equipment Directive 2014/53/EU for anything with radio (Wi-Fi, Bluetooth), Low Voltage and EMC Directives, Toy Safety, Machinery (Regulation (EU) 2023/1230, check its start date), batteries (Regulation (EU) 2023/1542), RoHS, WEEE and packaging registration per country.
 - Product liability: Directive (EU) 2024/2853 covers software and applies to products placed on the market after the date in its Art. 2(1), through national laws.
 
@@ -50,31 +50,33 @@ Checked on 24 December 2026. Not yet reviewed by a lawyer. "Read" means we read 
 
 ## 3. NIS2
 
-**Trigger.** The company is in a sector listed in Annex I or II of Directive (EU) 2022/2555 and is at least medium-sized, meaning 50 or more people or annual turnover or balance sheet above EUR 10 million (Art. 2, read with Recommendation 2003/361/EC). Some are covered whatever their size, among them DNS service providers, top-level-domain registries, trust service providers and providers of public electronic communications networks or services (Art. 2(2), read).
+**Trigger.** The company is in a sector listed in Annex I or II of Directive (EU) 2022/2555 and is at least medium-sized (Art. 2(1) with [Recommendation 2003/361/EC](https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX:32003H0361), Annex, Art. 2). Two ways lead above "small": the headcount limit alone, or **both** annual turnover **and** balance sheet total above the financial limit. One financial figure alone does not. Count linked and partner companies (Annex, Art. 3 and 6), and read the limits there.
 
-**Sectors a startup may fall into** (Annexes, read): digital infrastructure (cloud computing services, data centre services, content delivery networks, DNS, trust services); ICT service management (managed service providers and managed security service providers, business to business); digital providers (online marketplaces, online search engines, social networking platforms); and the traditional ones: energy, transport, banking, health, water, manufacturing of medical devices, electronics, machinery and vehicles, postal services, waste, chemicals, food.
+**Whatever their size** (Art. 2(2)(a), 2(4)): DNS service providers, top-level-domain registries, domain name registration services, trust service providers, and providers of public electronic communications networks or services. A DNS startup of two people is inside. Art. 2(2)(b) to (f) adds others, such as the only provider of an essential service in a country.
 
-**Duties in outline** (read): risk management measures listed in Art. 21(2)(a) to (j), from policies and incident handling to supply chain security, encryption and multi-factor authentication; management approves and oversees them and can be held liable (Art. 20); significant incidents are reported with an early warning within 24 hours, a notification within 72 hours and a final report within one month (Art. 23); fines with a maximum set as a fixed sum or a share of worldwide turnover, higher for essential than for important entities (Art. 34).
+**Sectors a startup may fall into** (Annexes): digital infrastructure (cloud computing services, data centre services, content delivery networks, DNS, trust services); ICT service management (managed service providers and managed security service providers, business to business); digital providers (online marketplaces, online search engines, social networking platforms); and the traditional ones: energy, transport, banking, health, water, manufacturing of medical devices, electronics, machinery and vehicles, postal services, waste, chemicals, food.
+
+**Duties in outline**: risk management measures listed in Art. 21(2)(a) to (j), from policies and incident handling to supply chain security, encryption and multi-factor authentication; management approves and oversees them and can be held liable (Art. 20); significant incidents are reported with an early warning within 24 hours, a notification within 72 hours and a final report within one month (Art. 23); fines with a maximum set as a fixed sum or a share of worldwide turnover, higher for essential than for important entities (Art. 34).
 
 **For a small startup.** Most are below the size threshold. They meet NIS2 through customers, who must manage supply chain risk and pass requirements down in contracts: security questionnaires, incident notice periods, audit rights. Being ready for that is a sales matter.
 
-**Status.** The transposition deadline has passed and several member states were late, so check whether and how the country has done it and whether registration is required. The Commission has proposed amendments (Commission page, read): check whether the scope has changed.
+**Status.** It binds through the national act. Find it on the [Commission's page on transposition](https://digital-strategy.ec.europa.eu/en/policies/nis-transposition), and read there the start, the transition and the duty to register. Amendments are proposed (procedure [2026/0012(COD)](https://oeil.europarl.europa.eu/oeil/en/procedure-file?reference=2026/0012(COD))): if there is a final act, check whether the scope has changed.
 
-**Regulator.** The national cybersecurity authority or the sector authority. uk: its own NIS Regulations 2018, with a new bill in progress (pointer).
+**Regulator.** The national cybersecurity authority or the sector authority. uk: its own [NIS Regulations 2018](https://www.legislation.gov.uk/uksi/2018/506/contents). The [Cyber Security and Resilience Bill](https://bills.parliament.uk/bills/4035) would widen them: open its page. No Royal Assent: it is not law. Royal Assent: read the commencement section before you name a duty.
 
 ## 4. European Accessibility Act
 
-**Trigger.** The company sells to consumers one of the listed products or services (Directive (EU) 2019/882, Art. 2, read): computers and operating systems, smartphones, payment and self-service terminals, e-readers, TV equipment; electronic communications services; services giving access to audiovisual media; elements of passenger transport services such as websites, apps and e-tickets; consumer banking services; e-books and their software; and e-commerce services.
+**Trigger.** The company sells to consumers one of the listed products or services ([Directive (EU) 2019/882](https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX:32019L0882), Art. 2): computers and operating systems, smartphones, payment and self-service terminals, e-readers, TV equipment; electronic communications services; services giving access to audiovisual media; elements of passenger transport services such as websites, apps and e-tickets; consumer banking services; e-books and their software; and e-commerce services.
 
 "E-commerce services" is the wide one: websites and mobile apps through which consumers conclude contracts for products or services.
 
-**Dates** (read). Applies to products placed on the market and services provided after 28 June 2025. Service contracts concluded before that date may continue unchanged until 28 June 2030 at the latest (Art. 32).
+**Dates.** Art. 2 names the day from which products placed on the market and services provided are covered. Art. 32 has the transition for service contracts concluded earlier. Read both, and the national act.
 
-**Exemptions** (read). Microenterprises providing services are exempt from the service requirements (Art. 4(5)): fewer than 10 persons and annual turnover or balance sheet not above EUR 2 million (Art. 3). The exemption does not cover microenterprises that manufacture products, though they have lighter documentation duties. A company may also rely on disproportionate burden or fundamental alteration after a documented assessment (Art. 14).
+**Exemptions.** Microenterprises providing services are exempt from the service requirements (Art. 4(5)). Read the limits for people and money in Art. 3(23). The exemption does not cover microenterprises that manufacture products, though they have lighter documentation duties. A company may also rely on disproportionate burden or fundamental alteration after a documented assessment (Art. 14).
 
 **What decides it.** Consumer or business customers; headcount and turnover; whether contracts are concluded online.
 
-**For a startup.** A team of fewer than 10 selling a service is exempt today and stops being exempt on hiring the tenth person or crossing the financial limit. Public-sector and large customers ask for accessibility anyway. Build to EN 301 549 and WCAG from the start: `accessibility-check`.
+**For a startup.** A very small team selling a service can be exempt, and stops being exempt when it grows past the limits. Put that point into the hiring plan. Public-sector and large customers ask for accessibility anyway. Build to EN 301 549 and WCAG from the start: `accessibility-check`.
 
 **Regulator.** A national market surveillance or consumer authority, different in each country: check the national implementing act.
 
@@ -84,7 +86,7 @@ Checked on 24 December 2026. Not yet reviewed by a lawyer. "Read" means we read 
 
 **Regime (pointer).** The European Electronic Communications Code, Directive (EU) 2018/1972. Providers of electronic communications services operate under a general authorisation, which in most countries means notifying the national regulator. Number-independent interpersonal communications services (messaging and calling apps not using numbers) have a lighter set of duties: security, some consumer and confidentiality rules. Number-based services carry more: emergency calls, number portability, interception duties under national law. NIS2 covers public providers whatever their size.
 
-**Regulators.** pl: UKE. de: Bundesnetzagentur. fr: Arcep. nl: ACM, with RDI for spectrum. ee: TTJA. uk: Ofcom. From general knowledge: confirm.
+**Regulators.** pl: UKE. de: Bundesnetzagentur. fr: Arcep. nl: ACM, with RDI for spectrum. ee: TTJA. uk: Ofcom. Links are in `routes-and-regulators.md`.
 
 **Routes.** Build on a licensed carrier or communications platform that remains the provider; notify as a provider.
 
@@ -92,7 +94,7 @@ Checked on 24 December 2026. Not yet reviewed by a lawyer. "Read" means we read 
 
 **Trigger.** The company stores and shows content or offers supplied by users: listings, reviews, posts, profiles.
 
-**Regime (pointer).** Digital Services Act, Regulation (EU) 2022/2065, applicable in full. All hosting services: a notice-and-action mechanism, statements of reasons, a contact point, terms that explain moderation. Online platforms: complaint handling, transparency of advertising and recommender systems, protection of minors. Marketplaces: traceability of traders. Micro and small enterprises are exempt from most of the platform-specific section, not from the basic hosting duties. Business users are protected by the Platform-to-Business Regulation (EU) 2019/1150. Marketplaces also report sellers' income to tax authorities under DAC7 (see `startup-taxes-europe`).
+**Regime (pointer).** Digital Services Act, Regulation (EU) 2022/2065. All hosting services: a notice-and-action mechanism, statements of reasons, a contact point, terms that explain moderation. Online platforms: complaint handling, transparency of advertising and recommender systems, protection of minors. Marketplaces: traceability of traders. Micro and small enterprises are exempt from most of the platform-specific section, not from the basic hosting duties. Business users are protected by the Platform-to-Business Regulation (EU) 2019/1150. Marketplaces also report sellers' income to tax authorities under DAC7 (see `startup-taxes-europe`).
 
 **Regulator.** The Digital Services Coordinator of the country of establishment.
 
@@ -124,6 +126,6 @@ Checked on 24 December 2026. Not yet reviewed by a lawyer. "Read" means we read 
 
 **Regime (pointer).** The Electricity Directive (EU) 2019/944 and Regulation (EU) 2019/943 with national energy acts. Supply and trading usually need a licence or registration with the national regulator; aggregators and energy communities have recognised roles whose conditions differ by country; grid connection follows the network operator's technical rules; wholesale trading falls under REMIT. Charging points fall under the Alternative Fuels Infrastructure Regulation (EU) 2023/1804 for payment and price transparency. Listed energy entities are in NIS2.
 
-**Regulators.** pl: URE. de: Bundesnetzagentur. fr: CRE. nl: ACM. ee: Konkurentsiamet. uk: Ofgem. From general knowledge: confirm.
+**Regulators.** pl: URE. de: Bundesnetzagentur. fr: CRE. nl: ACM. ee: Konkurentsiamet. uk: Ofgem. Links are in `routes-and-regulators.md`.
 
 **Routes.** Software for licensed suppliers and network operators; a licensed supplier or balance responsible party as partner; national regulatory sandboxes where the regulator runs one.

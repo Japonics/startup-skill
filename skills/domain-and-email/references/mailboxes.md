@@ -1,6 +1,6 @@
 # Mail on the company's domain: service, mailboxes, setup
 
-Written in December 2026. It gives no prices and no plan limits: both change. Open the provider's pricing page before quoting anything.
+It gives no prices and no plan limits: both change. Open the provider's pricing page before quoting anything.
 
 ## Contents
 

@@ -8,7 +8,7 @@ Owner: [name]. Mailbox: [privacy@...]. Last review: [date].
 
 A request can arrive anywhere (support chat, social media, a reply to a newsletter) and need not mention the GDPR. "Delete my account and everything you have on me" is one. Whoever receives it forwards it to the mailbox the same day.
 
-United Kingdom: a complaint about data protection is a separate case. It must be easy to make, acknowledged within 30 days and answered without undue delay (Data Protection Act 2018, s. 164A, since 19 June 2026).
+United Kingdom: a complaint about data protection is a separate case. It must be easy to make, acknowledged within 30 days and answered without undue delay (Data Protection Act 2018, s. 164A).
 
 ## 2. Whose data is it
 

@@ -35,7 +35,8 @@ Input keys:
                 type "loan_pre": cap is pre-money (price = cap / shares before
                   conversion); interest is simple: amount * rate% * months/12
                 discount in per cent off the round price; cap 0 = no cap
-                mfn true = takes the lowest cap among the other SAFEs
+                mfn true = takes the lowest cap and the highest discount among the
+                  other SAFEs, and keeps its own when that is better
   round         {"investor", "pre_money", "new_money", "pool_post_pct", "pool_in_pre"}
                 pool_post_pct: unallocated pool wanted after the round, in per
                   cent of all shares; pool_in_pre true = created before the
@@ -44,9 +45,12 @@ Input keys:
                 a number of shares. Listed in the report, not in the arithmetic
   exit          {"prices": [..], "pref_multiple": 1, "participating": false,
                  "convertibles_preferred": true}
+Numbers may be written as text: "4200,50" and "4200.50" are the same. "1,500" is
+refused, because it can mean two numbers.
 """
 import argparse
 import json
+import re
 import sys
 
 # The report in other languages; the English text is the key. tests/test_models.py finds a missing one.
@@ -63,8 +67,10 @@ PL = {
     "Convertible instruments": "Instrumenty konwertowalne", "Instrument": "Instrument", "Type": "Typ", "Paid in": "Wpłacono", "Converts": "Kwota konwersji", "Cap": "Limit wyceny", "Discount": "Dyskonto",
     "Converts by": "Podstawa konwersji", "Price per share": "Cena za udział", "none": "brak", "SAFE (post-money)": "SAFE (post-money)", "convertible loan (pre-money cap)": "pożyczka konwertowalna (limit pre-money)",
     "cap": "limit wyceny", "discount": "dyskonto", "round price": "cena z rundy", "no cap and no round: cannot be converted yet": "bez limitu i bez rundy: konwersja jeszcze niemożliwa",
-    "{0}: most-favoured-nation right resolved to the lowest other SAFE cap, {1}.": "{0}: prawo do najlepszych warunków (MFN) daje najniższy limit z pozostałych SAFE, {1}.",
-    "{0}: most-favoured-nation right with no other capped SAFE: converts at the round price.": "{0}: prawo do najlepszych warunków (MFN), ale żaden inny SAFE nie ma limitu: konwersja po cenie z rundy.",
+    "{0}: most-favoured-nation right resolved to the lowest SAFE cap, {1}.": "{0}: prawo do najlepszych warunków (MFN) daje najniższy limit wyceny spośród SAFE, {1}.",
+    "{0}: most-favoured-nation right resolved to the highest SAFE discount, {1}%.": "{0}: prawo do najlepszych warunków (MFN) daje najwyższe dyskonto spośród SAFE, {1}%.",
+    "{0}: most-favoured-nation right with no other SAFE that has a cap or a discount: its own terms apply.": "{0}: prawo do najlepszych warunków (MFN), ale żaden inny SAFE nie ma limitu ani dyskonta: obowiązują jego własne warunki.",
+    "{0}: there is a convertible loan too. Read whether the right reaches its terms: its pre-money cap counts other shares, so the model does not take it over.": "{0}: jest też pożyczka konwertowalna. Sprawdź, czy prawo obejmuje jej warunki: limit pre-money liczy inne udziały, więc model go nie przejmuje.",
     "No priced round in the input: instruments with a cap are shown as if converted at the cap today. Discounts need a round price.": "W danych nie ma rundy z wyceną: instrumenty z limitem pokazano tak, jakby konwertowały dziś po limicie. Dyskonto wymaga ceny z rundy.",
     "After conversion": "Po konwersji", "After conversion and the round": "Po konwersji i rundzie",
     "Round: {0} {1} at {2} {1} pre-money.": "Runda: {0} {1} przy wycenie pre-money {2} {1}.", "No new option pool.": "Bez nowej puli opcji.",
@@ -91,6 +97,46 @@ def fail(msg):
     sys.exit(2)
 
 
+def number(raw):
+    """1500, 1500.50, 1500,50, 1 500,50, 1.500,50 and 1,500.50 are clear. 1,500 and 1.500 are not, so they are refused."""
+    if isinstance(raw, (int, float)) and not isinstance(raw, bool):
+        return raw
+    clean = re.sub(r"[\s\u00a0\u202f_']", "", str(raw))
+    sign, clean = (-1, clean[1:]) if clean.startswith("-") else (1, clean)
+    if re.fullmatch(r"[1-9]\d{0,2}[.,]\d{3}", clean):
+        raise argparse.ArgumentTypeError(f"'{raw}' can mean two numbers. Write {re.sub('[.,]', '', clean)} or {float(clean.replace(',', '.'))}.")
+    if re.fullmatch(r"\d*\.?\d+|\d+\.", clean):
+        return sign * float(clean)
+    if re.fullmatch(r"\d+,(\d{1,2}|\d{4,})|0,\d+", clean):
+        return sign * float(clean.replace(",", "."))
+    if re.fullmatch(r"\d{1,3}(\.\d{3})+,\d+", clean):
+        return sign * float(clean.replace(".", "").replace(",", "."))
+    if re.fullmatch(r"\d{1,3}(,\d{3})+\.\d+|\d{1,3}(,\d{3}){2,}", clean):
+        return sign * float(clean.replace(",", ""))
+    if re.fullmatch(r"\d{1,3}(\.\d{3}){2,}", clean):
+        return sign * float(clean.replace(".", ""))
+    raise argparse.ArgumentTypeError(f"not a number: {raw}")
+
+
+def sale_price(raw):
+    value = number(raw)
+    if value < 0:
+        raise argparse.ArgumentTypeError(f"a sale price cannot be below zero: {raw}")
+    return value
+
+
+def tidy(block, keys, where):
+    """Turn the figures of one block into numbers, or stop with the place of the mistake."""
+    for k in keys:
+        if block.get(k) is not None:
+            try:
+                block[k] = number(block[k])
+            except argparse.ArgumentTypeError as err:
+                fail(f"{where}, {k}: {err}")
+            if block[k] < 0:
+                fail(f"{where}, {k}: must be zero or more")
+
+
 def load(path):
     try:
         with open(path, encoding="utf-8") as fh:
@@ -103,6 +149,7 @@ def load(path):
     if not holders:
         fail("no holders")
     for h in holders:
+        tidy(h, ["shares"], f"holder {h.get('name')!r}")
         if not isinstance(h.get("shares"), (int, float)) or h["shares"] < 0:
             fail(f"holder {h.get('name')!r}: shares must be a number, zero or more")
         if h.setdefault("class", "founder") not in CLASSES:
@@ -110,6 +157,7 @@ def load(path):
     for c in data.get("convertibles") or []:
         if c.get("type") not in ("safe_post", "loan_pre"):
             fail(f"convertible {c.get('name')!r}: type must be safe_post or loan_pre")
+        tidy(c, ["amount", "cap", "discount", "rate", "months"], f"convertible {c.get('name')!r}")
         if not c.get("amount") or c["amount"] <= 0:
             fail(f"convertible {c.get('name')!r}: amount must be above zero")
         for k in ("cap", "discount", "rate", "months"):
@@ -118,6 +166,7 @@ def load(path):
             fail(f"convertible {c.get('name')!r}: discount must be between 0 and 99")
     rnd = data.get("round")
     if rnd:
+        tidy(rnd, ["pre_money", "new_money", "pool_post_pct"], "round")
         if not rnd.get("pre_money") or rnd["pre_money"] <= 0:
             fail("round.pre_money must be above zero")
         rnd.setdefault("new_money", 0)
@@ -126,6 +175,12 @@ def load(path):
         rnd.setdefault("investor", "New investor")
         if not 0 <= rnd["pool_post_pct"] < 60:
             fail("round.pool_post_pct must be between 0 and 60")
+    exits = data.get("exit") or {}
+    tidy(exits, ["pref_multiple"], "exit")
+    try:
+        exits["prices"] = [sale_price(p) for p in exits.get("prices") or []]
+    except argparse.ArgumentTypeError as err:
+        fail(f"exit.prices: {err}")
     names = [str(x.get("name")) for x in holders + (data.get("convertibles") or [])] + ([str(rnd["investor"])] if rnd else [])
     if len(set(names)) < len(names):
         fail("two entries have the same name: tell them apart, for example 'Angel 1, second loan'")
@@ -133,16 +188,27 @@ def load(path):
 
 
 def resolve_mfn(convs, t=lambda text, *values: text.format(*values)):
-    caps = [c["cap"] for c in convs if c["type"] == "safe_post" and c["cap"] and not c.get("mfn")]
-    notes = []
-    for c in convs:
-        if c.get("mfn"):
-            if caps:
-                c["cap"] = min(caps)
-                notes.append(t("{0}: most-favoured-nation right resolved to the lowest other SAFE cap, {1}.", c["name"], format(c["cap"], ",.0f")))
-            else:
-                notes.append(t("{0}: most-favoured-nation right with no other capped SAFE: converts at the round price.", c["name"]))
-    return notes
+    """A copy of the instruments with most-favoured-nation rights filled in, and the notes about them."""
+    others = [c for c in convs if c["type"] == "safe_post" and not c.get("mfn")]
+    caps, discounts = [c["cap"] for c in others if c["cap"]], [c["discount"] for c in others if c["discount"]]
+    loans = any(c["type"] == "loan_pre" and not c.get("mfn") for c in convs)
+    out, notes = [], []
+    for c in map(dict, convs):
+        out.append(c)
+        if not c.get("mfn"):
+            continue
+        if caps:
+            c["cap"] = min(caps + ([c["cap"]] if c["cap"] else []))
+        c["discount"] = max(discounts + [c["discount"]])
+        if caps:
+            notes.append(t("{0}: most-favoured-nation right resolved to the lowest SAFE cap, {1}.", c["name"], format(c["cap"], ",.0f")))
+        if discounts:
+            notes.append(t("{0}: most-favoured-nation right resolved to the highest SAFE discount, {1}%.", c["name"], format(c["discount"], "g")))
+        if not caps and not discounts:
+            notes.append(t("{0}: most-favoured-nation right with no other SAFE that has a cap or a discount: its own terms apply.", c["name"]))
+        if loans:
+            notes.append(t("{0}: there is a convertible loan too. Read whether the right reaches its terms: its pre-money cap counts other shares, so the model does not take it over.", c["name"]))
+    return out, notes
 
 
 def principal(c):
@@ -227,24 +293,18 @@ def waterfall(rows, price, multiple, participating):
         for n in shares:
             out[n] = prefs.get(n, 0.0) + rest * shares[n] / all_shares
         return out
-    converted = set()
-    while True:
-        staying = {n: p for n, p in prefs.items() if n not in converted}
-        rest = price - sum(staying.values())
-        base = sum(s for n, s in shares.items() if n not in staying)
-        best, gain = None, 0.0
-        for n, p in staying.items():
-            if_joined = (rest + p) * shares[n] / (base + shares[n])
-            if if_joined - p > gain:
-                best, gain = n, if_joined - p
-        if best is None:
+    # A holder gives up the preference p when s shares are worth more: at a price per share v above p / s.
+    # Go from the lowest p / s upwards and stop where the price per share no longer pays for the next one.
+    order = sorted((n for n in prefs if shares[n]), key=lambda n: prefs[n] / shares[n])
+    rest, base = price - total_pref, sum(s for n, s in shares.items() if n not in prefs)
+    joined = set()
+    for n in order:
+        if (rest + prefs[n]) * shares[n] <= prefs[n] * (base + shares[n]):
             break
-        converted.add(best)
-    staying = {n: p for n, p in prefs.items() if n not in converted}
-    rest = price - sum(staying.values())
-    base = sum(s for n, s in shares.items() if n not in staying)
+        joined.add(n)
+        rest, base = rest + prefs[n], base + shares[n]
     for n in shares:
-        out[n] = staying[n] if n in staying else (rest * shares[n] / base if base else 0.0)
+        out[n] = prefs[n] if n in prefs and n not in joined else (rest * shares[n] / base if base else 0.0)
     return out
 
 
@@ -270,8 +330,8 @@ def report(data, prices=None, lang="en"):
         return pct(value, whole).translate(words.get("digits", {}))
 
     cur, convs, rnd = data.get("currency", "EUR"), data.get("convertibles") or [], data.get("round")
-    notes = resolve_mfn(convs, lambda text, *v: t(text, v[0], *(x.translate(words.get("digits", {})) for x in v[1:])))
-    r = solve(data)
+    convs, notes = resolve_mfn(convs, lambda text, *v: t(text, v[0], *(x.translate(words.get("digits", {})) for x in v[1:])))
+    r = solve({**data, "convertibles": convs})
     existing, price = r["existing"], r["price"]
     holders, part = data["holders"], iter(range(1, 9))
 
@@ -351,7 +411,7 @@ def report(data, prices=None, lang="en"):
 def main(argv=None):
     ap = argparse.ArgumentParser(description=__doc__, formatter_class=argparse.RawDescriptionHelpFormatter)
     ap.add_argument("json_file", help="cap table input, see assets/cap-table.example.json")
-    ap.add_argument("--exit", type=float, action="append", help="sale price to split (repeatable); overrides exit.prices")
+    ap.add_argument("--exit", type=sale_price, action="append", help="sale price to split (repeatable); overrides exit.prices")
     ap.add_argument("--out", help="also write the report to this Markdown file")
     ap.add_argument("--lang", choices=sorted(LANGUAGES), default="en", help="language of the report, en")
     a = ap.parse_args(argv)

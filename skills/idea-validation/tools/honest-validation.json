@@ -80,6 +80,30 @@
       "min": 0,
       "max": 5000,
       "step": 1
+    },
+    {
+      "id": "done",
+      "label": {
+        "en": "Is the test finished?",
+        "pl": "Czy test jest zakończony?"
+      },
+      "value": 0,
+      "options": [
+        {
+          "value": 0,
+          "label": {
+            "en": "No, still planning or running",
+            "pl": "Nie, dopiero planuję lub trwa"
+          }
+        },
+        {
+          "value": 1,
+          "label": {
+            "en": "Yes",
+            "pl": "Tak"
+          }
+        }
+      ]
     }
   ],
   "outputs": [
@@ -156,6 +180,14 @@
       "text": {
         "pl": "Ktoś zapłacił, ale wynik jest poniżej progu. Porozmawiaj z tymi, którzy odmówili, zanim zmienisz próg.",
         "en": "Somebody paid, but the result is below the threshold. Talk to those who said no before you touch the threshold."
+      }
+    },
+    {
+      "when": "done == 1",
+      "tone": "bad",
+      "text": {
+        "en": "The test is finished and nobody paid. The threshold was not reached, so this offer failed for this group. Talk to the people who said no before you change the offer or the price, and do not move the threshold.",
+        "pl": "Test się skończył i nikt nie zapłacił. Próg nie został osiągnięty, więc ta oferta nie zadziałała w tej grupie. Porozmawiaj z osobami, które odmówiły, zanim zmienisz ofertę lub cenę, i nie przesuwaj progu."
       }
     },
     {

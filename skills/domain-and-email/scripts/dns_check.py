@@ -493,7 +493,7 @@ def check_dmarc(res, rep, report_addr):
                         "  Name:  %s\n  Value: v=DMARC1" % (ext, auth))
     if "pct" in t:
         rep.add("info" if t["pct"] == "100" else "warn",
-                "pct=%s is set. The current DMARC specification (RFC 9989, May 2026) "
+                "pct=%s is set. The current DMARC specification (RFC 9989) "
                 "removed pct because receivers applied it unevenly; some still "
                 "honour it." % t["pct"],
                 None if t["pct"] == "100" else

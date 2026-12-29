@@ -1,6 +1,6 @@
 # Lawful bases: choosing one per purpose
 
-Checked on 2026-12-24 against the GDPR text and the EDPB guidelines named in Sources. Not reviewed by a lawyer.
+Open the text behind each rule before you rely on it (links here and in `official-sources.md`), check that it applies today, and write the page and the day into the result. Not reviewed by a lawyer.
 
 Each purpose in the inventory needs exactly one basis from GDPR Art. 6(1), named with its letter. One situation often has several purposes and so several bases: a waitlist signup can involve consent (the emails), pre-contract steps (the promised discount), legal duty or legitimate interest (keeping proof of the consent). Write them separately. A row that says "Art. 6(1)(a), (b) and (f)" without saying which purpose goes with which letter fails review.
 
@@ -19,7 +19,7 @@ The basis is chosen before the processing starts and cannot be swapped later bec
 
 ## Consent: the conditions that make it valid
 
-From GDPR Art. 4(11), Art. 7 and EDPB Guidelines 05/2020 (version 1.1, 4 May 2020):
+From GDPR Art. 4(11), Art. 7 and EDPB Guidelines 05/2020 (version 1.1):
 
 - **Freely given.** Not bundled with acceptance of the terms and not a condition of a service that does not need it (Art. 7(4), para 26). Refusing or withdrawing costs the person nothing (para 46).
 - **Specific and granular.** One consent per purpose (para 44). Waitlist news and a general newsletter are two purposes.
@@ -51,7 +51,7 @@ Keeping proof of consent can be framed as the accountability duty of Art. 5(2) a
 
 ## Legitimate interests: the three-step test
 
-EDPB Guidelines 1/2024 were adopted in final form on 10 November 2026 after public consultation (version 2.0). Three cumulative conditions (para 6):
+EDPB Guidelines 1/2024 (version 2.0) give three cumulative conditions (para 6):
 
 1. **A legitimate interest**: lawful, clearly stated, real and present, not speculative.
 2. **Necessity**: no equally effective and less intrusive way.
@@ -83,6 +83,15 @@ If nothing of the kind happens, say so in one sentence. If an automated filter e
 
 An email or SMS with marketing content needs a GDPR basis for using the address and must also satisfy the national rule that implements the ePrivacy Directive. The second is usually stricter and differs per country, including whether business addresses are covered and whether existing customers can be mailed without consent. The table is in `references/country-layer.md`. Cite both in the row.
 
+Two routes, and only two:
+
+| Route | What the row says | When |
+|---|---|---|
+| Consent | GDPR Art. 6(1)(a) and the national provision | always possible; the only route in Poland (art. 398, companies included) and for people who bought nothing |
+| Existing customers (soft opt-in) | the national version of ePrivacy Art. 13(2) alone. No Art. 6(1)(f) next to it and no balancing note: where all conditions of Art. 13(2) are met, Art. 6(1) does not apply on top (GDPR Art. 95, [CJEU C-654/23](https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX:62023CJ0654)) | the country has the exception and every condition holds: address obtained in a sale, similar own products, easy opt-out at collection and in each message |
+
+The rest of the GDPR stays in both routes: the person is told, can object at any time (Art. 21(2) and (3)), and the suppression entry has its own basis. Conditions, countries and the limits of the judgment are in `consent-and-forms`.
+
 ## Typical mistakes, with the fix
 
 | Mistake | Why it is wrong | Fix |
@@ -100,6 +109,6 @@ An email or SMS with marketing content needs a GDPR basis for using the address 
 
 ## Sources
 
-- GDPR Arts 6, 7, 8, 9, 21, 22: https://gdpr-info.eu/art-6-gdpr/ (and the matching article pages)
+- GDPR Arts 6, 7, 8, 9, 21, 22: https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX:32016R0679#art_6 (and the matching article pages)
 - EDPB Guidelines 05/2020 on consent, v1.1: https://edpb.europa.eu/our-work-tools/our-documents/guidelines/guidelines-052020-consent-under-regulation-2016679_en
-- EDPB Guidelines 1/2024 on Art. 6(1)(f), v2.0 of 10 November 2026: https://www.edpb.europa.eu/documents/guidelines/guidelines-12024-on-processing-of-personal-data-based-on-article-61f-gdpr_en
+- EDPB Guidelines 1/2024 on Art. 6(1)(f), v2.0: https://www.edpb.europa.eu/documents/guidelines/guidelines-12024-on-processing-of-personal-data-based-on-article-61f-gdpr_en

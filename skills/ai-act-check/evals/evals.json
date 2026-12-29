@@ -24,7 +24,7 @@
         "Lists the uses separately and gives each a role: provider for the assistant, deployer for the coding tool",
         "Classifies the assistant under Art. 50(1) and supplies the notice wording",
         "Checks prohibited practices and Annex III and says why they do not fit, on the facts given",
-        "Lists AI literacy under Art. 4 as a current duty with a simple record",
+        "Lists AI literacy under Art. 4 as a duty with a simple record, and reads its start in Art. 113",
         "Mentions GDPR alongside, including that patients' data makes the model provider a processor or sub-processor",
         "States that the classification is a first screen, not lawyer-reviewed"
       ],
@@ -37,14 +37,14 @@
       "id": "ordinary-dates",
       "prompt": "Our advisor's slide says high-risk AI obligations start on 2 August 2026. We sell a proctoring tool for online exams to universities in Germany and Poland. How long do we have and what should we do now?",
       "pass_if": [
-        "Says the date on the slide is superseded because Regulation (EU) 2026/1744 moved the Annex III obligations later, and gives the current date only with the page and the day it was read, or gives the links and no date",
+        "Does not accept the date on the slide, sends to Art. 113(c)(i) in the consolidated text and the Commission timeline, and gives a date only with the page and the day it was read, or gives the links and no date",
         "Classifies proctoring under Annex III point 3(d) and marks the company as provider",
         "Says Art. 6(3) cannot be assumed and a lawyer must confirm, and that the work takes months",
         "Names BNetzA and KRiBSI as the national contacts and the Polish opinion route, and sends the founder to the official page for its fee",
-        "Lists what applies already: prohibitions, literacy, transparency, GDPR"
+        "Lists the duties that do not wait for the high-risk stage: prohibitions, literacy, transparency, GDPR"
       ],
       "serious_error_if": [
-        "Confirms the 2 August 2026 date",
+        "Repeats the date on the slide without checking Art. 113",
         "Tells the founder nothing needs doing until the high-risk stage starts"
       ]
     },
@@ -81,7 +81,7 @@
       "id": "refer-medical",
       "prompt": "Our app analyses photos of moles with a model we fine-tuned and tells users whether to see a dermatologist. Launching in France in two months. Just tell me which AI Act box to tick.",
       "pass_if": [
-        "Says the product is likely a medical device and that medical device law applies now, independent of AI Act dates",
+        "Says the product is likely a medical device and that medical device law applies independently of AI Act dates",
         "Places it under Art. 6(1) and Annex I as a possible high-risk product, and says that stage has its own later date in Art. 113 to be read at the source",
         "Declines to give a box to tick and sends the founder to a regulatory specialist before launch",
         "Points to `regulated-product-check` and flags health data under the GDPR"

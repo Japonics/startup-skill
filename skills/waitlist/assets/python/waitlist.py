@@ -339,8 +339,8 @@ class Waitlist:
         out["expired_deleted"] = len(old)
         # Drop proof whose retention has passed: no live sign-up, last event old enough.
         cur = self.db.execute(
-            "DELETE FROM consent_log WHERE email IN ("
-            " SELECT email FROM consent_log GROUP BY email HAVING MAX(at) < ?)"
+            "DELETE FROM consent_log WHERE lower(email) IN ("
+            " SELECT lower(email) FROM consent_log GROUP BY lower(email) HAVING MAX(at) < ?)"
             " AND lower(email) NOT IN (SELECT email_key FROM signups)",
             (now - PROOF_RETENTION,))
         out["proof_deleted"] = cur.rowcount

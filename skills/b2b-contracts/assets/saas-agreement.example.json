@@ -68,6 +68,7 @@
   "governing_law": "Estonian",
   "talks_days": 30,
   "courts": "Tallinn",
+  "signature": "qualified",
   "exempt_data": "internal scores of the planning engine",
   "export_data": [
     {

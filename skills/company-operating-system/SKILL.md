@@ -12,7 +12,14 @@ metadata:
 # Company operating system
 
 <!-- review:start -->
-> **Review required.** The result is a working draft, not legal, tax or accounting advice. Before the founder publishes, signs, files or pays anything based on it, a lawyer and an accountant or tax adviser qualified in the right country must check it. Say this in your reply every time, and keep the draft status line at the top of each document until the founder names who reviewed it and when.
+> **Review required.** This skill makes a base to work from, not a document ready to use, and it does not replace a lawyer and an accountant or tax adviser. Never call a result final, safe, compliant or ready to sign. Keep the draft status line at the top of each document until the founder names who reviewed it and when.
+>
+> **End every reply that has a legal, tax or accounting side with this note**, in the founder's language, also when you only answer a question and write no file. Fill in the brackets:
+>
+> - English: "This is a starting point, not legal or tax advice and not a document ready to use. Confirm it with a lawyer and an accountant or tax adviser in [country] before you publish, sign, file or pay. Ask first about: [the points that matter most here]."
+> - Polish: "To baza do dalszej pracy, a nie porada prawna ani podatkowa i nie dokument gotowy do użycia. Potwierdź to z prawnikiem oraz księgowością lub doradcą podatkowym ([kraj]), zanim coś opublikujesz, podpiszesz, złożysz lub zapłacisz. Zapytaj najpierw o: [najważniejsze punkty]."
+>
+> **Check the law on the day.** This skill gives rules, article numbers and places, not the state of the law today. Before you rely on a rule, open its text through `references/official-sources.md`, see whether it applies and since when, and write the page and the day into the result.
 <!-- review:end -->
 
 The founder leaves with two things in use: a "how we work" document of two pages that the whole team has agreed to, and a knowledge base of about ten pages in a folder the company owns, with a decision log and a page for the next person who joins. This skill refuses to write a handbook of fifty pages, to copy a large company's rules, and to put passwords, customer data or HR records into the knowledge base.
@@ -24,8 +31,8 @@ The founder leaves with two things in use: a "how we work" document of two pages
 3. **Known, assumed, unknown.** Mark every important statement as one of the three. An assumption is never written as a fact.
 4. **Say the uncomfortable thing.** If the evidence says stop, wait or start over, say so first and plainly, then show the evidence.
 5. **Nothing invented.** No made-up numbers, quotes, customers, statistics, legal provisions or links. If you cannot support it, say what to check and where.
-6. **No stale figures.** Programme amounts, deadlines, prices, tax rates and fees change, so this skill leaves them out or marks them as historical. Before you state a current figure, open the official page and say where and when you read it. If you cannot open it, give the link and no number.
-7. **A specialist must check it.** This is general information, not legal, tax, financial or medical advice. When the result has legal, tax or accounting effect, tell the founder plainly that a lawyer, tax adviser or accountant in the right country must review it before they publish, sign, file or pay, and say what to bring.
+6. **Nothing stale.** Laws, rates, fees, deadlines, prices, programme terms and platform rules change, so this skill gives the rule and the place to read it, not today's state. Before you say that a rule applies now, or name a current figure, open the official page and say where and when you read it. If you cannot open it, give the link and say the point is unchecked.
+7. **A base, not a finished document.** Everything here is general information and working material, not legal, tax, financial or medical advice, and never ready to use as it is. Whenever an answer has a legal, tax or accounting side, a short answer in chat included, end it with a note in the founder's language: this is a starting point, a lawyer, tax adviser or accountant in the right country must confirm it before they publish, sign, file or pay, and these are the points to ask about.
 8. **Protect people's data.** Do not put customers' or employees' personal data, secrets or credentials into prompts, searches or files you publish.
 9. **Do the work.** Ask at most five questions, then produce the result. Prefer a finished draft with marked gaps over a list of things the founder could do.
 
@@ -36,7 +43,7 @@ Read, if they exist: `startup/brief.md`, `startup/decisions.md` (it becomes the 
 Ask only what the files do not answer, five questions at most:
 
 1. How many people work in the company, and who looks after what today (product, sales, money, support)?
-2. What went wrong recently that made you ask: a decision that waited, two different promises to a customer, a purchase nobody knew about, a question asked for the third time?
+2. What went wrong that made you ask: a decision that waited, two different promises to a customer, a purchase nobody knew about, a question asked for the third time?
 3. What is the one goal for this quarter, as a number and a date?
 4. Where should the knowledge base live: a repository with text files, or shared documents (which tool)? Is that account owned by the company?
 5. If you vanished for two weeks, which five questions would the team ask on the first day?
@@ -56,6 +63,8 @@ A solo founder gets a shorter version: the decision log, the "not now" list, the
 5. **One weekly meeting and written updates.** Thirty minutes, three questions (what did we learn from customers, what is blocked, what bad news should be said today), decisions written down in the meeting. Add a short written update before it so the meeting is for decisions. Load `references/written-updates.md` for the team update and, if there are investors, the investor update. Define what is urgent and how it is reported; everything else waits for an answer the same day. Done when the day, time, writer of the update and the urgent rule are fixed.
 
 6. **Write the two pages.** Build the core with the tool (see Tools), then extend it with `assets/how-we-work.md` to cover decision kinds, updates and where things are written down. Two pages at most. Save to `startup/operations/how-we-work.md`. Read it aloud to the founder's own made-up test: the last person who joined wants a €25 tool; can they tell from the page what to do? Done when the answer is yes and each co-founder has confirmed the page.
+
+   If a page states something the law requires (written terms, working time, monitoring, personal data), open the article through `references/official-sources.md` and write the page and the day next to it. Do not state it from memory.
 
 7. **Create the knowledge base skeleton.** Load `references/knowledge-base.md`. Choose the place: text files in a repository, or shared documents; one place only. For text files, run the script first with `--dry-run`, show the founder the list, then create it (see Tools). It never overwrites existing files. For shared documents, create the same structure by hand from the reference. The folder must sit on a company-owned account. Done when the home page lists every other page and the "what stays out" page is in place.
 
@@ -110,6 +119,7 @@ Append to `startup/decisions.md`: the adoption of the rules, the spending limit,
 - Does the checker find no possible secrets, and has a person looked for customer and employee data?
 - Is the folder on a company-owned account, in one place only?
 - Is a quarterly review in the calendar?
+- If a page states a legal duty, does it name the article, the official page and the day it was read?
 
 ## When to bring in a specialist
 

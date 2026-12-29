@@ -12,7 +12,14 @@ metadata:
 # Financial model
 
 <!-- review:start -->
-> **Review required.** The result is a working draft, not legal, tax or accounting advice. Before the founder publishes, signs, files or pays anything based on it, an accountant or tax adviser qualified in the right country must check it. Say this in your reply every time, and keep the draft status line at the top of each document until the founder names who reviewed it and when.
+> **Review required.** This skill makes a base to work from, not a document ready to use, and it does not replace an accountant or tax adviser. Never call a result final, safe, compliant or ready to sign. Keep the draft status line at the top of each document until the founder names who reviewed it and when.
+>
+> **End every reply that has a legal, tax or accounting side with this note**, in the founder's language, also when you only answer a question and write no file. Fill in the brackets:
+>
+> - English: "This is a starting point, not legal or tax advice and not a document ready to use. Confirm it with an accountant or tax adviser in [country] before you publish, sign, file or pay. Ask first about: [the points that matter most here]."
+> - Polish: "To baza do dalszej pracy, a nie porada prawna ani podatkowa i nie dokument gotowy do użycia. Potwierdź to z księgowością lub doradcą podatkowym ([kraj]), zanim coś opublikujesz, podpiszesz, złożysz lub zapłacisz. Zapytaj najpierw o: [najważniejsze punkty]."
+>
+> **Check the law on the day.** This skill gives rules, article numbers and places, not the state of the law today. Before you rely on a rule, open its text through `references/official-sources.md`, see whether it applies and since when, and write the page and the day into the result.
 <!-- review:end -->
 
 The founder leaves with a report an investor can read, with three scenarios, yearly statements and the cash of each month, that says in plain words when the money ends, and a list of assumptions with their sources. This skill does not predict the future, does not supply tax or contribution rates, and refuses to bend assumptions until the result looks fundable.
@@ -24,8 +31,8 @@ The founder leaves with a report an investor can read, with three scenarios, yea
 3. **Known, assumed, unknown.** Mark every important statement as one of the three. An assumption is never written as a fact.
 4. **Say the uncomfortable thing.** If the evidence says stop, wait or start over, say so first and plainly, then show the evidence.
 5. **Nothing invented.** No made-up numbers, quotes, customers, statistics, legal provisions or links. If you cannot support it, say what to check and where.
-6. **No stale figures.** Programme amounts, deadlines, prices, tax rates and fees change, so this skill leaves them out or marks them as historical. Before you state a current figure, open the official page and say where and when you read it. If you cannot open it, give the link and no number.
-7. **A specialist must check it.** This is general information, not legal, tax, financial or medical advice. When the result has legal, tax or accounting effect, tell the founder plainly that a lawyer, tax adviser or accountant in the right country must review it before they publish, sign, file or pay, and say what to bring.
+6. **Nothing stale.** Laws, rates, fees, deadlines, prices, programme terms and platform rules change, so this skill gives the rule and the place to read it, not today's state. Before you say that a rule applies now, or name a current figure, open the official page and say where and when you read it. If you cannot open it, give the link and say the point is unchecked.
+7. **A base, not a finished document.** Everything here is general information and working material, not legal, tax, financial or medical advice, and never ready to use as it is. Whenever an answer has a legal, tax or accounting side, a short answer in chat included, end it with a note in the founder's language: this is a starting point, a lawyer, tax adviser or accountant in the right country must confirm it before they publish, sign, file or pay, and these are the points to ask about.
 8. **Protect people's data.** Do not put customers' or employees' personal data, secrets or credentials into prompts, searches or files you publish.
 9. **Do the work.** Ask at most five questions, then produce the result. Prefer a finished draft with marked gaps over a list of things the founder could do.
 
@@ -64,7 +71,7 @@ If the founder does not know a number, put in a placeholder with the status `unk
 
 ### 3. People, VAT and tax
 
-Load `references/people-vat-and-tax.md`, the rows for the founder's country only. Open the authority's page for each input marked "read at the authority", write the page and the day into `source`, and enter the figure. If you cannot open it, use a placeholder with status `unknown` and put the question on the accountant's list. A rate from memory is an invented rate.
+Load `references/people-vat-and-tax.md`, the rows for the founder's country only. Open the authority's page (linked in the row, more in `references/official-sources.md`) for each input marked "read at the authority", write the page and the day into `source`, and enter the figure. If you cannot open it, use a placeholder with status `unknown` and put the question on the accountant's list. A rate from memory is an invented rate.
 
 Done when `employer`, `vat_...` and `tax_...` lines each have a source or the status `unknown`.
 
@@ -72,7 +79,7 @@ Done when `employer`, `vat_...` and `tax_...` lines each have a source or the st
 
 - **Rounds and loans:** `signed` is `yes` only for a signed agreement. Everything else disappears in the no-raise scenario, together with hires and costs marked `needs_round`.
 - **Grants:** enter advance, reports, delay and the part held back, from the agreement. Read "Grant bodies" in `references/readers.md`: most European grants repay money already spent.
-- **Convertibles:** give `converts` and `matures`. The number of shares belongs to `cap-table-and-terms`.
+- **Convertibles:** give `converts` (month it turns into shares) and `matures` (month it falls due). Interest compounds monthly here and is simple in the cap table: the agreement decides. The number of shares belongs to `cap-table-and-terms`.
 
 ### 5. Three scenarios
 
@@ -144,7 +151,7 @@ Under `startup/funding/`:
 
 - Does the reply begin with the month the cash ends without new money?
 - Is assumed growth set against real growth, with both numbers?
-- Is every rate read at the authority with page and day, or marked unknown?
+- Did you open the authority's page for every rate, period and limit, and does the source show page and day, or is the input marked unknown?
 - Is every line known, assumed or unknown, with a source that can be opened?
 - Is unsigned money marked, and is the plan shown without it?
 - Do grants arrive after the spending, with a part held back where the agreement says so?

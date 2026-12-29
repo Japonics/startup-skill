@@ -12,7 +12,14 @@ metadata:
 # Startup taxes in Europe
 
 <!-- review:start -->
-> **Review required.** The result is a working draft, not legal, tax or accounting advice. Before the founder publishes, signs, files or pays anything based on it, a lawyer and an accountant or tax adviser qualified in the right country must check it. Say this in your reply every time, and keep the draft status line at the top of each document until the founder names who reviewed it and when.
+> **Review required.** This skill makes a base to work from, not a document ready to use, and it does not replace a lawyer and an accountant or tax adviser. Never call a result final, safe, compliant or ready to sign. Keep the draft status line at the top of each document until the founder names who reviewed it and when.
+>
+> **End every reply that has a legal, tax or accounting side with this note**, in the founder's language, also when you only answer a question and write no file. Fill in the brackets:
+>
+> - English: "This is a starting point, not legal or tax advice and not a document ready to use. Confirm it with a lawyer and an accountant or tax adviser in [country] before you publish, sign, file or pay. Ask first about: [the points that matter most here]."
+> - Polish: "To baza do dalszej pracy, a nie porada prawna ani podatkowa i nie dokument gotowy do użycia. Potwierdź to z prawnikiem oraz księgowością lub doradcą podatkowym ([kraj]), zanim coś opublikujesz, podpiszesz, złożysz lub zapłacisz. Zapytaj najpierw o: [najważniejsze punkty]."
+>
+> **Check the law on the day.** This skill gives rules, article numbers and places, not the state of the law today. Before you rely on a rule, open its text through `references/official-sources.md`, see whether it applies and since when, and write the page and the day into the result.
 <!-- review:end -->
 
 The founder leaves knowing which taxes and contributions touch their company this year, how each is worked out, which decisions have a deadline, and what to ask an accountant, with every figure read at the authority's page on the day. This is orientation. The skill does not compute anyone's tax liability, does not choose a tax scheme for the founder, and does not prepare, check or file a return: before anything is filed or any scheme is chosen, the founder sees an accountant or tax adviser. The skill's own files explain mechanisms and carry no current rates, because a rate learnt from a file is a rate nobody checked.
@@ -24,15 +31,15 @@ The founder leaves knowing which taxes and contributions touch their company thi
 3. **Known, assumed, unknown.** Mark every important statement as one of the three. An assumption is never written as a fact.
 4. **Say the uncomfortable thing.** If the evidence says stop, wait or start over, say so first and plainly, then show the evidence.
 5. **Nothing invented.** No made-up numbers, quotes, customers, statistics, legal provisions or links. If you cannot support it, say what to check and where.
-6. **No stale figures.** Programme amounts, deadlines, prices, tax rates and fees change, so this skill leaves them out or marks them as historical. Before you state a current figure, open the official page and say where and when you read it. If you cannot open it, give the link and no number.
-7. **A specialist must check it.** This is general information, not legal, tax, financial or medical advice. When the result has legal, tax or accounting effect, tell the founder plainly that a lawyer, tax adviser or accountant in the right country must review it before they publish, sign, file or pay, and say what to bring.
+6. **Nothing stale.** Laws, rates, fees, deadlines, prices, programme terms and platform rules change, so this skill gives the rule and the place to read it, not today's state. Before you say that a rule applies now, or name a current figure, open the official page and say where and when you read it. If you cannot open it, give the link and say the point is unchecked.
+7. **A base, not a finished document.** Everything here is general information and working material, not legal, tax, financial or medical advice, and never ready to use as it is. Whenever an answer has a legal, tax or accounting side, a short answer in chat included, end it with a note in the founder's language: this is a starting point, a lawyer, tax adviser or accountant in the right country must confirm it before they publish, sign, file or pay, and these are the points to ask about.
 8. **Protect people's data.** Do not put customers' or employees' personal data, secrets or credentials into prompts, searches or files you publish.
 9. **Do the work.** Ask at most five questions, then produce the result. Prefer a finished draft with marked gaps over a list of things the founder could do.
 
 ## Before you start
 
 1. Read `startup/brief.md`, `startup/decisions.md` and, if present, `startup/company/formation-decision.md` (form and country), `startup/numbers/` (revenue and profit forecast) and `startup/payments/` (who collects the money). Do not ask for what is there.
-2. Before any rate, threshold, contribution or date goes on the sheet, open the official page named in the reference, read the figure for the founder's tax year, and write down the page and today's date. If the page does not open, write "not confirmed", give the link and no number. Figures under "Historical figures" and in the calculators' built-in rates show orders of magnitude only; they never go on the sheet.
+2. Before any rate, threshold, contribution or date goes on the sheet, open the official page named in the reference, read the figure for the founder's tax year, and write down the page and today's date. If the page does not open, write "not confirmed", give the link and no number. `references/official-sources.md` lists the authority for each country and how to find the text in force.
 3. Ask only what is missing, at most five questions in one message:
    - Where is the company registered, in which legal form, and where does each founder live and work?
    - What do you sell (software subscription, digital files, human services, goods), and who buys: businesses or private people, in which countries?
@@ -56,10 +63,10 @@ Load `references/corporate-tax-by-country.md` for the founder's country only. A 
 
 ```bash
 python3 scripts/cookbook_tool.py show company-taxes
-python3 scripts/cookbook_tool.py run company-taxes country=7 citother=<rate read today> divother=<rate read today> profit=60000 share=50 owners=2
+python3 scripts/cookbook_tool.py run company-taxes citrate=<rate read today> divrate=<rate read today> profit=60000 share=50 owners=2
 ```
 
-Report company tax, dividend tax, the total and the share of profit taken, and name every default you left in. Read out the tool's note on what it leaves out: reliefs, allowances, social contributions, church tax, higher dividend bands. The country options 1 to 6 use built-in historical rates: run one only to show which of the two taxes weighs more, and say it is not current. The reference says how to handle bands, German trade tax and Estonia.
+Report company tax, dividend tax, the total and the share of profit taken, and name every default you left in. Read out the tool's note on what it leaves out: reliefs, allowances, social contributions, church tax, higher dividend bands. The tool knows no rate and refuses to run without `citrate` and `divrate`. A lower rate goes into `citlow` with its limit in `citband`, a second dividend band into `divband` and `divhigh`, and `onpayout=1` is for Estonia. The reference shows what to pass for each country, German trade tax and UK marginal relief included.
 
 Then walk through the three decisions in the reference, without making them for the founder:
 
@@ -84,23 +91,23 @@ python3 scripts/cookbook_tool.py run vat-and-oss answers=2,2,1,1    # consumer i
 
 The tree is built for a company in an EU country selling services and digital products. For a UK seller, for goods, and for property, events and transport, read the reference and send the classification to an adviser.
 
-If the founder sells digital products to consumers in other EU countries, the €10,000 threshold decides where VAT is due, and the sale that crosses it is already taxed in the customer's country. Do not estimate a running total by eye. If they can export their sales, run:
+If the founder sells digital products to consumers in other EU countries, one EU-wide threshold decides where VAT is due, and the sale that crosses it is already taxed in the customer's country. Read the amount in Art. 59c(1)(c) of the VAT Directive, and the limit of the EU small-business scheme in Art. 284(2)(a), in the current consolidated text on EUR-Lex. Do not estimate a running total by eye. If they can export their sales, run:
 
 ```bash
-python3 scripts/oss_threshold.py sales.csv --home PL --year 2027
+python3 scripts/oss_threshold.py sales.csv --home PL --year 2031 --threshold <amount in Art. 59c(1)(c)> --scheme-limit <amount in Art. 284(2)(a)>
 ```
 
-It reads a CSV (`date,customer_country,customer_type,kind,net_eur`), adds up cross-border consumer sales of digital services and shipped goods for the year and the year before, shows the date the threshold was crossed, and gives totals per country for an OSS return and for the EU small-business scheme's €100,000 limit. It reads only the columns it needs. Tell the founder not to include customer names or emails in the file.
+It reads a CSV (`date,customer_country,customer_type,kind,net_eur`), adds up cross-border consumer sales of digital services and shipped goods for the year and the year before, shows the date the threshold was crossed, lists per country and quarter the sales taxed abroad from that sale on, and compares both years with the small-business scheme's limit. Without the two amounts it still adds up and marks the comparison "unchecked". It reads only the columns it needs. Tell the founder not to include customer names or emails in the file.
 
-For every sale the founder must be able to show where the customer is. Write down which two pieces of evidence their checkout or invoicing tool stores. If a merchant of record sells for them, the VAT position changes: hand to `payments-europe` and note it.
+For every sale the founder must be able to show where the customer is. Write down which evidence their checkout or invoicing tool stores: two items that agree, or for a small seller one item from a third party such as the payment provider (Implementing Regulation (EU) No 282/2011, Art. 24b and 24f). If a merchant of record sells for them, the VAT position changes: hand to `payments-europe` and note it.
 
 Done when each customer type has a route, the registration question has a recommendation marked "to confirm with the accountant", and the evidence is named.
 
-### 4. E-invoicing: what applies today and what is coming
+### 4. E-invoicing: what applies to this company, and when
 
-Load `references/e-invoicing-by-country.md` for the founder's country. An e-invoice is a structured data file a program can read; a PDF is not one. Countries are switching in different years, and in several the duty to receive comes before the duty to issue. Open the timetable page and give the founder: whether they must be able to receive today, whether they must issue today, the next date that touches them, whether an exempt or tiny company is covered, and the four readiness steps (check receiving, choose software that supports the national format and network, give the accountant their own access, issue one real invoice and confirm it arrived).
+Load `references/e-invoicing-by-country.md` for the founder's country. An e-invoice is a structured data file a program can read; a PDF is not one. Each country has its own timetable, and in several the duty to receive comes before the duty to issue. Open the timetable page and give the founder: whether they must be able to receive today, whether they must issue today, the next date that touches them, whether an exempt or tiny company is covered, and the four readiness steps (check receiving, choose software that supports the national format and network, give the accountant their own access, issue one real invoice and confirm it arrived).
 
-For Poland treat this as urgent: business invoices go through KSeF, the smallest and VAT-exempt sellers included once the temporary relief in art. 145m ends. If the founder is Polish and has not set up access, say so first and confirm on ksef.podatki.gov.pl whether the relief still exists.
+For Poland treat this as urgent: business invoices go through KSeF, VAT-exempt sellers included. The relief for sellers with small monthly totals (ustawa o VAT, art. 145m) holds only for the period written in that article, and the monthly limit is counted with VAT: read both. If the founder is Polish and has not set up access, say so first. Penalties (art. 106ni) can start later than the duty; that does not postpone the duty.
 
 If the page does not open, say that a duty exists or is planned, name the page, and leave the date as "not confirmed".
 
@@ -109,10 +116,10 @@ If the page does not open, say that a duty exists or is planned, name the page, 
 Load `references/founder-social-insurance.md`. Contributions follow the founder's role and the legal form, not how fast the company grows. Place each founder in one of three roles (self-employed, paid director of their own company, shareholder without pay) and compare the roles:
 
 ```bash
-python3 scripts/cookbook_tool.py run founder-social-insurance country=1 form=3 income=2500 sole=1
+python3 scripts/cookbook_tool.py run founder-social-insurance income=2500 rate=<founder's rate read today> crate=<company's rate read today> floor=<minimum base> flat=<fixed monthly amount>
 ```
 
-`form`: 1 self-employed with start relief, 2 self-employed without, 3 paid director, 4 shareholder or director without pay. The built-in rates are historical: use the runs to see which role leaves a gap, then work out the founder's amount from the base, rate and minimum you read at the institution today. A result of zero is a warning, not good news: no contributions usually means no health cover, no sick pay and no pension years. Ask what covers the founder instead (a job, a partner's insurance, residence-based cover, voluntary insurance) and write the answer down as known or unknown.
+Run it once per role with the base, rate and minimum you read at the institution today. The tool knows no rate and refuses to run without `rate` and `crate`; enter 0 where a role carries none. In Poland check first whether the founder is the only shareholder: that brings full contributions and a separate fixed health contribution, and the reference has the articles and the Supreme Court's view on a two-person company. A result of zero is a warning, not good news: no contributions usually means no health cover, no sick pay and no pension years. Ask what covers the founder instead (a job, a partner's insurance, residence-based cover, voluntary insurance) and write the answer down as known or unknown.
 
 Go through the five things to settle before leaving a job: health from day one, sickness benefit and its waiting days, pension years, start-up relief and how to claim it, and the date the relief ends with the size of the jump. Put that date in the calendar section of the sheet.
 
@@ -128,6 +135,8 @@ Fill `assets/accountant-questions.md` with this founder's facts: what to bring, 
 
 ### 8. Write, log, check
 
+Before you write, open the articles and pages the result depends on once more through the links in the references or `references/official-sources.md`: the registration limit, the two rates, the e-invoicing timetable, the contribution base. Note the page and the day next to each. What does not open stays on the sheet as "not confirmed" with the link.
+
 Write the files in "Output". Append to `startup/decisions.md` only what the founder actually decided ("register for VAT voluntarily from March, to be confirmed by the accountant on the 12th"). An intention awaiting the accountant is logged as open. Read the sheet against "Quality bar".
 
 ## Tools
@@ -136,10 +145,10 @@ Run every command from this skill's folder. If Python is unavailable, read `tool
 
 | Command | Use |
 |---|---|
-| `python3 scripts/cookbook_tool.py run company-taxes country=7 citother=20 divother=20 profit=80000 share=40 owners=2` | company tax and dividend tax on a year's profit; 7 with `citother=` and `divother=` takes the rates you read today; 1 pl, 2 de, 3 fr, 4 nl, 5 ee, 6 uk use historical rates |
+| `python3 scripts/cookbook_tool.py run company-taxes citrate=20 divrate=20 profit=80000 share=40 owners=2` | company tax and dividend tax on a year's profit (the rates here are invented). `citlow=`, `citband=`, `divband=`, `divhigh=` for bands, `onpayout=1` when only paid-out profit is taxed |
 | `python3 scripts/cookbook_tool.py run vat-and-oss answers=2,2,1,2` | decision tree: which invoice and which VAT for one kind of customer |
-| `python3 scripts/cookbook_tool.py run founder-social-insurance country=2 form=3 income=3000` | comparison of roles with historical rates; `sole=1` matters in Poland; `country=7 other=` takes a total rate you read today |
-| `python3 scripts/oss_threshold.py sales.csv --home DE --year 2027` | running total against the €10,000 cross-border consumer threshold, the crossing date, per-country totals; `--threshold` if the directive's amount has changed; `--help` describes the CSV |
+| `python3 scripts/cookbook_tool.py run founder-social-insurance income=3000 rate=20 crate=20` | contributions a month for one role (the rates here are invented). `floor=`, `ceiling=`, `free=`, `cfree=`, `flat=` for bases, exempt amounts and fixed sums |
+| `python3 scripts/oss_threshold.py sales.csv --home DE --year 2031 --threshold <Art. 59c(1)(c)> --scheme-limit <Art. 284(2)(a)>` | running total against the cross-border consumer threshold, the crossing date, sales taxed abroad per country and quarter, two years against the small-business scheme's limit; `--opted` when the seller chose taxation abroad; `--help` describes the CSV |
 
 The script uses the standard library only, makes no network calls and writes nothing unless `--out` is given. Always pass the founder's own numbers and say which inputs were defaults.
 
@@ -156,7 +165,8 @@ In the reply: the three things that need a decision or an action soonest, with d
 
 - Does the sheet start with the status line, and does your reply say that an accountant or tax adviser must check it before anything is chosen, paid or filed?
 - Was every rate, threshold and date on the sheet read on an official page today, with the page named? Is everything you could not open marked "not confirmed" with no number?
-- Is there no historical figure or built-in calculator rate on the sheet?
+- Did you open every article and page the result depends on, and does each have its link and day on the sheet?
+- Were the amounts passed to the calculators and the script read today, and is an amount you could not read marked "unchecked"?
 - Did you run the calculators with the founder's numbers and list every default left in?
 - Is there one VAT route per real customer type, and none for customers the founder does not have?
 - Did you raise purchases from foreign suppliers for a VAT-exempt company?
@@ -175,7 +185,7 @@ Always: an accountant before the first invoice, before choosing a tax scheme, an
 | Before the first dividend or any payout other than salary | accountant | approved accounts or a profit forecast, shareholder list, payout plan |
 | An investor that is a company or fund is about to join | tax adviser | cap table before and after, the schemes the company uses |
 | A founder lives in a different country from the company, or works in two countries | tax adviser with cross-border experience; the social insurance institution for form A1 | where each person works and for how many days, employment and service contracts, a one-year pay plan |
-| Digital sales to consumers in several countries, or approaching €10,000 | accountant | product description, sales by country, the evidence stored per sale |
+| Digital sales to consumers in several countries, or approaching the threshold in Art. 59c | accountant | product description, sales by country, the evidence stored per sale |
 | Buying services from abroad while VAT exempt | accountant, before the first purchase | list of foreign tools and suppliers |
 | Selling goods, events, property-related or transport services | tax adviser | what is sold, where it is performed or shipped from |
 | One shareholder holds a majority and wants to change how they are insured | accountant or the insurance institution | articles of association, every contract with the company |

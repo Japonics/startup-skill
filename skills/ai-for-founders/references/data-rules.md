@@ -111,7 +111,7 @@ Ask each supplier three things and write the answers down: where is data stored,
 - Processing outside the EEA is allowed with a transfer mechanism under GDPR Chapter V, such as Standard Contractual Clauses in the agreement or an adequacy decision for the destination. Which mechanism a supplier relies on is in its agreement. We did not verify any supplier's current certification under the EU-US Data Privacy Framework; check the supplier's documents.
 - "EU data residency" in a brochure can mean storage only, with the model running elsewhere, and usually excludes some processing. Read the exclusions.
 - A business customer in a regulated sector may require EU processing in its own contract. Find out before choosing the plan. Three routes to ask about: an enterprise plan with European residency where the supplier offers one, the same models through a European region of a cloud provider, or a supplier that hosts in the EU.
-- The CNIL's view for organisations (2024): choose the deployment by the sensitivity of the data. A public consumer service is acceptable for non-confidential use with a professional address and reuse of data switched off; anything with personal or sensitive data needs a contract and, at the far end, hosting under the organisation's own control.
+- The CNIL's view for organisations: choose the deployment by the sensitivity of the data. A public consumer service is acceptable for non-confidential use with a professional address and reuse of data switched off; anything with personal or sensitive data needs a contract and, at the far end, hosting under the organisation's own control.
 
 ## Removing data so that it is really gone
 
@@ -150,7 +150,7 @@ Answer separately for each use. If two have no answer, wait.
 5. Who checks the result, and who can switch the tool off when something goes wrong?
 6. What happens to our data and history if we cancel?
 
-Data protection authorities publish material for exactly this: the CNIL's questions and answers on generative AI (France, 2024), the question lists for small companies that the cookbook cites from Poland's UODO, and the EDPB's data protection guide for small business, which is the place to start in a country with no such list.
+Data protection authorities publish material for exactly this: the CNIL's questions and answers on generative AI (France), the question lists for small companies that the cookbook cites from Poland's UODO, and the EDPB's data protection guide for small business, which is the place to start in a country with no such list.
 
 ## When something went wrong
 
@@ -170,12 +170,12 @@ The GDPR applies in the same words across the EU and EEA. What differs is the re
 
 | Country | Regulator | What to look up or ask |
 |---|---|---|
-| pl | UODO (Urząd Ochrony Danych Osobowych) | Its question lists for small companies buying AI tools, cited in the cookbook (published in 2026). Polish rules on recording conversations. The national AI systems act for the supervisory body |
-| de | Federal and state data protection authorities; the company's state authority is competent | Guidance from the state authority; works council involvement if there is one; rules on recording calls, which are strict |
-| fr | CNIL | Its questions and answers on generative AI (18 July 2024) and its AI recommendations; a written internal charter is what it advises |
-| nl | Autoriteit Persoonsgegevens | Whether it has published guidance on generative AI and chatbots at work; works council rules if there is one |
-| ee | Andmekaitse Inspektsioon | Its guidance in Estonian and English; otherwise the EDPB guide |
-| uk | Information Commissioner's Office (ICO) | UK GDPR and the Data Protection Act 2018 apply, not the EU GDPR. Transfers from the UK and to the UK each need their own basis. The EU AI Act does not apply in the UK as domestic law, though it reaches UK companies that place AI systems on the EU market |
-| other | The national data protection authority, listed on the EDPB website | Whether it has published guidance on generative AI; national rules on employee data and on recording; otherwise the EDPB guide for small business. Ask a local lawyer about recordings and staff data |
+| pl | UODO (Urząd Ochrony Danych Osobowych) | [Its site](https://uodo.gov.pl/): question lists for small companies buying AI tools, cited in the cookbook. Polish rules on recording conversations. The national AI systems act for the supervisory body |
+| de | Federal and state data protection authorities; the company's state authority is competent | [Guidance of the data protection conference](https://www.datenschutzkonferenz-online.de/orientierungshilfen.html) and of the state authority; works council involvement if there is one; rules on recording calls, which are strict |
+| fr | CNIL | Its [questions and answers on generative AI](https://www.cnil.fr/fr/les-questions-reponses-de-la-cnil-sur-lutilisation-dun-systeme-dia-generative) and its [AI pages](https://www.cnil.fr/fr/intelligence-artificielle); a written internal charter is what it advises |
+| nl | Autoriteit Persoonsgegevens | [Its site](https://www.autoriteitpersoonsgegevens.nl/): guidance on generative AI and chatbots at work; works council rules if there is one |
+| ee | Andmekaitse Inspektsioon | [Its guidance](https://www.aki.ee/en) in Estonian and English; otherwise the EDPB guide |
+| uk | Information Commission (pages may still say [ICO](https://ico.org.uk/)) | UK GDPR and the Data Protection Act 2018 apply, not the EU GDPR. **Decisions by AI about a person:** the UK rule is in [Arts 22A to 22D UK GDPR](https://www.legislation.gov.uk/eur/2016/679/article/22A), not in Art. 22 as in the EU. A significant decision based only on automated processing needs safeguards: information, a chance to respond, a human on request, a way to contest (Art. 22C). It is more restricted with special categories of data (Art. 22B). **Complaints:** [s. 164A Data Protection Act 2018](https://www.legislation.gov.uk/ukpga/2018/12/section/164A): offer a way to complain about data use, for example a form, acknowledge within 30 days, answer without undue delay. Look at the notes on each page for the start. Transfers from the UK and to the UK each need their own basis. The EU AI Act does not apply in the UK as domestic law, though it reaches UK companies that place AI systems on the EU market |
+| other | The national data protection authority, on the [EDPB's list](https://www.edpb.europa.eu/about-edpb/about-edpb/members_en) | Whether it has published guidance on generative AI; national rules on employee data and on recording; otherwise the EDPB guide for small business. Ask a local lawyer about recordings and staff data |
 
-We opened the CNIL and EDPB pages in December 2026. The other regulators' guidance was not opened for this skill: name the regulator, open its site with the founder, and do not describe guidance you have not read.
+Open the regulator's site with the founder, and do not describe guidance you have not read.

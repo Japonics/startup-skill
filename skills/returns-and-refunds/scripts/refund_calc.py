@@ -13,9 +13,10 @@ Standard library only. A lawyer checks the method before you rely on it.
 import argparse
 import calendar
 import json
+import re
 import sys
 from datetime import date, timedelta
-from decimal import ROUND_DOWN, Decimal, InvalidOperation
+from decimal import ROUND_DOWN, Decimal
 
 CENT = Decimal("0.01")
 
@@ -31,12 +32,27 @@ def days(text):
     return {day(part.strip()) for part in text.split(",") if part.strip()}
 
 
+def number(text):
+    """120, 120.50, 120,50, 1 200,50, 1.200,50 and 1,200.50 are clear. 1,200 and 1.200 are not, so they are refused."""
+    clean = re.sub(r"[\s\u00a0\u202f_']", "", text)
+    if re.fullmatch(r"[-+]?[1-9]\d{0,2}[.,]\d{3}", clean):
+        raise argparse.ArgumentTypeError(f"'{text}' can mean two numbers: write {re.sub('[.,]', '', clean)} or {float(clean.replace(',', '.'))}")
+    if re.fullmatch(r"[-+]?\d*\.?\d+", clean) or re.fullmatch(r"[-+]?\d+\.", clean):
+        return Decimal(clean)
+    if re.fullmatch(r"[-+]?\d+,(\d{1,2}|\d{4,})", clean) or re.fullmatch(r"[-+]?0,\d+", clean):
+        return Decimal(clean.replace(",", "."))
+    if re.fullmatch(r"[-+]?\d{1,3}(\.\d{3})+,\d+", clean):
+        return Decimal(clean.replace(".", "").replace(",", "."))
+    if re.fullmatch(r"[-+]?\d{1,3}(,\d{3})+\.\d+", clean) or re.fullmatch(r"[-+]?\d{1,3}(,\d{3}){2,}", clean):
+        return Decimal(clean.replace(",", ""))
+    if re.fullmatch(r"[-+]?\d{1,3}(\.\d{3}){2,}", clean):
+        return Decimal(clean.replace(".", ""))
+    raise argparse.ArgumentTypeError(f"'{text}' is not an amount, write 120, 120.50 or 120,50")
+
+
 def money(text):
-    try:
-        value = Decimal(text)
-    except InvalidOperation:
-        raise argparse.ArgumentTypeError(f"'{text}' is not an amount, write 120 or 120.50")
-    if not value.is_finite() or value < 0:
+    value = number(text)
+    if value < 0:
         raise argparse.ArgumentTypeError("an amount cannot be negative")
     return value
 
@@ -147,11 +163,13 @@ def refund_date(args):
         if back > base:
             lines.append("The 14 days have already passed on that day, so pay on the day itself: the law gives no second period.")
     last = roll(due, args.holidays, args.rule)
-    if last != due and not (back and args.kind == "goods" and due == back):
+    if last != due and args.kind == "goods" and args.collect != "yes" and back == due and back > base:
+        lines.append(f"That day is a weekend day or a holiday you listed. The next working day is {show(last)}: pay then at "
+                     "the latest. Whether Reg. 1182/71 moves this day is not settled by its text, because no period ends "
+                     "on it, so do not plan for more.")
+    elif last != due:
         lines.append(f"The last day is a weekend day or holiday: under Reg. 1182/71 the period ends {show(last)}. "
                      "Plan for the earlier date anyway, bank transfers take time.")
-    else:
-        last = due
     result.update(due=due.isoformat(), legal_end=last.isoformat())
     lines.append(f"RESULT: pay by {show(due)}, by the same payment method, with no fee.")
     return result, lines
@@ -168,6 +186,9 @@ def amount(args, parser):
         else:
             lines.append("Consent to immediate delivery, acknowledgement of the loss and confirmation are all recorded: "
                          "the right of withdrawal ended when delivery began. CRD Art. 16(m).")
+            if args.informed != "yes":
+                lines.append("Check: were the conditions under which the right is lost shown before the order (CRD Art. 6(1)(k))? "
+                             "You did not confirm the information with --informed yes.")
             lines.append("This says nothing about faults: a file that does not work is a conformity claim (Directive 2019/770).")
             refund = Decimal(0)
         return finish(args.price, args.price - refund, refund, lines)
@@ -190,7 +211,15 @@ def amount(args, parser):
         return finish(paid, paid - refund, refund, lines)
 
     # services and subscriptions
-    if args.completed == "yes" and args.requested == "yes" and args.acknowledged == "yes":
+    done = args.completed == "yes" and args.requested == "yes" and args.acknowledged == "yes"
+    if done and args.informed != "yes":
+        lines.append("Fully performed, with request and acknowledgement, but there is no record that the customer was informed "
+                     "of the right of withdrawal. Without that information the consumer owes nothing, even after full "
+                     "performance. CRD Art. 14(4)(a)(i) and (5), C-97/22.")
+        lines.append("If the text of the acknowledgement itself gave all the information of Art. 6(1)(h), show it to a lawyer "
+                     "before you refuse.")
+        return finish(args.price, Decimal(0), args.price, lines)
+    if done:
         lines.append("The service was fully performed, at the customer's express request and with the acknowledgement: "
                      "the right of withdrawal ended. CRD Art. 16(a).")
         return finish(args.price, args.price, Decimal(0), lines)

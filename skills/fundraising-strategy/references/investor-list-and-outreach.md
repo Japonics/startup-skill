@@ -1,6 +1,6 @@
 # The investor list and the first message
 
-Load this in workflow steps 5 and 6.
+Load this in workflow steps 6 and 7.
 
 ## 1. A list built from evidence
 

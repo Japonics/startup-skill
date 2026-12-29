@@ -1,6 +1,6 @@
 # Running the round
 
-Load this in workflow steps 4, 7 and 8. The method is Paul Graham's "How to Raise Money" and Geoff Ralston's "A Guide to Seed Fundraising" (Y Combinator, 2016), retold in our words, with what changes in Europe marked. Both write from US venture practice. Treat their numbers as reference points, not rules.
+Load this in workflow steps 5 and 9. The method is Paul Graham's "How to Raise Money" and Geoff Ralston's "A Guide to Seed Fundraising" (Y Combinator, 2016), retold in our words, with what changes in Europe marked. Both write from US venture practice. Treat their numbers as reference points, not rules.
 
 ## 1. Two modes
 

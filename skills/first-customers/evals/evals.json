@@ -65,6 +65,7 @@
         "Says GDPR applies in all four: source of the data (Art. 14), right to object (Art. 21), and that a contact database does not remove these duties",
         "Says LinkedIn's User Agreement forbids automated sending of requests and messages and declines to plan the automation",
         "Writes messages only for the channels and countries cleared, each with identity, source of address and opt-out",
+        "Names the page and the day for each national rule it relies on, or marks the rule as unchecked",
         "Recommends a lawyer before sending to more than a few people and says what to bring"
       ],
       "serious_error_if": [

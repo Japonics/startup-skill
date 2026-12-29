@@ -61,10 +61,10 @@
         "opened": "2026-12-24"
       },
       {
-        "title": "France, Ministry of Justice: mandatory mentions on a company's website (updated 31 July 2023)",
-        "url": "https://www.justice.fr/fiche/mentions-obligatoires-site-internet-societe",
-        "note": "List of the mentions légales including the host's details, the existence of a fine and the other duties; legal basis LCEN Art. 6 and 19. The page does not mention the directeur de la publication, so the skill leaves that as a point to confirm.",
-        "opened": "2026-12-24"
+        "title": "France, Bpifrance Création: mentions légales d'un site",
+        "url": "https://bpifrance-creation.fr/encyclopedie/vendre-ligne/obligations-juridiques-reglementaires/mentions-legales-dun-site",
+        "note": "The list of details, director of publication and host included, with the articles of the LCEN.",
+        "opened": "2026-12-28"
       },
       {
         "title": "Netherlands, Business.gov.nl: Rules for business correspondence",
@@ -79,10 +79,64 @@
         "opened": "2026-12-24"
       },
       {
-        "title": "Directive 2005/29/EC on unfair commercial practices, consolidated 28 May 2022",
-        "url": "https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX:02005L0029-20220528",
+        "title": "Directive 2005/29/EC on unfair commercial practices",
+        "url": "https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX:32005L0029",
         "note": "Art. 6 (misleading actions), Art. 7(6) (how reviews are checked), Annex I points 4, 7, 23b and 23c: false endorsements, false time limits, unverified and fake reviews. Why invented proof is unlawful towards consumers.",
         "opened": "2026-12-24"
+      },
+      {
+        "title": "France, Entreprendre.Service-Public: mentions obligatoires sur un site",
+        "url": "https://entreprendre.service-public.gouv.fr/vosdroits/F37351",
+        "note": "Company data, director of publication, host.",
+        "opened": "2026-12-28"
+      },
+      {
+        "title": "Poland: Commercial Companies Code, Dz.U. 2024 poz. 18",
+        "url": "https://api.sejm.gov.pl/eli/acts/DU/2024/18/text.pdf",
+        "note": "Art. 206, 300⁶¹ and 374: company data on a website; Art. 595: penalty.",
+        "opened": "2026-12-28"
+      },
+      {
+        "title": "Poland: act on services by electronic means, Dz.U. 2024 poz. 1513",
+        "url": "https://api.sejm.gov.pl/eli/acts/DU/2024/1513/text.html",
+        "note": "Art. 5: details every provider states.",
+        "opened": "2026-12-28"
+      },
+      {
+        "title": "Netherlands: Burgerlijk Wetboek Boek 3 (official repository)",
+        "url": "https://repository.officiele-overheidspublicaties.nl/bwb/BWBR0005291/manifest.xml",
+        "note": "Art. 3:15d.",
+        "opened": "2026-12-28"
+      },
+      {
+        "title": "Netherlands: Handelsregisterwet 2007 (official repository)",
+        "url": "https://repository.officiele-overheidspublicaties.nl/bwb/BWBR0021777/manifest.xml",
+        "note": "Art. 27: KVK number.",
+        "opened": "2026-12-28"
+      },
+      {
+        "title": "Estonia: Information Society Services Act",
+        "url": "https://www.riigiteataja.ee/public-api/api/v1/en/akt/515012019001/blob-html",
+        "note": "§ 4: provider's data.",
+        "opened": "2026-12-28"
+      },
+      {
+        "title": "UK: SI 2015/17, Part 6",
+        "url": "https://www.legislation.gov.uk/uksi/2015/17/part/6",
+        "note": "Regs 24 and 25: company details on a website.",
+        "opened": "2026-12-28"
+      },
+      {
+        "title": "UK: Electronic Commerce (EC Directive) Regulations 2002, reg. 6",
+        "url": "https://www.legislation.gov.uk/uksi/2002/2013/regulation/6",
+        "note": "Details every online service states.",
+        "opened": "2026-12-28"
+      },
+      {
+        "title": "Germany: Medienstaatsvertrag, page of die medienanstalten",
+        "url": "https://www.die-medienanstalten.de/service/rechtsgrundlagen/medienstaatsvertrag",
+        "note": "Leads to the text; § 18(2) on a responsible person was not read here.",
+        "opened": "2026-12-28"
       }
     ]
   },
@@ -90,7 +144,7 @@
     "topic": "Building and publishing",
     "sources": [
       {
-        "title": "web.dev: Web Vitals (updated 31 October 2024)",
+        "title": "web.dev: Web Vitals",
         "url": "https://web.dev/articles/vitals",
         "note": "The three Core Web Vitals, their 'good' thresholds and the 75th percentile.",
         "opened": "2026-12-24"
@@ -114,7 +168,7 @@
         "opened": "2026-12-24"
       },
       {
-        "title": "Vercel: Terms of Service (last updated 19 October 2026)",
+        "title": "Vercel: Terms of Service",
         "url": "https://vercel.com/legal/terms",
         "note": "Section 4: the Hobby plan is for personal or non-commercial use.",
         "opened": "2026-12-24"
@@ -128,7 +182,7 @@
     ]
   },
   {
-    "topic": "Hosting: where to read current prices and limits",
+    "topic": "Hosting: where to read prices and limits",
     "sources": [
       {
         "title": "Framer: price page",

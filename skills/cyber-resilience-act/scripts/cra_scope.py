@@ -4,7 +4,11 @@
     python3 scripts/cra_scope.py questions
     python3 scripts/cra_scope.py start startup/legal/cra/scope-answers.json
     python3 scripts/cra_scope.py classify startup/legal/cra/scope-answers.json
-    python3 scripts/cra_scope.py classify answers.json --on 2027-12-11 --json
+    python3 scripts/cra_scope.py classify answers.json --reporting-from YYYY-MM-DD --main-from YYYY-MM-DD
+
+The act applies in stages. The script does not know the dates: read them in
+Art. 71(2) (the start of Art. 14, and the general start) in the consolidated text
+on EUR-Lex and pass them. Without them the duties are listed as "start unchecked".
 
 One file is one product. A product with a mobile app, a desktop app and a device
 may be several products: run it for each. "unknown" is a valid answer and never
@@ -18,8 +22,9 @@ import json
 import os
 import sys
 
-REPORTING = datetime.date(2026, 9, 11)
-FULL = datetime.date(2027, 12, 11)
+LAW = "https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX:32024R2847"
+READ_REPORTING = f"--reporting-from: the start of Art. 14, in Art. 71(2), second subparagraph. {LAW}"
+READ_MAIN = f"--main-from: the general start of the regulation, in Art. 71(2), first subparagraph; the same day stands in Art. 69(2). {LAW}"
 
 FORMS = {
     "hosted_only": "runs on your servers, used only in a browser or through an API, nothing to install",
@@ -112,7 +117,7 @@ QUESTIONS = [
     ("core_function", CORE, "Which of these is what the product as a whole is for? A built-in component does not count"),
     ("standards_applied", YNU, "Only for class I: are harmonised standards CITED IN THE OFFICIAL JOURNAL, common specifications or a certificate applied in full?"),
     ("placed_on", "date", "Day the current product was first offered in the EU, YYYY-MM-DD, or null if not yet"),
-    ("substantial_change", YNU, "Changed substantially since then: new purpose, or new risk that the risk assessment did not cover?"),
+    ("substantial_change", YNU, "Changed substantially ON OR AFTER the general start of the regulation (Art. 69(2), Art. 71(2)): new purpose, or new risk that the risk assessment did not cover? A change before that day answers no. If that day is still ahead: no"),
     ("size", ("micro", "small", "medium", "large", "unknown"), "Size of the company under Recommendation 2003/361/EC, with linked companies"),
 ]
 
@@ -165,10 +170,15 @@ def load(path):
     return answers
 
 
-def classify(a, on):
-    r = {"product": a["product"], "checked_for": on.isoformat(), "scope": None, "role": None, "class": None,
-         "route": None, "reasons": [], "now": [], "later": [], "open_questions": [], "notes": []}
+def classify(a, on, reporting=None, main=None):
+    r = {"product": a["product"], "checked_for": on.isoformat(), "reporting_from": reporting and reporting.isoformat(),
+         "main_from": main and main.isoformat(), "read_first": [], "scope": None, "role": None, "class": None,
+         "route": None, "reasons": [], "now": [], "later": [], "unchecked": [], "open_questions": [], "notes": []}
     why, ask, note = r["reasons"].append, r["open_questions"].append, r["notes"].append
+
+    def due(start):
+        """The list a duty belongs to: running, ahead, or not known because nobody read the date."""
+        return r["unchecked"] if start is None else r["now"] if on >= start else r["later"]
 
     def out(reason):
         r["scope"] = "out"
@@ -230,13 +240,12 @@ def classify(a, on):
                 ask("Is the one responsible a legal person?")
             if a["sustained_support"] == "unknown":
                 ask("Does it support the project continuously for commercial use by others?")
-            r["now"].append("Nothing yet that binds a steward. Reporting under Art. 24(3) starts for stewards with the main date.")
-            r["later"] += ["Documented cybersecurity policy for the project (Art. 24(1))",
+            if main is None:
+                r["read_first"].append(READ_MAIN)
+            due(main).extend(["Documented cybersecurity policy for the project (Art. 24(1))",
                            "Cooperation with market surveillance authorities on request (Art. 24(2))",
-                           "Reporting of exploited vulnerabilities and severe incidents, to the extent you are involved (Art. 24(3))"]
+                           "Reporting of exploited vulnerabilities and severe incidents, to the extent you are involved (Art. 24(3)). Check on the Commission's reporting page from when stewards report"])
             note("No fines for stewards under this regulation (Art. 64(10)(b)). A paid edition makes you the manufacturer of that edition.")
-            if on >= FULL:
-                r["now"], r["later"] = r["later"], []
             return r
         elif a["monetised"] == "unknown":
             ask("Do you earn with the open-source software? Counted as yes until answered. See references/open-source.md.")
@@ -294,29 +303,37 @@ def classify(a, on):
             note("Open-source products of Annex III may use self-assessment if the technical documentation is public when they are placed on the market (Art. 32(5)).")
 
     placed, changed = a["placed_on"], a["substantial_change"]
-    old = isinstance(placed, datetime.date) and placed < FULL
+    old = isinstance(placed, datetime.date) and main is not None and placed < main
     manufacturer = role.startswith("manufacturer")
+    if main is None:
+        r["read_first"].append(READ_MAIN)
     if manufacturer:
+        if reporting is None:
+            r["read_first"].append(READ_REPORTING)
         report = "Report actively exploited vulnerabilities and severe incidents through the single reporting platform, also for products already on the market (Art. 14, Art. 69(3))"
-        (r["now"] if on >= REPORTING else r["later"]).append(report)
+        due(reporting).append(report)
         duties = ["Risk assessment kept current and used in design (Art. 13(2) to (4))",
                   "Essential requirements of Annex I Part I, by risk",
                   "Vulnerability handling of Annex I Part II with an SBOM, for the whole support period (Art. 13(8))",
                   "Checks on components, open source included (Art. 13(5))",
                   "Technical documentation (Art. 31, Annex VII), conformity route, EU declaration (Art. 28), CE marking (Art. 30)",
                   "User information, contact point and end date of support at purchase (Art. 13(16) to (19), Annex II)"]
+        if main is None and isinstance(placed, datetime.date):
+            note("Old products: one placed on the market before the general start and not substantially modified on or after it has only the reporting duty (Art. 69(2) and (3)). Pass --main-from to have this checked.")
+        if old and changed == "yes" and on < main:
+            ask("'substantial_change' is yes, but the day in Art. 69(2) is still ahead. Only a change on or after it counts: is the answer about a planned change?")
         if old and changed == "no":
-            note("Offered before 11 December 2027 and not substantially modified: only the reporting duty applies (Art. 69(2) and (3)). A substantial modification after that day brings everything. Another build or edition may be another product (Commission guidance, points 13 to 15).")
+            note(f"Offered before {main.isoformat()} and not substantially modified on or after that day: only the reporting duty applies (Art. 69(2) and (3)). A substantial modification after that day brings everything. Another build or edition may be another product (Commission guidance, points 13 to 15).")
             r["later"] += [d + " [only after a substantial modification]" for d in duties]
         else:
-            (r["now"] if on >= FULL else r["later"]).extend(duties)
+            due(main).extend(duties)
             if placed == "unknown" or (old and changed == "unknown"):
-                ask("When was this product first offered in the EU, and was it changed substantially since?")
+                ask("When was this product first offered in the EU, and was it changed substantially on or after the general start (Art. 69(2))?")
     elif role == "importer":
-        (r["now"] if on >= FULL else r["later"]).append(
+        due(main).append(
             "Before placing it: check conformity route, documentation, CE marking, user information; put your contact on it; keep the declaration; act and inform on faults (Art. 19)")
     else:
-        (r["now"] if on >= FULL else r["later"]).append(
+        due(main).append(
             "Before passing it on: check CE marking, manufacturer's and importer's duties; stop and inform on faults (Art. 20)")
     if manufacturer and a["size"] in ("micro", "small"):
         note("Small and micro companies are not fined for missing the 24 hour early warning. The duty itself stays, and so do the 72 hour and final reports (Art. 64(10)(a), corrected text).")
@@ -329,11 +346,17 @@ def classify(a, on):
 
 def show(r):
     print(f"{r['product']}: {r['scope'].upper()}")
-    print(f"State of the law applied: {r['checked_for']}. Check EUR-Lex for later amendments.")
+    print(f"Compared with the calendar on {r['checked_for']}. Start of reporting: {r['reporting_from'] or 'UNCHECKED'}. "
+          f"General start: {r['main_from'] or 'UNCHECKED'}.")
+    if r["read_first"]:
+        print("Read in the act and pass:")
+        for line in r["read_first"]:
+            print("  - " + line)
     for label, key in (("Role", "role"), ("Class", "class"), ("Conformity route", "route")):
         if r[key]:
             print(f"{label}: {r[key]}")
-    for label, key in (("Why", "reasons"), ("Applies today", "now"), ("Applies later (11 December 2027 unless said otherwise)", "later"),
+    for label, key in (("Why", "reasons"), ("Applies today", "now"), (f"Applies later (from {r['main_from']} unless said otherwise)" if r["main_from"] else "Applies later", "later"),
+                       ("Start UNCHECKED: compare the date in the act with today", "unchecked"),
                        ("Open questions, counted against you until answered", "open_questions"), ("Notes", "notes")):
         if r[key]:
             print(f"\n{label}:")
@@ -350,7 +373,9 @@ def main():
     p.add_argument("file")
     p = sub.add_parser("classify", help="classify the product in an answers file")
     p.add_argument("file")
-    p.add_argument("--on", help="date to apply, YYYY-MM-DD, default today")
+    p.add_argument("--reporting-from", metavar="DATE", help="start of the reporting duty of Art. 14, as read in Art. 71(2)")
+    p.add_argument("--main-from", metavar="DATE", help="general start of the regulation, as read in Art. 71(2)")
+    p.add_argument("--on", help="day to compare with, YYYY-MM-DD, default today")
     p.add_argument("--json", action="store_true", help="machine-readable output")
     args = parser.parse_args()
 
@@ -375,13 +400,16 @@ def main():
             handle.write("\n")
         print(f"Wrote {args.file}. Run 'questions' for the allowed answers.")
         return
-    on = datetime.date.today()
-    if args.on:
+    def day(value, name):
         try:
-            on = datetime.date.fromisoformat(args.on)
+            return datetime.date.fromisoformat(value) if value is not None else None
         except ValueError:
-            stop("--on must be YYYY-MM-DD")
-    result = classify(load(args.file), on)
+            stop(f"{name} must be YYYY-MM-DD")
+    on = day(args.on, "--on") or datetime.date.today()
+    reporting, main_from = day(args.reporting_from, "--reporting-from"), day(args.main_from, "--main-from")
+    if reporting and main_from and reporting > main_from:
+        stop("--reporting-from is later than --main-from. Read Art. 71(2) again: the two may be swapped")
+    result = classify(load(args.file), on, reporting, main_from)
     if args.json:
         print(json.dumps(result, indent=2, ensure_ascii=False))
     else:

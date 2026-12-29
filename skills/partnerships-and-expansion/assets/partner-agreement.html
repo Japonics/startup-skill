@@ -74,6 +74,7 @@
 <h2>Names and material</h2>
 <p>Each party may use the other's name and logo in these places: {{brand_use|places, for example the partner page and joint material}}. It does so unchanged and follows the owner's rules. All further uses need approval, which is given or refused within {{approval_days|number}} working days.</p>
 <p>No rights in the Product, the names or the material pass to the other party. The Partner registers no domain, trade mark or company name that contains the Supplier's name.</p>
+<aside class="note">Permission to use a registered trade mark is a licence. In Poland a trade mark licence is void without written form (Industrial Property Law Art. 163(1) with Art. 76(1)), so ink or a qualified electronic signature: set "signature" to "qualified". Elsewhere ask the lawyer about form and about entry in the register.</aside>
 </section>
 
 <section class="clause" id="secret">
@@ -83,7 +84,8 @@
 
 <section class="clause" id="liability">
 <h2>Liability</h2>
-<p>Each party answers for its own statements and acts, and for damage it causes by its fault. In each contract year the total liability of a party is limited to {{liability_cap|amount, or the sums paid under this agreement in 12 months}}. The limit does not apply to payment duties, intent, injury to a person, or where the law does not allow it.</p>
+<p>Each party answers for its own statements and acts, and for damage it causes by its fault. In each contract year the total liability of a party is limited to {{liability_cap|amount, or the sums paid under this agreement in 12 months}}. The limit does not apply to payment duties, intent or fraud,<span data-if="gross_unlimited" data-label="gross negligence is outside the limit (always true under German, French and Estonian law)"> gross negligence,</span> injury to life, body or health, or where the law does not allow it.</p>
+<aside class="note">Keep "gross_unlimited" true under German law (in standard terms a limit for gross negligence fails, BGB §§ 307, 309 No 7), French law (Civil Code Art. 1231-3) and Estonian law (Law of Obligations Act § 106(2)). Under other laws ask the lawyer before you set it to false.</aside>
 </section>
 
 <section class="clause" id="end">
@@ -98,7 +100,9 @@
 <section class="clause" id="final">
 <h2>Law and form</h2>
 <p>{{governing_law|for example Polish}} law applies. Disputes go to the courts of {{courts|city}}.</p>
-<p>Changes are made in writing, electronic form included. Neither party passes this agreement to someone else without consent, except to the buyer of its whole business.</p>
+<p>The parties sign this agreement<span data-if="signature=qualified" data-label="how the parties sign: qualified if a clause needs written form under the chosen law"> by hand or with a qualified electronic signature</span><span data-if="signature=electronic"> electronically; an ordinary electronic signature is enough</span>. Changes are made in writing, and an electronic signature is enough unless the law asks for more.</p>
+<p>Neither party passes this agreement to someone else without consent. Each party agrees now that the buyer of the other's whole business takes over its rights and duties under this agreement.</p>
+<aside class="note">Under Polish law three points here need written form, so sign by hand or with a qualified electronic signature: the trade mark licence above, the choice of court between two Polish companies (Code of Civil Procedure Art. 46 § 1), and the consent that a buyer takes over the duties (Civil Code Arts 519, 522, otherwise void). An ordinary electronic signature leaves the agreement on commission or resale standing but puts these three in doubt.</aside>
 </section>
 
 <table class="signatures">

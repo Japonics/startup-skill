@@ -15,7 +15,7 @@ Rules for assigning:
 1. When torn between two levels, ask what happens if nothing is done for six months. A complaint, a warning letter or a lost deal: at least serious.
 2. Reality beats text: a perfect policy over a site that tracks before consent is a blocker.
 3. Do not inflate. A report with twenty blockers is not read. If the documents are a copied template, say that once at the top and recommend a rewrite instead of listing every symptom.
-4. Fines exist, up to 20 million euro or 4% of worldwide annual turnover for breaches of the transparency rules (GDPR Art. 83(5)), but do not sell fear: for a small company the realistic costs are a customer's complaint, a competitor's warning letter in Germany, a failed enterprise security review and a red flag in investor due diligence. Say which of these applies.
+4. Fines exist (for the transparency rules the ceiling is in GDPR Art. 83(5)), but do not sell fear: for a small company the realistic costs are a customer's complaint, a competitor's warning letter in Germany, a failed enterprise security review and a red flag in investor due diligence. Say which of these applies.
 
 ## 2. Finding format
 
@@ -59,23 +59,26 @@ An unfair term does not bind the consumer (Directive 93/13/EEC Art. 6). The fix 
 
 ## 4. Outdated markers
 
-Each one is a small finding by itself and a strong sign that the whole document predates current law. The scanner flags most of the text markers automatically in the legal pages it reads; the rest need reading.
+Each one is a small finding by itself and a strong sign that nobody has maintained the document. The scanner flags most of the text markers automatically in the legal pages it reads; the rest need reading.
 
 | Marker | What it means now |
 |---|---|
-| link to `ec.europa.eu/consumers/odr` or a paragraph about the ODR platform | the platform closed on 20 July 2025 (Regulation (EU) 2024/3228). Remove |
+| link to `ec.europa.eu/consumers/odr` or a paragraph about the ODR platform | the platform no longer exists (Regulation (EU) 2024/3228). Remove |
 | "Privacy Shield", "Safe Harbor" | not a transfer mechanism. Check each US vendor on the Data Privacy Framework list, or rely on standard contractual clauses |
-| standard contractual clauses "of 2010" or "of 2001" | replaced by Decision (EU) 2021/914; old clauses could be used only until 27 December 2022 |
-| "Directive 95/46/EC" as the governing law | replaced by the GDPR in 2018 |
+| standard contractual clauses "of 2010" or "of 2001" | replaced by Decision (EU) 2021/914; the old clauses no longer cover a transfer |
+| "Directive 95/46/EC" as the governing law | replaced by the GDPR (Art. 94) |
 | "§ 5 TMG", "§ 13 TMG", "TTDSG" (Germany) | now DDG and TDDDG |
-| "art. 172 / 173 Prawa telekomunikacyjnego", "GIODO", UODO at ul. Stawki 2 (Poland) | now art. 398 and following of Prawo komunikacji elektronicznej; UODO; ul. Moniuszki 1A |
-| "ICO" as the name of the UK regulator in a document dated after 30 September 2026 | the Information Commission |
+| "art. 172 Prawa telekomunikacyjnego" (Poland, marketing) | art. 398 and 400 of Prawo komunikacji elektronicznej |
+| "art. 173 Prawa telekomunikacyjnego" (Poland, cookies) | art. 399 and 400 of Prawo komunikacji elektronicznej |
+| "GIODO", UODO at ul. Stawki 2 (Poland) | UODO; take the address from [its contact page](https://uodo.gov.pl/) |
+| "art. 6-III LCEN" (France) | art. 1-1 LCEN |
+| "Information Commissioner's Office" written out as the UK regulator | the body is called the Information Commission. The short form "ICO" alone is no finding: check the name on https://ico.org.uk/ |
 | Universal Analytics (`UA-` identifiers), products that no longer exist | the vendor list is not maintained |
 | "[Company Name]", "lorem ipsum", another company's name, a template vendor's footer | the document was never finished |
 | a "last updated" date older than the product's last major change, or no date | review everything |
 | no mention of AI features that the product advertises | policy and terms predate the feature |
-| SaaS terms with no word on switching or export | written before 12 September 2025, when Chapter VI of the Data Act began to apply |
-| consumer terms with no withdrawal function in a country where it is in force | written before 19 June 2026 |
+| SaaS terms with no word on switching or export | Chapter VI of the Data Act (Regulation (EU) 2023/2854) was not considered |
+| consumer terms with no word on the online withdrawal function | Directive 2011/83/EU Art. 11a was not considered. Check the national act of each customer country before you rate it |
 
 ## 5. What always goes to a lawyer
 
@@ -84,7 +87,7 @@ Each one is a small finding by itself and a strong sign that the whole document 
 - the controller and processor split, and the transfer mechanisms;
 - legitimate interest used for anything beyond security and simple business contact;
 - anything involving health, biometric or children's data, financial services, or automated decisions about people;
-- every "not confirmed" line in the country reference that the audit relied on;
+- every point marked "unchecked" that the audit relied on;
 - any finding where the fix changes what the company promises customers in money or liability.
 
 Brief the lawyer with the report, the evidence log and the documents. The cookbook builder `template-library` produces the brief text.

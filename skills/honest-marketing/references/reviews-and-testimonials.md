@@ -1,6 +1,6 @@
 # Reviews, testimonials and customer logos
 
-Load this in step 3. Law read on 25 December 2026. General information, not reviewed by a lawyer.
+Load this in step 3. Before you rely on an article, open it (link here or `official-sources.md`) and note page and day. General information, not reviewed by a lawyer.
 
 ## Contents
 
@@ -68,6 +68,8 @@ A discount, a free month, a voucher or a gift for a review:
 ## 5. Testimonials: permission and accuracy
 
 A quote with a name, photo, role or company is personal data. Get permission in writing before use, with `assets/testimonial-permission.html`. It states the exact text, the places, the duration, any reward, and how to withdraw. If you rely on consent, withdrawing must be as easy as giving it (GDPR Art. 7(3)), and the quote then comes down everywhere you control. Do not make the service depend on the permission.
+
+Keep the proof of permission for as long as somebody could bring a claim, and write the reason into the form. The period comes from the national rule on limitation. In Poland that is Kodeks cywilny Art. 118, which has a general period and a shorter one for claims connected with running a business, and Art. 442¹ for unlawful acts: choose with the lawyer, not by copying the example.
 
 Accuracy:
 

@@ -64,6 +64,7 @@
   "cure_days": 7,
   "governing_law": "Estonian",
   "courts": "Tallinn",
+  "signature": "electronic",
   "criteria": [
     {
       "measure": "Hours to plan one week",

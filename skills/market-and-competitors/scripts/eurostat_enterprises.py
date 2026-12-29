@@ -19,6 +19,8 @@ Limits to tell the founder about:
   - Agriculture and public administration are outside these tables.
   - The United Kingdom is not in these tables: use the Office for National Statistics.
   - A missing cell means not published (often confidential), not zero.
+  - Codes follow the version of NACE named in the title of the table. National registers may already
+    use another version, so match codes by their description, not by the number.
   - The reference year is usually two years behind. Print it next to every figure.
 
 Standard library only. Exit code 0 on success, 2 on a usage or network error.
@@ -92,7 +94,7 @@ def label(data, dim, code):
 
 def search(text, detailed):
     dataset = DETAILED if detailed else BY_SIZE
-    params = {"geo": "EE", "indic_sbs": "ENT_NR", "lastTimePeriod": "1"}
+    params = {"geo": "EU27_2020", "indic_sbs": "ENT_NR", "lastTimePeriod": "1"}
     if not detailed:
         params["size_emp"] = "TOTAL"
     data = fetch(dataset, params)
@@ -164,18 +166,19 @@ def enterprises(args):
                         line.append(fmt(found[0] if found else None))
                     print(f"| {label(data, 'geo', geo)} | " + " | ".join(line) + " |")
                 continue
-            year = years[-1]
             head = ["All sizes", "0 to 9 people", "10 to 19", "20 to 49", "50 to 249", "250 or more"]
-            print(f"Reference year {year}.\n")
-            print("| Country | " + " | ".join(head) + " |\n|---|" + "---|" * len(head))
-            for geo in args.geo:
-                line = []
-                for size in SIZES:
-                    found = [v for k, v in rows if k["geo"] == geo and k["nace_r2"] == nace
-                             and k["indic_sbs"] == indicator and k["time"] == year
-                             and k["size_emp"] == size]
-                    line.append(fmt(found[0] if found else None))
-                print(f"| {label(data, 'geo', geo)} | " + " | ".join(line) + " |")
+            for year in years:
+                print(f"Reference year {year}.\n")
+                print("| Country | " + " | ".join(head) + " |\n|---|" + "---|" * len(head))
+                for geo in args.geo:
+                    line = []
+                    for size in SIZES:
+                        found = [v for k, v in rows if k["geo"] == geo and k["nace_r2"] == nace
+                                 and k["indic_sbs"] == indicator and k["time"] == year
+                                 and k["size_emp"] == size]
+                        line.append(fmt(found[0] if found else None))
+                    print(f"| {label(data, 'geo', geo)} | " + " | ".join(line) + " |")
+                print()
     print(f"\nSource: Eurostat, dataset `{dataset}` ({data.get('label', '')}), "
           f"last updated by Eurostat {str(data.get('updated', 'unknown'))[:10]}. "
           f"{BROWSER.format(dataset)}")

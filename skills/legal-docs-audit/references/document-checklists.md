@@ -1,6 +1,6 @@
 # Completeness checklists per document
 
-Read on 2026-12-24 and 2026-12-25 at the texts listed in the sources of this skill. Law changes: before a finding relies on a line, open the source and say when you read it. Not reviewed by a lawyer. Each line gives the provision so that a finding can cite it. Deeper explanations live in the skills `privacy-policy`, `terms-of-service`, `cookie-consent` and `data-processing-agreement`: use them to repair what this audit finds.
+Before a finding relies on a line, open the article (EUR-Lex, or the place named in `official-sources.md`) and put page and day into the finding. Not reviewed by a lawyer. Each line gives the provision so that a finding can cite it. Deeper explanations live in the skills `privacy-policy`, `terms-of-service`, `cookie-consent` and `data-processing-agreement`: use them to repair what this audit finds.
 
 ## 1. Which documents should exist
 
@@ -66,13 +66,13 @@ National regulators differ on the details of banners (for example whether refusi
 | T5 | consumers: right of withdrawal, conditions, model form; or the statement that there is none and when it is lost | Art. 6(1)(h), (k); Annex I |
 | T6 | consumers: order button with the obligation to pay; key information directly before it | Art. 8(2) |
 | T7 | consumers: confirmation on a durable medium | Art. 8(7) |
-| T8 | consumers: online withdrawal function where the contract is concluded through an online interface | Art. 11a, applied from 19 June 2026; check whether the buyer's country has carried it out (Poland had not on 25 December 2026) |
+| T8 | consumers: online withdrawal function where the contract is concluded through an online interface | Art. 11a, through the act of the buyer's country: open it (`references/country-mandatory-info.md`) before you rate a missing function |
 | T9 | consumers: legal conformity rights not excluded; changes to the service only under stated conditions | Directive (EU) 2019/770 Arts 7, 8, 14, 19 |
 | T10 | no unfair terms | Directive 93/13/EEC Art. 3 and Annex |
 | T11 | consumers keep their home protection and courts | Regulation (EC) 593/2008 Art. 6(2); Regulation (EU) 1215/2012 Arts 17 to 19 |
 | T12 | hosting services: content restrictions and moderation described; reporting route; reasons for restrictions; contact points | Regulation (EU) 2022/2065 Arts 11, 12, 14, 16, 17 |
 | T13 | platforms with business users: grounds for suspension, notice for changes and termination, ranking | Regulation (EU) 2019/1150 Arts 3 to 5 |
-| T14 | no link to the EU ODR platform | closed on 20 July 2025 under Regulation (EU) 2024/3228 |
+| T14 | no link to the EU ODR platform | the platform no longer exists, Regulation (EU) 2024/3228 |
 | T15 | date and version; earlier versions available | evidence of content |
 | T16 | SaaS and other cloud services: switching and erasure on request, notice of at most two months, transition of at most 30 calendar days, at least 30 calendar days to retrieve data, lists of exportable and excluded data, charges | Regulation (EU) 2023/2854 Arts 25, 29 |
 | T17 | the same services: public page on formats, procedures and the jurisdiction of the infrastructure, named in the contract | Regulation (EU) 2023/2854 Arts 26, 28 |

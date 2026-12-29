@@ -12,7 +12,14 @@ metadata:
 # Corporate compliance
 
 <!-- review:start -->
-> **Review required.** The result is a working draft, not legal, tax or accounting advice. Before the founder publishes, signs, files or pays anything based on it, a lawyer and an accountant or tax adviser qualified in the right country must check it. Say this in your reply every time, and keep the draft status line at the top of each document until the founder names who reviewed it and when.
+> **Review required.** This skill makes a base to work from, not a document ready to use, and it does not replace a lawyer and an accountant or tax adviser. Never call a result final, safe, compliant or ready to sign. Keep the draft status line at the top of each document until the founder names who reviewed it and when.
+>
+> **End every reply that has a legal, tax or accounting side with this note**, in the founder's language, also when you only answer a question and write no file. Fill in the brackets:
+>
+> - English: "This is a starting point, not legal or tax advice and not a document ready to use. Confirm it with a lawyer and an accountant or tax adviser in [country] before you publish, sign, file or pay. Ask first about: [the points that matter most here]."
+> - Polish: "To baza do dalszej pracy, a nie porada prawna ani podatkowa i nie dokument gotowy do użycia. Potwierdź to z prawnikiem oraz księgowością lub doradcą podatkowym ([kraj]), zanim coś opublikujesz, podpiszesz, złożysz lub zapłacisz. Zapytaj najpierw o: [najważniejsze punkty]."
+>
+> **Check the law on the day.** This skill gives rules, article numbers and places, not the state of the law today. Before you rely on a rule, open its text through `references/official-sources.md`, see whether it applies and since when, and write the page and the day into the result.
 <!-- review:end -->
 
 The founder leaves with a short list of what this company must do, a longer list of what it can ignore and why, dates for the year, and the few documents that are really needed, ready for a lawyer. The value is in the second list: small companies waste money on policies written for groups and forget the resolution that approves last year's accounts. This skill does not declare a company compliant, does not file anything and does not decide open legal questions: those go to a named specialist.
@@ -24,8 +31,8 @@ The founder leaves with a short list of what this company must do, a longer list
 3. **Known, assumed, unknown.** Mark every important statement as one of the three. An assumption is never written as a fact.
 4. **Say the uncomfortable thing.** If the evidence says stop, wait or start over, say so first and plainly, then show the evidence.
 5. **Nothing invented.** No made-up numbers, quotes, customers, statistics, legal provisions or links. If you cannot support it, say what to check and where.
-6. **No stale figures.** Programme amounts, deadlines, prices, tax rates and fees change, so this skill leaves them out or marks them as historical. Before you state a current figure, open the official page and say where and when you read it. If you cannot open it, give the link and no number.
-7. **A specialist must check it.** This is general information, not legal, tax, financial or medical advice. When the result has legal, tax or accounting effect, tell the founder plainly that a lawyer, tax adviser or accountant in the right country must review it before they publish, sign, file or pay, and say what to bring.
+6. **Nothing stale.** Laws, rates, fees, deadlines, prices, programme terms and platform rules change, so this skill gives the rule and the place to read it, not today's state. Before you say that a rule applies now, or name a current figure, open the official page and say where and when you read it. If you cannot open it, give the link and say the point is unchecked.
+7. **A base, not a finished document.** Everything here is general information and working material, not legal, tax, financial or medical advice, and never ready to use as it is. Whenever an answer has a legal, tax or accounting side, a short answer in chat included, end it with a note in the founder's language: this is a starting point, a lawyer, tax adviser or accountant in the right country must confirm it before they publish, sign, file or pay, and these are the points to ask about.
 8. **Protect people's data.** Do not put customers' or employees' personal data, secrets or credentials into prompts, searches or files you publish.
 9. **Do the work.** Ask at most five questions, then produce the result. Prefer a finished draft with marked gaps over a list of things the founder could do.
 
@@ -39,21 +46,27 @@ The founder leaves with a short list of what this company must do, a longer list
    - Who are the customers: consumers, companies, public bodies, in which countries? Anything licensed, health data, AI, own encryption?
    - Who asked for this and why now: an investor, a customer, a bank, a letter from an authority?
 3. If there is a letter with a deadline, unpaid creditors or an investigation, stop sorting. Go to "When to bring in a specialist" first.
-4. References state rules with their article as read on the knowledge date. Before a deadline goes into the calendar, open the current text and note the day.
+4. References state rules with their article, not today's figures. Before a deadline or a threshold goes into the register, open the text through `references/official-sources.md` and note the page and the day.
 
 ## Workflow
 
 ### 1. Sort
 
-Run from this skill's folder with the founder's facts:
+The script holds no thresholds for audit, NIS2 and sustainability reporting, because they change and differ by country. Print the list of figures to read, open each page it names, and fill the file:
 
 ```bash
-python3 scripts/obligations.py --country pl --employees 6 --shareholders 2 --turnover 0.4 --assets 0.2 --saas --ai --year-end 2026-12-31
+python3 scripts/obligations.py --country pl --limits-template > startup/compliance/limits.json
 ```
 
-`--turnover` and `--assets` are in millions of euro. `--employees` counts everybody who works for pay, in the whole group. Set a flag only for a fact: `--consumers --ai --health --regulated --investors --saas --digital --telecom --hardware --exports --crypto --public --related` (`--help` explains each). Leave money figures out if unknown: the script then says what it could not decide.
+Write the figures (money in millions) and, in `read`, the article, the page and the day. Leave `null` what you could not open. Then run from this skill's folder with the founder's facts:
 
-Load `references/sorting-rule.md` and go through the three lists with the five questions there. Read "does not apply" aloud: a wrong fact shows up there first. If the founder asked for a document that does not apply, say so in the first sentence, give the threshold and the article, and offer the smaller thing that does the job. Done when each line has a reason and no "ask" line hides a fact the founder could give today.
+```bash
+python3 scripts/obligations.py --country pl --employees 6 --shareholders 2 --turnover 0.4 --assets 0.2 --saas --ai --year-end 2026-12-31 --limits startup/compliance/limits.json
+```
+
+Without the file the script still sorts everything else and marks those lines "unchecked" with the article and page. `--turnover` and `--assets` are in millions, in the currency the law uses. `--employees` counts everybody who works for pay, in the whole group. Set a flag only for a fact: `--consumers --ai --health --regulated --transport-env --investors --saas --digital --telecom --hardware --exports --crypto --public --related` (`--help` explains each). Leave money figures out if unknown: the script then says what it could not decide.
+
+Load `references/sorting-rule.md` and go through the three lists with the five questions there. Read "does not apply" aloud: a wrong fact shows up there first. If the founder asked for a document that does not apply, say so in the first sentence, give the threshold and the article, and offer the smaller thing that does the job. For the line on the EU regulation on beneficial owners, open Art. 90 of Regulation (EU) 2024/1624, compare the day with today and move the line to "applies" or give it a date. Done when each line has a reason, no line says "unchecked" without a cause, and no "ask" line hides a fact the founder could give today.
 
 ### 2. Repair the basics before writing anything new
 
@@ -64,7 +77,7 @@ A gap is repaired with a new paper dated today and a late filing, never with an 
 ### 3. Write the register and the calendar
 
 ```bash
-python3 scripts/obligations.py --country pl --employees 6 --saas --year-end 2026-12-31 --format file --company "Example sp. z o.o." --out startup/compliance/compliance-file.json
+python3 scripts/obligations.py --country pl --employees 6 --saas --year-end 2026-12-31 --limits startup/compliance/limits.json --format file --company "Example sp. z o.o." --out startup/compliance/compliance-file.json
 python3 scripts/document.py check assets/compliance-file.html startup/compliance/compliance-file.json
 ```
 
@@ -80,7 +93,7 @@ Use `assets/compliance-file.pl.html` for a Polish company. The script writes Eng
 | `assets/conflict-declaration.html` | investors, ten people, or an owner who deals with the company | ordinary writing or email |
 | `assets/sanctions-check.html` | first customer outside the EU, unclear owners, own encryption | internal record |
 | `assets/integrity-policy.html` | public customers, agents abroad, a contract that asks | board decision, sent to all |
-| `assets/whistleblowing-procedure.html` | 50 people, or finance at any size | board act after consulting staff where the law says so |
+| `assets/whistleblowing-procedure.html` | 50 people; at any size under the EU acts on finance, money laundering, transport safety and the environment (Directive (EU) 2019/1937 Art. 8(4)) | board act after consulting staff where the law says so |
 
 Load `references/people-and-integrity.md` for the last two and for conflicts, `references/sanctions-and-export.md` for the check. Start each with `document.py start`, fill from the founder's facts, leave unknown fields as marked gaps. The Polish versions are drafted under Polish law and share the keys. The English versions are a base for a lawyer in the company's country.
 
@@ -108,7 +121,8 @@ Agree one hour a month after the year end for the accounts, one hour a year to s
 
 | Command | Use |
 |---|---|
-| `python3 scripts/obligations.py --country de --employees 12 --year-end 2026-12-31` | three lists with article, owner, evidence and reason, and dates from the year end; `--format json` or `file` |
+| `python3 scripts/obligations.py --country de --employees 12 --year-end 2026-12-31` | three lists with article, owner, evidence and reason, dates from the year end and the pages to open; `--format json` or `file` |
+| `python3 scripts/obligations.py --country de --limits-template` | empty file for the thresholds you read in the law, with article and page for each |
 | `python3 scripts/document.py start assets/beneficial-owners.html data.json` | empty data file for a template; also `fields`, `check`, `render`, `compare` |
 | `python3 scripts/cookbook_tool.py run first-30-days-of-a-company done=1,2,3` | twelve first-month items, useful to find old gaps |
 
@@ -130,10 +144,11 @@ In the reply: first what is late or missing, then how many duties apply and how 
 - Does every line that does not apply give the reason with the threshold?
 - Did you leave out each document the company does not need, even though a template exists?
 - Were gaps of past years checked before new policies were written?
-- Is the beneficial owner check done for today's threshold and for 10 July 2027?
+- Is the beneficial owner check done for the national threshold and for the one in Regulation (EU) 2024/1624 Art. 52, with the day from Art. 90?
+- Did you open the articles this result depends on, and does each threshold and deadline show the page and the day?
 - Do the figures in the annual resolution equal the signed accounts, and does nobody vote on their own discharge?
 - Does the signing matrix say what the register says about representation?
-- Is anything not confirmed in a source marked so, France and Estonia above all?
+- Is every point you could not open marked "unchecked", with the link and the person who answers it?
 - Is no document backdated and no `_status` filled in?
 - Does the reply say who must check what?
 
@@ -168,4 +183,4 @@ In the reply: first what is late or missing, then how many duties apply and how 
 
 ## Sources
 
-Built on [The first 30 days of a company](https://japonics.io/startups/cookbook/first-30-days-of-a-company) from the Japonics Startup Cookbook, and on the statutes listed in `references/sources.md` with what each gave and the day it was opened. EU texts were read through the Publications Office repository because EUR-Lex refuses automated reading. The French Code de commerce, the Estonian whistleblower act and the final text on the record of processing could not be opened: the references mark those points as not confirmed. Recommendation 2003/361/EC is cited through the acts that refer to it.
+Built on [The first 30 days of a company](https://japonics.io/startups/cookbook/first-30-days-of-a-company) from the Japonics Startup Cookbook, and on the statutes listed in `references/sources.md` with what each gave and the day it was opened. `references/official-sources.md` says where to read each law as it applies on the day.

@@ -45,7 +45,7 @@ Say in the first section which one it is. Many weak documents mix them and end u
 
 - **A free tier is a contract.** It still needs terms on data, security and ending.
 - **Private developers.** A hobbyist who signs up for private purposes is a consumer. Limit the service to professional use at signup, or apply the consumer rules.
-- **Switching rules.** A platform that is a data processing service owes the Data Act clauses, open interfaces to customers and new providers free of charge for switching (Art. 30(2)), and structured exports (Art. 30(5)). Egress charges for switching are banned from 12 January 2027. For parallel use, egress may be passed on at cost (Art. 34).
+- **Switching rules.** A platform that is a data processing service owes the Data Act clauses, open interfaces to customers and new providers free of charge for switching (Art. 30(2)), and structured exports (Art. 30(5)). Charges for switching, egress included, are at cost at most and then banned from the day named in Art. 29(1). For parallel use, egress may be passed on at cost (Art. 34).
 - **Marketplace for apps.** If consumers can get third-party apps through you, the P2B Regulation and the DSA may apply: use `case-marketplace.md`.
 - **AI models behind the API.** Add `case-ai-agent.md`. The developer may be the provider of its own AI system under the AI Act, and needs information from you to comply.
 - **Security research.** Forbid attacks, and publish a route for reporting vulnerabilities in good faith.

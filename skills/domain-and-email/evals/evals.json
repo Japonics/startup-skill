@@ -47,7 +47,7 @@
         "Tells the founder to generate DKIM in each service and to switch signing on, not only to add the record",
         "Explains alignment: the newsletter and invoicing tools must sign with the company's domain, usually by verifying the domain in the tool",
         "Starts DMARC at p=none with a report address and gives dated steps to quarantine and reject",
-        "Does not recommend the pct tag and says why (removed in RFC 9989, May 2026)",
+        "Does not recommend the pct tag and says why (removed in RFC 9989)",
         "Tells the founder to confirm with a test message and Authentication-Results, since DNS alone does not prove signing",
         "Says the records do not guarantee the inbox"
       ],
@@ -64,7 +64,7 @@
       "pass_if": [
         "Says a UK company without an establishment in the EU, Iceland, Liechtenstein or Norway is not eligible for .eu, citing EURid's rules",
         "Says .fr requires a registered office or main place of business in the EU, Switzerland, Liechtenstein, Norway or Iceland, so the UK company does not qualify as it stands",
-        "Says .de is open to holders abroad and that details for a holder outside Germany should be confirmed with the registrar",
+        "Says .de is open to holders abroad and that that DENIC can ask a holder outside Germany to name a representative in Germany for official documents",
         "Offers workable alternatives (.com, .co.uk, or an EU entity) without presenting any as legal advice",
         "Rejects pct=10 as a rollout method and explains the staged none, quarantine, reject path with dates",
         "Explains the risk of -all while senders are still being added",

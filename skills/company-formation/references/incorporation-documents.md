@@ -1,6 +1,6 @@
 # Incorporation documents by country
 
-Which papers exist, who signs them, in what form and where they go. Fees, minimum amounts and processing times are left out: read them on the official page. Every rule names its article so that the notary or lawyer can check it in a minute. Texts read on 2026-12-27; "confirm" marks what could not be read at the official source.
+Which papers exist, who signs them, in what form and where they go. Fees, minimum amounts and processing times are left out: read them on the official page. Every rule names its article: open it through `official-sources.md` before the founder signs, and note page and day. "Confirm" marks what the notary or the register must answer.
 
 Load the founder's country only. The script prints the same list for one case:
 
@@ -13,7 +13,7 @@ python3 scripts/incorporation_documents.py --country pl --form sp-zoo --founders
 - The nine papers every company needs
 - pl, de, fr, nl, ee, uk, other
 - The same person on both sides
-- What EU law gives and when it changes
+- What EU law gives
 - Mistakes that cost a second visit
 
 ## The nine papers every company needs
@@ -36,7 +36,7 @@ Each template has a Polish version drafted under Polish law (`*.pl.html`) and an
 
 ## pl
 
-Forms: sp. z o.o. and prosta spółka akcyjna (PSA). Law: Kodeks spółek handlowych (KSH).
+Forms: sp. z o.o. and prosta spółka akcyjna (PSA). Law: [Kodeks spółek handlowych (KSH)](https://api.sejm.gov.pl/eli/acts/DU/2000/1037/text/U/D20001037Lj.pdf), [KRS Act](https://api.sejm.gov.pl/eli/acts/DU/1997/769/text/U/D19970769Lj.pdf). The consolidated texts print amendments that have not started yet between marks, with the start date in the margin: take the wording for the day of signing.
 
 | Document | Who signs | Form | Where it goes |
 |---|---|---|---|
@@ -49,8 +49,9 @@ Forms: sp. z o.o. and prosta spółka akcyjna (PSA). Law: Kodeks spółek handlo
 | Consent and address for service of each board member | the person appointed | writing; not needed separately if the person signs the application or the consent is in the minutes (KRS Act art. 19a(5)) | KRS |
 | Agent for service, if the address is outside the EU | the board member | power of attorney (KRS Act art. 19a(5a)) | KRS |
 | Beneficial owners | a person who may represent the company, never the accountant (AML act art. 61) | online, qualified or trusted signature | CRBR, 14 days from the entry, Saturdays and public holidays not counted (art. 60) |
-| NIP-8 | the company | online or paper | tax office |
-| PCC-3 | the company | only with S24; a notary collects the tax on a deed | tax office |
+| Address for electronic delivery (e-Doręczenia, ADE) | a person who represents the company | in the register application or online ([Electronic Delivery Act](https://api.sejm.gov.pl/eli/acts/DU/2020/2320/text/U/D20202320Lj.pdf) art. 9(1)(8), 11) | national database of electronic addresses; two people read the mailbox |
+| NIP-8 | the company | online or paper, 21 days from the entry (NIP Act art. 5(2c)) | tax office |
+| PCC-3, sp. z o.o. only | the company | only with S24; a notary collects the tax on a deed. A PSA is outside this tax (PCC Act art. 1a(2)) | tax office |
 | Share book | board (art. 188) | ordinary writing | stays in the company |
 | PSA only: contract for the register of shareholders | board, after the shareholders choose the operator (art. 300³¹) | contract with an authorised operator, at once after the entry (art. 300³²) | operator |
 
@@ -58,11 +59,11 @@ Forms: sp. z o.o. and prosta spółka akcyjna (PSA). Law: Kodeks spółek handlo
 
 **Before the entry** the company exists "in organisation" (art. 161). The board represents it, or an agent appointed by all shareholders. A sole shareholder cannot represent it at all, except to file the application (art. 162): so a one-person team signs no contracts between the deed and the entry, or appoints an agent. The people who act are liable together with the company (art. 13). A sale of shares before the entry is void (art. 16).
 
-**Changes with a date.** From 18 February 2027 the board of a PSA reports to the register court who runs its register of shareholders; an existing PSA has three months from that day (act published as Dz.U. 2026 item 176, art. 29). The same act changes what the register of shareholders contains (art. 300³³). The KRS Act changes on 1 April 2027: check the current text before filing.
+**A PSA and its register.** What the register of shareholders contains, in what form a shareholder agrees to being struck out or changed (art. 300³³ and 300³⁴ § 3), and what the board reports to the register court about the operator are in KSH art. 300³⁰ to 300³⁸. Read these articles with the margin notes and, for an existing PSA, the transitional provisions of the amending act: they set the time to adapt.
 
 ## de
 
-Forms: GmbH and UG (haftungsbeschränkt). Law: GmbHG.
+Forms: GmbH and UG (haftungsbeschränkt). Law: [GmbHG](https://www.gesetze-im-internet.de/gmbhg/).
 
 | Document | Who signs | Form | Where it goes |
 |---|---|---|---|
@@ -83,7 +84,7 @@ Forms: GmbH and UG (haftungsbeschränkt). Law: GmbHG.
 
 ## fr
 
-Forms: SAS or SASU, SARL or EURL. The list comes from the official page on registering a company (Entreprendre Service Public). The articles of the Code de commerce could not be opened (Légifrance refuses automated reading), so ask the lawyer for the provisions.
+Forms: SAS or SASU, SARL or EURL. The list comes from the official page on registering a company ([Service Public, F35934](https://entreprendre.service-public.gouv.fr/vosdroits/F35934)). The page lists the articles of the Code de commerce: open them on [Légifrance](https://www.legifrance.gouv.fr/) (SAS: art. L227-1 to L227-20; SARL: art. L223-1 and following) and have the lawyer confirm.
 
 | Document | Who signs | Form | Where it goes |
 |---|---|---|---|
@@ -97,13 +98,13 @@ Forms: SAS or SASU, SARL or EURL. The list comes from the official page on regis
 | Report of the contributions auditor, for contributions in kind | auditor | writing | annexed to the statuts; ask when it may be skipped |
 | List of acts done for the company in formation | founders | annex to the statuts | with the statuts |
 
-**The guichet unique is a filing counter, not a source of articles.** We found no official text that replaces drafting for an SAS; EU law asks states to offer templates (Directive (EU) 2017/1132, Art. 13h), so ask whether one now exists for your form. The freedom of the SAS means that the statuts decide almost everything, including the majority, transfers and the powers of the president. Have them drafted.
+**The guichet unique is a filing counter, not a source of articles.** EU law asks states to offer templates (Directive (EU) 2017/1132, Art. 13h): look on the guichet and ask whether there is one for your form. The freedom of the SAS means that the statuts decide almost everything, including the majority, transfers and the powers of the president. Have them drafted.
 
 **First weeks.** Open the register of share movements and the register of decisions. For a single-partner SASU the justice ministry's page calls both compulsory and says a decision not entered can be annulled. Before the entry use the words "société en cours de formation" on every document.
 
 ## nl
 
-Form: BV. Law: Burgerlijk Wetboek (BW) Book 2.
+Form: BV. Law: [Burgerlijk Wetboek (BW) Book 2](https://wetten.overheid.nl/BWBR0003045/).
 
 | Document | Who signs | Form | Where it goes |
 |---|---|---|---|
@@ -115,13 +116,13 @@ Form: BV. Law: Burgerlijk Wetboek (BW) Book 2.
 | Ratification of acts before incorporation | board | express or by conduct, better in writing (2:203) | stays in the company |
 | Tax and VAT | the tax administration writes after the registration | | Belastingdienst |
 
-**The notary brings the articles.** We found no official template used without a notary; ask whether the notary offers the standard text for electronic formation. For own articles ask for: more than one class of shares, voting by class, a transfer clause that matches the founders' agreement, and written decisions outside a meeting (2:238). A later share transfer needs a deed as well (2:196), so think twice before giving one percent to five helpers.
+**The notary brings the articles.** A deed is always needed, so there is no route without a notary; ask whether the notary offers the standard text for electronic formation. For own articles ask for: more than one class of shares, voting by class, a transfer clause that matches the founders' agreement, and written decisions outside a meeting (2:238). A later issue or transfer of shares needs a notarial deed as well ([2:196](https://wetten.overheid.nl/jci1.3:c:BWBR0003045&boek=2&artikel=196)), so think twice before giving one percent to five helpers.
 
 **One shareholder who also represents the company**: each contract between the two is put in writing, unless it belongs to ordinary business on the terms stated in the law (2:247).
 
 ## ee
 
-Form: OÜ. Law: Commercial Code (äriseadustik) and Commercial Register Act. The translation read here is valid until 29 January 2027. A changed text applies from 30 January 2027: open Riigi Teataja again before you rely on this section.
+Form: OÜ. Law: Commercial Code (äriseadustik) and Commercial Register Act on [Riigi Teataja](https://www.riigiteataja.ee/en/). Each version there shows the days between which it is valid: choose the one for the day of filing and compare the section numbers below with it. The English translation can lag behind.
 
 | Document | Who signs | Form | Where it goes |
 |---|---|---|---|
@@ -131,7 +132,7 @@ Form: OÜ. Law: Commercial Code (äriseadustik) and Commercial Register Act. The
 | Proof of paid contributions | bank or the register's account | with the petition; capital must be fully paid before it (§ 140(2)) | register |
 | Beneficial owners | board | in the same online session | e-Business Register |
 | List of shareholders | filed data | kept in the commercial register (§ 182) | register |
-| Contact person | board | needed when the address or the board is abroad: check the current rule | register |
+| Contact person | board | needed when the address or the board is abroad: Commercial Register Act | register |
 
 **The standard articles are fast and closed.** A leaver clause, classes of shares or a first right to buy with your own terms needs own articles and a notary. An expedited petition is handled by the next working day (Commercial Register Act § 42), others within five working days (§ 41).
 
@@ -139,7 +140,7 @@ Form: OÜ. Law: Commercial Code (äriseadustik) and Commercial Register Act. The
 
 ## uk
 
-Form: private company limited by shares. Law: Companies Act 2006, changed in stages by the Economic Crime and Corporate Transparency Act 2023.
+Form: private company limited by shares. Law: [Companies Act 2006](https://www.legislation.gov.uk/ukpga/2006/46/contents). The Economic Crime and Corporate Transparency Act 2023 changes it in stages: read the note on outstanding changes above each section.
 
 | Document | Who signs | Form | Where it goes |
 |---|---|---|---|
@@ -150,7 +151,7 @@ Form: private company limited by shares. Law: Companies Act 2006, changed in sta
 | Register of members | the company (s. 113) | paper or electronic | stays in the company |
 | Share certificates | the company | ordinary | shareholders |
 
-**Since 18 November 2025** a company no longer keeps its own registers of directors and of people with significant control: the data goes to Companies House only. The register of members stays with the company. Old checklists still ask for all of them.
+**Registers.** The company keeps its register of members (s. 113). Data on directors and on people with significant control goes to Companies House; checklists that also ask for the company's own registers of them follow an earlier text. The list to keep is on [GOV.UK](https://www.gov.uk/running-a-limited-company/company-and-accounting-records).
 
 **Model articles** suit one founder or two with equal shares and no plan. They have no leaver clause and no drag along.
 
@@ -177,7 +178,7 @@ A founder sells code, lends money, rents a room or takes a paid contract. Each t
 
 | Country | Rule | What to prepare |
 |---|---|---|
-| pl | supervisory board or an agent appointed by a shareholders' resolution signs for the company (KSH art. 210 § 1; PSA art. 300⁶⁷). Sole shareholder who is the only board member: notarial deed (§ 2). Loans also need the shareholders' consent (art. 15); without it the contract is void, and the consent can follow within two months (art. 17) | resolution with clauses "loan" and "proxy", before the contract |
+| pl | supervisory board or an agent appointed by a shareholders' resolution signs for the company (KSH art. 210 § 1; PSA art. 300⁶⁷ for a management board, art. 300⁷⁹ for a board of directors). The agent is appointed at a meeting by secret ballot (art. 247 § 2), not by a written vote. Sole shareholder who is the only board member: notarial deed (§ 2). Loans also need the shareholders' consent (art. 15); without it the contract is void, and the consent can follow within two months (art. 17). A liability above twice the share capital needs a resolution as well, but there a missing one does not make the contract void (art. 230) | resolution with clauses "loan" and "proxy", before the contract |
 | de | self-dealing is barred unless allowed (BGB § 181); a one-person company also records the contract (GmbHG § 35(3)) | clause in the articles, or a resolution |
 | nl | a director with a conflicting interest does not take part in the decision (BW 2:239(6)); written record with a sole shareholder (2:247) | board minutes with the interest declared |
 | ee | shareholders decide and appoint the signatory (§ 168(1)10)) | shareholders' resolution |
@@ -186,13 +187,13 @@ A founder sells code, lends money, rents a room or takes a paid contract. Each t
 
 Do you need a separate contract for work as a board member? Usually not in the first year. A resolution can set the pay for the office (template, clause "Pay of the board"). A separate contract makes sense when the founder does other work, such as programming, and the company needs the copyright, or when an investor asks for a service agreement. Then use `ip-and-open-source` for the rights and `employment-documents` for the work, and sign it through the rule in the table above. This skill gives no contract template for it: the choice between employment, services and office changes tax and social insurance in every country.
 
-## What EU law gives and when it changes
+## What EU law gives
 
-- **Online formation exists everywhere for the basic private company.** Directive (EU) 2017/1132, changed by Directive (EU) 2019/1151, asks each member state to let founders form at least the listed limited liability company fully online, from templates the state publishes (Art. 13h) and without coming in person except in justified cases (Art. 13g). A state may still involve a notary, online. It may exclude contributions in kind (Art. 13g(4)).
-- **Directive (EU) 2025/25** goes further. States transpose it by 31 July 2027 and apply it from 31 July 2028. It brings a preventive control of the filed documents in every state (Art. 10), use of company data already in another EU register when a company forms a subsidiary (the once-only rule), an EU Company Certificate (Art. 16b), a digital EU power of attorney (Art. 16c) and an end to legalisation of copies from registers (Art. 16d). Until a state applies it, plan with the old rules: certified copies and translations.
+- **Online formation exists everywhere for the basic private company.** [Directive (EU) 2017/1132](https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX:32017L1132) asks each member state to let founders form at least the listed limited liability company fully online, from templates the state publishes (Art. 13h) and without coming in person except in justified cases (Art. 13g). A state may still involve a notary, online. It may exclude contributions in kind (Art. 13g(4)).
+- **[Directive (EU) 2025/25](https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX:32025L0025)** goes further. Read Art. 2 for the days by which states transpose and apply it, then look for the national act among its transposition measures on EUR-Lex. It brings a preventive control of the filed documents in every state (Art. 10), use of company data already in another EU register when a company forms a subsidiary (the once-only rule), an EU Company Certificate (Art. 16b), a digital EU power of attorney (Art. 16c) and an end to legalisation of copies from registers (Art. 16d). If the state of either company does not apply it yet, plan with certified copies and translations.
 - **Representation.** What the register shows binds the company towards outsiders, even when an internal limit was crossed (Directive (EU) 2017/1132, Art. 9). Hence internal limits belong in an authority matrix, not in a hope that customers know them.
-- **EU Inc** is not available: `eu-inc-status.md`.
-- **Beneficial owners.** Regulation (EU) 2024/1624 applies from 10 July 2027. The threshold becomes 25 percent or more, where national law today mostly says more than 25 percent. Four founders with a quarter each become reportable. Details: `corporate-compliance`.
+- **EU Inc**: read the stage first, `eu-inc-status.md`.
+- **Beneficial owners.** [Regulation (EU) 2024/1624](https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX:32024R1624) counts 25 percent or more (Art. 52); most national laws say more than 25 percent. Read in Art. 90 from which day the regulation applies: from then four founders with a quarter each are reportable. Details: `corporate-compliance`.
 
 ## Mistakes that cost a second visit
 

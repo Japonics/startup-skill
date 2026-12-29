@@ -5,6 +5,10 @@
     python3 scripts/switch_dates.py 2027-02-01 --notice-months 2 --retrieval 45 --holidays 2027-02-10
     python3 scripts/switch_dates.py 2027-02-01 --notice-days 0 --alternative-days 90
     python3 scripts/switch_dates.py 2027-02-01 --notice-days 30 --erase-only
+    python3 scripts/switch_dates.py 2027-02-01 --notice-days 30 --charges-end YYYY-MM-DD
+
+The days above are invented. --charges-end is the day from which Art. 29(1) forbids
+switching charges: read it in the article. Without it the line on charges is unchecked.
 
 Prints the latest dates. An earlier end is always allowed if both agree and the
 switch has worked. Days are calendar days after the day of the request; how a
@@ -15,6 +19,8 @@ import argparse
 import calendar
 import datetime
 import sys
+
+LAW = "https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX:32023R2854"
 
 
 def day(text):
@@ -49,6 +55,7 @@ def main():
     parser.add_argument("--alternative-days", type=int, help="longer transition in days, if 30 are technically not feasible, at most seven months")
     parser.add_argument("--retrieval", type=int, default=30, help="days to fetch the data afterwards, at least 30, default 30")
     parser.add_argument("--holidays", default="", help="public holidays, comma-separated, for the 14 working days")
+    parser.add_argument("--charges-end", type=day, metavar="DATE", help="day from which no switching charges are allowed, as read in Art. 29(1)")
     parser.add_argument("--erase-only", action="store_true", help="the customer wants erasure, no switch")
     args = parser.parse_args()
     try:
@@ -76,10 +83,15 @@ def main():
     else:
         rows.append((working_days(args.request, 14, holidays), "Last day to say, with reasons, that 30 days are technically not feasible (Art. 25(4), 14 working days)"))
         rows.append((notice, "End of notice: transition starts, the service goes on"))
-        if args.alternative_days:
-            end = notice + datetime.timedelta(days=args.alternative_days)
+        if args.alternative_days is not None:
+            try:
+                end = notice + datetime.timedelta(days=args.alternative_days)
+            except OverflowError:
+                parser.error("--alternative-days is too large")
             top = add_months(notice, 7)
-            if args.alternative_days < 1 or end > top:
+            if args.alternative_days <= 30:
+                sys.exit("Not allowed: --alternative-days is for a transition longer than 30 calendar days (Art. 25(4)). For 30 or fewer use --transition.")
+            if end > top:
                 sys.exit(f"Not allowed: seven months are the maximum ({top}, Art. 25(4)).")
             text = "End of the longer transition you justified (Art. 25(4))"
         else:
@@ -91,12 +103,16 @@ def main():
         rows.append((last + datetime.timedelta(days=1), "Full erasure from now on, if the switch succeeded (Art. 25(2)(h)). Confirm it"))
     for date, text in sorted(rows, key=lambda r: r[0]):
         print(f"{date} {date.strftime('%a')}  {text}")
-    ban = datetime.date(2027, 1, 12)
-    if not args.erase_only and end < ban:
+    ban = args.charges_end
+    if args.erase_only:
+        return
+    if ban is None:
+        print(f"Switching charges: UNCHECKED. Read in Art. 29(1) from which day they are forbidden and pass it as --charges-end: {LAW}")
+    elif end < ban:
         print("Switching charges: at cost at most, and only if stated before the contract (Art. 29(2) to (4)).")
-    elif not args.erase_only and args.request < ban:
-        print("Switching charges: none from 12 January 2027 (Art. 29(1)). This switch runs across that day: charge nothing, or ask the lawyer.")
-    elif not args.erase_only:
+    elif args.request < ban:
+        print(f"Switching charges: none from {ban} (Art. 29(1)). This switch runs across that day: charge nothing, or ask the lawyer.")
+    else:
         print("Switching charges: none (Art. 29(1)).")
 
 

@@ -1,6 +1,6 @@
 # Raise or not: the decision before the round
 
-Load this in workflow steps 1 and 2. It holds the tests that decide whether outside money is the answer, and which kind.
+Load this in workflow steps 1 to 3. It holds the tests that decide whether outside money is the answer, and which kind.
 
 Sources are named in each section and listed in `sources.md` and `../sources.extra.json`.
 

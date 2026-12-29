@@ -2,7 +2,7 @@
 
 What to read, in which order, and what a finding looks like. Load this for steps 2 to 4.
 
-Based on documentation opened on 24 December 2026. Limits, plans and deprecation dates of a service are left out: read them on the linked pages.
+Based on the vendors' own documentation. Limits, plans and deprecation dates of a service are left out: read them on the linked pages.
 
 ## Why this order
 
@@ -12,7 +12,7 @@ Based on documentation opened on 24 December 2026. Limits, plans and deprecation
 
 ## The frame
 
-**OWASP Top 10:2025** (top10.owasp.org/2025):
+**OWASP Top 10:2025** ([text](https://top10.owasp.org/2025); look at [owasp.org](https://owasp.org/www-project-top-ten/) for a newer edition and use that one):
 
 | Code | Category | What to look for in a small product |
 |---|---|---|
@@ -27,7 +27,7 @@ Based on documentation opened on 24 December 2026. Limits, plans and deprecation
 | A09 | Security Logging and Alerting Failures | nobody is told when sign-in fails a hundred times or an error rate jumps |
 | A10 | Mishandling of Exceptional Conditions | errors that fail open, stack traces shown to users, half-finished payments |
 
-New in 2025 compared with 2021: Software Supply Chain Failures widens the old "vulnerable components" category, Mishandling of Exceptional Conditions is new, and server-side request forgery was folded into A01.
+If you know the earlier edition: Software Supply Chain Failures widens the old "vulnerable components" category, Mishandling of Exceptional Conditions was added, and server-side request forgery was folded into A01.
 
 **OWASP ASVS 5.0.0** is a list of testable requirements in three levels. Level 1 is the minimum baseline, aimed at first-layer defences against common attacks. The standard itself suggests that an early-stage startup with limited sensitive data might start at Level 1. Use it as the checklist behind this guide when a customer asks "which standard did you check against", and cite requirements in the versioned form the standard recommends, for example `v5.0.0-1.2.5`. This skill does not reproduce the requirement list: open the standard.
 

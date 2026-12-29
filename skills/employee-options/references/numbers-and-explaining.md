@@ -18,11 +18,12 @@ Count as fully diluted: all issued shares, all options and virtual units granted
 | `plan.serious_breach_ends_vested` | Mirrors the clause in the plan |
 | `strike` | Exercise price of an option, base price of a virtual unit |
 | `paused_months` | Whole months in which vesting stood still. Counted at the start, because the file does not know when they were |
+| `exercised`, `exercised_on` | Units already turned into shares and the day. Without the day, a look back in time counts them too early |
 | `exit.debts_and_costs` | What is paid before any holder |
 | `exit.shares_without_preference` | Issued shares of founders and others without a preference |
 | `exit.preferences` | For each investor class: amount first, number of shares, participating or not |
 
-**Limits of the model.** Preferences rank equally. No caps on participation, no accruing dividends, no earn-out, no new round, no tax. For options the money paid as strike is counted for all holders. For virtual units the script follows the template: they count as shares, and the base price is deducted from the payment only.
+**Limits of the model.** Preferences rank equally. No caps on participation, no accruing dividends, no earn-out, no new round, no tax. For options the money paid as strike is counted for all holders. For virtual units the script follows the template: a unit counts as a share once a share is worth more than its base price, and the base price is deducted from the payment only. Units below their base price take nothing.
 
 ## The example in numbers (invented)
 

@@ -12,7 +12,14 @@ metadata:
 # Onboarding and retention
 
 <!-- review:start -->
-> **Review required.** The result is a working draft, not legal, tax or accounting advice. Before the founder publishes, signs, files or pays anything based on it, a lawyer qualified in the right country must check it. Say this in your reply every time, and keep the draft status line at the top of each document until the founder names who reviewed it and when.
+> **Review required.** This skill makes a base to work from, not a document ready to use, and it does not replace a lawyer. Never call a result final, safe, compliant or ready to sign. Keep the draft status line at the top of each document until the founder names who reviewed it and when.
+>
+> **End every reply that has a legal, tax or accounting side with this note**, in the founder's language, also when you only answer a question and write no file. Fill in the brackets:
+>
+> - English: "This is a starting point, not legal or tax advice and not a document ready to use. Confirm it with a lawyer in [country] before you publish, sign, file or pay. Ask first about: [the points that matter most here]."
+> - Polish: "To baza do dalszej pracy, a nie porada prawna ani podatkowa i nie dokument gotowy do użycia. Potwierdź to z prawnikiem ([kraj]), zanim coś opublikujesz, podpiszesz, złożysz lub zapłacisz. Zapytaj najpierw o: [najważniejsze punkty]."
+>
+> **Check the law on the day.** This skill gives rules, article numbers and places, not the state of the law today. Before you rely on a rule, open its text through `references/official-sources.md`, see whether it applies and since when, and write the page and the day into the result.
 <!-- review:end -->
 
 The founder leaves with a written definition of first real value, a plan with dates for the next few customers, the texts of the first weeks, a weekly routine that notices who is drifting, and a way out that is as easy as the way in.
@@ -26,8 +33,8 @@ This skill does not hide the cancel button, does not dress advertising up as a s
 3. **Known, assumed, unknown.** Mark every important statement as one of the three. An assumption is never written as a fact.
 4. **Say the uncomfortable thing.** If the evidence says stop, wait or start over, say so first and plainly, then show the evidence.
 5. **Nothing invented.** No made-up numbers, quotes, customers, statistics, legal provisions or links. If you cannot support it, say what to check and where.
-6. **No stale figures.** Programme amounts, deadlines, prices, tax rates and fees change, so this skill leaves them out or marks them as historical. Before you state a current figure, open the official page and say where and when you read it. If you cannot open it, give the link and no number.
-7. **A specialist must check it.** This is general information, not legal, tax, financial or medical advice. When the result has legal, tax or accounting effect, tell the founder plainly that a lawyer, tax adviser or accountant in the right country must review it before they publish, sign, file or pay, and say what to bring.
+6. **Nothing stale.** Laws, rates, fees, deadlines, prices, programme terms and platform rules change, so this skill gives the rule and the place to read it, not today's state. Before you say that a rule applies now, or name a current figure, open the official page and say where and when you read it. If you cannot open it, give the link and say the point is unchecked.
+7. **A base, not a finished document.** Everything here is general information and working material, not legal, tax, financial or medical advice, and never ready to use as it is. Whenever an answer has a legal, tax or accounting side, a short answer in chat included, end it with a note in the founder's language: this is a starting point, a lawyer, tax adviser or accountant in the right country must confirm it before they publish, sign, file or pay, and these are the points to ask about.
 8. **Protect people's data.** Do not put customers' or employees' personal data, secrets or credentials into prompts, searches or files you publish.
 9. **Do the work.** Ask at most five questions, then produce the result. Prefer a finished draft with marked gaps over a list of things the founder could do.
 
@@ -63,7 +70,7 @@ If the founder has one burning case (a customer who has gone quiet, a renewal ne
 
 7. **Weekly round and signals.** Load `references/keep-and-renew.md` sections 1 and 2. Choose three or four signals that can be seen today and give each a first move. Set up `assets/weekly-customer-round.md` with a day and a time, and fill the first one with the founder. Done when the first round has been held or is in the calendar.
 
-8. **The way out.** Load `references/cancellation-and-win-back.md`. Compare the clicks out with the clicks in. Write the flow from `assets/cancellation-flow.md` for the strictest country sold to, with the national labels. For the UK read the current status of the 2024 Act's subscription chapter on the day. Keep withdrawal and cancellation apart. Set up `assets/exit-interview.md` and the rules for win-back. Done when a signed-out person on a phone can cancel and gets a confirmation with an end date, or when that is on the build list as number one.
+8. **The way out.** Load `references/cancellation-and-win-back.md`. Compare the clicks out with the clicks in. Write the flow from `assets/cancellation-flow.md` for the strictest country sold to, with the national labels. Before you write it, open the act linked for each country (more places in `references/official-sources.md`), read the article as it applies today and note page and day. For the UK look whether the 2024 Act's subscription chapter has started and for which contracts. No offer to stay on the German confirmation page. Keep withdrawal and cancellation apart: each has its own button. Set up `assets/exit-interview.md` and the rules for win-back. Done when a signed-out person on a phone can cancel and gets a confirmation with an end date, or when that is on the build list as number one.
 
 9. **Renewals, failed payments, parting.** Sections 3 to 5 of `references/keep-and-renew.md`. Build the renewal calendar with the last day for notice in its own column. Decide the failed-payment messages with `payments-europe`. If the founder wants to drop a customer, check the reasons and the contract first. Done when no renewal in the next 90 days would be a surprise to either side.
 
@@ -115,7 +122,9 @@ Under `startup/customers/`:
 - Does tracking have a basis, and does the privacy policy say in plain words what is recorded and why?
 - Can a customer cancel in no more steps than it took to sign up, signed out, with an immediate confirmation and end date?
 - Are withdrawal, cancellation and account deletion three separate things?
-- Is a proposal (Digital Fairness Act) or a future date (UK regime) never presented as law in force today?
+- Does every national rule in the flow and the messages name the page and the day it was read, or say "unchecked"?
+- Is a proposal or a rule that has not started never presented as a duty today?
+- Is the page behind the German cancel button free of offers, pauses and surveys?
 - Is the draft status line on the messages and the cancellation flow, and is the lawyer mentioned in the reply?
 
 ## When to bring in a specialist
@@ -152,4 +161,4 @@ Founders who onboarded their first ten customers by hand can tell you what they 
 
 Built on the Startup Cookbook articles [Metrics to begin with](https://japonics.io/startups/cookbook/first-metrics) and [Is this product-market fit](https://japonics.io/startups/cookbook/product-market-fit).
 
-The method of the hands-on start comes from Paul Graham, "Do Things that Don't Scale", and Y Combinator talks by Gustaf Alströmer and others, in our own words. The law was read at the source: Directives 2002/58/EC, 2005/29/EC, 93/13/EEC and (EU) 2019/770, the GDPR, BGB § 312k, UWG § 7, the UK Act of 2024 with SI 2026/1275, the Dutch Civil Code, the Spanish act of 2025, and the pages of French, Dutch and UK authorities. Every page, with the day it was opened, is in `references/sources.md`. French statutes were read through official summaries, because Legifrance refuses automated reading. No lawyer has reviewed this skill.
+The method of the hands-on start comes from Paul Graham, "Do Things that Don't Scale", and Y Combinator talks by Gustaf Alströmer and others, in our own words. The law comes from the source: Directives 2002/58/EC, 2005/29/EC, 93/13/EEC and (EU) 2019/770, the GDPR, BGB § 312k, UWG § 7, the UK Digital Markets, Competition and Consumers Act 2024 with SI 2026/1275, the Dutch Civil Code, the Spanish consumer act, and the pages of French, Dutch and UK authorities. Every page, with the day it was opened, is in `references/sources.md`. No lawyer has reviewed this skill.

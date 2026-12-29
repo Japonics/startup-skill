@@ -15,7 +15,7 @@
 <tr><td><strong>Pożyczkodawca</strong></td><td>{{lender.name|imię i nazwisko}}, {{lender.address|adres}}, {{lender.role|wspólnik, członek zarządu albo obie role}}</td><td>{{lender.signatory|osobiście}}</td></tr>
 </tbody>
 </table>
-<aside class="note"><strong>Forma.</strong> Pożyczka powyżej 1000 zł wymaga formy dokumentowej (art. 720 § 2 KC); zalecana jest pisemna. Jeżeli pożyczkodawca jest członkiem zarządu, potrzebne są dwie uchwały: zgoda na pożyczkę (art. 15 § 1 KSH) i powołanie pełnomocnika (art. 210 § 1 KSH). Jeżeli jest jedynym wspólnikiem i jedynym członkiem zarządu, umowa wymaga aktu notarialnego (art. 210 § 2 KSH). Jedyny wspólnik niebędący w zarządzie składa oświadczenie spółce na piśmie pod rygorem nieważności (art. 173 § 1 KSH).</aside>
+<aside class="note"><strong>Forma.</strong> Pożyczka powyżej kwoty z art. 720 § 2 KC wymaga formy dokumentowej; zalecana jest pisemna. Jeżeli pożyczkodawca jest członkiem zarządu, potrzebne są dwie uchwały: zgoda na pożyczkę (art. 15 § 1 KSH) i powołanie pełnomocnika (art. 210 § 1 KSH; w PSA art. 300⁶⁷ albo 300⁷⁹ KSH). Jeżeli jest jedynym wspólnikiem i jedynym członkiem zarządu, umowa wymaga aktu notarialnego (art. 210 § 2 KSH). Jedyny wspólnik niebędący w zarządzie składa oświadczenie spółce na piśmie pod rygorem nieważności (art. 173 § 1 KSH).</aside>
 <aside class="note"><strong>Pożyczka czy dopłata?</strong> W upadłości należności wspólnika z pożyczki udzielonej w ciągu 5 lat przed jej ogłoszeniem zaspokaja się w ostatniej, czwartej kategorii, z wyjątkami (art. 342 ust. 1 pkt 4 i ust. 5 prawa upadłościowego).</aside>
 <section class="clause" id="loan">
 <h2>Przedmiot umowy</h2>
@@ -65,7 +65,8 @@
 <section class="clause" id="law">
 <h2>Postanowienia końcowe</h2>
 <p>Prawem właściwym dla umowy jest prawo {{governing_law|np. polskie}}. Zmiana umowy wymaga formy, w jakiej ją zawarto, oraz zgody zgromadzenia wspólników w przypadkach wskazanych w ustawie.</p>
-<p>Do umowy dołącza się uchwałę wspólników z dnia {{consent_date|data uchwały}}.</p>
+<p data-if="resolution_attached" data-label="uchwała wspólników o zgodzie lub pełnomocniku">Do umowy dołącza się uchwałę wspólników z dnia {{consent_date|data uchwały}}.</p>
+<aside class="note">Uchwała jest potrzebna, gdy pożyczkodawca jest członkiem zarządu (art. 15 § 1 i art. 210 § 1 KSH) albo gdy kwota przewyższa dwukrotność kapitału zakładowego, a umowa spółki nie stanowi inaczej (art. 230 KSH). Przy mniejszej pożyczce od wspólnika spoza zarządu wybierz „nie”.</aside>
 </section>
 
 <table class="signatures">

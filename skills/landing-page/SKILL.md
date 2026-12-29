@@ -12,7 +12,14 @@ metadata:
 # Landing page
 
 <!-- review:start -->
-> **Review required.** The result is a working draft, not legal, tax or accounting advice. Before the founder publishes, signs, files or pays anything based on it, a lawyer qualified in the right country must check it. Say this in your reply every time, and keep the draft status line at the top of each document until the founder names who reviewed it and when.
+> **Review required.** This skill makes a base to work from, not a document ready to use, and it does not replace a lawyer. Never call a result final, safe, compliant or ready to sign. Keep the draft status line at the top of each document until the founder names who reviewed it and when.
+>
+> **End every reply that has a legal, tax or accounting side with this note**, in the founder's language, also when you only answer a question and write no file. Fill in the brackets:
+>
+> - English: "This is a starting point, not legal or tax advice and not a document ready to use. Confirm it with a lawyer in [country] before you publish, sign, file or pay. Ask first about: [the points that matter most here]."
+> - Polish: "To baza do dalszej pracy, a nie porada prawna ani podatkowa i nie dokument gotowy do użycia. Potwierdź to z prawnikiem ([kraj]), zanim coś opublikujesz, podpiszesz, złożysz lub zapłacisz. Zapytaj najpierw o: [najważniejsze punkty]."
+>
+> **Check the law on the day.** This skill gives rules, article numbers and places, not the state of the law today. Before you rely on a rule, open its text through `references/official-sources.md`, see whether it applies and since when, and write the page and the day into the result.
 <!-- review:end -->
 
 The founder ends with a page that a stranger understands in one read, with one thing to do, honest proof, the company details the law asks for, and files that are live or ready to upload. This skill does not invent testimonials, logos, user counts or urgency, does not copy another site's text or layout, and does not add tracking, external fonts or a cookie banner the page does not need.
@@ -24,8 +31,8 @@ The founder ends with a page that a stranger understands in one read, with one t
 3. **Known, assumed, unknown.** Mark every important statement as one of the three. An assumption is never written as a fact.
 4. **Say the uncomfortable thing.** If the evidence says stop, wait or start over, say so first and plainly, then show the evidence.
 5. **Nothing invented.** No made-up numbers, quotes, customers, statistics, legal provisions or links. If you cannot support it, say what to check and where.
-6. **No stale figures.** Programme amounts, deadlines, prices, tax rates and fees change, so this skill leaves them out or marks them as historical. Before you state a current figure, open the official page and say where and when you read it. If you cannot open it, give the link and no number.
-7. **A specialist must check it.** This is general information, not legal, tax, financial or medical advice. When the result has legal, tax or accounting effect, tell the founder plainly that a lawyer, tax adviser or accountant in the right country must review it before they publish, sign, file or pay, and say what to bring.
+6. **Nothing stale.** Laws, rates, fees, deadlines, prices, programme terms and platform rules change, so this skill gives the rule and the place to read it, not today's state. Before you say that a rule applies now, or name a current figure, open the official page and say where and when you read it. If you cannot open it, give the link and say the point is unchecked.
+7. **A base, not a finished document.** Everything here is general information and working material, not legal, tax, financial or medical advice, and never ready to use as it is. Whenever an answer has a legal, tax or accounting side, a short answer in chat included, end it with a note in the founder's language: this is a starting point, a lawyer, tax adviser or accountant in the right country must confirm it before they publish, sign, file or pay, and these are the points to ask about.
 8. **Protect people's data.** Do not put customers' or employees' personal data, secrets or credentials into prompts, searches or files you publish.
 9. **Do the work.** Ask at most five questions, then produce the result. Prefer a finished draft with marked gaps over a list of things the founder could do.
 
@@ -90,7 +97,7 @@ Done when: `copy.md` holds every section's text in page order, in the page's lan
 
 ### 5. Fill the legal footer
 
-Load `references/legal-footer.md`. Take the list for the company's country and fill every item from the founder's registered details. Do not guess a register number or a VAT number: leave a marked gap. Add links to the legal notice, the privacy policy and, if anything is sold or an account is created, the terms. If those documents do not exist yet, the page is not ready to collect data: hand over to `privacy-policy` and say what must exist before publishing.
+Load `references/legal-footer.md`. Take the list for the company's country, open the act linked there (or through `references/official-sources.md`) to see that no item is missing, note page and day in `checks.md`, and fill every item from the founder's registered details. Do not guess a register number or a VAT number: leave a marked gap. Add links to the legal notice, the privacy policy and, if anything is sold or an account is created, the terms. If those documents do not exist yet, the page is not ready to collect data: hand over to `privacy-policy` and say what must exist before publishing.
 
 Every form on the page, including a one-field email form, goes through `consent-and-forms` before it is built: which consent is needed and which is not, the wording at the field, an empty box where a box is needed, and what to store as proof.
 
@@ -189,7 +196,7 @@ Append to `startup/decisions.md`: the reader chosen, the single action, the head
 - Is every quote, logo and number real, permitted and traceable, and is the stage stated where proof is missing? Has `honest-marketing` been run on the copy?
 - Did every form go through `consent-and-forms`, and does `launch-compliance-check` show no open blocker?
 - Did you say in your reply that a lawyer has to check the page before it is published?
-- Does the footer carry every item the company's country requires, with no guessed value?
+- Does the footer carry every item the company's country requires, with no guessed value, and does `checks.md` name the page and the day the national list was read?
 - Are the legal notice and privacy policy linked, and do they exist?
 - Does the page load nothing from another host and set no cookie, or is each exception known to `cookie-consent`?
 - Does `page_check.py` report no failures?

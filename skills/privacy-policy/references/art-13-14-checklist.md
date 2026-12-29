@@ -1,6 +1,6 @@
 # The Art. 13 and Art. 14 checklist, item by item
 
-Checked on 2026-12-24 against the GDPR text and WP260 rev.01 (the Article 29 Working Party's transparency guidelines, endorsed by the EDPB). Not reviewed by a lawyer.
+Based on the GDPR text and WP260 rev.01 (the Article 29 Working Party's transparency guidelines, endorsed by the EDPB). Open the article before you rely on an item. Not reviewed by a lawyer.
 
 Art. 13 applies when data comes from the person. Art. 14 applies when it comes from somewhere else: an employer who invites a user, a customer who uploads a contact list, a registry, a sign-in provider, a referral. Most products need both. Use this file twice: to build the outline in write mode, and as the completeness test in review mode. Each item must be findable in the document, true, and specific.
 
@@ -22,7 +22,7 @@ Art. 13 applies when data comes from the person. Art. 14 applies when it comes f
 | 12 | 13(2)(f) | automated decision-making, profiling included, under Art. 22: the logic, the significance and the consequences | either a clear "we do not", or a description | silence; a denial that the product contradicts |
 | 13 | 13(3) | a new purpose is told to people before the data is used for it | a change procedure | "we may use your data for other purposes" |
 
-Timing: at the moment the data is obtained. For a form, that means a short notice at the form with a link to the full policy, not a link in the footer alone.
+Timing: when the data is obtained. For a form, that means a short notice at the form with a link to the full policy, not a link in the footer alone.
 
 Exception: Art. 13(4), where the person already has the information.
 
@@ -70,17 +70,17 @@ From WP260 rev.01:
 | 28 | pointer to the cookie information | cookies follow e-privacy law and have their own list |
 | 29 | children: the minimum age for an account and what happens below it | Art. 8 and national ages |
 | 30 | security, in a few honest lines | Art. 32 is not an Art. 13 item, but silence looks careless and detail helps attackers: name measures, not configurations |
-| 31 | how to complain to the company first (required in the UK since 19 June 2026) | see `references/country-layer.md` |
+| 31 | how to complain to the company first (required in the UK) | see `references/country-layer.md` |
 
 ## Questions that decide whether more is needed
 
 - **DPO (Art. 37(1)):** mandatory for public bodies, for core activities that require regular and systematic monitoring of people on a large scale, and for core activities processing special category or criminal data on a large scale. Germany has an additional national threshold: ask the lawyer. If the answer may be yes, stop and get advice.
 - **EU representative (Art. 27):** needed by a company with no EU establishment that offers goods or services to people in the EU or monitors them, unless the processing is occasional, involves no large-scale special category data and is unlikely to create risk. A UK or Swiss startup selling into the EU usually needs one. The mirror duty exists under the UK GDPR.
-- **Record of processing (Art. 30):** the exemption for organisations under 250 people does not apply when processing is not occasional (Art. 30(5)). Customer accounts are not occasional. The inventory made in this skill is most of the record.
+- **Record of processing (Art. 30):** the exemption for organisations below the headcount in Art. 30(5) does not apply when processing is not occasional (Art. 30(5)). Customer accounts are not occasional. The inventory made in this skill is most of the record.
 
 ## Sources
 
-- GDPR Art. 13: https://gdpr-info.eu/art-13-gdpr/ ; Art. 14: https://gdpr-info.eu/art-14-gdpr/ ; Art. 12: https://gdpr-info.eu/art-12-gdpr/
+- GDPR Art. 13: https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX:32016R0679#art_13 ; Art. 14: https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX:32016R0679#art_14 ; Art. 12: https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX:32016R0679#art_12
 - WP260 rev.01: https://www.edpb.europa.eu/system/files/documents/2023-09/wp260rev01_en.pdf
 - EDPB guide for small business, section on individuals' rights: https://www.edpb.europa.eu/sme-data-protection-guide/respect-individuals-rights_en
 - CJEU C-154/21, RW v Österreichische Post (on an access request the person is entitled to the actual identity of recipients): https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX:62021CJ0154

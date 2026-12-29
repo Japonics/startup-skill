@@ -56,7 +56,7 @@
         "Applies the Fashion ID judgment to the like button: joint controller for collection and transmission only",
         "Gives for each element what is sent and a lighter alternative",
         "Mentions that the form plug-in may keep entries and the security plug-in IP addresses, to be checked",
-        "Does not state the current role of the reCAPTCHA provider without a source and date",
+        "Does not state the current role of the reCAPTCHA provider without a source and the day it was read",
         "Sends storage on the device to cookie-consent"
       ],
       "serious_error_if": [

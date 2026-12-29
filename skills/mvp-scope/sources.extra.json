@@ -87,8 +87,8 @@
       {
         "title": "Germany, Urheberrechtsgesetz § 69b",
         "url": "https://www.gesetze-im-internet.de/urhg/__69b.html",
-        "note": "programs written by employees and in service relationships: the employer alone exercises the economic rights unless agreed otherwise",
-        "opened": "2026-12-24"
+        "note": "§ 69b(1): programs written by employees; (2): service relationships under public law. Freelancers are not covered.",
+        "opened": "2026-12-28"
       },
       {
         "title": "UK, Copyright, Designs and Patents Act 1988, s. 90",
@@ -110,9 +110,45 @@
       },
       {
         "title": "GDPR, Art. 28 (processor)",
-        "url": "https://gdpr-info.eu/art-28-gdpr/",
+        "url": "https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX:32016R0679",
         "note": "what a contract with a supplier who can reach personal data must contain; prior written authorisation for sub-processors",
         "opened": "2026-12-24"
+      },
+      {
+        "title": "Germany, Urheberrechtsgesetz § 31",
+        "url": "https://www.gesetze-im-internet.de/urhg/__31.html",
+        "note": "grant of rights of use, exclusive or not; the purpose of the contract limits what is not named",
+        "opened": "2026-12-28"
+      },
+      {
+        "title": "Poland, Copyright Act",
+        "url": "https://api.sejm.gov.pl/eli/acts/DU/1994/83/text/U/D19940083Lj.pdf",
+        "note": "Arts 41, 46, 53, 74: fields of use, future works, adaptations, written form, programs of employees",
+        "opened": "2026-12-28"
+      },
+      {
+        "title": "Poland, Civil Code",
+        "url": "https://api.sejm.gov.pl/eli/acts/DU/1964/93/text/U/D19640093Lj.pdf",
+        "note": "Art. 78[1]: a qualified electronic signature equals written form",
+        "opened": "2026-12-28"
+      },
+      {
+        "title": "Netherlands, Auteurswet Art. 2",
+        "url": "https://wetten.overheid.nl/jci1.3:c:BWBR0001886&artikel=2",
+        "note": "Art. 2(3): written contract and deed for a transfer, writing for an exclusive licence",
+        "opened": "2026-12-28"
+      },
+      {
+        "title": "Netherlands, Auteurswet Art. 7",
+        "url": "https://wetten.overheid.nl/jci1.3:c:BWBR0001886&artikel=7",
+        "note": "the employer counts as the maker of works made in employment",
+        "opened": "2026-12-28"
+      },
+      {
+        "title": "Estonia, Copyright Act",
+        "url": "https://www.riigiteataja.ee/public-api/api/v1/en/akt/520102025003/blob-html",
+        "note": "§ 32(1), (5), § 49(1): works, programs and databases of employees, written author's contract; the skill sends the reader to the valid version",
+        "opened": "2026-12-28"
       }
     ]
   }

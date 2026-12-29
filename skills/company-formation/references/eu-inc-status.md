@@ -17,7 +17,7 @@ Check here, in this order:
 | procedure completed, act published in the Official Journal | the law exists | read the application date; until then it cannot be formed |
 | applies | national registers must offer it | compare it with the national form in this founder's country, with a lawyer: the first registrations will have rough edges |
 
-Historical status, December 2026, not current: proposal by the Commission in March 2026, COM(2026)0321; Council position in autumn 2026; the Parliament's page showed "awaiting committee decision" at first reading on 2026-12-27. No institution had given a date for the first registrations.
+The proposal is COM(2026)0321. If no institution gives a date for the first registrations, say so and give none yourself.
 
 ## What the proposal contains
 
@@ -27,12 +27,12 @@ From the Commission's page. The final text can differ, so read this as intent:
 - Fully online registration within a fixed short time and with a capped fee.
 - Simpler procedures across the company's life, digital share transfers and capital operations, fully digital insolvency procedures.
 - Company data passed to authorities once, automatically.
-- A common, optional employee stock option scheme with harmonised deferred taxation. Who may use it was one of the disputed points.
+- A common, optional employee stock option scheme with harmonised deferred taxation. Who may use it is a point to check in the final text.
 - Open to any founder, designed with startups in mind.
 
 What it is not: one European tax. It is mainly company law. Corporate tax, VAT, employment law and sector rules stay national, with few exceptions. It is designed for the EU: a founder in the United Kingdom, Switzerland or another non-EU country checks in the final text who may form one.
 
-The main dispute is about workers' rights: how to stop companies choosing a country of registration to avoid them. Some founders, on the other side, think the draft was weakened too far. Both are reported positions, not ours.
+Points to look at in the final text, because the institutions argue about them: how workers' rights are protected when a company chooses its country of registration, and how much is left to national law.
 
 ## Estimating when
 
@@ -47,7 +47,7 @@ Run `python3 scripts/cookbook_tool.py run eu-inc answers=...`. The tree asks whe
 | Still testing, nothing to sign within a year | no company of any kind is needed yet |
 | An investor or accelerator named another country | their terms come first: `us-parent-and-flip.md` |
 | Customers in several EU countries | a national company can already sell across the EU; the question is VAT, not company form |
-| Wants a simple, cheap start | register a national company now: online formation is already an EU rule (`legal-forms-by-country.md`) |
+| Wants a simple, cheap start | register a national company: online formation is already an EU rule (`legal-forms-by-country.md`) |
 | Wants options for the team | use the option rules of the home country; check them before fixing the form |
 
 Whatever happens to the draft, these make a later conversion or move cheap:

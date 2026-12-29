@@ -44,7 +44,9 @@
 <section class="clause" id="rights">
 <h2>Who owns what we make</h2>
 <p>Everything we make for the project in the trial (code, designs, texts, data, customer notes, the name) belongs to {{owner|one person or an existing company}} (the <strong>Owner</strong>).</p>
-<p data-if="law!=de" data-label="country whose copyright law applies: pl de fr nl ee uk other">The other person hereby transfers to the Owner all economic rights in what they make, exclusively, worldwide and for the full legal term, for each use in the list below.</p>
+<p data-if="law=pl|fr" data-label="country whose copyright law applies: pl de fr nl ee uk other">The other person transfers to the Owner all economic rights in each work they make in the trial for the goal in clause <a data-ref="goal"></a>, exclusively, worldwide and for the full legal term, for each use in the list below. The rights in a work pass when it is handed over, at the latest when it is saved in an account of the Owner.</p>
+<p data-if="law=pl|fr">On the decision date, and earlier if the trial stops, we both sign a list of these works (files, code repository with the last version, designs, texts). The list confirms the transfer of each of them on the terms of this clause. The other person may refuse only if the list names something they did not make for this goal.</p>
+<p data-if="law=nl|ee|uk|other">The other person hereby transfers to the Owner all economic rights in what they make, exclusively, worldwide and for the full legal term, for each use in the list below.</p>
 <p data-if="law=de">The other person hereby grants the Owner exclusive rights of use in what they make, unlimited in time, territory and content, for each use in the list below, and agrees that the Owner may pass these rights on.</p>
 <p data-if="law=pl">The transfer includes the exclusive right to permit the use of adaptations.</p>
 <p>The uses are:</p>
@@ -58,7 +60,7 @@
 <p>{{rights_price|what is paid for the rights, for example: nothing is paid for them, or: the sum in the clause on money covers them}}.</p>
 <p>What one of us had before the trial stays theirs: {{own_material|list, or none}}. The Owner may keep using it as part of the project, without exclusivity and without payment.</p>
 <p>Each of us confirms that no employer, client or university has rights in what we make here. {{employment_check|who has a job, and that they have read their contract on side work and inventions}}.</p>
-<aside class="note">Choose one owner. "Jointly until we decide" means that neither can use the work without the other. Poland needs written form or a qualified electronic signature, or the transfer is void (Copyright Act Art. 53). France wants extent, purpose, place and duration for each right. If the trial goes well and a company is formed, the Owner signs a transfer to the company: see the template in the <strong>ip-and-open-source</strong> skill.</aside>
+<aside class="note">Choose one owner. "Jointly until we decide" means that neither can use the work without the other. Poland needs written form or a qualified electronic signature, or the transfer is void (Copyright Act Art. 53); the list of works is signed in the same form. Poland and France do not let an author sign away all future works in one sentence (Copyright Act Art. 41(3); Code de la propriété intellectuelle Art. L131-1). That is why the clause is tied to one goal and a list at the end. France also wants extent, purpose, place and duration for each right (Art. L131-3): the lawyer adds them to the list of uses. If the trial goes well and a company is formed, the Owner signs a transfer to the company: see the template in the <strong>ip-and-open-source</strong> skill.</aside>
 </section>
 
 <section class="clause" id="accounts">

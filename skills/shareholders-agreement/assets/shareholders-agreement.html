@@ -12,7 +12,7 @@
 
 <aside class="note" data-if="country=pl" data-label="country code of the company: pl, de, fr, nl, ee, uk or other">Poland: use the Polish template. Sp. z o.o.: transfers need notarially certified signatures (KSH Art. 180 § 1), new shares a notarial deed (Art. 258 § 2 and 259).</aside>
 <aside class="note" data-if="country=de">Germany: this text contains duties to transfer shares, so it needs a notary as it stands (GmbHG § 15(4)). The alternative is to move those duties into the articles, which are notarised anyway (§ 53(3)), and take them out of this text.</aside>
-<aside class="note" data-if="country=fr">France, SAS: restrictions on transfers and any exclusion of a shareholder belong in the statuts. The agreement alone gives damages. Some of these clauses need the consent of every shareholder when they are added later: ask the avocat which.</aside>
+<aside class="note" data-if="country=fr">France, SAS: restrictions on transfers and any exclusion of a shareholder belong in the statuts (Code de commerce L227-13 to L227-17). A transfer against the statuts is void (L227-15), the agreement alone gives damages. Read L227-19 with the avocat: it says which of these clauses need the consent of every shareholder when they are added later.</aside>
 <aside class="note" data-if="country=nl">Netherlands, BV: the agreement itself is an ordinary contract. Every issue and transfer of shares needs a notarial deed (Art. 2:196 BW), and a duty written into the articles cannot be imposed on a shareholder against its will (Art. 2:192(1)).</aside>
 <aside class="note" data-if="country=ee">Estonia, OÜ: the transfer must be notarised (Commercial Code § 149(4)), unless the articles waive this under § 149(6). Ask whether the options and the power of attorney need the same form.</aside>
 <aside class="note" data-if="country=uk">United Kingdom, Ltd: outside the EU. Ordinary signatures are usually enough, and lawyers often use a deed because of the power of attorney. Class rights, transfer rules, drag and tag belong in the articles.</aside>
@@ -105,7 +105,7 @@
 <p>Whoever names a member may replace that member at any time. The Shareholders vote and sign whatever is needed to appoint and remove the named persons.</p>
 <p>The right to name members ends for {{board.fall_away|for example: a side whose Shares fall below 5 percent of all Shares}}.</p>
 <p data-if="board.observer" data-label="may the investor send an observer without a vote">The Investors may send one observer. The observer receives the papers and may speak, but has no vote. The chair may ask the observer to leave for a topic where a conflict of interest or legal privilege requires it.</p>
-<p>The Board meets at least {{board.meetings|number}} times a year, in person or by video. The papers arrive {{board.papers_days|number}} days earlier. The Board can decide if at least half of its members take part<span data-if="has_investor & board.investor_quorum" data-label="must an investor-named member be present for a quorum">, among them one member named by the Investors. If that member is missing twice in a row, the third meeting can decide without that member</span>.</p>
+<p>The Board meets at least {{board.meetings|number}} times a year, in person or by video. The papers arrive {{board.papers_days|number}} days earlier. The Board can decide if at least half of its members take part<span data-if="has_investor &amp; board.investor_quorum" data-label="must an investor-named member be present for a quorum">, among them one member named by the Investors. If that member is missing twice in a row, the third meeting can decide without that member</span>.</p>
 <p>The Board decides by a majority of votes cast. If votes are equal, {{board.casting|nobody has a casting vote, or: the chair decides, except on reserved matters}}.</p>
 <p>Every member serves the interest of the Company, not of the Shareholder who named the member.</p>
 <p data-if="board.insurance" data-label="does the company buy liability insurance for directors">The Company buys directors' liability insurance that covers all Board members and managing directors, for at least {{board.insurance_sum|sum insured and currency}}.</p>
@@ -146,7 +146,7 @@
 <ol>
 <li>the Pool in clause <a data-ref="pool"></a>;</li>
 <li data-if="has_investor">Shares issued under clause <a data-ref="investment"></a>;</li>
-<li data-if="has_investor & antidilution.type!=none">Shares issued under clause <a data-ref="antidilution"></a>;</li>
+<li data-if="has_investor &amp; antidilution.type!=none">Shares issued under clause <a data-ref="antidilution"></a>;</li>
 <li>Shares issued on a conversion that all Shareholders were told of before they signed;</li>
 <li>a listing on a stock exchange.</li>
 </ol>
@@ -174,7 +174,7 @@
 </ol>
 <p id="newcomers">Nobody becomes a Shareholder without first signing the deed of adherence attached as annex <a data-ref="adherence"></a>. This also applies to heirs, as far as the law allows. The Company does not issue Shares and does not support a transfer without it. All parties agree in advance to admit whoever signs that deed, and authorise the Company to accept it for them.</p>
 <p>No Shareholder transfers Shares to a competitor of the Company, except in an Exit.</p>
-<aside class="note">A ban in a contract gives damages. A ban in the articles can make the transfer void: Dutch Civil Code Art. 2:195(3) and (4), Estonian Commercial Code § 149(3), and in a French SAS a breach of the articles, according to the guides opened for this skill. So this clause must be mirrored in the articles. The free part for founders (for example 10 percent a year or in total) lets a founder pay tax or a deposit. Investors accept it more easily once a round is behind you. Investors want free transfer to their own group: that is the Permitted Holder.</aside>
+<aside class="note">A ban in a contract gives damages. A ban in the articles can make the transfer void: Dutch Civil Code Art. 2:195(3) and (4), Estonian Commercial Code § 149(3), and in a French SAS Code de commerce Art. L227-15. So this clause must be mirrored in the articles. The free part for founders (for example 10 percent a year or in total) lets a founder pay tax or a deposit. Investors accept it more easily once a round is behind you. Investors want free transfer to their own group: that is the Permitted Holder.</aside>
 </section>
 
 <section class="clause" id="rofr">
@@ -199,7 +199,7 @@
 
 <section class="clause" id="drag">
 <h2>Duty to join a sale</h2>
-<p>Shareholders with at least {{drag.majority_pct|number}} percent of all votes may accept an offer for all Shares and require the others to sell on the same terms. <span data-if="has_investor & drag.investor_consent" data-label="must the investor agree to a drag">This needs the Investor Consent.</span> <span data-if="drag.founder_consent" data-label="must the founders agree to a drag">Until {{drag.founder_consent_until|date}} this also needs the consent of the Founders who hold more than half of the Shares of all Founders still working for the Company.</span></p>
+<p>Shareholders with at least {{drag.majority_pct|number}} percent of all votes may accept an offer for all Shares and require the others to sell on the same terms. <span data-if="has_investor &amp; drag.investor_consent" data-label="must the investor agree to a drag">This needs the Investor Consent.</span> <span data-if="drag.founder_consent" data-label="must the founders agree to a drag">Until {{drag.founder_consent_until|date}} this also needs the consent of the Founders who hold more than half of the Shares of all Founders still working for the Company.</span></p>
 <p>They may do so only if:</p>
 <ol>
 <li>the buyer is independent of every Shareholder who requires the sale;</li>
@@ -217,26 +217,26 @@
 <section class="clause" id="proceeds">
 <h2>How the proceeds are shared</h2>
 <p data-if="!has_investor">On an Exit the Shareholders share the net proceeds in proportion to their Shares.</p>
-<p data-if="has_investor & preference.type=none" data-label="liquidation preference: none, non_participating, participating or capped">On an Exit the Shareholders share the net proceeds in proportion to their Shares. No Investor has a preference.</p>
-<p data-if="has_investor & preference.type=non_participating|participating|capped">On an Exit the net proceeds are shared in the order below. <strong>Net proceeds</strong> are everything that the Shareholders receive for the Shares, or that is left for them in a winding-up, after debts and the costs of the sale.</p>
-<ol data-if="has_investor & preference.type=non_participating">
+<p data-if="has_investor &amp; preference.type=none" data-label="liquidation preference: none, non_participating, participating or capped">On an Exit the Shareholders share the net proceeds in proportion to their Shares. No Investor has a preference.</p>
+<p data-if="has_investor &amp; preference.type=non_participating|participating|capped">On an Exit the net proceeds are shared in the order below. <strong>Net proceeds</strong> are everything that the Shareholders receive for the Shares, or that is left for them in a winding-up, after debts and the costs of the sale.</p>
+<ol data-if="has_investor &amp; preference.type=non_participating">
 <li data-if="preference.carve_out" data-label="is a small part shared among all shareholders before the preference">First, {{preference.carve_out_pct|number}} percent of the net proceeds goes to all Shareholders in proportion to their Shares.</li>
 <li>Then each Investor receives {{preference.multiple|number}} times the amount it paid for its Shares, plus dividends decided but not paid. If the money is not enough, the Investors share it in proportion to these amounts.</li>
 <li>The rest goes to the other Shareholders in proportion to their Shares.</li>
 <li>If an Investor would receive more by sharing all the net proceeds in proportion to Shares, it gives up its preference and does so. Each Investor receives one or the other, never both.</li>
 </ol>
-<ol data-if="has_investor & preference.type=participating|capped">
+<ol data-if="has_investor &amp; preference.type=participating|capped">
 <li data-if="preference.carve_out">First, {{preference.carve_out_pct|number}} percent of the net proceeds goes to all Shareholders in proportion to their Shares.</li>
 <li>Then each Investor receives {{preference.multiple|number}} times the amount it paid for its Shares, plus dividends decided but not paid. If the money is not enough, the Investors share it in proportion to these amounts.</li>
 <li>The rest goes to all Shareholders, the Investors included, in proportion to their Shares.</li>
 <li data-if="preference.type=capped">An Investor receives no more than {{preference.cap_multiple|number}} times the amount it paid, in total. If it would receive more by sharing all the net proceeds in proportion to Shares, it gives up its preference and does so.</li>
 </ol>
-<p data-if="has_investor & preference.type=non_participating|participating|capped">In a sale of Shares the sellers divide the price among themselves in this order, whatever the contract with the buyer says about the price of each Share. Money held back or paid later is shared in the same order when it arrives.</p>
-<p data-if="has_investor & preference.type=non_participating|participating|capped">Each Investor's preference ends when the Company's shares are listed on a stock exchange.</p>
-<aside class="note">This is the most expensive clause for founders after the price. Show it in money before you agree: python3 scripts/cookbook_tool.py run term-sheet, and cap_table.py --exit in cap-table-and-terms. The starting point in the public templates and in the 2025 deals counted by Orrick is one times, non-participating. "Participating" pays the investor twice: first the money, then a share. If you cannot avoid it, agree a cap. A share handed to everyone before the preference is a French habit and keeps the team interested in a modest sale. The law: a different order in a winding-up has to be in the articles (for example GmbHG § 72, Estonian Commercial Code § 216(1)). In a sale of shares the contract does the work. Moving money between sellers can be taxed as a gift or income: ask the tax adviser before signing, not at the sale.</aside>
+<p data-if="has_investor &amp; preference.type=non_participating|participating|capped">In a sale of Shares the sellers divide the price among themselves in this order, whatever the contract with the buyer says about the price of each Share. Money held back or paid later is shared in the same order when it arrives.</p>
+<p data-if="has_investor &amp; preference.type=non_participating|participating|capped">Each Investor's preference ends when the Company's shares are listed on a stock exchange.</p>
+<aside class="note">This is the most expensive clause for founders after the price. Show it in money before you agree: python3 scripts/cookbook_tool.py run term-sheet, and cap_table.py --exit in cap-table-and-terms. The starting point in the public templates and in the yearly deal reports of law firms is one times, non-participating. "Participating" pays the investor twice: first the money, then a share. If you cannot avoid it, agree a cap. A share handed to everyone before the preference is a French habit and keeps the team interested in a modest sale. The law: a different order in a winding-up has to be in the articles (for example GmbHG § 72, Estonian Commercial Code § 216(1)). In a sale of shares the contract does the work. Moving money between sellers can be taxed as a gift or income: ask the tax adviser before signing, not at the sale.</aside>
 </section>
 
-<section class="clause" id="antidilution" data-if="has_investor & antidilution.type!=none">
+<section class="clause" id="antidilution" data-if="has_investor &amp; antidilution.type!=none">
 <h2>Protection against a cheaper round</h2>
 <p>If the Company issues new Shares before {{antidilution.until|date}} at a price below the price the Investors paid (the <strong>Old Price</strong>), each Investor may ask for additional Shares.</p>
 <p data-if="antidilution.type=broad_weighted_average" data-label="protection against a cheaper round: none, broad_weighted_average or full_ratchet">The number is worked out like this:</p>
@@ -325,7 +325,7 @@
 <p>The parties agree on the text of a public announcement before it goes out.</p>
 </section>
 
-<section class="clause" id="warranties" data-if="has_investor & warranties.given">
+<section class="clause" id="warranties" data-if="has_investor &amp; warranties.given">
 <h2>What the investor may rely on</h2>
 <p data-if="warranties.given" data-label="do the company or the founders give warranties in this agreement">On the day of the investment {{warranties.by|the Company, or: the Company and the Founders}} confirm to the Investors:</p>
 <ol>
@@ -459,7 +459,7 @@
 </table>
 </section>
 
-<section class="annex" id="disclosures" data-if="has_investor & warranties.given">
+<section class="annex" id="disclosures" data-if="has_investor &amp; warranties.given">
 <h2>What the investor has been told</h2>
 <ol>
 <li data-each="disclosures">{{.value|a known problem in one or two sentences}}</li>

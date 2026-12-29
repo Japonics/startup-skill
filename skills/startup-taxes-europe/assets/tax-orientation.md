@@ -53,7 +53,7 @@ Purchases from foreign suppliers: <list>. Question raised with the accountant: y
 |---|---|---|---|
 | | | | |
 
-Cross-border consumer sales of digital products: €______ this year, €______ last year, against €10,000 (VAT Directive, Art. 59c). Crossed on: ______. Source of the numbers: <export + script / founder's estimate (A)>.
+Cross-border consumer sales of digital products: €______ this year, €______ last year, against the threshold of €______ (VAT Directive, Art. 59c(1)(c), read on ______). Crossed on: ______. Source of the numbers: <export + script / founder's estimate (A)>.
 OSS: not needed yet / register by ______ / registered.
 Merchant of record in the chain: yes / no. If yes, who is the seller for VAT: ______ (hand to `payments-europe`).
 

@@ -12,7 +12,14 @@ metadata:
 # Legal documents audit
 
 <!-- review:start -->
-> **Review required.** The result is a working draft, not legal, tax or accounting advice. Before the founder publishes, signs, files or pays anything based on it, a lawyer qualified in the right country must check it. Say this in your reply every time, and keep the draft status line at the top of each document until the founder names who reviewed it and when.
+> **Review required.** This skill makes a base to work from, not a document ready to use, and it does not replace a lawyer. Never call a result final, safe, compliant or ready to sign. Keep the draft status line at the top of each document until the founder names who reviewed it and when.
+>
+> **End every reply that has a legal, tax or accounting side with this note**, in the founder's language, also when you only answer a question and write no file. Fill in the brackets:
+>
+> - English: "This is a starting point, not legal or tax advice and not a document ready to use. Confirm it with a lawyer in [country] before you publish, sign, file or pay. Ask first about: [the points that matter most here]."
+> - Polish: "To baza do dalszej pracy, a nie porada prawna ani podatkowa i nie dokument gotowy do użycia. Potwierdź to z prawnikiem ([kraj]), zanim coś opublikujesz, podpiszesz, złożysz lub zapłacisz. Zapytaj najpierw o: [najważniejsze punkty]."
+>
+> **Check the law on the day.** This skill gives rules, article numbers and places, not the state of the law today. Before you rely on a rule, open its text through `references/official-sources.md`, see whether it applies and since when, and write the page and the day into the result.
 <!-- review:end -->
 
 The founder walks away with one report: what is wrong in the public legal documents, how bad each problem is, the provision behind it, the exact fix, and what a lawyer must confirm. The audit reads the documents as a set and tests them against the live site and, where available, the codebase.
@@ -26,8 +33,8 @@ The report is a check by an AI agent. It is not legal advice and not a certifica
 3. **Known, assumed, unknown.** Mark every important statement as one of the three. An assumption is never written as a fact.
 4. **Say the uncomfortable thing.** If the evidence says stop, wait or start over, say so first and plainly, then show the evidence.
 5. **Nothing invented.** No made-up numbers, quotes, customers, statistics, legal provisions or links. If you cannot support it, say what to check and where.
-6. **No stale figures.** Programme amounts, deadlines, prices, tax rates and fees change, so this skill leaves them out or marks them as historical. Before you state a current figure, open the official page and say where and when you read it. If you cannot open it, give the link and no number.
-7. **A specialist must check it.** This is general information, not legal, tax, financial or medical advice. When the result has legal, tax or accounting effect, tell the founder plainly that a lawyer, tax adviser or accountant in the right country must review it before they publish, sign, file or pay, and say what to bring.
+6. **Nothing stale.** Laws, rates, fees, deadlines, prices, programme terms and platform rules change, so this skill gives the rule and the place to read it, not today's state. Before you say that a rule applies now, or name a current figure, open the official page and say where and when you read it. If you cannot open it, give the link and say the point is unchecked.
+7. **A base, not a finished document.** Everything here is general information and working material, not legal, tax, financial or medical advice, and never ready to use as it is. Whenever an answer has a legal, tax or accounting side, a short answer in chat included, end it with a note in the founder's language: this is a starting point, a lawyer, tax adviser or accountant in the right country must confirm it before they publish, sign, file or pay, and these are the points to ask about.
 8. **Protect people's data.** Do not put customers' or employees' personal data, secrets or credentials into prompts, searches or files you publish.
 9. **Do the work.** Ask at most five questions, then produce the result. Prefer a finished draft with marked gaps over a list of things the founder could do.
 
@@ -59,7 +66,7 @@ The cookbook this collection is built on warns against document generators, and 
 
 5. **Check consistency.** Load `references/consistency-checks.md`. Fill the table of facts across documents, then the table of documents against reality. Every differing cell is a finding. Done when the table is filled.
 
-6. **Check national information.** Load `references/country-mandatory-info.md` for the company's country and each country it sells to: legal notice, order and cancellation functions, withdrawal function, mediator or dispute statement, marketing rule, authority. For a country not listed, look the rules up and cite them, or put the question on the lawyer's list. Done when each country has its lines checked.
+6. **Check national information.** Load `references/country-mandatory-info.md` for the company's country and each country it sells to: legal notice, order and cancellation functions, withdrawal function, mediator or dispute statement, marketing rule, authority. Before you write a finding, open the article it depends on, at the link in that file or through `references/official-sources.md`, check that it applies today, and note page and day. For a country not listed, look the rules up and cite them, or put the question on the lawyer's list. Done when each country has its lines checked.
 
 7. **Check unfair terms and currency.** Load `references/findings-and-severity.md`, sections 3 and 4. For consumer sales, test the refund logic with the cookbook calculator `selling-to-consumers`. Done when each red flag and outdated marker is checked.
 
@@ -146,7 +153,8 @@ The audit does not edit the published documents. Corrected drafts are written by
 - Is each fact marked as seen, stated or inferred, with nothing inferred presented as seen?
 - Were the documents compared with each other in one table, and with the live site?
 - Was the cookie behaviour tested before consent and after reject, or is it marked as not tested?
-- Are national duties checked for each country sold to, with unconfirmed lines marked?
+- Are national duties checked for each country sold to?
+- Does each legal finding name the page and the day its article was opened, or the word "unchecked"?
 - Are the severities calibrated, with no pile of blockers hiding the one that matters?
 - Does the report list what the audit could not see?
 - Is the lawyer's list made of specific questions tied to clauses?
@@ -155,7 +163,7 @@ The audit does not edit the published documents. Corrected drafts are written by
 
 ## When to bring in a specialist
 
-Always, for the lawyer's list in the report: liability and unfair-terms clauses, withdrawal handling, the controller and processor split, transfer mechanisms, and every country line marked not confirmed. Bring the report, the evidence log, the documents and phone screenshots of signup, checkout and the banner. Ask for a tracked-changes review of the corrected drafts, not for new documents.
+Always, for the lawyer's list in the report: liability and unfair-terms clauses, withdrawal handling, the controller and processor split, transfer mechanisms, and every point marked unchecked. Bring the report, the evidence log, the documents and phone screenshots of signup, checkout and the banner. Ask for a tracked-changes review of the corrected drafts, not for new documents.
 
 Before relying on the audit at all: regulated products, health, biometric or children's data, automated decisions about people, employee monitoring, a complaint or letter already received from an authority or a competitor's lawyer. In the last case stop, change nothing on the site until the lawyer has seen it, and preserve the current versions.
 

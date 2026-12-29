@@ -290,7 +290,7 @@ Send complaints to [email]. We answer within 14 days. For complaints about an ac
 | 12.3 | Choose a unit the customer can count too | founder |
 | 17 | DSA Arts 11, 12, 14, 16, 17, as far as you store customers' content. Point 17.3 is voluntary | lawyer |
 | 18 | The cap, its double for 6.2 and the exceptions depend on national law and your insurance. Ask the insurer whether actions of an AI agent are covered at all | lawyer, insurer |
-| 18.5 | Directive (EU) 2024/2853, Art. 15, for products placed on the market after 8 December 2026 | lawyer |
+| 18.5 | Directive (EU) 2024/2853, Art. 15. Products covered: Art. 2(1) and the national act | lawyer |
 | 19.1 | A promise for output is a commercial decision. Give it only if your model providers give you a similar one | lawyer |
 | 21 | Data Act Arts 23 to 29. Keep it even if the classification is uncertain. The page under 21.6 must exist | lawyer, developer |
 | periods | 24 hours, 14, 30, 35 and 60 days and 12 months are repeated in the privacy policy and annex C. Keep them equal | founder |

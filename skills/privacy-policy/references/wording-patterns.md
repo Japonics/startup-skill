@@ -163,6 +163,6 @@ Open the GDPR in that language on EUR-Lex and take the terms from Art. 4 (defini
 ## Sources
 
 - WP260 rev.01: https://www.edpb.europa.eu/system/files/documents/2023-09/wp260rev01_en.pdf
-- GDPR Art. 12: https://gdpr-info.eu/art-12-gdpr/
+- GDPR Art. 12: https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX:32016R0679#art_12
 - CNIL, example notices and their status as illustrations: https://www.cnil.fr/fr/rgpd-exemples-de-mentions-dinformation
 - Plain-language policies under CC BY 4.0, for register only (US law, archived): https://github.com/basecamp/policies

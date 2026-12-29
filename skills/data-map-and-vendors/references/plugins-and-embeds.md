@@ -23,7 +23,7 @@ The table shows typical behaviour. Confirm each with a recording of your own pag
 | Checkout script | device signals, often on every page | fraud prevention by the provider | load on the checkout page only, unless the provider's fraud check needs more: then write that down |
 | Error tracking | page, browser, IP address, error | session replay if switched on | scrub in the browser before sending, no default personal data, EEA region. Sentry documents hooks for this |
 
-German case to know: the Munich regional court (3 O 17493/20, 20 January 2022) found that a site passing a visitor's dynamic IP address to Google by loading fonts from its servers without consent infringed the visitor's rights, and rejected legitimate interest because the fonts could be used without a connection to Google's servers. One regional court, but the fix takes an hour.
+German case to know: the Munich regional court (LG München I, 3 O 17493/20) found that a site passing a visitor's dynamic IP address to Google by loading fonts from its servers without consent infringed the visitor's rights, and rejected legitimate interest because the fonts could be used without a connection to Google's servers. One regional court, but the fix takes an hour.
 
 ## Click to load, in words
 

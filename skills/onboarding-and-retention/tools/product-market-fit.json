@@ -125,6 +125,14 @@
       }
     },
     {
+      "when": "began < 10",
+      "tone": "bad",
+      "text": {
+        "en": "The survey looks good, but fewer than ten customers started three months ago, so the share who stayed says little yet. Look at each of them by name and wait for a larger group.",
+        "pl": "Ankieta wypada dobrze, ale trzy miesiące temu zaczęło mniej niż dziesięciu klientów, więc odsetek tych, którzy zostali, niewiele jeszcze mówi. Przejrzyj ich po nazwisku i poczekaj na większą grupę."
+      }
+    },
+    {
       "when": "kept < 50",
       "tone": "bad",
       "text": {

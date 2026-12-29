@@ -1,12 +1,12 @@
 # Duties of hosting services, platforms and marketplaces
 
-Read at EUR-Lex on 2026-12-24 and 2026-12-25. Law changes: before you rely on a point, open the source and say when you read it. Not reviewed by a lawyer.
+Before the draft relies on a point, open the article at the links at the end and note page and day. Not reviewed by a lawyer.
 
 Four EU regulations add clauses to terms when users store or publish their own content, or when businesses sell to consumers through the product: the Digital Services Act (DSA), the Platform-to-Business Regulation (P2B), for AI features Art. 50 of the AI Act, and for cloud services the Data Act. Regulations apply directly, with no national copy.
 
 ## 1. Which DSA layer applies
 
-Regulation (EU) 2022/2065, applicable to all providers since 17 February 2024.
+Regulation (EU) 2022/2065 applies to every provider of these services.
 
 | You are | When (Art. 3) | Articles that apply |
 |---|---|---|
@@ -19,7 +19,7 @@ Size matters only for the upper layers:
 - Arts 11 to 14 and 16 to 18 apply to **every** provider, a one-person company included.
 - The yearly transparency report of Art. 15 does not apply to micro and small enterprises (Art. 15(2)).
 - Arts 20 to 28, except Art. 24(3), do not apply to micro and small enterprises, and stay off for 12 months after a company outgrows the status (Art. 19). The same holds for Arts 30 to 32 (Art. 29).
-- Small means fewer than 50 staff and annual turnover or balance sheet total of no more than 10 million euro; micro means fewer than 10 staff and no more than 2 million euro (Recommendation 2003/361/EC, Annex, Art. 2).
+- Micro and small are defined by staff together with annual turnover or balance sheet total ([Recommendation 2003/361/EC](https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX:32003H0361), Annex, Art. 2, 4 and 6): read the limits there, and count partner and linked companies.
 
 A typical B2B SaaS in which customers upload their own content is a hosting service. A marketplace, a review site or a community with public posts is an online platform. A private workspace that publishes nothing is hosting only.
 
@@ -54,15 +54,15 @@ A marketplace of any size loses the liability exemption under consumer law if it
 
 ## 4. Supervision
 
-Each Member State has a Digital Services Coordinator. The Commission keeps the list: https://digital-strategy.ec.europa.eu/en/policies/dsa-dscs . On 2026-12-24: Bundesnetzagentur (de), Arcom (fr), Autoriteit Consument en Markt (nl), TTJA (ee). For Poland the Commission's list showed no coordinator. Polish government and secondary sources point to the President of UKE under an implementing act reported to be in force since 6 November 2026, which was not confirmed in the Journal of Laws: check before naming an authority in a Polish document.
+Each Member State has a Digital Services Coordinator. The Commission keeps the list: https://digital-strategy.ec.europa.eu/en/policies/dsa-dscs . Bundesnetzagentur (de), Arcom (fr), Autoriteit Consument en Markt (nl), TTJA (ee), and in Poland the President of UKE ([UŚUDE art. 15b](https://api.sejm.gov.pl/eli/acts/DU/2026/1296/text.pdf)), with the President of UOKiK and the chair of KRRiT for their fields. Open the list or the national act before you name an authority in a document.
 
 ## 5. P2B: platforms on which businesses sell to consumers
 
-Regulation (EU) 2019/1150, applicable since 12 July 2020. It applies to **online intermediation services**: information society services that let business users offer goods or services to consumers with a view to direct transactions between them, on the basis of a contract between the provider and the business users (Art. 2(2)). Marketplaces, booking platforms, app stores, comparison sites with a booking step. A SaaS tool that a business uses to run its own shop or booking page under its own name is usually not one, because the provider does not intermediate between the business and consumers on its own venue. The line can be fine: put it on the lawyer's list when consumers can find and book several businesses through the product.
+Regulation (EU) 2019/1150. It applies to **online intermediation services**: information society services that let business users offer goods or services to consumers with a view to direct transactions between them, on the basis of a contract between the provider and the business users (Art. 2(2)). Marketplaces, booking platforms, app stores, comparison sites with a booking step. A SaaS tool that a business uses to run its own shop or booking page under its own name is usually not one, because the provider does not intermediate between the business and consumers on its own venue. The line can be fine: put it on the lawyer's list when consumers can find and book several businesses through the product.
 
 Size plays no role except for two articles.
 
-**Watch this one.** The Commission proposed on 19 November 2025 to repeal the regulation (COM(2025) 837). On 2026-12-25 the Commission's page still described that as a proposal, and no adopted act was found. Check EUR-Lex before you draft seller terms.
+**Check that it still applies.** The Commission proposed to repeal this regulation (COM(2025) 837). Before you draft seller terms open the [regulation on EUR-Lex](https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX:32019R1150) and look at the note "In force" at the top. In force: comply with everything below. Repealed: read the repealing act for what remains and from which day, and keep reasons, notice and ranking in the terms as good practice.
 
 | Article | What the terms for business users must do |
 |---|---|
@@ -80,10 +80,10 @@ Size plays no role except for two articles.
 
 ## 6. AI features: AI Act Art. 50
 
-Regulation (EU) 2024/1689. The transparency duties of Art. 50 apply from 2 August 2026 (Art. 113). The amending Regulation (EU) 2026/1744 does not postpone paragraphs 1, 3 and 4.
+Regulation (EU) 2024/1689. The duties of Art. 50 start on the day named in Art. 113, with a transition for some systems in Art. 111. Read both in the consolidated text (the act was amended by Regulation (EU) 2026/1744) before you say which duty applies to the product.
 
-- A system that interacts directly with people must tell them they are dealing with AI, unless that is obvious (Art. 50(1), duty of the provider of the system). The Commission's guidelines of 5 November 2026, C(2026) 7702, paragraph 31, include agents that write, book, negotiate or buy for someone, and expect them to disclose both that they are AI and for whom they act.
-- Synthetic audio, image, video or text output is marked in a machine-readable way as artificially generated (Art. 50(2)). Systems placed on the market before 2 August 2026 had until 2 December 2026 (Art. 111(4) as added by Regulation (EU) 2026/1744).
+- A system that interacts directly with people must tell them they are dealing with AI, unless that is obvious (Art. 50(1), duty of the provider of the system). The Commission's guidelines, C(2026) 7702, paragraph 31, include agents that write, book, negotiate or buy for someone, and expect them to disclose both that they are AI and for whom they act.
+- Synthetic audio, image, video or text output is marked in a machine-readable way as artificially generated (Art. 50(2)). For systems that were already on the market Art. 111(4) has a transition: compare its dates with the product's launch.
 - Those who deploy deep fakes, or publish AI-generated text on matters of public interest without human review, disclose it (Art. 50(4)).
 - The information is given at the latest at the first interaction (Art. 50(5)).
 
@@ -91,7 +91,7 @@ In terms this becomes: a clause saying which features use AI, that outputs can b
 
 ## 7. Data Act: switching and exit for cloud services
 
-Regulation (EU) 2023/2854, Chapter VI, applies since 12 September 2025 to **data processing services** (Art. 2(8)). Recital 81 names infrastructure, platform and software as a service. There is no exemption by size in this chapter. The customer can be a company or a natural person.
+Regulation (EU) 2023/2854, Chapter VI, applies to **data processing services** (Art. 2(8)). Recital 81 names infrastructure, platform and software as a service. There is no exemption by size in this chapter. The customer can be a company or a natural person.
 
 | Article | What it asks for |
 |---|---|
@@ -99,17 +99,17 @@ Regulation (EU) 2023/2854, Chapter VI, applies since 12 September 2025 to **data
 | 25 | the clauses on switching in a written contract, available before signing: list in `references/case-b2b-saas.md` section 4 |
 | 26 | information on procedures and formats, and an online register of data structures |
 | 28 | a public page on the jurisdiction of the infrastructure and safeguards against third-country access, named in the contract |
-| 29 | switching charges at cost at most, and none from 12 January 2027; standard fees and early termination penalties disclosed before the contract |
+| 29 | switching charges: at cost at most for a transition period, then none at all. The day is in Art. 29(1): read it, and promise no charges if you can; standard fees and early termination penalties disclosed before the contract |
 | 30(2), (5) | software and platform services: open interfaces free of charge, export in a structured, commonly used, machine-readable format |
 | 31 | exceptions for mostly custom-built services and for time-limited test versions; the customer is told before the contract |
 
 Art. 13 is separate: terms on data access and use, or on liability for data duties, that one business imposes on another do not bind if they are unfair.
 
-COM(2025) 837 also proposes changes to this chapter. Check EUR-Lex for its state. Optional model clauses: Commission Recommendation (EU) 2026/2394.
+COM(2025) 837 also proposes changes to this chapter. Use the current consolidated text on EUR-Lex. Optional model clauses: Commission Recommendation (EU) 2026/2394.
 
 ## 8. United Kingdom
 
-The Online Safety Act 2023 covers user-to-user services with a significant number of UK users or that target the UK, with duties scaled to size and risk. Illegal content duties have been enforceable since 17 March 2025 (GOV.UK explainer). Ofcom's guidance pages could not be opened on 2026-12-24. If the product lets UK users share content with each other, put it on the lawyer's list.
+The Online Safety Act 2023 covers user-to-user services with a significant number of UK users or that target the UK, with duties scaled to size and risk. Read the GOV.UK explainer and [Ofcom's online safety pages](https://www.ofcom.org.uk/online-safety) for the duties that apply to the size and risk of the service. If the product lets UK users share content with each other, put it on the lawyer's list.
 
 ## Sources
 

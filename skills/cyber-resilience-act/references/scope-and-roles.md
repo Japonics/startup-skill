@@ -1,6 +1,6 @@
 # Scope and roles
 
-Regulation (EU) 2024/2847, the Cyber Resilience Act ("CRA"). Commission guidance means the notice C/2026/6013 of 17 November 2026: it explains how the Commission reads the law and does not bind courts. Points in brackets are its numbered paragraphs.
+[Regulation (EU) 2024/2847](https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX:32024R2847), the Cyber Resilience Act ("CRA"). Commission guidance means the notice [C/2026/6013](https://eur-lex.europa.eu/eli/C/2026/6013/oj): it explains how the Commission reads the law and does not bind courts. Points in brackets are its numbered paragraphs.
 
 ## 1. The four questions
 
@@ -84,12 +84,12 @@ A company outside the Union has the same duties for its products here.
 
 For downloaded software the Commission sees one moment: the first time that software is offered for supply. Later downloads and non-substantial updates keep that date (points 13 to 15). Record the day per product: a store listing or a release page is good evidence.
 
-- **Placed before 11 December 2027, not substantially modified later:** only the reporting duty applies (Art. 69(2), (3)).
+- **Placed before the day in Art. 69(2), not substantially modified on or after it:** only the reporting duty applies (Art. 69(2), (3)). That day is the main date: read it in the act.
 - **Substantially modified on or after that day:** everything applies to the modified product.
 
 **Substantial** means that the change affects compliance with the essential requirements or changes the purpose for which the product was assessed (Art. 3(30)). Security fixes usually are not substantial. Ask four things about each release: does it bring new ways of attack, new attack scenarios, a higher likelihood, a bigger impact? If yes, and the risk assessment did not foresee it, treat it as substantial. So write the roadmap into the risk assessment early (guidance section 4.3).
 
-A SaaS-like product with monthly releases will hardly reach 2028 without such a change. Do not plan on the old-product rule.
+A SaaS-like product with monthly releases will hardly get through a year after the main date without such a change. Do not plan on the old-product rule.
 
 ## 7. NIS2 next to it
 

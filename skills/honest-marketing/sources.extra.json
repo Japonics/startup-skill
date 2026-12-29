@@ -3,8 +3,8 @@
     "topic": "EU law on claims, reviews and prices",
     "sources": [
       {
-        "title": "Directive 2005/29/EC on unfair commercial practices, consolidated 27 September 2026 (EUR-Lex)",
-        "url": "https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02005L0029-20260927",
+        "title": "Directive 2005/29/EC on unfair commercial practices (EUR-Lex)",
+        "url": "https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX:32005L0029",
         "note": "Art. 5 to 9, 11a, 12 and 13 and Annex I with the additions of 2019 and 2024: the backbone of the skill",
         "opened": "2026-12-25"
       },
@@ -21,8 +21,8 @@
         "opened": "2026-12-25"
       },
       {
-        "title": "Directive 98/6/EC on price indication, consolidated (EUR-Lex)",
-        "url": "https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:01998L0006-20220528",
+        "title": "Directive 98/6/EC on price indication (EUR-Lex)",
+        "url": "https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX:31998L0006",
         "note": "Art. 6a: the prior price in a price reduction",
         "opened": "2026-12-25"
       },
@@ -45,14 +45,14 @@
         "opened": "2026-12-25"
       },
       {
-        "title": "Regulation (EU) 2024/1689, AI Act, consolidated 27 July 2026 (EUR-Lex)",
-        "url": "https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02024R1689-20260727",
+        "title": "Regulation (EU) 2024/1689, AI Act (EUR-Lex)",
+        "url": "https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX:32024R1689",
         "note": "Art. 50 on chatbots, generated images and text; Art. 113 on application",
         "opened": "2026-12-25"
       },
       {
-        "title": "Regulation (EC) No 1924/2006 on nutrition and health claims, consolidated (EUR-Lex)",
-        "url": "https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02006R1924-20141213",
+        "title": "Regulation (EC) No 1924/2006 on nutrition and health claims (EUR-Lex)",
+        "url": "https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX:32006R1924",
         "note": "Art. 10: health claims only if authorised",
         "opened": "2026-12-25"
       },
@@ -63,10 +63,16 @@
         "opened": "2026-12-25"
       },
       {
-        "title": "Directive 2011/83/EU on consumer rights, consolidated 28 May 2022 (EUR-Lex)",
-        "url": "https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02011L0083-20220528",
+        "title": "Directive 2011/83/EU on consumer rights (EUR-Lex)",
+        "url": "https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX:32011L0083",
         "note": "Art. 22 on extra payments and pre-ticked options, Art. 6(1)(ea) on personalised prices",
         "opened": "2026-12-25"
+      },
+      {
+        "title": "Court of Justice, C-330/23, Aldi Süd",
+        "url": "https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX:62023CJ0330",
+        "note": "A percentage or slogan is worked out from the prior price of Art. 6a.",
+        "opened": "2026-12-28"
       }
     ]
   },
@@ -91,13 +97,13 @@
     "topic": "Poland",
     "sources": [
       {
-        "title": "Act of 23 August 2007 on counteracting unfair market practices, consolidated (Sejm)",
+        "title": "Act of 23 August 2007 on counteracting unfair market practices (Sejm)",
         "url": "https://api.sejm.gov.pl/eli/acts/DU/2007/1206/text/U/D20071206Lj.pdf",
-        "note": "review rules, burden of proof in Art. 13, and the entry into force of the green claims additions",
-        "opened": "2026-12-25"
+        "note": "Review rules, burden of proof in Art. 13, and margin notes on the start of added points.",
+        "opened": "2026-12-28"
       },
       {
-        "title": "Act of 16 April 1993 on combating unfair competition, consolidated (Sejm)",
+        "title": "Act of 16 April 1993 on combating unfair competition (Sejm)",
         "url": "https://api.sejm.gov.pl/eli/acts/DU/1993/211/text/U/D19930211Lj.pdf",
         "note": "Art. 14 and 16: false information, misleading and comparative advertising between companies",
         "opened": "2026-12-25"
@@ -119,6 +125,12 @@
         "url": "https://radareklamy.pl/",
         "note": "the self-regulation body and its code",
         "opened": "2026-12-25"
+      },
+      {
+        "title": "Act on informing about prices, Dz.U. 2023 poz. 168",
+        "url": "https://api.sejm.gov.pl/eli/acts/DU/2023/168/text.pdf",
+        "note": "Art. 4(2) to (4): the 30-day price for goods and services.",
+        "opened": "2026-12-28"
       }
     ]
   },
@@ -216,8 +228,14 @@
       {
         "title": "TTJA: environmental claims (Estonian)",
         "url": "https://ttja.ee/ariklient/ettevotlus/tarbijakaitsenouded-tegevusalale/keskkonnavaited",
-        "note": "the rules on green claims from September 2026",
+        "note": "The rules on green claims.",
         "opened": "2026-12-25"
+      },
+      {
+        "title": "Burgerlijk Wetboek Boek 6 (official repository)",
+        "url": "https://repository.officiele-overheidspublicaties.nl/bwb/BWBR0005289/manifest.xml",
+        "note": "Art. 6:193a to 6:193j and 6:194 and following.",
+        "opened": "2026-12-28"
       }
     ]
   },
@@ -301,13 +319,13 @@
     "topic": "Polish template: provisions read",
     "sources": [
       {
-        "title": "Copyright Act, consolidated text of December 2026",
+        "title": "Copyright Act",
         "url": "https://api.sejm.gov.pl/eli/acts/DU/1994/83/text/U/D19940083Lj.pdf",
         "note": "Art. 41, 43, 66, 67 licence; Art. 81 image",
         "opened": "2026-12-25"
       },
       {
-        "title": "Kodeks cywilny, consolidated text",
+        "title": "Kodeks cywilny",
         "url": "https://api.sejm.gov.pl/eli/acts/DU/1964/93/text/U/D19640093Lj.pdf",
         "note": "Art. 23 and 24 personal interests, Art. 118 limitation",
         "opened": "2026-12-25"

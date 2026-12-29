@@ -1,6 +1,6 @@
 # Controls that carry the legal position, and proof that they worked
 
-Read this when you design the action map, the settings page and the log. Checked 2026-12-25.
+Read this when you design the action map, the settings page and the log.
 
 Every clause that limits your liability points to a function. If the function does not exist or cannot be shown to have worked, the clause turns against you.
 

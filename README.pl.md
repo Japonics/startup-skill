@@ -1,6 +1,6 @@
 # Founder Skills: zbuduj startup w Europie, od pomysłu do pierwszych klientów
 
-**71 skilli dla agentów AI, 129 działających narzędzi, 120 szablonów umów i dokumentów (w tym 55 polskich) oraz neutralny katalog 114 programów finansowania**, oparte na [Japonics Startup Cookbook](https://japonics.io/startupy/cookbook). Prowadzą foundera od pytania „czy ten pomysł ma sens” przez wspólników, spółkę, politykę prywatności i regulamin, które się bronią, stronę z legalną waitlistą, MVP, płatności, pierwsze umowy i pierwszych dziesięciu klientów, aż po granty, akceleratory i rundę.
+**71 skilli dla agentów AI, 129 działających narzędzi, 124 szablony umów i dokumentów (w tym 59 polskich) oraz neutralny katalog 114 programów finansowania**, oparte na [Japonics Startup Cookbook](https://japonics.io/startupy/cookbook). Prowadzą foundera od pytania „czy ten pomysł ma sens” przez wspólników, spółkę, szkice polityki prywatności i regulaminu do potwierdzenia z prawnikiem, stronę z legalną waitlistą, MVP, płatności, pierwsze umowy i pierwszych dziesięciu klientów, aż po granty, akceleratory i rundę.
 
 Pisane najpierw dla Europy: euro, prawo UE, sześć krajów szczegółowo (Polska, Niemcy, Francja, Holandia, Estonia, Wielka Brytania) i ścieżka dla każdego innego. Metoda Y Combinator jest tu wszędzie, ale przełożona na nasze warunki: co się zmienia, gdy pierwszy rynek mówi jednym językiem, a waitlista wymaga zgody.
 
@@ -15,13 +15,16 @@ Potem napisz, czego potrzebujesz, albo zacznij od: *„Mam pomysł. Od czego zac
 
 Skille są napisane po angielsku, bo tak czytają je agenci w całej Europie. Agent odpowiada w Twoim języku, a dokumenty pisze w języku rynku, dla którego powstają. Narzędzia cookbooka działają po polsku i po angielsku (`--lang pl`).
 
+> [!IMPORTANT]
+> **Te skille dają bazę, a nie gotowe dokumenty prawne.** Nie zastępują prawnika, doradcy podatkowego ani księgowości, a to, co tworzą, nie jest poradą prawną ani podatkową. Umowy, polityki, regulaminy, zgłoszenia i wyliczenia to szkice robocze: zanim coś opublikujesz, podpiszesz, złożysz lub zapłacisz, musi je potwierdzić specjalista w Twoim kraju. Szablonów nie sprawdzał prawnik. Zyskujesz dobrze przygotowaną wizytę: zebrane fakty, szkic do poprawienia i listę pytań. Agent przypomina o tym na końcu każdej odpowiedzi, która dotyczy prawa, podatków lub księgowości.
+
 ## Po co to jest
 
 Większość porad startupowych od asystenta AI jest amerykańska, nieaktualna i zbyt uprzejma. Founder z Krakowa, Lyonu czy Tallina dostaje Delaware, SAFE i taktyki cold maili, które u niego są nielegalne, stawki sprzed dwóch lat, a na koniec słyszy, że pomysł brzmi obiecująco.
 
 Te skille robią cztery rzeczy inaczej.
 
-- **Kończą się czymś gotowym.** Decyzją z uzasadnieniem, polityką napisaną na podstawie tego, co produkt naprawdę robi, działającą stroną, cap table, wnioskiem. Lista rzeczy, które można by zrobić, to za mało.
+- **Kończą się czymś konkretnym.** Decyzją z uzasadnieniem, szkicem polityki na podstawie tego, co produkt naprawdę robi, działającą stroną, cap table, wnioskiem. Lista rzeczy, które można by zrobić, to za mało.
 - **Mówią to, co niewygodne.** Każdy skill oddziela to, co wiadomo, od założeń i niewiadomych, ustala progi przed testem i mówi „stop”, „poczekaj” albo „idź do prawnika”, gdy taka jest odpowiedź.
 - **Wiedzą, gdzie jesteś.** Forma prawna, VAT, prawo konsumenckie, zasady kontaktu z klientem, opcje dla zespołu i granty są opisane dla konkretnego kraju, z artykułem ustawy i oficjalną stroną.
 - **Pokazują źródła.** Każdy skill ma listę stron, na których stoi: akty prawne, regulatorzy, portale UE, oficjalna dokumentacja, a dla metody biblioteka Y Combinator i eseje Paula Grahama. Kwot, stawek i terminów, które się zmieniają, celowo tu nie ma: agent czyta je na oficjalnej stronie w dniu, w którym pytasz.
@@ -113,7 +116,7 @@ Każdy z tych skilli mówi wprost: zanim coś opublikujesz, podpiszesz lub zło�
 | [`launch-readiness`](skills/launch-readiness/) | bezpieczeństwo, kopie, konta i zależność od platformy przed wejściem użytkowników |
 | [`payments-europe`](skills/payments-europe/) | operator płatności czy merchant of record, metody lokalne, VAT, teksty przy płatności |
 | [`app-store-launch`](skills/app-store-launch/) | App Store i Google Play: skan projektu, formularze prywatności, opis w sklepie, notatki dla recenzenta, odpowiedź na odrzucenie |
-| [`incident-and-breach-response`](skills/incident-and-breach-response/) | wyciek lub włamanie: pierwsza godzina, zegar terminów, kogo zawiadomić, gotowe pisma; oraz plan na zapas |
+| [`incident-and-breach-response`](skills/incident-and-breach-response/) | wyciek lub włamanie: pierwsza godzina, zegar terminów, kogo zawiadomić, szkice pism; oraz plan na zapas |
 
 ### Klienci, sprzedaż i marketing
 
@@ -180,7 +183,7 @@ Pełne przykłady dotyczą zmyślonych firm. To szkice do nauki, a nie teksty do
 
 ## Dokumenty, których potrzebuje startup
 
-Osiemnaście dokumentów, o które founderzy są pytani, dostosowanych do europejskich realiów. Każdy jest projektem dla Twojego prawnika. `company-documents` mówi, których potrzebujesz dzisiaj. Większość zespołów potrzebuje pięciu lub sześciu, nie osiemnastu.
+Dokumenty, o które founderzy są pytani najczęściej, dostosowane do europejskich realiów. Każdy jest projektem dla Twojego prawnika. `company-documents` zna je oraz pozostałe szablony z listy niżej i mówi, których potrzebujesz dzisiaj. Większość zespołów potrzebuje pięciu lub sześciu.
 
 | Dokument | Skill | Co dostajesz |
 |---|---|---|
@@ -231,9 +234,10 @@ python3 scripts/document.py render  assets/pilot-agreement.pl.html startup/contr
 | List ofertowy, umowa o pracę, aneks, zakaz konkurencji, zasady HR, informacja o danych pracowników | [`employment-documents`](skills/employment-documents/) | tak |
 | Dokumentacja zgodności, uchwała roczna, beneficjenci, uprawnienia do podpisu, konflikt interesów, polityka uczciwości, sygnaliści, sankcje | [`corporate-compliance`](skills/corporate-compliance/) | tak |
 | Zgoda na publikację opinii | [`honest-marketing`](skills/honest-marketing/) | tak |
-| Okres próbny ze wspólnikiem, punkty do rozstania, umowa partnerska | [`cofounder-search`](skills/cofounder-search/), [`cofounder-conflict`](skills/cofounder-conflict/), [`partnerships-and-expansion`](skills/partnerships-and-expansion/) | |
-| Załącznik o agencie AI, załącznik o zmianie dostawcy, brief dla prawnika | [`ai-agent-liability`](skills/ai-agent-liability/), [`data-act-and-switching`](skills/data-act-and-switching/), [`specialist-review`](skills/specialist-review/) | |
-| Zgłoszenie naruszenia, list do osób, zawiadomienie klienta, plan na incydent | [`incident-and-breach-response`](skills/incident-and-breach-response/) | dwa pierwsze |
+| Punkty do rozstania wspólników | [`cofounder-conflict`](skills/cofounder-conflict/) | tak |
+| Okres próbny ze wspólnikiem, umowa partnerska, zmiany do umowy klienta | [`cofounder-search`](skills/cofounder-search/), [`partnerships-and-expansion`](skills/partnerships-and-expansion/), [`contract-review`](skills/contract-review/) | |
+| Załącznik o agencie AI, załącznik o zmianie dostawcy, deklaracja zgodności, opis zabezpieczeń, brief dla prawnika | [`ai-agent-liability`](skills/ai-agent-liability/), [`data-act-and-switching`](skills/data-act-and-switching/), [`cyber-resilience-act`](skills/cyber-resilience-act/), [`security-questionnaire`](skills/security-questionnaire/), [`specialist-review`](skills/specialist-review/) | |
+| Karta pierwszej godziny, plan na incydent, zgłoszenie naruszenia, list do osób, zawiadomienie klienta | [`incident-and-breach-response`](skills/incident-and-breach-response/) | tak |
 
 To samo polecenie zamienia na PDF każdy dokument Markdown z pozostałych skilli. Jak pisać szablony: [docs/DOCUMENTS.md](docs/DOCUMENTS.md).
 
@@ -250,6 +254,14 @@ To samo polecenie zamienia na PDF każdy dokument Markdown z pozostałych skilli
 > **Ty:** Sprawdź nasz regulamin, baner cookies i politykę przed startem: https://example.com
 >
 > **`legal-docs-audit`** skanuje stronę, porównuje dokumenty ze sobą i z tym, co strona naprawdę robi, i podaje uwagi według wagi, z przepisem i dokładną poprawką.
+
+> **Ty:** Sieć klinik chce płatnego pilotażu. Proszą o umowę do piątku.
+>
+> **`b2b-contracts`** wybiera najmniejszy zestaw (umowa pilotażowa i umowa powierzenia danych), wypełnia go na podstawie Waszego briefu i maili i pyta o cztery decyzje, które mogą zaboleć: odpowiedzialność, dane, cena po pilotażu, prawo właściwe. Dostajesz umowę w Markdownie, na prośbę także PDF lub Word, stronę z tym, do czego się zobowiązujecie i na kiedy, oraz pytania do prawnika.
+
+> **Ty:** Chyba wyciekły dane klientów. Co robić?
+>
+> **`incident-and-breach-response`** odpowiada pierwszymi krokami, zaczyna dziennik i odlicza czas, a dopiero potem pyta. Przygotowuje zgłoszenie do organu i list do osób, których dane wyciekły.
 
 > **Ty:** Zbuduj waitlistę.
 >
@@ -285,7 +297,7 @@ python3 scripts/programmes.py --region eu,pl --stage idea --lang pl    # 114 pro
 | Karta oceny | 19 | deck, dostępność, kod od AI przed premierą, czerwone flagi akceleratora |
 | Checklista | 12 | pierwsze 30 dni spółki, bezpieczeństwo w jedno popołudnie, co musi być na stronie |
 
-Skille mają też 72 własne skrypty w czystym Pythonie, między innymi:
+Skille mają też ponad 70 własnych skryptów w czystym Pythonie, między innymi:
 
 | Skill | Skrypt | Co robi |
 |---|---|---|
@@ -326,22 +338,22 @@ Skille mają też 72 własne skrypty w czystym Pythonie, między innymi:
 | `metrics-and-pmf` | `cohorts.py` | retencja w kohortach z pliku CSV |
 | `skill-authoring` | `vet_skill.py` | raport formatu i ryzyka dla dowolnego skilla przed instalacją |
 
-Skrypty, które łączą się z siecią, mówią o tym wprost i pobierają tylko to, czego wymaga ich zadanie.
+Do tego skrypty do kalendarza grantów, statusu MŚP, terminów YC w Twojej strefie czasowej, kosztu zatrudnienia i bazy wiedzy. Skrypty, które łączą się z siecią, mówią o tym wprost i pobierają tylko to, czego wymaga ich zadanie.
 
 ## Źródła
 
-Skille stoją na **966 odwołaniach do źródeł ze Startup Cookbook** oraz na **2417 kolejnych, otwartych przez autorów skilli podczas pisania** (razem około 2180 różnych stron, z czego około 90 to Y Combinator i Paul Graham). Lista z datą otwarcia jest w `references/sources.md` każdego skilla.
+Skille stoją na **966 odwołaniach do źródeł ze Startup Cookbook** oraz na **około 2500 kolejnych, otwartych przez autorów skilli podczas pisania** (razem około 2200 różnych stron, z czego około 100 to Y Combinator i Paul Graham). Lista z datą otwarcia jest w `references/sources.md` każdego skilla.
 
 - **Prawo i regulatorzy:** EUR-Lex, EROD, Komisja Europejska, ustawy krajowe i organy (UODO, CNIL, ICO, organy niemieckie, holenderskie i estońskie), rejestry spółek i urzędy skarbowe.
 - **Metoda:** biblioteka, Startup School i blog Y Combinator, eseje Paula Grahama, wystąpienia z YC Startup School 2026. Linkujemy i piszemy własne wnioski: regulamin YC zakazuje kopiowania i utworów zależnych, a streszczenie nie zastąpi oryginału.
 - **Programy:** oficjalna strona każdego ze 114 programów. Katalog mówi, jaki to rodzaj pieniędzy, co oddajesz, dla kogo jest program i co sprawdzić na stronie. Nie ma w nim kwot, terminów ani edycji.
 
-Trzy zasady: źródła, którego nikt nie otworzył, nie ma na liście. Liczby, która się zmienia, nie podajemy albo oznaczamy ją jako historyczną, a aktualną agent czyta u źródła. Wystąpienia founderów, którym się udało, traktujemy jako opinię jednej osoby.
+Trzy zasady: źródła, którego nikt nie otworzył, nie ma na liście. Liczby ani daty, która się zmienia, nie podajemy: aktualną agent czyta u źródła. Wystąpienia founderów, którym się udało, traktujemy jako opinię jednej osoby.
 
 ## Ograniczenia, o których trzeba wiedzieć
 
-- **Wynik musi sprawdzić prawnik i księgowość.** To nie jest porada prawna, podatkowa, finansowa ani medyczna, a skilli nie przeglądał prawnik, doradca podatkowy ani psycholog. Powstają szkice i listy punktów dla specjalisty. Każdy skill, który dotyka prawa, podatków lub pieniędzy, mówi o tym na początku, powtarza to w odpowiedzi i zostawia na dokumencie status szkicu, dopóki nie podasz, kto go sprawdził.
-- **Stan wiedzy: 25–27 grudnia 2026.** Prawo się zmienia. Pięć kalkulatorów podatków i opłat urzędowych liczy na stawkach historycznych, żeby pokazać metodę, i mówi o tym w wyniku.
+- **Wynik musi sprawdzić prawnik i księgowość.** To nie jest porada prawna, podatkowa, finansowa ani medyczna, a skilli nie przeglądał prawnik, doradca podatkowy ani psycholog. Powstają szkice i listy punktów dla specjalisty. Każdy skill, który dotyka prawa, podatków lub pieniędzy, mówi o tym na początku, kończy odpowiedzi informacją, z kim potwierdzić wynik i o co zapytać, i zostawia na dokumencie status szkicu, dopóki nie podasz, kto go sprawdził.
+- **Tu jest zasada, a stan na dziś jest u źródła.** Prawo, stawki, opłaty i terminy się zmieniają, dlatego skille podają zasadę z numerem artykułu i odsyłają agenta na oficjalną stronę w dniu, w którym pytasz. Adresy są w pliku `references/official-sources.md` każdego skilla o prawie, podatkach lub pieniądzach: ustawy, rejestry i urzędy Unii oraz sześciu krajów. Kalkulatory podatków i opłat urzędowych nie mają wbudowanych stawek: pytają o aktualną i mówią, gdzie ją przeczytać. Agent bez dostępu do internetu musi powiedzieć, czego nie sprawdził.
 - **Sześć krajów szczegółowo.** Dla pozostałych skille mówią, co sprawdzić i kogo zapytać.
 - **Japonics buduje oprogramowanie dla startupów.** Tam, gdzie skill tego dotyka (wybór wykonawcy MVP), mówi o tym otwarcie i porównuje uczciwie. Nic tutaj nie wymaga zostania klientem.
 
@@ -370,6 +382,25 @@ cp -r startup-skill/skills/privacy-policy .agents/skills/
 Każdy folder skilla jest samodzielny: ma własne materiały, narzędzia i skrypty. Narzędzia wymagają Pythona 3.9 lub nowszego. Bez niego agent przechodzi przez pliki narzędzi ręcznie.
 
 Zanim zainstalujesz czyjekolwiek skille, także te, przeczytaj je. Skill `skill-authoring` ma do tego skrypt i kartę oceny.
+
+## Repozytorium
+
+```text
+skills/<nazwa>/        SKILL.md, references/, tools/, scripts/, assets/, evals/   (71 skilli, 519 plików z materiałami, 384 przypadki testowe)
+tools/                 129 narzędzi cookbooka w JSON (po polsku i po angielsku)
+data/                  katalog programów, oficjalne źródła, poprawki narzędzi, indeks artykułów
+catalog/skills.json    które artykuły cookbooka zasilają który skill
+scripts/               document.py, cookbook_tool.py, programmes.py, build.py, validate.py, package.py
+tests/                 testy dokumentów, wspólnych skryptów i skryptów poszczególnych skilli
+docs/AUTHORING.md      zasady, których trzyma się każdy skill
+docs/DOCUMENTS.md      jak powstają umowy i jak się je eksportuje
+```
+
+```bash
+python3 scripts/build.py      # kopiuje narzędzia, skrypty i listy źródeł do skilli
+python3 scripts/validate.py   # nagłówki, struktura, linki, ewaluacje, szablony umów, zgodność kopii
+python3 -m unittest discover tests
+```
 
 ## Współpraca
 

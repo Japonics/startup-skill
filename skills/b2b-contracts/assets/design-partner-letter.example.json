@@ -52,5 +52,6 @@
   "export_days": 30,
   "liability_cap": "EUR 1,000",
   "governing_law": "Estonian",
-  "courts": "Tallinn"
+  "courts": "Tallinn",
+  "signature": "electronic"
 }

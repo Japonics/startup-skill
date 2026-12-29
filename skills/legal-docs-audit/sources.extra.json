@@ -4,44 +4,44 @@
     "sources": [
       {
         "title": "GDPR Art. 13",
-        "url": "https://gdpr-info.eu/art-13-gdpr/",
+        "url": "https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX:32016R0679#art_13",
         "note": "The completeness checklist for a privacy notice, item by item.",
         "opened": "2026-12-24"
       },
       {
         "title": "GDPR Art. 14",
-        "url": "https://gdpr-info.eu/art-14-gdpr/",
+        "url": "https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX:32016R0679#art_14",
         "note": "Source and categories where data does not come from the person.",
         "opened": "2026-12-24"
       },
       {
         "title": "GDPR Art. 12",
-        "url": "https://gdpr-info.eu/art-12-gdpr/",
+        "url": "https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX:32016R0679#art_12",
         "note": "Plain language as a duty: the basis for readability findings.",
         "opened": "2026-12-24"
       },
       {
         "title": "GDPR Art. 7",
-        "url": "https://gdpr-info.eu/art-7-gdpr/",
+        "url": "https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX:32016R0679#art_7",
         "note": "Proof of consent, withdrawal, no bundling.",
         "opened": "2026-12-24"
       },
       {
         "title": "GDPR Art. 83",
-        "url": "https://gdpr-info.eu/art-83-gdpr/",
+        "url": "https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX:32016R0679#art_83",
         "note": "The fine tier, quoted once and without drama.",
         "opened": "2026-12-24"
       },
       {
-        "title": "Directive 2002/58/EC (ePrivacy), consolidated",
-        "url": "https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02002L0058-20091219",
+        "title": "Directive 2002/58/EC (ePrivacy)",
+        "url": "https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX:32002L0058",
         "note": "Art. 5(3): consent before storing or reading anything on the device, and the strictly-necessary exemption. Art. 13: marketing by email.",
         "opened": "2026-12-24"
       },
       {
         "title": "EDPB: Guidelines 2/2023 on the technical scope of Art. 5(3) ePrivacy Directive",
         "url": "https://www.edpb.europa.eu/our-work-tools/our-documents/guidelines/guidelines-22023-technical-scope-art-53-eprivacy-directive_en",
-        "note": "That a final version 2.0 exists; only the landing page was read, so the skill relies on the directive's wording.",
+        "note": "Landing page of the guidelines; the skill relies on the directive's wording.",
         "opened": "2026-12-24"
       },
       {
@@ -65,7 +65,7 @@
       {
         "title": "Commission Implementing Decision (EU) 2021/914",
         "url": "https://eur-lex.europa.eu/eli/dec_impl/2021/914/oj",
-        "note": "Current standard contractual clauses and the end date of the old ones.",
+        "note": "The standard contractual clauses and the end of the older sets.",
         "opened": "2026-12-24"
       },
       {
@@ -86,8 +86,8 @@
     "topic": "Terms and consumer law",
     "sources": [
       {
-        "title": "Directive 2011/83/EU on consumer rights, consolidated 27 September 2026",
-        "url": "https://eur-lex.europa.eu/eli/dir/2011/83/2026-09-27",
+        "title": "Directive 2011/83/EU on consumer rights",
+        "url": "https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX:32011L0083",
         "note": "Pre-contract information, order button, withdrawal, Art. 11a.",
         "opened": "2026-12-24"
       },
@@ -98,8 +98,8 @@
         "opened": "2026-12-24"
       },
       {
-        "title": "Directive 93/13/EEC, consolidated",
-        "url": "https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:01993L0013-20220528",
+        "title": "Directive 93/13/EEC",
+        "url": "https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX:31993L0013",
         "note": "The list of unfair terms used as red flags, and that unfair terms do not bind.",
         "opened": "2026-12-24"
       },
@@ -112,7 +112,7 @@
       {
         "title": "Regulation (EU) 2024/3228",
         "url": "https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:32024R3228",
-        "note": "The ODR platform closed on 20 July 2025: the commonest outdated marker.",
+        "note": "Repeals the regulation behind the EU online dispute platform.",
         "opened": "2026-12-24"
       },
       {
@@ -153,13 +153,13 @@
       {
         "title": "Poland: Kodeks spółek handlowych",
         "url": "https://api.sejm.gov.pl/eli/acts/DU/2024/18/text.pdf",
-        "note": "Company details on a website.",
-        "opened": "2026-12-24"
+        "note": "Art. 206, 300⁶¹ and 374: company data on a website; Art. 595: penalty.",
+        "opened": "2026-12-28"
       },
       {
         "title": "Poland: ustawa o prawach konsumenta",
         "url": "https://api.sejm.gov.pl/eli/acts/DU/2026/1244/text.pdf",
-        "note": "Complaint deadline; no withdrawal function on the check date.",
+        "note": "Complaint deadline.",
         "opened": "2026-12-24"
       },
       {
@@ -175,9 +175,9 @@
         "opened": "2026-12-24"
       },
       {
-        "title": "Germany: TDDDG (formerly TTDSG)",
+        "title": "Germany: TDDDG",
         "url": "https://www.gesetze-im-internet.de/ttdsg/",
-        "note": "Current title of the act, for the outdated-marker list.",
+        "note": "Cookies and device storage (§ 25). The address keeps the act's former short name.",
         "opened": "2026-12-24"
       },
       {
@@ -242,7 +242,7 @@
       },
       {
         "title": "Netherlands: Burgerlijk Wetboek Boek 6",
-        "url": "https://repository.officiele-overheidspublicaties.nl/bwb/BWBR0005289/2026-12-09_0",
+        "url": "https://repository.officiele-overheidspublicaties.nl/bwb/BWBR0005289/manifest.xml",
         "note": "Unfair terms lists and the withdrawal function.",
         "opened": "2026-12-24"
       },
@@ -279,20 +279,50 @@
       {
         "title": "UK: SI 2026/1275",
         "url": "https://www.legislation.gov.uk/uksi/2026/1275",
-        "note": "Subscription rules from 1 January 2027.",
+        "note": "Reminders, cooling-off and refunds for subscription contracts; regulation 1 gives the start.",
         "opened": "2026-12-24"
       },
       {
-        "title": "UK: Companies (Trading Disclosures) Regulations 2015",
-        "url": "https://www.legislation.gov.uk/uksi/2015/17",
-        "note": "Company details on a website.",
-        "opened": "2026-12-24"
+        "title": "Company, Limited Liability Partnership and Business (Names and Trading Disclosures) Regulations 2015, SI 2015/17",
+        "url": "https://www.legislation.gov.uk/uksi/2015/17/part/6",
+        "note": "Regs 24 and 25: company details on a website and in letters.",
+        "opened": "2026-12-28"
       },
       {
-        "title": "GOV.UK: Data (Use and Access) Act 2025, plans for commencement",
+        "title": "GOV.UK: Data (Use and Access) Act, commencement",
         "url": "https://www.gov.uk/guidance/data-use-and-access-act-2025-plans-for-commencement",
-        "note": "The regulator's new name and the complaints duty.",
+        "note": "Which parts have started; the regulator's name and the complaints duty.",
         "opened": "2026-12-24"
+      },
+      {
+        "title": "Germany: OLG Köln, 6 U 62/24",
+        "url": "https://nrwe.justiz.nrw.de/olgs/koeln/j2025/6_U_62_24_Urteil_20250110.html",
+        "note": "Cancellation page without a login.",
+        "opened": "2026-12-28"
+      },
+      {
+        "title": "Netherlands: Burgerlijk Wetboek Boek 3",
+        "url": "https://repository.officiele-overheidspublicaties.nl/bwb/BWBR0005291/manifest.xml",
+        "note": "Art. 3:15d: details of an online service.",
+        "opened": "2026-12-28"
+      },
+      {
+        "title": "Netherlands: Handelsregisterwet 2007",
+        "url": "https://repository.officiele-overheidspublicaties.nl/bwb/BWBR0021777/manifest.xml",
+        "note": "Art. 27: KVK number.",
+        "opened": "2026-12-28"
+      },
+      {
+        "title": "Estonia: Information Society Services Act",
+        "url": "https://www.riigiteataja.ee/public-api/api/v1/en/akt/515012019001/blob-html",
+        "note": "§ 4: provider's data.",
+        "opened": "2026-12-28"
+      },
+      {
+        "title": "UK: Digital Markets, Competition and Consumers Act 2024, Part 4 Chapter 4",
+        "url": "https://www.legislation.gov.uk/ukpga/2024/13/part/4/chapter/4",
+        "note": "s. 308: dispute resolution information.",
+        "opened": "2026-12-28"
       }
     ]
   },
@@ -346,20 +376,14 @@
     "topic": "Online withdrawal function: Poland",
     "sources": [
       {
-        "title": "RCL: draft act changing the Consumer Rights Act (UC169)",
-        "url": "https://legislacja.rcl.gov.pl/projekt/12414453",
-        "note": "Stages reached: agreement, consultation, opinions. Not in the Sejm on 25 December 2026.",
-        "opened": "2026-12-25"
-      },
-      {
-        "title": "Government work list: UC169",
-        "url": "https://www.gov.pl/web/premier/projekt-ustawy-o-zmianie-ustawy-o-prawach-konsumenta-oraz-ustawy-o-konsumenckiej-pozyczce-lombardowej",
-        "note": "Applicant, scope (all distance contracts), planned adoption in the first quarter of 2027.",
-        "opened": "2026-12-25"
+        "title": "RCL: government bills on the Consumer Rights Act",
+        "url": "https://legislacja.rcl.gov.pl/",
+        "note": "Where to look for a bill on the withdrawal function. A bill is not law.",
+        "opened": "2026-12-28"
       },
       {
         "title": "Court of Justice, C-91/92, Faccini Dori",
-        "url": "https://publications.europa.eu/resource/celex/61992CJ0091",
+        "url": "https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX:61992CJ0091",
         "note": "Paras 20 to 30: effect of a directive that was not carried out between private parties.",
         "opened": "2026-12-25"
       }

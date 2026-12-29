@@ -221,7 +221,8 @@ def settle(doc, reviews, today):
     if not mine:
         doc["state"] = "marked reviewed, no record" if doc["marked"] else "draft"
         return
-    last = max(mine, key=lambda r: str(r.get("reviewed_on", "")))
+    # two reviews on one day: the one written down later counts
+    last = max(enumerate(mine), key=lambda pair: (str(pair[1].get("reviewed_on", "")), pair[0]))[1]
     doc["review"] = {k: last.get(k) for k in ("reviewer", "role", "reviewed_on", "outcome", "next_review", "remaining_risks")}
     now = {f["file"]: f for f in doc["files"]}
     for old in last["files"]:
@@ -234,7 +235,7 @@ def settle(doc, reviews, today):
         elif new["sha256"] != old.get("sha256") and new["content_sha256"] != old.get("content_sha256"):
             doc["changed_files"].append(name)
     known = {str(f.get("file")) for f in last["files"]}
-    doc["changed_files"] += [f"{n} (added)" for n in now if n not in known and Path(n).suffix.lower() in (".md", ".json")]
+    doc["changed_files"] += [f"{n} (added)" for n in now if n not in known and Path(n).suffix.lower() in SOURCES]
     if doc["changed_files"]:
         doc["state"] = "changed after review"
     elif last.get("outcome") in ("changes-needed", "rejected"):

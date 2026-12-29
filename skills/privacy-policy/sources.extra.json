@@ -4,85 +4,85 @@
     "sources": [
       {
         "title": "GDPR Art. 13: information where data is collected from the person",
-        "url": "https://gdpr-info.eu/art-13-gdpr/",
+        "url": "https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX:32016R0679#art_13",
         "note": "The item-by-item checklist, numbered by paragraph and letter.",
         "opened": "2026-12-24"
       },
       {
         "title": "GDPR Art. 14: information where data is not obtained from the person",
-        "url": "https://gdpr-info.eu/art-14-gdpr/",
+        "url": "https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX:32016R0679#art_14",
         "note": "Source of data, categories, the one-month timing rule and the exceptions.",
         "opened": "2026-12-24"
       },
       {
         "title": "GDPR Art. 12: transparent information and deadlines",
-        "url": "https://gdpr-info.eu/art-12-gdpr/",
+        "url": "https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX:32016R0679#art_12",
         "note": "Plain language as a legal duty; one month to answer requests.",
         "opened": "2026-12-24"
       },
       {
         "title": "GDPR Art. 6: lawfulness of processing",
-        "url": "https://gdpr-info.eu/art-6-gdpr/",
+        "url": "https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX:32016R0679#art_6",
         "note": "The six bases and the compatibility test of Art. 6(4).",
         "opened": "2026-12-24"
       },
       {
         "title": "GDPR Art. 7: conditions for consent",
-        "url": "https://gdpr-info.eu/art-7-gdpr/",
+        "url": "https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX:32016R0679#art_7",
         "note": "Proof of consent, separation from other matters, withdrawal as easy as giving.",
         "opened": "2026-12-24"
       },
       {
         "title": "GDPR Art. 8: child's consent",
-        "url": "https://gdpr-info.eu/art-8-gdpr/",
+        "url": "https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX:32016R0679#art_8",
         "note": "Age 16 with a floor of 13 for national law.",
         "opened": "2026-12-24"
       },
       {
         "title": "GDPR Art. 9: special categories",
-        "url": "https://gdpr-info.eu/art-9-gdpr/",
+        "url": "https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX:32016R0679#art_9",
         "note": "The categories and the exceptions that trigger the stop check.",
         "opened": "2026-12-24"
       },
       {
         "title": "GDPR Art. 21: right to object",
-        "url": "https://gdpr-info.eu/art-21-gdpr/",
+        "url": "https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX:32016R0679#art_21",
         "note": "Objection must be presented clearly and separately; direct marketing.",
         "opened": "2026-12-24"
       },
       {
         "title": "GDPR Art. 22: automated individual decision-making",
-        "url": "https://gdpr-info.eu/art-22-gdpr/",
+        "url": "https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX:32016R0679#art_22",
         "note": "What counts as an automated decision and what the policy must say.",
         "opened": "2026-12-24"
       },
       {
         "title": "GDPR Art. 27: representatives",
-        "url": "https://gdpr-info.eu/art-27-gdpr/",
+        "url": "https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX:32016R0679#art_27",
         "note": "When a company outside the EU needs a representative.",
         "opened": "2026-12-24"
       },
       {
         "title": "GDPR Art. 30: records of processing",
-        "url": "https://gdpr-info.eu/art-30-gdpr/",
-        "note": "Why the under-250 exemption rarely helps a startup.",
+        "url": "https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX:32016R0679#art_30",
+        "note": "Why the headcount exemption rarely helps a startup.",
         "opened": "2026-12-24"
       },
       {
         "title": "GDPR Art. 37: designation of the DPO",
-        "url": "https://gdpr-info.eu/art-37-gdpr/",
+        "url": "https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX:32016R0679#art_37",
         "note": "The three cases where a DPO is mandatory.",
         "opened": "2026-12-24"
       },
       {
         "title": "GDPR Arts 44 to 49: transfers",
-        "url": "https://gdpr-info.eu/art-46-gdpr/",
+        "url": "https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX:32016R0679#art_46",
         "note": "Adequacy, safeguards and derogations as three routes.",
         "opened": "2026-12-24"
       },
       {
         "title": "GDPR Art. 83: fines",
-        "url": "https://gdpr-info.eu/art-83-gdpr/",
+        "url": "https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX:32016R0679#art_83",
         "note": "The fine tier for breaches of Arts 12 to 22, used to explain severity honestly.",
         "opened": "2026-12-24"
       }
@@ -104,9 +104,9 @@
         "opened": "2026-12-24"
       },
       {
-        "title": "EDPB: Guidelines 1/2024 on Art. 6(1)(f), version 2.0 of 10 November 2026",
+        "title": "EDPB: Guidelines 1/2024 on Art. 6(1)(f), version 2.0",
         "url": "https://www.edpb.europa.eu/documents/guidelines/guidelines-12024-on-processing-of-personal-data-based-on-article-61f-gdpr_en",
-        "note": "The three-step test, its final status, what to say about legitimate interest in a notice.",
+        "note": "The three-step test, what to say about legitimate interest in a notice.",
         "opened": "2026-12-24"
       },
       {
@@ -126,6 +126,12 @@
         "url": "https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX:62021CJ0154",
         "note": "A person asking for access is entitled to the identity of actual recipients: a reason to name vendors.",
         "opened": "2026-12-24"
+      },
+      {
+        "title": "CJEU C-654/23, Inteligo Media",
+        "url": "https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX:62023CJ0654",
+        "note": "Where ePrivacy Art. 13(2) is met, the bases of GDPR Art. 6(1) do not apply on top.",
+        "opened": "2026-12-28"
       }
     ]
   },
@@ -135,13 +141,13 @@
       {
         "title": "European Commission: Adequacy decisions",
         "url": "https://commission.europa.eu/law/law-topic/data-protection/international-dimension-data-protection/adequacy-decisions_en",
-        "note": "The current list, the scope of the EU-US Data Privacy Framework, the UK renewal of 19 December 2025.",
+        "note": "The list of adequate countries and the scope of the EU-US Data Privacy Framework.",
         "opened": "2026-12-24"
       },
       {
         "title": "Official Journal C/2025/6610: appeal in case C-703/25 P (Latombe v Commission)",
         "url": "https://eur-lex.europa.eu/eli/C/2025/6610/oj/eng",
-        "note": "That the challenge to the DPF decision is under appeal, which is why DPF and SCCs are named together.",
+        "note": "The case to follow on the DPF decision, and why DPF and SCCs are named together.",
         "opened": "2026-12-24"
       },
       {
@@ -164,41 +170,41 @@
       {
         "title": "UODO: contact page",
         "url": "https://uodo.gov.pl/pl/p/kontakt",
-        "note": "The authority's current address at ul. Moniuszki 1A, which many Polish policies still get wrong.",
+        "note": "The authority's address, which many Polish policies get wrong.",
         "opened": "2026-12-24"
       },
       {
-        "title": "Poland: Prawo komunikacji elektronicznej, Dz.U. 2024 poz. 1221",
+        "title": "Poland: Prawo komunikacji elektronicznej",
         "url": "https://api.sejm.gov.pl/eli/acts/DU/2024/1221/text.html",
         "note": "Art. 398: prior consent for commercial messages, with no exception for existing customers or companies.",
         "opened": "2026-12-24"
       },
       {
-        "title": "Poland: Kodeks cywilny, consolidated text Dz.U. 2026 poz. 795",
+        "title": "Poland: Kodeks cywilny, consolidated text",
         "url": "https://api.sejm.gov.pl/eli/acts/DU/2026/795/text.pdf",
         "note": "Art. 118: limitation periods of 6 and 3 years and the end-of-year rule.",
         "opened": "2026-12-24"
       },
       {
-        "title": "Poland: Ordynacja podatkowa, Dz.U. 2026 poz. 622",
+        "title": "Poland: Ordynacja podatkowa",
         "url": "https://api.sejm.gov.pl/eli/acts/DU/2026/622/text.pdf",
         "note": "Arts 70 and 86: how long tax records are kept.",
         "opened": "2026-12-24"
       },
       {
-        "title": "Poland: ustawa o podatku od towarów i usług, Dz.U. 2026 poz. 1263",
+        "title": "Poland: ustawa o podatku od towarów i usług",
         "url": "https://api.sejm.gov.pl/eli/acts/DU/2026/1263/text.pdf",
         "note": "Arts 112 and 112a: keeping invoices until the tax liability is time-barred.",
         "opened": "2026-12-24"
       },
       {
-        "title": "Poland: ustawa o rachunkowości, Dz.U. 2026 poz. 522",
+        "title": "Poland: ustawa o rachunkowości",
         "url": "https://api.sejm.gov.pl/eli/acts/DU/2026/522/text.pdf",
         "note": "Art. 74: five years for accounting books and how the period is counted.",
         "opened": "2026-12-24"
       },
       {
-        "title": "Poland: ustawa o języku polskim, Dz.U. 2024 poz. 1556",
+        "title": "Poland: ustawa o języku polskim",
         "url": "https://api.sejm.gov.pl/eli/acts/DU/2024/1556/text.html",
         "note": "Arts 7 to 8: Polish in dealings with consumers.",
         "opened": "2026-12-24"
@@ -276,10 +282,10 @@
         "opened": "2026-12-24"
       },
       {
-        "title": "Netherlands: Staatsblad 2026, 154",
-        "url": "https://zoek.officielebekendmakingen.nl/stb-2026-154.html",
-        "note": "The rewrite of UAVG art. 5 on children's consent.",
-        "opened": "2026-12-24"
+        "title": "Netherlands: Uitvoeringswet AVG, Art. 5",
+        "url": "https://wetten.overheid.nl/jci1.3:c:BWBR0040940&artikel=5",
+        "note": "Children's consent, withdrawal and rights from 12. The text was read in the government's open data copy of the act.",
+        "opened": "2026-12-28"
       },
       {
         "title": "Belastingdienst: administratie bewaren",
@@ -318,16 +324,16 @@
         "opened": "2026-12-24"
       },
       {
-        "title": "GOV.UK: Data (Use and Access) Act 2025, plans for commencement",
-        "url": "https://www.gov.uk/guidance/data-use-and-access-act-2025-plans-for-commencement",
-        "note": "The move to the Information Commission on 30 September 2026 and commencement dates.",
-        "opened": "2026-12-24"
+        "title": "UK: Data Protection Act 2018, s.164A",
+        "url": "https://www.legislation.gov.uk/ukpga/2018/12/section/164A",
+        "note": "The controller's duty to handle complaints, with the 30-day acknowledgement.",
+        "opened": "2026-12-28"
       },
       {
-        "title": "UK: Data (Use and Access) Act 2025, s.103",
-        "url": "https://www.legislation.gov.uk/ukpga/2025/18/section/103",
-        "note": "The controller's duty to handle complaints, with the 30-day acknowledgement.",
-        "opened": "2026-12-24"
+        "title": "UK GDPR Art. 6",
+        "url": "https://www.legislation.gov.uk/eur/2016/679/article/6",
+        "note": "The extra UK basis, recognised legitimate interests, in Art. 6(1)(ea).",
+        "opened": "2026-12-28"
       },
       {
         "title": "UK: PECR 2003, regulation 22",
@@ -338,7 +344,7 @@
       {
         "title": "UK GDPR Art. 27",
         "url": "https://www.legislation.gov.uk/eur/2016/679/article/27",
-        "note": "That the UK representative duty still stands.",
+        "note": "The UK representative duty.",
         "opened": "2026-12-24"
       },
       {
@@ -358,6 +364,24 @@
         "url": "https://www.gov.uk/running-a-limited-company/company-and-accounting-records",
         "note": "Six years for company records.",
         "opened": "2026-12-24"
+      },
+      {
+        "title": "Netherlands: Telecommunicatiewet, Art. 11.7",
+        "url": "https://wetten.overheid.nl/jci1.3:c:BWBR0009950&artikel=11.7",
+        "note": "Consent for marketing messages, companies included. The text was read in the government's open data copy of the act.",
+        "opened": "2026-12-28"
+      },
+      {
+        "title": "UK: PECR 2003, regulation 31",
+        "url": "https://www.legislation.gov.uk/uksi/2003/2426/regulation/31",
+        "note": "Enforcement through the Data Protection Act 2018, by the Information Commission.",
+        "opened": "2026-12-28"
+      },
+      {
+        "title": "UK GDPR Art. 22A",
+        "url": "https://www.legislation.gov.uk/eur/2016/679/article/22A",
+        "note": "The UK's own rules on automated decisions.",
+        "opened": "2026-12-28"
       }
     ]
   },
@@ -367,7 +391,7 @@
       {
         "title": "Y Combinator: Startup legal mechanics (Carolynn Levy, Jon Levy, Jason Kwon)",
         "url": "https://www.ycombinator.com/library/7R-startup-legal-mechanics",
-        "note": "One view from 2018: generators for basics, a lawyer where the product is sensitive, and that generators probably fall short for the GDPR. The skill turns that into inventory first, then a short lawyer review.",
+        "note": "One view: generators for basics, a lawyer where the product is sensitive, and that generators probably fall short for the GDPR. The skill turns that into inventory first, then a short lawyer review.",
         "opened": "2026-12-24"
       },
       {

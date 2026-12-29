@@ -1,6 +1,6 @@
 # Founder Skills: build a startup in Europe, from idea to first customers
 
-**71 agent skills, 129 working tools, 120 contract and document templates (55 of them Polish) and a neutral catalogue of 114 funding programmes**, built on the [Japonics Startup Cookbook](https://japonics.io/startups/cookbook). They take a founder from "is this idea any good" through co-founders, the company, a privacy policy and terms that hold up, a landing page with a lawful waitlist, the MVP, payments, the first contracts and the first ten customers, to grants, accelerators and a round.
+**71 agent skills, 129 working tools, 124 contract and document templates (59 of them Polish) and a neutral catalogue of 114 funding programmes**, built on the [Japonics Startup Cookbook](https://japonics.io/startups/cookbook). They take a founder from "is this idea any good" through co-founders, the company, a privacy policy and terms drafted from what your product does, for your lawyer to confirm, a landing page with a lawful waitlist, the MVP, payments, the first contracts and the first ten customers, to grants, accelerators and a round.
 
 Written for Europe first. Euro, EU law, six countries in detail (Poland, Germany, France, the Netherlands, Estonia, the United Kingdom) and a path for every other one. Y Combinator's method is used throughout and translated: what changes when your first market has one language and your waitlist needs consent.
 
@@ -13,13 +13,16 @@ claude plugin install founder@japonics-startup-skills
 
 Then say what you need, or start with: *"I have an idea. Where do I start?"*
 
+> [!IMPORTANT]
+> **These skills give you a base, not finished legal documents.** They do not replace a lawyer, a tax adviser or an accountant, and nothing they produce is legal or tax advice. Contracts, policies, terms, filings and calculations are working drafts: a specialist in your country has to confirm them before you publish, sign, file or pay. No lawyer has reviewed the templates. What you gain is a well prepared visit: the facts gathered, a draft to correct and a list of questions. The agent says this at the end of every reply that has a legal, tax or accounting side.
+
 ## Why this exists
 
 Most startup advice an AI assistant gives is American, undated and agreeable. A founder in Kraków, Lyon or Tallinn gets Delaware, a SAFE and cold-email tactics that are unlawful at home, with figures that were right two years ago, and hears that the idea sounds promising.
 
 These skills do four things differently.
 
-- **They end with something finished.** A decision with its reasons, a policy drafted from what your product really does, a page that runs, a cap table, an application. Not a list of things you could do.
+- **They end with something on the table.** A decision with its reasons, a policy draft based on what your product really does, a page that runs, a cap table, an application. Not a list of things you could do.
 - **They say the uncomfortable thing.** Every skill separates what is known, assumed and unknown, sets thresholds before a test and tells you to stop, wait or see a lawyer when that is the answer.
 - **They know where you are.** Legal form, VAT, consumer law, cold outreach rules, employee options and grants are explained per country, with the article of the law and the official page.
 - **They show their sources.** Every skill lists the pages it stands on: the law itself, regulators, EU portals, official documentation, and Y Combinator's library and Paul Graham's essays for method. Amounts, rates and deadlines that change are left out on purpose: the agent reads them on the official page the day you ask.
@@ -178,7 +181,7 @@ The full examples are for invented companies. They are drafts to learn from, not
 
 ## The documents a startup needs
 
-Eighteen documents founders are asked for, each adapted to Europe and each a draft for your lawyer. `company-documents` tells you which of them you need today. Most teams need five or six, not eighteen.
+The documents founders are asked for most, each adapted to Europe and each a draft for your lawyer. `company-documents` knows these and the rest of the templates below, and tells you which you need today. Most teams need five or six.
 
 | Document | Skill | What you get |
 |---|---|---|
@@ -229,9 +232,10 @@ python3 scripts/document.py render  assets/pilot-agreement.html startup/contract
 | Offer letter, employment contract, amendment, HR handbook, staff privacy notice | [`employment-documents`](skills/employment-documents/) | yes |
 | Compliance file, annual resolution, owner record, signing authority, conflict declaration, integrity policy, whistleblowing, sanctions check | [`corporate-compliance`](skills/corporate-compliance/) | yes |
 | Permission to use a testimonial | [`honest-marketing`](skills/honest-marketing/) | yes |
-| Trial with a co-founder, separation heads, partner agreement | [`cofounder-search`](skills/cofounder-search/), [`cofounder-conflict`](skills/cofounder-conflict/), [`partnerships-and-expansion`](skills/partnerships-and-expansion/) | |
-| AI agent annex, switching annex, review brief | [`ai-agent-liability`](skills/ai-agent-liability/), [`data-act-and-switching`](skills/data-act-and-switching/), [`specialist-review`](skills/specialist-review/) | |
-| Breach notification, letter to people affected, notice to a customer, incident plan | [`incident-and-breach-response`](skills/incident-and-breach-response/) | the first two |
+| Separation heads | [`cofounder-conflict`](skills/cofounder-conflict/) | yes |
+| Trial with a co-founder, partner agreement, changes to the customer's contract | [`cofounder-search`](skills/cofounder-search/), [`partnerships-and-expansion`](skills/partnerships-and-expansion/), [`contract-review`](skills/contract-review/) | |
+| AI agent annex, switching annex, declaration of conformity, security overview, review brief | [`ai-agent-liability`](skills/ai-agent-liability/), [`data-act-and-switching`](skills/data-act-and-switching/), [`cyber-resilience-act`](skills/cyber-resilience-act/), [`security-questionnaire`](skills/security-questionnaire/), [`specialist-review`](skills/specialist-review/) | |
+| First-hour card, incident plan, breach notification, letter to people affected, notice to a customer | [`incident-and-breach-response`](skills/incident-and-breach-response/) | yes |
 
 The same command turns any Markdown document of the other skills into a PDF. How to write a template: [docs/DOCUMENTS.md](docs/DOCUMENTS.md).
 
@@ -251,7 +255,7 @@ The same command turns any Markdown document of the other skills into a PDF. How
 
 > **You:** A clinic chain wants a paid pilot. They ask for a contract by Friday.
 >
-> **`b2b-contracts`** picks the smallest set (pilot agreement and data processing agreement), fills it from your brief and emails, and asks for the four decisions that can hurt: liability, data, price after the pilot, law. You get PDF and Word, a page with what you commit to and by when, and the questions for your lawyer.
+> **`b2b-contracts`** picks the smallest set (pilot agreement and data processing agreement), fills it from your brief and emails, and asks for the four decisions that can hurt: liability, data, price after the pilot, law. You get the contract in Markdown, a PDF or Word file if you ask, a page with what you commit to and by when, and the questions for your lawyer.
 
 > **You:** I think customer data leaked. What do I do?
 >
@@ -292,7 +296,7 @@ python3 scripts/programmes.py --region eu,pl --stage idea           # 114 progra
 | Scorecard | 19 | pitch deck, accessibility, AI-written code before launch, accelerator red flags |
 | Checklist | 12 | first 30 days of a company, security in an afternoon, what a startup site needs |
 
-On top of that, the skills bring 72 scripts of their own, all standard-library Python:
+On top of that, the skills bring more than 70 scripts of their own, all standard-library Python:
 
 | Skill | Script | What it does |
 |---|---|---|
@@ -337,18 +341,18 @@ and others for grants calendars, SME status, YC deadlines in your time zone, hir
 
 ## Sources
 
-The skills stand on **966 source references from the Startup Cookbook** and on **2,417 more that the skills' authors opened while writing** (about 2,180 distinct pages together, some 90 of them from Y Combinator and Paul Graham). Every skill lists its own in `references/sources.md`, with the date each was opened.
+The skills stand on **966 source references from the Startup Cookbook** and on **about 2,500 more that the skills' authors opened while writing** (about 2,200 distinct pages together, some 100 of them from Y Combinator and Paul Graham). Every skill lists its own in `references/sources.md`, with the date each was opened.
 
 - **Law and regulators:** EUR-Lex, the EDPB, the European Commission, national acts and regulators (UODO, CNIL, ICO, the German, Dutch and Estonian authorities), company registers and tax offices.
 - **Method:** Y Combinator's library, Startup School and blog, Paul Graham's essays, YC Startup School 2026 talks. We link and write our own conclusions: YC's terms forbid copying and derivative works, and a summary is not a substitute for the original.
 - **Programmes:** the official page of each of the 114 programmes. The catalogue describes what kind of money it is, what it takes and for whom, and says what to read on the page. It holds no amounts, deadlines or editions.
 
-Three rules keep it honest. A source nobody opened is not listed. A figure that changes is left out or marked as historical, and the agent reads the current one at the source. Talks by successful founders are treated as one person's view.
+Three rules keep it honest. A source nobody opened is not listed. A figure or a date that changes is left out, and the agent reads the current one at the source. Talks by successful founders are treated as one person's view.
 
 ## Limits you should know
 
-- **A lawyer and an accountant have to check the result.** This is not legal, tax, financial or medical advice, and no lawyer, tax adviser or psychologist has reviewed these skills. They produce drafts and lists of points for a specialist. Every skill that touches law, tax or money says so at the top, repeats it in its reply and keeps a draft status line on the document until you name who reviewed it.
-- **Knowledge date: 25 to 27 December 2026.** Law changes. The five tax and public-fee calculators use historical rates to show the method and say so in their output.
+- **A lawyer and an accountant have to check the result.** This is not legal, tax, financial or medical advice, and no lawyer, tax adviser or psychologist has reviewed these skills. They produce drafts and lists of points for a specialist. Every skill that touches law, tax or money says so at the top, ends its replies with a note on whom to confirm the result with and what to ask, and keeps a draft status line on the document until you name who reviewed it.
+- **The rule is here, today's state is at the source.** Law, rates, fees and deadlines change, so the skills give the rule and its article and send the agent to the official page on the day you ask. The addresses are in `references/official-sources.md` of each legal, tax or money skill: the acts, registers and authorities of the EU and six countries. Calculators of taxes and public fees have no built-in rates: they ask for the current one and say where to read it. An agent without internet access has to tell you what it could not check.
 - **Six countries in detail.** For any other country the skills say what to look up and whom to ask.
 - **Japonics builds software for startups.** Where a skill touches that (choosing who builds your MVP), it says so and compares fairly. Nothing here requires becoming a client.
 
@@ -381,12 +385,12 @@ Before you install anyone's skills, including these, read them. The `skill-autho
 ## Repository
 
 ```text
-skills/<name>/         SKILL.md, references/, tools/, scripts/, assets/, evals/   (71 skills, 457 reference files, 383 test cases)
+skills/<name>/         SKILL.md, references/, tools/, scripts/, assets/, evals/   (71 skills, 519 reference files, 384 test cases)
 tools/                 the 129 cookbook tools as JSON (bilingual: en, pl)
-data/                  programme catalogue, tool overrides, index of articles and sources
+data/                  programme catalogue, official sources, tool overrides, index of articles
 catalog/skills.json    which cookbook articles feed which skill
 scripts/               document.py, cookbook_tool.py, programmes.py, build.py, validate.py, package.py
-tests/                 tests of the document generator
+tests/                 tests of the documents, the shared scripts and the skills' own scripts
 docs/AUTHORING.md      the contract every skill keeps
 docs/DOCUMENTS.md      how contracts are written and exported
 ```

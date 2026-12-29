@@ -62,6 +62,7 @@
   "stop_days": 7,
   "cure_days": 7,
   "courts": "Warszawa",
+  "signature": "electronic",
   "criteria": [
     {
       "measure": "Czas układania grafiku na tydzień",

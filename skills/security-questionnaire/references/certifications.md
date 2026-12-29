@@ -1,6 +1,6 @@
 # Certificates and reports: what they are, and whether to buy one
 
-Read on 25 December 2026. Prices and durations change and are left out: ask at least two bodies for an offer.
+Prices, durations, versions and lists of accepted standards change and are left out. Ask at least two bodies for an offer, and open the page of the scheme before you recommend it.
 
 ## Contents
 
@@ -44,7 +44,7 @@ Write the decision down: who asks, which scheme, which scope, cost, date, who de
 
 If your customers are European, SOC 2 is rarely the first step. Many controls overlap, so the second one costs less than the first.
 
-The AICPA published drafts of new criteria for SOC 2 in November 2026. Ask the auditor which version applies.
+Criteria and standards are revised. Ask the auditor or certification body which version applies to your period, and look at the [AICPA page on SOC](https://www.aicpa-cima.com/resources/landing/system-and-organization-controls-soc-suite-of-services) or the [ISO page of 27001](https://www.iso.org/standard/27001).
 
 **Scope is everything.** A certificate for "administration of the office in X" says nothing about the product. The scope must name the product, the place and the team the customer cares about.
 
@@ -53,19 +53,19 @@ The AICPA published drafts of new criteria for SOC 2 in November 2026. Ask the a
 | Scheme | Country and buyers | What it is | For a team of 1 to 10 |
 |---|---|---|---|
 | **Cyber Essentials** and **Plus** | UK. Central government and NHS buyers must require it, or equal controls, for certain contracts (PPN 014) | Five technical controls. Basic: a self-assessment that an assessor marks. Plus: tested by an independent party | The most realistic certificate for a small company. Useful for UK public and large customers |
-| **BSI C5** | Germany. Public sector, and **by law** health and social data in cloud services: care providers, health insurers and their processors may use a cloud service only with a current C5 report of the body that processes the data, or an accepted equal (Social Code V, § 393(3), (4)). Type 2 is the rule; type 1 is enough in the first 18 months of a new system | Criteria for cloud services, examined by auditors. The result is a report, for a date (type 1) or a period (type 2) | Heavy. For a health product this decides whether you can sell in Germany at all: ask a lawyer whether the host's report is enough or your application needs its own. For others: ask if the host's report covers it |
+| **BSI C5** | Germany. Public sector, and **by law** health and social data in cloud services: care providers, health insurers and their processors may use a cloud service only with a current C5 report of the body that processes the data, or an accepted equal ([Social Code V, § 393](https://www.gesetze-im-internet.de/sgb_5/__393.html)(3), (4)). Type 2 is the rule; paragraph 4 says for how long type 1 is enough for a new system | Criteria for cloud services, examined by auditors. The result is a report, for a date (type 1) or a period (type 2) | Heavy. For a health product this decides whether you can sell in Germany at all: ask a lawyer whether the host's report is enough or your application needs its own. For others: ask if the host's report covers it |
 | **ISO 27001 on the basis of IT-Grundschutz** | Germany, public bodies | The BSI's own method | Only on demand |
 | **CyberRisikoCheck** (DIN SPEC 27076) | Germany | A structured interview with a report and a score. Not a certificate | A good first look from outside |
 | **TISAX** | Car industry, led by Germany | Assessment on the VDA ISA catalogue by approved providers, results shared on the ENX platform | Only if a car maker or its supplier asks. It names the level |
-| **SecNumCloud** | France, sensitive public data | Qualification of cloud services by the national agency | Not realistic for a small team. Host with a qualified provider if needed. Read the agency's page: it did not open for this file |
+| **SecNumCloud** | France, sensitive public data | Qualification of cloud services by the national agency | Not realistic for a small team. Host with a qualified provider if needed. The [agency's page](https://cyber.gouv.fr/offre-de-service/solutions-certifiees-et-qualifiees/) lists what is qualified |
 | **HDS** | France. Whoever hosts health data from prevention, diagnosis, care or social follow-up for care providers or patients needs a certificate (Public Health Code, art. L.1111-8, explained by the national digital health agency) | Certification of the host | Usual way: a certified host. Ask a lawyer whether your own service counts as hosting |
 | **NEN 7510** | Netherlands, health care | Information security in care | Asked by hospitals and their software suppliers |
 | **E-ITS** | Estonia, public bodies and essential services | National standard, compatible with ISO/IEC 27001 according to the state authority | Asked down the chain |
 | **CyberFundamentals** | Belgium | Levels Small, Basic, Important, Essential | A free, readable step ladder, also outside Belgium |
-| **Poland** | Entities under the national cybersecurity act | No small national certificate was found for this file. Buyers ask for ISO/IEC 27001 | Check the current list of accepted standards at the Ministry of Digital Affairs |
+| **Poland** | Entities under the national cybersecurity act | Buyers usually ask for ISO/IEC 27001 | Look at the [ministry's page on the duties](https://www.gov.pl/web/cyfryzacja/nowelizacja-ustawy-o-krajowym-systemie-cyberbezpieczenstwa-ksc---obowiazki-podmiotow-kluczowych-i-waznych) for the standards it accepts, and whether a national certificate exists |
 | **CSA STAR level 1** | International, cloud | Published self-assessment with CAIQ | Costs time, not a certificate, honest if the answers are |
 
-An EU-wide certificate for cloud services has been in preparation for years. On the knowledge date it was not available, according to the Commission's questions and answers on the 2026 cybersecurity package. Do not wait for it.
+An EU-wide certificate for cloud services has been in preparation for years. The Commission's [questions and answers on the cybersecurity package](https://digital-strategy.ec.europa.eu/en/faqs/cybersecurity-package-questions-answers) and ENISA's pages say whether a scheme can be used. If none can, do not wait for it.
 
 ## 4. Steps between nothing and a certificate
 
@@ -88,8 +88,8 @@ Each step can be shown to customers. Stop where the questions stop.
 ## 6. Warning signs when buying
 
 - "Certified in two weeks", "guaranteed pass", or the adviser and the auditor are the same people.
-- A certificate without an accreditation mark, or from a body you cannot find in the register of a national accreditation body. Large buyers reject it. Check before you sign.
-- A tool that writes evidence of things that never took place. On the knowledge date the AICPA's own page carried a notice that it is looking into anonymous allegations about the practices of a vendor in this market.
+- A certificate without an accreditation mark, or from a body you cannot find in the register of a national accreditation body ([members of European co-operation for Accreditation](https://european-accreditation.org/about-ea/ea-members/), outside Europe [IAF](https://www.iaf.nu/)). Large buyers reject it. Check before you sign.
+- A tool that writes evidence of things that never took place. The AICPA's own page on SOC carries warnings about tool vendors: read it before you buy.
 - A multi-year contract before the first audit.
 - Policies delivered ready to sign, which nobody in the company has read.
 

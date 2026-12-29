@@ -12,7 +12,14 @@ metadata:
 # Fundraising strategy
 
 <!-- review:start -->
-> **Review required.** The result is a working draft, not legal, tax or accounting advice. Before the founder publishes, signs, files or pays anything based on it, a lawyer and an accountant or tax adviser qualified in the right country must check it. Say this in your reply every time, and keep the draft status line at the top of each document until the founder names who reviewed it and when.
+> **Review required.** This skill makes a base to work from, not a document ready to use, and it does not replace a lawyer and an accountant or tax adviser. Never call a result final, safe, compliant or ready to sign. Keep the draft status line at the top of each document until the founder names who reviewed it and when.
+>
+> **End every reply that has a legal, tax or accounting side with this note**, in the founder's language, also when you only answer a question and write no file. Fill in the brackets:
+>
+> - English: "This is a starting point, not legal or tax advice and not a document ready to use. Confirm it with a lawyer and an accountant or tax adviser in [country] before you publish, sign, file or pay. Ask first about: [the points that matter most here]."
+> - Polish: "To baza do dalszej pracy, a nie porada prawna ani podatkowa i nie dokument gotowy do użycia. Potwierdź to z prawnikiem oraz księgowością lub doradcą podatkowym ([kraj]), zanim coś opublikujesz, podpiszesz, złożysz lub zapłacisz. Zapytaj najpierw o: [najważniejsze punkty]."
+>
+> **Check the law on the day.** This skill gives rules, article numbers and places, not the state of the law today. Before you rely on a rule, open its text through `references/official-sources.md`, see whether it applies and since when, and write the page and the day into the result.
 <!-- review:end -->
 
 The founder leaves with a written decision on whether to raise and from which source, and, if a round makes sense, a plan they can start on Monday: three plans for different amounts, a researched investor list in waves, the first messages, a data room checklist and an update habit. This skill does not promise that a round will close, does not invent investors or market figures, and does not replace the lawyer who must read whatever gets signed.
@@ -24,8 +31,8 @@ The founder leaves with a written decision on whether to raise and from which so
 3. **Known, assumed, unknown.** Mark every important statement as one of the three. An assumption is never written as a fact.
 4. **Say the uncomfortable thing.** If the evidence says stop, wait or start over, say so first and plainly, then show the evidence.
 5. **Nothing invented.** No made-up numbers, quotes, customers, statistics, legal provisions or links. If you cannot support it, say what to check and where.
-6. **No stale figures.** Programme amounts, deadlines, prices, tax rates and fees change, so this skill leaves them out or marks them as historical. Before you state a current figure, open the official page and say where and when you read it. If you cannot open it, give the link and no number.
-7. **A specialist must check it.** This is general information, not legal, tax, financial or medical advice. When the result has legal, tax or accounting effect, tell the founder plainly that a lawyer, tax adviser or accountant in the right country must review it before they publish, sign, file or pay, and say what to bring.
+6. **Nothing stale.** Laws, rates, fees, deadlines, prices, programme terms and platform rules change, so this skill gives the rule and the place to read it, not today's state. Before you say that a rule applies now, or name a current figure, open the official page and say where and when you read it. If you cannot open it, give the link and say the point is unchecked.
+7. **A base, not a finished document.** Everything here is general information and working material, not legal, tax, financial or medical advice, and never ready to use as it is. Whenever an answer has a legal, tax or accounting side, a short answer in chat included, end it with a note in the founder's language: this is a starting point, a lawyer, tax adviser or accountant in the right country must confirm it before they publish, sign, file or pay, and these are the points to ask about.
 8. **Protect people's data.** Do not put customers' or employees' personal data, secrets or credentials into prompts, searches or files you publish.
 9. **Do the work.** Ask at most five questions, then produce the result. Prefer a finished draft with marked gaps over a list of things the founder could do.
 
@@ -74,7 +81,7 @@ python3 scripts/cookbook_tool.py run money-map amount=100000 cover=70 advance=0 
 
 The values are an example. Take the support rate, the advance and the interest rate from the official page or a bank's offer.
 
-Apply the fund test (three questions in `raise-or-not.md`). Done when each plausible source has a line: amount, what is given in return, when the cash arrives, why it fits or not. Read every rate, limit and amount on the official page that day, or leave the number out and give the link.
+Apply the fund test (three questions in `raise-or-not.md`). Done when each plausible source has a line: amount, what is given in return, when the cash arrives, why it fits or not. Open the act or page behind each source you name (linked in the reference, more in `references/official-sources.md`), note page and day, and read every rate, limit, end date and amount there. If a page does not open, leave the number out, give the link and mark the line unchecked.
 
 ### 4. Write the decision
 
@@ -159,7 +166,7 @@ All under `startup/funding/`:
 - Does every investor row have a link you or the founder opened, and no row a name you could not source?
 - Does each message contain only claims the founder can document, and no invented interest from others?
 - Are US figures (round sizes, monthly cost per engineer, dilution ranges) presented as reference points and not as European norms?
-- Does every rate, limit and amount carry the official link and the day you read it, with none taken from memory?
+- Did you open the pages the plan depends on, and does every rule, rate, limit and amount carry the official link and the day you read it, with none taken from memory?
 - Did you name the notary, register or relief steps for the company's country?
 - Is there a plan A the founder could live with?
 - Did you send the founder to a lawyer before anything is signed?
@@ -167,11 +174,10 @@ All under `startup/funding/`:
 ## When to bring in a specialist
 
 - **Lawyer, before signing anything** (letter of intent, term sheet, convertible instrument, adviser contract with shares): bring the articles, the cap table, the round plan and the proposed terms. Ask about the form (notary, register), who must consent, and what an investor from another country changes.
-- **Lawyer, before any public call for investors** (a post, a campaign, a platform): rules on public offers of shares differ by country. In Poland, shares of a sp. z o.o. may not be offered or promoted to an unspecified audience at all, and doing so is a crime (KSH Art. 182[1], 257[1], 595[1], 595[2]). A post such as "we are raising, message me" can fall under it: write to named people instead. Details by country are in `pitch-deck`.
+- **Lawyer, before any public call for investors** (a post, a campaign, a platform): rules on public offers of shares differ by country. In Poland, shares of a sp. z o.o. may not be offered or promoted to an unspecified audience at all, and doing so is a crime (KSH Art. 182¹, 257¹, 595¹, 595²). A post such as "we are raising, message me" can fall under it: write to named people instead. Details by country are in `pitch-deck`.
 - **Tax adviser:** investor reliefs (SEIS, EIS, INVEST and national schemes), tax on money received under a convertible instrument, grants combined with equity. Bring the instrument and the planned dates.
 - **Accountant:** if the default-alive inputs are guesses. Bring bank statements for six months.
 - **Insolvency lawyer, this week:** if the company cannot pay debts that are due. See `exit-or-shutdown`.
-- The cookbook article behind the money map has not yet been reviewed by a lawyer. Say so when the founder relies on a country detail.
 
 ## Related skills
 

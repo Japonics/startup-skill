@@ -1,3 +1,5 @@
+Status: draft. For investors and advisers only. Figures not audited. The founder checks every number against the books before sending. Delete this line then.
+
 Subject: (Company) update, (Month YYYY): (the month in six words)
 
 (One sentence: the month, good or bad.)

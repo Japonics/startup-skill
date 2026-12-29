@@ -1,6 +1,6 @@
 # Special cases
 
-Load this in workflow step 2 when a form or feature touches children, sensitive data, AI, recordings, pictures or a mobile app. Sources opened on 25 December 2026. Most of these end with a lawyer: say so early.
+Load this in workflow step 2 when a form or feature touches children, sensitive data, AI, recordings, pictures or a mobile app. Most of these end with a lawyer: say so early.
 
 ## Contents
 
@@ -63,7 +63,7 @@ First separate three things, because founders and terms mix them:
 
 ## 4. AI: recording and transcribing meetings
 
-Two laws at once: GDPR, and criminal or civil law on the confidentiality of speech. In Germany recording the non-public spoken word without permission is a crime (StGB § 201(1)), up to three years in prison or a fine. Other countries draw the line elsewhere, some allow a participant to record. The safe rule for a startup that talks across borders: **everyone says yes before the recording starts.**
+Two laws at once: GDPR, and criminal or civil law on the confidentiality of speech. In Germany recording the non-public spoken word without permission is a crime ([StGB § 201](https://www.gesetze-im-internet.de/stgb/__201.html)(1)). In France it is a crime to record words spoken in private or in confidence without the speaker's consent (Code pénal Art. 226-1). Other countries draw the line elsewhere, some let a participant record: table in `customer-interviews`. The safe rule for a startup that talks across borders: **everyone says yes before the recording starts.**
 
 1. Say it in the invitation: who records, with which tool, why, how long it is kept.
 2. At the start, before pressing record: "I would like to record and transcribe this call so I can write notes. [Tool] processes it, I delete it after [period]. Is that all right for everyone?" Wait for each answer.
@@ -95,12 +95,12 @@ The system prompt controls access to a sensor. It does not tell the person who t
 
 ## 7. Tracking on iOS
 
-Apple's rule (App Tracking Transparency, read 25 December 2026) covers linking data from your app with data from other companies' apps, sites or offline sources for advertising or its measurement, and sharing with data brokers. It needs the system prompt with a purpose text.
+Apple's rule ([App Tracking Transparency](https://developer.apple.com/app-store/user-privacy-and-data-use/)) covers linking data from your app with data from other companies' apps, sites or offline sources for advertising or its measurement, and sharing with data brokers. It needs the system prompt with a purpose text.
 
 - **Two layers.** Apple's prompt satisfies Apple. The ePrivacy rule and the GDPR ask for more information and for a choice per purpose. A "yes" at Apple is not enough for a German or Polish authority, and a "no" at Apple ends tracking even if your own banner got a yes. Track only when **both** are yes.
 - **Order:** your own explanation, then the system prompt. The explanation must not push. Apple forbids making features depend on the answer or rewarding it.
 - **A "no" is final** for other methods too: hashed email addresses, phone numbers and device fingerprints may not replace the identifier.
-- **EU version.** Apple has introduced an alternative form of the prompt for the EU, with changed wording and an optional "Additional Information" button, and it is the only one available in some countries, Germany, France and Poland among them. The details depend on the system version: read Apple's page for the current state.
+- **EU version.** Apple offers an alternative form of the prompt in the EU, and in some countries it is the only one. Read on Apple's page which form applies to each country and system version you ship to, and check your explanation screen against it.
 - **Best answer for most startups:** no cross-company tracking, no advertising SDK, no prompt. Say that first.
 - Analytics inside your own app are not "tracking" in Apple's sense, but reading identifiers from the device is still covered by the ePrivacy rule: `cookie-consent`, `web-analytics`.
 

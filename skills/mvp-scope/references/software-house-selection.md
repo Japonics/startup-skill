@@ -2,7 +2,7 @@
 
 How to brief suppliers, compare offers, spot trouble and start small. Load this in step 7 when the work goes outside the company.
 
-Written in December 2026. The cookbook article this is built on has not been reviewed by a lawyer yet.
+The cookbook article this is built on has not been reviewed by a lawyer yet.
 
 **Disclosure.** Japonics, the publisher of this skill, is a software house. Use everything here on us exactly as on anyone else. If a founder asks whether to hire Japonics, answer with the same scorecard and the same "when not to order" rules, and say that the author of the skill has an interest.
 

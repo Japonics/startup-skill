@@ -87,7 +87,7 @@ Text in round brackets is a prompt: replace it. Every number has a status (known
 | Sales on which we charge VAT | % |  |  |  |  |  | Without reverse charge, exports and exempt sales |
 | VAT rate on purchases, average | % |  |  |  |  |  | Read it at the authority or ask the accountant. Write the page and the day. |
 | Purchases with VAT that we can deduct | % |  |  |  |  |  | Not salaries, not reverse charge. Exempt company: 0, and enter costs with VAT |
-| VAT period, months | 1, 3 or 12 |  |  |  |  |  | Read it at the authority or ask the accountant. Write the page and the day. |
+| VAT period, months | 1, 2, 3, 6 or 12 |  |  |  |  |  | Read it at the authority or ask the accountant. Write the page and the day. |
 | VAT is paid after the period ends by | months |  |  |  |  |  | Read it at the authority or ask the accountant. Write the page and the day. |
 | A refund arrives after the period ends by | months |  |  |  |  |  | Read it at the authority or ask the accountant. Write the page and the day. |
 
@@ -159,10 +159,10 @@ Choices: Agreement signed: yes, no.
 
 ### Rounds, loans and convertibles
 
-| Name | Kind | Amount | Month it arrives | Legal and other costs of the deal | Interest a year | Loan: months before repayment | Loan: repaid over | Convertible: turns into shares in month | Signed | Status | Source |
-|---|---|---|---|---|---|---|---|---|---|---|---|
-|  |  |  |  |  |  |  |  |  |  |  |  |
-|  |  |  |  |  |  |  |  |  |  |  |  |
+| Name | Kind | Amount | Month it arrives | Legal and other costs of the deal | Interest a year | Loan: months before repayment | Loan: repaid over | Convertible: turns into shares in month | Convertible: falls due in month | Signed | Status | Source |
+|---|---|---|---|---|---|---|---|---|---|---|---|---|
+|  |  |  |  |  |  |  |  |  |  |  |  |  |
+|  |  |  |  |  |  |  |  |  |  |  |  |  |
 
 Choices: Kind: equity, loan, convertible. Signed: yes, no.
 
@@ -260,7 +260,7 @@ Choices: Kind: equity, loan, convertible. Signed: yes, no.
 | Gross margin |  |  |  |
 | People |  |  |  |
 | Net burn (cash used without new funding) |  |  |  |
-| Runway at that burn, months (0: not burning) |  |  |  |
+| Runway at that burn, without money owed to the state, months (0: not burning) |  |  |  |
 
 ### Cash at the end of each month
 

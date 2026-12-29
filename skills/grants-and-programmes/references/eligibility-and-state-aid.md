@@ -2,7 +2,7 @@
 
 Load this at step 1 of the workflow and whenever a programme's rules use a word from the glossary. This is general information: a signed declaration in a grant application has legal consequences, so an accountant or lawyer checks it before signature, and in doubt the founder asks the funder in writing and keeps the answer.
 
-Numbers in this file come from legal acts and carry the article. Laws are amended: confirm each one on EUR-Lex (https://eur-lex.europa.eu/) before the founder signs anything that rests on it.
+This file names the measure and the article and leaves out ceilings, rates and amounts, because they are amended. Open the article on EUR-Lex at the link given, take the version that applies today, and write the page and the day beside the figure before the founder signs anything that rests on it.
 
 ## Contents
 
@@ -40,24 +40,19 @@ Record each answer as known, assumed or unknown in `assets/eligibility-screen.md
 
 Source: Annex to Commission Recommendation 2003/361/EC, https://eur-lex.europa.eu/eli/reco/2003/361/oj/eng . The General Block Exemption Regulation repeats the definition in its Annex I, and for block-exempted aid that annex is the binding text.
 
-| Class (Art. 2) | Staff, annual work units | Turnover, million euro | or balance sheet total, million euro |
-|---|---|---|---|
-| Micro | under 10 | up to 2 | up to 2 |
-| Small | under 50 | up to 10 | up to 10 |
-| Medium | under 250 | up to 50 | up to 43 |
-
-The staff test must be met, plus one of the two money tests. Confirm the thresholds on the EUR-Lex page above before a declaration is signed.
+Art. 2 sorts companies into micro, small and medium by three measures: staff in annual work units, yearly turnover, balance sheet total. The staff ceiling must be met, plus one of the two money ceilings. Above the medium class a company is large. Read the nine figures in Art. 2 and give them to the script below.
 
 How to count (Art. 3 to 6):
 
 - **Autonomous**: nobody holds 25% or more of capital or votes, and the company holds no such stake elsewhere. Use the company's own figures.
-- **Partner**: a holding of 25% to 50%. Add the partner's staff, turnover and balance sheet in proportion to the stake, using the higher of the capital and voting percentage (Art. 6).
-- **Linked**: majority of votes, the right to appoint or remove most of the board, dominant influence by contract, or sole control of a majority through a shareholders' agreement. Add 100% (Art. 3(3), Art. 6).
-- **Investors that do not count as partners** even at 25% to 50%, as long as they are not linked: public investment corporations and venture capital companies, business angels below a total investment set in the article, universities and non-profit research centres, institutional investors including regional development funds, and small local authorities (Art. 3(2)).
+- **Partner**: a holding of 25% to 50%. Add the partner's staff, turnover and balance sheet in proportion to the stake, using the higher of the capital and voting percentage (Art. 6(2)).
+- **The partner's own group comes along**: first add 100% of every company linked to the partner, then apply the percentage (Art. 6(3)). A 30% holder with ten people of its own but a parent with a thousand brings in about three hundred. Skip a company only if the partner's consolidated accounts already contain it.
+- **Linked**: majority of votes, the right to appoint or remove most of the board, dominant influence by contract, or sole control of a majority through a shareholders' agreement. Add 100% (Art. 3(3), Art. 6(2)), and the linked company's own partners in proportion (Art. 6(3)).
+- **Investors that do not count as partners** even at 25% to 50%, as long as they are not linked: public investment corporations and venture capital companies, business angels up to a total investment set in the article, universities and non-profit research centres, institutional investors including regional development funds, and small local authorities (Art. 3(2)).
 - **Through a person**: companies linked through one person or a group of persons acting jointly are linked when they operate in the same or adjacent markets (Art. 3(3)). A founder's other company in the same field is the usual case.
-- **Public ownership**: 25% or more controlled by public bodies means the company is not an SME, apart from the investors listed above (Art. 3(4)).
+- **Public ownership**: 25% or more controlled by public bodies means the company is not an SME, whatever its size, apart from the investors listed above (Art. 3(4)). Run the script with `--public-25`.
 - **Staff** are annual work units: full-time equivalents, including owner-managers and partners who work in the business. Apprentices and people on parental leave are left out (Art. 5).
-- **Two-year rule**: crossing a threshold changes the class only if it happens in two consecutive accounting periods (Art. 4(2)). It protects against growth, not against a takeover: ownership is assessed as it stands when the aid is granted, so a purchase by a large group counts at once.
+- **Two-year rule**: crossing a threshold changes the class only if it happens in two consecutive accounting periods (Art. 4(2)). It protects against growth. Do not rely on it after a takeover by a large group: ask the funder in writing how it treats the change.
 - **New company with no closed accounts**: a good-faith estimate made in the course of the financial year (Art. 4(3)).
 
 Use `python3 scripts/sme_status.py` for the arithmetic, and the Commission's own self-assessment tool, linked at https://single-market-economy.ec.europa.eu/smes/sme-fundamentals/sme-definition_en , as a second check. Neither can judge who is "acting jointly".
@@ -70,13 +65,13 @@ Small amounts of aid that the EU does not treat as state aid, as long as the tot
 
 Source: Regulation (EU) 2023/2831, https://eur-lex.europa.eu/eli/reg/2023/2831/oj/eng
 
-- **Ceiling**: EUR 300,000 per single undertaking and member state in Art. 3(2) as published; confirm the current figure at https://eur-lex.europa.eu/eli/reg/2023/2831/oj/eng before using it.
+- **Ceiling**: one amount per single undertaking and member state, in Art. 3(2). Read it at the link above and pass it to the calculator.
 - **Window**: any period of three years. It rolls: on the day new aid is granted, look back three years.
 - **Single undertaking**: all enterprises tied by a majority of voting rights, the right to appoint most of the board, dominant influence, or a voting agreement, including indirect ties (Art. 2(2)). A company the first one controls adds to the total. Two companies owned by the same private person are not automatically one undertaking under this article, but national practice differs: ask the funder.
 - **What counts**: any form of aid, valued as gross grant equivalent: grants, subsidised advice, training, accelerator service packages, cheaper loans and guarantees (Art. 3 and 4). The day that counts is the day the legal right to the aid is conferred, not the payment day.
 - **Excluded**: primary farming, fishery and aquaculture, aid tied to exports or to using domestic goods (Art. 1).
 - **Stacking**: de minimis aid cannot be added to other state aid for the same eligible costs if the total passes the highest intensity allowed for those costs (Art. 5).
-- **Register**: each grant is recorded in a central register, national or the EU's eAidRegister (Art. 6). The obligation is recent, so older aid may be missing: the founder adds certificates by hand for the full three years.
+- **Register**: each grant is recorded in a central register, national or the EU's eAidRegister (Art. 6). Aid granted before the register began may be missing: the founder adds certificates by hand for the full three years.
 
 | Country | Where to look up aid received | Note |
 |---|---|---|
@@ -92,7 +87,7 @@ Run the `grant-glossary` tool with the founder's figures and the ceiling just co
 
 ## 4. Undertaking in difficulty
 
-Source: the General Block Exemption Regulation (GBER). The Commission adopted a new one, Regulation (EU) 2026/2814, to replace Regulation (EU) No 651/2014 from 1 January 2027: text, correlation table and transition note at https://competition-policy.ec.europa.eu/state-aid/gber-review_en . Schemes set up under the old regulation run on for a transition period, longer for some EU-funded programmes. So ask the funder which regulation the scheme rests on.
+Source: the General Block Exemption Regulation (GBER). There are two texts a scheme can rest on: Regulation (EU) No 651/2014 ("old") and its successor, Regulation (EU) 2026/2814 ("new"). The start of the new one, the correlation table and the note on transition are at https://competition-policy.ec.europa.eu/state-aid/gber-review_en . Schemes set up under the old text can run on for a transition period, so the date of the call does not settle the question. Look in the call text for the regulation number; if it is not there, ask the funder. Then use only that column below.
 
 **The test** (new GBER Art. 2, point 16; old Art. 2(18)). A limited company is in difficulty when more than half of its subscribed share capital, share premium included, has disappeared through accumulated losses. Other triggers: collective insolvency proceedings or meeting the criteria for them, and rescue or restructuring aid still running. The new text lets quasi-equity that can absorb losses be added to equity.
 
@@ -118,16 +113,16 @@ In practice: no signed supplier contract, no order, no deposit and no hiring for
 
 ## 6. Aid intensity, own share and what the money may pay for
 
-Aid intensity is the share of eligible costs public money may cover. The GBER sets maximums; a programme may go lower.
+Aid intensity is the share of eligible costs public money may cover. The GBER sets maximums; a programme may go lower. Read the rate in the article, for the type of work and the size class, and the programme's own rate in the call.
 
-| Type of work | Base | Medium enterprise | Small enterprise | New GBER | Old GBER |
-|---|---|---|---|---|---|
-| Industrial research | 50% | 60% | 70% | Art. 31(6), (7) | Art. 25(5), (6) |
-| Experimental development | 25% | 35% | 45% | Art. 31(6), (7) | Art. 25(5), (6) |
-| Mixed "applied research" | 35% | 45% | 55% | Art. 31(6), (7) | none |
-| Feasibility study | 50% | 60% | 70% | Art. 31(6), (8) | Art. 25(5), (7) |
+| Type of work | Where the maximum stands: new GBER | Old GBER |
+|---|---|---|
+| Industrial research | Art. 31(6), (7) | Art. 25(5), (6) |
+| Experimental development, the lowest base rate | Art. 31(6), (7) | Art. 25(5), (6) |
+| Mixed "applied research" | Art. 31(6), (7) | no such category |
+| Feasibility study | Art. 31(6), (8) | Art. 25(5), (7) |
 
-Bonuses (collaboration, wide publication of results, assisted regions) can lift R&D aid to at most 80%. Most software work is experimental development, the lowest line. There are separate articles for young enterprises and innovative start-ups (new Art. 28, old Art. 22), for projects with a Seal of Excellence (new Art. 32, old Art. 25a) and for innovation services to SMEs (new Art. 41, old Art. 28); their amounts are in the text.
+In every line medium enterprises get a supplement and small ones a larger one. Bonuses (collaboration, wide publication of results, assisted regions) add to it, up to an overall cap in the same article. Most software work is experimental development. There are separate articles for young enterprises and innovative start-ups (new Art. 28, old Art. 22), for projects with a Seal of Excellence (new Art. 32, old Art. 25a) and for innovation services to SMEs (new Art. 41, old Art. 28); their amounts are in the text.
 
 Eligible R&D costs (new Art. 31(4), old Art. 25(3)): staff working on the project, instruments and equipment for the time used, contract research and licences bought at arm's length, project consultancy, and overheads, for which a flat rate is possible. Refundable VAT is not eligible (Art. 7). Costs need clear, specific and contemporary documents.
 

@@ -1,7 +1,8 @@
 #!/usr/bin/env python3
 """Which documents this company needs, which it has, and what is wrong with the set.
 
-    python3 scripts/documents.py questions                         the facts it needs
+    python3 scripts/documents.py questions [--lang pl]             the facts it needs
+    python3 scripts/documents.py map                               every document, its skill and templates
     python3 scripts/documents.py start startup/documents/register.json --country ee
     python3 scripts/documents.py report startup/documents/register.json [--root startup] [--lang pl] [--out startup/documents/register.md]
 
@@ -30,8 +31,9 @@ TEXT = {
            "planned": "planned", "unknown": "unknown", "none": "None found by the script. That is not a review."},
     "pl": {"title": "Dokumenty spółki", "status": "Lista robocza. Informacja ogólna, nie porada prawna. Każdy dokument przed podpisaniem, złożeniem lub publikacją sprawdza prawnik albo księgowy w kraju spółki.",
            "now": "Potrzebne teraz", "before": "Potrzebne przed planowanym krokiem", "ask first": "Nie wiadomo, brakuje odpowiedzi", "not needed": "Dziś niepotrzebne",
-           "problems": "Problemy w zestawie", "head": "| Dokument | Stan | Skill | Kto sprawdza | Forma (en) | Dlaczego (en) |", "cut": "bo odpowiedź brzmi: nie",
-           "planned": "planowane", "unknown": "brak odpowiedzi", "none": "Skrypt nic nie znalazł. To nie zastępuje sprawdzenia przez prawnika."},
+           "problems": "Problemy w zestawie", "head": "| Dokument | Stan | Skill | Kto sprawdza | Forma | Dlaczego |", "cut": "bo odpowiedź brzmi: nie",
+           "planned": "planowane", "unknown": "brak odpowiedzi", "states": {"missing": "brak", "draft": "projekt", "reviewed": "sprawdzony", "signed": "podpisany", "filed": "złożony", "published": "opublikowany", "in use": "w użyciu"},
+           "who": {"lawyer": "prawnik", "accountant": "księgowość", "lawyer, accountant": "prawnik i księgowość"}, "none": "Skrypt nic nie znalazł. To nie zastępuje sprawdzenia przez prawnika."},
 }
 
 
@@ -43,7 +45,8 @@ def level(document, facts):
     """Strongest state that all its facts allow, and the facts that hold it back."""
     values = [(RANK[facts[name]], name) for name in document["all"]]
     if document.get("any"):
-        values.append(max((RANK[facts[name]], name) for name in document["any"]))
+        best = max(RANK[facts[name]] for name in document["any"])
+        values += [(best, name) for name in document["any"] if RANK[facts[name]] == best]  # a tie names every reason
     lowest = min(rank for rank, _ in values)
     return LEVEL[lowest], [name for rank, name in values if rank == lowest and rank < 3]
 
@@ -84,36 +87,62 @@ def load(path):
     return data, facts, entries
 
 
-def problems(entries, facts, levels, root, today):
+MESSAGES = {
+    "en": {"no_reviewer": "{title}: {state}, but nobody is named as the reviewer. Who must check it: {who}.",
+           "no_name": "{title}: marked reviewed without a name.",
+           "late": "{title}: reviewed on {checked}, after it was {state} on {signed}. Ask whether an amendment is needed.",
+           "due": "{title}: the check planned for {due} is due.",
+           "no_file": "{title}: no file named. A document nobody can find does not help in due diligence.",
+           "lost": "{title}: file {file} not found under {root}.",
+           "order": "{title} is {state}, but {earlier} should come first and is {earlier_state}.",
+           "holders": "Somebody besides the founders holds shares, but there is no company. Clear up what was promised and paid.",
+           "employer": "There are employees but no company: a founder is the employer personally, with their own property at risk.",
+           "terms": "An investor discusses terms, but fundraising says no. Correct one of the two answers."},
+    "pl": {"no_reviewer": "{title}: stan „{state}”, ale nie wpisano, kto to sprawdził. Kto musi sprawdzić: {who}.",
+           "no_name": "{title}: oznaczony jako sprawdzony, ale bez nazwiska.",
+           "late": "{title}: sprawdzony {checked}, a stan „{state}” ma od {signed}. Zapytaj, czy potrzebny jest aneks.",
+           "due": "{title}: minął termin sprawdzenia zaplanowanego na {due}.",
+           "no_file": "{title}: brak nazwy pliku. Dokument, którego nikt nie znajdzie, nie pomoże w due diligence.",
+           "lost": "{title}: nie ma pliku {file} w {root}.",
+           "order": "{title} ma stan „{state}”, ale wcześniejszy powinien być dokument: {earlier} (stan „{earlier_state}”).",
+           "holders": "Ktoś poza założycielami ma udziały, ale nie ma spółki. Wyjaśnijcie, co obiecano i zapłacono.",
+           "employer": "Są pracownicy, ale nie ma spółki: pracodawcą jest osobiście założyciel i odpowiada własnym majątkiem.",
+           "terms": "Inwestor rozmawia o warunkach, a przy zbieraniu pieniędzy jest „no”. Popraw jedną z odpowiedzi."},
+}
+
+
+def problems(entries, facts, levels, root, today, lang="en"):
     serious, notes = [], []
     state = lambda name: entries.get(name, {}).get("state", "missing")
+    shown = lambda key, word: TEXT[lang].get(key, {}).get(word, word)
+    say = lambda key, **values: MESSAGES[lang][key].format(**values)
     for name, entry in entries.items():
-        title = DOCUMENTS[name]["en"]
+        title, now = DOCUMENTS[name][lang], shown("states", state(name))
         if state(name) in DONE and not (entry.get("reviewed_by") and entry.get("reviewed_on")):
-            serious.append(f"{title}: {state(name)}, but nobody is named as the reviewer. Who must check it: {DOCUMENTS[name]['check']}.")
+            serious.append(say("no_reviewer", title=title, state=now, who=shown("who", DOCUMENTS[name]["check"])))
         if state(name) == "reviewed" and not entry.get("reviewed_by"):
-            serious.append(f"{title}: marked reviewed without a name.")
+            serious.append(say("no_name", title=title))
         signed, checked = day(entry.get("date"), title), day(entry.get("reviewed_on"), title)
         if state(name) in DONE and signed and checked and checked > signed:
-            notes.append(f"{title}: reviewed on {checked}, after it was {state(name)} on {signed}. Ask whether an amendment is needed.")
+            notes.append(say("late", title=title, checked=checked, state=now, signed=signed))
         due = day(entry.get("next_check"), title)
         if due and due <= today:
-            notes.append(f"{title}: the check planned for {due} is due.")
+            notes.append(say("due", title=title, due=due))
         if state(name) != "missing":
             if not entry.get("file"):
-                notes.append(f"{title}: no file named. A document nobody can find does not help in due diligence.")
+                notes.append(say("no_file", title=title))
             elif root and not (root / entry["file"]).exists():
-                serious.append(f"{title}: file {entry['file']} not found under {root}.")
+                serious.append(say("lost", title=title, file=entry["file"], root=root))
         if state(name) in DONE:
             for earlier in DOCUMENTS[name]["after"]:
                 if levels[earlier][0] == "now" and state(earlier) not in DONE:
-                    serious.append(f"{title} is {state(name)}, but {DOCUMENTS[earlier]['en']} should come first and is {state(earlier)}.")
+                    serious.append(say("order", title=title, state=now, earlier=DOCUMENTS[earlier][lang], earlier_state=shown("states", state(earlier))))
     if facts["investors"] == "yes" and facts["company"] == "no":
-        serious.append("Somebody besides the founders holds shares, but there is no company. Clear up what was promised and paid.")
+        serious.append(say("holders"))
     if facts["employees"] == "yes" and facts["company"] == "no":
-        notes.append("There are employees but no company: a founder is the employer personally, with their own property at risk.")
+        notes.append(say("employer"))
     if facts["terms_discussed"] in ("yes", "planned") and facts["fundraising"] == "no":
-        notes.append("An investor discusses terms, but fundraising says no. Correct one of the two answers.")
+        notes.append(say("terms"))
     return serious, notes
 
 
@@ -124,9 +153,12 @@ def cell(text):
 def report(path, root, lang, today):
     data, facts, entries = load(path)
     levels = {name: level(d, facts) for name, d in DOCUMENTS.items()}
-    serious, notes = problems(entries, facts, levels, root, today)
+    serious, notes = problems(entries, facts, levels, root, today, lang)
     t, company = TEXT[lang], data.get("company", {})
     lines = [f"# {t['title']}: {company.get('name') or '?'}", "", t["status"], "", f"{today} · {company.get('country') or '?'} · {company.get('form') or '?'}", ""]
+    questions = DATA["facts_pl"] if lang == "pl" else DATA["facts"]
+    own = lambda d, key: d.get(f"{key}_{lang}", d[key])
+    shown = lambda key, word: t.get(key, {}).get(word, word)
     lines += [f"## {t['problems']}", ""]
     lines += [f"{i}. **{line}**" for i, line in enumerate(serious, 1)] + [f"{i}. {line}" for i, line in enumerate(notes, len(serious) + 1)]
     lines += [] if serious or notes else [t["none"]]
@@ -143,18 +175,37 @@ def report(path, root, lang, today):
             if want in ("now", "before"):
                 missing += want == "now" and state == "missing"
                 held = f" ({t['planned']}: {', '.join(levels[name][1])})" if levels[name][1] else ""
-                lines.append(f"| {cell(d[lang])}{held} | {state} | `{d['skill']}` | {d['check']} | {cell(d['form'])} | {cell(d['why'])} |")
+                lines.append(f"| {cell(d[lang])}{held} | {shown('states', state)} | `{d['skill']}` | {shown('who', d['check'])} | {cell(own(d, 'form'))} | {cell(own(d, 'why'))} |")
             else:
                 reason = f"{t['unknown']}: " if want == "ask first" else f"{t['cut']}: "
-                asked = " ".join(DATA["facts"][fact] for fact in levels[name][1])
+                asked = " ".join(questions[fact] for fact in levels[name][1])
                 lines.append(f"- {d[lang]}, {reason}{asked}")
     return "\n".join(lines) + "\n", bool(serious or missing)
+
+
+GROUPS = {"founders": "Founders", "company": "Company", "ip": "Rights and secrets", "people": "People", "product": "Product and customers", "money": "Shares and money"}
+
+
+def document_map():
+    """The tables of references/document-map.md, so that the page and this data never differ."""
+    lines = []
+    for group, title in GROUPS.items():
+        lines += [f"## {title}", "", "| Document | Skill | Start from | Polish version | First done |", "|---|---|---|---|---|"]
+        for d in DATA["documents"]:
+            if d["group"] == group:
+                polish = "yes" if d.get("files_pl") and len(d["files_pl"]) >= sum(f.endswith(".html") and ".pl." not in f for f in d["files"]) else "in part" if d.get("files_pl") else "no"
+                lines.append(f"| {d['en']} | `{d['skill']}` | {', '.join(d['files']) or 'the lists of the skill'} | {polish} | "
+                             f"{', '.join(DOCUMENTS[a]['en'] for a in d['after']) or 'nothing'} |")
+        lines.append("")
+    return "\n".join(lines)
 
 
 def main():
     parser = argparse.ArgumentParser(description=__doc__, formatter_class=argparse.RawDescriptionHelpFormatter)
     sub = parser.add_subparsers(dest="command", required=True)
-    sub.add_parser("questions", help="print the facts and the questions")
+    ask = sub.add_parser("questions", help="print the facts and the questions")
+    ask.add_argument("--lang", choices=sorted(TEXT), default="en")
+    sub.add_parser("map", help="print every document with its skill and templates")
     start = sub.add_parser("start", help="write an empty register")
     start.add_argument("path", type=Path)
     start.add_argument("--country", default="")
@@ -167,8 +218,11 @@ def main():
     show.add_argument("--today", help="date for the check, today by default")
     args = parser.parse_args()
     if args.command == "questions":
-        for name, question in DATA["facts"].items():
+        for name, question in DATA["facts_pl" if args.lang == "pl" else "facts"].items():
             print(f"{name:20} {question}")
+        return 0
+    if args.command == "map":
+        print(document_map())
         return 0
     if args.command == "start":
         if args.path.exists():

@@ -7,23 +7,23 @@ How to read this page: a source under "Opened for this skill" was opened by the 
 ## Opened for this skill
 
 ### Method: Paul Graham and Y Combinator
-- [Paul Graham: Default Alive or Default Dead? (October 2015)](https://paulgraham.com/aord.html) — The test itself and its assumptions; asking early; the fatal pinch; fundraising as plan A at most with a written plan B; hiring too fast; Paul Buchheit's warning on scaling weak unit economics. Basis of the default-alive reference and of scripts/default_alive.py. (opened 2026-12-24)
-- [Paul Graham: Ramen Profitable (July 2009)](https://paulgraham.com/ramenprofitable.html) — Revenue that covers the founders' living costs as the point of independence from investors, and the danger of drifting into consulting. Linked to the household runway. (opened 2026-12-24)
-- [Paul Graham: Startup = Growth (September 2012)](https://paulgraham.com/growth.html) — Weekly growth rates he considers good and poor during a YC batch and the compounding table. Used only for scale, with the caveat that they do not fit a bootstrapped European B2B company. (opened 2026-12-24)
-- [Y Combinator blog: Startup School week 5 recap, Kirsty Nathoo on startup finance pitfalls (2 October 2019)](https://www.ycombinator.com/blog/startup-school-week-5-recap-kirsty-nathoo-and-kevin-hale) — Bank balance, money in and money out as the three numbers; definitions of burn, runway and growth rate; weekly checks; the six mistakes; full cost of a hire; deciding at about twelve months of runway. Basis of the cash-counting steps and the review ritual. (opened 2026-12-24)
-- [Y Combinator blog: Startup School week 3 recap, Anu Hariharan on business models and metrics (18 September 2019)](https://www.ycombinator.com/blog/startup-school-week-3-recap-anu-hariharan-and-adora-cheung) — Metrics chosen by how the company charges; common ways of overstating: letters of intent as bookings, volume as revenue, blended CAC, averaged growth. Basis of the table by business model. (opened 2026-12-24)
+- [Paul Graham: Default Alive or Default Dead? (October 2015)](https://paulgraham.com/aord.html): The test itself and its assumptions; asking early; the fatal pinch; fundraising as plan A at most with a written plan B; hiring too fast; Paul Buchheit's warning on scaling weak unit economics. Basis of the default-alive reference and of scripts/default_alive.py. (opened 2026-12-24)
+- [Paul Graham: Ramen Profitable (July 2009)](https://paulgraham.com/ramenprofitable.html): Revenue that covers the founders' living costs as the point of independence from investors, and the danger of drifting into consulting. Linked to the household runway. (opened 2026-12-24)
+- [Paul Graham: Startup = Growth (September 2012)](https://paulgraham.com/growth.html): Weekly growth rates he considers good and poor during a YC batch and the compounding table. Used only for scale, with the caveat that they do not fit a bootstrapped European B2B company. (opened 2026-12-24)
+- [Y Combinator blog: Startup School week 5 recap, Kirsty Nathoo on startup finance pitfalls (2 October 2019)](https://www.ycombinator.com/blog/startup-school-week-5-recap-kirsty-nathoo-and-kevin-hale): Bank balance, money in and money out as the three numbers; definitions of burn, runway and growth rate; weekly checks; the six mistakes; full cost of a hire; deciding at about twelve months of runway. Basis of the cash-counting steps and the review ritual. (opened 2026-12-24)
+- [Y Combinator blog: Startup School week 3 recap, Anu Hariharan on business models and metrics (18 September 2019)](https://www.ycombinator.com/blog/startup-school-week-3-recap-anu-hariharan-and-adora-cheung): Metrics chosen by how the company charges; common ways of overstating: letters of intent as bookings, volume as revenue, blended CAC, averaged growth. Basis of the table by business model. (opened 2026-12-24)
 
 ### Benchmarks and evidence
-- [ChartMogul: Burn multiple](https://chartmogul.com/saas-metrics/burn-multiple/) — Definition, the usual bands and the caveats for early companies and short periods. (opened 2026-12-24)
-- [Harvard Business Review: Why Going All-In on Your Start-Up Might Not Be the Best Idea (August 2014)](https://hbr.org/2014/08/why-going-all-in-on-your-start-up-might-not-be-the-best-idea) — Raffiee and Feng: founders who left their jobs in stages were 33% less likely to fail. Reported with the caveat that it does not show causation. (opened 2026-12-24)
+- [ChartMogul: Burn multiple](https://chartmogul.com/saas-metrics/burn-multiple/): Definition, the usual bands and the caveats for early companies and short periods. (opened 2026-12-24)
+- [Harvard Business Review: Why Going All-In on Your Start-Up Might Not Be the Best Idea (August 2014)](https://hbr.org/2014/08/why-going-all-in-on-your-start-up-might-not-be-the-best-idea): Raffiee and Feng: founders who left their jobs in stages were 33% less likely to fail. Reported with the caveat that it does not show causation. (opened 2026-12-24)
 
 ### European law
-- [Directive (EU) 2019/1023 on restructuring and insolvency](https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX:32019L1023) — Art. 19: what directors must have regard to where insolvency is likely; Art. 3 early warning tools. Basis of the instruction to see a lawyer when the forecast shows unpaid debts. (opened 2026-12-24)
+- [Directive (EU) 2019/1023 on restructuring and insolvency](https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX:32019L1023): Art. 19: what directors must have regard to where insolvency is likely; Art. 3 early warning tools. Basis of the instruction to see a lawyer when the forecast shows unpaid debts. (opened 2026-12-24)
 
 ### Prices
-- [Claude API: Pricing](https://platform.claude.com/docs/en/about-claude/pricing) — How usage is charged: input and output tokens, batch discount, cached reads. Prices change; read them there. (opened 2026-12-24)
-- [Supabase: Pricing](https://supabase.com/pricing) — Example of what to read on a database price page: backups, pausing of free projects, spend cap. (opened 2026-12-24)
-- [European Central Bank: euro foreign exchange reference rates](https://www.ecb.europa.eu/stats/eurofxref/eurofxref-daily.xml) — The day's reference rate for converting prices. (opened 2026-12-24)
+- [Claude API: Pricing](https://platform.claude.com/docs/en/about-claude/pricing): How usage is charged: input and output tokens, batch discount, cached reads. Prices change; read them there. (opened 2026-12-24)
+- [Supabase: Pricing](https://supabase.com/pricing): Example of what to read on a database price page: backups, pausing of free projects, spend cap. (opened 2026-12-24)
+- [European Central Bank: euro foreign exchange reference rates](https://www.ecb.europa.eu/stats/eurofxref/eurofxref-daily.xml): The day's reference rate for converting prices. (opened 2026-12-24)
 
 ## From the Startup Cookbook
 

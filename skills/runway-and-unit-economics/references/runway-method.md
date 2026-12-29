@@ -36,7 +36,7 @@ Corrections, in order:
 
 Guides count the company's. The founder also has rent, loan payments and food. Count both and use the shorter.
 
-- **Company:** (cash minus amounts owed) divided by (costs plus founders' pay minus income received).
+- **Company:** (cash minus amounts owed) divided by (costs plus founders' pay minus income received). Costs here include the tax and contributions on that pay; the pay itself is the take-home amount, so that the same figure can be used in the household line.
 - **Household:** savings set aside for this project divided by (living costs minus other reliable income minus pay from the company). Remove the emergency fund from savings first: it is not for the startup.
 - **Time the founder has:** the shorter of the two.
 
@@ -64,7 +64,7 @@ A date in a calendar works better than a number in a spreadsheet.
 4. Write what plan B is. Graham's advice in "Default Alive or Default Dead?" is to have it in writing together with the point at which it starts, because founders who assume investors will save them usually find out late.
 5. Set two or three checkpoints before the date, each with a number that can be read off the sheet.
 
-For a company living on a round: Nathoo's guidance is to assume the money in the bank is the last, to start deciding between raising and reaching profit at about twelve months of runway, and to remember that raising can take about three months, so six months left is already late. Whether rounds in the founder's country take longer than that is a question for founders who raised there recently: ask two.
+For a company living on a round: Nathoo's guidance is to assume the money in the bank is the last, to start deciding between raising and reaching profit at about twelve months of runway, and to remember that raising can take about three months, so six months left is already late. Whether rounds in the founder's country take longer than that is a question for founders who closed a round there in the last year: ask two.
 
 ## Stretching both
 

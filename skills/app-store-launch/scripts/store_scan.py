@@ -298,7 +298,7 @@ class Scan:
             full = name if "." in name else "android.permission." + name
             self.permissions.setdefault(full, []).append(rel)
         for name in android.get("blockedPermissions") or []:
-            self.facts.setdefault("removed_permissions", set()).add(name)
+            self.facts.setdefault("removed_permissions", set()).add(name if "." in name else "android.permission." + name)
         option_keys = {"cameraPermission": "NSCameraUsageDescription", "microphonePermission": "NSMicrophoneUsageDescription", "photosPermission": "NSPhotoLibraryUsageDescription",
                        "savePhotosPermission": "NSPhotoLibraryAddUsageDescription", "locationWhenInUsePermission": "NSLocationWhenInUseUsageDescription",
                        "locationAlwaysAndWhenInUsePermission": "NSLocationAlwaysAndWhenInUseUsageDescription", "contactsPermission": "NSContactsUsageDescription",

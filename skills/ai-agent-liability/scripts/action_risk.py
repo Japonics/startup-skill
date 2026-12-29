@@ -68,6 +68,7 @@ FLAGS = {
     "regulated": "touches an activity that needs a licence or a profession: payments, credit, insurance, investment, medicine, law, tax",
     "changes_access": "changes permissions, credentials, security settings or production systems",
     "physical": "can move or switch something in the physical world",
+    "permanent_delete": "destroys or overwrites data for good. Required when reversible is \"no\"",
     "approved_content": "may use only wording or data that a person approved in advance",
 }
 
@@ -120,6 +121,11 @@ def validate(actions):
         for key in FLAGS:
             if key in action and not isinstance(action[key], bool):
                 problems.append(f"{label}: '{key}' must be true or false")
+        if action.get("reversible") == "no" and "permanent_delete" not in action:
+            problems.append(f"{label}: 'permanent_delete' is missing: say true if this action destroys or overwrites data, "
+                            "false if not (a sent message, for example)")
+        if action.get("reversible") == "yes" and action.get("permanent_delete") is True:
+            problems.append(f"{label}: 'permanent_delete' is true, so 'reversible' cannot be 'yes'")
         for key in action:
             if key not in ENUMS and key not in FLAGS and key not in ("name", "note"):
                 problems.append(f"{label}: unknown field '{key}'")
@@ -145,8 +151,10 @@ def assess(action):
         ask("C", "undoing it costs work or needs someone else")
     else:
         ask("C", "it cannot be undone")
-        if not outside and action["money"] == "none":
-            ask("D", "a permanent change or deletion in the customer's own data")
+
+    # A flag of its own: an added risk, such as money or an outsider, must never lower the level.
+    if get("permanent_delete"):
+        ask("D", "it destroys or overwrites data for good")
 
     if action["money"] == "capped":
         ask("C", "it spends or moves money")

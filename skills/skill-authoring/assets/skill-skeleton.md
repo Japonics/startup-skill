@@ -45,6 +45,7 @@ Read `references/facts.md` for prices, deadlines and names. For a figure set by 
 
 - [A condition with a yes or no answer, for example: 150 words at most.]
 - [Every price in the draft appears in references/facts.md.]
+- [Every figure set by an authority or a supplier names the page and the day it was read, or is marked "unchecked".]
 - [No discount, date or guarantee is promised.]
 - [The reply is in the customer's language.]
 ```

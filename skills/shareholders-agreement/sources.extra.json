@@ -5,7 +5,7 @@
       {
         "title": "Kodeks spółek handlowych (consolidated text)",
         "url": "https://api.sejm.gov.pl/eli/acts/DU/2000/1037/text/U/D20001037Lj.pdf",
-        "note": "Forms of transfer and subscription, majorities, privileged shares, redemption, boards, conflict of interest and liquidation split in the sp. z o.o. and the PSA, including the wording of Art. 300[34] § 3 in force from 18 February 2027.",
+        "note": "Forms of transfer and subscription, majorities, privileged shares, redemption, boards, conflict of interest and liquidation split in the sp. z o.o. and the PSA, including the wording of Art. 300³⁴ § 3 in force from 18 February 2027.",
         "opened": "2026-12-27"
       },
       {
@@ -23,7 +23,7 @@
       {
         "title": "Kodeks pracy (consolidated text)",
         "url": "https://api.sejm.gov.pl/eli/acts/DU/1974/141/text/U/D19740141Lj.pdf",
-        "note": "Art. 101[2]: a ban on competition after employment.",
+        "note": "Art. 101²: a ban on competition after employment.",
         "opened": "2026-12-27"
       },
       {
@@ -68,43 +68,43 @@
     "sources": [
       {
         "title": "Civil Code 2:192, obligations of shareholders",
-        "url": "https://wetboekplus.nl/burgerlijk-wetboek-boek-2-artikel-192-verplichtingen-aandeelhouders/",
+        "url": "https://wetten.overheid.nl/jci1.3:c:BWBR0003045&boek=2&artikel=192",
         "note": "Duty to offer shares, price by experts, suspension of rights, power of the company to transfer.",
         "opened": "2026-12-27"
       },
       {
         "title": "Civil Code 2:195, limits on transfers",
-        "url": "https://wetboekplus.nl/burgerlijk-wetboek-boek-2-artikel-195-blokkeringsregelingen/",
+        "url": "https://wetten.overheid.nl/jci1.3:c:BWBR0003045&boek=2&artikel=195",
         "note": "Default duty to offer, lock-up, effect of a breach.",
         "opened": "2026-12-27"
       },
       {
         "title": "Civil Code 2:196, issue and transfer",
-        "url": "https://wetboekplus.nl/burgerlijk-wetboek-boek-2-artikel-196-uitgifte-en-levering/",
+        "url": "https://wetten.overheid.nl/jci1.3:c:BWBR0003045&boek=2&artikel=196",
         "note": "Notarial deed.",
         "opened": "2026-12-27"
       },
       {
         "title": "Civil Code 2:201, equal rights and classes",
-        "url": "https://wetboekplus.nl/burgerlijk-wetboek-boek-2-artikel-201-gelijke-rechten-en-verplichtingen/",
+        "url": "https://wetten.overheid.nl/jci1.3:c:BWBR0003045&boek=2&artikel=201",
         "note": "Class rights stand in the articles.",
         "opened": "2026-12-27"
       },
       {
         "title": "Civil Code 2:228, votes",
-        "url": "https://wetboekplus.nl/burgerlijk-wetboek-boek-2-artikel-228-stemrecht/",
+        "url": "https://wetten.overheid.nl/jci1.3:c:BWBR0003045&boek=2&artikel=228",
         "note": "Different votes and shares without votes.",
         "opened": "2026-12-27"
       },
       {
         "title": "Civil Code 2:242, appointment of directors",
-        "url": "https://wetboekplus.nl/burgerlijk-wetboek-boek-2-artikel-242-benoeming-van-bestuurders/",
+        "url": "https://wetten.overheid.nl/jci1.3:c:BWBR0003045&boek=2&artikel=242",
         "note": "A class may appoint a director under a condition.",
         "opened": "2026-12-27"
       },
       {
         "title": "Civil Code 2:231, change of articles",
-        "url": "https://wetboekplus.nl/burgerlijk-wetboek-boek-2-artikel-231-wijzigen-statuten/",
+        "url": "https://wetten.overheid.nl/jci1.3:c:BWBR0003045&boek=2&artikel=231",
         "note": "Majority, deed and the class concerned.",
         "opened": "2026-12-27"
       },
@@ -184,12 +184,6 @@
         "opened": "2026-12-27"
       },
       {
-        "title": "Legalstart: clause d'agrément in an SAS",
-        "url": "https://www.legalstart.fr/fiches-pratiques/cession-de-titres/clause-agrement-sas/",
-        "note": "Effect of a breach of the statuts against a breach of the pact. A commercial site; the Code itself could not be opened.",
-        "opened": "2026-12-27"
-      },
-      {
         "title": "Legal 500: France, Venture Capital",
         "url": "https://www.legal500.com/guides/chapter/france-venture-capital/",
         "note": "Usual terms and the Galion Project templates as a starting point. Written by practising lawyers.",
@@ -203,13 +197,13 @@
       {
         "title": "Orrick: Deal Flow 6.0, European deal terms in 2025",
         "url": "https://www.orrick.com/en/insights/2026/03/deal-flow-6-5-things-we-learned-about-european-tech-deal-terms-in-2025",
-        "note": "Preference and anti-dilution in the firm's own European deals. Historical, one firm's clients.",
+        "note": "Preference and anti-dilution in the firm's own European deals. One firm's clients; take the latest edition.",
         "opened": "2026-12-27"
       },
       {
-        "title": "European Commission: revised foreign investment screening framework",
-        "url": "https://policy.trade.ec.europa.eu/news/eu-strengthens-its-foreign-investment-screening-framework-2026-06-26_en",
-        "note": "Publication and transition period of Regulation (EU) 2026/1386.",
+        "title": "European Commission: investment screening",
+        "url": "https://policy.trade.ec.europa.eu/enforcement-and-protection/investment-screening_en",
+        "note": "The regulation, the national authorities and the day from which each rule applies.",
         "opened": "2026-12-27"
       }
     ]

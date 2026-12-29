@@ -1,6 +1,6 @@
 # Choosing the channel: shortlist, small tests, the bet
 
-Knowledge checked on 2026-12-24. Load this in workflow steps 2 and 3.
+Load this in workflow steps 2 and 3.
 
 ## Contents
 
@@ -93,7 +93,7 @@ Write each test as three lines: what I will do and by when; the number I will re
 Check this before scoring, because a channel that needs consent the company does not have is not a channel.
 
 - **Email to private people (EU).** Needs prior consent. The exception is narrow: your own existing customers, your own similar products, with a clear way to object at collection and in every message (Directive 2002/58/EC Art. 13(1) and (2)).
-- **Email to companies (EU).** Left to each country (Art. 13(5)). Germany requires prior express consent for email advertising to any addressee (UWG section 7(2) no. 2, with the existing-customer exception in 7(3)). France lets you write to a professional about matters related to their job, with information and a simple way to object (CNIL, page dated 10 June 2026); generic addresses such as contact@ fall outside these rules. Other countries: see `first-customers`, which carries the six-country table.
+- **Email to companies (EU).** Left to each country (Art. 13(5)). Germany requires prior express consent for email advertising to any addressee (UWG section 7(2) no. 2, with the existing-customer exception in 7(3)). France lets you write to a professional about matters related to their job, with information and a simple way to object (CNIL); generic addresses such as contact@ fall outside these rules. Other countries: see `first-customers`, which carries the six-country table.
 - **United Kingdom.** Outside the EU. The ban on email without consent covers individual subscribers, which includes some small unincorporated businesses (PECR regulation 22). Check separately.
 - **Bought lists.** A list of addresses nobody gave you for this purpose fails on consent and on the duty to tell people where you got their data (GDPR Art. 14). Do not use one, for customers or for journalists.
 

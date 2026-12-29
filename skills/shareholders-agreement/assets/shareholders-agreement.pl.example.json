@@ -65,7 +65,7 @@
     {
       "name": "Pula, zarezerwowana i niewydana",
       "kind": "pula",
-      "class": "zwykłe",
+      "class": "wirtualne, bez praw udziałowych",
       "shares": "100",
       "percent": "10"
     }
@@ -132,7 +132,7 @@
   },
   "pool": {
     "pct": 10,
-    "form": "opcje na prawdziwe Udziały",
+    "form": "udziały wirtualne z wypłatą przy Wyjściu",
     "vesting_months": 48,
     "cliff_months": 12,
     "increase": "Wspólnicy sprzed tej rundy, proporcjonalnie"

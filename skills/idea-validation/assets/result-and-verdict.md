@@ -25,7 +25,7 @@ Anything that changed during the test:
 
 ## 3. Tool output
 
-Calculator (`honest-validation`, with `paid=`):
+Calculator (`honest-validation`, with `paid=` and `done=1`):
 
 `read_result.py`: observed rate , range that fits to , result without friends .
 

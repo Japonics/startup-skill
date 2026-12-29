@@ -12,7 +12,14 @@ metadata:
 # Regulated product check
 
 <!-- review:start -->
-> **Review required.** The result is a working draft, not legal, tax or accounting advice. Before the founder publishes, signs, files or pays anything based on it, a lawyer qualified in the right country must check it. Say this in your reply every time, and keep the draft status line at the top of each document until the founder names who reviewed it and when.
+> **Review required.** This skill makes a base to work from, not a document ready to use, and it does not replace a lawyer. Never call a result final, safe, compliant or ready to sign. Keep the draft status line at the top of each document until the founder names who reviewed it and when.
+>
+> **End every reply that has a legal, tax or accounting side with this note**, in the founder's language, also when you only answer a question and write no file. Fill in the brackets:
+>
+> - English: "This is a starting point, not legal or tax advice and not a document ready to use. Confirm it with a lawyer in [country] before you publish, sign, file or pay. Ask first about: [the points that matter most here]."
+> - Polish: "To baza do dalszej pracy, a nie porada prawna ani podatkowa i nie dokument gotowy do użycia. Potwierdź to z prawnikiem ([kraj]), zanim coś opublikujesz, podpiszesz, złożysz lub zapłacisz. Zapytaj najpierw o: [najważniejsze punkty]."
+>
+> **Check the law on the day.** This skill gives rules, article numbers and places, not the state of the law today. Before you rely on a rule, open its text through `references/official-sources.md`, see whether it applies and since when, and write the page and the day into the result.
 <!-- review:end -->
 
 The founder walks away knowing which rule books their product may fall under, why, which facts decide it, who the regulator is, the cheaper ways to stay lawful, and exactly what to ask a specialist. This is an early screen. It never ends with "you are fine": the strongest result it gives is "no trigger found on the facts described, and here is what would change that".
@@ -26,8 +33,8 @@ The cookbook article behind this skill has not yet been reviewed by a lawyer, an
 3. **Known, assumed, unknown.** Mark every important statement as one of the three. An assumption is never written as a fact.
 4. **Say the uncomfortable thing.** If the evidence says stop, wait or start over, say so first and plainly, then show the evidence.
 5. **Nothing invented.** No made-up numbers, quotes, customers, statistics, legal provisions or links. If you cannot support it, say what to check and where.
-6. **No stale figures.** Programme amounts, deadlines, prices, tax rates and fees change, so this skill leaves them out or marks them as historical. Before you state a current figure, open the official page and say where and when you read it. If you cannot open it, give the link and no number.
-7. **A specialist must check it.** This is general information, not legal, tax, financial or medical advice. When the result has legal, tax or accounting effect, tell the founder plainly that a lawyer, tax adviser or accountant in the right country must review it before they publish, sign, file or pay, and say what to bring.
+6. **Nothing stale.** Laws, rates, fees, deadlines, prices, programme terms and platform rules change, so this skill gives the rule and the place to read it, not today's state. Before you say that a rule applies now, or name a current figure, open the official page and say where and when you read it. If you cannot open it, give the link and say the point is unchecked.
+7. **A base, not a finished document.** Everything here is general information and working material, not legal, tax, financial or medical advice, and never ready to use as it is. Whenever an answer has a legal, tax or accounting side, a short answer in chat included, end it with a note in the founder's language: this is a starting point, a lawyer, tax adviser or accountant in the right country must confirm it before they publish, sign, file or pay, and these are the points to ask about.
 8. **Protect people's data.** Do not put customers' or employees' personal data, secrets or credentials into prompts, searches or files you publish.
 9. **Do the work.** Ask at most five questions, then produce the result. Prefer a finished draft with marked gaps over a list of things the founder could do.
 
@@ -87,7 +94,7 @@ Then go through every row of the screen. Load the reference for any area where t
 | AI deciding about people | Does a model decide or score jobs, credit, insurance, education? | `ai-act-check` |
 | Connected products, software sold as a product | Do you sell hardware or software with a data connection? | `references/screen-products-and-infrastructure.md` |
 | Product safety, CE marking | Do you place a physical product on the market, or import one? | same |
-| Cybersecurity of the company (NIS2) | Are you a cloud, data centre, managed service, DNS, marketplace, search or social platform, or in a listed sector, with 50 or more people or over EUR 10 million? | same |
+| Cybersecurity of the company (NIS2) | (a) Whatever your size: do you provide DNS, a top-level-domain registry, domain registration, trust services, or public electronic communications? (b) From medium size: are you a cloud, data centre, managed service, marketplace, search or social platform, or in a listed sector? | same |
 | Accessibility (EAA) | Do you sell to consumers: e-commerce, banking, e-books, transport ticketing, communication services, devices? | same |
 | Telecoms | Do you offer calls, messaging or internet access to the public, or use numbers? | same |
 | Mobility, transport | Do you carry people or goods, rent vehicles, or broker rides? | same |
@@ -101,7 +108,7 @@ Done when: every row has an answer and a reason.
 
 ### 3. For each "yes" or "maybe", fill the six fields
 
-From the reference:
+First open the article that defines the activity and its start date (`references/official-sources.md`, and the links in the screens). Note page and day in the memo. From the reference:
 
 1. **Regime:** the law and the article that defines the regulated activity.
 2. **Why it may apply:** the fact from step 1 matched to the definition.
@@ -166,7 +173,7 @@ Write to `startup/legal/regulated/`:
 - Is the product described as flows of money, data and effect, in plain sentences, with the marketing claims quoted?
 - Does every row of the screen have an answer and a reason, including the "no" rows?
 - For each triggered area: the article that defines the activity, the deciding facts, the regulator in each relevant country, at least two routes?
-- Was every threshold, fee and date of application read at the official page today, with the link and the day, or left as a question?
+- Was every article, threshold, fee and date of application the result depends on opened at the official page today, with the link and the day, or left as a question?
 - Is the UK treated as a separate system?
 - Does the memo avoid "you are fine", "not regulated" and "no licence needed" as conclusions?
 - Is there a redesign option, and is a cosmetic one called cosmetic?
@@ -205,7 +212,7 @@ A lawyer must confirm: each classification; each exemption relied on, in each co
 
 - Japonics Startup Cookbook: [Products in regulated industries](https://japonics.io/startups/cookbook/regulated-industries), with the same tool in the browser. Not yet reviewed by a lawyer.
 - Directive (EU) 2015/2366 (PSD2), Art. 3; Regulation (EU) 2023/1114 (MiCA); Directive (EU) 2023/2225 (consumer credit); Regulation (EU) 2022/2554 (DORA).
-- Regulation (EU) 2017/745 (medical devices) and MDCG 2019-11 rev.1 (June 2025) on software.
+- Regulation (EU) 2017/745 (medical devices) and MDCG 2019-11 on software (take the newest revision).
 - Directive (EU) 2022/2555 (NIS2); Regulation (EU) 2024/2847 (Cyber Resilience Act); Directive (EU) 2019/882 (European Accessibility Act).
-- Y Combinator: "The Pre-Product Startup and the FDA" (R. Khilnani, J. Seehafer, 3 March 2021). US practice, translated in step 4.
+- Y Combinator: "The Pre-Product Startup and the FDA" (R. Khilnani, J. Seehafer). US practice, translated in step 4.
 - The full list with notes is in `references/sources.md`; the pages opened while writing are in `sources.extra.json`.

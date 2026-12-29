@@ -1,6 +1,6 @@
 # After the sign-up: numbers, the first 20, the end
 
-Checked on 24 December 2026. Examples are made up unless a source is named.
+Examples are made up unless a source is named.
 
 ## Contents
 

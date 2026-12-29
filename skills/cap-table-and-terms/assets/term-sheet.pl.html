@@ -65,7 +65,7 @@
 <section class="clause" id="pool">
 <h2>Udziały dla zespołu</h2>
 <p>Po rundzie {{pool.pct|liczba}} procent wszystkich Udziałów, przy Pełnym Rozwodnieniu, jest zarezerwowane dla pracowników i doradców. Sposób utworzenia puli: {{pool.basis|przed inwestycją, w ramach wyceny pre-money, albo: po inwestycji, kosztem wszystkich}}. Forma: {{pool.form|opcje na prawdziwe udziały, udziały wirtualne albo prawdziwe udziały}}.</p>
-<aside class="note">Przynieś plan zatrudnienia z nazwami stanowisk na najbliższe kilkanaście miesięcy i zsumuj, ile potrzeba. Taka liczba zwykle wygrywa z argumentem "dziesięć procent to standard".</aside>
+<aside class="note">Przynieś plan zatrudnienia z nazwami stanowisk na najbliższe kilkanaście miesięcy i zsumuj, ile potrzeba. Taka liczba zwykle wygrywa z argumentem "dziesięć procent to standard". Forma: sp. z o.o. nie może trzymać własnych udziałów na zapas (KSH art. 200 § 1). Pula jest tam obietnicą przyszłego podwyższenia, udziałami wirtualnymi albo udziałami od założycieli. W PSA można użyć warunkowej emisji akcji. Zobacz skill employee-options.</aside>
 </section>
 
 <section class="clause" id="preference">
@@ -135,8 +135,8 @@
 <h2>Założyciele</h2>
 <p data-if="vesting.on" data-label="czy założyciele nabywają udziały w czasie (vesting)">Zaliczenie dotychczasowej pracy: {{vesting.credit|na przykład: 25 procent Udziałów każdego Założyciela jest nabyte z dniem zamknięcia, albo: brak}}. Pozostałe Udziały Założyciele nabywają w równych częściach ({{vesting.step|co miesiąc albo co kwartał}}) przez okres {{vesting.months|liczba}} miesięcy od dnia {{vesting.start|data}}, a pierwszą część po upływie {{vesting.cliff_months|liczba}} miesięcy.</p>
 <p data-if="vesting.on">Założyciel, który odchodzi, zachowuje Udziały nabyte, a pozostałe sprzedaje za cenę: {{vesting.unearned_price|na przykład: kwota, którą za nie zapłacił}}. Tylko ten, kto odchodzi z powodu poważnego naruszenia z zamkniętej listy, może być zobowiązany do sprzedaży także nabytych Udziałów poniżej ich wartości.</p>
-<p data-if="vesting.on & vesting.acceleration=single" data-label="co dzieje się z vestingiem przy wyjściu: none, single albo double">Przy sprzedaży Spółki wszystkie Udziały uważa się za nabyte.</p>
-<p data-if="vesting.on & vesting.acceleration=double">Jeżeli w ciągu {{vesting.double_months|liczba}} miesięcy po sprzedaży Spółki Założyciel zostanie zwolniony bez ważnego powodu, wszystkie jego Udziały uważa się za nabyte.</p>
+<p data-if="vesting.on &amp; vesting.acceleration=single" data-label="co dzieje się z vestingiem przy wyjściu: none, single albo double">Przy sprzedaży Spółki wszystkie Udziały uważa się za nabyte.</p>
+<p data-if="vesting.on &amp; vesting.acceleration=double">Jeżeli w ciągu {{vesting.double_months|liczba}} miesięcy po sprzedaży Spółki Założyciel zostanie zwolniony bez ważnego powodu, wszystkie jego Udziały uważa się za nabyte.</p>
 <p>Założyciele pracują dla Spółki w wymiarze: {{founder_time|pełny wymiar albo liczba godzin}}, i w tym czasie z nią nie konkurują<span data-if="compete.after" data-label="czy zakaz trwa po odejściu założyciela">, a po odejściu przez okres {{compete.after_months|liczba}} miesięcy</span>. Przed zamknięciem wszystkie prawa do produktu należą do Spółki.</p>
 <p data-if="warranties.given" data-label="czy są zapewnienia">Krótkie zapewnienia o Udziałach, sprawozdaniach, prawach, podatkach i sporach składa {{warranties.by|Spółka albo: Spółka i Założyciele}}. Założyciel odpowiada tylko za to, o czym wiedział, i najwyżej do kwoty {{warranties.founder_cap|kwota i waluta}}.</p>
 <aside class="note">Inwestor często zaczyna od vestingu od zera. Pracujecie już od jakiegoś czasu: poproś o zaliczenie. Jak vesting działa w sp. z o.o. i w PSA, opisuje skill founders-agreement, references/country-implementation.md. Nie podpisuj term sheetu z nieograniczoną odpowiedzialnością osobistą w nadziei, że zmienisz to później.</aside>
@@ -149,7 +149,7 @@
 <li data-each="conditions">{{.value|warunek, który da się sprawdzić}}</li>
 </ol>
 <p>Badanie Spółki obejmuje: {{diligence.scope|na przykład: Udziały, prawa do produktu, główne umowy, podatki, dane osobowe}}, i kończy się do dnia {{diligence.until|data}}. Jeżeli Inwestor znajdzie coś, co może zatrzymać transakcję, mówi o tym od razu.</p>
-<aside class="note">Zapytaj prawnika o dwie zgody, które zaskakują startupy: kontrolę inwestycji zagranicznych, gdy pieniądze lub kontrola pochodzą spoza UE, a produkt dotyczy wrażliwej technologii, oraz kontrolę koncentracji przy dużych inwestorach. Zmienione rozporządzenie UE o inwestycjach zagranicznych, (UE) 2026/1386, nakazuje taką kontrolę we wszystkich państwach po okresie przejściowym. Sprawdź obowiązujące dziś przepisy krajowe.</aside>
+<aside class="note">Zapytaj prawnika o dwie zgody, które zaskakują startupy: kontrolę inwestycji zagranicznych, gdy pieniądze lub kontrola pochodzą spoza UE, a produkt dotyczy wrażliwej technologii, oraz kontrolę koncentracji przy dużych inwestorach. Obok siebie działają tu rozporządzenie UE i ustawa krajowa: przeczytaj obie na stronie https://policy.trade.ec.europa.eu/enforcement-and-protection/investment-screening_en i zapytaj, która obejmuje tę transakcję w dniu podpisania.</aside>
 </section>
 
 <section class="clause" id="timetable">
@@ -199,6 +199,7 @@
 
 <h2>Podpisy</h2>
 <p>Podpisy wiążą tylko co do punktu 1 i części B.</p>
+<aside class="note">Kto podpisuje za spółkę. Stronami części B są też założyciele. Jeżeli któryś z nich jest w zarządzie, umowę między nim a spółką podpisuje za spółkę rada nadzorcza albo pełnomocnik powołany uchwałą wspólników (KSH art. 210 § 1), wybrany na zgromadzeniu i w głosowaniu tajnym (art. 247 § 2). W PSA z zarządem: art. 300⁶⁷ § 1, w PSA z radą dyrektorów: art. 300⁷⁹ § 1 i 3. Jedyny wspólnik, który jest też jedynym członkiem zarządu, potrzebuje aktu notarialnego (art. 210 § 2, art. 300⁶⁷ § 3, art. 300⁷⁹ § 4). Podpis prezesa za obie strony grozi nieważnością części B.</aside>
 <table class="signatures">
 <tr><td><strong>{{company.name|pełna firma z KRS}}</strong><br>{{company.signatory|imię, nazwisko i funkcja}}</td><td><span class="blank"></span><br>Data: <span class="blank"></span></td></tr>
 <tr data-each="founders"><td><strong>{{.name|imię i nazwisko}}</strong><br>Założyciel</td><td><span class="blank"></span><br>Data: <span class="blank"></span></td></tr>

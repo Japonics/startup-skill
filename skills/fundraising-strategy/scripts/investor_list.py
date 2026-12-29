@@ -32,6 +32,7 @@ Columns (header row required):
 import argparse
 import csv
 import datetime as dt
+import re
 import sys
 
 REQUIRED = ["name", "type", "country", "stage", "cheque_min", "cheque_max",
@@ -39,14 +40,38 @@ REQUIRED = ["name", "type", "country", "stage", "cheque_min", "cheque_max",
 STALE_DAYS = 548  # about 18 months without a new investment
 
 
+def number(raw):
+    """1500, 1500.50, 1500,50, 1 500,50, 1.500,50 and 1,500.50 are clear. 1,500 and 1.500 are not, so they are refused."""
+    clean = re.sub(r"[\s\u00a0\u202f_']", "", raw)
+    if re.fullmatch(r"[1-9]\d{0,2}[.,]\d{3}", clean):
+        raise argparse.ArgumentTypeError(f"'{raw}' can mean two numbers. Write {re.sub('[.,]', '', clean)} or {float(clean.replace(',', '.'))}.")
+    if re.fullmatch(r"\d*\.?\d+|\d+\.", clean):
+        return float(clean)
+    if re.fullmatch(r"\d+,(\d{1,2}|\d{4,})|0,\d+", clean):
+        return float(clean.replace(",", "."))
+    if re.fullmatch(r"\d{1,3}(\.\d{3})+,\d+", clean):
+        return float(clean.replace(".", "").replace(",", "."))
+    if re.fullmatch(r"\d{1,3}(,\d{3})+\.\d+|\d{1,3}(,\d{3}){2,}", clean):
+        return float(clean.replace(",", ""))
+    if re.fullmatch(r"\d{1,3}(\.\d{3}){2,}", clean):
+        return float(clean.replace(".", ""))
+    raise argparse.ArgumentTypeError(f"not a number of zero or more: {raw}")
+
+
 def num(text):
-    text = (text or "").strip().replace(" ", "").replace(",", "")
-    if not text:
-        return None
+    """The number, or None when the cell is empty or unclear: see unclear()."""
     try:
-        return float(text)
-    except ValueError:
+        return number(text) if (text or "").strip() else None
+    except argparse.ArgumentTypeError:
         return None
+
+
+def unclear(text):
+    try:
+        number(text)
+    except argparse.ArgumentTypeError as err:
+        return str(err) if (text or "").strip() else ""
+    return ""
 
 
 def parse_date(text):
@@ -65,7 +90,10 @@ def check(row, ask, today):
         blockers.append("backs a direct competitor: do not send them your numbers")
     if not (row.get("evidence_url") or "").strip().startswith("http"):
         blockers.append("no evidence link: a name without a source is a guess")
-    if lo is None and hi is None:
+    for column in ("cheque_min", "cheque_max", "chance"):
+        if unclear(row.get(column)):
+            (warnings if column == "chance" else blockers).append(f"{column}: {unclear(row.get(column))}")
+    if lo is None and hi is None and not unclear(row.get("cheque_min")) and not unclear(row.get("cheque_max")):
         blockers.append("cheque size unknown: find it on their site or ask a portfolio founder")
     if lo is not None and lo > ask:
         blockers.append(f"smallest cheque {lo:,.0f} is above the whole round {ask:,.0f}")
@@ -99,7 +127,7 @@ def check(row, ask, today):
 def main(argv=None):
     p = argparse.ArgumentParser(description=__doc__, formatter_class=argparse.RawDescriptionHelpFormatter)
     p.add_argument("csv_file", help="the investor list")
-    p.add_argument("--ask", type=float, required=True, help="size of the round you are raising")
+    p.add_argument("--ask", type=number, required=True, help="size of the round you are raising")
     p.add_argument("--wave", type=int, default=5, help="names per wave (default 5)")
     p.add_argument("--today", help="date to measure staleness from, YYYY-MM-DD (default: today)")
     p.add_argument("--out", help="also write the report to this file")
